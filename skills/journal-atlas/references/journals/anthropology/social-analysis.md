@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://www.berghahnbooks.com/journals/social-analysis), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 27 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S57599369,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Up to two per year, chosen through an annual competitive call; proposals up to 2,000 words ([source](https://www.berghahnjournals.com/view/journals/social-analysis/social-analysis-overview.xml?tab_body=submit), read 2026-12-22) |
 
 ---
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S57599369,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 135 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 57 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S57599369,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Anthropological Studies and Insights | 25 |
+| Qualitative Research Methods and Ethics | 8 |
+| Philosophical Ethics and Theory | 5 |
+| Posthumanist Ethics and Activism | 5 |
+| Indigenous Studies in Latin America | 3 |
+| Social Acceleration and Temporality | 3 |
+| Migration, Refugees, and Integration | 2 |
+| Social Policy and Reform Studies | 2 |
+| Microplastics and Plastic Pollution | 2 |
+| Chinese history and philosophy | 2 |
 
 ### Orientation
 

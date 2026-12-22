@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 89 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S25720340,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call: the only one listed, Romance and the Internet, closed on 13 October 2026 ([source](https://www.sciencedirect.com/journal/telematics-and-informatics/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S25720340,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 444 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 219 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S25720340,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Technology Adoption and User Behaviour | 32 |
+| Impact of Technology on Adolescents | 30 |
+| Misinformation and Its Impacts | 29 |
+| Digital Marketing and Social Media | 24 |
+| ICT Impact and Policies | 22 |
+| Privacy, Security, and Data Protection | 19 |
+| Social Media and Politics | 18 |
+| E-Government and Public Services | 18 |
+| AI in Service Interactions | 14 |
+| Ethics and Social Impacts of AI | 13 |
 
 ### Orientation
 
@@ -224,4 +233,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily request budget was used up on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

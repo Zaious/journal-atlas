@@ -56,7 +56,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly ([source](https://www.chungwai.org/about), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 33 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306542433,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Open calls: Yáng Shuāng-zǐ (楊双子), 31 January 2027; Zhang Guixing (張貴興), 15 September 2027. Three calls closed on 30 November 2026 ([source](https://www.chungwai.org/callforpapers), read 2026-12-22) |
 
 ---
@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4306542433,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 164 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 85 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306542433,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Comparative and World Literature | 21 |
+| Postcolonial and Cultural Literary Studies | 11 |
+| Contemporary Literature and Criticism | 11 |
+| Cinema History and Criticism | 10 |
+| Ecocriticism and Environmental Literature | 7 |
+| Foucault, Power, and Ethics | 6 |
+| Utopian, Dystopian, and Speculative Fiction | 6 |
+| Poetry Analysis and Criticism | 5 |
+| Literary Theory and Cultural Hermeneutics | 4 |
+| Gothic Literature and Media Analysis | 4 |
 
 ### Orientation
 

@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S32271328,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,013.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Pro-Environmental Behavior and Attitudes | 1016 |
-| Urban Green Space and Health | 857 |
-| Climate Change Communication and Perception | 522 |
-| Behavioral Health and Interventions | 443 |
-| Place Attachment and Urban Studies | 434 |
-| Environmental Sustainability in Business | 265 |
-| Noise Effects and Management | 238 |
-| Spatial Cognition and Navigation | 235 |
-| Human auditory perception and evaluation | 161 |
-| Social and Intergroup Psychology | 160 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Pro-Environmental Behavior and Attitudes | 238 | 238 of 1013 |
+| Urban Green Space and Health | 202 | 202 of 1013 |
+| Climate Change Communication and Perception | 162 | 162 of 1013 |
+| Place Attachment and Urban Studies | 45 | 45 of 1013 |
+| Spatial Cognition and Navigation | 34 | 34 of 1013 |
+| Agriculture Sustainability and Environmental Impact | 28 | 28 of 1013 |
+| Facilities and Workplace Management | 22 | 22 of 1013 |
+| Aesthetic Perception and Analysis | 14 | 14 of 1013 |
+| Environmental Sustainability in Business | 13 | 13 of 1013 |
+| Noise Effects and Management | 12 | 12 of 1013 |
 
 ### Orientation
 
@@ -266,6 +264,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,900 to USD 4,130; open access model sourced; preprint rule sourced. | @Zaious (AI-assisted) |

@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 111 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S45992627,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call: the newest listed call closed on 15 January 2026 ([source](https://academic.oup.com/ej/pages/calls-for-papers), read 2026-12-22) |
 
 ---
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S45992627,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 553 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 215 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S45992627,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Experimental Behavioral Economics Studies | 39 |
+| Labor market dynamics and wage inequality | 31 |
+| School Choice and Performance | 23 |
+| Decision-Making and Behavioral Economics | 22 |
+| Monetary Policy and Economic Impact | 20 |
+| Gender, Labor, and Family Dynamics | 19 |
+| Global trade and economics | 17 |
+| Electoral Systems and Political Participation | 15 |
+| Culture, Economy, and Development Studies | 15 |
+| Historical Economic and Social Studies | 14 |
 
 ### Orientation
 

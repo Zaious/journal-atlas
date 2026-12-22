@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 398 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Two calls for papers are listed, on proteomics and on artificial intelligence ([source](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers), read 2026-12-22) |
 
 ---
@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S71144982), retrieved 2026-12-22): 14,765 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S71144982,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1992.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Schizophrenia research and treatment | 2990 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 1775 |
-| Mental Health Treatment and Access | 1479 |
-| Mental Health and Psychiatry | 1411 |
-| Treatment of Major Depression | 1040 |
-| Historical Psychiatry and Medical Practices | 1005 |
-| Child and Adolescent Psychosocial and Emotional Development | 991 |
-| Neural and Behavioral Psychology Studies | 949 |
-| Bipolar Disorder and Treatment | 798 |
-| Psychology and Mental Health | 734 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Schizophrenia research and treatment | 299 | 299 of 1992 |
+| Suicide and Self-Harm Studies | 112 | 112 of 1992 |
+| Posttraumatic Stress Disorder Research | 73 | 73 of 1992 |
+| Bipolar Disorder and Treatment | 72 | 72 of 1992 |
+| Functional Brain Connectivity Studies | 71 | 71 of 1992 |
+| Eating Disorders and Behaviors | 69 | 69 of 1992 |
+| Treatment of Major Depression | 63 | 63 of 1992 |
+| Genetic Associations and Epidemiology | 58 | 58 of 1992 |
+| COVID-19 and Mental Health | 57 | 57 of 1992 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 57 | 57 of 1992 |
 
 ### Orientation
 

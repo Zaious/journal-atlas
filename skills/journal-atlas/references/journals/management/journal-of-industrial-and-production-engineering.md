@@ -56,7 +56,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 46 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2765018810,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -120,13 +120,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S2765018810,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 230 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 139 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2765018810,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Supply Chain and Inventory Management | 36 |
+| Sustainable Supply Chain Management | 29 |
+| Scheduling and Optimization Algorithms | 21 |
+| Digital Transformation in Industry | 10 |
+| Vehicle Routing Optimization Methods | 9 |
+| Multi-Criteria Decision Making | 8 |
+| Advanced Statistical Process Monitoring | 7 |
+| Advanced Manufacturing and Logistics Optimization | 7 |
+| Assembly Line Balancing Optimization | 6 |
+| Management and Optimization Techniques | 6 |
 
 ### Orientation
 

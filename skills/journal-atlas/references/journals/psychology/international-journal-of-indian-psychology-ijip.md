@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210240362,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 736.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Emotional Intelligence and Performance | 562 |
-| Psychological Well-being and Life Satisfaction | 373 |
-| Health and Well-being Studies | 345 |
-| COVID-19 and Mental Health | 325 |
-| Resilience and Mental Health | 239 |
-| Child and Adolescent Psychosocial and Emotional Development | 227 |
-| Optimism, Hope, and Well-being | 208 |
-| Impact of Technology on Adolescents | 173 |
-| Diverse Scientific Research Studies | 146 |
-| COVID-19 Pandemic Impacts | 130 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| COVID-19 and Mental Health | 54 | 54 of 736 |
+| Impact of Technology on Adolescents | 47 | 47 of 736 |
+| Psychological Well-being and Life Satisfaction | 42 | 42 of 736 |
+| Emotional Intelligence and Performance | 32 | 32 of 736 |
+| Student Stress and Coping | 29 | 29 of 736 |
+| Personality Traits and Psychology | 23 | 23 of 736 |
+| Child and Adolescent Psychosocial and Emotional Development | 17 | 17 of 736 |
+| Mindfulness and Compassion Interventions | 17 | 17 of 736 |
+| Attachment and Relationship Dynamics | 15 | 15 of 736 |
+| Religion, Spirituality, and Psychology | 14 | 14 of 736 |
 
 ### Orientation
 

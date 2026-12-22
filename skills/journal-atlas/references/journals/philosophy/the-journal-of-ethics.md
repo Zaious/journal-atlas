@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 36 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | 3 open calls: Fate and narrative identity (1 January 2027); Meritocracy: Prospects and Retrospectives (no closing date); Climate Ethics: Prospects and Retrospectives (no closing date) ([source](https://link.springer.com/journal/10892), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S160343789), retrieved 2026-12-22): 982 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S160343789,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 180.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 690 |
-| Political Philosophy and Ethics | 290 |
-| Free Will and Agency | 133 |
-| Ethics and bioethics in healthcare | 112 |
-| Ethics, Aesthetics, and Art | 95 |
-| Psychology of Moral and Emotional Judgment | 91 |
-| Epistemology, Ethics, and Metaphysics | 88 |
-| Ethics in Business and Education | 63 |
-| Values and Moral Education | 52 |
-| Theology and Philosophy of Evil | 51 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 71 | 71 of 180 |
+| Political Philosophy and Ethics | 26 | 26 of 180 |
+| Ethics and Social Impacts of AI | 8 | 8 of 180 |
+| Free Will and Agency | 6 | 6 of 180 |
+| War, Ethics, and Justification | 5 | 5 of 180 |
+| Environmental Philosophy and Ethics | 4 | 4 of 180 |
+| Epistemology, Ethics, and Metaphysics | 3 | 3 of 180 |
+| Values and Moral Education | 3 | 3 of 180 |
+| Animal Law and Welfare | 3 | 3 of 180 |
+| Diverse Aspects of Tourism Research | 2 | 2 of 180 |
 
 ### Orientation
 

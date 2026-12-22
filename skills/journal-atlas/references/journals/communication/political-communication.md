@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 6 issues per year; the aims text on the same page still says quarterly ([source](https://www.tandfonline.com/journals/upcp20/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 43 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S27211427), read 2026-12-22) |
+| **Articles per year (approx.)** | 43 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Symposium issues appear regularly; no open call is listed on the journal's page ([source](https://www.tandfonline.com/journals/upcp20/about-this-journal), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to the submission portal and announce no pause ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upcp20), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S27211427,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S27211427,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 214.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Media and Politics | 55 | 55 of 214 |
+| Misinformation and Its Impacts | 36 | 36 of 214 |
+| News Media Framing and Political Communication | 34 | 34 of 214 |
+| Populism, Right-Wing Movements | 17 | 17 of 214 |
+| Electoral Systems and Political Participation | 16 | 16 of 214 |
+| Media Influence and Politics | 16 | 16 of 214 |
+| Communication and COVID-19 Impact | 11 | 11 of 214 |
+| Social and Intergroup Psychology | 3 | 3 of 214 |
+| Gender Politics and Representation | 3 | 3 of 214 |
+| Rhetoric and Communication Studies | 3 | 3 of 214 |
 
 ### Orientation
 
@@ -229,5 +238,5 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

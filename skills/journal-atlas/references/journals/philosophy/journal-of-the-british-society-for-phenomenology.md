@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rbsp20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 23 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | One a year; proposals go to the editor about two years ahead ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rbsp20), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S127265990), retrieved 2026-12-22): 2,254 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S127265990,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 115.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Phenomenology and Existential Philosophy | 2040 |
-| Philosophy and Phenomenology Studies | 787 |
-| Philosophy, Ethics, and Existentialism | 506 |
-| Mental Health and Psychiatry | 439 |
-| Philosophy and Theoretical Science | 331 |
-| Philosophical and Theoretical Analysis | 189 |
-| Philosophy and Historical Thought | 187 |
-| Simone de Beauvoir and Sartre | 165 |
-| Hermeneutics and Narrative Identity | 158 |
-| Epistemology, Ethics, and Metaphysics | 157 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Phenomenology and Existential Philosophy | 72 | 72 of 115 |
+| Hermeneutics and Narrative Identity | 10 | 10 of 115 |
+| Hannah Arendt's Political Philosophy | 5 | 5 of 115 |
+| Philosophical and Theoretical Analysis | 4 | 4 of 115 |
+| Mental Health and Psychiatry | 3 | 3 of 115 |
+| Simone de Beauvoir and Sartre | 3 | 3 of 115 |
+| Philosophy and Theoretical Science | 2 | 2 of 115 |
+| Embodied and Extended Cognition | 2 | 2 of 115 |
+| Philosophy, Ethics, and Existentialism | 2 | 2 of 115 |
+| Psychoanalysis and Psychopathology Research | 1 | 1 of 115 |
 
 ### Orientation
 

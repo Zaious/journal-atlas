@@ -28,7 +28,6 @@ desktop.ini
 ref/
 ref-research/
 skill-forge/
-AGENTS.md
 dist/
 
 # Eval run artifacts (regenerable; the eval definitions in

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 34 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S152304618), read 2026-12-22) |
+| **Articles per year (approx.)** | 33 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes: "Contextualizing Leadership", by 1 December 2027. The page also still lists "Grounded in Causality", whose deadline of 22 November 2026 has passed ([source](https://www.sciencedirect.com/journal/the-leadership-quarterly/about/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to online submission and announces no pause ([source](https://www.sciencedirect.com/journal/the-leadership-quarterly/publish/guide-for-authors), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S152304618,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S152304618,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 163.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Job Satisfaction and Organizational Behavior | 24 | 24 of 163 |
+| Gender Diversity and Inequality | 22 | 22 of 163 |
+| Team Dynamics and Performance | 14 | 14 of 163 |
+| Leadership and Management in Organizations | 12 | 12 of 163 |
+| Experimental Behavioral Economics Studies | 8 | 8 of 163 |
+| Social and Intergroup Psychology | 7 | 7 of 163 |
+| Evolutionary Psychology and Human Behavior | 6 | 6 of 163 |
+| Personality Traits and Psychology | 5 | 5 of 163 |
+| Advanced Causal Inference Techniques | 4 | 4 of 163 |
+| Social Power and Status Dynamics | 4 | 4 of 163 |
 
 ### Orientation
 
@@ -227,4 +236,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 40 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S163545350), read 2026-12-22) |
+| **Articles per year (approx.)** | 52 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 | **Taking submissions now?** | Yes: the guidelines link to the submission portal and announce no pause ([source](https://onlinelibrary.wiley.com/page/journal/15327663/homepage/forauthors.html), read 2026-12-22) |
 
@@ -128,13 +128,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S163545350,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S163545350,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 259.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Consumer Behavior in Brand Consumption and Identification | 55 | 55 of 259 |
+| Decision-Making and Behavioral Economics | 36 | 36 of 259 |
+| Consumer Market Behavior and Pricing | 15 | 15 of 259 |
+| Digital Marketing and Social Media | 7 | 7 of 259 |
+| AI in Service Interactions | 7 | 7 of 259 |
+| Meta-analysis and systematic reviews | 6 | 6 of 259 |
+| Nonprofit Sector and Volunteering | 6 | 6 of 259 |
+| Ethics and Social Impacts of AI | 5 | 5 of 259 |
+| Misinformation and Its Impacts | 4 | 4 of 259 |
+| Consumer Retail Behavior Studies | 4 | 4 of 259 |
 
 ### Orientation
 
@@ -230,4 +239,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

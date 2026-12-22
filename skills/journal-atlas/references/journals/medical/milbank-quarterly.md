@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 52 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S1650206), retrieved 2026-12-22): 1,931 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S1650206,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 259.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Healthcare Policy and Management | 662 |
-| Healthcare Systems and Reforms | 220 |
-| Public Health Policies and Education | 200 |
-| Health disparities and outcomes | 141 |
-| Primary Care and Health Outcomes | 114 |
-| Healthcare Quality and Management | 112 |
-| Health Services Management and Policy | 102 |
-| Healthcare Systems and Practices | 93 |
-| Health, Medicine and Society | 91 |
-| Global Public Health Policies and Epidemiology | 80 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Healthcare Policy and Management | 38 | 38 of 259 |
+| Public Health Policies and Education | 18 | 18 of 259 |
+| Pharmaceutical Economics and Policy | 13 | 13 of 259 |
+| Opioid Use Disorder Treatment | 12 | 12 of 259 |
+| Global Public Health Policies and Epidemiology | 10 | 10 of 259 |
+| Health Policy Implementation Science | 7 | 7 of 259 |
+| Racial and Ethnic Identity Research | 7 | 7 of 259 |
+| Health disparities and outcomes | 6 | 6 of 259 |
+| Telemedicine and Telehealth Implementation | 5 | 5 of 259 |
+| Primary Care and Health Outcomes | 5 | 5 of 259 |
 
 ### Orientation
 

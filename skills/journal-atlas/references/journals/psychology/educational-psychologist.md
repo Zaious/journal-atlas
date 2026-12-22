@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues a year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=hedp20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 19 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S168863630,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call found on the journal's special-issues page; the publisher's list of calls cannot be searched by journal, so not fully verified ([source](https://www.tandfonline.com/journals/hedp20/special-issues), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S168863630), retrieved 2026-12-22): 1,419 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 93 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 61 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S168863630,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Innovative Teaching and Learning Methods | 332 |
-| Education, Achievement, and Giftedness | 222 |
-| Visual and Cognitive Learning Processes | 182 |
-| Educational Strategies and Epistemologies | 159 |
-| Educational and Psychological Assessments | 131 |
-| Psychology of Development and Education | 114 |
-| Education, Psychology, and Social Research | 113 |
-| Educational Research and Methods | 97 |
-| Reading and Literacy Development | 84 |
-| Science Education and Pedagogy | 83 |
+| Reading and Literacy Development | 10 |
+| Education, Achievement, and Giftedness | 10 |
+| Critical Race Theory in Education | 7 |
+| Parental Involvement in Education | 7 |
+| Educational Research and Methods | 6 |
+| Online and Blended Learning | 5 |
+| Student Assessment and Feedback | 5 |
+| Science Education and Pedagogy | 4 |
+| Educational Strategies and Epistemologies | 4 |
+| Teacher Education and Leadership Studies | 3 |
 
 ### Orientation
 

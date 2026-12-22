@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly, about four to five articles in each issue ([source 1](https://www.rchss.sinica.edu.tw/jssp/pages/990); [source 2](https://www.rchss.sinica.edu.tw/jssp/pages/234), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 23 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4387288791,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Open call: Social Policy Development in East Asia, Chinese or English, until 28 February 2027 ([source](https://www.rchss.sinica.edu.tw/jssp/posts/13599), read 2026-12-22) |
 
 ---
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4387288791,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 114 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 33 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4387288791,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Family Dynamics and Relationships | 5 |
+| Merger and Competition Analysis | 5 |
+| Chinese history and philosophy | 4 |
+| International Relations and Foreign Policy | 3 |
+| Gender and Feminist Studies | 3 |
+| Seventeenth-Century Political and Philosophical Thought | 3 |
+| Hong Kong and Taiwan Politics | 3 |
+| Political Theory and Democracy | 3 |
+| Monetary Policy and Economic Impact | 2 |
+| Financial Markets and Investment Strategies | 2 |
 
 ### Orientation
 

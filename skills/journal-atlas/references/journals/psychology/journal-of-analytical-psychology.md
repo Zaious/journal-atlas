@@ -124,22 +124,16 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S14586973,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 321.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 1335 |
-| Academic and Historical Perspectives in Psychology | 987 |
-| Jungian Analytical Psychology | 770 |
-| Social Representations and Identity | 302 |
-| Religious Studies and Spiritual Practices | 302 |
-| Human auditory perception and evaluation | 279 |
-| Diverse Scientific and Economic Studies | 275 |
-| Educational Robotics and Engineering | 211 |
-| Counseling, Therapy, and Family Dynamics | 172 |
-| Paranormal Experiences and Beliefs | 170 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Jungian Analytical Psychology | 245 | 245 of 321 |
+| Psychoanalysis and Psychopathology Research | 42 | 42 of 321 |
+| Psychoanalysis and Social Critique | 6 | 6 of 321 |
+| Memory, violence, and history | 2 | 2 of 321 |
 
 ### Orientation
 

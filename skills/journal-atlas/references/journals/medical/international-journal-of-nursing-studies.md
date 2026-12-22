@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 169 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S56493663), retrieved 2026-12-22): 6,668 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S56493663,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 844.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Nursing education and management | 1494 |
-| Healthcare Education and Workforce Issues | 532 |
-| Geriatric Care and Nursing Homes | 504 |
-| Nursing Roles and Practices | 499 |
-| Nursing care and research | 474 |
-| Nursing Education, Practice, and Leadership | 428 |
-| Health Education and Validation | 272 |
-| Health Sciences Research and Education | 259 |
-| Palliative Care and End-of-Life Issues | 254 |
-| Palliative and Oncologic Care | 254 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Nursing education and management | 59 | 59 of 844 |
+| Dementia and Cognitive Impairment Research | 45 | 45 of 844 |
+| Geriatric Care and Nursing Homes | 34 | 34 of 844 |
+| Palliative Care and End-of-Life Issues | 29 | 29 of 844 |
+| Intensive Care Unit Cognitive Disorders | 25 | 25 of 844 |
+| Nursing Roles and Practices | 23 | 23 of 844 |
+| Pressure Ulcer Prevention and Management | 22 | 22 of 844 |
+| Frailty in Older Adults | 20 | 20 of 844 |
+| Cancer survivorship and care | 17 | 17 of 844 |
+| Central Venous Catheters and Hemodialysis | 15 | 15 of 844 |
 
 ### Orientation
 

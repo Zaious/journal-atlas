@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)*: the home page shows Volume 57, Issue 4 (Fall 2026) as the current issue ([source](https://direct.mit.edu/ling), read 2026-12-22) |
-| **Articles per year (approx.)** | 36 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S8506441), read 2026-12-22) |
+| **Articles per year (approx.)** | 34 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 | **Taking submissions now?** | Yes: manuscripts go by email to the addresses in the guidelines, which announce no pause ([source](https://direct.mit.edu/ling/pages/submission-guidelines), read 2026-12-22) |
 
@@ -126,13 +126,16 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S8506441,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S8506441,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 171.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Syntax, Semantics, Linguistic Variation | 149 | 149 of 171 |
+| Phonetics and Phonology Research | 19 | 19 of 171 |
+| Language, Linguistics, Cultural Analysis | 2 | 2 of 171 |
+| Animal Vocal Communication and Behavior | 1 | 1 of 171 |
 
 ### Orientation
 
@@ -228,4 +231,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

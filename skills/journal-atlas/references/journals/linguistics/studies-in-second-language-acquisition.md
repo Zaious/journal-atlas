@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 5 issues per year ([source](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/information/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 84 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S84027950), read 2026-12-22) |
+| **Articles per year (approx.)** | 71 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, one open call: proposals for the 2028 thematic issue (Volume 50:3), due 8 January 2027; first drafts of the chosen issue are due 21 June 2027 ([source](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/announcements/call-for-papers/special-issue-call-for-papers-for-2028), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the page on submitting links to ScholarOne and announces no pause ([source](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/information/author-instructions/submitting-your-materials), read 2026-12-22) |
 
@@ -127,13 +127,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S84027950,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S84027950,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 356.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| EFL/ESL Teaching and Learning | 110 | 110 of 356 |
+| Second Language Acquisition and Learning | 71 | 71 of 356 |
+| Phonetics and Phonology Research | 41 | 41 of 356 |
+| Neurobiology of Language and Bilingualism | 21 | 21 of 356 |
+| Reading and Literacy Development | 8 | 8 of 356 |
+| Psychometric Methodologies and Testing | 6 | 6 of 356 |
+| Language Development and Disorders | 4 | 4 of 356 |
+| Memory Processes and Influences | 3 | 3 of 356 |
+| Subtitles and Audiovisual Media | 3 | 3 of 356 |
+| Grit, Self-Efficacy, and Motivation | 3 | 3 of 356 |
 
 ### Orientation
 
@@ -229,4 +238,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

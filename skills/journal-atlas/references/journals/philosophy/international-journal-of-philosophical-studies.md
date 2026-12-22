@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 5 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=riph20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 45 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Annual special issues; proposals from guest editors are welcome ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=riph20), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S106633041), retrieved 2026-12-22): 1,520 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S106633041,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 224.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 573 |
-| Philosophical Ethics and Theory | 416 |
-| Philosophy and Theoretical Science | 408 |
-| Phenomenology and Existential Philosophy | 401 |
-| Logic and Philosophy of Science | 185 |
-| Philosophy, Ethics, and Existentialism | 172 |
-| Nietzsche, Schopenhauer, and Hegel | 95 |
-| Ethics, Aesthetics, and Art | 92 |
-| Feminist Epistemology and Gender Studies | 89 |
-| Political Philosophy and Ethics | 83 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 33 | 33 of 224 |
+| Phenomenology and Existential Philosophy | 32 | 32 of 224 |
+| Philosophical Ethics and Theory | 26 | 26 of 224 |
+| Kantian Philosophy and Modern Interpretations | 16 | 16 of 224 |
+| Feminist Epistemology and Gender Studies | 12 | 12 of 224 |
+| Nietzsche, Schopenhauer, and Hegel | 12 | 12 of 224 |
+| Philosophy and Theoretical Science | 11 | 11 of 224 |
+| Seventeenth-Century Political and Philosophical Thought | 9 | 9 of 224 |
+| Political Philosophy and Ethics | 4 | 4 of 224 |
+| Free Will and Agency | 4 | 4 of 224 |
 
 ### Orientation
 

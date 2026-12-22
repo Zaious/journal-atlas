@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 175 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Special issues are announced as calls for papers ([source](https://www.cambridge.org/core/journals/european-psychiatry/announcements/call-for-papers), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S87202501), retrieved 2026-12-22): 41,539 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S87202501,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 875.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Schizophrenia research and treatment | 10609 |
-| Treatment of Major Depression | 4291 |
-| Mental Health Treatment and Access | 3969 |
-| Psychiatric care and mental health services | 3915 |
-| Bipolar Disorder and Treatment | 3676 |
-| Mental Health and Psychiatry | 3618 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 3179 |
-| Substance Abuse Treatment and Outcomes | 2952 |
-| Suicide and Self-Harm Studies | 2235 |
-| Personality Disorders and Psychopathology | 2169 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Schizophrenia research and treatment | 125 | 125 of 875 |
+| Suicide and Self-Harm Studies | 53 | 53 of 875 |
+| Bipolar Disorder and Treatment | 36 | 36 of 875 |
+| COVID-19 and Mental Health | 32 | 32 of 875 |
+| Treatment of Major Depression | 30 | 30 of 875 |
+| Eating Disorders and Behaviors | 29 | 29 of 875 |
+| Mental Health Treatment and Access | 26 | 26 of 875 |
+| Maternal Mental Health During Pregnancy and Postpartum | 24 | 24 of 875 |
+| Posttraumatic Stress Disorder Research | 18 | 18 of 875 |
+| Substance Abuse Treatment and Outcomes | 17 | 17 of 875 |
 
 ### Orientation
 

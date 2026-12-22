@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 8 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=gmea20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 54 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S91080920,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Four special issues every year; proposals of about 1,500 words (at most 2,000) are taken at any time ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=gmea20), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S91080920,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 272 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 82 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S91080920,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Reproductive Health and Technologies | 16 |
+| HIV/AIDS Research and Interventions | 13 |
+| Reproductive Health and Contraception | 10 |
+| Maternal and Perinatal Health Interventions | 8 |
+| Migration, Identity, and Health | 7 |
+| Indigenous Health, Education, and Rights | 6 |
+| Trypanosoma species research and implications | 6 |
+| Medical, Sociocultural, and Biopolitical Studies | 6 |
+| Anthropological Studies and Insights | 5 |
+| Vaccine Coverage and Hesitancy | 5 |
 
 ### Orientation
 

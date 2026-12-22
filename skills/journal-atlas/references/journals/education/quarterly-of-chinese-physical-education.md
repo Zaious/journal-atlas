@@ -57,7 +57,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly: March, June, September, December ([source](https://www.airitilibrary.com/jnltitledo/10247300-n.pdf), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 36 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306542714,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4306542714,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 178 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 98 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306542714,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Sport Psychology and Performance | 18 |
+| Sports Performance and Training | 12 |
+| Physical Activity and Health | 12 |
+| Sociology, History and Politics of Sport | 12 |
+| Physical Education and Pedagogy | 10 |
+| Sports, Gender, and Society | 9 |
+| Sports injuries and prevention | 8 |
+| Cardiovascular and exercise physiology | 7 |
+| Martial Arts: Techniques, Psychology, and Education | 6 |
+| Human Pose and Action Recognition | 4 |
 
 ### Orientation
 

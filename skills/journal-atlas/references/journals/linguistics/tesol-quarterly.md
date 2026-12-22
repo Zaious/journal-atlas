@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year (Volume 60, Issue 4 is dated December 2026) ([source](https://onlinelibrary.wiley.com/journal/15457249), read 2026-12-22) |
-| **Articles per year (approx.)** | 90 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S177238307), read 2026-12-22) |
+| **Articles per year (approx.)** | 78 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes: the September issue is typically a special topic, with articles from a call for papers; no open call with a date was found ([source](https://onlinelibrary.wiley.com/page/journal/15457249/homepage/forauthors.html), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission portal and announce no pause ([source](https://onlinelibrary.wiley.com/page/journal/15457249/homepage/forauthors.html), read 2026-12-22) |
 
@@ -127,13 +127,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S177238307,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S177238307,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 388.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| EFL/ESL Teaching and Learning | 141 | 141 of 388 |
+| Multilingual Education and Policy | 68 | 68 of 388 |
+| Second Language Acquisition and Learning | 36 | 36 of 388 |
+| Second Language Learning and Teaching | 23 | 23 of 388 |
+| Teacher Education and Leadership Studies | 16 | 16 of 388 |
+| Discourse Analysis in Language Studies | 10 | 10 of 388 |
+| Literacy, Media, and Education | 9 | 9 of 388 |
+| Student Assessment and Feedback | 5 | 5 of 388 |
+| Gender, Sexuality, and Education | 5 | 5 of 388 |
+| Emotional Labor in Professions | 5 | 5 of 388 |
 
 ### Orientation
 
@@ -228,4 +237,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

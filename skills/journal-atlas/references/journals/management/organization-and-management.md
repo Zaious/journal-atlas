@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4220651129,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 26 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 20 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4220651129,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Job Satisfaction and Organizational Behavior | 4 |
+| Innovation and Knowledge Management | 3 |
+| Entrepreneurship Studies and Influences | 3 |
+| Team Dynamics and Performance | 2 |
+| Family Business Performance and Succession | 2 |
+| Emotional Labor in Professions | 2 |
+| Corporate Finance and Governance | 1 |
+| Corporate Social Responsibility Reporting | 1 |
+| Customer Service Quality and Loyalty | 1 |
+| International Business and FDI | 1 |
 
 ### Orientation
 

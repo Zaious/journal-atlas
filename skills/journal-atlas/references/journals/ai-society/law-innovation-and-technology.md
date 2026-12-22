@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 2 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rlit20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 24 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S34966862,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S34966862,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 119 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 90 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S34966862,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Digitalization, Law, and Regulation | 47 |
+| Ethics and Social Impacts of AI | 9 |
+| Environmental law and policy | 7 |
+| Artificial Intelligence in Law | 7 |
+| Law, AI, and Intellectual Property | 5 |
+| Diverse Legal and Medical Studies | 5 |
+| FinTech, Crowdfunding, Digital Finance | 4 |
+| Sustainability and Climate Change Governance | 2 |
+| Blockchain Technology Applications and Security | 2 |
+| Ethics in Clinical Research | 2 |
 
 ### Orientation
 
@@ -223,5 +232,5 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily request budget was used up on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

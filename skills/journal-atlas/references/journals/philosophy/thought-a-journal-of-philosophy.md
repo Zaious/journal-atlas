@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly, online ([source](https://www.pdcnet.org/tht), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 19 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | None recent: the two listed are from 2013 ([source](https://www.pdcnet.org/tht/Special-Issues), read 2026-12-22) |
 
 ---
@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S154050461), retrieved 2026-12-22): 478 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S154050461,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 93.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 324 |
-| Philosophy and Theoretical Science | 261 |
-| Logic, Reasoning, and Knowledge | 125 |
-| Philosophical Ethics and Theory | 109 |
-| Syntax, Semantics, Linguistic Variation | 72 |
-| Logic and Philosophy of Science | 45 |
-| Feminist Epistemology and Gender Studies | 35 |
-| Philosophy of Biology and Scientific Explanation | 31 |
-| Free Will and Agency | 26 |
-| History and Theory of Mathematics | 18 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 22 | 22 of 93 |
+| Philosophy and Theoretical Science | 17 | 17 of 93 |
+| Philosophical Ethics and Theory | 14 | 14 of 93 |
+| Logic, Reasoning, and Knowledge | 11 | 11 of 93 |
+| Syntax, Semantics, Linguistic Variation | 8 | 8 of 93 |
+| Free Will and Agency | 3 | 3 of 93 |
+| History and Theory of Mathematics | 3 | 3 of 93 |
+| Ethics, Aesthetics, and Art | 3 | 3 of 93 |
+| Decision-Making and Behavioral Economics | 2 | 2 of 93 |
+| Embodied and Extended Cognition | 2 | 2 of 93 |
 
 ### Orientation
 

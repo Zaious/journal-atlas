@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly ([source](https://americanethnologist.org/journal/), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 47 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S114801684,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Open call without a deadline: The Production of Knowledge, a recurring feature ([source](https://americanethnologist.org/journal/call-for-papers-the-production-of-knowledge/), read 2026-12-22) |
 
 ---
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S114801684,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 235 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 110 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S114801684,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Anthropological Studies and Insights | 46 |
+| Qualitative Research Methods and Ethics | 15 |
+| Anthropology: Ethics, History, Culture | 10 |
+| Geographies of human-animal interactions | 9 |
+| Migration, Refugees, and Integration | 8 |
+| Decolonial Thought and Epistemologies | 6 |
+| Migration and Exile Studies | 5 |
+| Middle East Politics and Society | 4 |
+| Media, Religion, Digital Communication | 4 |
+| Indigenous Health, Education, and Rights | 3 |
 
 ### Orientation
 

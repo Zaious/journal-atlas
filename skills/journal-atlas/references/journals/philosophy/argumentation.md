@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 24 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call was listed; the guidelines have rules for special issue proposals ([source 1](https://link.springer.com/journal/10503/collections); [source 2](https://link.springer.com/journal/10503/submission-guidelines), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S12198553), retrieved 2026-12-22): 1,535 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S12198553,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 121.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Linguistics and Discourse Analysis | 1180 |
-| Rhetoric and Communication Studies | 561 |
-| Epistemology, Ethics, and Metaphysics | 471 |
-| Discourse Analysis in Language Studies | 207 |
-| Logic, Reasoning, and Knowledge | 177 |
-| Multi-Agent Systems and Negotiation | 136 |
-| Philosophical Ethics and Theory | 92 |
-| Syntax, Semantics, Linguistic Variation | 88 |
-| Language, Discourse, Communication Strategies | 85 |
-| Classical Philosophy and Thought | 84 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Linguistics and Discourse Analysis | 94 | 94 of 121 |
+| Epistemology, Ethics, and Metaphysics | 6 | 6 of 121 |
+| Classical Philosophy and Thought | 3 | 3 of 121 |
+| Discourse Analysis in Language Studies | 2 | 2 of 121 |
+| Science Education and Pedagogy | 1 | 1 of 121 |
+| European Union Policy and Governance | 1 | 1 of 121 |
+| Philosophical Ethics and Theory | 1 | 1 of 121 |
+| Multi-Agent Systems and Negotiation | 1 | 1 of 121 |
+| Philosophy of Biology and Scientific Explanation | 1 | 1 of 121 |
+| Logic, Reasoning, and Knowledge | 1 | 1 of 121 |
 
 ### Orientation
 

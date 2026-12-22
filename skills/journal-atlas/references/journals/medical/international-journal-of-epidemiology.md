@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Six times a year ([source](https://academic.oup.com/ije/pages/About), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 210 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Sponsored supplements after approval by the Editor-in-Chief ([source](https://academic.oup.com/ije/pages/General_Instructions), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S13389975), retrieved 2026-12-22): 14,078 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S13389975,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1050.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Statistical Methods in Epidemiology | 1441 |
-| Health disparities and outcomes | 965 |
-| Global Cancer Incidence and Screening | 933 |
-| Advanced Causal Inference Techniques | 665 |
-| Genetic Associations and Epidemiology | 664 |
-| Birth, Development, and Health | 664 |
-| Healthcare Systems and Public Health | 614 |
-| Cardiovascular Health and Risk Factors | 594 |
-| Historical and modern epidemiology studies | 557 |
-| Maternal and Neonatal Healthcare | 536 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Genetic Associations and Epidemiology | 53 | 53 of 1050 |
+| Advanced Causal Inference Techniques | 52 | 52 of 1050 |
+| Air Quality and Health Impacts | 38 | 38 of 1050 |
+| COVID-19 epidemiological studies | 38 | 38 of 1050 |
+| Statistical Methods in Epidemiology | 29 | 29 of 1050 |
+| Health disparities and outcomes | 23 | 23 of 1050 |
+| Health, Environment, Cognitive Aging | 22 | 22 of 1050 |
+| Climate Change and Health Impacts | 19 | 19 of 1050 |
+| Smoking Behavior and Cessation | 18 | 18 of 1050 |
+| Birth, Development, and Health | 18 | 18 of 1050 |
 
 ### Orientation
 

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 5 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=retn20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 31 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S43131466,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Proposals are welcome at any time ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=retn20&page=instructions), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S43131466,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 156 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 82 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S43131466,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Anthropological Studies and Insights | 26 |
+| Geographies of human-animal interactions | 18 |
+| Water Governance and Infrastructure | 7 |
+| Indigenous Studies in Latin America | 7 |
+| Migration and Exile Studies | 6 |
+| Migration, Refugees, and Integration | 5 |
+| African Studies and Ethnography | 4 |
+| Posthumanist Ethics and Activism | 3 |
+| Indian and Buddhist Studies | 3 |
+| Diaspora, migration, transnational identity | 3 |
 
 ### Orientation
 

@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 63 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S135539873), read 2026-12-22) |
+| **Articles per year (approx.)** | 56 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | 1 open call: Polarization, Democratic Norms, and Backsliding, the 2028 special issue (submissions due 16 May 2027). A thematic special issue appears each year ([source 1](https://academic.oup.com/poq/pages/call-for-papers-polarization-democratic-norms-backsliding); [source 2](https://academic.oup.com/poq), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to the submission site and announce no pause ([source](https://academic.oup.com/poq/pages/general_instructions), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S135539873,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S135539873,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 279.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Electoral Systems and Political Participation | 91 | 91 of 279 |
+| Survey Methodology and Nonresponse | 48 | 48 of 279 |
+| Misinformation and Its Impacts | 9 | 9 of 279 |
+| Social and Intergroup Psychology | 8 | 8 of 279 |
+| Social Policy and Reform Studies | 7 | 7 of 279 |
+| Populism, Right-Wing Movements | 7 | 7 of 279 |
+| Gender Politics and Representation | 7 | 7 of 279 |
+| News Media Framing and Political Communication | 6 | 6 of 279 |
+| Migration, Refugees, and Integration | 6 | 6 of 279 |
+| Media Influence and Politics | 6 | 6 of 279 |
 
 ### Orientation
 
@@ -234,4 +243,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

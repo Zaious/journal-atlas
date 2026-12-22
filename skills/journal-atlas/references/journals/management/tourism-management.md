@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 216 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S6814119), read 2026-12-22) |
+| **Articles per year (approx.)** | 160 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes: "Visualising Tourism: Imagery, Attention and Destination Governance", by 31 July 2027 ([source](https://www.sciencedirect.com/journal/tourism-management/about/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to online submission and announces no pause ([source](https://www.sciencedirect.com/journal/tourism-management/publish/guide-for-authors), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S6814119,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S6814119,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 800.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Diverse Aspects of Tourism Research | 291 | 291 of 800 |
+| Digital Marketing and Social Media | 50 | 50 of 800 |
+| Sharing Economy and Platforms | 36 | 36 of 800 |
+| Job Satisfaction and Organizational Behavior | 32 | 32 of 800 |
+| AI in Service Interactions | 32 | 32 of 800 |
+| Customer Service Quality and Loyalty | 23 | 23 of 800 |
+| Corporate Social Responsibility Reporting | 17 | 17 of 800 |
+| Forecasting Techniques and Applications | 12 | 12 of 800 |
+| Community-based Tourism Development and Sustainability | 11 | 11 of 800 |
+| Innovation and Knowledge Management | 10 | 10 of 800 |
 
 ### Orientation
 
@@ -230,4 +239,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

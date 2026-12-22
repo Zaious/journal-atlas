@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=csac20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 26 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call with a deadline was listed on the home page or the special issues page ([source 1](https://www.tandfonline.com/journals/csac20); [source 2](https://www.tandfonline.com/journals/csac20/special-issues), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S190143089), retrieved 2026-12-22): 1,368 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S190143089,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 129.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy of Biology and Scientific Explanation | 124 |
-| Research, Science, and Academia | 122 |
-| Bioethics and Human Rights Issues | 92 |
-| Risk Perception and Management | 82 |
-| History of Science and Medicine | 81 |
-| Race, Genetics, and Society | 61 |
-| Cybernetics and Technology in Society | 60 |
-| Twentieth Century Scientific Developments | 54 |
-| Posthumanist Ethics and Activism | 51 |
-| Biomedical Ethics and Regulation | 51 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Research Data Management Practices | 6 | 6 of 129 |
+| Genetically Modified Organisms Research | 5 | 5 of 129 |
+| Research, Science, and Academia | 5 | 5 of 129 |
+| Risk Perception and Management | 4 | 4 of 129 |
+| Interdisciplinary Research and Collaboration | 4 | 4 of 129 |
+| Innovative Approaches in Technology and Social Development | 4 | 4 of 129 |
+| Philosophy of Biology and Scientific Explanation | 3 | 3 of 129 |
+| Environmental Justice and Health Disparities | 3 | 3 of 129 |
+| Migration and Exile Studies | 3 | 3 of 129 |
+| Public Policy and Administration Research | 2 | 2 of 129 |
 
 ### Orientation
 

@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S126635229,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 868.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 2707 |
-| Early Childhood Education and Development | 1938 |
-| Child and Animal Learning Development | 1884 |
-| Attachment and Relationship Dynamics | 804 |
-| Cognitive Abilities and Testing | 757 |
-| Child Development and Digital Technology | 689 |
-| Language Development and Disorders | 541 |
-| Reading and Literacy Development | 536 |
-| Cognitive and developmental aspects of mathematical skills | 522 |
-| Bullying, Victimization, and Aggression | 462 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 140 | 140 of 868 |
+| Child and Animal Learning Development | 140 | 140 of 868 |
+| Language Development and Disorders | 55 | 55 of 868 |
+| Racial and Ethnic Identity Research | 34 | 34 of 868 |
+| Cognitive and developmental aspects of mathematical skills | 34 | 34 of 868 |
+| Social and Intergroup Psychology | 29 | 29 of 868 |
+| Early Childhood Education and Development | 28 | 28 of 868 |
+| Reading and Literacy Development | 23 | 23 of 868 |
+| Attachment and Relationship Dynamics | 18 | 18 of 868 |
+| Bullying, Victimization, and Aggression | 17 | 17 of 868 |
 
 ### Orientation
 
@@ -282,6 +280,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia. | AI-assisted (maintainer-directed) |

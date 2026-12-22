@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year (quarterly) ([source](https://www.pennpress.org/journals/journal/journal-of-the-history-of-ideas/), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 37 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | One or two clusters of articles on a topic a year; the managing editor must approve a cluster before submission, and it should not exceed roughly 35,000 words in all ([source](https://www.pennpress.org/journals/journal/journal-of-the-history-of-ideas/), read 2026-12-22) |
 
 ---
@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S34788281), retrieved 2026-12-22): 3,474 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S34788281,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 184.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Seventeenth-Century Political and Philosophical Thought | 779 |
-| Historical Philosophy and Science | 645 |
-| Philosophy, History, and Historiography | 541 |
-| Philosophy and Historical Thought | 449 |
-| Renaissance and Early Modern Studies | 324 |
-| Reformation and Early Modern Christianity | 303 |
-| Rousseau and Enlightenment Thought | 282 |
-| Renaissance Literature and Culture | 259 |
-| Political Theory and Influence | 253 |
-| Classical Philosophy and Thought | 239 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Seventeenth-Century Political and Philosophical Thought | 12 | 12 of 184 |
+| Philosophy, History, and Historiography | 12 | 12 of 184 |
+| Reformation and Early Modern Christianity | 9 | 9 of 184 |
+| Renaissance and Early Modern Studies | 7 | 7 of 184 |
+| Medieval Philosophy and Theology | 5 | 5 of 184 |
+| Historical Philosophy and Science | 4 | 4 of 184 |
+| European Political History Analysis | 4 | 4 of 184 |
+| Libraries, Manuscripts, and Books | 4 | 4 of 184 |
+| Classical Antiquity Studies | 3 | 3 of 184 |
+| Economic Theory and Institutions | 3 | 3 of 184 |
 
 ### Orientation
 

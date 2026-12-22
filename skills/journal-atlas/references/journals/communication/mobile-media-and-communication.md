@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 49 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S2764848433), read 2026-12-22) |
+| **Articles per year (approx.)** | 32 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No call open to new authors: the deadlines on the home page have passed. The latest, Mobile Disconnection, closed for abstracts on 31 July 2026, with full papers due 15 March 2027 ([source 1](https://journals.sagepub.com/home/mmc); [source 2](https://journals.sagepub.com/page/mmc/mobiledisconnection), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/MMC), read 2026-12-22) |
 
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S2764848433,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2764848433,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 162.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Impact of Technology on Adolescents | 24 | 24 of 162 |
+| Media and Digital Communication | 20 | 20 of 162 |
+| Technology Use by Older Adults | 14 | 14 of 162 |
+| Child Development and Digital Technology | 10 | 10 of 162 |
+| Homelessness and Social Issues | 9 | 9 of 162 |
+| News Media Framing and Political Communication | 5 | 5 of 162 |
+| ICT Impact and Policies | 5 | 5 of 162 |
+| Social Media and Politics | 4 | 4 of 162 |
+| COVID-19 Digital Contact Tracing | 4 | 4 of 162 |
+| Work-Family Balance Challenges | 3 | 3 of 162 |
 
 ### Orientation
 
@@ -231,4 +240,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

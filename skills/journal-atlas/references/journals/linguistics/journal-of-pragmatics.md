@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 172 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S186034587), read 2026-12-22) |
+| **Articles per year (approx.)** | 158 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, one open call: Insubordination in interaction, deadline 15 December 2027 ([source](https://www.sciencedirect.com/journal/journal-of-pragmatics/about/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to online submission and announces no pause ([source](https://www.sciencedirect.com/journal/journal-of-pragmatics/publish/guide-for-authors), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S186034587,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S186034587,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 788.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Language, Discourse, Communication Strategies | 413 | 413 of 788 |
+| Syntax, Semantics, Linguistic Variation | 127 | 127 of 788 |
+| Linguistics and Discourse Analysis | 55 | 55 of 788 |
+| Discourse Analysis in Language Studies | 39 | 39 of 788 |
+| Language, Metaphor, and Cognition | 16 | 16 of 788 |
+| Linguistics and Language Analysis | 16 | 16 of 788 |
+| Swearing, Euphemism, Multilingualism | 14 | 14 of 788 |
+| Translation Studies and Practices | 10 | 10 of 788 |
+| Digital Communication and Language | 9 | 9 of 788 |
+| Linguistic Variation and Morphology | 8 | 8 of 788 |
 
 ### Orientation
 
@@ -231,4 +240,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

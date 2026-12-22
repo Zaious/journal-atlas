@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 9 regular issues a year, an annual monograph and occasional special issues ([source](https://onlinelibrary.wiley.com/page/journal/14679566/homepage/productinformation.html), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 115 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Two calls for abstracts are listed: the one on chronic pain closed on 15 December 2026, the one on theories of care closes on 29 January 2027 ([source](https://onlinelibrary.wiley.com/page/journal/14679566/call-for-papers), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S123166236), retrieved 2026-12-22): 4,761 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S123166236,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 574.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Health, Medicine and Society | 577 |
-| Medicine, History, and Philosophy | 414 |
-| Patient-Provider Communication in Healthcare | 314 |
-| Health Services Management and Policy | 314 |
-| Gender, Health, and Social Inequality | 311 |
-| Public Health and Social Inequalities | 283 |
-| Health disparities and outcomes | 222 |
-| Ethics and bioethics in healthcare | 222 |
-| Historical Studies on Reproduction, Gender, Health, and Societal Changes | 178 |
-| Disability Rights and Representation | 173 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Disability Rights and Representation | 26 | 26 of 574 |
+| HIV/AIDS Research and Interventions | 23 | 23 of 574 |
+| Reproductive Health and Technologies | 13 | 13 of 574 |
+| Mental Health and Patient Involvement | 12 | 12 of 574 |
+| Dementia and Cognitive Impairment Research | 11 | 11 of 574 |
+| Health disparities and outcomes | 11 | 11 of 574 |
+| Patient-Provider Communication in Healthcare | 11 | 11 of 574 |
+| Public Health and Social Inequalities | 11 | 11 of 574 |
+| Palliative Care and End-of-Life Issues | 10 | 10 of 574 |
+| Substance Abuse Treatment and Outcomes | 9 | 9 of 574 |
 
 ### Orientation
 

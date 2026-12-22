@@ -61,7 +61,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Twice a year, usually one open issue and one thematic issue ([source](https://www.berghahnjournals.com/view/journals/ethnologia-europaea/ethnologia-europaea-overview.xml?tab_body=about), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 12 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2764641216,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Proposals by email to the editors, with an outline of not more than one page ([source](https://www.berghahnbooks.com/journals/downloads/ee/ethnologia-europaea_style_guide.pdf), read 2026-12-22) |
 
 ---
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S2764641216,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 61 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 32 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2764641216,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Anthropological Studies and Insights | 5 |
+| Folklore, Mythology, and Literature Studies | 5 |
+| Cultural Identity and Heritage | 5 |
+| Misinformation and Its Impacts | 3 |
+| Populism, Right-Wing Movements | 3 |
+| Qualitative Research Methods and Ethics | 3 |
+| European Linguistics and Anthropology | 3 |
+| Posthumanist Ethics and Activism | 2 |
+| Urban and sociocultural dynamics | 2 |
+| News Media Framing and Political Communication | 1 |
 
 ### Orientation
 

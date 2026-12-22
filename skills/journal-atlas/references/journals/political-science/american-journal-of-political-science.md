@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 83 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S90314269,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S90314269,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 416 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 233 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S90314269,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Electoral Systems and Political Participation | 97 |
+| Political Conflict and Governance | 34 |
+| International Relations and Foreign Policy | 19 |
+| Political Theory and Democracy | 18 |
+| Populism, Right-Wing Movements | 13 |
+| Migration, Refugees, and Integration | 12 |
+| Gender Politics and Representation | 11 |
+| Advanced Causal Inference Techniques | 10 |
+| Media Influence and Politics | 10 |
+| Judicial and Constitutional Studies | 9 |
 
 ### Orientation
 

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 6 issues per year ([source](https://www.tandfonline.com/journals/tjis20/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 34 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S116712389), read 2026-12-22) |
+| **Articles per year (approx.)** | 42 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, three open calls: "Theorizing the Data-AI Nexus", by 15 January 2027; "Digital Visibility", by 31 March 2027; "Native IS Theories", by 1 December 2027, after an abstract stage that closed on 29 June 2026 ([source 1](https://callforpapers.taylorandfrancis.com/special_issues/theorizing-the-data-ai-nexus/); [source 2](https://callforpapers.taylorandfrancis.com/special_issues/ejis-digital-visibility/); [source 3](https://callforpapers.taylorandfrancis.com/special_issues/ejis-native-is-theories/), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to the submission portal and announce no pause ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tjis20), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S116712389,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S116712389,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 211.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Information Systems Theories and Implementation | 20 | 20 of 211 |
+| Information Technology Governance and Strategy | 17 | 17 of 211 |
+| Technology Adoption and User Behaviour | 13 | 13 of 211 |
+| Information and Cyber Security | 10 | 10 of 211 |
+| Digital Marketing and Social Media | 8 | 8 of 211 |
+| Innovation and Knowledge Management | 7 | 7 of 211 |
+| Big Data and Business Intelligence | 6 | 6 of 211 |
+| Knowledge Management and Sharing | 6 | 6 of 211 |
+| Digital Innovation in Industries | 6 | 6 of 211 |
+| Software Engineering Techniques and Practices | 5 | 5 of 211 |
 
 ### Orientation
 
@@ -233,4 +242,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 240 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4210182004,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | 17 special collections open on the day of reading. Six close in December 2026; the rest: Theorising Ethnography Across Disciplines and Methodological Approaches (16 January 2027), Interdisciplinary Research (8 February), Traditional, Complementary, and Integrative Medicine (18 February), Cultivating Qualitative Researchers (22 February), Centering Neurodivergent Voices (26 February), Methodological Innovation by Early Career Researchers (1 March), AI-Enabled and Digital Health Tools in LMIC Health Systems (1 March), Refugee Health Research (12 March), Understanding Rural Health (22 March), Contemporary Public Health Challenges, volume 2 (22 March), Later-Life Relocation (18 May) ([source](https://journals.sagepub.com/collection-index/ijq?sortBy=submissionOpen), read 2026-12-22) |
 
 ---
@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4210182004,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 1,202 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 801 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4210182004,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Qualitative Research Methods and Ethics | 253 |
+| Qualitative Research Methods and Applications | 162 |
+| Focus Groups and Qualitative Methods | 130 |
+| Participatory Visual Research Methods | 123 |
+| Indigenous Health, Education, and Rights | 31 |
+| Children's Rights and Participation | 30 |
+| Health Policy Implementation Science | 22 |
+| Community Health and Development | 18 |
+| Disability Rights and Representation | 16 |
+| Evaluation and Performance Assessment | 16 |
 
 ### Orientation
 
@@ -223,4 +232,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily request budget was used up on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

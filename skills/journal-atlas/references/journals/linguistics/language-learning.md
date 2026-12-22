@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 regular issues a year, a biennial supplement and special issues ([source](https://onlinelibrary.wiley.com/page/journal/14679922/homepage/productinformation.html), read 2026-12-22) |
-| **Articles per year (approx.)** | 53 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S82334308), read 2026-12-22) |
+| **Articles per year (approx.)** | 55 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, in a special issue series edited apart from the regular issues; no open call with a date was found on the home page ([source](https://onlinelibrary.wiley.com/journal/14679922), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission portal and announce no pause ([source](https://onlinelibrary.wiley.com/page/journal/14679922/homepage/forauthors.html), read 2026-12-22) |
 
@@ -127,13 +127,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S82334308,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S82334308,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 276.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| EFL/ESL Teaching and Learning | 65 | 65 of 276 |
+| Second Language Acquisition and Learning | 55 | 55 of 276 |
+| Neurobiology of Language and Bilingualism | 36 | 36 of 276 |
+| Phonetics and Phonology Research | 24 | 24 of 276 |
+| Language Development and Disorders | 22 | 22 of 276 |
+| Multilingual Education and Policy | 13 | 13 of 276 |
+| Reading and Literacy Development | 8 | 8 of 276 |
+| Research Data Management Practices | 7 | 7 of 276 |
+| Hearing Impairment and Communication | 6 | 6 of 276 |
+| Categorization, perception, and language | 6 | 6 of 276 |
 
 ### Orientation
 
@@ -229,4 +238,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

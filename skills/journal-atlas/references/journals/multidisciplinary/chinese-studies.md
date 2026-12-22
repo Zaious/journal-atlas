@@ -122,7 +122,7 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4306510038,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> OpenAlex does not hold this journal's recent articles: the newest it lists is from 2012, and none from 2021–2025 ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4306510038,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id), read 2026-12-22).
 
 ### Top Topics (last 5 years)
 

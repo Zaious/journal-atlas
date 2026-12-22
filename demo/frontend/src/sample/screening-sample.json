@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "corpus": "jcdl2026-252-g6ce0dd1",
+  "corpus": "jcdl2026-302-gdf0125a",
   "returned": 10,
   "example": {
     "description": "A mixed-methods study of how older adults use voice assistants at home: diaries and interviews with 24 households. About 8,000 words, no budget for open-access fees.",
@@ -63,24 +63,24 @@
       ]
     },
     {
-      "name": "Universal Access in the Information Society",
-      "score": 40.0,
+      "name": "International Journal of Mobile Human Computer Interaction (IJMHCI)",
+      "score": 38.3,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "AI-Researched",
       "disputes": [],
       "top_topics": [
         {
-          "name": "Digital Accessibility for Disabilities",
-          "count": 341
+          "name": "Innovative Human-Technology Interaction",
+          "count": 83
         },
         {
-          "name": "Tactile and Sensory Interactions",
-          "count": 227
+          "name": "Interactive and Immersive Displays",
+          "count": 46
         },
         {
-          "name": "Technology Use by Older Adults",
-          "count": 217
+          "name": "Usability and User Interface Design",
+          "count": 39
         }
       ]
     }

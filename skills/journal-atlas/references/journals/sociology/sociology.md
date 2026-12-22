@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 75 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S79135273,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Occasional special issues ([source](https://journals.sagepub.com/overview-metric/SOC), read 2026-12-22). The only call on the journal's home page, The Normative Turn in Sociology, closed on 22 January 2026 ([source](https://journals.sagepub.com/home/SOC), read 2026-12-22) |
 
 ---
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S79135273,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 377 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 134 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S79135273,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Cultural Capital and Social Class | 29 |
+| Contemporary Sociological Theory and Practice | 21 |
+| Family Dynamics and Relationships | 20 |
+| Migration, Refugees, and Integration | 16 |
+| Diaspora, migration, transnational identity | 10 |
+| Intergenerational and Educational Inequality Studies | 9 |
+| Gender and Feminist Studies | 9 |
+| Employment, Labor, and Gender Studies | 8 |
+| Migration and Labor Dynamics | 6 |
+| Decolonial Thought and Epistemologies | 6 |
 
 ### Orientation
 

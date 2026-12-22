@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S23117883,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 235.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Usability and User Interface Design | 366 |
-| Innovative Human-Technology Interaction | 266 |
-| Personal Information Management and User Behavior | 137 |
-| Human auditory perception and evaluation | 133 |
-| Diverse Scientific and Economic Studies | 129 |
-| Interactive and Immersive Displays | 127 |
-| Tactile and Sensory Interactions | 101 |
-| Speech and dialogue systems | 85 |
-| Virtual Reality Applications and Impacts | 84 |
-| Technology Adoption and User Behaviour | 83 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 42 | 42 of 235 |
+| Usability and User Interface Design | 21 | 21 of 235 |
+| Social Robot Interaction and HRI | 12 | 12 of 235 |
+| Virtual Reality Applications and Impacts | 9 | 9 of 235 |
+| Technology Use by Older Adults | 9 | 9 of 235 |
+| Interactive and Immersive Displays | 6 | 6 of 235 |
+| Digital Games and Media | 6 | 6 of 235 |
+| Gaze Tracking and Assistive Technology | 5 | 5 of 235 |
+| AI in Service Interactions | 5 | 5 of 235 |
+| Digital Accessibility for Disabilities | 5 | 5 of 235 |
 
 ### Orientation
 
@@ -264,6 +262,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

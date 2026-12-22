@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly ([source](https://journals.sagepub.com/overview-metric/CCR), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 19 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S40362259,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S40362259,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 97 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 57 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S40362259,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Cultural Differences and Values | 25 |
+| Global and Cross-Cultural Management | 12 |
+| Social and Intergroup Psychology | 4 |
+| Political Conflict and Governance | 3 |
+| Psychometric Methodologies and Testing | 3 |
+| COVID-19 and Mental Health | 2 |
+| Health disparities and outcomes | 2 |
+| Psychological Well-being and Life Satisfaction | 2 |
+| Family Dynamics and Relationships | 2 |
+| Obesity and Health Practices | 2 |
 
 ### Orientation
 

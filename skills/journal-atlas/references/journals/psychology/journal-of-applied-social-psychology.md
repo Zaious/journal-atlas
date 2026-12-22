@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S161350934,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 362.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Social and Intergroup Psychology | 1476 |
-| Behavioral Health and Interventions | 800 |
-| Cultural Differences and Values | 519 |
-| Job Satisfaction and Organizational Behavior | 518 |
-| Gender Diversity and Inequality | 360 |
-| Psychology of Social Influence | 307 |
-| Psychology of Moral and Emotional Judgment | 293 |
-| Media Influence and Health | 204 |
-| Decision-Making and Behavioral Economics | 202 |
-| Motivation and Self-Concept in Sports | 198 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 125 | 125 of 362 |
+| Job Satisfaction and Organizational Behavior | 15 | 15 of 362 |
+| Gender Diversity and Inequality | 15 | 15 of 362 |
+| Misinformation and Its Impacts | 11 | 11 of 362 |
+| Social Power and Status Dynamics | 11 | 11 of 362 |
+| Communication and COVID-19 Impact | 8 | 8 of 362 |
+| Pro-Environmental Behavior and Attitudes | 7 | 7 of 362 |
+| Behavioral Health and Interventions | 6 | 6 of 362 |
+| Obesity and Health Practices | 6 | 6 of 362 |
+| Death Anxiety and Social Exclusion | 6 | 6 of 362 |
 
 ### Orientation
 
@@ -269,6 +267,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,940. | @Zaious (AI-assisted) |

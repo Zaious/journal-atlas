@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 6 issues a year ([source](https://www.psychologicalscience.org/publications/perspectives), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 78 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S27228949,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Special issues with guest editors are possible after a proposal; no open call was found on the submission page ([source](https://www.psychologicalscience.org/publications/perspectives/pps-submissions), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S27228949), retrieved 2026-12-22): 1,543 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 389 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 146 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S27228949,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Psychology Research and Bibliometrics | 320 |
-| Social and Intergroup Psychology | 238 |
-| Academic and Historical Perspectives in Psychology | 233 |
-| Meta-analysis and systematic reviews | 135 |
-| Decision-Making and Behavioral Economics | 114 |
-| Child and Animal Learning Development | 80 |
-| Neural and Behavioral Psychology Studies | 78 |
-| Memory Processes and Influences | 76 |
-| Cultural Differences and Values | 76 |
-| Racial and Ethnic Identity Research | 73 |
+| Social and Intergroup Psychology | 25 |
+| Academic and Historical Perspectives in Psychology | 23 |
+| Decision-Making and Behavioral Economics | 22 |
+| Racial and Ethnic Identity Research | 17 |
+| Psychology Research and Bibliometrics | 16 |
+| Child and Animal Learning Development | 10 |
+| Meta-analysis and systematic reviews | 9 |
+| Psychological Well-being and Life Satisfaction | 9 |
+| Evolutionary Psychology and Human Behavior | 8 |
+| Ethics and Social Impacts of AI | 7 |
 
 ### Orientation
 

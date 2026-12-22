@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S5406971397,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 23 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 10 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S5406971397,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Teacher Education and Leadership Studies | 1 |
+| EFL/ESL Teaching and Learning | 1 |
+| Entrepreneurship Studies and Influences | 1 |
+| Science Education and Pedagogy | 1 |
+| Mathematics Education and Teaching Techniques | 1 |
+| Innovations in Medical Education | 1 |
+| Religion, Spirituality, and Psychology | 1 |
+| Early Childhood Education and Development | 1 |
+| International Student and Expatriate Challenges | 1 |
+| Telemedicine and Telehealth Implementation | 1 |
 
 ### Orientation
 

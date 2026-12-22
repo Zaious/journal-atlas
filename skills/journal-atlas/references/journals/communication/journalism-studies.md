@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 16 issues per year ([source](https://www.tandfonline.com/journals/rjos20/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 132 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S119437531), read 2026-12-22) |
+| **Articles per year (approx.)** | 116 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | 1 open call: Relational Perspectives in Journalism (Studies) (full manuscripts by 1 February 2027). Proposals for special issues are welcome at any time ([source 1](https://callforpapers.taylorandfrancis.com/special_issues/relational-perspectives/); [source 2](https://www.tandfonline.com/journals/rjos20/about-this-journal), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to the submission portal and announce no pause ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjos20), read 2026-12-22) |
 
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S119437531,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S119437531,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 580.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 388 | 388 of 580 |
+| Journalism and Media Studies | 65 | 65 of 580 |
+| Misinformation and Its Impacts | 27 | 27 of 580 |
+| Communication and COVID-19 Impact | 24 | 24 of 580 |
+| Climate Change Communication and Perception | 6 | 6 of 580 |
+| Media Influence and Politics | 6 | 6 of 580 |
+| Emotional Labor in Professions | 5 | 5 of 580 |
+| Radio, Podcasts, and Digital Media | 5 | 5 of 580 |
+| Populism, Right-Wing Movements | 3 | 3 of 580 |
+| Literature, Film, and Journalism Analysis | 3 | 3 of 580 |
 
 ### Orientation
 
@@ -233,5 +242,5 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

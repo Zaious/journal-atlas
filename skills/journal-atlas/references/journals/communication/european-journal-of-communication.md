@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 85 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S49080740), read 2026-12-22) |
+| **Articles per year (approx.)** | 32 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call is shown on the journal's home page ([source](https://journals.sagepub.com/home/ejc), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/EJC), read 2026-12-22) |
 
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S49080740,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S49080740,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 160.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 56 | 56 of 160 |
+| Social Media and Politics | 13 | 13 of 160 |
+| Misinformation and Its Impacts | 10 | 10 of 160 |
+| Populism, Right-Wing Movements | 9 | 9 of 160 |
+| Media Influence and Politics | 6 | 6 of 160 |
+| Media and Digital Communication | 6 | 6 of 160 |
+| Gender, Feminism, and Media | 5 | 5 of 160 |
+| Electoral Systems and Political Participation | 3 | 3 of 160 |
+| LGBTQ Health, Identity, and Policy | 3 | 3 of 160 |
+| Migration, Refugees, and Integration | 3 | 3 of 160 |
 
 ### Orientation
 
@@ -229,4 +238,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 101 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S134094273), read 2026-12-22) |
+| **Articles per year (approx.)** | 57 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 | **Taking submissions now?** | Yes: the guidelines link to the submission portal and announce no pause ([source](https://onlinelibrary.wiley.com/page/journal/1099050X/homepage/forauthors.html), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S134094273,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S134094273,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 283.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Job Satisfaction and Organizational Behavior | 73 | 73 of 283 |
+| Human Resource and Talent Management | 38 | 38 of 283 |
+| Employer Branding and e-HRM | 20 | 20 of 283 |
+| Gender Diversity and Inequality | 19 | 19 of 283 |
+| AI and HR Technologies | 17 | 17 of 283 |
+| Work-Family Balance Challenges | 14 | 14 of 283 |
+| Disability Education and Employment | 13 | 13 of 283 |
+| Digital Economy and Work Transformation | 9 | 9 of 283 |
+| Global and Cross-Cultural Management | 7 | 7 of 283 |
+| Environmental Sustainability in Business | 6 | 6 of 283 |
 
 ### Orientation
 
@@ -225,4 +234,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 61 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S161861253), read 2026-12-22) |
+| **Articles per year (approx.)** | 50 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Special issues tied to the journal's annual conference; the latest call on the home page closed for abstracts on 2 February 2026 ([source 1](https://journals.sagepub.com/author-instructions/HIJ); [source 2](https://journals.sagepub.com/home/hij), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/HIJ), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S161861253,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S161861253,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 252.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 100 | 100 of 252 |
+| Misinformation and Its Impacts | 45 | 45 of 252 |
+| Media Influence and Politics | 30 | 30 of 252 |
+| Social Media and Politics | 25 | 25 of 252 |
+| Populism, Right-Wing Movements | 15 | 15 of 252 |
+| Electoral Systems and Political Participation | 7 | 7 of 252 |
+| Climate Change Communication and Perception | 7 | 7 of 252 |
+| Gender Politics and Representation | 6 | 6 of 252 |
+| Communication and COVID-19 Impact | 6 | 6 of 252 |
+| International Relations and Foreign Policy | 1 | 1 of 252 |
 
 ### Orientation
 
@@ -233,4 +242,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

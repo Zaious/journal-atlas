@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 3 issues per year ([source](https://www.degruyterbrill.com/journal/key/lity/html), read 2026-12-22) |
-| **Articles per year (approx.)** | 32 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S97247071), read 2026-12-22) |
+| **Articles per year (approx.)** | 19 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Special issues and special issue sections are possible; no open call was found ([source 1](https://www.degruyterbrill.com/journal/key/lity/html); [source 2](https://www.degruyterbrill.com/publication/journal_key/LITY/downloadAsset/LITY_Instructions%20for%20authors.pdf), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to online submission and announce no pause ([source](https://www.degruyterbrill.com/publication/journal_key/LITY/downloadAsset/LITY_Instructions%20for%20authors.pdf), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S97247071,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S97247071,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 97.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Syntax, Semantics, Linguistic Variation | 59 | 59 of 97 |
+| Phonetics and Phonology Research | 17 | 17 of 97 |
+| Categorization, perception, and language | 6 | 6 of 97 |
+| Linguistics, Language Diversity, and Identity | 4 | 4 of 97 |
+| Language and cultural evolution | 3 | 3 of 97 |
+| Linguistics and language evolution | 3 | 3 of 97 |
+| Hearing Impairment and Communication | 2 | 2 of 97 |
+| Language Development and Disorders | 1 | 1 of 97 |
+| Research Data Management Practices | 1 | 1 of 97 |
+| Linguistics and Language Studies | 1 | 1 of 97 |
 
 ### Orientation
 
@@ -232,4 +241,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

@@ -958,6 +958,7 @@ def _extract_ai_text_rule(content: str) -> Optional[str]:
 
 _AI_EDITING_BANNED = re.compile(
     r"not used generative AI to contribute to the content, style|"
+    r"productive phase \(writing, revising, editing\)|"
     r"forbids the use of (?:AI|artificial intelligence) in any|"
     r"tools\b[^;]{0,140}\bare not permitted in preparing submissions", re.IGNORECASE)
 

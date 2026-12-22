@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 2 issues per year, March and September ([source](https://estetikajournal.org/about/), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 11 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call: the one for an issue on Hanslick closed on October 15, 2026 ([source](https://estetikajournal.org/en/announcements), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S4210220642), retrieved 2026-12-22): 255 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210220642,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 56.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics, Aesthetics, and Art | 196 |
-| Art, Aesthetics, and Perception | 109 |
-| Phenomenology and Existential Philosophy | 29 |
-| Art, Politics, and Modernism | 29 |
-| Visual Culture and Art Theory | 26 |
-| Philosophical Ethics and Theory | 23 |
-| Philosophy and Literary Analysis | 22 |
-| Philosophy and Historical Thought | 21 |
-| Epistemology, Ethics, and Metaphysics | 19 |
-| Musicology and Musical Analysis | 18 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics, Aesthetics, and Art | 25 | 25 of 56 |
+| Kantian Philosophy and Modern Interpretations | 8 | 8 of 56 |
+| Musicology and Musical Analysis | 3 | 3 of 56 |
+| Phenomenology and Existential Philosophy | 3 | 3 of 56 |
+| Philosophy and Theoretical Science | 2 | 2 of 56 |
+| Narrative Theory and Analysis | 2 | 2 of 56 |
+| Wittgensteinian philosophy and applications | 2 | 2 of 56 |
+| Evolutionary Psychology and Human Behavior | 1 | 1 of 56 |
+| Digital Games and Media | 1 | 1 of 56 |
+| Japanese History and Culture | 1 | 1 of 56 |
 
 ### Orientation
 

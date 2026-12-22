@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)*: Volume 38, Issue 4 (2026) is the latest listed ([source](https://benjamins.com/catalog/target), read 2026-12-22) |
-| **Articles per year (approx.)** | 36 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S45653059), read 2026-12-22) |
+| **Articles per year (approx.)** | 23 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, one open call for proposals: Volume 42 (2030), due 1 May 2027; proposals are taken once a year, three years ahead ([source](https://benjamins.com/catalog/target), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the pages link to online submission and announce no pause ([source](https://benjamins.com/catalog/target/guidelines), read 2026-12-22) |
 
@@ -126,13 +126,19 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S45653059,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S45653059,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 117.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Translation Studies and Practices | 109 | 109 of 117 |
+| Subtitles and Audiovisual Media | 3 | 3 of 117 |
+| Natural Language Processing Techniques | 1 | 1 of 117 |
+| Language, Discourse, Communication Strategies | 1 | 1 of 117 |
+| Neurobiology of Language and Bilingualism | 1 | 1 of 117 |
+| Interpreting and Communication in Healthcare | 1 | 1 of 117 |
+| Shakespeare, Adaptation, and Literary Criticism | 1 | 1 of 117 |
 
 ### Orientation
 
@@ -227,4 +233,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

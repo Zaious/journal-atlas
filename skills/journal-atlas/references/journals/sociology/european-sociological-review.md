@@ -128,24 +128,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic-assignment counts of unknown window; they were received from the scaffold and a work can carry several topics, so they are not article counts. They are not used for any claim.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S159327246,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 319.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Topic-assignment count |
-|-------|--------------|
-| Intergenerational and Educational Inequality Studies | 473 |
-| Gender, Labor, and Family Dynamics | 286 |
-| Family Dynamics and Relationships | 273 |
-| Labor market dynamics and wage inequality | 258 |
-| Cultural Capital and Social Class | 241 |
-| Employment, Labor, and Gender Studies | 202 |
-| Social Policy and Reform Studies | 180 |
-| Migration, Refugees, and Integration | 157 |
-| Work-Family Balance Challenges | 127 |
-| School Choice and Performance | 122 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Intergenerational and Educational Inequality Studies | 49 | 49 of 319 |
+| Family Dynamics and Relationships | 24 | 24 of 319 |
+| Migration, Refugees, and Integration | 22 | 22 of 319 |
+| Gender, Labor, and Family Dynamics | 18 | 18 of 319 |
+| School Choice and Performance | 17 | 17 of 319 |
+| Names, Identity, and Discrimination Research | 14 | 14 of 319 |
+| Labor market dynamics and wage inequality | 11 | 11 of 319 |
+| Social Policy and Reform Studies | 11 | 11 of 319 |
+| Electoral Systems and Political Participation | 9 | 9 of 319 |
+| Migration and Labor Dynamics | 9 | 9 of 319 |
 
 ### Orientation
 
@@ -413,5 +411,5 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; count scope corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (editorial board 39 entries, AI-use policy, embargo 12 months, live guidelines confirmed; APC still behind a form) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 158 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S111964278), read 2026-12-22) |
+| **Articles per year (approx.)** | 132 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | 1 call whose abstract deadline has passed (20 November 2026): local journalism, information inequalities and audience disconnection; full manuscripts by invitation until 30 June 2027 ([source](https://journals.sagepub.com/page/jou/cfp-special-issue-in-journalism), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/JOU), read 2026-12-22) |
 
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S111964278,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S111964278,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 660.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 400 | 400 of 660 |
+| Journalism and Media Studies | 82 | 82 of 660 |
+| Misinformation and Its Impacts | 32 | 32 of 660 |
+| Communication and COVID-19 Impact | 17 | 17 of 660 |
+| Climate Change Communication and Perception | 9 | 9 of 660 |
+| Media Discourse and Social  Analysis | 8 | 8 of 660 |
+| Translation Studies and Practices | 7 | 7 of 660 |
+| Gender, Feminism, and Media | 6 | 6 of 660 |
+| Radio, Podcasts, and Digital Media | 6 | 6 of 660 |
+| Media, Journalism, and Communication History | 5 | 5 of 660 |
 
 ### Orientation
 
@@ -225,4 +234,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

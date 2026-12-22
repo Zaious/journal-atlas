@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S114265899,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 673.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Memory Processes and Influences | 1946 |
-| Neural and Behavioral Psychology Studies | 1176 |
-| Child and Animal Learning Development | 1072 |
-| Reading and Literacy Development | 992 |
-| Neurobiology of Language and Bilingualism | 770 |
-| Visual and Cognitive Learning Processes | 758 |
-| Memory and Neural Mechanisms | 481 |
-| Deception detection and forensic psychology | 420 |
-| Decision-Making and Behavioral Economics | 338 |
-| Visual perception and processing mechanisms | 298 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Memory Processes and Influences | 293 | 293 of 673 |
+| Neurobiology of Language and Bilingualism | 41 | 41 of 673 |
+| Neural and Behavioral Psychology Studies | 39 | 39 of 673 |
+| Reading and Literacy Development | 27 | 27 of 673 |
+| Decision-Making and Behavioral Economics | 23 | 23 of 673 |
+| Visual perception and processing mechanisms | 17 | 17 of 673 |
+| Language, Metaphor, and Cognition | 14 | 14 of 673 |
+| Face Recognition and Perception | 13 | 13 of 673 |
+| Cognitive Abilities and Testing | 13 | 13 of 673 |
+| Cognitive Functions and Memory | 13 | 13 of 673 |
 
 ### Orientation
 
@@ -260,5 +258,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

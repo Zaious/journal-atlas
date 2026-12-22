@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 32 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S198892436), read 2026-12-22) |
+| **Articles per year (approx.)** | 32 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | None open on the page of calls ([source](https://www.sciencedirect.com/journal/accounting-organizations-and-society/about/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to online submission and announces no pause ([source](https://www.sciencedirect.com/journal/accounting-organizations-and-society/publish/guide-for-authors), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S198892436,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S198892436,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 159.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Auditing, Earnings Management, Governance | 43 | 43 of 159 |
+| Accounting and Organizational Management | 24 | 24 of 159 |
+| Corporate Social Responsibility Reporting | 15 | 15 of 159 |
+| Management and Organizational Studies | 13 | 13 of 159 |
+| Accounting Theory and Financial Reporting | 9 | 9 of 159 |
+| Job Satisfaction and Organizational Behavior | 4 | 4 of 159 |
+| Ethics in Business and Education | 4 | 4 of 159 |
+| Taxation and Compliance Studies | 4 | 4 of 159 |
+| Corporate Finance and Governance | 3 | 3 of 159 |
+| Financial Markets and Investment Strategies | 3 | 3 of 159 |
 
 ### Orientation
 
@@ -227,4 +236,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

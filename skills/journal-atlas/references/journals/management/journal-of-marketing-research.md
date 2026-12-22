@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Bimonthly ([source](https://journals.sagepub.com/description/mrj), read 2026-12-22) |
-| **Articles per year (approx.)** | 59 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S119950638), read 2026-12-22) |
+| **Articles per year (approx.)** | 60 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, special issues are published; no open call with a date was found on the home page ([source](https://journals.sagepub.com/home/mrj), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/mrj), read 2026-12-22) |
 
@@ -128,13 +128,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S119950638,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S119950638,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 300.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Consumer Market Behavior and Pricing | 42 | 42 of 300 |
+| Digital Marketing and Social Media | 35 | 35 of 300 |
+| Consumer Behavior in Brand Consumption and Identification | 32 | 32 of 300 |
+| Decision-Making and Behavioral Economics | 27 | 27 of 300 |
+| Customer Service Quality and Loyalty | 9 | 9 of 300 |
+| Consumer Retail Behavior Studies | 8 | 8 of 300 |
+| Supply Chain and Inventory Management | 6 | 6 of 300 |
+| Sentiment Analysis and Opinion Mining | 6 | 6 of 300 |
+| Financial Literacy, Pension, Retirement Analysis | 5 | 5 of 300 |
+| Digital Platforms and Economics | 5 | 5 of 300 |
 
 ### Orientation
 
@@ -232,4 +241,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

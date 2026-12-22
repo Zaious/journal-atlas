@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210239295,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 3,481.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Education, Healthcare and Sociology Research | 3659 |
-| European and International Law Studies | 2063 |
-| Social and Educational Sciences | 757 |
-| Healthcare cost, quality, practices | 422 |
-| Healthcare Systems and Challenges | 418 |
-| Psychiatric care and mental health services | 412 |
-| Research in Social Sciences | 405 |
-| Mental Health and Psychiatry | 357 |
-| Diet and metabolism studies | 311 |
-| Child and Adolescent Health | 295 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| History of Science and Medicine | 280 | 280 of 3481 |
+| Health Services Management and Policy | 116 | 116 of 3481 |
+| Innovations in Medical Education | 61 | 61 of 3481 |
+| Patient-Provider Communication in Healthcare | 45 | 45 of 3481 |
+| Primary Care and Health Outcomes | 42 | 42 of 3481 |
+| Healthcare Systems and Practices | 39 | 39 of 3481 |
+| General Medicine and Therapeutics | 38 | 38 of 3481 |
+| Health, Medicine and Society | 36 | 36 of 3481 |
+| Palliative Care and End-of-Life Issues | 32 | 32 of 3481 |
+| Healthcare Systems and Challenges | 32 | 32 of 3481 |
 
 ### Orientation
 

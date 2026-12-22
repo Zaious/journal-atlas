@@ -120,24 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S13823553,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 266.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Personality Traits and Psychology | 684 |
-| Social and Intergroup Psychology | 299 |
-| Mental Health Research Topics | 284 |
-| Personality Disorders and Psychopathology | 257 |
-| Behavioral Health and Interventions | 243 |
-| Cognitive Abilities and Testing | 196 |
-| Cultural Differences and Values | 170 |
-| Child and Adolescent Psychosocial and Emotional Development | 137 |
-| Psychological Well-being and Life Satisfaction | 115 |
-| Attachment and Relationship Dynamics | 92 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Personality Traits and Psychology | 137 | 137 of 266 |
+| Psychological Well-being and Life Satisfaction | 10 | 10 of 266 |
+| Attachment and Relationship Dynamics | 7 | 7 of 266 |
+| Aging and Gerontology Research | 7 | 7 of 266 |
+| Cultural Differences and Values | 7 | 7 of 266 |
+| Behavioral Health and Interventions | 6 | 6 of 266 |
+| Psychometric Methodologies and Testing | 5 | 5 of 266 |
+| Child and Adolescent Psychosocial and Emotional Development | 4 | 4 of 266 |
+| Career Development and Diversity | 4 | 4 of 266 |
+| Perfectionism, Procrastination, Anxiety Studies | 4 | 4 of 266 |
 
 ### Orientation
 
@@ -270,6 +268,6 @@
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from SAGE/EAPP publisher + European personality psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule sourced; submission fee added; optional transparent review added. | @Zaious (AI-assisted) |

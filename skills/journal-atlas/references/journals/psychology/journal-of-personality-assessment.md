@@ -121,24 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S40137911,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 332.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Psychological Testing and Assessment | 1579 |
-| Personality Disorders and Psychopathology | 1095 |
-| Psychotherapy Techniques and Applications | 902 |
-| Personality Traits and Psychology | 620 |
-| Child and Adolescent Psychosocial and Emotional Development | 589 |
-| Mental Health Research Topics | 337 |
-| Academic and Historical Perspectives in Psychology | 295 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 277 |
-| Cognitive Abilities and Testing | 269 |
-| Psychopathy, Forensic Psychiatry, Sexual Offending | 225 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychometric Methodologies and Testing | 55 | 55 of 332 |
+| Personality Traits and Psychology | 52 | 52 of 332 |
+| Psychological Testing and Assessment | 45 | 45 of 332 |
+| Personality Disorders and Psychopathology | 44 | 44 of 332 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 17 | 17 of 332 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 14 | 14 of 332 |
+| Psychological Well-being and Life Satisfaction | 10 | 10 of 332 |
+| Posttraumatic Stress Disorder Research | 5 | 5 of 332 |
+| Attachment and Relationship Dynamics | 5 | 5 of 332 |
+| Psychosomatic Disorders and Their Treatments | 5 | 5 of 332 |
 
 ### Orientation
 
@@ -277,7 +275,7 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit now cites the journal; submission fee added; submission language added; word limit now cites the journal. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

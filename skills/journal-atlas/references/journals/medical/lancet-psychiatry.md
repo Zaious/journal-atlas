@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 195 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Series and Commissions, chosen or commissioned by the editors ([source](https://www.thelancet.com/lanpsy/information-for-authors/article-types), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S2531556786), retrieved 2026-12-22): 3,929 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2531556786,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 977.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mental Health Treatment and Access | 842 |
-| Schizophrenia research and treatment | 647 |
-| Psychiatric care and mental health services | 413 |
-| Mental Health and Psychiatry | 329 |
-| Historical Psychiatry and Medical Practices | 318 |
-| Suicide and Self-Harm Studies | 311 |
-| Treatment of Major Depression | 311 |
-| COVID-19 and Mental Health | 234 |
-| Substance Abuse Treatment and Outcomes | 220 |
-| Bipolar Disorder and Treatment | 201 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Schizophrenia research and treatment | 112 | 112 of 977 |
+| Mental Health Treatment and Access | 77 | 77 of 977 |
+| Suicide and Self-Harm Studies | 58 | 58 of 977 |
+| COVID-19 and Mental Health | 37 | 37 of 977 |
+| Attention Deficit Hyperactivity Disorder | 24 | 24 of 977 |
+| Posttraumatic Stress Disorder Research | 23 | 23 of 977 |
+| Eating Disorders and Behaviors | 23 | 23 of 977 |
+| Maternal Mental Health During Pregnancy and Postpartum | 22 | 22 of 977 |
+| Bipolar Disorder and Treatment | 21 | 21 of 977 |
+| Treatment of Major Depression | 21 | 21 of 977 |
 
 ### Orientation
 

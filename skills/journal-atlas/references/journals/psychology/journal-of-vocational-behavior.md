@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S25746158,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 337.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Job Satisfaction and Organizational Behavior | 1160 |
-| Career Development and Diversity | 1158 |
-| Gender Diversity and Inequality | 519 |
-| Higher Education and Employability | 504 |
-| Work-Family Balance Challenges | 473 |
-| Employment and Welfare Studies | 317 |
-| Education, Achievement, and Giftedness | 300 |
-| Diverse Scientific and Economic Studies | 293 |
-| Human auditory perception and evaluation | 257 |
-| Higher Education Research Studies | 255 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 99 | 99 of 337 |
+| Career Development and Diversity | 69 | 69 of 337 |
+| Work-Family Balance Challenges | 45 | 45 of 337 |
+| Higher Education and Employability | 13 | 13 of 337 |
+| Employment and Welfare Studies | 8 | 8 of 337 |
+| Workplace Spirituality and Leadership | 6 | 6 of 337 |
+| Employer Branding and e-HRM | 5 | 5 of 337 |
+| Stress and Burnout Research | 5 | 5 of 337 |
+| Entrepreneurship Studies and Influences | 4 | 4 of 337 |
+| Gender Diversity and Inequality | 4 | 4 of 337 |
 
 ### Orientation
 
@@ -260,4 +258,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

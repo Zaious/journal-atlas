@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 5 issues per year ([source](https://www.cambridge.org/core/journals/language-in-society/information/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 106 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S123019783), read 2026-12-22) |
+| **Articles per year (approx.)** | 48 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Theme sections appear now and then; the posted call for special issues is an old one, with a deadline of 15 July 2021 ([source 1](https://www.cambridge.org/core/journals/language-in-society/information/about-this-journal); [source 2](https://www.cambridge.org/core/journals/language-in-society/announcements/call-for-papers/call-for-special-issues), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the page on submitting links to ScholarOne and announces no pause ([source](https://www.cambridge.org/core/journals/language-in-society/information/author-instructions/submitting-your-materials), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S123019783,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S123019783,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 239.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Language, Discourse, Communication Strategies | 48 | 48 of 239 |
+| Multilingual Education and Policy | 28 | 28 of 239 |
+| Linguistic and Sociocultural Studies | 25 | 25 of 239 |
+| Linguistic Variation and Morphology | 17 | 17 of 239 |
+| Hearing Impairment and Communication | 6 | 6 of 239 |
+| Cultural and political discourse analysis | 5 | 5 of 239 |
+| Geographies of human-animal interactions | 3 | 3 of 239 |
+| Diaspora, migration, transnational identity | 3 | 3 of 239 |
+| Discourse Analysis and Cultural Communication | 3 | 3 of 239 |
+| Translation Studies and Practices | 2 | 2 of 239 |
 
 ### Orientation
 
@@ -231,4 +240,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

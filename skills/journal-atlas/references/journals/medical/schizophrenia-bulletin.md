@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Six issues a year ([source](https://academic.oup.com/schizophreniabulletin/pages/About), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 192 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Invited special features, themes by guest editors and supplements ([source](https://academic.oup.com/schizophreniabulletin/pages/About), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S117485531), retrieved 2026-12-22): 10,300 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S117485531,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 961.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Schizophrenia research and treatment | 8824 |
-| Mental Health and Psychiatry | 3001 |
-| Neurotransmitter Receptor Influence on Behavior | 960 |
-| Bipolar Disorder and Treatment | 813 |
-| Psychopathy, Forensic Psychiatry, Sexual Offending | 730 |
-| Psychiatric care and mental health services | 631 |
-| Neural and Behavioral Psychology Studies | 556 |
-| Hallucinations in medical conditions | 512 |
-| Functional Brain Connectivity Studies | 497 |
-| Mental Health Treatment and Access | 492 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Schizophrenia research and treatment | 644 | 644 of 961 |
+| Functional Brain Connectivity Studies | 32 | 32 of 961 |
+| Mental Health and Psychiatry | 17 | 17 of 961 |
+| Suicide and Self-Harm Studies | 16 | 16 of 961 |
+| Hallucinations in medical conditions | 16 | 16 of 961 |
+| Mental Health and Patient Involvement | 11 | 11 of 961 |
+| Genetic Associations and Epidemiology | 10 | 10 of 961 |
+| Child Abuse and Trauma | 10 | 10 of 961 |
+| Historical Psychiatry and Medical Practices | 10 | 10 of 961 |
+| Mental Health Research Topics | 10 | 10 of 961 |
 
 ### Orientation
 

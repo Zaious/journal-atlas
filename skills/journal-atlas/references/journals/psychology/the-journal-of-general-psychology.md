@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S108318183,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 114.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Academic and Historical Perspectives in Psychology | 356 |
-| Behavioral and Psychological Studies | 245 |
-| Diverse Scientific and Economic Studies | 205 |
-| Memory Processes and Influences | 204 |
-| Human auditory perception and evaluation | 204 |
-| Visual perception and processing mechanisms | 188 |
-| Visual and Cognitive Learning Processes | 188 |
-| Educational Robotics and Engineering | 173 |
-| Neural and Behavioral Psychology Studies | 162 |
-| Color perception and design | 150 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| COVID-19 and Mental Health | 8 | 8 of 114 |
+| Memory Processes and Influences | 7 | 7 of 114 |
+| Personality Traits and Psychology | 5 | 5 of 114 |
+| Job Satisfaction and Organizational Behavior | 4 | 4 of 114 |
+| Psychometric Methodologies and Testing | 4 | 4 of 114 |
+| Attachment and Relationship Dynamics | 4 | 4 of 114 |
+| Emotions and Moral Behavior | 4 | 4 of 114 |
+| Social and Intergroup Psychology | 3 | 3 of 114 |
+| Decision-Making and Behavioral Economics | 3 | 3 of 114 |
+| Impact of Technology on Adolescents | 3 | 3 of 114 |
 
 ### Orientation
 

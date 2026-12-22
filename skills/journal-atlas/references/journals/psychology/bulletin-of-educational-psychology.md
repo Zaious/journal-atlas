@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4306549628,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 182 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 70 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306549628,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Education, Achievement, and Giftedness | 16 |
+| Counseling Practices and Supervision | 13 |
+| Career Development and Diversity | 8 |
+| Reading and Literacy Development | 6 |
+| Impact of Technology on Adolescents | 5 |
+| Attachment and Relationship Dynamics | 5 |
+| Resilience and Mental Health | 5 |
+| LGBTQ Health, Identity, and Policy | 4 |
+| Child and Adolescent Psychosocial and Emotional Development | 4 |
+| Psychometric Methodologies and Testing | 4 |
 
 ### Orientation
 
@@ -217,4 +226,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the 2021–2025 topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the 2021–2025 topic counts were filled from OpenAlex on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly: February, May, August, November ([source](https://epa.ncnu.edu.tw/var/file/65/1065/img/852/909459244.pdf), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 15 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4220651222,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4220651222,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 74 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 46 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4220651222,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| School Leadership and Teacher Performance | 11 |
+| Teacher Education and Leadership Studies | 7 |
+| Higher Education Governance and Development | 6 |
+| Legal Issues in Education | 4 |
+| Early Childhood Education and Development | 3 |
+| Global Educational Policies and Reforms | 3 |
+| Teacher Professional Development and Motivation | 3 |
+| Apprenticeships and Vocational Education Systems | 3 |
+| Aging, Elder Care, and Social Issues | 3 |
+| Educational Leadership and Practices | 3 |
 
 ### Orientation
 

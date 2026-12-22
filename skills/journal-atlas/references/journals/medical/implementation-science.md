@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 77 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Collections: two are open, both until 9 March 2027 ([source](https://link.springer.com/journal/13012/collections), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S76880069), retrieved 2026-12-22): 2,356 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S76880069,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 385.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Health Policy Implementation Science | 2002 |
-| Health Sciences Research and Education | 737 |
-| Clinical practice guidelines implementation | 626 |
-| Healthcare Quality and Management | 184 |
-| Evaluation and Performance Assessment | 157 |
-| Electronic Health Records Systems | 112 |
-| Behavioral Health and Interventions | 108 |
-| Primary Care and Health Outcomes | 88 |
-| Health and Medical Research Impacts | 82 |
-| Meta-analysis and systematic reviews | 74 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Health Policy Implementation Science | 267 | 267 of 385 |
+| Antibiotic Use and Resistance | 12 | 12 of 385 |
+| Opioid Use Disorder Treatment | 11 | 11 of 385 |
+| Healthcare cost, quality, practices | 9 | 9 of 385 |
+| Clinical practice guidelines implementation | 8 | 8 of 385 |
+| Electronic Health Records Systems | 7 | 7 of 385 |
+| Pharmaceutical Practices and Patient Outcomes | 5 | 5 of 385 |
+| Vaccine Coverage and Hesitancy | 4 | 4 of 385 |
+| Smoking Behavior and Cessation | 2 | 2 of 385 |
+| Cervical Cancer and HPV Research | 2 | 2 of 385 |
 
 ### Orientation
 

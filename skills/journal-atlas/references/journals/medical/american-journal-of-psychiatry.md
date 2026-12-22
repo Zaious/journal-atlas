@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Monthly ([source](https://psychiatryonline.org/ajp/about), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 96 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S116025658), retrieved 2026-12-22): 47,682 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S116025658,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 479.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Historical Psychiatry and Medical Practices | 11848 |
-| Schizophrenia research and treatment | 8209 |
-| Mental Health and Psychiatry | 7958 |
-| Psychology and Mental Health | 4561 |
-| Psychoanalysis and Psychopathology Research | 4134 |
-| Treatment of Major Depression | 3986 |
-| Psychiatric care and mental health services | 3478 |
-| Bipolar Disorder and Treatment | 2594 |
-| Electroconvulsive Therapy Studies | 2293 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 2285 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Schizophrenia research and treatment | 58 | 58 of 479 |
+| Opioid Use Disorder Treatment | 30 | 30 of 479 |
+| Treatment of Major Depression | 30 | 30 of 479 |
+| Substance Abuse Treatment and Outcomes | 25 | 25 of 479 |
+| Genetic Associations and Epidemiology | 22 | 22 of 479 |
+| Posttraumatic Stress Disorder Research | 16 | 16 of 479 |
+| Autism Spectrum Disorder Research | 15 | 15 of 479 |
+| Suicide and Self-Harm Studies | 15 | 15 of 479 |
+| Psychedelics and Drug Studies | 15 | 15 of 479 |
+| Cannabis and Cannabinoid Research | 13 | 13 of 479 |
 
 ### Orientation
 

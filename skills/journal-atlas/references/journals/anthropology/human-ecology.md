@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 79 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S82712235,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Very infrequent, on invitation ([source](https://link.springer.com/journal/10745/submission-guidelines), read 2026-12-22). One call on the home page, The First Pandemic: Transformative Disaster or Footnote in History?, with an ongoing deadline ([source](https://link.springer.com/journal/10745), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S82712235,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 393 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 186 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S82712235,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Ethnobotanical and Medicinal Plants Studies | 41 |
+| Conservation, Biodiversity, and Resource Management | 30 |
+| Wildlife Ecology and Conservation | 26 |
+| Rangeland Management and Livestock Ecology | 23 |
+| Archaeology and ancient environmental studies | 14 |
+| Land Use and Ecosystem Services | 13 |
+| Indigenous Knowledge Systems and Agriculture | 13 |
+| Coastal Fisheries and Human Impacts | 10 |
+| Agricultural Innovations and Practices | 8 |
+| Human-Animal Interaction Studies | 8 |
 
 ### Orientation
 

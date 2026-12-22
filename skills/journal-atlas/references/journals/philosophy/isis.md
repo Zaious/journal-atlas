@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 53 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Focus and similar sections are made by proposal ([source](https://www.journals.uchicago.edu/journals/isis/instruct), read 2026-12-22) |
 
 ---
@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S192525298), retrieved 2026-12-22): 22,522 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S192525298,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 267.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| History of Science and Medicine | 12787 |
-| Historical Philosophy and Science | 6316 |
-| History of Science and Natural History | 4727 |
-| Diverse Historical and Scientific Studies | 2237 |
-| Historical Studies and Socio-cultural Analysis | 2178 |
-| Philosophy of Biology and Scientific Explanation | 2116 |
-| History and Developments in Astronomy | 1639 |
-| Biographical and Historical Analysis | 1583 |
-| History and Theory of Mathematics | 1524 |
-| History of Medicine Studies | 1448 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| History of Science and Natural History | 51 | 51 of 267 |
+| History of Science and Medicine | 37 | 37 of 267 |
+| Historical Philosophy and Science | 18 | 18 of 267 |
+| Race, Genetics, and Society | 10 | 10 of 267 |
+| Diverse Historical and Scientific Studies | 9 | 9 of 267 |
+| Twentieth Century Scientific Developments | 8 | 8 of 267 |
+| History of Medicine and Tropical Health | 8 | 8 of 267 |
+| Historical Studies and Socio-cultural Analysis | 7 | 7 of 267 |
+| Cinema History and Criticism | 6 | 6 of 267 |
+| Philosophy of Biology and Scientific Explanation | 4 | 4 of 267 |
 
 ### Orientation
 

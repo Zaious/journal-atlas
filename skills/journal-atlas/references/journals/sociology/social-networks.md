@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly ([source](https://www.sciencedirect.com/journal/social-networks/publish/guide-for-authors), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 63 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S26186134,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call: the only one listed, Agent-Based Modelling for Social Network Research, closed on 1 October 2026 ([source](https://www.sciencedirect.com/journal/social-networks/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S26186134,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 314 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 186 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S26186134,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Complex Network Analysis Techniques | 94 |
+| Social Capital and Networks | 36 |
+| Survey Methodology and Nonresponse | 16 |
+| Social Power and Status Dynamics | 8 |
+| Health disparities and outcomes | 6 |
+| Attachment and Relationship Dynamics | 6 |
+| Crime, Illicit Activities, and Governance | 6 |
+| Cultural Capital and Social Class | 5 |
+| Policy Transfer and Learning | 5 |
+| International Relations and Foreign Policy | 4 |
 
 ### Orientation
 

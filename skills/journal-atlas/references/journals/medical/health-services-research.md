@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 175 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No new theme issues with outside sponsors ([source](https://onlinelibrary.wiley.com/page/journal/14756773/homepage/author-guidelines), read 2026-12-22) |
 
 ---
@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S2228914), retrieved 2026-12-22): 4,183 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2228914,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 876.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Healthcare Policy and Management | 2166 |
-| Healthcare Quality and Management | 692 |
-| Primary Care and Health Outcomes | 537 |
-| Healthcare Systems and Reforms | 374 |
-| Geriatric Care and Nursing Homes | 315 |
-| Health disparities and outcomes | 305 |
-| Patient Satisfaction in Healthcare | 273 |
-| Medical Coding and Health Information | 238 |
-| Health Policy Implementation Science | 235 |
-| Hospital Admissions and Outcomes | 173 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Healthcare Policy and Management | 232 | 232 of 876 |
+| Geriatric Care and Nursing Homes | 44 | 44 of 876 |
+| Health Policy Implementation Science | 30 | 30 of 876 |
+| Opioid Use Disorder Treatment | 29 | 29 of 876 |
+| Reproductive Health and Contraception | 25 | 25 of 876 |
+| Health disparities and outcomes | 22 | 22 of 876 |
+| Medical Coding and Health Information | 19 | 19 of 876 |
+| Telemedicine and Telehealth Implementation | 18 | 18 of 876 |
+| Emergency and Acute Care Studies | 17 | 17 of 876 |
+| Primary Care and Health Outcomes | 16 | 16 of 876 |
 
 ### Orientation
 

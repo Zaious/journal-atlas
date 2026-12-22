@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S78750095,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 626.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Stress Responses and Cortisol | 1049 |
-| Cardiac Health and Mental Health | 1044 |
-| Heart Rate Variability and Autonomic Control | 569 |
-| Psychosomatic Disorders and Their Treatments | 564 |
-| Mental Health and Psychiatry | 376 |
-| Diverse Scientific and Economic Studies | 330 |
-| Fibromyalgia and Chronic Fatigue Syndrome Research | 317 |
-| Human auditory perception and evaluation | 305 |
-| Tryptophan and brain disorders | 269 |
-| Child and Adolescent Psychosocial and Emotional Development | 260 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychosomatic Disorders and Their Treatments | 45 | 45 of 626 |
+| Stress Responses and Cortisol | 32 | 32 of 626 |
+| Cardiac Health and Mental Health | 32 | 32 of 626 |
+| Sleep and related disorders | 29 | 29 of 626 |
+| Health disparities and outcomes | 26 | 26 of 626 |
+| Child Abuse and Trauma | 24 | 24 of 626 |
+| COVID-19 and Mental Health | 23 | 23 of 626 |
+| Heart Rate Variability and Autonomic Control | 22 | 22 of 626 |
+| Mindfulness and Compassion Interventions | 16 | 16 of 626 |
+| Dementia and Cognitive Impairment Research | 12 | 12 of 626 |
 
 ### Orientation
 

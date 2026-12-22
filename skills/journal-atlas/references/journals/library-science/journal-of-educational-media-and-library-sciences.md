@@ -57,7 +57,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 3 issues a year: March, July, November ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 19 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306549705,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4306549705,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 93 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 59 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306549705,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Publishing and Scholarly Communication | 17 |
+| scientometrics and bibliometrics research | 10 |
+| E-Government and Public Services | 6 |
+| Library Science and Information Systems | 6 |
+| Library Science and Information Literacy | 4 |
+| Literacy and Educational Practices | 4 |
+| Health Literacy and Information Accessibility | 3 |
+| Misinformation and Its Impacts | 3 |
+| Problem and Project Based Learning | 3 |
+| Digital Humanities and Scholarship | 3 |
 
 ### Orientation
 

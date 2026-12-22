@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S2739421954,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 37 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 22 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2739421954,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| scientometrics and bibliometrics research | 5 |
+| Libraries, Manuscripts, and Books | 3 |
+| Misinformation and Its Impacts | 2 |
+| Academic integrity and plagiarism | 2 |
+| Text and Document Classification Technologies | 2 |
+| Educator Training and Historical Pedagogy | 2 |
+| Library Science and Administration | 2 |
+| Library Services and Librarianship | 2 |
+| Job Satisfaction and Organizational Behavior | 1 |
+| Financial Markets and Investment Strategies | 1 |
 
 ### Orientation
 

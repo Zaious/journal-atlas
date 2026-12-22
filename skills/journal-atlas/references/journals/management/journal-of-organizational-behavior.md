@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 104 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S160573970), read 2026-12-22) |
+| **Articles per year (approx.)** | 82 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes. Proposals for the Annual Review and Conceptual Development Issue: 15 February to 14 March 2027. Proposals for special issues: 1-31 December 2026 ([source](https://onlinelibrary.wiley.com/page/journal/10991379/homepage/forauthors.html), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission portal and announce no pause ([source](https://onlinelibrary.wiley.com/page/journal/10991379/homepage/forauthors.html), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S160573970,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S160573970,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 408.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Job Satisfaction and Organizational Behavior | 135 | 135 of 408 |
+| Team Dynamics and Performance | 43 | 43 of 408 |
+| Work-Family Balance Challenges | 26 | 26 of 408 |
+| Gender Diversity and Inequality | 19 | 19 of 408 |
+| Workplace Violence and Bullying | 14 | 14 of 408 |
+| Ethics in Business and Education | 13 | 13 of 408 |
+| Personality Traits and Psychology | 9 | 9 of 408 |
+| Organizational Change and Leadership | 8 | 8 of 408 |
+| Emotional Labor in Professions | 7 | 7 of 408 |
+| Workplace Health and Well-being | 6 | 6 of 408 |
 
 ### Orientation
 
@@ -226,4 +235,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

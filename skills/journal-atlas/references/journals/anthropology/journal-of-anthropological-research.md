@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Four issues a year: March, June, September and December 2025 ([source](https://press.uchicago.edu/ucp/journals/issues/jar.html), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 17 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S30381306,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S30381306,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 87 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 44 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S30381306,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Anthropological Studies and Insights | 7 |
+| Indigenous Studies in Latin America | 7 |
+| Pleistocene-Era Hominins and Archaeology | 6 |
+| Latin American history and culture | 5 |
+| Categorization, perception, and language | 5 |
+| Latin American Urban Studies | 3 |
+| Indigenous Cultures and History | 3 |
+| Indigenous Peoples' Rights and Law | 3 |
+| Anthropology: Ethics, History, Culture | 3 |
+| Archaeology and ancient environmental studies | 2 |
 
 ### Orientation
 
@@ -215,5 +224,5 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the publisher's site refused automated reading; metrics from OpenAlex, topic counts pending because its daily request budget was used up. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the publisher's site refused automated reading; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Founding, ownership, scope, article types and peer review from the owner's page (University of New Mexico); schedule from the press's list of issues. Stays a Skeleton: the author guidelines were not read. | AI-assisted (maintainer-directed) |

@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly ([source](https://journals.sagepub.com/author-instructions/STX), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 17 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S60621485,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | 1 call on the journal's home page, for a special issue on Sociological Theorizing from the Global South; the page shows no deadline ([source](https://journals.sagepub.com/home/STX), read 2026-12-22) |
 
 ---
@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S60621485,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 85 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 46 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S60621485,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Contemporary Sociological Theory and Practice | 25 |
+| Cultural Capital and Social Class | 5 |
+| Gender and Feminist Studies | 4 |
+| Feminist Theory and Gender Studies | 3 |
+| Management and Organizational Studies | 2 |
+| Weber, Simmel, Sociological Theory | 2 |
+| Qualitative Comparative Analysis Research | 2 |
+| News Media Framing and Political Communication | 1 |
+| Anthropological Studies and Insights | 1 |
+| Decision-Making and Behavioral Economics | 1 |
 
 ### Orientation
 

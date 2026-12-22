@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 106 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S105737376), read 2026-12-22) |
+| **Articles per year (approx.)** | 83 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, by proposal; no open call with a date was visible on the call page ([source 1](https://www.sciencedirect.com/journal/lingua/about/aims-and-scope); [source 2](https://www.sciencedirect.com/journal/lingua/about/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to online submission and announces no pause ([source](https://www.sciencedirect.com/journal/lingua/publish/guide-for-authors), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S105737376,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S105737376,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 414.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Syntax, Semantics, Linguistic Variation | 128 | 128 of 414 |
+| Language, Discourse, Communication Strategies | 35 | 35 of 414 |
+| Phonetics and Phonology Research | 27 | 27 of 414 |
+| Discourse Analysis in Language Studies | 22 | 22 of 414 |
+| Language Development and Disorders | 20 | 20 of 414 |
+| Second Language Acquisition and Learning | 19 | 19 of 414 |
+| Linguistic Variation and Morphology | 19 | 19 of 414 |
+| Translation Studies and Practices | 18 | 18 of 414 |
+| Language, Metaphor, and Cognition | 15 | 15 of 414 |
+| Categorization, perception, and language | 13 | 13 of 414 |
 
 ### Orientation
 
@@ -225,4 +234,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
