@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See the conference call for its topic areas.
+> 186 papers of 2 editions (2022: 98, 2024: 88): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Adjunct volumes left out; the conference is held every two years, and no official number of accepted papers was found for these editions.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 60 | 60 of 186 (32.3%) |
+| Social Robot Interaction and HRI | 10 | 10 of 186 (5.4%) |
+| Usability and User Interface Design | 9 | 9 of 186 (4.8%) |
+| Interactive and Immersive Displays | 6 | 6 of 186 (3.2%) |
+| Privacy, Security, and Data Protection | 6 | 6 of 186 (3.2%) |
+| Ethics and Social Impacts of AI | 5 | 5 of 186 (2.7%) |
+| Technology Use by Older Adults | 4 | 4 of 186 (2.2%) |
+| Virtual Reality Applications and Impacts | 4 | 4 of 186 (2.2%) |
+| Design Education and Practice | 3 | 3 of 186 (1.6%) |
+| Digital Accessibility for Disabilities | 3 | 3 of 186 (1.6%) |
 
 ### Orientation
 
@@ -269,3 +278,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 186 papers of the 2022 to 2024 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

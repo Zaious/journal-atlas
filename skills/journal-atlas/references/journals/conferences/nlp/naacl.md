@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 2,201 papers of 4 editions (2021: 478, 2022: 443, 2024: 562, 2025: 718): the main, long and short paper volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Main-conference papers: 489 in 2021 ([compiled list](https://github.com/lixin4ever/Conference-Acceptance-Rate)), 442 in 2022 (front matter), 562 in 2024 and 718 in 2025 ([a published count](https://arxiv.org/html/2601.18724v1)); there was no 2023 edition; Findings, demonstrations, industry and student volumes left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Topic Modeling | 765 | 765 of 2201 (34.8%) |
+| Natural Language Processing Techniques | 474 | 474 of 2201 (21.5%) |
+| Multimodal Machine Learning Applications | 114 | 114 of 2201 (5.2%) |
+| Speech and dialogue systems | 112 | 112 of 2201 (5.1%) |
+| Sentiment Analysis and Opinion Mining | 75 | 75 of 2201 (3.4%) |
+| Adversarial Robustness in Machine Learning | 67 | 67 of 2201 (3.0%) |
+| Domain Adaptation and Few-Shot Learning | 51 | 51 of 2201 (2.3%) |
+| Speech Recognition and Synthesis | 48 | 48 of 2201 (2.2%) |
+| Ethics and Social Impacts of AI | 44 | 44 of 2201 (2.0%) |
+| Hate Speech and Cyberbullying Detection | 40 | 40 of 2201 (1.8%) |
 
 ### Orientation
 
@@ -273,3 +282,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; a template abstract length without a source removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 2,201 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

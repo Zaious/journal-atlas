@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 1,949 papers of 5 editions (2021: 383, 2022: 385, 2023: 273, 2024: 383, 2025: 525): the CSCW issues of PACM HCI, volumes 5 to 9. Each paper is counted once, under the primary topic OpenAlex gives it (99.8% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Other conferences' issues of the same journal and companion volumes left out; papers are filed by publication year, and no official number of accepted papers was found.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 181 | 181 of 1946 (9.3%) |
+| Ethics and Social Impacts of AI | 143 | 143 of 1946 (7.3%) |
+| Misinformation and Its Impacts | 104 | 104 of 1946 (5.3%) |
+| Privacy, Security, and Data Protection | 86 | 86 of 1946 (4.4%) |
+| Hate Speech and Cyberbullying Detection | 65 | 65 of 1946 (3.3%) |
+| Social Robot Interaction and HRI | 65 | 65 of 1946 (3.3%) |
+| Digital Economy and Work Transformation | 46 | 46 of 1946 (2.4%) |
+| Technology Use by Older Adults | 44 | 44 of 1946 (2.3%) |
+| Mobile Crowdsensing and Crowdsourcing | 41 | 41 of 1946 (2.1%) |
+| Virtual Reality Applications and Impacts | 41 | 41 of 1946 (2.1%) |
 
 ### Orientation
 
@@ -276,3 +285,4 @@
 | 2026-12-19 | Turned into a cross-reference (batch 10): the journal entry PACM HCI — CSCW (hci/acm-pacm-cscw) is the main entry. This page keeps the conference's deadlines and review cycle, rebuttal, dates and venue and links to the journal entry for review, acceptance, open access, AI policy and format; the review-cycle outcomes note stays in the journal entry, and the family-level text left in other cells is set pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; preprint rule added; the conference's own AI rule added. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 1,949 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

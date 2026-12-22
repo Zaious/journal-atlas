@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 787 papers of 5 editions (2021: 45, 2022: 235, 2023: 65, 2024: 109, 2025: 333): the main ACM and IEEE volumes. Each paper is counted once, under the primary topic OpenAlex gives it (99.1% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 100 accepted full papers for 2025 ([source](https://humanrobotinteraction.org/2025/full-papers/)); the volumes of 2022 and 2025 also hold late-breaking reports and other short formats, which cannot be separated by DOI.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Social Robot Interaction and HRI | 514 | 514 of 780 (65.9%) |
+| Robot Manipulation and Learning | 47 | 47 of 780 (6.0%) |
+| Reinforcement Learning in Robotics | 20 | 20 of 780 (2.6%) |
+| Speech and dialogue systems | 18 | 18 of 780 (2.3%) |
+| Teleoperation and Haptic Systems | 16 | 16 of 780 (2.1%) |
+| Human-Automation Interaction and Safety | 15 | 15 of 780 (1.9%) |
+| Assistive Technology in Communication and Mobility | 8 | 8 of 780 (1.0%) |
+| Explainable Artificial Intelligence (XAI) | 8 | 8 of 780 (1.0%) |
+| Interactive and Immersive Displays | 8 | 8 of 780 (1.0%) |
+| Augmented Reality Applications | 6 | 6 of 780 (0.8%) |
 
 ### Orientation
 
@@ -274,3 +283,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 787 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

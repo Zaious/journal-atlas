@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 579 papers of 5 editions (2021: 99, 2022: 91, 2023: 115, 2024: 128, 2025: 146): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The volumes also hold work in progress and other short formats, which cannot be separated by DOI: 34 full papers, 8 short papers and 4 pictorials were accepted for 2024 ([source](https://pure.uva.nl/ws/files/244248452/IDC_2024_Chair_s_Welcome.pdf)).
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 91 | 91 of 579 (15.7%) |
+| Teaching and Learning Programming | 79 | 79 of 579 (13.6%) |
+| Social Robot Interaction and HRI | 67 | 67 of 579 (11.6%) |
+| Child Development and Digital Technology | 36 | 36 of 579 (6.2%) |
+| Educational Games and Gamification | 28 | 28 of 579 (4.8%) |
+| Children's Rights and Participation | 17 | 17 of 579 (2.9%) |
+| Augmented Reality Applications | 14 | 14 of 579 (2.4%) |
+| Intelligent Tutoring Systems and Adaptive Learning | 12 | 12 of 579 (2.1%) |
+| Interactive and Immersive Displays | 12 | 12 of 579 (2.1%) |
+| Artificial Intelligence in Education | 10 | 10 of 579 (1.7%) |
 
 ### Orientation
 
@@ -272,3 +281,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 579 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

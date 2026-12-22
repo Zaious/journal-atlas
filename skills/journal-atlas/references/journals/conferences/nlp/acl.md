@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 5,133 papers of 5 editions (2021: 716, 2022: 701, 2023: 1,075, 2024: 941, 2025: 1,700): the long and short paper volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Main-conference papers: 710, 701, 1,074, 941 and 1,699 (proceedings front matter for 2021 and 2022, [compiled list](https://github.com/lixin4ever/Conference-Acceptance-Rate) for 2023, [a published count](https://arxiv.org/html/2601.18724v1) for 2024 and 2025); Findings, demonstrations, industry and student volumes left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Topic Modeling | 1824 | 1824 of 5133 (35.5%) |
+| Natural Language Processing Techniques | 788 | 788 of 5133 (15.4%) |
+| Multimodal Machine Learning Applications | 341 | 341 of 5133 (6.6%) |
+| Speech and dialogue systems | 292 | 292 of 5133 (5.7%) |
+| Domain Adaptation and Few-Shot Learning | 149 | 149 of 5133 (2.9%) |
+| Sentiment Analysis and Opinion Mining | 145 | 145 of 5133 (2.8%) |
+| Adversarial Robustness in Machine Learning | 136 | 136 of 5133 (2.6%) |
+| Speech Recognition and Synthesis | 125 | 125 of 5133 (2.4%) |
+| Ethics and Social Impacts of AI | 106 | 106 of 5133 (2.1%) |
+| Explainable Artificial Intelligence (XAI) | 87 | 87 of 5133 (1.7%) |
 
 ### Orientation
 
@@ -273,3 +282,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 5,133 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

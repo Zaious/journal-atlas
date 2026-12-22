@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 670 papers of 5 editions (2021: 95, 2022: 98, 2023: 120, 2024: 146, 2025: 211): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 210 accepted for 2025 ([source](https://uist.acm.org/2025/papers)); adjunct volumes left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Interactive and Immersive Displays | 118 | 118 of 670 (17.6%) |
+| Tactile and Sensory Interactions | 40 | 40 of 670 (6.0%) |
+| Data Visualization and Analytics | 30 | 30 of 670 (4.5%) |
+| Virtual Reality Applications and Impacts | 27 | 27 of 670 (4.0%) |
+| Augmented Reality Applications | 24 | 24 of 670 (3.6%) |
+| Teleoperation and Haptic Systems | 22 | 22 of 670 (3.3%) |
+| Digital Media and Visual Art | 21 | 21 of 670 (3.1%) |
+| Usability and User Interface Design | 21 | 21 of 670 (3.1%) |
+| Digital Accessibility for Disabilities | 16 | 16 of 670 (2.4%) |
+| Hand Gesture Recognition Systems | 15 | 15 of 670 (2.2%) |
 
 ### Orientation
 
@@ -273,3 +282,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 670 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

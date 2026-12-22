@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 4,574 papers of 5 editions (2021: 750, 2022: 637, 2023: 879, 2024: 1,057, 2025: 1,251): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (99.9% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 1,060 accepted for 2024 ([source](https://chi2024.acm.org/2024/01/29/chi-2024-papers-track-post-pc-outcomes-report/)) and 1,249 for 2025 ([source](https://chi2025.acm.org/?p=5829)); Extended Abstracts left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 488 | 488 of 4572 (10.7%) |
+| Interactive and Immersive Displays | 298 | 298 of 4572 (6.5%) |
+| Data Visualization and Analytics | 243 | 243 of 4572 (5.3%) |
+| Virtual Reality Applications and Impacts | 203 | 203 of 4572 (4.4%) |
+| Ethics and Social Impacts of AI | 169 | 169 of 4572 (3.7%) |
+| Privacy, Security, and Data Protection | 141 | 141 of 4572 (3.1%) |
+| Tactile and Sensory Interactions | 124 | 124 of 4572 (2.7%) |
+| Social Robot Interaction and HRI | 122 | 122 of 4572 (2.7%) |
+| Usability and User Interface Design | 119 | 119 of 4572 (2.6%) |
+| Digital Accessibility for Disabilities | 107 | 107 of 4572 (2.3%) |
 
 ### Orientation
 
@@ -273,3 +282,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 4,574 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
