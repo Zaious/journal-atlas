@@ -473,6 +473,9 @@ async function checkCalls({ LANGS }, generated) {
       const says = textOf(row.replace(/<details>[\s\S]*?<\/details>/g, " ")).includes(`${page.path === "/calls/" ? "Text drafted by AI:" : "用 AI 起草："} ${refuses}`);
       if (says !== tag.includes('data-noai="1"')) fail(page.path, `a row ${says ? "says" : "does not say"} "${refuses}" and its filter disagrees: ${textOf(row).slice(0, 100)}`);
     }
+    // The script folds what one journal has beyond two calls, by this name.
+    const journals = html.slice(html.indexOf('id="journals"'), html.indexOf('id="conferences"'));
+    for (const [tag] of journals.matchAll(/<li class="call"(?![^>]*data-(?:j|entry)=)[^>]*><p class="call-title"><strong[^>]*>[^<]*/g)) fail(page.path, `a special issue without its journal's name: ${tag.slice(-80)}`);
     if (!html.includes('data-noai="1"')) fail(page.path, "no row refuses drafts; the check above proves nothing");
   }
   const data = JSON.parse(await read(join(DIST, "calls", "data.json")));
