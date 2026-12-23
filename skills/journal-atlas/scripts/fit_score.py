@@ -154,8 +154,8 @@ class Paper:
     # Languages the author would submit the manuscript in.
     manuscript_languages: list[str] = field(default_factory=lambda: ["English"])
     # OpenAlex topic names an ordinary word stands for ("embodied cognition" ->
-    # "Embodied and Extended Cognition"). Set by expand_topics() for the command
-    # line only; the website maps words to topic names before it calls.
+    # "Embodied and Extended Cognition"). Set by expand_topics(), which the
+    # command line and the website call before they score.
     topic_aliases: dict[str, list[str]] = field(default_factory=dict)
     # What to do with venues that take English and other languages. Only the
     # user's own statement may change it from "include".

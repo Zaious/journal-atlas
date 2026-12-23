@@ -14,6 +14,7 @@ applied, and the reader is told so.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 RATES = json.loads((Path(__file__).resolve().parent / "exchange_rates.json").read_text(encoding="utf-8"))
@@ -66,6 +67,19 @@ def to_usd(amount: float, code: str | None) -> int | None:
     """Whole US dollars, or None for a currency that is not in the table."""
     rate = USD_PER_UNIT.get(code or "")
     return None if rate is None else round(amount * rate)
+
+
+# "No budget for open-access fees", in the two languages of the site. Not "no
+# budget limit", and not money for the research itself.
+_NO_BUDGET = re.compile(
+    r"\bno (?:[\w-]+ ){0,4}budget\b(?! (?:limit|constraint|cap|restriction|issue|problem|concern))"
+    r"|\b(?:cannot|can't|can not|unable to) (?:pay|afford) (?:[\w-]+ ){0,4}(?:fees?|apcs?|charges?)\b"
+    r"|(?<![還尚])(?:沒有?|無|零)(?![訂定設決提說想])(?:[^，。；、,.;\n]{0,12}(?:費用?|APC|出版|刊登|投稿|開放取用|開放近用)的? *)?預算(?!的?(?:限制|上限|問題|壓力|考量|規劃))"
+    r"|(?:付不[出起]|無法支付|不能支付|負擔不起)[^，。；、,.;\n]{0,8}(?:費|APC)", re.IGNORECASE)
+
+
+def says_no_budget(text: str) -> bool:
+    return _NO_BUDGET.search(text) is not None
 
 
 def read_budget(amount: float | None, currency: str | None) -> dict | None:

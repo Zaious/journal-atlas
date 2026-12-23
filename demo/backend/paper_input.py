@@ -36,11 +36,12 @@ PAPER_SCHEMA = {
     "type": "object",
     "properties": {
         "topics": {"type": "array", "items": {"type": "string"}, "description": "3-6 topic strings; prefer exact matches from the provided vocabulary, verbatim"},
+        "subject_names": {"type": "array", "items": {"type": "string"}, "description": "1-3 subjects that the text itself names, each by its usual English name (\"philosophy of mind\", \"open science\"). Translate what the text says; do NOT use the list of topic names here, and add no subject that the text does not name."},
         "methodology": {"type": ["string", "null"], "description": "The paper's main method, copied verbatim from the provided list of method names. Your own words only if nothing on the list fits; null if the text gives no method."},
         "methodology_as_written": {"type": ["string", "null"], "description": "The method in the author's own words, a short phrase from the text. null if the text gives none."},
-        "word_count": {"type": ["integer", "null"], "description": "Length in words. For a Chinese manuscript whose length is given in characters (字), use character_count instead."},
+        "word_count": {"type": ["integer", "null"], "description": "Length in words. A length in 字 of a manuscript written in English is in words. For a Chinese manuscript whose length is given in characters (字), use character_count instead."},
         "character_count": {"type": ["integer", "null"], "description": "Length in Chinese characters (字), ONLY when the text gives the length of a Chinese manuscript that way (\"2萬字\" is 20000). Never convert between words and characters. null otherwise."},
-        "budget_amount": {"type": ["number", "null"], "description": "The most the author can pay in publication fees, as the number in the text. Do NOT convert it to another currency. Use null when the text does not say — null means 'not stated' and leaves the constraint unapplied, whereas 0 means 'explicitly cannot pay anything' and eliminates every journal with a fee."},
+        "budget_amount": {"type": ["number", "null"], "description": "The most the author can pay in publication fees, as the number in the text; 0 when the text says there is no budget for fees (沒有出版費預算). Do NOT convert it to another currency. Use null when the text does not say — null means 'not stated' and leaves the constraint unapplied, whereas 0 means 'explicitly cannot pay anything' and eliminates every journal with a fee."},
         "budget_currency": {"type": ["string", "null"], "description": "Three-letter ISO code of the currency budget_amount is in, e.g. USD, EUR, GBP, TWD (\"NT$\"). A bare \"$\" or \"dollars\" without a country is USD. null if the text gives an amount but the currency is unclear, or gives no amount."},
         "oa_required": {"type": "boolean", "description": "true only if the author explicitly needs immediate open access"},
         "ai_usage": {"type": "string", "enum": ["none", "editing", "drafting", "unstated"], "description": "How AI was used in writing the paper: \"editing\" if AI only polished the authors' own wording (grammar, style, translation of their text), \"drafting\" if it wrote text, \"none\" ONLY if the author says that no AI was used, \"unstated\" otherwise. A paper ABOUT AI says nothing about this."},
@@ -51,9 +52,13 @@ PAPER_SCHEMA = {
         "manuscript_languages": {"type": ["array", "null"], "items": {"type": "string"}, "description": "English names of the languages the author will submit the manuscript in, ONLY when the text says so (e.g. \"the paper is in Chinese\", \"I can write in English or French\"); list every one it names. null when the text does not state it. The language the description itself is written in is NOT a statement: do not infer it from that."},
         "multilingual_venues": {"type": ["string", "null"], "description": "What the author wants done with journals that accept English AND other languages, ONLY when the text says so: \"exclude\" if it rules them out, \"last\" if it wants them after the rest, \"include\" if it says they are fine. null when the text is silent."},
         "venue_type": {"type": ["string", "null"], "description": "Which venue types the author will submit to, but ONLY when the text says so: \"journals\" if it rules conferences out (e.g. \"journals only\"), \"conferences\" if it rules journals out, \"either\" if it says both are fine. null when the text is silent. null leaves the constraint unapplied and the interface asks once; do not infer a preference from the subject matter."},
+        "call_topics": {"type": "array", "items": {"type": "string"}, "description": "Labels from the provided list of call labels that the paper's subject falls under, verbatim; empty if none fits"},
         "fields": {"type": "array", "items": {"type": "string"}, "description": "Which curated directories to search. Journals: psychology, hci, philosophy, education, ai-society (AI and technology studies, philosophy and sociology of technology), economics, management (organization studies and management), library-science (library and information science, digital libraries, scientometrics), communication (communication and media studies), sociology, anthropology, political-science, linguistics, game-studies (video-game and games research), cognitive-science, biology, medical, physics, multidisciplinary, qualitative-methods. Conferences (include these whenever conference proceedings are a plausible venue, which for HCI/ML/NLP work they usually are): conferences/hci, conferences/ml, conferences/nlp, conferences/data-mining. Prefer listing several over guessing one, and leave empty to search everything — a directory you omit is never seen by the user."},
     },
-    "required": ["topics", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
+    # What rules venues out is asked for by name: left optional, the small model
+    # skipped a budget and a length that the text gave.
+    "required": ["word_count", "character_count", "budget_amount", "budget_currency", "irb", "venue_type",
+                 "methodology_as_written", "topics", "subject_names", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
     "additionalProperties": False,
 }
 
@@ -228,6 +233,7 @@ def read_ai_use(value):
 
 _READERS = {
     "topics": read_list,
+    "subject_names": read_list,
     "methodology": read_text,
     "methodology_as_written": read_text,
     "word_count": read_length,
@@ -243,6 +249,7 @@ _READERS = {
     "manuscript_languages": read_languages,
     "multilingual_venues": read_multilingual,
     "venue_type": read_venue_type,
+    "call_topics": read_list,
     "fields": read_list,
 }
 assert set(_READERS) == set(PAPER_SCHEMA["properties"])
@@ -297,6 +304,8 @@ class Reading:
     budget: dict | None = None              # money.read_budget()
     method_as_written: str | None = None
     stated: set[str] = field(default_factory=set)  # fields the text gave a value for
+    call_topics: list[str] = field(default_factory=list)  # calls.LABELS, lower case
+    subject_names: list[str] = field(default_factory=list)  # as the text names them, in English
 
     def applied(self) -> list[dict]:
         """Every attribute read from the text that affects the result. `fields`
@@ -331,8 +340,12 @@ class Reading:
         return out
 
 
-def read_answer(raw) -> Reading:
-    """The model's answer to PAPER_SCHEMA as a Reading."""
+_IN_ENGLISH = re.compile(r"英文(?:來|所)?(?:撰寫|寫|稿|投稿|發表)|(?:written|write|manuscript|paper is) in English", re.IGNORECASE)
+
+
+def read_answer(raw, text: str = "") -> Reading:
+    """The model's answer to PAPER_SCHEMA as a Reading. The text itself settles
+    only the unit of a length, when the model names no language."""
     if not isinstance(raw, dict):
         raise providers.ModelError("empty", "extraction did not return an object")
     data = normalise(raw)
@@ -341,6 +354,11 @@ def read_answer(raw) -> Reading:
         old = read_number(unquote(raw["apc_budget"]))
         if old is not None and old is not UNREADABLE:
             data["budget_amount"], data["budget_currency"] = old, "USD"
+    languages = data["manuscript_languages"] or (["English"] if _IN_ENGLISH.search(text) else None)
+    if (languages and data["character_count"] and data["word_count"] is None
+            and not any("chinese" in name.lower() for name in languages)):
+        # "7,000 字, written in English": 字 counts the words of an English text.
+        data["word_count"], data["character_count"] = data["character_count"], None
     budget = money.read_budget(data["budget_amount"], data["budget_currency"])
     method = match_method(data["methodology"] or data["methodology_as_written"])
     paper = fit_score.Paper.from_dict({
@@ -361,4 +379,6 @@ def read_answer(raw) -> Reading:
     })
     return Reading(paper, data["venue_type"], budget,
                    data["methodology_as_written"] or data["methodology"],
-                   {k for k, v in data.items() if v is not None})
+                   {k for k, v in data.items() if v is not None},
+                   [t.lower() for t in data["call_topics"] or []],
+                   data["subject_names"] or [])

@@ -21,6 +21,7 @@ import model_status  # noqa: E402
 import money  # noqa: E402
 import providers  # noqa: E402
 import ratelimit  # noqa: E402
+import spend  # noqa: E402
 import usage  # noqa: E402
 
 COMPLETE = {"topics": ["Embodied Cognition"], "methodology": "interviews", "word_count": 8000,
@@ -53,6 +54,8 @@ class Fake:
 def fresh(monkeypatch):
     monkeypatch.setattr(main, "LIMITER", ratelimit.RateLimiter(per_hour=100, per_day=100, global_per_day=100))
     monkeypatch.setattr(main, "USAGE", usage.UsageCounter())
+    monkeypatch.setattr(main, "LEDGER", spend.Ledger(100))
+    monkeypatch.setattr(main, "CALLS_LEDGER", spend.Ledger(10, reserve=0.02, first_guess=0.001))
     monkeypatch.setattr(main, "MODEL_STATUS", model_status.ModelStatus())
 
 

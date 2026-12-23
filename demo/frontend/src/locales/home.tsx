@@ -92,9 +92,9 @@ export interface ShotFacts {
   date: string;
 }
 
-/** What the visitor starts from; the API's `start`. */
-export type StartingPoint = "paper" | "direction";
-export const STARTING_POINTS: StartingPoint[] = ["paper", "direction"];
+/** What the visitor starts from: the API's `start`, or a search for open calls (/api/calls). */
+export type StartingPoint = "paper" | "direction" | "calls";
+export const STARTING_POINTS: StartingPoint[] = ["paper", "direction", "calls"];
 
 /** The words that change with the starting point. The box itself does not. */
 interface StartText {
@@ -147,6 +147,7 @@ export interface HomeText {
   paperNote: (provider: string | null, advice: string) => ReactNode;
   working: string;
   findJournal: string;
+  findCalls: string;
   noscript: string;
   recommendationReady: string;
   readHeading: string;
@@ -349,7 +350,7 @@ export const HOME: Record<Lang, HomeText> = {
               Yes. The demo&apos;s model calls are billed to the maintainer personally, which is the only reason it is
               capped
               {limits
-                ? ` at ${limits.per_client_hourly_limit} searches an hour per person and ${limits.global_daily_limit} a day across everyone`
+                ? ` at ${limits.per_client_hourly_limit} searches an hour per person and ${limits.global_daily_limit} a day across everyone, within a monthly spending cap`
                 : ""}
               . There is no paid tier. The skill runs with no cap on your own key.
             </p>
@@ -454,6 +455,12 @@ export const HOME: Record<Lang, HomeText> = {
           "e.g. How people come to trust, or stop trusting, AI tools at work. Nothing written yet; I want to see where this kind of research is published.",
         advice: "A sentence or two is enough.",
       },
+      calls: {
+        choice: "I want open calls",
+        label: "The calls you are looking for",
+        placeholder: "e.g. Conferences on philosophy of mind or AI ethics with a deadline before the end of March.",
+        advice: "Name a subject, and a kind or a deadline if you have one.",
+      },
     },
     paperNote: (provider, advice) => (
       <>
@@ -464,6 +471,7 @@ export const HOME: Record<Lang, HomeText> = {
     ),
     working: "Working…",
     findJournal: "Find where to submit",
+    findCalls: "Find open calls",
     noscript:
       "The recommender needs JavaScript. The knowledge base itself is plain Markdown in the repository.",
     recommendationReady: "Recommendation ready",
@@ -476,7 +484,7 @@ export const HOME: Record<Lang, HomeText> = {
     noTopicMatchHeading: "No topic match found: listed on other criteria",
     nothingMatchesHeading: "None of these venues matches your topics",
     nothingMatchesNote:
-      "They are listed on other criteria only and may not suit your paper. Add topics to your description, or put them in other words, and search again.",
+      "No venue here has topics that match your paper, and the order below does not mean that a topic fits. Add the subject to your description, or name it differently, and search again.",
     topicReason: { none: "Listed topics do not match", "no-data": "No topic data" },
     disputedTag: "Disputed",
     evidencePct: (pct) => `${pct}% evidence`,
@@ -652,7 +660,7 @@ export const HOME: Record<Lang, HomeText> = {
             <summary>免費嗎？為什麼有上限？</summary>
             <p>
               免費。示範的模型呼叫由維護者個人付費，這是它設有上限的唯一原因
-              {limits ? `：每人每小時 ${limits.per_client_hourly_limit} 次搜尋，所有人合計每天 ${limits.global_daily_limit} 次` : ""}
+              {limits ? `：每人每小時 ${limits.per_client_hourly_limit} 次搜尋，所有人合計每天 ${limits.global_daily_limit} 次，另有每月花費上限` : ""}
               。沒有付費方案。skill 用你自己的金鑰跑，沒有上限。
             </p>
           </details>
@@ -750,6 +758,12 @@ export const HOME: Record<Lang, HomeText> = {
         placeholder: "例如：人在工作中怎麼開始信任、或不再信任 AI 工具。還沒動筆，想知道這類研究都發表在哪裡。",
         advice: "寫一兩句就夠。",
       },
+      calls: {
+        choice: "我想找徵稿",
+        label: "你想找的徵稿",
+        placeholder: "例如：三月底前截止、關於心靈哲學或 AI 倫理的研討會。",
+        advice: "寫出主題；有想要的類型或截止日也可以寫。",
+      },
     },
     paperNote: (provider, advice) => (
       <>
@@ -759,6 +773,7 @@ export const HOME: Record<Lang, HomeText> = {
     ),
     working: "處理中…",
     findJournal: "找投稿的地方",
+    findCalls: "找徵稿",
     noscript: "推薦功能需要 JavaScript。知識庫本身是儲存庫裡的純 Markdown。",
     recommendationReady: "推薦已就緒",
     readHeading: "我從你的描述讀到的內容",
@@ -769,7 +784,7 @@ export const HOME: Record<Lang, HomeText> = {
     topicMatchHeading: "主題相符",
     noTopicMatchHeading: "主題對不上或沒有主題資料，依其他條件列出",
     nothingMatchesHeading: "以下沒有一個對得上你的主題",
-    nothingMatchesNote: "它們只依其他條件列出，未必適合你的論文。請在描述中補上主題，或換個說法，再搜尋一次。",
+    nothingMatchesNote: "沒有找到主題相符的期刊，以下排序不代表主題適合。請在描述中補上主題，或換個說法，再搜尋一次。",
     topicReason: { none: "所列主題對不上", "no-data": "沒有主題資料" },
     disputedTag: "有爭議（Disputed）",
     evidencePct: (pct) => `證據 ${pct}%`,

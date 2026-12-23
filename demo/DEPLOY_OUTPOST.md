@@ -129,7 +129,11 @@ Two more small files are written beside `usage.json`. `global_requests.json`
 keeps the last day's count behind `GLOBAL_DAILY_LIMIT` (the minute of each
 request, no address), so that a restart does not hand out a new daily budget.
 `model_status.json` keeps when the language model last worked and last failed.
-Neither needs a setting.
+Neither needs a setting. `spend.json` (and `spend_calls.json`, when the calls
+search has its own key) keeps what the model calls cost this month, behind
+`MONTHLY_BUDGET_USD` and `CALLS_MONTHLY_BUDGET_USD`. If one of them cannot be
+read, searches stay off until it is repaired or removed: the amount already
+spent is then unknown.
 
 `TRUST_PROXY` is a **hop count**, and `1` is correct for the deployed
 topology (`client → Caddy`). It must become `2` if Cloudflare is ever put in
