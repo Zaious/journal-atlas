@@ -2,11 +2,13 @@
 
 Open calls: special issues, single rounds of a conference, workshops, summer
 schools, prizes. Each call is a record of facts with the address it was read
-from. Two sites are read: PhilEvents (philosophy, 2026-12-22) and WikiCFP
+from. Three sites are read: PhilEvents (philosophy, 2026-12-22), WikiCFP
 (2026-12-23, its categories for the fields the entries cover: philosophy,
 psychology, human-computer interaction, education, management and economics,
 law, politics and society, medicine and health, the humanities, information
-science, artificial intelligence).
+science, artificial intelligence) and the Call for Papers site of the
+University of Pennsylvania's Department of English (2026-12-23, literature and
+the humanities).
 
 A call is not an entry. The journal or the recurring conference has an entry
 under `skills/journal-atlas/references/journals/`; a call is something that
@@ -283,14 +285,14 @@ by name and say nothing for or against a venue), the registry's records of
 other types, and anything the title says about the event.
 
 On 2026-12-23, with the spine built on 2026-07-13 and the ROR dump of
-2026-12-14, the 975 records were: 13 `entry`, 286 `evidence`, 676 `unverified`.
+2026-12-14, the 1414 records were: 13 `entry`, 435 `evidence`, 966 `unverified`.
 
-- Of the 286, 56 name a journal found in the spine (24 by name, 32 by name and
+- Of the 435, 108 name a journal found in the spine (76 by name, 32 by name and
   address). 81 rest on the address of the call's own page: 73 on an
   institution's host (4 of them on a host a reviewer added), 7 on the ending of
   the domain alone, 1 on the site of a society; 12 of the 81 name a journal the
   spine does not hold or does not single out. 15 rest on a page of the host
-  that a reviewer found, and 134 on the listed host and nothing else.
+  that a reviewer found, and 231 on the listed host and nothing else.
 - The host's site was searched by hand on 2026-12-23 for the 153 calls that
   then rested on the listed host: a page was accepted for 15 and set aside for
   4 (one refused reading, one came back empty, one was a news item, one address
@@ -299,14 +301,16 @@ On 2026-12-23, with the spine built on 2026-07-13 and the ROR dump of
   host was missing from the registry's record of the institution: the own
   address of 4 is on a host that was then added, and nothing was found for the
   other 2.
-- Of the 676, 40 name a journal (34 names the spine does not hold, 3 one-word
-  names, 3 names that several journals share) and 636 name none. Of those 636,
-  606 have an address that showed nothing (a site of the event's own, a
-  society, a hosting service) and 30 have none; 596 have no listed host, and 21
+- Of the 966, 92 name a journal (82 names the spine does not hold, 5 one-word
+  names, 5 names that several journals share) and 874 name none. Of those 874,
+  605 have an address that showed nothing (a site of the event's own, a
+  society, a hosting service) and 269 have none; 681 have no listed host, and 110
   have neither an address nor a listed host.
 - Most of the unverified come from WikiCFP, which has no field for the host of
   an event: of the 603 records it added on 2026-12-23, 64 are `evidence` and
-  539 `unverified`.
+  539 `unverified`. The Pennsylvania site gives no address for a call, so its
+  records can rest on a name alone: of the 439 it added, 149 are `evidence`
+  (52 on the journal's name, 97 on the listed host, not searched by hand) and 290 `unverified`.
 - No series was a conference source in the spine.
 
 **How this is meant to be shown.** A page that lists calls shows the `entry`
@@ -404,6 +408,7 @@ stays a `standalone` call of kind `publication`.
 |---|---|---|---|---|
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
 | [WikiCFP](http://www.wikicfp.com) | aggregator | the categories listed in `cfp/sources/wikicfp.py` | Each category's list down to its row "Expired CFPs", and each open call's page. The site answers on http only. `robots.txt` disallows nothing for this reader and sets `Crawl-delay: 5`; the site's data page asks for at most one query every five seconds. Its terms set no limit on reading. Licensed CC BY-SA 3.0 | read, 2026-12-23 |
+| [Call for Papers, University of Pennsylvania](https://call-for-papers.sas.upenn.edu) | aggregator | literature, the humanities | The list of all posts and the list of each of its 41 categories; not each call's page, which adds only a contact's address. `robots.txt` disallows only the site's own machinery and sets `Crawl-delay: 60`. No terms of use were found on the site. The site has no field for an address of the call's own, for the dates of an event or for its place | read, 2026-12-23 |
 
 Looked at and not read, on 2026-12-23:
 
@@ -440,7 +445,21 @@ workshops, 44 calls of journals. By the site's subject headings, 380 of the 603
 are about artificial intelligence, 70 education, 64 management and economics,
 51 information, 48 the humanities and language, 27 medicine and health, 20 law,
 politics and society, 20 communication; a call can be in several. The dataset
-now holds 975 records: 13 linked to 10 entries.
+then held 975 records.
+
+Pennsylvania, first read 2026-12-23: 290 list pages, one a minute, none
+refused. Of 1,608 posts, 509 had a deadline that had not passed; 8 of those
+call for something else than papers (reviewers, staff, applicants, answers to a
+survey) and were left out. Of the 501 kept, 62 were joined to a call already
+here or posted twice on the site (19 pairs of titles by a reviewer), and 439
+records were added: 184 conferences and workshops, 109 calls of journals, 22 of
+books, 4 prizes, and 120 whose title does not say what they are for. The name
+field of a post holds a person as often as an institution: only a part that is
+plainly an institution, a society or a journal is kept, and everything else is
+dropped. Twenty of the 439, drawn at random, were
+compared with their page on the site: title, deadline and the name kept matched
+for all twenty. The site gives no address, so none was compared with the
+organizer's own page.
 
 What WikiCFP says is what somebody typed there, and it is not always what the
 organizer's page says. Twenty of the 603, drawn at random, were compared with
@@ -479,7 +498,9 @@ A run reads every list again and the page of each call that is new or whose
 deadline changed on the list; a call's page already in the cache is reused for
 30 days. The lists are a handful of requests, so the whole command is run
 weekly: that re-reads the calls near their deadline every week, which is when
-deadlines get extended. After a deadline passes, the call disappears from the
+deadlines get extended. The Pennsylvania site asks for a minute between
+requests: a run that reads its categories again takes over four hours, so it is
+read on its own (`--source upenn`), away from the others. After a deadline passes, the call disappears from the
 site's list and stays here as `expired`, with the last date it was read.
 
 `as_of` goes stale between runs. The validator warns, and does not fail, when
@@ -492,6 +513,9 @@ python skills/journal-atlas/scripts/collect_calls.py --dry-run  # read and print
 python skills/journal-atlas/scripts/collect_calls.py --no-read  # no network: statuses, links, candidates, verification
 python skills/journal-atlas/scripts/validate_calls.py
 ```
+
+Certificates are always verified. On a machine whose own list of root
+certificates is out of date, `--ca-file path/to/roots.pem` names another one.
 
 The summary a run prints has a line that counts the three verification
 statuses and what the evidence rests on, and two lines that say which spine and
