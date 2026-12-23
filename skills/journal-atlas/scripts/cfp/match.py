@@ -292,6 +292,10 @@ def guess_venue_name(title: str) -> tuple[str, str] | None:
             generic = name[0].norm in JOURNAL_WORDS | ARTICLES | {"international", "european"}
             if ":" in gap or (generic and re.search(r"[.–—-]", gap)):
                 name = segments[n - 1] + name
+        elif n > 0 and all(w.norm in JOURNAL_WORDS | ARTICLES | {"international"} for w in name) \
+                and ":" in title[segments[n - 1][-1].end:name[0].start]:
+            # "Machine Learning and Applications: An International Journal": these words are no name by themselves
+            name = segments[n - 1] + name
         return _surface(title, name), "journal-word"
     # "Discipline Filosofiche, XXXVII, 1, 2027: ...", "Social Lens (Volume 3, issue 2, 2026)":
     # a name followed by the number of an issue

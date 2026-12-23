@@ -3,6 +3,35 @@
   "note": "Names read from calls, for the editors of the entries to judge before any entry is written. found_by says how the name was read: 'field' (the site states it), 'marker' (next to 'special issue' and the like), 'journal-word' (a part of the title that calls itself a journal; the weakest), 'issue-number' (a name followed by the number of an issue), 'override' (set by a reviewer). 'verification' is what the ISSN spine holds for a journal of that name, where one was found (see the README). Nothing here creates an entry.",
   "journals": [
     {
+      "name": "Advances in Vision Computing: An International Journal",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-191951",
+          "title": "Advances in Vision Computing: An International Journal",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191951"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2349-2201",
+        "name": "Advances in Vision Computing An International Journal",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "AGATHEOS – European Journal for Philosophy of Religion",
       "found_by": [
         "journal-word",
@@ -88,6 +117,35 @@
       }
     },
     {
+      "name": "American Gothic Studies",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-204968",
+          "title": "Interviews Section-American Gothic Studies Journal",
+          "deadline": "2027-03-01",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204968"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "3066-1269",
+        "name": "American Gothic Studies",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "APA Studies on Feminism and Philosophy",
       "found_by": [
         "issue-number"
@@ -105,6 +163,51 @@
       "verification": {
         "status": "unverified",
         "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "Applied Sciences",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-204713",
+          "title": "Next-Generation Information Systems: Architectures, Methods, and Applications Regarding the Utilization of AI",
+          "deadline": "2027-05-20",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204713"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2076-3417",
+        "name": "Applied Sciences",
+        "publisher": "Multidisciplinary Digital Publishing Institute",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
       }
     },
     {
@@ -358,6 +461,54 @@
       }
     },
     {
+      "name": "Electronics",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-203083",
+          "title": "Special Issue on Applied Artificial Intelligence for Control Systems (Electronics, MDPI)",
+          "deadline": "2027-04-30",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203083"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "a one-word name is not matched without an address or an ISSN"
+      }
+    },
+    {
+      "name": "Er(r)go",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-204476",
+          "title": "Er(r)go journal next issue – 56 (1/2028) – plastic/plasticity/plasticness",
+          "deadline": "2027-03-15",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204476"
+          ]
+        },
+        {
+          "call": "wikicfp-204478",
+          "title": "Er(r)go journal next issue – 57 (2/2028) – evolution/technology/culture",
+          "deadline": "2027-09-15",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204478"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      }
+    },
+    {
       "name": "Ethics, Policy & Environment",
       "found_by": [
         "override"
@@ -440,6 +591,35 @@
       }
     },
     {
+      "name": "Health Informatics: An International Journal",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-194438",
+          "title": "Health Informatics: An International Journal",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194438"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2319-2046",
+        "name": "Health Informatics - An International Journal",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "History of Philosophy and Logical Analysis",
       "found_by": [
         "marker"
@@ -498,6 +678,683 @@
       }
     },
     {
+      "name": "International Journal in Foundations of Computer Science & Technology",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-191584",
+          "title": "International Journal in Foundations of Computer Science & Technology",
+          "deadline": "2026-12-27",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191584"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1839-7662",
+        "name": "International Journal in Foundations of Computer Science & Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Advanced Information Technology",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-192885",
+          "title": "International Journal of Advanced Information Technology",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192885"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2231-153X",
+        "name": "International Journal of Advanced Information Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Artificial Intelligence & Applications",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-191849",
+          "title": "International Journal of Artificial Intelligence & Applications - H Index - 41",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191849"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "0975-900X",
+        "name": "International Journal of Artificial Intelligence & Applications",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Chaos, Control, Modelling and Simulation",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-193037",
+          "title": "International Journal of Chaos, Control, Modelling and Simulation",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=193037"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2319-5398",
+        "name": "International Journal of Chaos Control Modelling and Simulation",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Computational Science and Information Technology",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-191647",
+          "title": "International Journal of Computational Science and Information Technology",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191647"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2320-7442",
+        "name": "International Journal of Computational Science and Information Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "The International Journal of Computational Science, Information Technology and Control Engineering",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-191400",
+          "title": "The International Journal of Computational Science, Information Technology and Control Engineering",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191400"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2394-7527",
+        "name": "International Journal of Computational Science Information Technology and Control Engineering",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Computer Graphics & Animation",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-191743",
+          "title": "International Journal of Computer Graphics & Animation",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191743"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2231-3281",
+        "name": "International Journal of Computer Graphics & Animation",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Computer Networks & Communications",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-195389",
+          "title": "International Journal of Computer Networks & Communications - Scopus, ERA Indexed, H Index - 40",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195389"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0974-9322",
+        "name": "International journal of Computer Networks & Communications",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Computer Science and Information Technology",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-192075",
+          "title": "International Journal of Computer Science and Information Technology - H-index 60",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192075"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "0975-3826",
+        "name": "International Journal of Computer Science and Information Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Computer Science, Engineering and Applications",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-191359",
+          "title": "International Journal of Computer Science, Engineering and Applications",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191359"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2230-9616",
+        "name": "International Journal of Computer Science Engineering and Applications",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Computer Science, Engineering and Information Technology",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-203478",
+          "title": "International Journal of Computer Science, Engineering and Information Technology",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203478"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2231-3117",
+        "name": "International Journal of Computer Science Engineering and Information Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Data Mining & Knowledge Management Process",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-199584",
+          "title": "International Journal of Data Mining & Knowledge Management Process",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199584"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2230-9608",
+        "name": "International Journal of Data Mining & Knowledge Management Process",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Education",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-200354",
+          "title": "International Journal of Education",
+          "deadline": "2026-12-27",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200354"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "several journals in the spine bear this name"
+      }
+    },
+    {
+      "name": "International Journal of Embedded Systems and Applications",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-194152",
+          "title": "International Journal of Embedded Systems and Applications",
+          "deadline": "2026-12-27",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194152"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1839-5171",
+        "name": "International Journal of Embedded Systems and Applications",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Game Theory and Technology",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-199977",
+          "title": "International Journal of Game Theory and Technology",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199977"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2455-0892",
+        "name": "International Journal of Game Theory and Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Information Sciences and Techniques",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-194649",
+          "title": "International Journal of Information Sciences and Techniques",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194649"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2249-1139",
+        "name": "International Journal of Information Sciences and Techniques",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Information Technology Convergence and services",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-195437",
+          "title": "International Journal of Information Technology Convergence and services",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195437"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "International Journal of Managing Information Technology",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-199893",
+          "title": "International Journal of Managing Information Technology",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199893"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "0975-5586",
+        "name": "International Journal of Managing Information Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "The International Journal of Managing Value and Supply Chains",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-194196",
+          "title": "The International Journal of Managing Value and Supply Chains",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194196"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "0976-979X",
+        "name": "International Journal of Managing Value and Supply Chains",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Mobile Network Communications & Telematics",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-192934",
+          "title": "International Journal of Mobile Network Communications & Telematics",
+          "deadline": "2026-12-27",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192934"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "1839-5678",
+        "name": "International Journal of Mobile Network Communications & Telematics",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Network Security & Its Applications",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-201562",
+          "title": "International Journal of Network Security & Its Applications - ERA Indexed, H Index - 52",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201562"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "0974-9330",
+        "name": "International Journal of Network Security & Its Applications",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Security, Privacy and Trust Management",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-195010",
+          "title": "International Journal of Security, Privacy and Trust Management",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195010"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2277-5498",
+        "name": "International Journal of Security Privacy and Trust Management",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Software Engineering & Applications",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-194120",
+          "title": "International Journal of Software Engineering & Applications - ERA Indexed, H Index 36",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194120"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "0975-9018",
+        "name": "International Journal of Software Engineering & Applications",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "International Journal of Ubiquitous Computing",
       "found_by": [
         "journal-word"
@@ -515,6 +1372,316 @@
       "verification": {
         "status": "unverified",
         "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "International Journal of Web & Semantic Technology",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-192578",
+          "title": "International Journal of Web & Semantic Technology",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192578"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "0975-9026",
+        "name": "International journal of Web & Semantic Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal on Bioinformatics & Biosciences",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-199582",
+          "title": "International Journal on Bioinformatics & Biosciences",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199582"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1839-9614",
+        "name": "International Journal on Bioinformatics & Biosciences",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal on Cloud Computing: Services and Architecture",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-195330",
+          "title": "International Journal on Cloud Computing: Services and Architecture",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195330"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2231-5853",
+        "name": "International Journal on Cloud Computing Services and Architecture",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal on Computational Science & Applications",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-202605",
+          "title": "International Journal on Computational Science & Applications",
+          "deadline": "2026-12-27",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202605"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2200-0011",
+        "name": "International Journal on Computational Science & Applications",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal on Cybernetics & Informatics",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-192996",
+          "title": "International Journal on Cybernetics & Informatics",
+          "deadline": "2026-12-31",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192996"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2277-548X",
+        "name": "International Journal on Cybernetics & Informatics",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal on Integrating Technology in Education",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-195298",
+          "title": "International Journal on Integrating Technology in Education",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195298"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2320-1886",
+        "name": "International Journal on Integrating Technology in Education",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal on Natural Language Computing",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-199502",
+          "title": "International Journal on Natural Language Computing",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199502"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2278-1307",
+        "name": "International Journal on Natural Language Computing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal on Soft Computing",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-199639",
+          "title": "International Journal on Soft Computing - H Index:26",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199639"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2229-6735",
+        "name": "International Journal on Soft Computing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal on Soft Computing, Artificial Intelligence and Applications",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-199700",
+          "title": "International Journal on Soft Computing, Artificial Intelligence and Applications",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199700"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2319-1015",
+        "name": "International Journal on Soft Computing Artificial Intelligence and Applications",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "James Baldwin Review",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-203695",
+          "title": "Call for Graduate Student Essays: Teaching Baldwin, Baldwin as Teacher",
+          "deadline": "2027-01-01",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203695"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2056-9203",
+        "name": "James Baldwin Review",
+        "publisher": "University of Manchester",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          }
+        ],
+        "as_of": "2026-07-13"
       }
     },
     {
@@ -558,6 +1725,51 @@
       }
     },
     {
+      "name": "JOURNAL OF CAUSAL INFERENCE",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-192088",
+          "title": "JOURNAL OF CAUSAL INFERENCE",
+          "deadline": "2026-12-31",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192088"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2193-3677",
+        "name": "Journal of Causal Inference",
+        "publisher": "De Gruyter",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Journal of Interdisciplinary Studies",
       "found_by": [
         "journal-word"
@@ -575,6 +1787,26 @@
       "verification": {
         "status": "unverified",
         "reason": "several journals in the spine bear this name"
+      }
+    },
+    {
+      "name": "Journal of Niche NLP",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-204085",
+          "title": "Inaugural Issue of Journal of Niche NLP",
+          "deadline": "2026-12-31",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204085"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
       }
     },
     {
@@ -632,6 +1864,26 @@
       }
     },
     {
+      "name": "Lexicography: Journal of ASIALEX",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-192441",
+          "title": "Lexicography: Journal of ASIALEX Special issue on Lexicography in Asia and Generative AI",
+          "deadline": "2027-02-28",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192441"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      }
+    },
+    {
       "name": "Lo Sguardo. Rivista di Filosofia",
       "found_by": [
         "override"
@@ -658,6 +1910,35 @@
       "verification": {
         "status": "unverified",
         "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "Machine Learning and Applications: An International Journal",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-199941",
+          "title": "Machine Learning and Applications: An International Journal",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199941"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2394-0840",
+        "name": "Machine Learning and Applications An International Journal",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
       }
     },
     {
@@ -800,6 +2081,71 @@
       "verification": {
         "status": "unverified",
         "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "On_Culture",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-203984",
+          "title": "Call for Abstracts for Issue 22 of On_Culture (Winter 2027): Darkness",
+          "deadline": "2027-01-15",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203984"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "Open Computer Science",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-192087",
+          "title": "OPEN COMPUTER SCIENCE",
+          "deadline": "2026-12-31",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192087"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2299-1093",
+        "name": "Open Computer Science",
+        "publisher": "De Gruyter",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
       }
     },
     {
@@ -1212,6 +2558,35 @@
           {
             "source": "norwegian-register",
             "level": "2"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Signal & Image Processing : An International Journal",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-195150",
+          "title": "Signal & Image Processing : An International Journal - H index - 33",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195150"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "0976-710X",
+        "name": "Signal & Image Processing An International Journal",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
           }
         ],
         "as_of": "2026-07-13"
