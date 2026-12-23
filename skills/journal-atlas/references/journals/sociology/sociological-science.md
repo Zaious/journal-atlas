@@ -106,6 +106,7 @@
 |--------|--------|
 | **Model** | Full OA, CC BY; authors retain copyright (https://society.sociologicalscience.com/journal-information) |
 | **APC (if OA chosen)** | Not an APC but a fee scheme (https://society.sociologicalscience.com/for-authors/fee-structure, read 2026-12-22): submission fee $45, which cannot be waived; publication fee by the rank of the most senior co-author: full professor $450, associate $225, assistant $75, students, post-docs and non-tenure-track $0, each plus $20 per 500 words ($15 per 500 words for the last group); $250 more if the invoice must be paid by other means than card, wire or ACH transfer. Publication fees are waived for authors from World Bank low-income and lower-middle-income countries |
+| **Submission fee** | USD 45, which cannot be waived ([source](https://society.sociologicalscience.com/for-authors/fee-structure), read 2026-12-22) |
 | **Gold OA offered?** | Yes, the only route |
 | **Read & Publish agreements** | Not applicable on the pages read; the page says it does not invoice institutions |
 
@@ -329,3 +330,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-22 | Publication status added: closed to submissions until 2027-01-04; links moved to the journal's new site; board, fees, review steps, file formats and abstract length brought in line with the new pages, and older facts marked with their archived copy. | @Zaious (AI-assisted) |
+| 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |

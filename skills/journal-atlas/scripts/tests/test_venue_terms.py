@@ -1,5 +1,6 @@
 """What an author has to know before submitting, as the entries state it."""
 import datetime as dt
+import json
 import re
 import sys
 from pathlib import Path
@@ -9,6 +10,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import fit_score  # noqa: E402
 import query_calls  # noqa: E402
+import site_manifest  # noqa: E402
 import venue_terms  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[4]
@@ -53,6 +55,22 @@ def test_the_entries_give_all_three_answers():
     assert {t["fee"]["pay"] for t in TERMS.values()} == {"yes", "no", None}
     assert {t["ai_text"] for t in TERMS.values()} == {"banned", "editing_only", "limited", None}
     assert TERMS["the-review-of-economic-studies"]["fee"]["pay"] == "yes"
+
+
+def test_the_card_of_every_entry_goes_by_the_same_answers(capsys):
+    """site_manifest.py feeds the card at the top of an entry's page. The words
+    of an entry can say "disclose it" first and the ban last, so the card opens
+    with the verdict, and a cell on fees or length is never cut."""
+    assert site_manifest.main() == 0
+    items = {item["slug"]: item for item in json.loads(capsys.readouterr().out)}
+    assert {slug: item["ai_text"] for slug, item in items.items()} == {slug: t["ai_text"] for slug, t in TERMS.items()}
+    assert items["behaviour-and-information-technology"]["ai_text"] == "banned"
+    for slug, item in items.items():
+        facts = {f["label"]: f for f in item["facts"]}
+        assert not item["ai_text"] or "AI policy" in facts, slug
+        assert facts.get("Submission fee", {}).get("value") == TERMS[slug]["fee"]["submission"], slug
+        assert not [f for f in ("Word limit", "Page limit", "Abstract", "APC") if facts.get(f, {}).get("more")], slug
+    assert items["journal-of-financial-economics"]["facts"][-1]["label"] != "Submission fee"
 
 
 def test_the_page_and_the_filters_refuse_ai_drafts_by_the_same_rules():

@@ -31,6 +31,7 @@
  *                           on its entry page, and no page that shows board
  *                           data marks anyone up as a schema.org Person
  */
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
 import { dirname, extname, join, relative } from "node:path";
@@ -459,6 +460,21 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
  * ids, same outside links, and in the Chinese one Chinese headings around text
  * that is marked as English. The list loads its filter under a hashed name.
  */
+const CALLS_PAGE = { en: "/calls/", "zh-Hant": "/zh-hant/calls/" };
+
+/** What every entry says about fees, length and AI, read afresh. */
+function venueTerms() {
+  const script = join(ROOT, "..", "..", "skills", "journal-atlas", "scripts", "venue_terms.py");
+  for (const exe of [process.env.PYTHON, "python3", "python", "py"].filter(Boolean)) {
+    try {
+      return JSON.parse(execFileSync(exe, [script, "--json"], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "inherit"] }));
+    } catch (e) {
+      if (e.code !== "ENOENT") throw e;
+    }
+  }
+  throw new Error("check-site: no Python interpreter found (set PYTHON)");
+}
+
 async function checkEntries({ LANGS }, generated) {
   const dir = join(ROOT, "..", "..", "skills", "journal-atlas", "references", "journals");
   const slugs = (await readdir(dir, { recursive: true })).filter((f) => f.endsWith(".md")).map((f) => f.split(/[\\/]/).pop().slice(0, -3));
@@ -482,6 +498,36 @@ async function checkEntries({ LANGS }, generated) {
       numbers: textOf(main.slice(main.indexOf("<article"), main.indexOf("</article>"))).match(/\d+/g)?.length,
     };
   };
+  // The card at the top of every entry says about AI drafts and submission fees
+  // what the calls page and its filter say: both are held to venue_terms.py.
+  const terms = venueTerms();
+  const verdicts = { en: ["Text drafted by AI: ", "not allowed", "not allowed; AI may only polish the language", "allowed only within limits", "this entry records no verdict; check the journal&#x27;s rules"], "zh-Hant": ["用 AI 起草：", "不可", "不可，AI 只准用來潤飾文字", "有限制", "條目沒有判定，請看期刊的規定"] };
+  const seen = {};
+  for (const slug of slugs) {
+    for (const lang of LANGS) {
+      const at = `${JOURNALS[lang]}${slug}/`;
+      const html = await read(join(DIST, at, "index.html"));
+      const card = html.match(/<dl class="entry-facts[\s\S]*?<\/dl>/)?.[0] ?? "";
+      const [lead, ...words] = verdicts[lang];
+      const { ai_text, fee } = terms[slug];
+      const want = words[{ banned: 0, editing_only: 1, limited: 2 }[ai_text] ?? 3];
+      const cell = card.match(/<dt>(?:AI policy|AI 規定)<\/dt><dd>([\s\S]*?)<\/dd>/)?.[1];
+      if (cell ? !cell.startsWith(`<strong class="fact-verdict">${lead}${want}</strong>`) : ai_text) fail(at, `the card does not open its AI cell with "${lead}${want}"`);
+      if (cell) seen[want] = (seen[want] ?? 0) + 1;
+      const asks = card.match(/<dt>(?:Submission fee|投稿費)<\/dt><dd>(?:<span lang="en">)?([^<]*)/)?.[1] ?? null;
+      if (asks !== fee.submission) fail(at, `the card says "${asks}" about a fee to submit; the calls page goes by "${fee.submission}"`);
+    }
+  }
+  if (Object.keys(seen).length !== 8) fail("/journals/", `the cards show ${Object.keys(seen).length} of 8 verdicts on AI drafts; the check above proves little`);
+  for (const lang of LANGS) {
+    const [lead, ...words] = verdicts[lang];
+    const html = await read(join(DIST, CALLS_PAGE[lang], "index.html"));
+    for (const [, slug, row] of html.matchAll(/<li class="call"[^>]*data-j="[^"]*"[^>]*>(?:(?!<\/ul>)[\s\S])*?\/journals\/([a-z0-9-]+)\/"((?:(?!<\/ul>)[\s\S])*)<\/ul>/g)) {
+      const said = textOf(row.replace(/<details>[\s\S]*?<\/details>/g, " "));
+      const verdict = { banned: 0, editing_only: 1, limited: 2 }[terms[slug]?.ai_text];
+      if (verdict !== undefined && !said.includes(`${lead.trim()} ${words[verdict]}`)) fail(CALLS_PAGE[lang], `${slug}: its call and its entry's card disagree on AI drafts`);
+    }
+  }
   for (const slug of slugs) {
     const [en, zh] = await Promise.all(LANGS.map((l) => read(join(DIST, JOURNALS[l], slug, "index.html"))));
     const [a, b] = [parts(en), parts(zh)];

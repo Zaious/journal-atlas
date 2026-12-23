@@ -428,6 +428,7 @@ export const FACT_LABELS: Record<string, string> = {
   "Page limit": "頁數上限",
   Abstract: "摘要",
   "Access model": "開放模式",
+  "Submission fee": "投稿費",
   APC: "刊登費（APC）",
   "First decision": "第一次決定",
   "Time to acceptance": "到接受的時間",

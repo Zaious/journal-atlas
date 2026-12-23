@@ -7,7 +7,7 @@
 > **論文的性質**：為本頁虛構。沒有人寫過或投過這篇論文。
 > **結果的性質**：取自當天的程式輸出與條目。這是一份走查，不是對話紀錄；條目更新後，結果會不同。
 
-作者有一篇篇幅不長的質性論文，沒有錢付出版費用。本頁依序走過三次變化：必須立即開放取用、第一本期刊拒稿、作者問起知識庫沒有涵蓋的領域。
+作者有一篇篇幅不長的質性論文，沒有錢付出版費用。本頁依序走過三次變化：必須立即開放近用、第一本期刊拒稿、作者問起知識庫沒有涵蓋的領域。
 
 ## 論文屬性
 
@@ -23,7 +23,7 @@
 ## 這個案例展示什麼
 
 - [x] **Soft Metadata 推薦**：候選期刊與背後的事實
-- [x] **條件改變的連鎖反應**：不花錢又要開放取用，會刪掉什麼
+- [x] **條件改變的連鎖反應**：不花錢又要開放近用，會刪掉什麼
 - [x] **拒稿後的走法**：沒有登錄後備鏈條時怎麼辦
 - [x] **誠實面對沒有涵蓋的領域**：護理期刊
 - [x] **比較**：三本期刊並列
@@ -42,14 +42,14 @@ python scripts/fit_score.py \
     --methodology qualitative --word-count 7000 --apc-budget 0
 ```
 
-排在前面的期刊裡，有三本主題符合、有一條不必付開放取用費用的途徑，而且已登錄的事實足以討論：
+排在前面的期刊裡，有三本主題符合、有一條不必付開放近用費用的途徑，而且已登錄的事實足以討論：
 
 | | Interacting with Computers | International Journal of Human-Computer Studies | Computer Supported Cooperative Work (CSCW) |
 |---|---|---|---|
 | 符合的主題（文章數） | Usability 366、Human-Technology Interaction 266 | Human-Technology Interaction 301、Usability 259 | Usability 146、Human-Technology Interaction 111 |
 | 篇幅 | 長篇論文建議 7,000–12,000 字 | 未訂上限 | 未登錄 |
-| 不選開放取用的費用 | 未登錄任何費用 | 無 | 未登錄任何費用 |
-| 開放取用的費用 | GBP 3,142 | USD 3,000 | USD 3,390 |
+| 不選開放近用的費用 | 未登錄任何費用 | 無 | 未登錄任何費用 |
+| 開放近用的費用 | GBP 3,142 | USD 3,000 | USD 3,390 |
 | 同儕審查 | 雙向匿名 | 單向匿名 | 單盲 |
 | 第一次答覆 | 三到五個月內回覆 | 25 天 | 17 天（中位數） |
 
@@ -66,11 +66,11 @@ python scripts/fit_score.py \
 
 條目沒說的事同樣重要：第一張表的三本期刊，審稿人如何看待訪談研究，都還標著 `(pending)`。這裡的符合，依據是主題、篇幅與費用，不是關於方法的證據。
 
-### 2. 補助單位要求立即開放取用
+### 2. 補助單位要求立即開放近用
 
 > **作者**：「補助單位要求文章在刊出當天就開放。預算還是零。」
 
-同一個指令加上 `--require-oa`，會刪掉 *International Journal of Human-Computer Studies* 與 *Computer Supported Cooperative Work*：它們登錄的立即開放取用途徑只有付費一種。
+同一個指令加上 `--require-oa`，會刪掉 *International Journal of Human-Computer Studies* 與 *Computer Supported Cooperative Work*：它們登錄的立即開放近用途徑只有付費一種。
 
 有一本主題符合的期刊，登錄為作者與讀者都免費：**Journal of Human-Technology Relations**。它收最多 10,000 字的研究論文，採雙向匿名審查。它的主題表很小（符合的主題只有 9 篇），所以要先讀它的收稿範圍與最近幾期。
 
@@ -83,7 +83,7 @@ python scripts/fit_score.py \
 三筆條目都還沒有後備鏈條，誠實的回答就是直說。另外有兩條路：
 
 - 回到第 1 步的名單。條件沒有變，另外兩本仍是候選。
-- 執行 `similar_journals.py`，但要小心解讀。以 *International Journal of Human-Computer Studies* 為目標，排第一的是 *Contemporary Educational Psychology*，因為出版社、開放取用模式與規模也計入。到第五名的 *Human-Computer Interaction*，才與這篇論文的主題相同。
+- 執行 `similar_journals.py`，但要小心解讀。以 *International Journal of Human-Computer Studies* 為目標，排第一的是 *Contemporary Educational Psychology*，因為出版社、開放近用模式與規模也計入。到第五名的 *Human-Computer Interaction*，才與這篇論文的主題相同。
 
 ### 4. 沒有涵蓋的領域
 
@@ -93,7 +93,7 @@ python scripts/fit_score.py \
 
 ## 重點
 
-- **預算比主題更能決定結果。** 還沒談到適不適合，零預算就已經刪掉最知名的幾個開放取用去處。
+- **預算比主題更能決定結果。** 還沒談到適不適合，零預算就已經刪掉最知名的幾個開放近用去處。
 - **免費刊登與立即開放是兩個問題。** 訂閱制期刊可以滿足前者，卻過不了後者。
 - **空白也是資訊。** 沒有關於訪談研究的紀錄，表示作者該去看最近幾期，不表示這個方法受歡迎或不受歡迎。
 - **費用欄要自己讀。** 幣別、定價與機構協議，不是一個篩選條件能解決的。

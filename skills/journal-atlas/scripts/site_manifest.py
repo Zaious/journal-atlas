@@ -21,6 +21,9 @@ Each item:
     facts         this venue's own submission facts, for the top of its page:
                   {label, value, links: [{text, url}], more} -- `links` are the
                   cell's sources, `more` says that the value was cut
+    ai_text       "banned" | "editing_only" | "limited" | null (the entry records
+                  none of them, which is not a permission): the same answer the
+                  calls page and its filter go by (venue_terms.py)
     abbreviation  from the Identity table, or null
     publication_status  {status, note} from the entry's banner, or null
     language_class  english-only | english-and-other | non-english | unverified
@@ -39,6 +42,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fit_score  # noqa: E402
+import venue_terms  # noqa: E402
 
 JOURNALS = Path(__file__).resolve().parent.parent / "references" / "journals"
 ISSN = re.compile(r"(?<![\d-])\d{4}-\d{3}[\dXx](?![\d-])")
@@ -155,6 +159,11 @@ KEY_FACTS = [
 ]
 
 
+# Never cut: what follows the first figure can change what an author pays or may
+# send (a second fee, a waiver, another page's limit).
+WHOLE = {"Word limit", "Page limit (submission)", "Abstract limit", "APC (if OA chosen)"}
+
+
 # "([source](URL), read 2026-12-22)": the note that says where a value is from.
 SOURCE_NOTE = re.compile(
     r"\s*\((?:sources?:?\s*)?((?:\[[^\]]+\]\([^)\s]+\)[\s,;]*(?:and\s+)?)+)(?:,?\s*(?:both\s+)?read\s+(\d{4}-\d{2}-\d{2}))?\)", re.I)
@@ -180,7 +189,7 @@ def abbreviation(value: str | None) -> str | None:
     return v
 
 
-def plain(value: str, limit: int = 300) -> str:
+def plain(value: str, limit: int | None = 300) -> str:
     """Markdown cell -> short plain text: source notes, URLs and emphasis
     dropped (source_links() has them), other link text kept. A long value is
     cut where a sentence or clause ends, so that no half statement is shown."""
@@ -194,7 +203,7 @@ def plain(value: str, limit: int = 300) -> str:
     v = re.sub(r"\(\s*[,;:]\s*", "(", re.sub(r"[\s,;:]+\)", ")", v))
     v = re.sub(r"\(\s+", "(", re.sub(r"\s+([).,;])", r"\1", v))
     v = re.sub(r"\s+", " ", v).strip(" ;,—-")
-    if len(v) > limit:
+    if limit and len(v) > limit:
         ends = [m.end() for m in re.finditer(r"[.;](?=\s)", v[:limit]) if m.end() >= 60
                 and v[:m.end()].count("(") == v[:m.end()].count(")")]
         v = (v[: ends[-1]].rstrip(";") if ends else v[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:(")) + " …"
@@ -213,7 +222,7 @@ def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
             if NO_VALUE.match(value) or value == template.get(label):
                 continue
             key = (section, label)
-            if key not in found and not ABSENCE.search(value[:90]) and (short := plain(value)):
+            if key not in found and not ABSENCE.search(value[:90]) and (short := plain(value, None if label in WHOLE else 300)):
                 found[key] = {"value": short, "links": source_links(value), "more": short.endswith("…")}
         elif h3 == "first-hand reports" and (v := _bullet_value(line)) and not NO_VALUE.match(v) and "pending" not in v.lower()[:20]:
             first_hand += 1
@@ -231,6 +240,15 @@ def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
     if first_hand:
         facts.append({"label": "First-hand reports", "value": f"{first_hand} in this entry"})
     return facts
+
+
+def with_submission_fee(facts: list[dict], fee: str | None) -> list[dict]:
+    """A fee to submit, before the APC: a card that says "APC: none" alone reads
+    as free. The amount is the one the calls page shows."""
+    if not fee:
+        return facts
+    at = next((i for i, f in enumerate(facts) if f["label"] == "APC"), len(facts))
+    return [*facts[:at], {"label": "Submission fee", "value": fee}, *facts[at:]]
 
 
 def identity_field(text: str, label: str) -> str | None:
@@ -259,6 +277,9 @@ def main() -> int:
         tier = fit_score.detect_tier(text).split(" ")[0]
         fields = substantive_fields(text, template)
         facts = key_facts(text, template)
+        enough = fields >= MIN_FIELDS and len(facts) >= MIN_FACTS
+        terms = venue_terms.terms_of(path)
+        facts = with_submission_fee(facts, terms["fee"]["submission"])
         languages = fit_score.submission_languages(text)
         status, status_note = fit_score.publication_status(text)
         items.append({
@@ -276,9 +297,10 @@ def main() -> int:
             "last_verified": verified.group(1) if verified else None,
             "fields": fields,
             "facts": facts,
+            "ai_text": terms["ai_text"],
             "language_class": fit_score.language_class(languages),
             "submission_languages": languages,
-            "indexable": tier in INDEXABLE_TIERS and fields >= MIN_FIELDS and len(facts) >= MIN_FACTS,
+            "indexable": tier in INDEXABLE_TIERS and enough,
         })
     json.dump(items, sys.stdout)  # ASCII, so no console encoding can break it
     return 0

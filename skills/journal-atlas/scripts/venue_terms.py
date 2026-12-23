@@ -68,7 +68,7 @@ def fee_terms(conditions: dict, journal: dict) -> dict:
         "pay": {True: "no", False: "yes", None: None}[conditions["no_fee"]],
         "route": route,
         "open_access": conditions["apc"] if conditions["apc"] != "0" else None,
-        "submission": conditions["submission_fee"],
+        "submission": (conditions["submission_fee"] or "").rstrip(",;") or None,
         "page": conditions["page_charge"],
         "asks_to_submit": {"charged": True, "none": False, None: None}[conditions["submission_fee_status"]],
     }

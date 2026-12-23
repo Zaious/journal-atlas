@@ -37,6 +37,8 @@ import remarkGfm from "remark-gfm";
 import { Layout } from "./components/Layout";
 import { MissingLine } from "./components/MissingLine";
 import { LANGS, LangContext, localePath, type Lang } from "./i18n";
+import type { Terms } from "./calls";
+import { CALLS } from "./locales/calls";
 import { FACT_LABELS, languageZh, localizeEntry, newReport, valueZh } from "./locales/entry";
 import { fieldLabel } from "./locales/home";
 import { INDEX_SCRIPT, ISSUES_URL, JOURNALS_PATH, SITE, type PageMeta } from "./site";
@@ -59,6 +61,8 @@ export interface ManifestEntry {
   fields: number;
   /** The venue's own submission facts, plain text, in display order. */
   facts: { label: string; value: string; links?: { text: string; url: string }[]; more?: boolean }[];
+  /** Whether the venue takes text drafted by AI: the calls page's answer (venue_terms.py). null: no verdict, not a permission. */
+  ai_text: Terms["ai_text"];
   abbreviation: string | null;
   /** From the entry's Publication status banner (fit_score.publication_status). */
   publication_status: { status: "ceased" | "closed" | "paused" | "dormant"; note: string | null } | null;
@@ -157,7 +161,7 @@ export function entryPage(e: ManifestEntry, lastmod: string | null, lang: Lang =
   const factLine = (n: number) =>
     e.facts
       .slice(0, n)
-      .map((f) => `${f.label}: ${clause(f.value)}`)
+      .map((f) => f.label === "AI policy" && e.ai_text ? aiVerdict(e, "en") : `${f.label}: ${clause(f.value)}`)
       .join(". ");
   const generic = `What ${short} expects from submissions, from its own pages and public sources. ${TIER_LINE.en[e.tier]}`;
   // What a reader needs first about a venue nobody can submit to is that.
@@ -353,6 +357,12 @@ function factValue(f: ManifestEntry["facts"][number], lang: Lang): { text: strin
   return zh ? { text: zh, own: true } : { text: f.value, own: false };
 }
 
+/** The conclusion above the entry's own words on AI, worded as on the calls page. */
+const aiVerdict = (e: ManifestEntry, lang: Lang) => {
+  const t = CALLS[lang];
+  return `${t.aiDraft}${lang === "en" ? " " : ""}${e.ai_text ? t.aiText[e.ai_text] : t.aiNoVerdict}`;
+};
+
 /** `lang="en"` for the English text on a page in another language. */
 const english = (lang: Lang) => (lang === "en" ? undefined : "en");
 
@@ -398,6 +408,7 @@ export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, 
                 <div key={f.label}>
                   <dt>{label}</dt>
                   <dd>
+                    {f.label === "AI policy" && <strong className="fact-verdict">{aiVerdict(e, lang)}</strong>}
                     {value.own ? value.text : <span lang="en">{value.text}</span>}
                     {!!f.links?.length && (
                       <span className="fact-sources">

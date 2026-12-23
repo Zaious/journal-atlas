@@ -104,6 +104,7 @@
 |--------|--------|
 | **Model** | Open access since 2014: all articles since 2014 are free on the journal website on publication; pre-2014 articles sit at Wiley Online Library for AAA members and institutional subscribers (https://journal.culanth.org/index.php/ca/about). Articles from 2023 are CC BY-NC 4.0 and authors retain copyright (submission-guidelines page) |
 | **APC (if OA chosen)** | None: "does not use article processing charges". Members of the Society support the journal through dues. Authors who are AAA members but not SCA members must join the SCA before review; authors who are not AAA members may pay a $25 submission fee instead; one SCA-member co-author removes the fee; hardship waivers can be requested; resubmissions are not charged (submission-guidelines page) |
+| **Submission fee** | USD 25 for authors who are not members of the American Anthropological Association; none with a co-author who is a member of the Society for Cultural Anthropology, and none for a resubmission; hardship waivers can be requested ([source](https://journal.culanth.org/index.php/ca/submission-guidelines), read 2026-11-23) |
 | **Gold OA offered?** | Yes, the only route |
 | **Read & Publish agreements** | Not applicable (no APC) |
 
@@ -327,3 +328,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |

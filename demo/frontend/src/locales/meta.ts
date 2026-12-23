@@ -85,7 +85,7 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
     glossary: {
       title: "SSCI、TSSCI、JCR 分區 Q1、APC 是什麼？投稿名詞解釋",
       description:
-        "SSCI、ESCI、TSSCI 差在哪？JCR 的 Q1 和 Scimago 的 Q1 為什麼不一樣？APC、鑽石與金色開放取用是什麼意思？關鍵規則附原始出處。",
+        "SSCI、ESCI、TSSCI 差在哪？JCR 的 Q1 和 Scimago 的 Q1 為什麼不一樣？APC、鑽石與金色開放近用是什麼意思？關鍵規則附原始出處。",
       navLabel: "名詞解釋",
     },
     contribute: {
