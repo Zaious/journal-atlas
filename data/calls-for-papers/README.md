@@ -2,8 +2,9 @@
 
 Open calls: special issues, single rounds of a conference, workshops, summer
 schools, prizes. Each call is a record of facts with the address it was read
-from. One site is read: PhilEvents (philosophy, 2026-12-22). A call is here only
-when something shows who is behind it: the rule is under "What gets in".
+from. Two sites are read: PhilEvents (philosophy, 2026-12-22) and the Call for
+Papers site of the University of Pennsylvania's Department of English
+(2026-12-23, literature and the humanities). A call is here only when something shows who is behind it: the rule is under "What gets in".
 
 A call is not an entry. The journal or the recurring conference has an entry
 under `skills/journal-atlas/references/journals/`; a call is something that
@@ -305,9 +306,9 @@ by name and say nothing for or against a venue), the registry's records of
 other types, and anything the title says about the event.
 
 On 2026-12-23, with the spine built on 2026-07-13 and the ROR dump of
-2026-12-14, the 230 records were: 13 `entry`, 217 `evidence`.
+2026-12-14, the 258 records were: 13 `entry`, 245 `evidence`.
 
-- Of the 217, 12 name a journal at level 1 or above in a register. 71 rest on an
+- Of the 245, 40 name a journal at level 1 or above in a register. 71 rest on an
   address: 56 on the address of the call's own page and 15 on a page of the host
   that a reviewer found. 134 rest on the listed host and nothing else.
 - The host's site was searched by hand on 2026-12-23 for the calls that rested
@@ -402,6 +403,7 @@ stays a `standalone` call of kind `publication`.
 | Site | Role | Field | How it is read | Status |
 |---|---|---|---|---|
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
+| [Call for Papers, University of Pennsylvania](https://call-for-papers.sas.upenn.edu) | aggregator | literature, the humanities | The list of all posts and the list of each of its 41 categories; not each call's page, which adds only a contact's address. `robots.txt` disallows only the site's own machinery and sets `Crawl-delay: 60`. No terms of use were found on the site. The site has no field for an address of the call's own, for the dates of an event or for its place | read, 2026-12-23 |
 
 Not used, as of 2026-12-23:
 
@@ -421,6 +423,16 @@ that stands only in the announcement's text is not read, so for such a call the
 stored date can be too late (3 such calls were seen in the 347 pages). Check the
 call's own page before relying on a deadline.
 
+Pennsylvania, first read 2026-12-23: 290 list pages, one a minute, none refused.
+Of 1,608 posts, 509 had a deadline that had not passed, and 8 of those call for
+something else than papers (reviewers, reviews, staff, applicants, answers to a
+survey). The site gives no address for a call, so what can show who is behind
+one is the journal it names: 28 calls of journals at level 1 or above were
+added, and 9 calls already here gained a second address. The other posts,
+calls for anthologies of fiction and poetry among them, are not in the dataset.
+The name field of a post holds a person as often as an institution: only a part
+that is plainly an institution, a society or a journal is kept.
+
 The reader (`skills/journal-atlas/scripts/cfp/fetch.py`) asks `robots.txt`
 first, waits at least 3 seconds between requests (5 by default, longer when
 the site's `robots.txt` sets a longer `Crawl-delay`), and keeps
@@ -438,7 +450,9 @@ A run reads every list again and the page of each call that is new or whose
 deadline changed on the list; a call's page already in the cache is reused for
 30 days. The lists are a handful of requests, so the whole command is run
 weekly: that re-reads the calls near their deadline every week, which is when
-deadlines get extended. After a deadline passes, the call disappears from the
+deadlines get extended. The Pennsylvania site asks for a minute between
+requests: a run that reads its categories again takes over four hours, so it is
+read on its own (`--source upenn`), away from the others. After a deadline passes, the call disappears from the
 site's list and stays here as `expired`, with the last date it was read.
 
 `as_of` goes stale between runs. The validator warns, and does not fail, when

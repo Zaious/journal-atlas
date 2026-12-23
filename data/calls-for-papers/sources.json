@@ -22,6 +22,22 @@
       }
     },
     {
+      "site": "upenn",
+      "role": "aggregator",
+      "home": "https://call-for-papers.sas.upenn.edu",
+      "read": "2026-12-23",
+      "status": "read",
+      "listings": 501,
+      "lists": {
+        "all": {
+          "listed": null,
+          "read": 509,
+          "set_aside": 8,
+          "pages_not_read": 0
+        }
+      }
+    },
+    {
       "site": "wikicfp",
       "role": "aggregator",
       "home": "http://www.wikicfp.com",

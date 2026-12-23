@@ -17,6 +17,7 @@ import datetime as dt
 import hashlib
 import json
 import re
+import ssl
 import time
 import urllib.error
 import urllib.parse
@@ -49,16 +50,23 @@ class FetchError(Exception):
     """The page could not be read for another reason (not found, server error, network)."""
 
 
-def http_get(url: str) -> tuple[int, str]:
-    """(status, text). Sends nothing but the User-Agent and Accept headers."""
+def http_get(url: str, context: ssl.SSLContext | None = None) -> tuple[int, str]:
+    """(status, text). Sends nothing but the User-Agent and Accept headers.
+    Certificates are always verified: against `context`, or against the system's list."""
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,*/*;q=0.5"})
     try:
-        with urllib.request.urlopen(request, timeout=60) as r:
+        with urllib.request.urlopen(request, timeout=60, context=context) as r:
             return r.status, r.read().decode(r.headers.get_content_charset() or "utf-8", "replace")
     except urllib.error.HTTPError as exc:
         return exc.code, exc.read().decode("utf-8", "replace")
     except OSError as exc:  # URLError, timeouts
         raise FetchError(f"{url}: {exc}") from None
+
+
+def http_get_with(ca_file: Path) -> Callable[[str], tuple[int, str]]:
+    """http_get that verifies against the root certificates in `ca_file` alone, for a machine whose own list is out of date."""
+    context = ssl.create_default_context(cafile=str(ca_file))
+    return lambda url: http_get(url, context)
 
 
 def looks_like_challenge(text: str) -> bool:

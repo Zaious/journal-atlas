@@ -189,7 +189,7 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 
 範例與每個命令會回傳什麼，見 [docs/zh-Hant/COMMANDS.md](docs/zh-Hant/COMMANDS.md#slash-commands)。
 
-有兩件事不用命令，直接問就好：只有方向、還沒有論文（「生成式 AI 與知識工作的研究都投去哪？」），以及開放中的徵稿（「三個月內截止的 AI 倫理特刊有哪些？」）。徵稿來自條目本身，以及 [PhilEvents](data/calls-for-papers/README.md)，每筆都附來源；claude.ai 與 ChatGPT 版只查條目。
+有兩件事不用命令，直接問就好：只有方向、還沒有論文（「生成式 AI 與知識工作的研究都投去哪？」），以及開放中的徵稿（「三個月內截止的 AI 倫理特刊有哪些？」）。徵稿來自條目本身，以及 [PhilEvents 與賓州大學英文系的徵稿站](data/calls-for-papers/README.md)，每筆都附來源；claude.ai 與 ChatGPT 版只查條目。
 
 ---
 
