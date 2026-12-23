@@ -154,8 +154,13 @@ try {
 }
 check("/calls/ lists calls, and /calls/data.json holds the same ones", listed > 0 && listed === records, `${listed} on the page, ${records} in the file`);
 // The page and its script are cached apart: the script must be the one the page was built with.
-const [callsScript, callsHash] = callsPage.text.match(/\/calls\.js\?v=([0-9a-f]{10})/) ?? [];
-const servedHash = callsScript && createHash("sha256").update((await get(base + callsScript)).text).digest("hex").slice(0, 10);
+// Right after a deploy some servers do not have the new file yet, so ask again.
+const [callsScript, callsHash] = callsPage.text.match(/\/assets\/calls-([0-9a-f]{10})\.js/) ?? [];
+let servedHash;
+for (let i = 0; callsScript && i < 6 && servedHash !== callsHash; i++) {
+  if (i) await new Promise((r) => setTimeout(r, 5000));
+  servedHash = createHash("sha256").update((await get(base + callsScript)).text).digest("hex").slice(0, 10);
+}
 check("/calls/ gets the filter it was built with", !!callsHash && servedHash === callsHash, `page ${callsHash}, served ${servedHash}`);
 
 const llms = await get(base + "/llms.txt");

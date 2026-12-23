@@ -364,7 +364,7 @@ async function checkEmailOff() {
  * and the verification rule inside the entry allows denials (see NEGATED).
  */
 const INDEX_FILTER = '<script src="/journals-filter.js" defer></script>';
-const CALLS_SCRIPT = /<script src="\/calls\.js\?v=([0-9a-f]{10})" defer><\/script>/;
+const CALLS_SCRIPT = /<script src="\/assets\/calls-([0-9a-f]{10})\.js" defer><\/script>/;
 const isCalls = (path) => path.replace("/zh-hant/", "/") === "/calls/";
 
 async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LANG }, generated) {
@@ -464,8 +464,10 @@ async function checkCalls({ LANGS }, generated) {
     for (const c of want) for (const s of c.sources) if (!links.has(s.url)) fail(page.path, `${c.id} does not link its source ${s.url}`);
     const list = html.slice(html.indexOf('id="sources"'));
     for (const s of sites) if (!list.includes(`href="${s.home}"`) || !list.includes(s.read)) fail(page.path, `the source list lacks ${s.site} or its read date`);
-    const version = createHash("sha256").update(await readFile(join(DIST, "calls.js"))).digest("hex").slice(0, 10);
-    if (html.match(CALLS_SCRIPT)?.[1] !== version) fail(page.path, `does not load /calls.js under the hash of its content (${version})`);
+    const version = html.match(CALLS_SCRIPT)?.[1];
+    const script = version && (await readFile(join(DIST, "assets", `calls-${version}.js`)).catch(() => null));
+    if (!script || createHash("sha256").update(script).digest("hex").slice(0, 10) !== version) fail(page.path, "does not load calls.js under the hash of its content");
+    if (await exists(join(DIST, "calls.js"))) fail("/calls.js", "is still served under a name that does not change with its content");
     // What a row says about drafts and what the filter goes by must agree.
     const refuses = page.path === "/calls/" ? "not allowed" : "不可";
     for (const [, tag, row] of html.matchAll(/<li class="call"([^>]*)>([\s\S]*?)<p class="call-links">/g)) {

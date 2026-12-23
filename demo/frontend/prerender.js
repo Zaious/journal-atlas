@@ -39,7 +39,7 @@
  * into dist-ssr/. scripts/check-site.mjs then inspects what was written.
  */
 import { execFileSync } from "node:child_process";
-import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, writeFile, rename } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -288,6 +288,7 @@ for (const lang of LANGS) {
   generated.push(page);
 }
 await writeFile(join(DIST, "calls", "data.json"), JSON.stringify(calls));
+await rename(join(DIST, "calls.js"), join(DIST, CALLS_SCRIPT));
 console.log(`prerender: ${calls.calls.length} open calls for papers and ${entryCalls.length} from the entries`);
 
 const newest = [...dates.values()].sort().at(-1) ?? null;

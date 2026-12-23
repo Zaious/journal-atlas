@@ -82,7 +82,9 @@ const SECURITY_HEADERS = {
 
 function cacheControl(url, response) {
   const type = response.headers.get("content-type") || "";
-  if (response.status >= 400) return "no-cache";
+  // Not even for a moment: during a deploy a new file is a 404 on the servers
+  // that still have the last one, and the next request must ask again.
+  if (response.status >= 400) return "no-store";
   if (url.pathname.startsWith("/assets/")) return "public, max-age=31536000, immutable";
   if (type.includes("text/html")) return "public, max-age=0, must-revalidate";
   return "public, max-age=3600";
