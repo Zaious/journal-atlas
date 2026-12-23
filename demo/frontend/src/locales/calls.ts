@@ -183,7 +183,7 @@ export const CALLS: Record<Lang, CallsText> = {
     readOn: (day) => `${day} 讀取`,
     saysDeadline: (day) => `上面寫 ${day}`,
     calendar: "把截止日加入行事曆",
-    entry: "這個發表管道在本站有條目（英文頁面）",
+    entry: "這個發表管道在本站有條目",
     specialIssue: "特刊",
     nextDate: "最近的日期：",
     venuePage: "期刊或研討會官方頁",

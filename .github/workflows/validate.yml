@@ -227,3 +227,8 @@ jobs:
       - name: Build
         working-directory: demo/frontend
         run: npm run build
+
+      # The built pages in the runner's Chrome, translated the way the browser does it.
+      - name: Pages under a browser translation
+        working-directory: demo/frontend
+        run: npm run check:translate

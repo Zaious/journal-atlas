@@ -14,9 +14,8 @@ interface LayoutText {
   brandTag: string;
   source: string;
   sourceHint: string;
-  /** The link to the English-only entry pages; the hint says so on the Chinese side. */
+  /** The link to the entry pages, which exist in English only and say so at the top (src/journals.tsx). */
   journals: string;
-  journalsHint: string;
   /** The list of open calls for papers. */
   calls: string;
   switchLabel: string;
@@ -24,6 +23,10 @@ interface LayoutText {
   supportAside: string;
   footerAria: string;
   footerLinks: { about: string; ai: string; glossary: string; boards: string; contribute: string; privacy: string; status: string; source: string; report: string };
+  /** The first line of every footer: what the site cannot promise, and how to help. */
+  invite: (lang: Lang) => ReactNode;
+  /** Beside a list or a result, for what is not in it (components/MissingLine.tsx). */
+  missing: Record<"call" | "venue", { ask: string; link: string }>;
   declarations: (lang: Lang) => ReactNode;
 }
 
@@ -35,7 +38,6 @@ export const LAYOUT: Record<Lang, LayoutText> = {
     source: "GitHub",
     sourceHint: " (opens GitHub)",
     journals: "Journals",
-    journalsHint: "",
     calls: "Calls for papers",
     switchLabel: "Switch to English",
     support: SITE.supportLabel,
@@ -51,6 +53,16 @@ export const LAYOUT: Record<Lang, LayoutText> = {
       status: "Status",
       source: "Source and knowledge base",
       report: "Report something wrong",
+    },
+    invite: (lang) => (
+      <>
+        This site cannot hold every journal and call for papers, or keep each one current; go by the official page
+        before you submit. <a href={localePath(lang, "/contribute/")}>If something is missing or wrong, please tell us</a>.
+      </>
+    ),
+    missing: {
+      call: { ask: "Is a call missing?", link: "Tell us" },
+      venue: { ask: "Is a journal or conference missing?", link: "Tell us" },
     },
     declarations: (lang) => (
       <>
@@ -95,7 +107,6 @@ export const LAYOUT: Record<Lang, LayoutText> = {
     source: "GitHub",
     sourceHint: "（在 GitHub 開啟）",
     journals: "期刊",
-    journalsHint: "（英文頁面）",
     calls: "徵稿",
     switchLabel: "切換為繁體中文",
     support: "請我喝杯咖啡",
@@ -111,6 +122,16 @@ export const LAYOUT: Record<Lang, LayoutText> = {
       status: "狀態",
       source: "原始碼與知識庫",
       report: "回報錯誤",
+    },
+    invite: (lang) => (
+      <>
+        這裡收不完所有期刊和徵稿，也無法隨時更新；投稿前請以官方頁為準。
+        <a href={localePath(lang, "/contribute/")}>發現缺漏或錯誤，歡迎告訴我們</a>。
+      </>
+    ),
+    missing: {
+      call: { ask: "少了哪個徵稿？", link: "告訴我們" },
+      venue: { ask: "少了哪本期刊或哪個研討會？", link: "告訴我們" },
     },
     declarations: (lang) => (
       <>

@@ -28,6 +28,7 @@ import { renderToStaticMarkup, renderToString } from "react-dom/server";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { Layout } from "./components/Layout";
+import { MissingLine } from "./components/MissingLine";
 import { LangContext } from "./i18n";
 import { ISSUES_URL, JOURNALS_PATH, SITE, type PageMeta } from "./site";
 import { slugify } from "./slug";
@@ -260,6 +261,19 @@ function Frame({ page, children }: { page: PageMeta; children: ReactNode }) {
   );
 }
 
+/** These pages exist in English only, and the Chinese pages link here: say so, with the way back. */
+const IN_ENGLISH = (
+  <p className="in-english">
+    <span lang="zh-Hant">
+      條目以英文撰寫。
+      <a href="/zh-hant/" hrefLang="zh-Hant">
+        回到中文站
+      </a>
+    </span>{" "}
+    · Entries are in English.
+  </p>
+);
+
 const TOOL_LINK = <a href="/">Have an abstract? See which journals fit it</a>;
 
 /**
@@ -272,6 +286,7 @@ export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, 
   return renderToString(
     <Frame page={page}>
       <div className="prose entry-head">
+        {IN_ENGLISH}
         <h1>{e.name}</h1>
         {e.publication_status && (
           <p className="entry-status">
@@ -359,6 +374,7 @@ export function renderIndexPage(page: PageMeta, entries: ManifestEntry[]): strin
   return renderToString(
     <Frame page={page}>
       <article className="prose journals-index">
+        {IN_ENGLISH}
         <h1>All journals and conferences</h1>
         <p className="lede">
           Every entry in the knowledge base, by field. Each page is the entry&apos;s Markdown file, rendered; the
@@ -399,6 +415,7 @@ export function renderIndexPage(page: PageMeta, entries: ManifestEntry[]): strin
           </div>
           <p id="index-count" role="status" />
         </form>
+        <MissingLine what="venue" />
         <ul>
           <li>{TIER_LINE.Sourced}</li>
           <li>{TIER_LINE["AI-Researched"]}</li>

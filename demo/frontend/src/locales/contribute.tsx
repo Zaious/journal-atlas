@@ -15,6 +15,8 @@ export interface ContributeText {
   venueHint: string;
   message: string;
   messageHint: Record<Kind, string>;
+  /** In place of messageHint.other when the form was opened from a list of calls. */
+  callHint: string;
   evidence: string;
   evidenceHint: string;
   contact: string;
@@ -60,6 +62,7 @@ export const CONTRIBUTE: Record<Lang, ContributeText> = {
       new_venue: "Its name, its field, and why it belongs here.",
       other: "Anything about the knowledge base or the site.",
     },
+    callHint: "The call that is missing or wrong: its name, its deadline and the address of its official page.",
     evidence: "Where and when",
     evidenceHint: "A link, a date, or how you know: for example “my submission, March 2026” or the journal's guidelines page.",
     contact: "Contact",
@@ -103,6 +106,7 @@ export const CONTRIBUTE: Record<Lang, ContributeText> = {
       new_venue: "它的名稱、領域，以及為什麼該收錄。",
       other: "任何關於知識庫或本站的事。",
     },
+    callHint: "缺少或有誤的徵稿：名稱、截止日，以及官方頁的網址。",
     evidence: "出處與時間",
     evidenceHint: "一個連結、一個日期，或你怎麼知道的：例如「我 2026 年 3 月的投稿」或該刊的投稿須知頁面。",
     contact: "聯絡方式",

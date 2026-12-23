@@ -21,14 +21,22 @@ export const PRERENDERED: Record<string, string | undefined> = {};
  */
 export const SERVER_COMPONENTS: { ContributeForm?: ComponentType } = {};
 
+/** Read once per page: a page rebuilt after an error has no markup left to read. */
+const inPage = new Map<string, string | undefined>();
+
+function fromPage(selector: string): string | undefined {
+  if (!inPage.has(selector)) inPage.set(selector, document.querySelector(selector)?.innerHTML);
+  return inPage.get(selector);
+}
+
 /** The build-time markup for `key`, or the client's copy of it in the DOM. */
 export function prerendered(key: string, selector: string): string {
   if (typeof document === "undefined") return PRERENDERED[key] ?? "";
-  return document.querySelector(selector)?.innerHTML ?? "";
+  return fromPage(selector) ?? "";
 }
 
 /** Whether a build-time block exists: on the server from the table, in the browser from the page. */
 export function hasPrerendered(key: string, selector: string): boolean {
   if (typeof document === "undefined") return Boolean(PRERENDERED[key]);
-  return document.querySelector(selector) !== null;
+  return fromPage(selector) !== undefined;
 }

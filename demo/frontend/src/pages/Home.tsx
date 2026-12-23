@@ -20,6 +20,7 @@ import { SearchMeter } from "../components/SearchMeter";
 import { UsedUp, isUsedUp } from "../components/UsedUp";
 import { VersionLine } from "../components/VersionLine";
 import { useLang } from "../i18n";
+import { useKept } from "../kept";
 import { HOME, STARTING_POINTS, fieldLabel, type HomeText, type StageName, type StageStatus, type StartingPoint } from "../locales/home";
 import { RESULTS, type Conditions, type Failure } from "../locales/results";
 
@@ -210,8 +211,8 @@ export default function Home() {
   const r = RESULTS[lang];
   const labels = m.stageLabels(coverage?.total ?? null);
 
-  const [start, setStart] = useState<StartingPoint>("paper");
-  const [paperText, setPaperText] = useState("");
+  const [start, setStart] = useKept<StartingPoint>("start", "paper");
+  const [paperText, setPaperText] = useKept("paper-text", "");
   const [running, setRunning] = useState(false);
   const [stages, setStages] = useState(IDLE);
   const [search, setSearch] = useState<SearchState>(NO_RESULTS);
