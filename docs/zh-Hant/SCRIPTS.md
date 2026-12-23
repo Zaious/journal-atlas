@@ -12,6 +12,7 @@ Scripts 在 `skills/journal-atlas/scripts/`，需要 Python 3.10 以上，MIT �
 | `query_journals.py` | 依條件篩選：出版商、OA 模式、費用、h-index、分區、AI 預先許可、禁售期、接受的方法、投稿語言、字數上限或中文字數上限 | `--field psychology --publisher Sage --min-word-limit 10000` |
 | `fit_score.py` | 替一篇論文排序刊物：先套硬性條件，再加權計分。主題占該刊文章的十分之一，或達到 500 篇，就得滿分；文章數少的表格，分數會接近中間值。至少有一個主題相符的刊物排在前面（[設定方式](../status/TOPIC_SHARE_2026-12.md)） | `--topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000` |
 | `similar_journals.py` | 依八個維度找與某刊相似的刊物 | `--target behaviour-and-information-technology --top-n 5` |
+| `query_calls.py` | 依主題與截止日查詢開放中的徵稿，並列出每筆的來源，以及背後的主辦單位或期刊查證到什麼程度 | `--words "generative AI,human-AI" --within-days 90` |
 | `related_papers.py` | 某刊中符合關鍵字的論文，取自 OpenAlex | `--journal JMIR --keywords "nurses,scheduling"` |
 | `topic_trend_scan.py` | 某刊在各 OpenAlex 主題下發表了多少篇；指定的關鍵字有沒有出現 | `--issn 0144-929X --keywords "nurses"` |
 

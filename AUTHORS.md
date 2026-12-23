@@ -57,7 +57,7 @@ For human-readable citation, the paper:
 
 The project itself:
 
-> Lee, M.-H. (2026). *Journal Atlas: A Community-Maintained Knowledge Base of Academic Journal Fit Metadata*. ChronicleCore AI Agent Team. https://doi.org/10.5281/zenodo.22272330
+> Lee, M.-H. (2026). *Journal Atlas: An Open Knowledge Base of Academic Journal Fit Metadata*. ChronicleCore AI Agent Team. https://doi.org/10.5281/zenodo.22272330
 
 That DOI follows the newest release. Which DOI to use for the state the paper reports: [README, Published version](README.md#published-version).
 
