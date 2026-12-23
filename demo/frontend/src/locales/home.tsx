@@ -57,19 +57,6 @@ export function fieldLabel(lang: Lang, f: CoverageField): string {
   return lang === "zh-Hant" ? (FIELD_ZH[f.field] ?? f.label) : f.label;
 }
 
-/** The field of a call: the entry's folder, without "conferences/". */
-export function callFieldLabel(lang: Lang, field: string): string {
-  const own: Record<string, [string, string]> = {
-    "ai-society": ["AI and society", "AI 與社會"],
-    hci: ["Human-computer interaction", "人機互動（HCI）"],
-    ml: ["Machine learning", "機器學習"],
-    nlp: ["Natural language processing", "自然語言處理"],
-    "data-mining": ["Data mining", "資料探勘"],
-  };
-  if (own[field]) return own[field][lang === "en" ? 0 : 1];
-  return lang === "en" ? field.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase()) : (FIELD_ZH[field] ?? field);
-}
-
 function coreLabel(lang: Lang, c: Coverage): string {
   return lang === "zh-Hant" ? (CORE_LABEL_ZH[c.core_label] ?? c.core_label) : c.core_label;
 }

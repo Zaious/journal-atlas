@@ -1,5 +1,5 @@
-import type { Call, EntryCall, Terms } from "../calls";
-import { siteName } from "../calls";
+import type { Area, Call, EntryCall, Submit, Terms } from "../calls";
+import { areaOf, siteName } from "../calls";
 import { useLang } from "../i18n";
 import { CALLS } from "../locales/calls";
 import { JOURNALS_PATH, SITE } from "../site";
@@ -36,43 +36,42 @@ function CallTerms({ terms }: { terms: Terms | null | undefined }) {
 }
 
 /** What public/calls.js filters by. */
-const filterData = (terms: Terms | null | undefined, field?: string | null) => ({
-  "data-f": terms?.field ?? field ?? "",
+const filterData = (terms: Terms | null | undefined, area: Area | null, submit?: Submit | null) => ({
+  "data-a": area ?? "",
+  "data-s": submit ?? "",
   "data-p": terms?.publisher ?? "",
   "data-pay": terms?.fee.pay ?? "",
   "data-ai": terms?.ai_text ?? "",
 });
 
 /** One special issue, read on the journal's own page. */
-function SpecialIssue({ call }: { call: Call }) {
+function SpecialIssue({ call }: { call: EntryCall }) {
   const t = CALLS[useLang()];
-  const source = call.sources[0];
+  const page = `${JOURNALS_PATH}${call.entry}/`;
+  const url = call.urls[0] ?? SITE.url + page;
   return (
-    <li className="call" data-d={call.deadline} data-k={call.kind} {...filterData(call.terms, call.field)}>
+    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms))}>
       <p className="call-title">
         <strong lang="en">{call.title}</strong>
       </p>
       <p>
-        {call.venue ? (
-          <a href={`${JOURNALS_PATH}${call.venue}/`} target="_blank" lang="en">
-            {call.venueName}
-          </a>
-        ) : (
-          <span lang="en">{call.venueName}</span>
-        )}
+        <a href={page} target="_blank" lang="en">
+          {call.venue}
+        </a>
         {call.terms?.publisher && ` · ${call.terms.publisher}`}
       </p>
       <p className="call-deadline">
-        {t.deadline} <time dateTime={call.deadline}>{call.deadline}</time>
-        {call.extended && ` (${t.extended})`} <DaysLeft date={call.deadline} />
+        {call.due ? t.dueFor[call.due] : t.deadline} <time dateTime={call.next_date}>{call.next_date}</time> <DaysLeft date={call.next_date} />
       </p>
       <CallTerms terms={call.terms} />
       <p className="call-links">
-        <a href={call.official ?? source.url} target="_blank" rel="noreferrer">
-          {t.journalPage}
-        </a>
-        <span>({t.readOn(source.read)})</span>
-        <CalendarButton id={call.id} title={`${t.deadline}: ${call.title}`} date={call.deadline} url={call.official ?? source.url} />
+        <span>
+          <a href={url} target="_blank" rel="noreferrer">
+            {call.urls[0] ? t.journalPage : t.seeEntry}
+          </a>
+          {call.read && ` (${t.readOn(call.read)})`}
+        </span>
+        <CalendarButton id={`entry-${call.id ?? call.entry}`} title={`${call.title} (${call.venue})`} date={call.next_date} url={url} />
       </p>
     </li>
   );
@@ -85,12 +84,11 @@ function SpecialIssue({ call }: { call: Call }) {
  */
 export function CallItem({ call }: { call: Call }) {
   const t = CALLS[useLang()];
-  if (call.own && call.kind === "journal") return <SpecialIssue call={call} />;
   const dates = call.start && (call.end && call.end !== call.start ? `${call.start} – ${call.end}` : call.start);
   const event = [call.organizer, call.place, call.mode && t.modes[call.mode], dates].filter(Boolean).join(" · ");
   const venue = call.venueName && !call.title.includes(call.venueName) ? call.venueName : null;
   return (
-    <li className="call" data-d={call.deadline} data-k={call.kind} {...filterData(call.terms, call.field)}>
+    <li className="call" data-d={call.deadline} {...filterData(call.terms, call.area, call.submit)}>
       <p className="call-title">
         <span className="entry-tier">{t.kinds[call.kind]}</span> <strong lang="en">{call.title}</strong>
       </p>
@@ -99,6 +97,13 @@ export function CallItem({ call }: { call: Call }) {
         {call.extended && ` (${t.extended})`} <DaysLeft date={call.deadline} />
       </p>
       {(venue || event) && <p>{[venue, event].filter(Boolean).join(" · ")}</p>}
+      {call.kind === "journal" ? (
+        call.terms && <CallTerms terms={call.terms} />
+      ) : (
+        <p>
+          <strong>{t.submitLabel}</strong> {call.submit ? t.submit[call.submit] : t.submitUnknown}
+        </p>
+      )}
       {call.topics.length > 0 && (
         <p>
           {t.subjects} <span lang="en">{call.topics.join(", ")}</span>
@@ -158,10 +163,11 @@ const TEXT_CHARS = 320;
 /** What an entry records about its own venue, from the venue's official page. */
 export function EntryCallItem({ call }: { call: EntryCall }) {
   const t = CALLS[useLang()];
+  if (call.title) return <SpecialIssue call={call} />;
   const page = `${JOURNALS_PATH}${call.entry}/`;
   const text = call.text.length > TEXT_CHARS ? `${call.text.slice(0, TEXT_CHARS).replace(/\s+\S*$/, "")} …` : call.text;
   return (
-    <li className="call" data-d={call.next_date} data-k={call.kind === "conference" ? "conference" : "journal"} {...filterData(call.terms)} data-entry="">
+    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms))} data-entry="">
       <p className="call-title">
         <span className="entry-tier">{call.kind === "conference" ? t.kinds.conference : t.specialIssue}</span>{" "}
         <strong lang="en">{call.venue}</strong>

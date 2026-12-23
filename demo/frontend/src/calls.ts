@@ -35,6 +35,45 @@ export interface Terms {
   ai_text: "banned" | "limited" | null;
 }
 
+/** The subject areas a reader picks from, in the order shown. */
+export const AREAS = ["biomed", "engineering", "computing", "humanities-social", "business-economics", "education", "multidisciplinary"] as const;
+export type Area = (typeof AREAS)[number];
+const AREA_OF_FIELD: Record<string, Area> = {
+  medical: "biomed",
+  biology: "biomed",
+  physics: "engineering",
+  hci: "computing",
+  ml: "computing",
+  nlp: "computing",
+  "data-mining": "computing",
+  "ai-society": "computing",
+  "game-studies": "computing",
+  "library-science": "computing",
+  philosophy: "humanities-social",
+  psychology: "humanities-social",
+  "cognitive-science": "humanities-social",
+  sociology: "humanities-social",
+  anthropology: "humanities-social",
+  "political-science": "humanities-social",
+  communication: "humanities-social",
+  linguistics: "humanities-social",
+  "qualitative-methods": "humanities-social",
+  economics: "business-economics",
+  management: "business-economics",
+  education: "education",
+  multidisciplinary: "multidisciplinary",
+};
+/** An entry's folder names its field, so every folder needs an area. */
+export function areaOf(terms: Terms | null | undefined): Area | null {
+  if (!terms) return null;
+  const area = AREA_OF_FIELD[terms.field];
+  if (!area) throw new Error(`calls: the field "${terms.field}" has no area in calls.ts`);
+  return area;
+}
+
+/** What a conference takes: an abstract alone, a paper, or only late contributions. */
+export type Submit = "abstract" | "paper" | "late";
+
 export interface CallSource {
   site: string;
   url: string;
@@ -59,14 +98,21 @@ export interface Call {
   official: string | null;
   basis: Basis;
   sources: CallSource[];
-  /** Read on a page of the journal or the organizer, not on a listing site. */
-  own: boolean;
-  field: string | null;
+  area: Area | null;
+  submit: Submit | null;
   terms: Terms | null;
 }
 
-/** A special issue or deadline that an entry records (search_entries in query_calls.py). */
+/**
+ * A special issue or deadline that an entry records, read on the venue's own
+ * page (query_calls.py). With a `title` it is one special issue; without one,
+ * the entry's own sentence about its calls.
+ */
 export interface EntryCall {
+  id?: string;
+  title?: string;
+  /** What is due on `next_date`, when the page says so. */
+  due?: "abstract" | "manuscript" | null;
   venue: string;
   entry: string;
   kind: "special-issue" | "conference";
@@ -81,6 +127,8 @@ export interface SourceInfo {
   site: string;
   home: string;
   read: string;
+  name?: string;
+  licence?: { name: string; url: string };
 }
 
 export interface CallsData {
@@ -89,8 +137,8 @@ export interface CallsData {
 }
 
 export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List" };
-/** The field of everything on a site that has only one. */
-const SITE_FIELD: Record<string, string> = { philevents: "philosophy", linguistlist: "linguistics" };
+/** The area of everything on a site that has only one. */
+const SITE_AREA: Record<string, Area> = { philevents: "humanities-social", upenn: "humanities-social", linguistlist: "humanities-social" };
 export const siteName = (site: string) => SITE_NAMES[site] ?? site;
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- the JSON is checked by validate_calls.py */
@@ -164,8 +212,8 @@ export function publicCalls(file: any, terms: Record<string, Terms>): CallsData 
           topics: [...new Map((c.topics as string[]).map(subject).map((t) => [t.toLowerCase(), t])).values()],
           official: c.official_url ?? null,
           basis: basisOf(c),
-          own: c.sources.some((s: any) => s.role !== "aggregator"),
-          field: terms[c.venue]?.field ?? c.sources.map((s: any) => SITE_FIELD[s.site]).find(Boolean) ?? null,
+          area: areaOf(terms[c.venue]) ?? c.area ?? c.sources.map((s: any) => SITE_AREA[s.site]).find(Boolean) ?? null,
+          submit: c.submit ?? null,
           terms: terms[c.venue] ?? null,
           sources: c.sources.map((s: any) => ({ site: s.site, url: s.url, read: s.read, deadline: s.deadline ?? null })),
         }))

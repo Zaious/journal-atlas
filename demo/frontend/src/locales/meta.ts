@@ -136,7 +136,7 @@ export const BOARDS_TEXT: Record<Lang, PageText> = {
 /** The list of open calls for papers (/calls/), also generated (src/calls-page.tsx). */
 export const CALLS_TEXT: Record<Lang, PageText> = {
   en: {
-    title: "Open special issues and calls for papers: fees, length limits, AI rules",
+    title: "Open special issues: fees, length limits, AI rules",
     description:
       "Special issues of journals that are still open, read on the journals' own pages, each with its fee, length limit and rule on AI-drafted text. Conferences and other calls follow.",
   },

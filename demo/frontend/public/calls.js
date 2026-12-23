@@ -57,7 +57,8 @@
   var form = document.getElementById("calls-filter");
   if (!form) return;
   var el = function (id) { return document.getElementById(id); };
-  var FIELDS = ["q", "kind", "within", "field", "publisher"], CHECKS = ["nofee", "noban"];
+  var tabs = el("calls-tabs"), sections = { journals: el("journals"), conferences: el("conferences") };
+  var FIELDS = ["q", "within", "publisher", "submit"], CHECKS = ["nofee", "noban"], tab = "journals", area = "";
   var now = iso(new Date());
   var plain = function (s) { return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
   var rows = Array.prototype.filter.call(document.querySelectorAll(".call-list > li"), function (li) {
@@ -70,47 +71,76 @@
     }
     li.remove();
     return false;
-  }).map(function (li) { return { li: li, text: plain(li.textContent) }; });
-  var all = rows.length;
+  }).map(function (li) { return { li: li, tab: li.closest("section").id, text: plain(li.textContent) }; });
   document.querySelectorAll("[data-left]").forEach(function (s) {
     var days = Math.round((Date.parse(s.dataset.left) - Date.parse(now)) / 86400000);
     if (s !== form && days >= 0) s.textContent = form.dataset.left.replace("{n}", days).replace(/^\(1 days/, "(1 day");
   });
+  // A filter that belongs to the other tab is out of sight and does nothing.
+  var value = function (f) {
+    var input = el("calls-" + f), owner = input.closest("[data-only]");
+    if (owner && owner.dataset.only !== tab) return "";
+    return input.type === "checkbox" ? (input.checked ? "1" : "") : input.value;
+  };
   function apply() {
-    var words = plain(el("calls-q").value).split(/\s+/).filter(Boolean);
-    var kind = el("calls-kind").value, field = el("calls-field").value, house = el("calls-publisher").value, within = Number(el("calls-within").value);
-    var last = "9999";
+    var words = plain(value("q")).split(/\s+/).filter(Boolean), house = value("publisher"), submit = value("submit");
+    var free = value("nofee"), noban = value("noban"), within = Number(value("within")), last = "9999";
     if (within) {
       var d = new Date();
       d.setDate(d.getDate() + within);
       last = iso(d);
     }
-    var shown = 0;
+    var inTab = { journals: 0, conferences: 0 }, inArea = { "": 0 };
     rows.forEach(function (r) {
-      var ok = words.every(function (w) { return r.text.indexOf(w) >= 0; }) &&
-        (!kind || r.li.dataset.k === kind) && r.li.dataset.d <= last && (!field || r.li.dataset.f === field) &&
-        (!house || r.li.dataset.p === house) && (!el("calls-nofee").checked || r.li.dataset.pay === "no") &&
-        (!el("calls-noban").checked || r.li.dataset.ai !== "banned");
+      var d = r.li.dataset, ok = words.every(function (w) { return r.text.indexOf(w) >= 0; }) && d.d <= last;
+      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!free || d.pay === "no") && (!noban || d.ai !== "banned");
+      if (ok && r.tab === tab) {
+        inArea[""]++;
+        inArea[d.a] = (inArea[d.a] || 0) + (d.a ? 1 : 0);
+      }
+      ok = ok && (!area || d.a === area);
+      if (ok) inTab[r.tab]++;
       r.li.hidden = !ok;
-      if (ok) shown++;
     });
-    el("calls-count").textContent = form.dataset.count.replace("{n}", shown).replace("{all}", all);
-    ["special-issues", "conferences", "from-sites"].forEach(function (id) {
-      var note = el(id).nextElementSibling, list = note.tagName === "UL" ? note : note.nextElementSibling;
-      el(id).hidden = note.hidden = !list.querySelector("li:not([hidden])");
+    tabs.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.tab === tab));
+      b.querySelector("span").textContent = inTab[b.dataset.tab];
     });
-    el("calls-none").hidden = shown > 0;
+    form.querySelectorAll("[data-area]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.area === area));
+      b.querySelector("span").textContent = inArea[b.dataset.area] || 0;
+    });
+    form.querySelectorAll("[data-only]").forEach(function (l) { l.hidden = l.dataset.only !== tab; });
+    Object.keys(sections).forEach(function (name) {
+      sections[name].hidden = name !== tab || !inTab[name];
+      sections[name].querySelectorAll("div").forEach(function (part) { part.hidden = !part.querySelector("li.call:not([hidden])"); });
+    });
+    el("calls-count").textContent = form.dataset.count.replace("{n}", inTab[tab]);
+    el("calls-none").hidden = inTab[tab] > 0;
     var query = new URLSearchParams();
-    FIELDS.forEach(function (f) { if (el("calls-" + f).value) query.set(f, el("calls-" + f).value); });
-    CHECKS.forEach(function (f) { if (el("calls-" + f).checked) query.set(f, "1"); });
+    if (tab !== "journals") query.set("kind", "conference");
+    if (area) query.set("area", area);
+    FIELDS.concat(CHECKS).forEach(function (f) { if (value(f)) query.set(f, value(f)); });
     history.replaceState(null, "", location.pathname + (String(query) ? "?" + query : "") + location.hash);
   }
   var asked = new URLSearchParams(location.search);
   FIELDS.forEach(function (f) { if (asked.has(f)) el("calls-" + f).value = asked.get(f); });
   CHECKS.forEach(function (f) { el("calls-" + f).checked = asked.get(f) === "1"; });
+  if ((asked.get("kind") || "journal") !== "journal" || location.hash === "#conferences") tab = "conferences";
+  if (form.querySelector('[data-area="' + (asked.get("area") || "").replace(/[^a-z-]/g, "") + '"]')) area = (asked.get("area") || "").replace(/[^a-z-]/g, "");
+  tabs.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (b) { tab = b.dataset.tab; apply(); }
+  });
+  form.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-area]");
+    if (b) { area = b.dataset.area; apply(); }
+  });
   form.addEventListener("submit", function (e) { e.preventDefault(); });
   form.addEventListener("input", apply);
   form.addEventListener("change", apply);
-  form.hidden = false;
+  // On a phone the calls come first; there the rest of the filters stay folded.
+  el("calls-more").open = window.innerWidth > 700 || FIELDS.some(function (f) { return asked.has(f); });
+  form.hidden = tabs.hidden = false;
   apply();
 })();

@@ -71,9 +71,9 @@ function FilterLinks() {
   const t = CALLS[lang];
   const list = localePath(lang, CALLS_PATH);
   const links: [string, string][] = [
-    [t.kinds.conference, "?kind=conference"],
-    [t.kinds.journal, "?kind=journal"],
-    [t.kinds.workshop, "?kind=workshop"],
+    [t.specialIssues, "?kind=journal"],
+    [t.conferences, "?kind=conference"],
+    [t.areas.biomed, "?area=biomed"],
     [t.within(30), "?within=30"],
     [t.within(90), "?within=90"],
     [t.all, ""],
@@ -94,16 +94,18 @@ function FilterLinks() {
   );
 }
 
-function EntryList({ entries, heading }: { entries: EntryCall[]; heading: string }) {
+function EntryList({ entries, heading, note }: { entries: EntryCall[]; heading: string; note?: string }) {
   const t = CALLS[useLang()];
   const [all, setAll] = useState(false);
   useEffect(loadButtons, []);
+  if (!entries.length) return null;
   return (
     <>
       <h3>{heading}</h3>
+      {note && <p className="no-evidence">{note}</p>}
       <ul className="call-list">
         {(all ? entries : entries.slice(0, FIRST)).map((c) => (
-          <EntryCallItem key={c.entry + c.kind} call={c} />
+          <EntryCallItem key={c.id ?? c.entry + c.kind} call={c} />
         ))}
       </ul>
       {!all && entries.length > FIRST && (
@@ -115,14 +117,13 @@ function EntryList({ entries, heading }: { entries: EntryCall[]; heading: string
   );
 }
 
-function CallList({ calls, heading, note }: { calls: Call[]; heading: string; note?: string }) {
+function CallList({ calls, heading }: { calls: Call[]; heading: string }) {
   const t = CALLS[useLang()];
   const [all, setAll] = useState(false);
   if (!calls.length) return null;
   return (
     <>
       <h3>{heading}</h3>
-      {note && <p className="no-evidence">{note}</p>}
       <ul className="call-list">
         {(all ? calls : calls.slice(0, FIRST)).map((c) => (
           <CallItem key={c.id} call={c} />
@@ -143,15 +144,16 @@ function Found({ ids, entries }: { ids: string[]; entries: EntryCall[] }) {
   const calls = useCalls(ids);
   if (ids.length && calls === undefined) return <p>{t.searching}</p>;
   const issues = entries.filter((c) => c.kind === "special-issue");
+  const one = issues.filter((c) => c.title);
+  const described = issues.filter((c) => !c.title);
   const conferences = entries.filter((c) => c.kind === "conference");
-  const own = (calls ?? []).filter((c) => c.own);
   return (
     <>
-      <CallList calls={own.filter((c) => c.kind === "journal")} heading={t.specialIssues} note={t.termsNote} />
-      {issues.length > 0 && <EntryList entries={issues} heading={own.some((c) => c.kind === "journal") ? t.moreIssues : t.specialIssues} />}
-      <CallList calls={own.filter((c) => c.kind !== "journal")} heading={t.conferences} />
-      {conferences.length > 0 && <EntryList entries={conferences} heading={t.conferences} />}
-      <CallList calls={(calls ?? []).filter((c) => !c.own)} heading={t.fromSites} />
+      <EntryList entries={one} heading={t.specialIssues} note={t.termsNote} />
+      <EntryList entries={described} heading={t.moreIssues} />
+      <CallList calls={(calls ?? []).filter((c) => c.kind === "journal")} heading={t.listedJournals} />
+      <EntryList entries={conferences} heading={t.fromVenues} />
+      <CallList calls={(calls ?? []).filter((c) => c.kind !== "journal")} heading={t.conferences} />
       {ids.length > 0 && calls === null && <p className="error">{t.noData}</p>}
     </>
   );

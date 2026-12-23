@@ -1,5 +1,5 @@
 /** Every word about open calls for papers, on the list page and in the home page's results. */
-import type { Basis, CallKind, Terms } from "../calls";
+import type { Area, Basis, CallKind, Submit, Terms } from "../calls";
 import type { Lang } from "../i18n";
 
 export interface CallsText {
@@ -22,6 +22,7 @@ export interface CallsText {
   seeEntry: string;
   daysLeft: (days: number | string) => string;
   journalPage: string;
+  dueFor: Record<"abstract" | "manuscript", string>;
   fee: string;
   feeText: (fee: Terms["fee"]) => string;
   length: string;
@@ -34,7 +35,14 @@ export interface CallsText {
   /** Journals whose entry describes its calls in a sentence. */
   moreIssues: string;
   conferences: string;
-  fromSites: string;
+  /** Over the conferences: where their dates come from. */
+  conferencesNote: string;
+  listedJournals: string;
+  areas: Record<Area, string>;
+  submitLabel: string;
+  submit: Record<Submit, string>;
+  submitUnknown: string;
+  fromVenues: string;
   /** Over the special issues: whose rules the three lines are. */
   termsNote: string;
   /** Under every list of calls. */
@@ -82,6 +90,7 @@ export const CALLS: Record<Lang, CallsText> = {
     seeEntry: "named in the entry",
     daysLeft: (n) => `(${n} ${n === 1 ? "day" : "days"} left)`,
     journalPage: "The journal's official page",
+    dueFor: { abstract: "Abstract due:", manuscript: "Manuscript due:" },
     fee: "Fee:",
     feeText: ({ pay, route, open_access, submission, page }) => {
       const parts = [submission && `yes, ${submission} to submit`, page && `${submission ? "" : "yes, "}${page} per page`].filter(Boolean);
@@ -98,8 +107,22 @@ export const CALLS: Record<Lang, CallsText> = {
     notStated: "not stated",
     specialIssues: "Special issues of journals",
     moreIssues: "Special issues, as their entries describe them",
-    conferences: "Conferences",
-    fromSites: "From listing sites",
+    conferences: "Conferences and other calls",
+    conferencesNote: "Each deadline comes with a link to the official page; where the source gives none, it says so.",
+    listedJournals: "Calls of journals on listing sites",
+    areas: {
+      biomed: "Biomedicine",
+      engineering: "Engineering and physical sciences",
+      computing: "HCI and computing",
+      "humanities-social": "Humanities and social sciences",
+      "business-economics": "Business and economics",
+      education: "Education",
+      multidisciplinary: "Multidisciplinary",
+    },
+    submitLabel: "What you send:",
+    submit: { abstract: "an abstract", paper: "a paper", late: "late contributions only; the main deadline has passed" },
+    submitUnknown: "the source does not say whether an abstract or a paper",
+    fromVenues: "Conference deadlines read on official pages",
     termsNote:
       "Fee, length and AI rule are the journal's general ones, from its entry here. A special issue can set its own. \"Not stated\" means that the entry has no such rule on record, not that anything goes.",
     basis: (b) => {
@@ -153,6 +176,7 @@ export const CALLS: Record<Lang, CallsText> = {
     seeEntry: "見條目",
     daysLeft: (n) => `（剩 ${n} 天）`,
     journalPage: "期刊官方頁",
+    dueFor: { abstract: "摘要截止：", manuscript: "全文截止：" },
     fee: "費用：",
     feeText: ({ pay, route, open_access, submission, page }) => {
       const parts = [submission && `投稿費 ${submission}`, page && `版面費每頁 ${page}`].filter(Boolean);
@@ -169,8 +193,22 @@ export const CALLS: Record<Lang, CallsText> = {
     notStated: "未載明",
     specialIssues: "期刊特刊",
     moreIssues: "條目裡記的特刊",
-    conferences: "研討會",
-    fromSites: "徵稿彙整站上的",
+    conferences: "研討會與其他徵稿",
+    conferencesNote: "截止日附官方頁連結；來源沒有提供官方頁的，會寫明。",
+    listedJournals: "徵稿彙整站上的期刊徵稿",
+    areas: {
+      biomed: "生醫",
+      engineering: "工程與理學",
+      computing: "HCI／資訊",
+      "humanities-social": "人文社會",
+      "business-economics": "商管經濟",
+      education: "教育",
+      multidisciplinary: "跨領域",
+    },
+    submitLabel: "要投什麼：",
+    submit: { abstract: "投摘要", paper: "投全文", late: "只剩補投，主要截止日已過" },
+    submitUnknown: "來源沒寫投摘要還是全文",
+    fromVenues: "從官方頁讀到的研討會截止日",
     termsNote: "費用、篇幅和 AI 規則是期刊的一般規定，取自本站條目；特刊可能另有規定。「未載明」是指條目沒有查到這項規定，不代表可以。",
     basis: (b) => {
       if (b.type === "host")

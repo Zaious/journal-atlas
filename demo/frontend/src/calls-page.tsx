@@ -5,12 +5,11 @@
  */
 import type { ReactNode } from "react";
 import { renderToString } from "react-dom/server";
-import { siteName, spread, type CallKind, type CallsData, type EntryCall, type SourceInfo } from "./calls";
+import { AREAS, siteName, spread, type CallsData, type Submit, type EntryCall, type SourceInfo } from "./calls";
 import { CallItem, EntryCallItem } from "./components/CallItem";
 import { Layout } from "./components/Layout";
 import { LangContext, localePath, type Lang } from "./i18n";
 import { CALLS } from "./locales/calls";
-import { callFieldLabel } from "./locales/home";
 import { CALLS_TEXT } from "./locales/meta";
 import { CALLS_PATH, SITE, type PageMeta } from "./site";
 
@@ -20,14 +19,16 @@ interface Words {
   h1: string;
   lede: string;
   /** `first`, `last`: the oldest and the newest day a page was read. */
-  counts: (issues: number, others: number, first: string, last: string) => string;
+  counts: (issues: number, first: string, last: string) => string;
+  tabs: Record<"journals" | "conferences", string>;
   sentence: (lang: Lang) => ReactNode;
   filter: string;
+  more: string;
+  goBy: string;
   words: string;
-  kind: string;
   due: string;
   anyTime: string;
-  field: string;
+  area: string;
   publisher: string;
   noFee: string;
   noBan: string;
@@ -52,8 +53,8 @@ const WORDS: Record<Lang, Words> = {
   en: {
     h1: "Open calls for papers",
     lede: "Special issues of journals that are still open, read on the journals' own pages. See before you submit: whether you pay, how long it may be, and whether AI may write it.",
-    counts: (issues, others, first, last) =>
-      `${issues} special issues, read ${first === last ? `on ${last}` : `between ${first} and ${last}`}. Below them, ${others} conferences and calls from listing sites.`,
+    counts: (issues, first, last) => `${issues} special issues, read ${first === last ? `on ${last}` : `between ${first} and ${last}`}.`,
+    tabs: { journals: "Journals", conferences: "Conferences" },
     sentence: (lang) => (
       <>
         Would you rather say it in a sentence? Choose &quot;I want open calls&quot; on the{" "}
@@ -61,16 +62,17 @@ const WORDS: Record<Lang, Words> = {
       </>
     ),
     filter: "Filter the calls",
+    more: "Search and more filters",
+    goBy: "Dates can change: go by the official page.",
     words: "Words in the title, journal, host or place",
-    kind: "Kind",
     due: "Deadline",
     anyTime: "Any time",
-    field: "Field",
+    area: "Area",
     publisher: "Publisher",
     noFee: "Free to publish",
     noBan: "Leave out journals that ban AI-drafted text",
     all: "All",
-    count: "{n} of {all} open calls",
+    count: "{n} open calls",
     none: "No open call here fits that.",
     howHead: "What is listed, and what is not",
     shown: (
@@ -89,24 +91,25 @@ const WORDS: Record<Lang, Words> = {
   "zh-Hant": {
     h1: "未截止的徵稿",
     lede: "還沒截止的期刊特刊，從期刊官方頁讀來。投之前先看：收不收費、字數上限、能不能用 AI 寫。",
-    counts: (issues, others, first, last) =>
-      `特刊 ${issues} 筆，${first === last ? `${last} 讀取` : `讀取日從 ${first} 到 ${last}`}。下面另有研討會和彙整站的徵稿 ${others} 筆。`,
+    counts: (issues, first, last) => `目前 ${issues} 筆，${first === last ? `${last} 讀取` : `讀取日從 ${first} 到 ${last}`}。`,
+    tabs: { journals: "期刊", conferences: "研討會" },
     sentence: (lang) => (
       <>
         想直接用一句話找？到<a href={localePath(lang, "/")}>首頁</a>選「我想找徵稿」。
       </>
     ),
     filter: "篩選徵稿",
+    more: "搜尋與更多篩選",
+    goBy: "日期可能有變，以官方頁為準。",
     words: "標題、期刊、主辦單位或地點裡的字（多為英文）",
-    kind: "類型",
     due: "截止日",
     anyTime: "不限",
-    field: "領域",
+    area: "領域",
     publisher: "出版社",
     noFee: "不用付費",
     noBan: "排除禁止 AI 起草的",
     all: "全部",
-    count: "未截止的徵稿共 {all} 筆，符合條件的有 {n} 筆",
+    count: "符合條件的有 {n} 筆",
     none: "這裡沒有符合條件的徵稿。",
     howHead: "哪些列出來，哪些沒有",
     shown: (
@@ -133,25 +136,23 @@ export function callsPage(lang: Lang, asOf: string): PageMeta {
   };
 }
 
-const KINDS: CallKind[] = ["conference", "journal", "workshop", "other"];
+const SUBMIT: Submit[] = ["paper", "abstract", "late"];
 
 export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryCall[], sources: SourceInfo[]): string {
   const w = WORDS[page.lang];
   const t = CALLS[page.lang];
   const day = (c: { deadline: string } | EntryCall) => ("deadline" in c ? c.deadline : c.next_date);
-  const own = data.calls.filter((c) => c.own);
-  // Each special issue as its own row; an entry that only describes its calls in a sentence keeps that.
-  const issues = spread([...own.filter((c) => c.kind === "journal"), ...entries.filter((c) => c.kind === "special-issue")], day, (c) => c.terms?.publisher ?? null);
-  const conferences = [...own.filter((c) => c.kind !== "journal"), ...entries.filter((c) => c.kind === "conference")].sort((a, b) => day(a).localeCompare(day(b)));
-  const listed = data.calls.filter((c) => !c.own);
-  const row = (c: (typeof issues)[number]) => ("deadline" in c ? <CallItem key={c.id} call={c} /> : <EntryCallItem key={c.entry + c.kind} call={c} />);
-  const read = issues.map((c) => ("deadline" in c ? c.sources[0].read : c.read)).filter((d): d is string => !!d).sort();
-  const fields = new Map<string, string>();
-  for (const f of [...data.calls.map((c) => c.field), ...entries.map((c) => c.terms?.field)]) if (f) fields.set(f, callFieldLabel(page.lang, f));
-  const fieldOptions = [...fields].sort((a, b) => a[1].localeCompare(b[1], page.lang));
+  const isIssue = (c: EntryCall) => c.kind === "special-issue";
+  const one = entries.filter((c) => isIssue(c) && c.title);
+  const issues = spread(one, day, (c) => c.terms?.publisher ?? null);
+  const described = entries.filter((c) => isIssue(c) && !c.title).sort((a, b) => day(a).localeCompare(day(b)));
+  const listed = data.calls.filter((c) => c.kind === "journal");
+  const conferences = [...entries.filter((c) => !isIssue(c)), ...data.calls.filter((c) => c.kind !== "journal")].sort((a, b) => day(a).localeCompare(day(b)));
+  const row = (c: (typeof conferences)[number]) => ("deadline" in c ? <CallItem key={c.id} call={c} /> : <EntryCallItem key={c.id ?? c.entry + c.kind} call={c} />);
+  const read = [...issues, ...described].map((c) => c.read).filter((d): d is string => !!d).sort();
   // Publishers with one special issue are found by the search box.
   const houses = new Map<string, number>();
-  for (const c of issues) if (c.terms?.publisher) houses.set(c.terms.publisher, (houses.get(c.terms.publisher) ?? 0) + 1);
+  for (const c of [...issues, ...described]) if (c.terms?.publisher) houses.set(c.terms.publisher, (houses.get(c.terms.publisher) ?? 0) + 1);
   const publishers = [...houses].filter(([, n]) => n > 1).map(([name]) => name).sort((a, b) => a.localeCompare(b, "en"));
   return renderToString(
     <LangContext.Provider value={page.lang}>
@@ -159,26 +160,35 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
         <article className="prose calls-page">
           <h1>{w.h1}</h1>
           <p className="lede">{w.lede}</p>
-          <p>{w.counts(issues.length, conferences.length + listed.length, read[0], read[read.length - 1])}</p>
-          <p>
-            <strong>{t.confirm}</strong>
-          </p>
-          <p>{w.sentence(page.lang)}</p>
+          <p>{w.counts(issues.length, read[0], read[read.length - 1])} {w.goBy}</p>
+          <div className="call-tabs" id="calls-tabs" role="group" aria-label={w.filter} hidden>
+            {(["journals", "conferences"] as const).map((tab) => (
+              <button key={tab} type="button" className="secondary" data-tab={tab}>
+                {w.tabs[tab]} <span />
+              </button>
+            ))}
+          </div>
           <form className="index-filter" id="calls-filter" role="search" aria-label={w.filter} data-count={w.count} data-left={t.daysLeft("{n}")} hidden>
-            <label htmlFor="calls-q">{w.words}</label>
-            <input type="search" id="calls-q" autoComplete="off" />
-            <div className="index-filter-row">
-              <label>
-                {w.kind}{" "}
-                <select id="calls-kind">
-                  <option value="">{w.all}</option>
-                  {KINDS.map((k) => (
-                    <option key={k} value={k}>
-                      {t.kinds[k]}
-                    </option>
-                  ))}
-                </select>
+            <div className="call-areas" role="group" aria-label={w.area}>
+              {["", ...AREAS].map((area) => (
+                <button key={area} type="button" className="secondary" data-area={area}>
+                  {area ? t.areas[area as (typeof AREAS)[number]] : w.all} <span />
+                </button>
+              ))}
+            </div>
+            <div className="index-filter-row" data-only="journals">
+              <label className="call-check">
+                <input type="checkbox" id="calls-nofee" /> {w.noFee}
               </label>
+              <label className="call-check">
+                <input type="checkbox" id="calls-noban" /> {w.noBan}
+              </label>
+            </div>
+            <details id="calls-more">
+              <summary>{w.more}</summary>
+              <label htmlFor="calls-q">{w.words}</label>
+              <input type="search" id="calls-q" autoComplete="off" />
+              <div className="index-filter-row">
               <label>
                 {w.due}{" "}
                 <select id="calls-within">
@@ -190,18 +200,18 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
                   ))}
                 </select>
               </label>
-              <label>
-                {w.field}{" "}
-                <select id="calls-field">
+              <label data-only="conferences">
+                {t.submitLabel}{" "}
+                <select id="calls-submit">
                   <option value="">{w.all}</option>
-                  {fieldOptions.map(([key, label]) => (
-                    <option key={key} value={key}>
-                      {label}
+                  {SUBMIT.map((k) => (
+                    <option key={k} value={k}>
+                      {t.submit[k]}
                     </option>
                   ))}
                 </select>
               </label>
-              <label>
+              <label data-only="journals">
                 {w.publisher}{" "}
                 <select id="calls-publisher">
                   <option value="">{w.all}</option>
@@ -212,29 +222,38 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
                   ))}
                 </select>
               </label>
-              <label className="call-check">
-                <input type="checkbox" id="calls-nofee" /> {w.noFee}
-              </label>
-              <label className="call-check">
-                <input type="checkbox" id="calls-noban" /> {w.noBan}
-              </label>
-            </div>
+              </div>
+            </details>
             <p id="calls-count" role="status" />
           </form>
           <p id="calls-none" hidden>
-            {w.none} {t.coverage}
+            {w.none}
           </p>
           <div className="entry-source-text">
-            <h2 id="special-issues">{t.specialIssues}</h2>
-            <p>{t.termsNote}</p>
-            <ul className="call-list">{issues.map(row)}</ul>
-            <h2 id="conferences">{t.conferences}</h2>
-            <ul className="call-list">{conferences.map(row)}</ul>
-            <h2 id="from-sites">{t.fromSites}</h2>
-            <p>{t.coverage}</p>
-            <ul className="call-list">{listed.map(row)}</ul>
+            <section id="journals">
+              <h2>{t.specialIssues}</h2>
+              <p>{t.termsNote}</p>
+              <ul className="call-list">{issues.map(row)}</ul>
+              {described.length > 0 && (
+                <div>
+                  <h3>{t.moreIssues}</h3>
+                  <ul className="call-list">{described.map(row)}</ul>
+                </div>
+              )}
+              <div>
+                <h3>{t.listedJournals}</h3>
+                <ul className="call-list">{listed.map(row)}</ul>
+              </div>
+            </section>
+            <section id="conferences">
+              <h2>{t.conferences}</h2>
+              <p>{t.conferencesNote}</p>
+              <ul className="call-list">{conferences.map(row)}</ul>
+            </section>
           </div>
+          <p>{w.sentence(page.lang)}</p>
           <h2 id="listed">{w.howHead}</h2>
+          <p>{t.confirm}</p>
           <p>{w.shown}</p>
           <p>{w.noVerdict}</p>
           <h2 id="sources">{w.sourcesHead}</h2>
@@ -242,8 +261,15 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
             {sources.map((s) => (
               <li key={s.site}>
                 <a href={s.home} target="_blank" rel="noreferrer">
-                  {siteName(s.site)}
+                  {s.name ?? siteName(s.site)}
                 </a>{" "}
+                {s.licence && (
+                  <>
+                    <a href={s.licence.url} target="_blank" rel="noreferrer">
+                      {s.licence.name}
+                    </a>{" "}
+                  </>
+                )}
                 ({w.sourceRead(s.read)})
               </li>
             ))}
