@@ -12,7 +12,7 @@ Scripts 在 `skills/journal-atlas/scripts/`，需要 Python 3.10 以上，MIT �
 | `query_journals.py` | 依條件篩選：出版商、OA 模式、費用、h-index、分區、AI 預先許可、禁售期、接受的方法、投稿語言、字數上限或中文字數上限 | `--field psychology --publisher Sage --min-word-limit 10000` |
 | `fit_score.py` | 替一篇論文排序刊物：先套硬性條件，再加權計分。主題占該刊文章的十分之一，或達到 500 篇，就得滿分；文章數少的表格，分數會接近中間值。至少有一個主題相符的刊物排在前面（[設定方式](../status/TOPIC_SHARE_2026-12.md)） | `--topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000` |
 | `similar_journals.py` | 依八個維度找與某刊相似的刊物 | `--target behaviour-and-information-technology --top-n 5` |
-| `query_calls.py` | 依主題與截止日查詢開放中的徵稿，並列出每筆的來源，以及背後的主辦單位或期刊查證到什麼程度 | `--words "generative AI,human-AI" --within-days 90` |
+| `query_calls.py` | 依主題與截止日查詢開放中的徵稿，並列出每筆的來源，以及憑什麼知道背後是誰 | `--words "generative AI,human-AI" --within-days 90` |
 | `related_papers.py` | 某刊中符合關鍵字的論文，取自 OpenAlex | `--journal JMIR --keywords "nurses,scheduling"` |
 | `topic_trend_scan.py` | 某刊在各 OpenAlex 主題下發表了多少篇；指定的關鍵字有沒有出現 | `--issn 0144-929X --keywords "nurses"` |
 
@@ -61,8 +61,8 @@ ChatGPT 一個專案能放幾個檔案，視方案而定。Free 方案請在 `bu
 | `sync_counts.py` | 把目前的條目數寫進各文件 | `--check` |
 | `check_docs.py` | 檢查文件：連結、標題、條目數，以及中英文版是否一致。`--expired-calls` 列出已過截止日的徵稿；`--monthly-report` 再加上過舊的條目與失效連結。CI 會跑 | （無） |
 | `build_topic_words.py` | 重建 `references/topic_words.json`，它把一般的詞換成主題名稱。新增條目後執行。需要網路，或把存好的主題清單當作參數 | （無） |
-| `collect_calls.py` | 從每個有解析器的網站讀徵稿，更新 `data/calls-for-papers/`：一則徵稿一筆，過期的標成過期，對得上條目的連到條目，沒有條目的期刊列成候選清單，每一筆都記下它的刊物或活動查得到什麼（有條目、本機建好 ISSN spine 與機構清單時查到的訊號，或「未查證」）。絕不寫入條目。請求之間會等待、遵守 `robots.txt`，網站拒絕自動讀取就跳過（[格式與規則](../../data/calls-for-papers/README.md)，英文）。需要網路 | `--dry-run` |
-| `validate_calls.py` | 檢查 `data/calls-for-papers/`：只有已知欄位、沒有人名、沒有公告內文、連到的條目確實存在、每一筆都有查證狀態。CI 會跑 | （無） |
+| `collect_calls.py` | 從每個採用的網站讀徵稿，更新 `data/calls-for-papers/`：一則徵稿一筆，過期的標成過期，對得上條目的連到條目，沒有條目的期刊列成候選清單，每一筆都記下它的刊物或活動查得到什麼（有條目、或本機建好 ISSN spine 與機構清單時查到的訊號）。[四項依據](../../data/calls-for-papers/README.md#what-gets-in)一項都沒有的不寫入。絕不寫入條目。請求之間會等待、遵守 `robots.txt`，網站拒絕自動讀取就跳過（[格式與規則](../../data/calls-for-papers/README.md)，英文）。需要網路 | `--dry-run` |
+| `validate_calls.py` | 檢查 `data/calls-for-papers/`：只有已知欄位、沒有人名、沒有公告內文、連到的條目確實存在、每一筆都至少有四項依據之一。CI 會跑 | （無） |
 | `query_spine.py` | 條目以外的期刊的事實。需要先自行建立資料庫（[做法](../../skills/journal-atlas/scripts/spine/README.md)） | `--cas-zone 1,2 --uncurated-only` |
 
 ```bash
