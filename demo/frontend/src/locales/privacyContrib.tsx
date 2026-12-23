@@ -22,7 +22,7 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
         <li>
           What is kept: the fields you filled in (what kind of contribution, the
           venue, your message, where and when, and a contact if you gave one),
-          your agreement to publication, whether it came from the site or the
+          your agreement to publication and to research use, whether it came from the site or the
           skill, a random reference number and the time it arrived. Your address
           and your browser&apos;s details are not stored with it.
         </li>
@@ -35,6 +35,14 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
           For how long: a submission that is not used is deleted within 90 days
           of that decision. One that is used is kept until it is written into the
           public repository, then deleted; the public edit is the record.
+        </li>
+        <li>
+          Research use is a separate, optional agreement, asked for an
+          experience only. If you gave it and your report is used, the project
+          keeps your reference number, the venue and the dates after the rest is
+          deleted, so that it knows which reports it may study. No study is
+          planned or under ethics review yet. Quote your reference number to
+          withdraw this agreement.
         </li>
         <li>
           Your contact is never published. Your text may be published in the
@@ -85,10 +93,11 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
       </p>
       <ul>
         <li>
-          保存的內容：你填寫的欄位（貢獻類型、期刊或研討會、你的訊息、出處與時間，以及你若有留下的聯絡方式）、你對公開的同意、內容來自本站還是 skill、一個隨機編號與送達時間。你的位址與瀏覽器資訊不會和它一起保存。
+          保存的內容：你填寫的欄位（貢獻類型、期刊或研討會、你的訊息、出處與時間，以及你若有留下的聯絡方式）、你對公開與研究使用的同意、內容來自本站還是 skill、一個隨機編號與送達時間。你的位址與瀏覽器資訊不會和它一起保存。
         </li>
         <li>保存在哪裡：專案 API 主機上的檔案，直到審閱完畢。Claude 會對照來源檢查，由維護者決定；不會自動公開任何東西。</li>
         <li>保存多久：未採用的內容會在決定後 90 天內刪除。採用的內容保存到寫進公開儲存庫為止，之後刪除；那次公開修改就是紀錄。</li>
+        <li>用於研究是另外的選填同意，只在分享經驗時詢問。如果你同意，而且回報被採用，其他內容刪除後，專案會留下你的編號、期刊名稱與日期，才知道哪些回報可以用於研究。目前沒有這樣的研究，也還沒有送倫理審查。附上編號就可以撤回這項同意。</li>
         <li>你的聯絡方式永遠不會公開。你的文字可能依 CC BY-SA 4.0 公開在知識庫中，這是你送出時同意的。</li>
         <li>為了限制濫用，API 會依位址計算送出次數（每小時幾次），只存在記憶體中，和搜尋相同。</li>
       </ul>

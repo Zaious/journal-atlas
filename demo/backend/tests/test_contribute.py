@@ -68,7 +68,8 @@ def test_valid_submission_is_stored_without_address_or_agent(contrib):
     assert len(records) == 1
     rec = records[0]
     assert rec["id"] == body["id"]
-    assert set(rec) == {"id", "received", "kind", "source", "venue", "message", "evidence", "contact", "consent"}
+    assert set(rec) == {"id", "received", "kind", "source", "venue", "message", "evidence", "contact", "consent", "research_use"}
+    assert rec["research_use"] is False  # not asked for, so not agreed
     raw = "".join(f.read_text(encoding="utf-8") for f in root.rglob("*") if f.is_file())
     assert ADDR not in raw and "UNIQUE-AGENT" not in raw and "extra_field" not in raw
 
@@ -302,3 +303,32 @@ def test_a_daily_purge_keeps_the_ninety_day_promise(tmp_path, monkeypatch):
 def test_the_deployment_guide_runs_the_purge_every_day():
     guide = (Path(__file__).resolve().parents[2] / "DEPLOY_OUTPOST.md").read_text(encoding="utf-8")
     assert re.search(r"^\d+ \d+ \* \* \* \S+ .*review_contributions\.py .*purge", guide, re.M)
+
+
+def test_research_use_is_separate_optional_and_only_for_an_experience(contrib):
+    client, root = contrib
+    assert post(client, {**VALID, "research_use": True}).status_code == 202
+    assert post(client, {**VALID, "research_use": None}).status_code == 202
+    assert post(client, {**VALID, "kind": "correction", "research_use": True}).status_code == 202
+    assert [r["research_use"] for r in stored(root)] == [True, False, False]
+    assert post(client, {**VALID, "research_use": "yes"}).status_code == 422
+    # It never stands in for the agreement to publish.
+    assert post(client, {**VALID, "consent": False, "research_use": True}).status_code == 422
+
+
+def test_research_agreement_outlives_the_text_and_can_be_withdrawn(contrib):
+    import review_contributions as review
+    client, root = contrib
+    yes = post(client, {**VALID, "research_use": True}).json()["id"]
+    no = post(client, VALID).json()["id"]
+    for ident in (yes, no):
+        assert review.main(["--dir", str(root), "verdict", ident, "accept"]) == 0
+        assert review.main(["--dir", str(root), "written", ident]) == 0
+    path = root / "research" / "agreements.jsonl"
+    kept = contribute.read_jsonl(path)
+    assert [r["id"] for r in kept] == [yes]
+    assert set(kept[0]) == {"id", "venue", "received", "written"}
+    assert contribute.pending(root) == []
+    assert review.main(["--dir", str(root), "research-withdraw", yes]) == 0
+    assert contribute.read_jsonl(path) == []
+    assert review.main(["--dir", str(root), "research-withdraw", yes]) == 1

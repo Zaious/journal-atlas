@@ -113,6 +113,21 @@ def _delete(root: Path, ids: set[str], now: float) -> int:
     return n
 
 
+# Agreements to research use outlive the text, which is deleted once it is in
+# the repository. A folder of its own: the queues read *.jsonl in the root.
+def _research_file(root: Path) -> Path:
+    return root / "research" / "agreements.jsonl"
+
+
+def _keep_research_agreement(root: Path, rec: dict, now: float) -> None:
+    """Reference, venue and dates only: no text and no contact."""
+    path = _research_file(root)
+    kept = [r for r in contribute.read_jsonl(path) if r.get("id") != rec["id"]]
+    kept.append({"id": rec["id"], "venue": rec.get("venue"), "received": rec.get("received"), "written": _stamp(now)})
+    path.parent.mkdir(parents=True, exist_ok=True)
+    _write_jsonl(path, kept)
+
+
 def _unreviewed(root: Path, suspect: bool) -> list[dict]:
     done = contribute.reviewed_ids(root)
     folder = root / "suspect" if suspect else root
@@ -134,6 +149,8 @@ def _show(rec: dict) -> str:
     for key in ("venue", "evidence", "contact"):
         if rec.get(key):
             lines.append(f"{key}: {rec[key]}")
+    if rec.get("kind") == "experience":
+        lines.append(f"research use: {'agreed' if rec.get('research_use') is True else 'not agreed'}")
     lines.append("message:")
     lines.append(rec.get("message") or "(deleted)")
     return "\n".join(lines)
@@ -147,6 +164,8 @@ def main(argv: list[str] | None = None) -> int:
     ls.add_argument("--suspect", action="store_true", help="list submissions whose trap field was filled")
     s = sub.add_parser("show")
     s.add_argument("id")
+    rw = sub.add_parser("research-withdraw", help="remove a kept agreement to research use")
+    rw.add_argument("id")
     v = sub.add_parser("verdict")
     v.add_argument("id")
     v.add_argument("decision", choices=("accept", "reject"))
@@ -200,9 +219,22 @@ def main(argv: list[str] | None = None) -> int:
         if not rec or rec.get("verdict") != "accepted" or "message" not in rec:
             print(f"{args.id} is not an accepted submission with content.", file=sys.stderr)
             return 1
+        if rec.get("research_use") is True:
+            _keep_research_agreement(root, rec, now)
         _delete(root, {args.id}, now)
         compact(root, now)
         print(f"{args.id}: deleted; the repository commit is the record.")
+        return 0
+
+    if args.cmd == "research-withdraw":
+        path = _research_file(root)
+        recs = contribute.read_jsonl(path)
+        kept = [r for r in recs if r.get("id") != args.id]
+        if len(kept) == len(recs):
+            print(f"No research agreement kept for {args.id}.", file=sys.stderr)
+            return 1
+        _write_jsonl(path, kept)
+        print(f"{args.id}: research agreement removed.")
         return 0
 
     if args.cmd == "purge":

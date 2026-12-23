@@ -305,7 +305,10 @@ knobs, defaults shown: `CONTRIB_PER_HOUR=5`, `CONTRIB_PER_DAY=20` (per client,
 in memory), `CONTRIB_GLOBAL_PER_DAY=300`, `CONTRIB_SUSPECT_PER_DAY=50`,
 `CONTRIB_MAX_BYTES=52428800` (503 once the directory reaches it).
 
-Layout: `YYYY-MM-DD.jsonl` (pending, one JSON object per line), `suspect/`
+Layout: `research/agreements.jsonl` (written when an accepted experience whose
+sender agreed to research use is marked `written`: reference, venue and dates
+only; `research-withdraw <id>` removes a line), `YYYY-MM-DD.jsonl` (pending, one
+JSON object per line), `suspect/`
 (the form's trap field was filled; may still be a real person whose AI agent
 filled it, so read them too), `reviewed/` (verdicts). Records hold the fields
 the sender typed, a random id and the arrival time; never an address, header or

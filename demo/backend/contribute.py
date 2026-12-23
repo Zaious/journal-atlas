@@ -287,6 +287,11 @@ def validate(body: object) -> dict:
         raise Invalid(422, "'source' must be 'site' or 'skill'.")
     if body.get("consent") is not True:
         raise Invalid(422, "'consent' must be true: the text may be published under CC BY-SA 4.0 after review.")
+    # A second, optional agreement, apart from the one to publish: only an
+    # experience can carry it, and leaving it out never refuses a submission.
+    research = body.get("research_use", False)
+    if not isinstance(research, bool) and research is not None:
+        raise Invalid(422, "'research_use' must be true or false.")
     return {
         "kind": kind,
         "source": source,
@@ -295,6 +300,7 @@ def validate(body: object) -> dict:
         "evidence": _text(body, "evidence", MAX_EVIDENCE, required=False),
         "contact": _text(body, "contact", MAX_CONTACT, required=False),
         "consent": True,
+        "research_use": research is True and kind == "experience",
     }
 
 
