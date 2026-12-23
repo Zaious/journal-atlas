@@ -21,9 +21,10 @@ one ("philosoph" finds "philosophy"); a shorter one must match exactly, so that
 "AI" does not find "aid". Calls that match more terms come first, then the
 nearest deadline.
 
-Left out unless asked for: calls whose deadline has passed on the day of the
-search, and calls behind which no institution, journal or entry was found
-(`--include-unverified`). The output says how many were left out.
+The dataset holds only calls whose venue has an entry, whose journal a national
+register puts at level 1 or above, or whose host is an institution or a society
+(data/calls-for-papers/README.md). Calls whose deadline has passed on the day of
+the search are left out and counted.
 
 License: MIT
 """
@@ -38,15 +39,16 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fit_score  # noqa: E402
+from cfp import publish  # noqa: E402
 
 DATA = Path(__file__).resolve().parent / "../../../data/calls-for-papers"
 SITE_NAMES = {"philevents": "PhilEvents", "wikicfp": "WikiCFP", "upenn": "UPenn CFP", "linguistlist": "LINGUIST List"}
 KINDS = ["special-issue", "journal-call", "publication", "book", "prize", "summer-school", "workshop", "conference", "other"]
 CHECKED = {
     "entry": "its venue has an entry in Journal Atlas",
-    "listed-host": "host named only by the site that lists the call",
-    "evidence": "an institution or journal was found behind it; the call itself was not checked",
-    "unverified": "nothing found that shows who is behind it",
+    "listed-host": "the listing names an institution as host; the host's own site was not seen",
+    "register": "its journal is at level 1 or above in a national register (JUFO or the Norwegian Register)",
+    "address": "its page is on a site of an institution or a society",
 }
 
 
@@ -80,19 +82,14 @@ def term_matches(term: str, words: list[str]) -> bool:
 
 
 def checked(call: dict) -> str:
-    """How far the venue behind the call could be checked: a key of CHECKED."""
-    verification = call.get("verification") or {}
-    status = verification.get("status", "unverified")
-    signals = verification.get("signals") or []
-    if status == "evidence" and signals and all(s.get("basis") == "listed-host" for s in signals):
-        return "listed-host"
-    return status
+    """What the call rests on: a key of CHECKED, or "none"."""
+    return publish.basis(call) or "none"
 
 
 def search(calls: list[dict], today: dt.date, terms: list[str] = (), within_days: int | None = None,
-           kinds: list[str] = (), venue: str | None = None, include_unverified: bool = False) -> tuple[list[dict], dict]:
+           kinds: list[str] = (), venue: str | None = None) -> tuple[list[dict], dict]:
     """(matching calls, how many matching ones were left out and why)."""
-    found, left_out = [], {"passed": 0, "no_deadline": 0, "unverified": 0}
+    found, left_out = [], {"passed": 0, "no_deadline": 0, "nothing_found": 0}
     for call in calls:
         event = call.get("event") or {}
         words = words_of(" ".join([call.get("title") or "", *(call.get("topics") or []), call.get("venue_name") or "",
@@ -110,8 +107,8 @@ def search(calls: list[dict], today: dt.date, terms: list[str] = (), within_days
         if within_days is not None and days > within_days:
             continue
         level = checked(call)
-        if level == "unverified" and not include_unverified:
-            left_out["unverified"] += 1
+        if level == "none":  # not in the dataset; an older copy of the data can hold some
+            left_out["nothing_found"] += 1
             continue
         found.append({
             "title": call["title"], "kind": call.get("kind"), "deadline": call["deadline"], "days_left": days,
@@ -206,8 +203,7 @@ def as_text(found: list[dict], left_out: dict, as_of: str, limit: int) -> str:
                 lines.append(f"  {label}: {value}")
         lines.append(f"  Checked: {c['checked_means']}")
         lines.append("  Source: " + "; ".join(f"{s['name']} {s['url']}" for s in c["sources"]))
-    lines += ["", f"Left out: {left_out['unverified']} with nothing found behind them (--include-unverified shows them), "
-                  f"{left_out['passed']} past their deadline, {left_out['no_deadline']} without a deadline.",
+    lines += ["", f"Left out: {left_out['passed']} past their deadline, {left_out['no_deadline']} without a deadline.",
               "Dates are as the source site gives them and can be wrong or changed; some calls also have an earlier "
               "abstract deadline. Confirm every date on the call's own page before planning around it."]
     return "\n".join(lines)
@@ -219,7 +215,6 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--within-days", type=int, default=None, help="only deadlines at most this many days away")
     ap.add_argument("--kind", default="", help="kinds separated by commas: " + ", ".join(KINDS))
     ap.add_argument("--venue", default=None, help="file name of an entry, without .md")
-    ap.add_argument("--include-unverified", action="store_true", help="also list calls with nothing found behind them")
     ap.add_argument("--limit", type=int, default=15)
     ap.add_argument("--today", type=dt.date.fromisoformat, default=None, help="search as on this date (YYYY-MM-DD)")
     ap.add_argument("--json", action="store_true")
@@ -240,7 +235,7 @@ def main(argv: list[str] | None = None) -> int:
               if args.json else entries_as_text(recorded, args.limit) + "\n\n" + note)
         return 0
     data = json.loads(path.read_text(encoding="utf-8"))
-    found, left_out = search(data["calls"], today, terms, args.within_days, kinds, args.venue, args.include_unverified)
+    found, left_out = search(data["calls"], today, terms, args.within_days, kinds, args.venue)
     if args.json:
         print(json.dumps({"from_entries": recorded[:args.limit], "as_of": data["as_of"], "matches": len(found), "left_out": left_out,
                           "calls": found[:args.limit]}, ensure_ascii=False, indent=2))

@@ -273,64 +273,6 @@
       "host_page": "https://philosophy.rutgers.edu/philosophyevents/event-details/1887-rutgersmetaphysicalmayhem",
       "read": "2026-12-23",
       "why": "The department's event page lists Rutgers Metaphysical Mayhem as a conference starting 24 May 2027 in its seminar room."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192087",
-      "venue_name": "Open Computer Science",
-      "kind": "journal-call",
-      "why": "The title is the journal's name; the call's own address is the journal's page at its publisher (degruyterbrill.com/comp)."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203695",
-      "venue_name": "James Baldwin Review",
-      "kind": "journal-call",
-      "why": "The call's own address is the journal's page at its publisher (manchesterhive.com/view/journals/jbr)."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203984",
-      "venue_name": "On_Culture",
-      "why": "The title names the journal and the number of the issue; the call's own address is on the journal's site."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192441",
-      "venue_name": "Lexicography: Journal of ASIALEX",
-      "why": "The full name of the journal stands at the start of the title."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203083",
-      "venue_name": "Electronics",
-      "why": "The title names the journal and its publisher in brackets: Electronics, MDPI."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204713",
-      "venue_name": "Applied Sciences",
-      "kind": "special-issue",
-      "why": "The call's own address is a special-issue page of the journal (mdpi.com/journal/applsci/special_issues/...)."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195330",
-      "venue_name": "International Journal on Cloud Computing: Services and Architecture",
-      "why": "The full name of the journal, which has a colon in it, is the title."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204968",
-      "venue_name": "American Gothic Studies",
-      "why": "The title names the section and then the journal."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204085",
-      "venue_name": "Journal of Niche NLP",
-      "why": "The title says 'Inaugural Issue of' in front of the journal's name."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204476",
-      "venue_name": "Er(r)go",
-      "why": "The title begins with the journal's name."
-    },
-    {
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204478",
-      "venue_name": "Er(r)go",
-      "why": "The title begins with the journal's name."
     }
   ],
   "same_call": [
@@ -354,27 +296,6 @@
         "https://philevents.org/event/show/157689"
       ],
       "why": "Same journal and deadline; the second row adds the theme of the issue."
-    },
-    {
-      "urls": [
-        "https://philevents.org/event/show/157645",
-        "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=71759"
-      ],
-      "why": "Same conference on two sites: same address for the call's own page, same deadline and same dates; one title adds '(ONLINE)'."
-    },
-    {
-      "urls": [
-        "https://philevents.org/event/show/157461",
-        "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204842"
-      ],
-      "why": "Same call on two sites: same deadline and the same journal's address; one title puts the journal's name in front."
-    },
-    {
-      "urls": [
-        "https://philevents.org/event/show/157385",
-        "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204843"
-      ],
-      "why": "Same call on two sites: same deadline, and the address given is the journal's; one title puts the journal's name in front."
     }
   ],
   "institution_hosts": [
