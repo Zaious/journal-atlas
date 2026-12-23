@@ -43,8 +43,8 @@ function SiteHeader({ page }: { page: PageMeta }) {
           <a
             key={l}
             className="lang-switch"
-            // A 404 or an English-only page has no counterpart, so it points at the other home page.
-            href={page.id === "notfound" || page.enOnly ? localePath(l, "/") : localePath(l, stripLang(page.path))}
+            // A 404 has no counterpart, so it points at the other home page.
+            href={page.id === "notfound" ? localePath(l, "/") : localePath(l, stripLang(page.path))}
             hrefLang={LANG_TAG[l]}
             lang={LANG_TAG[l]}
             title={LAYOUT[l].switchLabel}
@@ -63,7 +63,7 @@ function SiteHeader({ page }: { page: PageMeta }) {
             </a>
           </li>
           <li>
-            <a href={JOURNALS_PATH} hrefLang="en" aria-current={page.id === "journals" ? "page" : undefined}>
+            <a href={localePath(page.lang, JOURNALS_PATH)} aria-current={page.id === "journals" ? "page" : undefined}>
               {text.journals}
             </a>
           </li>

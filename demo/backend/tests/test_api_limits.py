@@ -160,7 +160,7 @@ def test_frontend_names_no_model_or_provider():
     """The models behind the demo change (it has moved providers twice).
     /api/health reports the live ones; a name typed into the page is a claim
     about a deployment the page cannot see."""
-    pattern = re.compile(r"claude-|gemini|haiku|sonnet|opus|gpt-|anthropic|openai", re.I)
+    pattern = re.compile(r"claude-|gemini|haiku|sonnet|(?<!sc)opus|gpt-|anthropic|openai", re.I)
     hits = [f"{p}:{n}: {line.strip()}" for p, n, line in _frontend_prose_lines()
             if pattern.search(line)]
     assert not hits, "model or provider names typed into the front end:\n" + "\n".join(hits)

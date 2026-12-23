@@ -37,12 +37,17 @@ function glossary(): Plugin {
  * query: while a deploy spreads, a server that is still on the last one answers
  * `calls.js?v=<new>` with the old script, and the cache keeps that for hours.
  * It has no file of the new name, so it can only say 404, which is not stored.
+ * public/journals-filter.js is served the same way.
  */
-const callsScript = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'public/calls.js'))
-const CALLS_SCRIPT = `/assets/calls-${createHash('sha256').update(callsScript).digest('hex').slice(0, 10)}.js`
+const hashed = (file: string, name: string) => {
+  const script = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'public', file))
+  return `/assets/${name}-${createHash('sha256').update(script).digest('hex').slice(0, 10)}.js`
+}
+const CALLS_SCRIPT = hashed('calls.js', 'calls')
+const INDEX_SCRIPT = hashed('journals-filter.js', 'journals-filter')
 
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), glossary()],
-  define: { __CALLS_SCRIPT__: JSON.stringify(CALLS_SCRIPT) },
+  define: { __CALLS_SCRIPT__: JSON.stringify(CALLS_SCRIPT), __INDEX_SCRIPT__: JSON.stringify(INDEX_SCRIPT) },
 })

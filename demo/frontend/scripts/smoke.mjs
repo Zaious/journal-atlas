@@ -127,6 +127,19 @@ for (const [tier, path] of firstOfTier) {
   check(`${path} ships no script of its own`, ![...text.matchAll(/<script\b[^>]*>/g)].some(([t]) => !/application\/ld\+json/.test(t) && !/cloudflareinsights/.test(t)));
 }
 
+// The Chinese list and one of its entries: the same number of entries, the list
+// indexed, the entry noindex, each with the switch to its English page.
+const zhIndex = await get(base + "/zh-hant/journals/");
+const rowsOf = (html) => (html.match(/<li data-t="/g) ?? []).length;
+check("/zh-hant/journals/ lists as many entries as /journals/", zhIndex.r?.status === 200 && rowsOf(zhIndex.text) > 0 && rowsOf(zhIndex.text) === rowsOf(index.text), `${rowsOf(zhIndex.text)} and ${rowsOf(index.text)}`);
+check("/zh-hant/journals/ is Chinese, indexed and in the sitemap", /<html lang="zh-Hant"/.test(zhIndex.text) && !/content="noindex/.test(zhIndex.text) && /\/zh-hant\/journals\/<\/loc>/.test(sitemap.text));
+const filterScript = zhIndex.text.match(/<script src="(\/assets\/journals-filter-[0-9a-f]+\.js)"/)?.[1];
+check("the filter of the list loads", Boolean(filterScript) && (await get(base + filterScript)).r?.status === 200, String(filterScript));
+const zhEntry = zhIndex.text.match(/<a href="(\/zh-hant\/journals\/[a-z0-9-]+\/)"/)?.[1] ?? "/zh-hant/journals/none/";
+const zhPage = await get(base + zhEntry);
+check(`${zhEntry} is a noindex page with Chinese headings and its English page one switch away`, zhPage.r?.status === 200 && /content="noindex/.test(zhPage.text) && zhPage.text.includes('lang="zh-Hant">基本資料</h2>') && zhPage.text.includes(`class="lang-switch" href="${zhEntry.replace("/zh-hant", "")}"`), zhPage.r ? String(zhPage.r.status) : "no response");
+check("no Chinese entry page is in the sitemap", !/\/zh-hant\/journals\/[a-z0-9-]+\/<\/loc>/.test(sitemap.text));
+
 // Editorial boards (src/boards.tsx): the cross-board page lists people, and the
 // first journal it lists shows its board on its entry page.
 const boardsPage = await get(base + "/boards/");

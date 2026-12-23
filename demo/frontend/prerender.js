@@ -21,11 +21,14 @@
  *   dist/404.html              served with a 404 status for any unknown URL
  *   dist/zh-hant/404.html      the same for unknown URLs under /zh-hant/ (the
  *                              Pages worker picks it, see public/_worker.js)
- *   dist/journals/index.html   every knowledge-base entry, by field (English only)
+ *   dist/journals/index.html   every knowledge-base entry, by field
  *   dist/journals/<slug>/      one page per entry, rendered from its Markdown;
  *                              no <script>: nothing on them runs in the browser;
  *                              with the venue's editorial board where
  *                              data/editorial-boards/ has one (src/boards.tsx)
+ *   dist/zh-hant/journals/...  the same pages with everything but the text of the
+ *                              entries in Chinese (src/locales/entry.ts); the
+ *                              entry pages are noindex
  *   dist/calls/, dist/zh-hant/calls/, dist/calls/data.json
  *                              open calls for papers, from
  *                              data/calls-for-papers/ (src/calls-page.tsx)
@@ -34,6 +37,8 @@
  *                              people-index.json; no <script> either
  *   dist/sitemap.xml, robots.txt, llms.txt
  *   dist-ssr/generated-pages.json  the generated pages, for scripts/check-site.mjs
+ *   dist-ssr/untranslated-entry-labels.json  headings and field names the
+ *                              Chinese entry pages show in English
  *
  * Runs as the last build step, after the SSR build of src/entry-server.tsx
  * into dist-ssr/. scripts/check-site.mjs then inspects what was written.
@@ -60,7 +65,7 @@ const emailOff = (html) =>
   html.replace(/<a href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g, (link) => `<!--email_off-->${link}<!--/email_off-->`);
 const SEO_MARKER = "<!--seo-->";
 
-const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage, publicCalls, callsPage, renderCallsPage, CALLS_SCRIPT } = await import(
+const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage, publicCalls, callsPage, renderCallsPage, CALLS_SCRIPT, INDEX_SCRIPT, zhReport } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -193,7 +198,15 @@ if (staticTemplate.includes("<script")) {
 const writePage = async (page, body, script = "") => {
   const file = outFile(page);
   await mkdir(dirname(file), { recursive: true });
-  await writeFile(file, staticTemplate.replace("</head>", `${script}</head>`).replace(SEO_MARKER, headTags(page)).replace(EMPTY_ROOT, `<div id="root">${emailOff(body)}</div>`));
+  await writeFile(
+    file,
+    staticTemplate
+      .replace('<html lang="en">', `<html lang="${LANG_TAG[page.lang]}">`)
+      .replace("</head>", `${script}</head>`)
+      .replace(SEO_MARKER, () => headTags(page))
+      // A function: a "$" in an entry must not be read as a pattern.
+      .replace(EMPTY_ROOT, () => `<div id="root">${emailOff(body)}</div>`),
+  );
 };
 
 // ---------- editorial boards ----------
@@ -228,13 +241,26 @@ const generated = [];
 let withBoard = 0;
 for (const e of entries) {
   const markdown = await readFile(join(REPO, ENTRY_DIR, e.path), "utf8");
-  const page = entryPage(e, dates.get(`${ENTRY_DIR}/${e.path}`) ?? null);
   const { body, about } = splitEntry(markdown);
-  const board = boardSection(boards, e.slug, slugs);
-  if (board) withBoard++;
-  await writePage(page, renderEntryPage(page, e, entryHtml(e, body, slugs), entryHtml(e, about, slugs), board));
-  generated.push(page);
+  if (boardSection(boards, e.slug, slugs)) withBoard++;
+  for (const lang of LANGS) {
+    const page = entryPage(e, dates.get(`${ENTRY_DIR}/${e.path}`) ?? null, lang);
+    const board = boardSection(boards, e.slug, slugs, lang);
+    await writePage(page, renderEntryPage(page, e, entryHtml(e, body, slugs, lang), entryHtml(e, about, slugs, lang), board));
+    generated.push(page);
+  }
 }
+// What the Chinese pages name in Chinese, and what they leave in English.
+const untranslated = {};
+for (const [kind, { known, unknown }] of Object.entries(zhReport)) {
+  const left = [...unknown].sort((a, b) => b[1] - a[1]);
+  const missed = left.reduce((n, [, count]) => n + count, 0);
+  untranslated[kind] = Object.fromEntries(left);
+  console.log(
+    `prerender: Chinese ${kind}: ${known} of ${known + missed} (${((100 * known) / (known + missed)).toFixed(1)}%); ${left.length} kept in English, most often ${left.slice(0, 12).map(([text, n]) => `${text} (${n})`).join(", ")}`,
+  );
+}
+await writeFile(join(ROOT, "dist-ssr", "untranslated-entry-labels.json"), JSON.stringify(untranslated, null, 1));
 const missingEntry = boardFiles.filter((b) => !slugs.has(b.venue)).map((b) => b.venue);
 if (missingEntry.length) {
   console.error(`prerender: board files with no entry page: ${missingEntry.join(", ")}`);
@@ -292,17 +318,20 @@ await rename(join(DIST, "calls.js"), join(DIST, CALLS_SCRIPT));
 console.log(`prerender: ${calls.calls.length} open calls for papers and ${entryCalls.length} from the entries`);
 
 const newest = [...dates.values()].sort().at(-1) ?? null;
-const index = indexPage(newest);
-// The one static page with a script: a filter over the list it already holds.
-await writePage(index, renderIndexPage(index, entries), '<script src="/journals-filter.js" defer></script>');
-generated.unshift(index);
+for (const lang of [...LANGS].reverse()) {
+  const index = indexPage(newest, lang);
+  // With a script: a filter over the list the page already holds.
+  await writePage(index, renderIndexPage(index, entries), `<script src="${INDEX_SCRIPT}" defer></script>`);
+  generated.unshift(index);
+}
+await rename(join(DIST, "journals-filter.js"), join(DIST, INDEX_SCRIPT));
 await writeFile(
   join(ROOT, "dist-ssr", "generated-pages.json"),
   JSON.stringify(
-    generated.map(({ path, lang, langPaths, title, description, noindex, lastmod }) => ({ path, lang, langPaths, title, description, noindex: Boolean(noindex), lastmod })),
+    generated.map(({ path, lang, langPaths, title, description, noindex, noindexOther, lastmod }) => ({ path, lang, langPaths, title, description, noindex: Boolean(noindex), noindexOther: Boolean(noindexOther), lastmod })),
   ),
 );
-console.log(`prerender: wrote ${entries.length} entry pages and the index (${generated.filter((p) => !p.noindex).length} indexable)`);
+console.log(`prerender: wrote ${entries.length} entries in ${LANGS.length} languages and the two lists (${generated.filter((p) => !p.noindex).length} indexable)`);
 
 await writeFile(join(DIST, "sitemap.xml"), sitemapXml(lastmod, generated));
 await writeFile(join(DIST, "robots.txt"), robotsTxt());

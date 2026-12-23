@@ -1,6 +1,6 @@
 import type { Area, Call, EntryCall, Submit, Terms } from "../calls";
 import { areaOf, REFUSES_DRAFTS, siteName } from "../calls";
-import { useLang } from "../i18n";
+import { localePath, useLang } from "../i18n";
 import { CALLS } from "../locales/calls";
 import { JOURNALS_PATH, SITE } from "../site";
 
@@ -83,8 +83,9 @@ const filterData = (terms: Terms | null | undefined, area: Area | null, submit?:
 
 /** One special issue, read on the journal's own page. */
 function SpecialIssue({ call }: { call: EntryCall }) {
-  const t = CALLS[useLang()];
-  const page = `${JOURNALS_PATH}${call.entry}/`;
+  const lang = useLang();
+  const t = CALLS[lang];
+  const page = localePath(lang, `${JOURNALS_PATH}${call.entry}/`);
   const url = call.urls[0] ?? SITE.url + page;
   return (
     <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms), null, call.venue)}>
@@ -118,7 +119,8 @@ function SpecialIssue({ call }: { call: EntryCall }) {
  * in public/calls.js, which reads its data attributes on both.
  */
 export function CallItem({ call }: { call: Call }) {
-  const t = CALLS[useLang()];
+  const lang = useLang();
+  const t = CALLS[lang];
   const dates = call.start && (call.end && call.end !== call.start ? `${call.start} – ${call.end}` : call.start);
   const event = [call.organizer, call.place, call.mode && t.modes[call.mode], dates].filter(Boolean).join(" · ");
   const venue = call.venueName && !call.title.includes(call.venueName) ? call.venueName : null;
@@ -152,7 +154,7 @@ export function CallItem({ call }: { call: Call }) {
       )}
       <p className="call-basis">
         {call.basis.type === "entry" ? (
-          <a href={`${JOURNALS_PATH}${call.venue}/`} target="_blank">
+          <a href={localePath(lang, `${JOURNALS_PATH}${call.venue}/`)} target="_blank">
             {t.entry}
           </a>
         ) : call.basis.type === "host" && call.basis.page ? (
@@ -203,9 +205,10 @@ const TEXT_CHARS = 320;
 
 /** What an entry records about its own venue, from the venue's official page. */
 export function EntryCallItem({ call }: { call: EntryCall }) {
-  const t = CALLS[useLang()];
+  const lang = useLang();
+  const t = CALLS[lang];
   if (call.title) return <SpecialIssue call={call} />;
-  const page = `${JOURNALS_PATH}${call.entry}/`;
+  const page = localePath(lang, `${JOURNALS_PATH}${call.entry}/`);
   const submit = [call.due, ...call.later.map((d) => d.for)].includes("manuscript") ? "paper" : null;
   const text = call.text.length > TEXT_CHARS ? `${call.text.slice(0, TEXT_CHARS).replace(/\s+\S*$/, "")} …` : call.text;
   return (

@@ -26,7 +26,7 @@ export function UsedUp({ text, start }: { text: string; start: StartingPoint }) 
           <a href={localePath(lang, CALLS_PATH)}>{t.calls}</a>
         </li>
         <li>
-          <a href={JOURNALS_PATH}>{t.entries}</a>
+          <a href={localePath(lang, JOURNALS_PATH)}>{t.entries}</a>
         </li>
       </ul>
     </div>

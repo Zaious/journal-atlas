@@ -53,7 +53,7 @@ const CORE_LABEL_ZH: Record<string, string> = {
 };
 
 /** A field's name as the page's language shows it. */
-export function fieldLabel(lang: Lang, f: CoverageField): string {
+export function fieldLabel(lang: Lang, f: Pick<CoverageField, "field" | "label">): string {
   return lang === "zh-Hant" ? (FIELD_ZH[f.field] ?? f.label) : f.label;
 }
 

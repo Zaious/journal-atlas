@@ -63,7 +63,7 @@ export const METER: Record<Lang, MeterText> = {
     },
     browse: "這些頁面不需要搜尋次數：",
     calls: "未截止的徵稿",
-    entries: "所有期刊與研討會條目（英文）",
+    entries: "所有期刊與研討會條目",
     aiNote: "這段文字由 AI 根據條目寫成，可能有錯。投稿前請到期刊或研討會的官方頁面核對。",
   },
 };

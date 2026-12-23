@@ -14,7 +14,7 @@ interface LayoutText {
   brandTag: string;
   source: string;
   sourceHint: string;
-  /** The link to the entry pages, which exist in English only and say so at the top (src/journals.tsx). */
+  /** The link to the entry pages (src/journals.tsx). */
   journals: string;
   /** The list of open calls for papers. */
   calls: string;

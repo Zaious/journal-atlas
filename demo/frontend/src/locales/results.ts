@@ -288,7 +288,7 @@ export const RESULTS: Record<Lang, ResultsText> = {
   },
   "zh-Hant": {
     region: "搜尋結果",
-    readEntry: "看完整條目（英文）",
+    readEntry: "看完整條目",
     newTab: "在新分頁開啟",
     dormant: "可能已停止運作",
     paused: "暫停收稿",
