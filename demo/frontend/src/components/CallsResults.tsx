@@ -9,7 +9,7 @@ import type { Call, CallKind, CallsData, EntryCall } from "../calls";
 import { localePath, useLang } from "../i18n";
 import { CALLS } from "../locales/calls";
 import { failureText, type Failure } from "../locales/results";
-import { CALLS_PATH } from "../site";
+import { CALLS_PATH, CALLS_SCRIPT } from "../site";
 import { CallItem, EntryCallItem } from "./CallItem";
 
 const FIRST = 10;
@@ -36,9 +36,9 @@ const today = () => new Date().toLocaleDateString("sv-SE");
 
 /** The calendar buttons work through the list page's own script. */
 function loadButtons() {
-  if (document.querySelector('script[src="/calls.js"]')) return;
+  if (document.querySelector(`script[src="${CALLS_SCRIPT}"]`)) return;
   const script = document.createElement("script");
-  script.src = "/calls.js";
+  script.src = CALLS_SCRIPT;
   document.head.append(script);
 }
 

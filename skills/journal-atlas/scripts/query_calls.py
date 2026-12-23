@@ -225,7 +225,7 @@ def ai_line(call: dict) -> str:
 
 def fits(call: dict, no_fee: bool, ai_drafting: bool) -> str | None:
     """Why a filter leaves this call out, or None when it stays."""
-    if ai_drafting and call.get("ai_text_rule") in ("banned", "editing_only"):
+    if ai_drafting and call.get("ai_text_rule") in fit_score.REFUSES_AI_DRAFTS:
         return "ai"
     if no_fee and call.get("no_fee") is not True:
         return "fee" if call.get("no_fee") is False else "fee_unknown"

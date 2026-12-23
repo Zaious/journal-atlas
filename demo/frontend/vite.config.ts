@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -30,7 +31,15 @@ function glossary(): Plugin {
   }
 }
 
+/**
+ * The address of public/calls.js carries a hash of its content. The file is
+ * cached for hours; without this, a new page ran with the script of the last one.
+ */
+const callsScript = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'public/calls.js'))
+const CALLS_SCRIPT = `/calls.js?v=${createHash('sha256').update(callsScript).digest('hex').slice(0, 10)}`
+
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), glossary()],
+  define: { __CALLS_SCRIPT__: JSON.stringify(CALLS_SCRIPT) },
 })

@@ -953,6 +953,11 @@ _AI_TEXT_LIMITED = re.compile(
     r"\b(?:only|solely) (?:to|for) (?:improv\w+|correct\w+|polish\w*) (?:the |their )?(?:language|readability|English)", re.IGNORECASE)
 
 
+# The rules under which a text drafted with AI is not accepted. The calls page
+# (REFUSES_DRAFTS in demo/frontend/src/calls.ts) says "not allowed" for the same ones.
+REFUSES_AI_DRAFTS = ("banned", "editing_only")
+
+
 def _extract_ai_text_rule(content: str) -> Optional[str]:
     """"banned" when the AI Policy does not accept text written by AI at all,
     "editing_only" when it takes AI for language editing and not for drafting,
@@ -1799,8 +1804,6 @@ def constraint_notes(paper: Paper, journal: dict[str, Any]) -> list[str]:
     rule = journal.get("ai_text_rule")
     if paper.ai_use == AI_EDITING and rule == "banned":
         notes.append("AI policy does not accept text written with AI; check that it allows language editing")
-    elif paper.ai_use == AI_DRAFTING and rule == "editing_only":
-        notes.append("AI policy accepts AI for language editing only, not for drafting text")
     elif paper.ai_use != AI_NONE and rule == "limited":
         notes.append("AI policy limits text written with AI; read it before you submit")
     if paper.ai_use == AI_EDITING and rule != "banned" and journal.get("has_ai_permission_gate"):
@@ -1834,7 +1837,9 @@ def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[st
         return "AI policy does not accept AI use, not even for language editing"
     if paper.ai_use == AI_DRAFTING and journal.get("has_ai_permission_gate"):
         return "AI policy requires explicit permission (user did not indicate willingness to email ahead)"
-    if paper.ai_use == AI_DRAFTING and journal.get("ai_text_rule") == "banned":
+    if paper.ai_use == AI_DRAFTING and journal.get("ai_text_rule") in REFUSES_AI_DRAFTS:
+        if journal["ai_text_rule"] == "editing_only":
+            return "AI policy accepts AI for language editing only; AI drafted part of this paper"
         return "AI policy does not accept text written with AI; paper uses AI"
 
     # `is False`, not falsiness: None means "not stated", and treating that as

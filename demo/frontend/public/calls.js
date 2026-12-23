@@ -59,6 +59,8 @@
   var el = function (id) { return document.getElementById(id); };
   var tabs = el("calls-tabs"), sections = { journals: el("journals"), conferences: el("conferences") };
   var FIELDS = ["q", "within", "publisher", "submit"], CHECKS = ["nofee", "noban"], tab = "journals", area = "";
+  // Every call is in the page; this many of those that fit are shown at first.
+  var FIRST = 20, STEP = 40, limit = FIRST;
   var now = iso(new Date());
   var plain = function (s) { return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
   var rows = Array.prototype.filter.call(document.querySelectorAll(".call-list > li"), function (li) {
@@ -93,14 +95,14 @@
     var inTab = { journals: 0, conferences: 0 }, inArea = { "": 0 };
     rows.forEach(function (r) {
       var d = r.li.dataset, ok = words.every(function (w) { return r.text.indexOf(w) >= 0; }) && d.d <= last;
-      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!free || d.pay === "no") && (!noban || d.ai !== "banned" && d.ai !== "editing_only");
+      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!free || d.pay === "no") && (!noban || !("noai" in d));
       if (ok && r.tab === tab) {
         inArea[""]++;
         inArea[d.a] = (inArea[d.a] || 0) + (d.a ? 1 : 0);
       }
       ok = ok && (!area || d.a === area);
       if (ok) inTab[r.tab]++;
-      r.li.hidden = !ok;
+      r.li.hidden = !ok || r.tab !== tab || inTab[tab] > limit;
     });
     tabs.querySelectorAll("button").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.tab === tab));
@@ -117,6 +119,14 @@
     });
     el("calls-count").textContent = form.dataset.count.replace("{n}", inTab[tab]);
     el("calls-none").hidden = inTab[tab] > 0;
+    el("calls-none").querySelectorAll("[data-go]").forEach(function (b) {
+      var n = inTab[b.dataset.go];
+      b.hidden = b.dataset.go === tab || !n;
+      b.textContent = (area && !words.length && !within ? b.dataset.inArea : b.dataset.inAny).replace("{n}", n);
+    });
+    var left = inTab[tab] - limit;
+    el("calls-next").hidden = left <= 0;
+    el("calls-next").textContent = el("calls-next").dataset.more.replace("{n}", left);
     var query = new URLSearchParams();
     if (tab !== "journals") query.set("kind", "conference");
     if (area) query.set("area", area);
@@ -128,17 +138,35 @@
   CHECKS.forEach(function (f) { el("calls-" + f).checked = asked.get(f) === "1"; });
   if ((asked.get("kind") || "journal") !== "journal" || location.hash === "#conferences") tab = "conferences";
   if (form.querySelector('[data-area="' + (asked.get("area") || "").replace(/[^a-z-]/g, "") + '"]')) area = (asked.get("area") || "").replace(/[^a-z-]/g, "");
+  function refilter() { limit = FIRST; apply(); }
   tabs.addEventListener("click", function (e) {
     var b = e.target.closest("button");
-    if (b) { tab = b.dataset.tab; apply(); }
+    if (b) { tab = b.dataset.tab; refilter(); }
+  });
+  // The area stays; the button that was pressed goes, so the focus moves to the tab.
+  el("calls-none").addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.go) tab = b.dataset.go;
+    else { form.reset(); area = ""; }
+    refilter();
+    tabs.querySelector('[data-tab="' + tab + '"]').focus();
+  });
+  el("calls-next").addEventListener("click", function () {
+    var shown = function () { return rows.filter(function (r) { return !r.li.hidden; }); };
+    var before = shown().length;
+    limit += STEP;
+    apply();
+    var next = shown()[before];
+    if (next) { next.li.tabIndex = -1; next.li.focus({ preventScroll: true }); }
   });
   form.addEventListener("click", function (e) {
     var b = e.target.closest("[data-area]");
-    if (b) { area = b.dataset.area; apply(); }
+    if (b) { area = b.dataset.area; refilter(); }
   });
   form.addEventListener("submit", function (e) { e.preventDefault(); });
-  form.addEventListener("input", apply);
-  form.addEventListener("change", apply);
+  form.addEventListener("input", refilter);
+  form.addEventListener("change", refilter);
   // On a phone the calls come first; there the rest of the filters stay folded.
   el("calls-more").open = window.innerWidth > 700 || FIELDS.some(function (f) { return asked.has(f); });
   form.hidden = tabs.hidden = false;

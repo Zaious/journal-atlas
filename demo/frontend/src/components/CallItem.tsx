@@ -1,5 +1,5 @@
 import type { Area, Call, EntryCall, Submit, Terms } from "../calls";
-import { areaOf, siteName } from "../calls";
+import { areaOf, REFUSES_DRAFTS, siteName } from "../calls";
 import { useLang } from "../i18n";
 import { CALLS } from "../locales/calls";
 import { JOURNALS_PATH, SITE } from "../site";
@@ -77,7 +77,7 @@ const filterData = (terms: Terms | null | undefined, area: Area | null, submit?:
   "data-s": submit ?? "",
   "data-p": terms?.publisher ?? "",
   "data-pay": terms?.fee.pay ?? "",
-  "data-ai": terms?.ai_text ?? "",
+  "data-noai": terms?.ai_text && REFUSES_DRAFTS[terms.ai_text] ? "1" : undefined,
 });
 
 /** One special issue, read on the journal's own page. */
