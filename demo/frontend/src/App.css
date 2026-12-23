@@ -1243,6 +1243,14 @@ html:lang(zh-Hant) .hero h1 {
   margin-top: 0;
 }
 
+/* A row of its own on a phone: the label changes while a search runs, and the
+ * page above the results must not change height with it. */
+@media (max-width: 480px) {
+  .try-actions button {
+    flex: 1 1 100%;
+  }
+}
+
 .button-link {
   display: inline-flex;
   align-items: center;
