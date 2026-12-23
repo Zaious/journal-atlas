@@ -41,7 +41,7 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
-from cfp import fetch, match, model, publish, verify  # noqa: E402
+from cfp import conferences, fetch, match, model, official, publish, verify  # noqa: E402
 from cfp.sources import SOURCES  # noqa: E402
 
 REPO = SCRIPTS.parents[2]
@@ -65,17 +65,21 @@ def render(data) -> str:
 
 
 def read_sites(dataset: model.Dataset, names: list[str], fetcher: fetch.Fetcher, today: dt.date,
-               details: bool, previous: list[dict], removed: set[str] = frozenset()) -> list[dict]:
+               details: bool, previous: list[dict], removed: set[str] = frozenset(),
+               corrections: dict[str, dict] | None = None) -> list[dict]:
     """Run each parser. Returns one row per site for sources.json."""
     rows = []
     known = {s["url"]: s.get("deadline") for r in dataset.records for s in r["sources"]}
     for name in names:
         source = SOURCES[name]
         row = {"site": name, "role": source.ROLE, "home": source.HOME, "read": today.isoformat(), "status": "read"}
+        row |= {k: v for k, v in (("name", getattr(source, "LABEL", None)), ("licence", getattr(source, "LICENCE", None))) if v}
         report: dict = {}
         count = 0
         try:
             for listing in source.read(fetcher, today, details=details, known=known, report=report):
+                if listing.url in (corrections or {}):
+                    conferences.correct(listing, corrections[listing.url])
                 if listing.url not in removed:  # taken out on request: not added back by a later read
                     dataset.add(listing, today)
                 count += 1
@@ -102,6 +106,8 @@ def link(records: list[dict], entries: list[match.Entry], overrides: dict) -> No
             record["kind"] = over["kind"]
         listing = "event" if any(s.get("listing") == "event" for s in record["sources"]) else "publication"
         stated = model.stated_venue(record)
+        if not record.get("area"):
+            record["area"] = getattr(SOURCES.get(record["sources"][0]["site"]), "AREA", None)
         record.pop("venue_rule", None)
         record.update({"class": "standalone", "venue": None, "venue_name": stated})
         if stated and record["kind"] == "publication":
@@ -115,6 +121,8 @@ def link(records: list[dict], entries: list[match.Entry], overrides: dict) -> No
             found = (named[0], "override") if named else None
         elif stated:  # the site says which journal: the title is not consulted
             found = match.find_named(stated, entries)
+        elif record.get("area") == "computing" and record.get("dates"):
+            found = match.find_conference(record["title"], entries)
         else:
             found = match.find_venue(record["title"], listing, entries, record.get("series"))
         if found and found[0] in titles:
@@ -257,12 +265,28 @@ def main(argv: list[str] | None = None) -> int:
     if not args.no_read:
         fetcher = fetch.Fetcher(cache_dir=args.cache_dir, delay=args.delay, offline=args.offline,
                                 **({"transport": fetch.http_get_with(args.ca_file)} if args.ca_file else {}))
-        sites = read_sites(dataset, args.source or [s for s in sorted(SOURCES) if s not in publish.NOT_USED], fetcher, today, not args.no_details, sites, removed)
+        sites = read_sites(dataset, args.source or [s for s in sorted(SOURCES) if s not in publish.NOT_USED], fetcher, today, not args.no_details, sites, removed,
+                           {o["url"]: o for o in overrides.get("calls", []) if o.get("deadline")})
 
     dataset.records = [r for r in dataset.records if not removed & {s["url"] for s in r["sources"]}]
     records = dataset.finish(today)
     entries = match.load_entries(args.journals)
     link(records, entries, overrides)
+    # A conference whose entry gives a deadline still to come is listed from the entry (cfp/official.py), not a second time.
+    own: dict[str, list[str]] = {}
+    for c in official.open_calls(today, args.journals)[0]:
+        if c["kind"] == "conference":
+            own.setdefault(c["entry"], []).extend([c["deadline"], *(s["date"] for s in c["later"])])
+    for record in [r for r in records if r.get("dates") and r["venue"] in own]:
+        entry = own[record["venue"]]
+        same = set(entry) & {d["date"] for d in record["dates"]}
+        print(f"listed from its entry: {record['title']} ({record['venue']})" + ("" if same else
+              f"; dates differ: the entry has {', '.join(entry)}, {record['sources'][0]['site']} has {record['deadline']}"))
+        records.remove(record)
+    for record in records:
+        given = {s["site"]: s["deadline"] for s in record["sources"] if s["site"] in model.CURATED}
+        if len(set(given.values())) > 1:
+            print(f"lists differ: {record['title']}: " + ", ".join(f"{k} {v}" for k, v in given.items()) + f"; {record['deadline']} is used; {record['official_url']}")
     spine = verify.Spine.open(args.spine)
     institutions = verify.Institutions.open(args.institutions)
     if institutions:

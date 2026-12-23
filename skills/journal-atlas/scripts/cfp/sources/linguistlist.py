@@ -28,6 +28,8 @@ from ..fetch import Fetcher, FetchError
 from ..model import Listing
 
 NAME = "linguistlist"
+LABEL = "LINGUIST List"
+AREA = "humanities-social"
 ROLE = "aggregator"
 HOME = "https://linguistlist.org"
 FEED = HOME + "/issues/rss/calls"

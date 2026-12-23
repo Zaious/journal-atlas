@@ -16,6 +16,7 @@ from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
+import subprocess
 import re
 import ssl
 import time
@@ -119,6 +120,27 @@ class Fetcher:
             return
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps({"url": url, "fetched": self.now().isoformat(), "text": text}), encoding="utf-8")
+
+    # ---------- public repositories ----------
+
+    def checkout(self, repository: str) -> tuple[Path, str]:
+        """A shallow copy of a public git repository in the cache, and its commit.
+        One request for the whole list, instead of one for each of its files."""
+        root = (self.cache_dir or DEFAULT_CACHE) / "repositories" / re.sub(r"[^a-z0-9]+", "-", repository.split("//")[-1].lower())
+        if not self.offline:
+            root.parent.mkdir(parents=True, exist_ok=True)
+            steps = ([["git", "-C", str(root), "fetch", "--quiet", "--depth", "1", "origin", "HEAD"],
+                      ["git", "-C", str(root), "reset", "--quiet", "--hard", "FETCH_HEAD"]] if (root / ".git").is_dir()
+                     else [["git", "clone", "--quiet", "--depth", "1", repository, str(root)]])
+            for step in steps:
+                done = subprocess.run(step, capture_output=True, text=True, encoding="utf-8", errors="replace")
+                if done.returncode:
+                    raise FetchError(f"{repository}: {(done.stderr.strip().splitlines() or ['git failed'])[-1][:200]}")
+            self.requests += 1
+        if not (root / ".git").is_dir():
+            raise FetchError(f"{repository}: not in the cache")
+        head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True)
+        return root, head.stdout.strip()
 
     # ---------- network ----------
 

@@ -2834,7 +2834,9 @@ html:lang(zh-Hant) .faq h2 {
 }
 
 .call-tabs button[aria-pressed="true"],
-.call-areas button[aria-pressed="true"] {
+.call-tabs button[aria-pressed="true"]:hover,
+.call-areas button[aria-pressed="true"],
+.call-areas button[aria-pressed="true"]:hover {
   border-color: var(--accent);
   background: var(--accent);
   color: var(--on-accent);

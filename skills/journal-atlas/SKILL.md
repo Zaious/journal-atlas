@@ -382,8 +382,12 @@ python "${CLAUDE_SKILL_DIR}/scripts/query_calls.py" --words "generative AI,large
   calls; they follow the list as the entry has them. Give the part that fits.
 - The second list comes from sites that list calls. It holds only calls whose
   venue has an entry, whose journal is at level 1 or above in a national
-  register, or whose host is an institution or a society. A copy without that
-  list says so.
+  register, or whose host is an institution or a society, and conferences from
+  three lists that people maintain by hand. A copy without that list says so.
+- A conference of the second list has a line `To submit`. In medicine and the
+  life sciences most take an abstract and not a paper: say so when the user
+  wants a paper out of it, and to check the conference's page. "Late-breaking or side formats only" means that the
+  main deadline has passed.
 - For each call of the second list give the deadline, the `Checked` line, the call's own page and the
   source site with its link. Say on which date the data was read: a copy installed
   weeks ago does not know newer calls.

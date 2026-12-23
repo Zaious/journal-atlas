@@ -32,6 +32,8 @@ from ..fetch import FetchError, Fetcher
 from ..model import Listing
 
 NAME = "philevents"
+LABEL = "PhilEvents"
+AREA = "humanities-social"
 ROLE = "aggregator"
 HOME = "https://philevents.org"
 LISTS = {"publication": "/publicationCfps", "event": "/conferenceCfps"}

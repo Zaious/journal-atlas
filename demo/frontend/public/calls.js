@@ -74,7 +74,7 @@
   }).map(function (li) { return { li: li, tab: li.closest("section").id, text: plain(li.textContent) }; });
   document.querySelectorAll("[data-left]").forEach(function (s) {
     var days = Math.round((Date.parse(s.dataset.left) - Date.parse(now)) / 86400000);
-    if (s !== form && days >= 0) s.textContent = form.dataset.left.replace("{n}", days).replace(/^\(1 days/, "(1 day");
+    if (s !== form && days >= 0) s.textContent = days === 0 ? form.dataset.today : form.dataset.left.replace("{n}", days).replace(/^\(1 days/, "(1 day");
   });
   // A filter that belongs to the other tab is out of sight and does nothing.
   var value = function (f) {

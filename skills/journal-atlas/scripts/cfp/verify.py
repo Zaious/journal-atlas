@@ -428,6 +428,11 @@ def verify(records: list[dict], spine: Spine | None, societies: dict[str, str], 
         if record.get("class") == "entry-call":
             record["verification"] = {"status": "entry"}
             continue
+        lists = sorted({s["site"] for s in record.get("sources") or []} & set(model.CURATED), key=model.CURATED.index)
+        if lists and all(s["site"] in model.CURATED for s in record["sources"]):
+            # Only lists of conferences kept by hand have it. That is said, and nothing is added to it.
+            record["verification"] = {"status": "evidence", "signals": [{"source": "curated-list", "site": s} for s in lists]}
+            continue
         # what the call's own address and its listing show, whatever the call is for
         extra = address_signals(record.get("official_url"), societies) + institution_signals(
             record, institutions, before, host_pages.get(record.get("id")))
