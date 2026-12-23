@@ -13,9 +13,10 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
     <section id="contributions">
       <h2>What you send to contribute</h2>
       <p>
-        The <a href="/contribute/">contribute form</a>, and the contribute skill
-        when you tell it to send, are the one place where the project keeps what
-        you write. This applies only if you choose to send something.
+        The <a href="/contribute/">contribute form</a> is the one place where the project keeps what
+        you write. This applies only if you choose to send something. The contribute skill
+        writes a draft and sends nothing; a copy installed before 23 December 2026
+        can still send, after asking you.
       </p>
       <ul>
         <li>
@@ -80,7 +81,7 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
     <section id="contributions">
       <h2>你為貢獻而送出的內容</h2>
       <p>
-        <a href="/zh-hant/contribute/">貢獻表單</a>，以及你要求貢獻 skill 送出時，是本專案唯一會保存你所寫內容的地方。這只在你自己選擇送出時才適用。
+        <a href="/zh-hant/contribute/">貢獻表單</a>是本專案唯一會保存你所寫內容的地方。這只在你自己選擇送出時才適用。貢獻 skill 只寫草稿，不會送出；2026 年 12 月 23 日前安裝的版本仍可能在問過你之後送出。
       </p>
       <ul>
         <li>

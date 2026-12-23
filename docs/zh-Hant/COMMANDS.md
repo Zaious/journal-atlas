@@ -24,7 +24,7 @@ Plugin 有兩個 skill，以及八個通往它們的命令。不用命令、直�
 
 如果你在提問時講到自己在某本刊物的親身經驗（投稿、審稿、實際被收的費用），skill 會先回答
 你的問題。回答完之後，它可能問一次：願不願意把這段經驗整理成一則第一手回報。你說不要、
-或直接繼續問別的，它就不會再問。你說好的話，回報只包含你講過的內容，送出之前你會先看到全文。
+或直接繼續問別的，它就不會再問。你說好的話，草稿只包含你講過的內容，由你自己貼到表單送出。
 
 ### `journal-atlas-contribute`：貢獻者（Contributor）
 
@@ -35,9 +35,9 @@ Plugin 有兩個 skill，以及八個通往它們的命令。不用命令、直�
 | **Mode B：Validate & Augment**（建議） | 該刊已有條目 | AI 讀條目，逐條引述其中的說法，記下你確認、修正或補充的內容與年份，寫成 patch。 |
 | **Mode A：Cold Contribute** | 該刊沒有條目 | 你願意的話，AI 先從 OpenAlex 收集事實，再訪談你，寫成完整條目。 |
 
-結果存成 `dist/patch_<slug>_<date>.md` 或 `dist/contributed_<slug>.md`。接著由你選擇
-怎麼送：直接從該 session 送出、用[表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)，
-或開 pull request。維護者決定之前，什麼都不會公開。
+結果存成 `dist/patch_<slug>_<date>.md` 或 `dist/contributed_<slug>.md`。接著由你自己送出：
+貼到[表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)，或開 pull request。
+skill 不會送出任何內容。維護者決定之前，什麼都不會公開。
 
 ## Slash Commands
 
@@ -142,5 +142,5 @@ AI 政策、禁售期）。比較時不考慮你論文的條件。
 /journal-atlas:ja-contribute 我想替一本我發表過的期刊新增條目。
 ```
 
-兩者都把結果存進 `dist/`，再提供三種送出方式。不想被訪談的話，直接用
+兩者都把結果存進 `dist/`，並給你要貼到表單的文字。不想被訪談的話，直接用
 [表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)。

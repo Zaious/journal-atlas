@@ -45,9 +45,9 @@ account.
 | **Mode A: Cold Contribute** | The journal has no entry | The AI collects the facts from OpenAlex if you want, interviews you, and writes a full entry. |
 
 The result is saved as `dist/patch_<slug>_<date>.md` or
-`dist/contributed_<slug>.md`. You then choose how to send it: from the session
-itself, through the [form](https://journal-atlas.chroniclecore.com/contribute/),
-or as a pull request. Nothing is published before the maintainer has decided.
+`dist/contributed_<slug>.md`. You then send it yourself: paste it into the
+[form](https://journal-atlas.chroniclecore.com/contribute/) or open a pull
+request. The skill sends nothing. Nothing is published before the maintainer has decided.
 
 ## Slash Commands
 
@@ -166,6 +166,6 @@ Adds a journal that has no entry.
 published in.
 ```
 
-Both save the result in `dist/` and then offer the three ways to send it. If you
+Both save the result in `dist/` and give you the text for the form. If you
 would rather not be interviewed, use the
 [form](https://journal-atlas.chroniclecore.com/contribute/).

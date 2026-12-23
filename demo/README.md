@@ -12,7 +12,7 @@ UTC day, how each ended, field of the best match; no address, no text; see
 in the service's data directory (`USAGE_FILE`, or `usage.json` beside
 `APP_DB`) so a redeploy does not wipe them. With neither variable set they stay
 in memory. The one other thing kept is what people choose to send through
-`POST /api/contribute` (the site's contribute form and the contribute skill):
+`POST /api/contribute` (the site's contribute form, and copies of the contribute skill older than 2026-12-23):
 one JSON line per submission in `CONTRIB_DIR`, held for review and never
 published automatically; no address or user agent is stored with it (see
 [`backend/contribute.py`](backend/contribute.py) and

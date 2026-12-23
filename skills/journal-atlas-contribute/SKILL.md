@@ -10,8 +10,8 @@ description: >
   recommendation: the journal-atlas skill answers first and asks once.
   Supports two modes: contributing new data from scratch (Mode A) and
   validating/augmenting existing entries (Mode B). Generates structured
-  Markdown patches that can be submitted as GitHub PRs, or sent to the
-  maintainers without a GitHub account.
+  Markdown drafts that the user can paste into the project's web form or submit
+  as a GitHub PR. The skill itself sends nothing.
 ---
 
 # Journal Atlas — Contribution Assistant
@@ -31,9 +31,9 @@ The entries are in `../journal-atlas/references/journals/`. Their structure is
 defined by `../journal-atlas/TEMPLATE.md` (the first line gives its version).
 
 A GitHub account is not needed. Say so early: at the end the user can choose
-between a pull request, sending the text from this session, and the form at
-https://journal-atlas.chroniclecore.com/contribute/. If the user has only one
-thing to say, or no time for an interview, point to the form right away.
+between the form at https://journal-atlas.chroniclecore.com/contribute/ and a
+pull request. This skill writes the draft; the user sends it. If the user has
+only one thing to say, or no time for an interview, point to the form right away.
 
 ## When This Skill Activates
 
@@ -97,8 +97,8 @@ When an entry **already exists** for the journal the user mentions.
    | YYYY-MM-DD | Soft Metadata validated/augmented via contributor interview | @handle |
    ```
 
-9. **Save and send**: write the patch to a file and offer the three ways to send
-   it. See [Output Persistence](#output-persistence-mandatory).
+9. **Save and hand over**: write the patch to a file and give the two ways to
+   send it. See [Output Persistence](#output-persistence-mandatory).
 
 ### Mode A — Cold Contribute (new entry from scratch)
 
@@ -187,9 +187,9 @@ agreed to that much and no more.
    that Conversational Rule 6 offers belongs to the interview, not to this
    route: here a name stays out even when the user asks to keep it. Write "one
    reviewer" or "the handling editor" and tell the user that you did.
-6. **Save and send as always**: [Output Persistence](#output-persistence-mandatory)
-   and [Sending without GitHub](#sending-without-github) apply unchanged,
-   with the explicit yes to the exact text shown.
+6. **Save and hand over as always**: [Output Persistence](#output-persistence-mandatory)
+   and [Sending without GitHub](#sending-without-github) apply unchanged. The
+   user sends the text, not you.
 7. **More only if they offer it.** When the draft is settled you may say, once,
    that the entry has other open questions they could answer. If they do not
    take that up, finish.
@@ -237,13 +237,11 @@ When the patch is ready (either Mode A full entry or Mode B diff):
 
 3. After writing, tell the user:
    - The exact file path
-   - The three ways to send it, and let them choose:
-     1. **From this session, no account needed**: "I can send this file to the
-        maintainers for you." See
+   - The two ways to send it, and let them choose:
+     1. **The web form, no account needed**: they paste the text at
+        https://journal-atlas.chroniclecore.com/contribute/. See
         [Sending without GitHub](#sending-without-github) below.
-     2. **The web form, no account needed**: paste the file's content at
-        https://journal-atlas.chroniclecore.com/contribute/
-     3. **A pull request**: on https://github.com/Zaious/journal-atlas, fork the
+     2. **A pull request**: on https://github.com/Zaious/journal-atlas, fork the
         repository, edit
         `skills/journal-atlas/references/journals/<field>/<slug>.md`, replace or
         add the section, and open the pull request. Offer to walk them through it.
@@ -252,41 +250,30 @@ When the patch is ready (either Mode A full entry or Mode B diff):
 
 ### Sending without GitHub
 
-Never send without the user's explicit "yes" in this session; an earlier general
-agreement does not count.
+**This skill sends nothing.** It writes a draft and gives the address of the
+form; the user pastes the text and presses the button. Do not post to the site's
+API, do not open or fill in the form for the user, and do not put their text into
+a link, even when they ask you to send it: say that sending is theirs to do.
 
-1. **Explain consent in one sentence first**: "If you send it, the maintainers
+1. **Give the address**: https://journal-atlas.chroniclecore.com/contribute/
+   (no account needed).
+2. **Give the text for each field**, ready to copy:
+
+   | Field of the form | What to paste |
+   |---|---|
+   | "Journal or conference" | The venue's name |
+   | "What you want to tell us" | The report or the changed lines, up to 4,000 characters |
+   | "Where and when" (optional) | The year, or a link, up to 1,000 characters |
+
+   If the text is longer, give the part that comes from the user's own
+   experience and say that the file in `dist/` holds the rest; a pull request
+   takes the whole file.
+3. **Say what sending means, in one sentence**: "If you send it, the maintainers
    may publish your text in the knowledge base under CC BY-SA 4.0 after review;
    a contact address, if you give one, is never published."
-2. **Ask** whether they want to give a contact (email or handle) so the
-   maintainers can ask follow-up questions. Optional; leave it out if they do
-   not give one. Do not fill it from anything you know about them.
-3. **Show exactly what will be sent** before sending: the JSON body below with
-   the file content, venue, and contact (if any). Ask for the "yes".
-4. **Send** with a plain HTTP call (curl), building the JSON with a tool that
-   escapes it correctly, for example:
-
-   ```sh
-   python -c 'import json,sys; print(json.dumps({"kind":"patch","source":"skill","venue":sys.argv[1],"message":open(sys.argv[2],encoding="utf-8").read(),"consent":True}))' \
-     "<venue slug or name>" "dist/patch_<slug>_<YYYY-MM-DD>.md" \
-   | curl -sS -X POST https://api.journal-atlas.chroniclecore.com/api/contribute \
-       -H 'Content-Type: application/json' --data-binary @-
-   ```
-
-   Add `"contact": "..."` only if the user gave one; `"evidence"` (up to 1,000
-   characters: where and when, a link, a date) is optional. Limits: `message`
-   up to 20,000 characters for a patch; `venue` up to 200.
-5. **Report the result**. A `202` answer looks like
-   `{"id": "c-…", "received": "…"}`: tell the user the id (they can quote it to
-   ask about or withdraw the submission), that it is reviewed first (an AI
-   checks it against sources, the maintainer decides), that this can take time,
-   and that nothing goes live automatically.
-6. **If it fails** (no network, `429` rate limit, `503` unavailable, `413`
-   too long, `422` with a reason): say so plainly, keep the `dist/` file, and
-   offer the other routes: the web form at
-   https://journal-atlas.chroniclecore.com/contribute/ (paste the file's
-   content), or the PR route above. Fix a `422` only if the reason is clear
-   (for example a missing venue); do not retry a `429` or `503` in a loop.
+4. **Say that nothing has been sent yet**, and stop there. Do not ask later
+   whether they sent it. After sending, the form shows a reference number that
+   they can quote to ask about the submission or withdraw it.
 
 ### Why this matters
 
@@ -298,8 +285,7 @@ Without persisted output, a 30-minute interview becomes throwaway work the momen
 - Does not compare journals (that's `/journal-atlas:ja-compare`)
 - Does not search for papers (that's `/journal-atlas:ja-related`)
 - Does not modify journal files directly — it generates patches for human
-  review via PR or the review queue; nothing it sends is published
-  automatically
+  review; the user sends them, by the form or a pull request
 
 ## Where Mode B helps most
 

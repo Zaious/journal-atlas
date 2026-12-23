@@ -143,8 +143,7 @@ a GitHub account.
 
 [... more claims ...]
 
-< Saved to dist/patch_[slug]_[date].md. How do you want to send it?
-<   1. I send it from here, after you have seen exactly what is sent
-<   2. You paste it into https://journal-atlas.chroniclecore.com/contribute/
-<   3. You open a pull request on GitHub, and I guide you
+< Saved to dist/patch_[slug]_[date].md. I send nothing; it is yours to send:
+<   1. You paste this text into https://journal-atlas.chroniclecore.com/contribute/
+<   2. Or you open a pull request on GitHub, and I guide you
 ```

@@ -158,8 +158,8 @@ export const CONTRIBUTE_PROSE: Record<Lang, Prose> = {
               <a href={SKILL_URL} {...ext}>
                 contribute skill
               </a>{" "}
-              asks you questions about a journal you know and writes the answers in the entries' format. At the end
-              it can send the result to the same review queue as the form, with your permission.
+              asks you questions about a journal you know and writes the answers in the entries' format. It
+              sends nothing: at the end it gives you a draft to paste into the form on this page.
             </li>
             <li>
               <strong>GitHub, if you use it.</strong> Open an{" "}
@@ -320,7 +320,7 @@ export const CONTRIBUTE_PROSE: Record<Lang, Prose> = {
               <a href={SKILL_URL} {...ext}>
                 貢獻 skill
               </a>
-              會就你熟悉的期刊問你問題，並把回答寫成條目的格式。結束時，經你同意，它可以把結果送到和表單相同的審閱佇列。
+              會就你熟悉的期刊問你問題，並把回答寫成條目的格式。它不會送出任何內容：結束時會給你一份草稿，由你貼到本頁的表單。
             </li>
             <li>
               <strong>GitHub，如果你有在用。</strong>用範本

@@ -1,7 +1,9 @@
 """Contributions sent without a GitHub account: a review queue, never a publisher.
 
 Decided by the maintainer on 2026-12-19 (docs/status/SITE_SPEC.md, decision 14):
-the site's form and the contribute skill both send to ``POST /api/contribute``.
+the site's form sends to ``POST /api/contribute``. The contribute skill sent there
+too until 2026-12-23; copies installed before that still do, so ``source: skill``
+and ``kind: patch`` stay accepted.
 Each accepted submission is one JSON line in a file per UTC day on the server.
 Claude checks a submission against sources, the maintainer decides, and only
 then is anything written into an entry, by an ordinary commit to the public
