@@ -18,8 +18,15 @@ SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
 
 import validate_calls  # noqa: E402
-from cfp import verify  # noqa: E402
+from cfp import publish, verify  # noqa: E402
 from test_calls import HOME, ROWS, L, _fake_site, _run, journals  # noqa: E402,F401
+
+@pytest.fixture(autouse=True)
+def _write_every_record(monkeypatch):
+    """These tests are about reading and joining; the rule on what is written has test_calls_publish.py."""
+    monkeypatch.setattr(publish, "written", lambda record: True)
+    monkeypatch.setattr(publish, "NOT_USED", {})
+
 
 TODAY = dt.date(2026, 12, 22)
 

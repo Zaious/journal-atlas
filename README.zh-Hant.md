@@ -155,7 +155,7 @@ ChatGPT 會讀條目，但不會執行評分程式，所以它給的順序是模
 
 編輯委員會（試行，20 種期刊與會議）：依各刊自己的頁面列出誰在哪個編委會，並附跨刊索引，見 [`data/editorial-boards/`](data/editorial-boards/)。
 
-徵稿（第一版）：開放中的特刊、研討會場次、工作坊與獎項，只記事實與來源網址，與條目分開存放，見 [`data/calls-for-papers/`](data/calls-for-papers/)。
+徵稿（第一版）：開放中的特刊、研討會場次、工作坊與獎項，只記事實與來源網址，與條目分開存放，見 [`data/calls-for-papers/`](data/calls-for-papers/)。符合下列任一項才收：刊物或會議在本庫有條目；期刊在 JUFO 或挪威名冊列為 1 級以上；徵稿網頁在學校、機構或學會的網站上；PhilEvents 所列的主辦單位是登記在案的機構。只在 OpenAlex 或 DOAJ 查得到刊名，不算數。
 
 不熟 SSCI、JCR 分區、APC、鑽石開放取用這些名詞？請看[名詞解釋](skills/journal-atlas/references/glossary.zh-Hant.md)。
 
@@ -189,7 +189,7 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 
 範例與每個命令會回傳什麼，見 [docs/zh-Hant/COMMANDS.md](docs/zh-Hant/COMMANDS.md#slash-commands)。
 
-有兩件事不用命令，直接問就好：只有方向、還沒有論文（「生成式 AI 與知識工作的研究都投去哪？」），以及開放中的徵稿（「三個月內截止的 AI 倫理特刊有哪些？」）。徵稿來自條目本身，以及 [PhilEvents 與 WikiCFP](data/calls-for-papers/README.md)，每筆都附來源；claude.ai 與 ChatGPT 版只查條目。
+有兩件事不用命令，直接問就好：只有方向、還沒有論文（「生成式 AI 與知識工作的研究都投去哪？」），以及開放中的徵稿（「三個月內截止的 AI 倫理特刊有哪些？」）。徵稿來自條目本身，以及 [PhilEvents](data/calls-for-papers/README.md)，每筆都附來源；claude.ai 與 ChatGPT 版只查條目。
 
 ---
 
