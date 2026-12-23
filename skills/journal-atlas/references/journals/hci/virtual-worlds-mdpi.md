@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 4 open calls: Applying Virtual Worlds Knowledge: Methods, Evaluation, and Effective Transfer of Knowledge into Practice (20 February 2027); Multimodal Perception and Intelligent Interaction in VR/AR (20 June 2027); Contemporary Developments in Mixed, Augmented, and Virtual Reality: Implications for Teaching and Learning—2nd Edition (20 July 2027); Extended Reality (XR) in Cognitive and Affective Sciences (20 August 2027) ([call 1](https://www.mdpi.com/journal/virtualworlds/special_issues/CD09JN5335); [call 2](https://www.mdpi.com/journal/virtualworlds/special_issues/AEO0W10R5K); [call 3](https://www.mdpi.com/journal/virtualworlds/special_issues/GX6282QEYP); [call 4](https://www.mdpi.com/journal/virtualworlds/special_issues/D681IRF9Y2), read 2026-12-23) |
 
 ---
 
@@ -269,3 +269,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 4 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |

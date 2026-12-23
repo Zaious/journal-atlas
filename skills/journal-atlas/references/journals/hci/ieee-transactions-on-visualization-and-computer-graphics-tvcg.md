@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | No open call for a special issue: the publisher's list of calls has only the journal's general call ([source](https://www.computer.org/publications/author-resources/calls-for-papers), read 2026-12-23) |
 
 ---
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; dead link to a forum thread removed. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: the publisher's page of calls read; none open. | @Zaious (AI-assisted) |

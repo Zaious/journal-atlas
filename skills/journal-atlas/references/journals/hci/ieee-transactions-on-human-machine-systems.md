@@ -62,7 +62,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 130 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 2 open calls: Featured Research from the IEEE SMC Workshops on Brain-Machine Interface (BMI) Systems (31 March 2027); Brain Discovery and Neurotechnology: Featured Research from IEEE Brain Discovery & Neurotechnology Workshops (31 March 2027) ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/special-issues-2/), read 2026-12-23). Both take extended versions of work presented at those workshops |
 
 ---
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission language added; review type corrected. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 2 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |

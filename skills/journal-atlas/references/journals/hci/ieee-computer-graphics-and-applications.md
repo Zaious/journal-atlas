@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 3 open calls: Visualization for Secure AI and Cyber Systems (4 January 2027); Intelligent Digital Twins: Visual Computing for Human-AI Collaboration (23 February 2027); AI Frontiers in Visual Computing: Ideas, Evidence, and Perspectives (26 April 2027) ([call 1](https://www.computer.org/digital-library/magazines/cg/cfp-visualization-secure-ai-cyber-systems); [call 2](https://www.computer.org/digital-library/magazines/cg/cfp-digital-twins-human-ai-collaboration); [call 3](https://www.computer.org/digital-library/magazines/cg/cfp-ai-frontiers-visual-computing), read 2026-12-23) |
 
 ---
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 3 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |

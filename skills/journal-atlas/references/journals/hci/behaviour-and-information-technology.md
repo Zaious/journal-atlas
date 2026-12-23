@@ -56,7 +56,7 @@
 |--------|--------|
 | **Schedule** | Continuous (high-volume T&F journal); monthly issues |
 | **Articles per year (approx.)** | *(pending — high volume)* |
-| **Special issues?** | Yes (regular themed special issues) |
+| **Special issues?** | 2 open calls: The evolving human–AI relationship: profiles, trajectories, reciprocal dynamics, and outcomes (28 February 2027); Human-AI Interaction in Intelligent Workplaces: Behaviour, Trust, Experience, and Human-Centered Design (31 July 2027) ([call 1](https://think.taylorandfrancis.com/special_issues/the-evolving-human-ai-relationship-profiles-trajectories-reciprocal-dynamics-and-outcomes/); [call 2](https://think.taylorandfrancis.com/special_issues/human-ai-interaction-in-intelligent-workplaces-behaviour-trust-experience-and-human-centered-design/), read 2026-12-23). These were found as single pages; the journal's own page refuses automated reading, so there may be more |
 
 ---
 
@@ -273,3 +273,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 2 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |

@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 11,885 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | No open call: the page says that no special section is open for submission ([source](https://ieeeaccess.ieee.org/special-sections/), read 2026-12-23) |
 
 ---
 
@@ -278,3 +278,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Page rule now cited from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: the publisher's page of calls read; none open. | @Zaious (AI-assisted) |

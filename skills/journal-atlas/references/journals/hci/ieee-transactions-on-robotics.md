@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | No open call: both special collections on the page of open calls have passed their deadlines, the later on 15 February 2026 ([source](https://www.ieee-ras.org/publications/t-ro/special-issues/), read 2026-12-23) |
 
 ---
 
@@ -265,3 +265,4 @@ SciRev shows a review report quality rating of 4.5/5.0, review comment difficult
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own AI rule added; word limit added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: the publisher's page of calls read; none open. | @Zaious (AI-assisted) |

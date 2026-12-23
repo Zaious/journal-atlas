@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 110 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 9 open calls: uHealth Interventions and Digital Therapeutics for Better Diseases Prevention and Patient Care (31 December 2026); Technology-Enhanced Game-Based Approaches in Education: Learning, Emotions, and Motivation (31 December 2026); Transforming Education with Generative AI, Emerging Technologies, and Critical Digital Competence (31 January 2027); Intelligent Interaction Design: Innovative Models and the Future of Human–Computer Experience (28 February 2027); Artificial Intelligence Applications in Medical Radiation Science, Radiology and Radiology Oncology (31 March 2027); LLM-Driven Multimodal Simulations: Creating Immersive Environments for Human-Computer, Human-Robot, and Social Interaction (30 April 2027); Artificial Intelligence in Language Education: Interaction, Teaching, and Learning (1 September 2027); Human–AI Collaboration in Multimodal Learning Environments: Intelligent Technologies for Learning, Assessment and Feedback (30 September 2027); Human-AI Collaborative Interaction Design: Rethinking Human-Computer Symbiosis in the Age of Intelligent Systems—2nd Edition (30 December 2027) ([call 1](https://www.mdpi.com/journal/mti/special_issues/OD1NZK5969); [call 2](https://www.mdpi.com/journal/mti/special_issues/D10Z5G0666); [call 3](https://www.mdpi.com/journal/mti/special_issues/Q7724GW6S9); [call 4](https://www.mdpi.com/journal/mti/special_issues/89O3HBC432); [call 5](https://www.mdpi.com/journal/mti/special_issues/U7DE3732L1); [call 6](https://www.mdpi.com/journal/mti/special_issues/TR5G6096T3); [call 7](https://www.mdpi.com/journal/mti/special_issues/9QT76VCQXI); [call 8](https://www.mdpi.com/journal/mti/special_issues/84L4I63010); [call 9](https://www.mdpi.com/journal/mti/special_issues/78ZZ91VWL7), read 2026-12-23) |
 
 ---
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Source line for the review time read on the page itself. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 9 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |

@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 161 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 2 open calls: When Affective Computing Meets Multimodal Large And Reasoning Language Models (30 December 2026); AEGIS: Affective Experience-centered GenAI for Social Good (30 January 2027) ([call 1](https://www.computer.org/digital-library/journals/ta/tac-multimodal-reasoning-language); [call 2](https://www.computer.org/digital-library/journals/ta/tac-centered-gen-ai-good), read 2026-12-23) |
 
 ---
 
@@ -273,3 +273,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Abstract limit now cited from the journal's own page; review type corrected. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 2 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
