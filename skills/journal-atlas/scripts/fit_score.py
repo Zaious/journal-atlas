@@ -918,9 +918,24 @@ _AI_TEXT_BANNED = re.compile(
     r"not used generative AI to contribute to the content|forbids AI drafting|"
     r"\bflat prohibition\b|(?<!not an )(?<!not )(?<!no )\boutright ban\b(?!(?:ned)? (?:found|stated))(?=, not conditional)",
     re.IGNORECASE)
+# It takes AI for polishing the author's own wording and for nothing else in the text.
+_AI_EDITING_ONLY = re.compile(
+    r"AI use (?:is allowed )?only for copy ?editing or proofing|restricted to copyediting/readability only|"
+    r"use AI only for correcting language|used solely to improve readability and language of the text|"
+    r"used only to polish the language|used only for copyediting and readability|"
+    r"allowed only for organising literature, wording and English polishing|"
+    r"not prohibited but only to improve the language|In the writing, AI may only improve|"
+    r"permitted for light editing only|restricts AI to checking completeness/readability", re.IGNORECASE)
 # It limits such text without banning it: only when disclosed or revised, not a
-# whole paper, or only to polish the author's own wording.
+# whole paper, or only to polish the author's own wording in a policy that is
+# not clear or not current enough to say that nothing else is accepted.
 _AI_TEXT_LIMITED = re.compile(
+    r"(?:manuscripts|papers) substantively written by AI|content created by (?:generative )?AI is discouraged|"
+    r"using AI to generate content is generally discouraged|use of AI to write sections of the manuscript is discouraged|"
+    r"AI for substantial editing, rewriting or reorganising is strongly discouraged|"
+    r"Using AI for arguments, proofs, examples or summaries of the literature is strongly discouraged|"
+    r"not permitted to hand over to AI the development of theory|core authorial content generation|"
+    r"take on primary authorship (?:responsibility|duties)|use is allowed only in the listed categories|"
     r"(?:papers|content|manuscripts)\W+(?:entirely |primarily |purely )?'?generated (?:by|using|with)'? (?:AI|an AI)[^.;]{0,60}not accepted|"
     r"(?:purely|entirely|primarily) (?:AI-)?generated|does not accept manuscripts primarily generated|"
     r"(?:without|not) (?:rigorous|proper) revision|without rigorous|unrevised AI|raw AI output|"
@@ -940,7 +955,9 @@ _AI_TEXT_LIMITED = re.compile(
 
 def _extract_ai_text_rule(content: str) -> Optional[str]:
     """"banned" when the AI Policy does not accept text written by AI at all,
-    "limited" when it accepts it on conditions, None when it states neither.
+    "editing_only" when it takes AI for language editing and not for drafting,
+    "limited" when it accepts such text on conditions, None when it states none
+    of these. What the entry quotes from an older copy of the policy is left out.
 
     A Leniency of 1 is the entry's own word for a ban. Sentences about what
     reviewers and editors may do, and bans on images or on AI as an author, are
@@ -952,13 +969,15 @@ def _extract_ai_text_rule(content: str) -> Optional[str]:
         return None
     if re.match(r"1\b", table_cell(section, r"Leniency\b") or ""):
         return "banned"
-    text = " ".join(filter(None, (table_cell(section, label) for label in
-                                  (r"Summary\b", r"Explicit permission gate\b", r"Leniency\b"))))
+    text = " ".join(re.split(r"\bOlder copy\b", cell)[0] for label in
+                    (r"Summary\b", r"Explicit permission gate\b", r"Leniency\b") if (cell := table_cell(section, label)))
     clauses = [c for c in re.split(r"(?<=[.;])\s", text) if not _NOT_ABOUT_THE_AUTHORS_TEXT.search(c)]
     # Joined again: "Prohibited: a; b; producing written text" is one statement.
     text = " ".join(clauses)
     if _AI_TEXT_BANNED.search(text):
         return "banned"
+    if _AI_EDITING_ONLY.search(text):
+        return "editing_only"
     return "limited" if _AI_TEXT_LIMITED.search(text) else None
 
 
@@ -1780,6 +1799,8 @@ def constraint_notes(paper: Paper, journal: dict[str, Any]) -> list[str]:
     rule = journal.get("ai_text_rule")
     if paper.ai_use == AI_EDITING and rule == "banned":
         notes.append("AI policy does not accept text written with AI; check that it allows language editing")
+    elif paper.ai_use == AI_DRAFTING and rule == "editing_only":
+        notes.append("AI policy accepts AI for language editing only, not for drafting text")
     elif paper.ai_use != AI_NONE and rule == "limited":
         notes.append("AI policy limits text written with AI; read it before you submit")
     if paper.ai_use == AI_EDITING and rule != "banned" and journal.get("has_ai_permission_gate"):

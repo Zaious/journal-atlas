@@ -192,7 +192,9 @@ def search_entries(today: dt.date, terms: list[str] = (), within_days: int | Non
 
 
 FEES = {True: "none to publish", False: "charged", None: "not known"}
-AI_RULES = {"banned": "text written with AI is not accepted", "limited": "text written with AI is limited; read the policy",
+AI_RULES = {"banned": "text written with AI is not accepted",
+            "editing_only": "AI is accepted for language editing only, not for drafting",
+            "limited": "text written with AI is limited; read the policy",
             None: "no ban or limit recorded, which is not a permission"}
 
 
@@ -223,7 +225,7 @@ def ai_line(call: dict) -> str:
 
 def fits(call: dict, no_fee: bool, ai_drafting: bool) -> str | None:
     """Why a filter leaves this call out, or None when it stays."""
-    if ai_drafting and call.get("ai_text_rule") == "banned":
+    if ai_drafting and call.get("ai_text_rule") in ("banned", "editing_only"):
         return "ai"
     if no_fee and call.get("no_fee") is not True:
         return "fee" if call.get("no_fee") is False else "fee_unknown"

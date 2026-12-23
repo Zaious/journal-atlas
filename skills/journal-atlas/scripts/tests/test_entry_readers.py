@@ -431,3 +431,27 @@ def test_ai_text_called_usually_inappropriate_is_a_limit():
     entry = ("### AI Policy\n\n| Aspect | Detail |\n|---|---|\n| **Summary** | AI may support the work; "
              "AI-generated text in the body of an article will usually be inappropriate |\n")
     assert fit_score._extract_ai_text_rule(entry) == "limited"
+
+
+def _ai_rule(summary):
+    return fit_score._extract_ai_text_rule("### AI Policy" + chr(10) * 2 + f"| **Summary** | {summary} |" + chr(10))
+
+
+@pytest.mark.parametrize("summary,rule", [
+    ("The journal allows AI use only for copy editing or proofing; use must be declared", "editing_only"),
+    ("AI may be used only to polish the language of text the authors wrote themselves", "editing_only"),
+    ("Content created by generative AI is discouraged unless part of the methods", "limited"),
+    ("AI use must be disclosed in the methods section", None),
+    ("Authors may use AI tools to support them. Older copy (2024): AI should be used only to improve readability", None)])
+def test_what_a_policy_says_about_drafting(summary, rule):
+    assert _ai_rule(summary) == rule
+
+
+def test_a_venue_that_takes_ai_for_editing_only_is_kept_with_a_note(corpus):
+    rules = {p.stem: j["ai_text_rule"] for p, j in zip(FILES, corpus["fit"])}
+    assert rules["human-relations"] == "editing_only" and rules["artificial-intelligence"] is None
+    venue = {"ai_text_rule": "editing_only"}
+    drafting, editing = fit_score.Paper(ai_usage="drafting"), fit_score.Paper(ai_usage="editing")
+    assert fit_score.check_hard_constraints(drafting, venue) is None
+    assert any("editing only" in n for n in fit_score.constraint_notes(drafting, venue))
+    assert not fit_score.constraint_notes(editing, venue)

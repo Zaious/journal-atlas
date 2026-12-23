@@ -100,7 +100,7 @@ class JournalRecord:
     apc_other: Optional[str] = None  # the same in another currency, not converted
     has_subscription_path: bool = False
     has_ai_permission_gate: Optional[bool] = None  # None = unknown
-    ai_text_rule: Optional[str] = None  # "banned" / "limited" / None
+    ai_text_rule: Optional[str] = None  # "banned" / "editing_only" / "limited" / None
     word_limit: Optional[int] = None
     character_limit: Optional[int] = None  # in Chinese characters (字), never words
     review_time_months: Optional[float] = None

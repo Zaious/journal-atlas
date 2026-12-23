@@ -162,6 +162,7 @@ def reader_warnings(paper: fit_score.Paper, entry: Entry, js: fit_score.JournalS
 
 BLANK = "blank in the entry"
 AI_TEXT_RULES = {"banned": "Text written with AI: NOT ACCEPTED, disclosed or not",
+                 "editing_only": "AI: accepted for language editing only, NOT for drafting text",
                  "limited": "Text written with AI: accepted only on the conditions in the policy above"}
 
 

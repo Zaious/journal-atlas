@@ -32,7 +32,7 @@ export interface CallsText {
   words: (n: string) => string;
   characters: (n: string) => string;
   aiDraft: string;
-  aiText: Record<"banned" | "limited", string>;
+  aiText: Record<"banned" | "editing_only" | "limited", string>;
   notStated: string;
   /** No rule on drafting, but the entry records a policy on AI. */
   aiOther: string;
@@ -113,7 +113,7 @@ export const CALLS: Record<Lang, CallsText> = {
     words: (n) => `up to ${n} words`,
     characters: (n) => `up to ${n} characters`,
     aiDraft: "Text drafted by AI:",
-    aiText: { banned: "not allowed", limited: "allowed only within limits" },
+    aiText: { banned: "not allowed", editing_only: "not allowed; AI may only polish the language", limited: "allowed only within limits" },
     notStated: "not stated",
     aiOther: "depends on the journal's rules on AI, below",
     aiPolicy: "What its entry says about AI",
@@ -206,7 +206,7 @@ export const CALLS: Record<Lang, CallsText> = {
     words: (n) => `上限 ${n} 字（英文字數）`,
     characters: (n) => `上限 ${n} 字元`,
     aiDraft: "用 AI 起草：",
-    aiText: { banned: "不可", limited: "有限制" },
+    aiText: { banned: "不可", editing_only: "不可，AI 只准用來潤飾文字", limited: "有限制" },
     notStated: "未載明",
     aiOther: "要看期刊的 AI 規定，如下",
     aiPolicy: "條目記的 AI 規定（英文）",
