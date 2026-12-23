@@ -94,7 +94,8 @@ export default function Privacy() {
           </li>
           <li>
             It also keeps anonymous daily totals so the maintainer can tell whether
-            the demo is used: how many searches ran, how each ended (finished,
+            the demo is used: how many searches ran, whether each started from a
+            paper or from a direction, how each ended (finished,
             stopped to ask a question, found nothing, failed, turned away,
             abandoned), the field of the best match, and how many follow-ups were
             asked. No address, no part of your text and no identifier goes into

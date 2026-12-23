@@ -21,6 +21,14 @@ export interface Budget {
   rate_date?: string | null;
 }
 
+/** Limits set on the page after a first result; the API's `conditions`. */
+export interface Conditions {
+  budget_usd: number | null;
+  word_count: number | null;
+  character_count: number | null;
+  irb: boolean | null;
+}
+
 export interface Applied {
   key: string;
   value: unknown;
@@ -168,20 +176,6 @@ export function unstatedText(text: string, key: string | undefined, lang: Lang):
   return lang === "zh-Hant" && key && UNSTATED_ZH[key] ? UNSTATED_ZH[key] : text;
 }
 
-const QUESTIONS_ZH: Record<string, string> = {
-  budget: "**刊登費**：付得出刊登費嗎？大約多少以內？（很多期刊有免費的訂閱制途徑，沒有預算不代表沒有選擇。）",
-  word_count: "**篇幅**：大約多少字？請註明是英文字數還是中文字數。",
-  character_count: "**篇幅**：大約多少字？請註明是英文字數還是中文字數。",
-  irb: "**倫理審查**：研究有沒有人類參與者？有的話，取得倫理審查核可了嗎？",
-  venue_type: "**發表類型**：只要期刊，還是研討會論文集（CHI、CSCW、NeurIPS、ACL 等）也可以？",
-};
-
-/** The clarifying questions as Markdown, in the page's language. */
-export function questionText(question: string, missing: string[] | undefined, lang: Lang): string {
-  if (lang === "en" || !missing?.length || !missing.every((k) => QUESTIONS_ZH[k])) return question;
-  return [...new Set(missing.map((k) => QUESTIONS_ZH[k]))].map((q) => `- ${q}`).join("\n");
-}
-
 const WARNINGS_ZH: Record<string, string> = {
   dormant: "可能已停止運作：找不到近期出刊。準備投稿前，請先向期刊確認是否還收稿。",
   fee_unread: "開放近用期刊，但這個條目沒有可比對的刊登費金額。請到期刊網站確認。",
@@ -231,10 +225,36 @@ export function failureText(f: Failure, lang: Lang): string {
   return text;
 }
 
-export const RESULTS: Record<
-  Lang,
-  { region: string; readEntry: string; newTab: string; dormant: string; paused: string; appliedNote: string; question: string; loadFailed: string }
-> = {
+interface ResultsText {
+  region: string;
+  readEntry: string;
+  newTab: string;
+  dormant: string;
+  paused: string;
+  appliedNote: string;
+  loadFailed: string;
+  journals: string;
+  conferences: string;
+  noConference: string;
+  limits: {
+    heading: string;
+    notApplied: (names: string[]) => string;
+    names: Record<string, string>;
+    budget: string;
+    length: string;
+    unit: string;
+    words: string;
+    characters: string;
+    irb: string;
+    irbUnsaid: string;
+    irbYes: string;
+    irbNo: string;
+    update: string;
+    note: string;
+  };
+}
+
+export const RESULTS: Record<Lang, ResultsText> = {
   en: {
     region: "Search results",
     readEntry: "Read the full entry",
@@ -242,7 +262,25 @@ export const RESULTS: Record<
     dormant: "May be dormant",
     paused: "Paused",
     appliedNote: "Something wrong here? Correct it in your description and search again.",
-    question: "There is a question before the search continues.",
+    journals: "Journals",
+    conferences: "Conferences",
+    noConference: "No conference in the knowledge base matches this direction, so none is listed.",
+    limits: {
+      heading: "Your limits",
+      notApplied: (names) => `Not known, so nothing was ruled out on: ${names.join(", ")}. Fill in what you know.`,
+      names: { budget: "fees", word_count: "length", irb: "ethics approval" },
+      budget: "Most you can pay in fees (US$; 0 if nothing)",
+      length: "Length",
+      unit: "Length is counted in",
+      words: "words",
+      characters: "Chinese characters",
+      irb: "Ethics approval",
+      irbUnsaid: "Not needed, or not sure",
+      irbYes: "Approved",
+      irbNo: "Human participants, no approval",
+      update: "Update results",
+      note: "Updating searches again and counts as one search.",
+    },
     loadFailed: "Part of the page did not load. Reload the page and search again; copy your text first.",
   },
   "zh-Hant": {
@@ -252,7 +290,25 @@ export const RESULTS: Record<
     dormant: "可能已停止運作",
     paused: "暫停收稿",
     appliedNote: "有讀錯的地方？在描述中改正後再搜尋一次。",
-    question: "搜尋繼續之前，有問題想先問你。",
+    journals: "期刊",
+    conferences: "研討會",
+    noConference: "知識庫裡沒有研討會對得上這個方向，所以沒有列出。",
+    limits: {
+      heading: "你的條件",
+      notApplied: (names) => `還不知道${names.join("、")}，所以沒有因此排除任何期刊。知道的可以補上。`,
+      names: { budget: "出版費預算", word_count: "篇幅", irb: "倫理審查" },
+      budget: "出版費最多付多少（美元；付不出就填 0）",
+      length: "篇幅",
+      unit: "篇幅的單位",
+      words: "英文字數",
+      characters: "中文字數",
+      irb: "倫理審查",
+      irbUnsaid: "不需要，或還不確定",
+      irbYes: "已通過",
+      irbNo: "有人類參與者，但沒有審查核可",
+      update: "更新結果",
+      note: "更新會重新搜尋，算一次搜尋。",
+    },
     loadFailed: "頁面有一部分沒有載入。請先複製你的文字，重新整理頁面後再搜尋。",
   },
 };

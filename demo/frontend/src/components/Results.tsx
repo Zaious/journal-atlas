@@ -4,20 +4,21 @@
  * the page never uses it. pages/Home.tsx holds the state and loads this file
  * as soon as the page is idle, so it is there before the first answer is.
  */
-import { Fragment, useEffect, useRef, useState } from "react";
+import { Fragment, useState, type FormEvent } from "react";
 import ReactMarkdown from "react-markdown";
 import { useLang } from "../i18n";
 import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
-import { HOME } from "../locales/home";
+import { HOME, type StartingPoint } from "../locales/home";
 import {
   RESULTS,
   appliedLine,
   failureText,
-  questionText,
   ruledOutLine,
   unstatedText,
   warningText,
   type Applied,
+  type Budget,
+  type Conditions,
   type Failure,
 } from "../locales/results";
 import { JOURNALS_PATH } from "../site";
@@ -67,11 +68,6 @@ export interface Candidate {
   warnings?: { code: string; text: string }[];
 }
 
-export interface Clarify {
-  question: string;
-  missing?: string[];
-}
-
 export interface Followup {
   q: string;
   a: string;
@@ -79,10 +75,10 @@ export interface Followup {
 
 /** What one search has produced so far. */
 export interface SearchState {
+  start: StartingPoint;
   paper: ParsedPaper | null;
   unstated: string[];
   unstatedKeys: string[];
-  clarify: Clarify | null;
   candidates: Candidate[] | null;
   leftOutForLanguage: LeftOut | null;
   leftOut: { reason: string; count: number }[];
@@ -93,7 +89,7 @@ export interface SearchState {
 interface Props {
   search: SearchState;
   running: boolean;
-  onClarified: (answer: string | null) => void;
+  onConditions: (conditions: Conditions) => void;
   followups: Followup[];
   followupsLeft: number;
   followupBusy: boolean;
@@ -134,19 +130,29 @@ function tierClass(tier: string): string {
   return "tier-skeleton";
 }
 
+/** Limits that have a field in LimitsPanel, which says itself what is missing. */
+const LIMIT_KEYS = ["budget", "word_count", "irb"];
+
 function PaperPanel({ search }: { search: SearchState }) {
   const lang = useLang();
   const m = HOME[lang];
   const paper = search.paper!;
   const sep = lang === "en" ? ", " : "、";
+  const unstated = search.unstated
+    .map((text, i) => ({ text, key: search.unstatedKeys[i] }))
+    .filter(({ key }) => !LIMIT_KEYS.includes(key));
   const applied = (paper.applied ?? []).map((a) => appliedLine(a, lang)).filter((a) => a !== null);
   return (
     <div className="panel">
       <h2>{m.readHeading}</h2>
       <p>
         <strong>{m.topics}</strong> {paper.topics.join(sep) || "—"}
-        <br />
-        <strong>{m.methodology}</strong> {paper.methodology ?? "—"}
+        {(paper.methodology || search.start === "paper") && (
+          <>
+            <br />
+            <strong>{m.methodology}</strong> {paper.methodology ?? "—"}
+          </>
+        )}
         {paper.sensitive_content.length > 0 && (
           <>
             <br />
@@ -165,10 +171,10 @@ function PaperPanel({ search }: { search: SearchState }) {
         ))}
       </p>
       {applied.length > 0 && <p className="no-evidence">{RESULTS[lang].appliedNote}</p>}
-      {search.unstated.length > 0 && (
+      {unstated.length > 0 && (
         <ul className="unstated-list">
-          {search.unstated.map((u, i) => (
-            <li key={u}>{unstatedText(u, search.unstatedKeys[i], lang)}</li>
+          {unstated.map(({ text, key }) => (
+            <li key={text}>{unstatedText(text, key, lang)}</li>
           ))}
         </ul>
       )}
@@ -176,41 +182,122 @@ function PaperPanel({ search }: { search: SearchState }) {
   );
 }
 
-function ClarifyPanel({ clarify, running, onClarified }: { clarify: Clarify; running: boolean; onClarified: Props["onClarified"] }) {
-  const lang = useLang();
-  const m = HOME[lang];
-  const [answer, setAnswer] = useState("");
-  const box = useRef<HTMLTextAreaElement>(null);
-  // The search has stopped and waits for this, so the cursor goes here.
-  useEffect(() => box.current?.focus(), []);
+/**
+ * The three limits that rule venues out, set after a first result instead of
+ * asked for before it. Starts from what was read, and is mounted anew with
+ * every search, so it always shows what the list below was made with.
+ */
+function LimitsPanel({ search, running, onConditions }: Pick<Props, "search" | "running" | "onConditions">) {
+  const l = RESULTS[useLang()].limits;
+  const read = (key: string) => search.paper?.applied?.find((a) => a.key === key)?.value;
+  const characters = read("character_count") as number | undefined;
+  const [budget, setBudget] = useState(String((read("budget") as Budget | undefined)?.usd ?? ""));
+  const [length, setLength] = useState(String(read("word_count") ?? characters ?? ""));
+  const [unit, setUnit] = useState(characters === undefined ? "words" : "characters");
+  const [irb, setIrb] = useState(String(read("irb") ?? ""));
+  const missing = search.unstatedKeys.filter((k) => LIMIT_KEYS.includes(k)).map((k) => l.names[k]);
+
+  function submit(e: FormEvent) {
+    e.preventDefault();
+    if (running) return;
+    const n = length === "" ? null : Number(length);
+    onConditions({
+      budget_usd: budget === "" ? null : Number(budget),
+      word_count: unit === "words" ? n : null,
+      character_count: unit === "characters" ? n : null,
+      irb: irb === "" ? null : irb === "true",
+    });
+  }
+
   return (
-    <div className="panel clarify">
-      <h2>{m.clarifyHeading}</h2>
-      <div className="synthesis-text" id="clarify-question">
-        <ReactMarkdown>{questionText(clarify.question, clarify.missing, lang)}</ReactMarkdown>
+    <form className="panel limits" onSubmit={submit} aria-labelledby="limits-heading">
+      <h2 id="limits-heading">{l.heading}</h2>
+      {missing.length > 0 && <p>{l.notApplied(missing)}</p>}
+      <div className="limits-fields">
+        <div>
+          <label htmlFor="limit-budget">{l.budget}</label>
+          <input
+            id="limit-budget"
+            type="number"
+            inputMode="numeric"
+            min={0}
+            max={1000000}
+            step={1}
+            value={budget}
+            onChange={(e) => setBudget(e.target.value)}
+          />
+        </div>
+        <div>
+          <label htmlFor="limit-length">{l.length}</label>
+          <div className="limits-length">
+            <input
+              id="limit-length"
+              type="number"
+              inputMode="numeric"
+              min={1}
+              max={1000000}
+              step={1}
+              value={length}
+              onChange={(e) => setLength(e.target.value)}
+            />
+            <select aria-label={l.unit} value={unit} onChange={(e) => setUnit(e.target.value)}>
+              <option value="words">{l.words}</option>
+              <option value="characters">{l.characters}</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label htmlFor="limit-irb">{l.irb}</label>
+          <select id="limit-irb" value={irb} onChange={(e) => setIrb(e.target.value)}>
+            <option value="">{l.irbUnsaid}</option>
+            <option value="true">{l.irbYes}</option>
+            <option value="false">{l.irbNo}</option>
+          </select>
+        </div>
       </div>
-      <label className="sr-only" htmlFor="clarify-answer">
-        {m.clarifyAnswersLabel}
-      </label>
-      <textarea
-        ref={box}
-        id="clarify-answer"
-        aria-describedby="clarify-question"
-        value={answer}
-        onChange={(e) => setAnswer(e.target.value)}
-        placeholder={m.clarifyPlaceholder}
-        rows={3}
-        disabled={running}
-      />
-      <div className="clarify-actions">
-        <button onClick={() => onClarified(answer)} disabled={running || !answer.trim()}>
-          {m.clarifyAnswer}
+      <div className="limits-actions">
+        <button type="submit" className="secondary" disabled={running}>
+          {l.update}
         </button>
-        <button className="secondary" onClick={() => onClarified(null)} disabled={running}>
-          {m.clarifySkip}
-        </button>
+        <span className="field-note">{l.note}</span>
       </div>
-    </div>
+    </form>
+  );
+}
+
+function CandidateList({ candidates }: { candidates: Candidate[] }) {
+  return (
+    <ul className="candidate-list">
+      {candidates.map((c) => (
+        <CandidateCard key={c.name} c={c} />
+      ))}
+    </ul>
+  );
+}
+
+/** For a direction: journals and conferences apart, and a plain sentence when
+ * no conference matches. Each card says itself when its topics do not match. */
+function ByKind({ search }: { search: SearchState }) {
+  const r = RESULTS[useLang()];
+  const isConference = (c: Candidate) => /^conference/i.test(c.venue_type ?? "");
+  const journals = search.candidates!.filter((c) => !isConference(c));
+  const conferences = search.candidates!.filter(isConference);
+  const journalsOnly = search.paper?.applied?.some((a) => a.key === "venue_type" && a.value === "journals");
+  return (
+    <>
+      {journals.length > 0 && (
+        <>
+          <h3>{r.journals}</h3>
+          <CandidateList candidates={journals} />
+        </>
+      )}
+      {!journalsOnly && (
+        <>
+          <h3>{r.conferences}</h3>
+          {conferences.length > 0 ? <CandidateList candidates={conferences} /> : <p className="no-evidence">{r.noConference}</p>}
+        </>
+      )}
+    </>
   );
 }
 
@@ -330,23 +417,23 @@ function CandidatesPanel({ search }: { search: SearchState }) {
       {nothingMatches && <p className="topic-none">{m.nothingMatchesNote}</p>}
       {ruledOut && <p className="no-evidence">{ruledOut}</p>}
       {!!search.leftOutForLanguage?.count && <p className="no-evidence">{leftOutLine(search.leftOutForLanguage, lang)}</p>}
-      {topicRuns(candidates).map((run, i) => (
-        <Fragment key={run[0].name}>
-          {!nothingMatches && (i > 0 || unmatched(run[0])) && (
-            <h3>{unmatched(run[0]) ? m.noTopicMatchHeading : m.topicMatchHeading}</h3>
-          )}
-          <ul className="candidate-list">
-            {run.map((c) => (
-              <CandidateCard key={c.name} c={c} />
-            ))}
-          </ul>
-        </Fragment>
-      ))}
+      {search.start === "direction" ? (
+        <ByKind search={search} />
+      ) : (
+        topicRuns(candidates).map((run, i) => (
+          <Fragment key={run[0].name}>
+            {!nothingMatches && (i > 0 || unmatched(run[0])) && (
+              <h3>{unmatched(run[0]) ? m.noTopicMatchHeading : m.topicMatchHeading}</h3>
+            )}
+            <CandidateList candidates={run} />
+          </Fragment>
+        ))
+      )}
     </div>
   );
 }
 
-function FollowupPanel({ followups, followupsLeft, followupBusy, followupFailure, onAsk }: Omit<Props, "search" | "running" | "onClarified">) {
+function FollowupPanel({ followups, followupsLeft, followupBusy, followupFailure, onAsk }: Omit<Props, "search" | "running" | "onConditions">) {
   const lang = useLang();
   const m = HOME[lang];
   const [question, setQuestion] = useState("");
@@ -398,7 +485,7 @@ function FollowupPanel({ followups, followupsLeft, followupBusy, followupFailure
 }
 
 export default function Results(props: Props) {
-  const { search, running, onClarified } = props;
+  const { search, running, onConditions } = props;
   const lang = useLang();
   const m = HOME[lang];
   return (
@@ -409,7 +496,9 @@ export default function Results(props: Props) {
         </div>
       )}
       {search.paper && <PaperPanel search={search} />}
-      {search.clarify && <ClarifyPanel clarify={search.clarify} running={running} onClarified={onClarified} />}
+      {(search.candidates || search.failure?.code === "no_candidates") && (
+        <LimitsPanel search={search} running={running} onConditions={onConditions} />
+      )}
       {search.candidates && <CandidatesPanel search={search} />}
       {search.text && (
         <div className="panel synthesis">

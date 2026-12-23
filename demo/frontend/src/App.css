@@ -459,19 +459,51 @@ html:has(.results > .stages) {
   margin-top: 0.4rem;
 }
 
-.clarify {
-  background: var(--info-bg);
-  border-color: var(--info-line);
+/* The limits a visitor can set above the results. */
+.limits-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 0.9rem;
+  align-items: end;
 }
 
-.clarify textarea {
-  margin-top: 0.6rem;
+.limits label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.88rem;
+  font-weight: 600;
 }
 
-.clarify-actions {
+.limits input,
+.limits select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--control);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.limits-length {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.limits-actions {
   display: flex;
-  gap: 0.6rem;
   flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  align-items: center;
+  margin-top: 0.9rem;
+}
+
+.limits-actions .field-note {
+  margin: 0;
 }
 
 .followup {
@@ -1135,6 +1167,68 @@ html:lang(zh-Hant) .hero h1 {
 
 .try .field-label {
   margin-top: 0;
+}
+
+/* What the visitor starts from: one box, so only its words change. */
+.starts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  min-width: 0;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  border: none;
+}
+
+.starts label {
+  position: relative;
+  flex: 1 1 9rem;
+  cursor: pointer;
+}
+
+.starts input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+.starts span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--control);
+  border-radius: 10px;
+  color: var(--fg);
+  font-size: 0.95rem;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.starts input:hover:not(:disabled) + span {
+  background: var(--surface-hover);
+}
+
+.starts input:checked + span {
+  border-color: var(--accent);
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.starts input:focus-visible + span {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.starts:disabled label {
+  cursor: default;
 }
 
 .try-actions {
