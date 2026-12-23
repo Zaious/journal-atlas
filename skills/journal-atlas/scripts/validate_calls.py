@@ -18,6 +18,11 @@ against a closed schema and refuses what the dataset does not record:
     to an entry, "evidence" with the signals found (known sources and levels
     only, nothing added to them; an institution by its ROR id and what it was
     matched on), or "unverified" with the reason;
+  - every record rests on something (cfp/publish.py: an entry, a journal at
+    level 1 or above in JUFO or the Norwegian Register, an address of an
+    institution or a society, or a host that PhilEvents names and the Research
+    Organization Registry holds); an "unverified" record is refused;
+  - no record comes from a site that is not used;
   - status is what the deadline gives on the file's own "as_of" date.
 
 Reported as warnings, never as failures, because they come about without
@@ -38,7 +43,7 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
-from cfp import match, model, verify  # noqa: E402
+from cfp import match, model, publish, verify  # noqa: E402
 from cfp.sources import SOURCES  # noqa: E402
 
 REPO = SCRIPTS.parents[2]
@@ -49,7 +54,7 @@ MAX_TITLE = 300
 MAX_NOTE = 160
 STALE_DAYS = 35
 VENUE_RULES = {"marker", "title", "series", "override", "field", "journal-word", "issue-number"}
-SITE_STATUS = {"read", "refused", "failed"}
+SITE_STATUS = {"read", "refused", "failed", "not-used"}
 FORBIDDEN = {"email", "e-mail", "mail", "contact", "contacts", "person", "people", "organizers", "organisers",
              "editor", "editors", "chair", "chairs", "speaker", "speakers", "phone", "description", "abstract",
              "body", "text", "details", "content", "html"}
@@ -307,6 +312,9 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
                 _name(event.get(field), f"{where}.event.{field}", errors, 80)
             if "mode" in event and event["mode"] not in model.MODES:
                 errors.append(f"{where}.event.mode '{event['mode']}' is not one of {list(model.MODES)}")
+
+        if isinstance(call.get("sources"), list) and not publish.written(call):
+            errors.append(f"{where}: nothing it rests on is enough, or its site is not used (see cfp/publish.py): not part of the dataset")
 
         sources = call.get("sources")
         if not isinstance(sources, list) or not sources:

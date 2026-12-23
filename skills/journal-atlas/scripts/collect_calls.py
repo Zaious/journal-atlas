@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read the calls for papers from every site that has a parser and update
+"""Read the calls for papers from every site in use and update
 data/calls-for-papers/.
 
 Each site's parser (cfp/sources/) returns the calls it lists as facts: title,
@@ -13,8 +13,9 @@ one.
 
 Each record also gets a verification status (cfp/verify.py): it belongs to an
 entry, or something was found about its venue (which sources hold the journal
-and the level each gives it), or it is unverified. Nothing is dropped and
-nothing is labelled beyond that. The journal checks need the ISSN spine and
+and the level each gives it), or it is unverified. Only the records that rest on
+something are written; what is enough is in cfp/publish.py, and the number left
+out is printed. The journal checks need the ISSN spine and
 the institution checks need the list cut from the Research Organization
 Registry (spine/build_institutions.py). Both are built locally; without one of
 them the signals it gave on an earlier run are kept.
@@ -26,6 +27,8 @@ and skipped; nothing is tried to get around the refusal.
     python skills/journal-atlas/scripts/collect_calls.py --dry-run          # read, print the summary, write nothing
     python skills/journal-atlas/scripts/collect_calls.py --no-read          # no network: redo statuses, links and candidates
     python skills/journal-atlas/scripts/collect_calls.py --source philevents --no-details
+
+A site in publish.NOT_USED has a parser and is read only with --source and --dry-run.
 """
 from __future__ import annotations
 
@@ -38,7 +41,7 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
-from cfp import fetch, match, model, verify  # noqa: E402
+from cfp import fetch, match, model, publish, verify  # noqa: E402
 from cfp.sources import SOURCES  # noqa: E402
 
 REPO = SCRIPTS.parents[2]
@@ -240,6 +243,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--dry-run", action="store_true", help="print the summary, write nothing")
     args = ap.parse_args(argv)
 
+    unused = [s for s in args.source or [] if s in publish.NOT_USED]
+    if unused and not args.dry_run:
+        ap.error(f"{', '.join(unused)}: read with --dry-run only; its calls are not in the dataset (cfp/publish.py says why)")
+
     today = args.today or dt.date.today()
     overrides = load(args.dir / OVERRIDES, {})
     dataset = model.Dataset(load(args.dir / CALLS, {}).get("calls", []),
@@ -250,7 +257,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.no_read:
         fetcher = fetch.Fetcher(cache_dir=args.cache_dir, delay=args.delay, offline=args.offline,
                                 **({"transport": fetch.http_get_with(args.ca_file)} if args.ca_file else {}))
-        sites = read_sites(dataset, args.source or sorted(SOURCES), fetcher, today, not args.no_details, sites, removed)
+        sites = read_sites(dataset, args.source or [s for s in sorted(SOURCES) if s not in publish.NOT_USED], fetcher, today, not args.no_details, sites, removed)
 
     dataset.records = [r for r in dataset.records if not removed & {s["url"] for s in r["sources"]}]
     records = dataset.finish(today)
@@ -270,6 +277,17 @@ def main(argv: list[str] | None = None) -> int:
             if record["id"] in host_pages and not any(
                     s.get("basis") == "host-page" for s in record["verification"].get("signals", [])):
                 print(f"host page not on a host of the institution list, no signal: {record['id']} {host_pages[record['id']]['page']}")
+    if not args.dry_run:
+        kept = [r for r in records if publish.written(r)]
+        print(f"not written, no basis found: {len(records) - len(kept)} of {len(records)} (the rule is in cfp/publish.py)")
+        records = kept
+        for site, reason in publish.NOT_USED.items():
+            if site not in SOURCES:
+                continue
+            before = next((s for s in sites if s["site"] == site), {})
+            sites = sorted([s for s in sites if s["site"] != site] + [
+                {"site": site, "role": SOURCES[site].ROLE, "home": SOURCES[site].HOME,
+                 "read": before.get("read", today.isoformat()), "status": "not-used", "reason": reason}], key=lambda s: s["site"])
     cands = candidates(records, entries)
 
     for line in summary(records, dataset.stats, sites, cands, fetcher):

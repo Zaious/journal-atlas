@@ -107,3 +107,13 @@ def test_a_file_of_root_certificates_keeps_verification_on(tmp_path, monkeypatch
     monkeypatch.setattr(fetch, "http_get", lambda url, context: seen.update(used=context) or (200, ""))
     fetch.http_get_with(tmp_path / "roots.pem")("https://example.org/")
     assert seen["used"] is seen["made"] and seen["used"].verify_mode == ssl.CERT_REQUIRED and seen["used"].check_hostname
+
+
+@pytest.mark.parametrize("title, expected", [
+    ("Shutdown (Deadline March 1, 2027)", dt.date(2027, 3, 1)),
+    ("Deadline: April 30 2027 - Maps", dt.date(2027, 4, 30)),
+    ("Deadline extended, 2027 conference", None),
+    ("Deadlines and time, March 2027", None),
+])
+def test_a_deadline_that_the_title_states(title, expected):
+    assert upenn.stated_deadline(title) == expected
