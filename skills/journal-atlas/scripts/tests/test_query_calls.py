@@ -115,3 +115,9 @@ def test_only_the_matching_calls_of_a_row_are_shown():
     # A part without a date of its own could belong to its neighbour: show all.
     prose = "Yes; two calls on ethics; the first closes on 1 May 2027"
     assert query_calls.matching_part(prose, ["ethics"], TODAY) == prose
+
+
+def test_a_conference_matches_on_its_topics():
+    journal = {"topics": [("Innovative Human-Technology Interaction", 40), ("Digital Economy and Work Transformation", 20)]}
+    assert query_calls.topics_met(["human-AI", "work", "botany"], journal, []) == ["human-AI", "work"]
+    assert query_calls.topics_met(["botany"], journal, ["botany"]) == ["botany"]

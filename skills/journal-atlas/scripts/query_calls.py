@@ -137,6 +137,16 @@ def matching_part(text: str, terms: list[str], today: dt.date) -> str:
     return "; ".join(kept) or text
 
 
+def topics_met(terms: list[str], journal: dict, hits: list[str]) -> list[str]:
+    """The terms that a venue covers: `hits`, and those its topic table has under
+    the same or another name ("human-AI": Innovative Human-Technology Interaction)."""
+    rows = fit_score.topic_rows(journal)
+    paper = fit_score.Paper(topics=list(terms))
+    fit_score.expand_topics(paper, [journal])
+    return [t for t in terms if t in hits or t in paper.topic_aliases
+            or any(term_matches(t, words_of(row)) for row in rows)]
+
+
 def search_entries(today: dt.date, terms: list[str] = (), within_days: int | None = None,
                    venue: str | None = None) -> list[dict]:
     """Special issues and conference deadlines that the entries record, with a
@@ -159,9 +169,9 @@ def search_entries(today: dt.date, terms: list[str] = (), within_days: int | Non
             if not ahead or (within_days is not None and (ahead[0] - today).days > within_days):
                 continue
             words = words_of(f"{head} {text}")
-            if row != "Special issues?":  # a conference takes papers on all its topics
-                words += words_of(" ".join(fit_score._extract_topic_names(content)))
             hits = [t for t in terms if term_matches(t, words)]
+            if row != "Special issues?":  # a conference takes papers on all its topics
+                hits = topics_met(terms, fit_score.parse_journal_file(path), hits)
             if terms and not hits:
                 continue
             if fit_score.parse_journal_file(path).get("publication_status") in ("ceased", "closed"):

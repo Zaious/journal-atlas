@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
-| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide conference rate, read on the UMAP 2027 page; full papers appear in PACM HCI, and no page read confirms the 2027 rate for it |
+| **APC (if OA chosen)** | USD 1,000 list price, USD 700 ACM/SIG member price (ACM price for a Proceedings of the ACM article, as in the main entry; full papers appear in PACM HCI) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -287,3 +287,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; preprint rule added; the conference's own AI rule added. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 1,949 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price set to that of the main entry (PACM HCI, CSCW): the row had the ACM rate for conference proceedings, which does not apply to papers in PACM HCI. | @Zaious (AI-assisted) |
