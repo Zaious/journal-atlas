@@ -26,6 +26,13 @@ scored and it is never ranked (`fit_score.py` and the site's ranking do not read
 this folder). When the venue behind a standalone call gets an entry later,
 `collect_calls.py --no-read` turns the call into an `entry-call`.
 
+**Special issues read on a journal's own pages are not in this folder.** The
+entries record them, and `query_calls.py` cuts them into one item per call
+([`cfp/official.py`](../../skills/journal-atlas/scripts/cfp/official.py)) each time
+it runs, with the fees, the length limit and the rule on text written with AI
+that the same entry holds. Nothing of that is stored a second time. A row that
+cannot be cut without guessing is shown as the entry has it.
+
 ## Files
 
 | File | What it holds |
