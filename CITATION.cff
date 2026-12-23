@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use Journal Atlas in your research or work, please cite the JCDL 2026 paper; to point at the corpus itself, use a DOI under identifiers."
-title: "Journal Atlas: A Community-Maintained Knowledge Base of Academic Journal Fit Metadata"
+title: "Journal Atlas: An Open Knowledge Base of Academic Journal Fit Metadata"
 abstract: >-
-  Journal Atlas is an AI-native, community-maintained knowledge base that
+  Journal Atlas is an open, AI-native knowledge base that
   captures the soft metadata of academic journals — reviewer culture, framing
   requirements, methodological preferences, sensitive topic receptiveness, and
   rejection fallback chains — that existing bibliometric tools (Impact Factor,

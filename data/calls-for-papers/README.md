@@ -71,7 +71,7 @@ this folder). When the venue behind a standalone call gets an entry later,
 | `venue`, `venue_rule` | The entry's file name, and how the link was made: `field`, `marker`, `title`, `series` or `override` (see "Link to an entry"). `null` for a standalone call. |
 | `venue_name` | The journal's name: the entry's title for a linked call, else the name as read from the call. `venue_rule` then says how it was read: `field` (the site has a field for it), `marker`, `journal-word`, `issue-number` or `override`. |
 | `organizer`, `series` | The institution or society that hosts an event, and the series it belongs to. Never a person. |
-| `deadline` | The submission deadline. `null` when the site gives none. |
+| `deadline` | The first date an author has to meet. Where the site gives an earlier deadline for abstracts in a field of its own, that one; else the submission deadline. `null` when the site gives none. |
 | `previous_deadlines`, `extended` | Deadlines this call had before, with the date the change was read. `extended` is true when the deadline moved later, or the title says it was extended. |
 | `status` | `open`, `expired` or `undated`, on the date in `as_of`. An expired call is kept, not deleted. |
 | `topics` | Topic areas in the site's own words. |
@@ -451,6 +451,17 @@ is due earlier); for 3 it was another date, by one day in one case; and for 3
 no deadline could be read. Check the call's own page before relying on a
 deadline.
 
+Two dates on one call: a WikiCFP page may give a date for abstracts beside the
+one for papers. Until 2026-12-23 the date for papers was stored. Since then
+`deadline` is the first date an author has to meet, so 41 records moved to the
+earlier date for abstracts, and 9 of them turned from open to expired. This is
+a change of definition, not of the calls, so it is not in `previous_deadlines`.
+Where the page dates the abstract after the paper, the date for papers stays.
+PhilEvents has one field, "Submission deadline", and none for abstracts (347
+pages looked at): an earlier date for abstracts that stands only in the
+announcement's text is not read, so for such a call the stored date can be too
+late (3 such calls were seen in those 347 pages).
+
 The reader (`skills/journal-atlas/scripts/cfp/fetch.py`) asks `robots.txt`
 first, waits at least 3 seconds between requests (5 by default, longer when
 the site's `robots.txt` sets a longer `Crawl-delay`), and keeps
@@ -549,9 +560,12 @@ The data is licensed CC BY-SA 4.0, like the rest of the knowledge base. The
 scripts, the parsers included, are MIT.
 
 Records with a `wikicfp` source draw on [WikiCFP](http://www.wikicfp.com),
-which is licensed CC BY-SA 3.0; each keeps the address of its WikiCFP page in
-`sources`. What is taken is the facts listed above, restated in this dataset's
-fields, never the text of a call.
+whose content is licensed under the [Creative Commons Attribution-ShareAlike
+3.0 License](https://creativecommons.org/licenses/by-sa/3.0/). It has been
+adapted here: facts were selected and restated in this dataset's fields (dates,
+places, names, headings), records of one call were joined, and the text of a
+call is never taken. Each record keeps the address of its WikiCFP page in
+`sources`.
 
 The `verification` signals restate facts from the sources of the ISSN spine:
 [OpenAlex](https://openalex.org/) (CC0), [DOAJ](https://doaj.org/) (CC BY-SA

@@ -1,0 +1,106 @@
+"""Starting from a direction instead of a paper, and limits set after a first
+result. Uses the real corpus with a fake provider."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pytest
+from fastapi.testclient import TestClient
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import main  # noqa: E402
+import usage  # noqa: E402
+from test_events import Fake, follow_up, fresh, recommend, stage  # noqa: E402, F401
+
+NLP = {"topics": ["Machine translation", "Natural Language Processing Techniques"], "methodology": "experimental"}
+
+
+class Recording(Fake):
+    async def extract(self, prompt, schema):
+        self.extraction_prompt = prompt
+        return await super().extract(prompt, schema)
+
+
+def kinds(evs) -> list[str]:
+    return ["conference" if c["venue_type"].lower().startswith("conference") else "journal"
+            for c in stage(evs, "screening")["candidates"]]
+
+
+def test_a_direction_lists_journals_then_conferences(monkeypatch):
+    provider = Recording(NLP)
+    evs = recommend(monkeypatch, provider, start="direction", skip_clarify=True)
+    found = kinds(evs)
+    assert found == ["journal"] * 6 + ["conference"] * 4
+    assert all(c["topic_basis"] == "match" for c in stage(evs, "screening")["candidates"][6:])
+    assert main.DIRECTION_RULE in provider.extraction_prompt
+    assert main.DIRECTION_NOTE in provider.prompt and "no paper yet" in provider.prompt
+
+
+def test_a_conference_that_does_not_match_is_not_listed(monkeypatch):
+    evs = recommend(monkeypatch, Fake({**NLP, "topics": ["zzz nothing here"]}), start="direction", skip_clarify=True)
+    assert kinds(evs) == ["journal"] * 10
+
+
+@pytest.mark.parametrize("wanted,kind", [("journals", "journal"), ("conferences", "conference")])
+def test_a_direction_keeps_to_the_kind_the_author_named(monkeypatch, wanted, kind):
+    evs = recommend(monkeypatch, Fake({**NLP, "venue_type": wanted}), start="direction", skip_clarify=True)
+    assert set(kinds(evs)) == {kind}
+
+
+def test_a_method_the_direction_does_not_word_is_dropped(monkeypatch):
+    evs = recommend(monkeypatch, Fake(NLP), start="direction", skip_clarify=True)
+    assert stage(evs, "parsing")["paper"]["methodology"] is None
+    assert stage(evs, "parsing")["paper"]["methodology_matched"] is None
+    evs = recommend(monkeypatch, Fake({**NLP, "methodology_as_written": "an experiment"}),
+                    start="direction", skip_clarify=True)
+    assert stage(evs, "parsing")["paper"]["methodology"] == "an experiment"
+
+
+def test_a_paper_search_is_unchanged(monkeypatch):
+    provider = Recording(NLP)
+    evs = recommend(monkeypatch, provider, skip_clarify=True)
+    assert stage(evs, "parsing")["paper"]["methodology"] == "experimental"
+    assert main.DIRECTION_RULE not in provider.extraction_prompt
+    assert main.DIRECTION_NOTE not in provider.prompt
+
+
+def test_conditions_replace_what_was_read_and_nothing_is_asked(monkeypatch):
+    provider = Fake({**NLP, "word_count": 9000, "budget_amount": 5000, "budget_currency": "USD"})
+    evs = recommend(monkeypatch, provider, conditions={"budget_usd": 0, "irb": False})
+    assert "clarify" not in dict(evs)
+    applied = {a["key"]: a["value"] for a in stage(evs, "parsing")["paper"]["applied"]}
+    assert applied["budget"]["usd"] == 0 and applied["irb"] is False
+    assert "word_count" not in applied and "word_count" in stage(evs, "parsing")["unstated_keys"]
+    assert any(r["reason"] == "fee" for r in stage(evs, "screening")["left_out"])
+    assert "publication fees: cannot pay any\nlength: not stated\nethics approval: human participants, no approval" \
+        in provider.prompt
+
+
+def test_conditions_reach_a_followup(monkeypatch):
+    provider = Fake()
+    follow_up(monkeypatch, provider, start="direction", conditions={"budget_usd": 1200, "character_count": 20000})
+    assert "research direction (no paper yet)" in provider.prompt
+    assert "at most US$1,200\nlength: 20,000 Chinese characters" in provider.prompt
+
+
+@pytest.mark.parametrize("body", [
+    {"start": "calls"}, {"conditions": {"budget_usd": -1}}, {"conditions": {"word_count": 0}},
+    {"conditions": {"irb": "maybe"}},
+])
+def test_values_outside_the_closed_sets_are_refused(monkeypatch, body):
+    monkeypatch.setattr(main, "PROVIDER", Fake())
+    assert TestClient(main.app).post("/api/recommend", json={"paper_description": "x", **body}).status_code == 422
+
+
+def test_starting_points_are_counted_without_content(monkeypatch, tmp_path):
+    path = tmp_path / "usage.json"
+    monkeypatch.setattr(main, "USAGE", usage.UsageCounter(path))
+    recommend(monkeypatch, Fake(NLP), start="direction", skip_clarify=True)
+    recommend(monkeypatch, Fake(NLP), skip_clarify=True)
+    recommend(monkeypatch, Fake(NLP), skip_clarify=True)
+    assert usage.UsageCounter(path).snapshot()["days"][-1]["starts"] == {"paper": 2, "direction": 1}
+    with pytest.raises(ValueError):
+        main.USAGE.record("completed", start="my secret paper")
