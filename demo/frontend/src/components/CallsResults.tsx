@@ -137,7 +137,7 @@ export function RelatedCalls({ ids }: { ids: string[] }) {
 }
 
 /** Failures with something of their own to say; the rest is "cannot be read right now". */
-const OWN_WORDS = ["rate_hour", "rate_day", "global_day", "network"];
+const OWN_WORDS = ["rate_hour", "rate_day", "global_day", "budget_month", "budget_day", "network"];
 
 export default function CallsResults({ search }: { search: CallsSearch }) {
   const lang = useLang();

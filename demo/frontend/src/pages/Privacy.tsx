@@ -104,6 +104,11 @@ export default function Privacy() {
             restarts, are kept for 30 days, and are public on the <a href="/status/">status page</a>.
           </li>
           <li>
+            To keep its costs under a monthly cap it adds up what the model calls
+            cost. That file holds amounts for the month and the day, nothing about
+            who searched or for what.
+          </li>
+          <li>
             If a call to the model provider fails, the error is written to the
             server log so the maintainer can fix it. That is the provider&apos;s error
             message, not your text, but every error format a provider can return

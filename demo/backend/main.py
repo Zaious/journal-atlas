@@ -71,6 +71,7 @@ import model_status  # noqa: E402
 import paper_input  # noqa: E402
 import providers  # noqa: E402
 import ratelimit  # noqa: E402
+import spend  # noqa: E402
 import trim  # noqa: E402
 import money  # noqa: E402
 import usage  # noqa: E402
@@ -158,6 +159,11 @@ app.add_middleware(
 # follow-ups. /api/coverage and /api/health are not counted: they cost nothing
 # and blocking them would hide the very message explaining the block.
 LIMITER = ratelimit.RateLimiter(path=ratelimit.default_path())
+# What the model calls cost this month and the caps on it (spend.py). The calls
+# search has a ledger of its own only when it has a key of its own.
+LEDGER = spend.Ledger(spend.budget_env("MONTHLY_BUDGET_USD", 100), spend.default_path("spend.json"))
+CALLS_LEDGER = spend.Ledger(spend.budget_env("CALLS_MONTHLY_BUDGET_USD", 10), spend.default_path("spend_calls.json"),
+                            reserve=0.02, first_guess=0.001)
 # Anonymous daily totals, saved to the data directory on the server so a deploy
 # does not wipe them; see usage.py for exactly what is kept.
 USAGE = usage.UsageCounter(usage.default_path())
@@ -853,21 +859,25 @@ async def _closing(stream: AsyncIterator[str], state: dict, stage: str) -> Async
 async def sse_recommend(req: RecommendRequest) -> AsyncIterator[str]:
     """Run the pipeline and record, anonymously, how it ended."""
     state = {"outcome": "abandoned", "top_field": None}
+    tab = spend.Tab(PROVIDER, LEDGER)
     try:
-        async for chunk in _closing(_sse_recommend(req, state), state, "searching"):
-            yield chunk
+        async with contextlib.aclosing(_closing(_sse_recommend(req, state, tab), state, "searching")) as chunks:
+            async for chunk in chunks:
+                yield chunk
     finally:
+        tab.close(finished_search=state["outcome"] == "completed")
         USAGE.record(state["outcome"], state["top_field"], start=req.start)
 
 
-async def _write_answer(prompt: str, state: dict, stage: str) -> AsyncIterator[str]:
+async def _write_answer(prompt: str, state: dict, stage: str, tab: spend.Tab) -> AsyncIterator[str]:
     """Stream the model's text; set the outcome, and end in an error event when
     the text is missing or unfinished."""
     wrote = False
     try:
-        async for text in PROVIDER.stream(prompt):
-            wrote = wrote or bool(text.strip())
-            yield _event("text", {"delta": text})
+        async with contextlib.aclosing(tab.stream(prompt)) as answer:
+            async for text in answer:
+                wrote = wrote or bool(text.strip())
+                yield _event("text", {"delta": text})
         if not wrote:
             raise providers.ModelError("empty", "no text")
     except Exception as exc:
@@ -880,7 +890,7 @@ async def _write_answer(prompt: str, state: dict, stage: str) -> AsyncIterator[s
     state["outcome"] = "completed"
 
 
-async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[str]:
+async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> AsyncIterator[str]:
     if PROVIDER is None:
         state["outcome"] = "error"
         yield _event("error", {"code": "config", "message": PROVIDER_ERROR})
@@ -893,7 +903,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
 
     yield _event("stage", {"stage": "parsing", "status": "start"})
     try:
-        reading = apply_conditions(await read_paper(PROVIDER, freeform_text, req.start), req.conditions)
+        reading = apply_conditions(await read_paper(tab, freeform_text, req.start), req.conditions)
     except Exception as exc:
         code, message = provider_failure(exc, "reading your paper")
         MODEL_STATUS.failed("extract", code)
@@ -949,7 +959,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
         return
 
     yield _event("stage", {"stage": "synthesis", "status": "start"})
-    async for chunk in _write_answer(prompt, state, "writing the recommendation"):
+    async for chunk in _write_answer(prompt, state, "writing the recommendation", tab):
         yield chunk
     if state["outcome"] == "completed":
         yield _event("stage", {"stage": "synthesis", "status": "done"})
@@ -977,6 +987,13 @@ SSE_HEADERS = {
     "Connection": "keep-alive",
 }
 
+def _paid_by(start: str):
+    """The provider a search uses and the ledger its cost goes to."""
+    if start == "calls" and CALLS_PROVIDER is not None:
+        return CALLS_PROVIDER, CALLS_LEDGER
+    return PROVIDER, LEDGER
+
+
 def _rate_limited(request: Request, followup: bool = False, start: str = "paper") -> JSONResponse | None:
     """429 with a plain explanation, or None to proceed.
 
@@ -984,7 +1001,10 @@ def _rate_limited(request: Request, followup: bool = False, start: str = "paper"
     happens before the stream starts, and a 429 the browser can see is more
     useful to anyone deploying this than a 200 carrying bad news.
     """
-    refusal = LIMITER.check(ratelimit.client_key(request))
+    provider, ledger = _paid_by(start)
+    # The money first: a search it refuses should not use up the visitor's own.
+    refusal = ledger.refusal() if getattr(provider, "metered", False) else None
+    refusal = refusal or LIMITER.check(ratelimit.client_key(request))
     if refusal is None:
         return None
     if followup:
@@ -1019,12 +1039,13 @@ async def find_calls(req: CallsRequest, request: Request):
     limited = _rate_limited(request, start="calls")
     if limited is not None:
         return limited
-    provider = CALLS_PROVIDER or PROVIDER
+    provider, ledger = _paid_by("calls")
+    tab = spend.Tab(provider, ledger)
     outcome = "error"
     try:
         if provider is None:
             return JSONResponse(status_code=503, content={"code": "config", "message": PROVIDER_ERROR})
-        query = calls.read_query(await provider.extract(calls.query_prompt(req.query), calls.QUERY_SCHEMA))
+        query = calls.read_query(await tab.extract(calls.query_prompt(req.query), calls.QUERY_SCHEMA))
         ids = calls.find(query)
         outcome = "completed" if ids else "no_candidates"
         return {"ids": ids, "read": query}
@@ -1032,6 +1053,8 @@ async def find_calls(req: CallsRequest, request: Request):
         code, message = provider_failure(exc, "reading your sentence")
         return JSONResponse(status_code=503, content={"code": code, "message": message})
     finally:
+        # Only its own ledger counts in searches of this kind.
+        tab.close(finished_search=ledger is CALLS_LEDGER and outcome != "error")
         USAGE.record(outcome, start="calls")
 
 
@@ -1074,11 +1097,16 @@ def build_followup_prompt(req: FollowupRequest) -> str:
 
 async def sse_followup(req: FollowupRequest) -> AsyncIterator[str]:
     state = {"outcome": "error"}
-    async for chunk in _closing(_sse_followup(req, state), state, "answering the follow-up"):
-        yield chunk
+    tab = spend.Tab(PROVIDER, LEDGER)
+    try:
+        async with contextlib.aclosing(_closing(_sse_followup(req, state, tab), state, "answering the follow-up")) as chunks:
+            async for chunk in chunks:
+                yield chunk
+    finally:
+        tab.close()
 
 
-async def _sse_followup(req: FollowupRequest, state: dict) -> AsyncIterator[str]:
+async def _sse_followup(req: FollowupRequest, state: dict, tab: spend.Tab) -> AsyncIterator[str]:
     asked = max(0, req.asked_so_far)
     # A question that got no answer is not used up.
     state["done"] = {"remaining": max(0, MAX_FOLLOWUPS - asked)}
@@ -1093,7 +1121,7 @@ async def _sse_followup(req: FollowupRequest, state: dict) -> AsyncIterator[str]
                                           "Start a new search to explore further."})
         return
     prompt = await asyncio.to_thread(build_followup_prompt, req)
-    async for chunk in _write_answer(prompt, state, "answering the follow-up"):
+    async for chunk in _write_answer(prompt, state, "answering the follow-up", tab):
         yield chunk
     if state["outcome"] == "completed":
         state["done"] = {"remaining": MAX_FOLLOWUPS - asked - 1}
@@ -1263,6 +1291,9 @@ async def health():
         "provider_ready": PROVIDER is not None,
         "provider_error": PROVIDER_ERROR,
         "limits": LIMITER.snapshot(),
+        # Free searches left this month, for the page's meter; null without a cap.
+        "budget": {kind: ledger.snapshot() if getattr(provider, "metered", False) else None
+                   for kind, (provider, ledger) in (("search", _paid_by("paper")), ("calls", _paid_by("calls")))},
         # How many contributions wait for review: a number, never content.
         "contributions_pending": contribute.pending_count(),
         # And how long the oldest has waited, in whole days, flagged ones

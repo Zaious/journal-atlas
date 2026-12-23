@@ -10,6 +10,7 @@ import ReactMarkdown from "react-markdown";
 import { useLang } from "../i18n";
 import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
 import { HOME, type StartingPoint } from "../locales/home";
+import { METER } from "../locales/meter";
 import {
   RESULTS,
   appliedLine,
@@ -511,6 +512,7 @@ export default function Results(props: Props) {
           <div className="synthesis-text">
             <ReactMarkdown>{search.text}</ReactMarkdown>
           </div>
+          <p className="field-note">{METER[lang].aiNote}</p>
         </div>
       )}
       {search.text && !running && !search.failure && <FollowupPanel {...props} />}

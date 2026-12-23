@@ -215,6 +215,8 @@ const FAILURES: Record<Lang, Record<string, string>> = {
     rate_hour: "你這個小時的搜尋次數已用完。",
     rate_day: "你今天的搜尋次數已用完，明天會恢復。",
     global_day: "這個示範今天的總次數已用完，明天會恢復。",
+    budget_month: "本月的免費搜尋已用完，下個月 1 日重新計算。",
+    budget_day: "今天的免費搜尋已用完，臺灣時間早上 8 點恢復。",
   },
 };
 
