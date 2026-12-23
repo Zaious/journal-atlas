@@ -60,6 +60,16 @@ export interface Limits {
   per_client_daily_limit: number;
 }
 
+/** Free searches left this month (demo/backend/spend.py). */
+export interface Budget {
+  /** "month" or "day" when that share is used up. */
+  state: "open" | "day" | "month";
+  left: number;
+  left_share: number;
+  /** The day the month's searches start again, UTC. */
+  resets: string;
+}
+
 export interface Health {
   status: string;
   provider: string | null;
@@ -67,6 +77,8 @@ export interface Health {
   synthesis_model: string | null;
   provider_ready: boolean;
   limits: Limits;
+  /** Absent from servers older than 2026-12-24; null without a monthly cap. */
+  budget?: { search: Budget | null; calls: Budget | null };
   version?: Version;
 }
 
@@ -137,6 +149,11 @@ export function useCoverage(): { data: Coverage | null; settled: boolean } {
   return { data: withTiers(data), settled };
 }
 export const useHealth = () => useApi<Health>("/api/health");
+/** The current state, past the per-page cache. */
+export function freshHealth(): Promise<Health | null> {
+  cache.delete("/api/health");
+  return getJson<Health>("/api/health");
+}
 export const useUsage = () => useApi<Usage>("/api/usage");
 
 // ---------- derived figures ----------

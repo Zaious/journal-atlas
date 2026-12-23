@@ -1,18 +1,23 @@
 import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import {
   API_BASE,
+  freshHealth,
   fieldIsAllAi,
   providerLabel,
   useCoverage,
   useHealth,
   type Coverage,
+  type Health,
 } from "../api";
 import type { CallsSearch } from "../components/CallsResults";
 import { ChunkBoundary } from "../components/ChunkBoundary";
+import { CodeBlock, INSTALL_COMMANDS } from "../components/CodeBlock";
 import { HeroShot } from "../components/HeroShot";
 import { EvidenceVisual, UnknownVisual } from "../components/HomeVisuals";
 import { HumanEvidence } from "../components/HumanEvidence";
 import type { Followup, SearchState } from "../components/Results";
+import { SearchMeter } from "../components/SearchMeter";
+import { UsedUp, isUsedUp } from "../components/UsedUp";
 import { VersionLine } from "../components/VersionLine";
 import { useLang } from "../i18n";
 import { HOME, STARTING_POINTS, fieldLabel, type HomeText, type StageName, type StageStatus, type StartingPoint } from "../locales/home";
@@ -151,70 +156,6 @@ async function streamEvents(
 
 const MAX_DESCRIPTION_CHARS = 12000;
 
-const INSTALL_COMMANDS = `/plugin marketplace add Zaious/journal-atlas
-/plugin install journal-atlas@journal-atlas`;
-
-/**
- * A copyable command block.
- *
- * `navigator.clipboard.writeText` rejects more often than it looks: denied
- * permission, a non-secure context, an embedded browser, or merely an unfocused
- * document. Swallowing that rejection leaves a button that appears to do
- * nothing, so failure falls back to selecting the text — the user still gets
- * one keystroke away from copying, and the label says which state they are in.
- */
-function CodeBlock({ text }: { text: string }) {
-  const m = HOME[useLang()];
-  const [state, setState] = useState<"idle" | "copied" | "select">("idle");
-  const preRef = useRef<HTMLPreElement>(null);
-
-  function selectText() {
-    const node = preRef.current;
-    if (!node) return;
-    const range = document.createRange();
-    range.selectNodeContents(node);
-    const selection = window.getSelection();
-    selection?.removeAllRanges();
-    selection?.addRange(range);
-  }
-
-  function handleCopy() {
-    const done = (next: "copied" | "select") => {
-      setState(next);
-      setTimeout(() => setState("idle"), 2400);
-    };
-    if (!navigator.clipboard?.writeText) {
-      selectText();
-      done("select");
-      return;
-    }
-    navigator.clipboard.writeText(text).then(
-      () => done("copied"),
-      () => {
-        selectText();
-        done("select");
-      }
-    );
-  }
-
-  return (
-    <div className="code-block">
-      <pre ref={preRef} tabIndex={0}>
-        {text}
-      </pre>
-      <button type="button" className="copy-button" onClick={handleCopy}>
-        {/* Labels stay short: the button is absolutely positioned over the
-            command block, and a wider one would sit on top of the text the
-            reserved padding is there to keep clear. */}
-        {state === "copied" ? m.copy.copied : state === "select" ? m.copy.select : m.copy.idle}
-      </button>
-      <span className="sr-only" role="status">
-        {state === "copied" ? m.copy.copiedSr : state === "select" ? m.copy.selectSr : ""}
-      </span>
-    </div>
-  );
-}
-
 /**
  * What this demo is, why it is capped, and what to do instead.
  *
@@ -258,7 +199,10 @@ const MAX_FOLLOWUPS = 2;
 
 export default function Home() {
   const coverage = useCoverage().data;
-  const health = useHealth().data;
+  const loadedHealth = useHealth().data;
+  // Asked again after every search, so the number of searches left is current.
+  const [laterHealth, setLaterHealth] = useState<Health | null>(null);
+  const health = laterHealth ?? loadedHealth;
   const provider = providerLabel(health?.provider);
   const lang = useLang();
   const m = HOME[lang];
@@ -295,6 +239,8 @@ export default function Home() {
     loadResults().catch(() => {});
     return () => abortRef.current?.abort();
   }, []);
+
+  const updateMeter = () => void freshHealth().then((h) => h && setLaterHealth(h));
 
   const patch = (next: Partial<SearchState>) => setSearch((s) => ({ ...s, ...next }));
 
@@ -366,6 +312,7 @@ export default function Home() {
       if ((e as Error).name !== "AbortError" && !failed) fail(failureOf(e));
     } finally {
       setRunning(false);
+      updateMeter();
     }
   }
 
@@ -395,6 +342,7 @@ export default function Home() {
       if ((e as Error).name !== "AbortError") setCalls({ running: false, ids: null, read: null, failure: failureOf(e) });
     } finally {
       setRunning(false);
+      updateMeter();
     }
   }
 
@@ -437,6 +385,7 @@ export default function Home() {
       return false;
     } finally {
       setFollowupBusy(false);
+      updateMeter();
     }
   }
 
@@ -488,6 +437,7 @@ export default function Home() {
               {m.paperNote(provider, m.start[start].advice)}
             </p>
             <div className="try-actions">
+              <SearchMeter budget={health ? (health.budget?.[start === "calls" ? "calls" : "search"] ?? null) : undefined} />
               <button
                 onClick={() => {
                   if (!paperText.trim()) paperRef.current?.focus();
@@ -550,6 +500,7 @@ export default function Home() {
                 />
               </Suspense>
             </ChunkBoundary>
+            {!running && isUsedUp(search.failure?.code) && <UsedUp text={searched.current.text} start={searched.current.start} />}
           </>
         )}
       </div>

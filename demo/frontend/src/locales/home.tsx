@@ -350,7 +350,7 @@ export const HOME: Record<Lang, HomeText> = {
               Yes. The demo&apos;s model calls are billed to the maintainer personally, which is the only reason it is
               capped
               {limits
-                ? ` at ${limits.per_client_hourly_limit} searches an hour per person and ${limits.global_daily_limit} a day across everyone`
+                ? ` at ${limits.per_client_hourly_limit} searches an hour per person and ${limits.global_daily_limit} a day across everyone, within a monthly spending cap`
                 : ""}
               . There is no paid tier. The skill runs with no cap on your own key.
             </p>
@@ -660,7 +660,7 @@ export const HOME: Record<Lang, HomeText> = {
             <summary>免費嗎？為什麼有上限？</summary>
             <p>
               免費。示範的模型呼叫由維護者個人付費，這是它設有上限的唯一原因
-              {limits ? `：每人每小時 ${limits.per_client_hourly_limit} 次搜尋，所有人合計每天 ${limits.global_daily_limit} 次` : ""}
+              {limits ? `：每人每小時 ${limits.per_client_hourly_limit} 次搜尋，所有人合計每天 ${limits.global_daily_limit} 次，另有每月花費上限` : ""}
               。沒有付費方案。skill 用你自己的金鑰跑，沒有上限。
             </p>
           </details>
