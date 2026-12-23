@@ -1,32 +1,40 @@
 """What an author has to know before submitting, as the entries state it."""
-import fit_score
+import datetime as dt
+import sys
+from pathlib import Path
+
 import pytest
-import venue_terms
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import fit_score  # noqa: E402
+import venue_terms  # noqa: E402
 
 TERMS = venue_terms.all_terms()
+CONDITIONS = {"no_fee": None, "apc": None, "submission_fee": None, "page_charge": None, "submission_fee_status": None}
 
 
-def fee(**journal):
-    base = {"apc_usd_oa": None, "apc_other": None, "apc_usd_subscription": None, "oa_model": fit_score.OA_UNKNOWN, "has_subscription_path": False}
-    return lambda content="": venue_terms.fee_terms(content, {**base, **journal})
-
-
-SUBSCRIPTION = dict(oa_model=fit_score.OA_HYBRID, has_subscription_path=True, apc_usd_subscription=0, apc_usd_oa=3000)
+def fee(oa_model=fit_score.OA_HYBRID, **conditions):
+    return venue_terms.fee_terms({**CONDITIONS, **conditions}, {"oa_model": oa_model, "has_subscription_path": oa_model == fit_score.OA_HYBRID})
 
 
 def test_a_hybrid_journal_is_free_by_subscription_unless_it_charges_to_submit():
-    assert fee(**SUBSCRIPTION)()["pay"] == "no"
-    charged = fee(**SUBSCRIPTION)("| **Submission fee** | USD 1,250, non-refundable ([source](https://example.org)) |")
-    assert (charged["pay"], charged["submission"]) == ("yes", "USD 1,250")
-    assert fee(**SUBSCRIPTION)("| **Submission fee** | None: no fees ([source](https://example.org)) |")["pay"] == "no"
-    assert fee(**SUBSCRIPTION)("| **Submission fee** | *(pending)* |")["pay"] == "no"
+    free = fee(no_fee=True, apc="USD 3,000", submission_fee_status="none")
+    assert (free["pay"], free["route"], free["open_access"], free["asks_to_submit"]) == ("no", "subscription", "USD 3,000", False)
+    charged = fee(no_fee=False, submission_fee="USD 1,250", submission_fee_status="charged")
+    assert (charged["pay"], charged["submission"], charged["asks_to_submit"]) == ("yes", "USD 1,250", True)
 
 
 def test_what_is_not_known_is_not_called_free():
-    assert fee()()["pay"] is None
-    assert fee(oa_model=fit_score.OA_FULL)()["pay"] is None
-    assert fee(oa_model=fit_score.OA_FULL, apc_usd_oa=0)()["pay"] == "no"
-    assert fee(oa_model=fit_score.OA_FULL, apc_other="CHF 1,795")()["pay"] == "yes"
+    assert fee()["pay"] is None
+    assert fee(no_fee=True)["asks_to_submit"] is None
+    assert fee(fit_score.OA_FULL, no_fee=True, apc="0")["open_access"] is None
+
+
+def test_the_calls_of_the_entries_carry_their_conditions():
+    rows = venue_terms.entry_calls(dt.date(2026, 12, 23))
+    assert len({r["id"] for r in rows}) == len(rows) > 50
+    assert all(r["terms"]["field"] and r["next_date"] >= "2026-12-23" for r in rows)
+    assert {r["title"] is None for r in rows if r["kind"] == "special-issue"} == {True, False}
 
 
 @pytest.mark.parametrize("cell, name", [

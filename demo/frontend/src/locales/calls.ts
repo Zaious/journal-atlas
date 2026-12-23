@@ -1,5 +1,5 @@
 /** Every word about open calls for papers, on the list page and in the home page's results. */
-import type { Area, Basis, CallKind, Submit, Terms } from "../calls";
+import type { Area, Basis, CallKind, Due, Submit, Terms } from "../calls";
 import type { Lang } from "../i18n";
 
 export interface CallsText {
@@ -22,7 +22,9 @@ export interface CallsText {
   seeEntry: string;
   daysLeft: (days: number | string) => string;
   journalPage: string;
-  dueFor: Record<"abstract" | "manuscript", string>;
+  archivedPage: string;
+  noReadDate: string;
+  dueFor: Record<Due, string>;
   fee: string;
   feeText: (fee: Terms["fee"]) => string;
   length: string;
@@ -31,6 +33,9 @@ export interface CallsText {
   aiDraft: string;
   aiText: Record<"banned" | "limited", string>;
   notStated: string;
+  /** No rule on drafting, but the entry records a policy on AI. */
+  aiOther: string;
+  aiPolicy: string;
   specialIssues: string;
   /** Journals whose entry describes its calls in a sentence. */
   moreIssues: string;
@@ -90,13 +95,16 @@ export const CALLS: Record<Lang, CallsText> = {
     seeEntry: "named in the entry",
     daysLeft: (n) => `(${n} ${n === 1 ? "day" : "days"} left)`,
     journalPage: "The journal's official page",
-    dueFor: { abstract: "Abstract due:", manuscript: "Manuscript due:" },
+    archivedPage: "Archived copy of the official page",
+    noReadDate: "read date not recorded",
+    dueFor: { proposal: "Proposal due:", abstract: "Abstract due:", manuscript: "Manuscript due:" },
     fee: "Fee:",
-    feeText: ({ pay, route, open_access, submission, page }) => {
+    feeText: ({ pay, route, open_access, submission, page, asks_to_submit }) => {
+      const unknown = asks_to_submit === null ? "; whether it charges to submit is not recorded" : "";
       const parts = [submission && `yes, ${submission} to submit`, page && `${submission ? "" : "yes, "}${page} per page`].filter(Boolean);
       if (route === "open" && open_access && pay === "yes") parts.push(`${parts.length ? "" : "yes, "}${open_access} to publish (open access)`);
       if (parts.length) return parts.join("; ");
-      if (pay === "no") return route === "open" ? "none to publish (open access)" : `none to publish by subscription${open_access ? `; ${open_access} for open access, if you choose it` : ""}`;
+      if (pay === "no") return route === "open" ? `none to publish (open access)${unknown}` : `none to publish by subscription${open_access ? `; ${open_access} for open access, if you choose it` : ""}${unknown}`;
       return "not stated";
     },
     length: "Length:",
@@ -105,6 +113,8 @@ export const CALLS: Record<Lang, CallsText> = {
     aiDraft: "Text drafted by AI:",
     aiText: { banned: "not allowed", limited: "allowed only within limits" },
     notStated: "not stated",
+    aiOther: "not stated; the journal has other rules on AI",
+    aiPolicy: "The rules on AI in its entry",
     specialIssues: "Special issues of journals",
     moreIssues: "Special issues, as their entries describe them",
     conferences: "Conferences and other calls",
@@ -136,7 +146,7 @@ export const CALLS: Record<Lang, CallsText> = {
       return b.byName ? `${where}; matched by its name only` : where;
     },
     confirm: "Deadlines are as the source gives them, and the abstract deadline when that comes first. Dates can change: go by the organizer's page.",
-    coverage: "The calls collected from listing sites so far are mostly in philosophy. Other fields are thin or missing.",
+    coverage: "Fields differ a lot in how many calls are here: the full list gives the number for each.",
     searching: "Looking for calls…",
     found: (n) => `${n} open ${n === 1 ? "call" : "calls"}`,
     none: "No open call here fits that.",
@@ -176,13 +186,16 @@ export const CALLS: Record<Lang, CallsText> = {
     seeEntry: "見條目",
     daysLeft: (n) => `（剩 ${n} 天）`,
     journalPage: "期刊官方頁",
-    dueFor: { abstract: "摘要截止：", manuscript: "全文截止：" },
+    archivedPage: "官方頁的存檔",
+    noReadDate: "讀取日未記",
+    dueFor: { proposal: "提案截止：", abstract: "摘要截止：", manuscript: "全文截止：" },
     fee: "費用：",
-    feeText: ({ pay, route, open_access, submission, page }) => {
+    feeText: ({ pay, route, open_access, submission, page, asks_to_submit }) => {
+      const unknown = asks_to_submit === null ? "；有沒有投稿費，條目沒記" : "";
       const parts = [submission && `投稿費 ${submission}`, page && `版面費每頁 ${page}`].filter(Boolean);
       if (route === "open" && open_access && pay === "yes") parts.push(`刊登費 ${open_access}（開放近用）`);
       if (parts.length) return `要，${parts.join("；")}`;
-      if (pay === "no") return route === "open" ? "刊登不用付費（開放近用）" : `走訂閱路線，刊登不用付費${open_access ? `；選開放近用才要 ${open_access}` : ""}`;
+      if (pay === "no") return route === "open" ? `刊登不用付費（開放近用）${unknown}` : `走訂閱路線，刊登不用付費${open_access ? `；選開放近用才要 ${open_access}` : ""}${unknown}`;
       return "未載明";
     },
     length: "篇幅：",
@@ -191,6 +204,8 @@ export const CALLS: Record<Lang, CallsText> = {
     aiDraft: "用 AI 起草：",
     aiText: { banned: "不可", limited: "有限制" },
     notStated: "未載明",
+    aiOther: "未載明；期刊另有 AI 使用規定",
+    aiPolicy: "條目記的 AI 規定（英文）",
     specialIssues: "期刊特刊",
     moreIssues: "條目裡記的特刊",
     conferences: "研討會與其他徵稿",
@@ -221,7 +236,7 @@ export const CALLS: Record<Lang, CallsText> = {
       return b.byName ? `${where}；只依刊名比對` : where;
     },
     confirm: "截止日依來源站所列，有較早的摘要截止時以摘要截止為準；日期可能有變，請以主辦方頁面為準。",
-    coverage: "目前從彙整站收集到的徵稿以哲學為主，其他領域很少或沒有。",
+    coverage: "各領域收到的徵稿數量差很多，完整清單上每個領域都標了筆數。",
     searching: "正在找徵稿…",
     found: (n) => `${n} 筆未截止的徵稿`,
     none: "這裡沒有符合條件的徵稿。",

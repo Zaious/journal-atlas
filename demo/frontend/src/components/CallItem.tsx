@@ -29,11 +29,37 @@ function CallTerms({ terms }: { terms: Terms | null | undefined }) {
         <strong>{t.length}</strong> {length}
       </li>
       <li>
-        <strong>{t.aiDraft}</strong> {terms?.ai_text ? t.aiText[terms.ai_text] : t.notStated}
+        <strong>{t.aiDraft}</strong> {terms?.ai_text ? t.aiText[terms.ai_text] : terms?.ai_policy ? t.aiOther : t.notStated}
+        {terms?.ai_policy && (
+          <details>
+            <summary>{t.aiPolicy}</summary>
+            <span lang="en">{terms.ai_policy}</span>
+          </details>
+        )}
       </li>
     </ul>
   );
 }
+
+/** The next date of an entry's call, and the dates that follow it. */
+function Dates({ call }: { call: EntryCall }) {
+  const t = CALLS[useLang()];
+  return (
+    <p className="call-deadline">
+      {call.due ? t.dueFor[call.due] : call.title ? t.deadline : t.nextDate} <time dateTime={call.next_date}>{call.next_date}</time> <DaysLeft date={call.next_date} />
+      {call.later
+        .filter((d) => d.for)
+        .map((d) => (
+          <span key={d.date}>
+            {" · "}
+            {t.dueFor[d.for!]} <time dateTime={d.date}>{d.date}</time>
+          </span>
+        ))}
+    </p>
+  );
+}
+
+const officialLabel = (url: string, t: { journalPage: string; archivedPage: string }) => (url.startsWith("https://web.archive.org/") ? t.archivedPage : t.journalPage);
 
 /** What public/calls.js filters by. */
 const filterData = (terms: Terms | null | undefined, area: Area | null, submit?: Submit | null) => ({
@@ -60,18 +86,16 @@ function SpecialIssue({ call }: { call: EntryCall }) {
         </a>
         {call.terms?.publisher && ` · ${call.terms.publisher}`}
       </p>
-      <p className="call-deadline">
-        {call.due ? t.dueFor[call.due] : t.deadline} <time dateTime={call.next_date}>{call.next_date}</time> <DaysLeft date={call.next_date} />
-      </p>
+      <Dates call={call} />
       <CallTerms terms={call.terms} />
       <p className="call-links">
         <span>
           <a href={url} target="_blank" rel="noreferrer">
-            {call.urls[0] ? t.journalPage : t.seeEntry}
-          </a>
-          {call.read && ` (${t.readOn(call.read)})`}
+            {call.urls[0] ? officialLabel(call.urls[0], t) : t.seeEntry}
+          </a>{" "}
+          ({call.read ? t.readOn(call.read) : t.noReadDate})
         </span>
-        <CalendarButton id={`entry-${call.id ?? call.entry}`} title={`${call.title} (${call.venue})`} date={call.next_date} url={url} />
+        <CalendarButton id={`entry-${call.id}`} title={`${call.title} (${call.venue})`} date={call.next_date} url={url} />
       </p>
     </li>
   );
@@ -172,9 +196,7 @@ export function EntryCallItem({ call }: { call: EntryCall }) {
         <span className="entry-tier">{call.kind === "conference" ? t.kinds.conference : t.specialIssue}</span>{" "}
         <strong lang="en">{call.venue}</strong>
       </p>
-      <p className="call-deadline">
-        {t.nextDate} <time dateTime={call.next_date}>{call.next_date}</time> <DaysLeft date={call.next_date} />
-      </p>
+      <Dates call={call} />
       <p lang="en">{text}</p>
       {call.kind === "special-issue" && <CallTerms terms={call.terms} />}
       <p className="call-links">
@@ -182,17 +204,17 @@ export function EntryCallItem({ call }: { call: EntryCall }) {
           {t.source}{" "}
           {call.urls[0] ? (
             <a href={call.urls[0]} target="_blank" rel="noreferrer">
-              {t.venuePage}
+              {officialLabel(call.urls[0], t)}
             </a>
           ) : (
             t.seeEntry
-          )}
-          {call.read && ` (${t.readOn(call.read)})`}
+          )}{" "}
+          ({call.read ? t.readOn(call.read) : t.noReadDate})
         </span>
         <a href={page} target="_blank">
           {t.entry}
         </a>
-        <CalendarButton id={`entry-${call.entry}`} title={`${call.venue}: ${call.next_date}`} date={call.next_date} url={call.urls[0] ?? SITE.url + page} />
+        <CalendarButton id={`entry-${call.id}`} title={`${call.venue}: ${call.next_date}`} date={call.next_date} url={call.urls[0] ?? SITE.url + page} />
       </p>
     </li>
   );

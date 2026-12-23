@@ -264,10 +264,7 @@ const readCalls = async (file) => JSON.parse(await readFile(join(REPO, "data/cal
 const venueTerms = fromScript("venue_terms.py", "--json");
 const calls = publicCalls(await readCalls("calls.json"), venueTerms);
 // What the entries record, by the same search the API and the skill use.
-const entryCalls = fromScript("query_calls.py", "--json", "--limit", "10000", "--today", calls.asOf).from_entries
-  // One row per special issue where the data has them; the entry's sentence would repeat those.
-  .filter((c) => c.kind !== "special-issue" || !calls.calls.some((k) => k.own && k.venue === c.entry))
-  .map((c) => ({ ...c, terms: venueTerms[c.entry] }));
+const entryCalls = fromScript("venue_terms.py", "--calls", calls.asOf);
 const callSources = (await readCalls("sources.json")).sources.filter((s) => s.status === "read");
 const unnamed = calls.calls.flatMap((c) => c.sources).find((s) => !callSources.some((k) => k.site === s.site));
 if (unnamed) {

@@ -105,7 +105,7 @@ function EntryList({ entries, heading, note }: { entries: EntryCall[]; heading: 
       {note && <p className="no-evidence">{note}</p>}
       <ul className="call-list">
         {(all ? entries : entries.slice(0, FIRST)).map((c) => (
-          <EntryCallItem key={c.id ?? c.entry + c.kind} call={c} />
+          <EntryCallItem key={c.id} call={c} />
         ))}
       </ul>
       {!all && entries.length > FIRST && (

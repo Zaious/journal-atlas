@@ -91,7 +91,7 @@ const WORDS: Record<Lang, Words> = {
   "zh-Hant": {
     h1: "未截止的徵稿",
     lede: "還沒截止的期刊特刊，從期刊官方頁讀來。投之前先看：收不收費、字數上限、能不能用 AI 寫。",
-    counts: (issues, first, last) => `目前 ${issues} 筆，${first === last ? `${last} 讀取` : `讀取日從 ${first} 到 ${last}`}。`,
+    counts: (issues, first, last) => `特刊 ${issues} 筆，${first === last ? `${last} 讀取` : `讀取日從 ${first} 到 ${last}`}。`,
     tabs: { journals: "期刊", conferences: "研討會" },
     sentence: (lang) => (
       <>
@@ -148,7 +148,7 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
   const described = entries.filter((c) => isIssue(c) && !c.title).sort((a, b) => day(a).localeCompare(day(b)));
   const listed = data.calls.filter((c) => c.kind === "journal");
   const conferences = [...entries.filter((c) => !isIssue(c)), ...data.calls.filter((c) => c.kind !== "journal")].sort((a, b) => day(a).localeCompare(day(b)));
-  const row = (c: (typeof conferences)[number]) => ("deadline" in c ? <CallItem key={c.id} call={c} /> : <EntryCallItem key={c.id ?? c.entry + c.kind} call={c} />);
+  const row = (c: (typeof conferences)[number]) => ("deadline" in c ? <CallItem key={c.id} call={c} /> : <EntryCallItem key={c.id} call={c} />);
   const read = [...issues, ...described].map((c) => c.read).filter((d): d is string => !!d).sort();
   // Publishers with one special issue are found by the search box.
   const houses = new Map<string, number>();

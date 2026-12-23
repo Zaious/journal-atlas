@@ -29,10 +29,12 @@ export type Basis =
 export interface Terms {
   field: string;
   publisher: string | null;
-  fee: { pay: "yes" | "no" | null; route: "open" | "subscription" | null; open_access: string | null; submission?: string; page?: string };
+  fee: { pay: "yes" | "no" | null; route: "open" | "subscription" | null; open_access: string | null; submission: string | null; page: string | null; asks_to_submit: boolean | null };
   words: number | null;
   characters: number | null;
   ai_text: "banned" | "limited" | null;
+  /** What the entry says about AI; null when it records no rule. */
+  ai_policy: string | null;
 }
 
 /** The subject areas a reader picks from, in the order shown. */
@@ -103,16 +105,20 @@ export interface Call {
   terms: Terms | null;
 }
 
+/** What an author hands in on a date. */
+export type Due = "proposal" | "abstract" | "manuscript";
+
 /**
  * A special issue or deadline that an entry records, read on the venue's own
  * page (query_calls.py). With a `title` it is one special issue; without one,
  * the entry's own sentence about its calls.
  */
 export interface EntryCall {
-  id?: string;
-  title?: string;
+  id: string;
+  title: string | null;
   /** What is due on `next_date`, when the page says so. */
-  due?: "abstract" | "manuscript" | null;
+  due: Due | null;
+  later: { date: string; for: Due | null }[];
   venue: string;
   entry: string;
   kind: "special-issue" | "conference";
@@ -120,7 +126,7 @@ export interface EntryCall {
   text: string;
   urls: string[];
   read: string | null;
-  terms?: Terms;
+  terms: Terms | null;
 }
 
 export interface SourceInfo {

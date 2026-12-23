@@ -7,7 +7,7 @@ gives the same list. The page holds the records itself (/calls/data.json, built
 from the same file), so this module answers with ids.
 
 The entries record special issues and deadlines too, read on the venues' own
-pages. query_calls.py finds those, for this module and for the skill alike.
+pages. venue_terms.py gives those, from the same reading that the skill uses.
 
 Calls are not scored and never enter the ranking of venues.
 """
@@ -79,11 +79,6 @@ def only_openalex(call: dict) -> bool:
     return not any(s["source"] in ("doaj", "cas")
                    or (s["source"] in ("jufo", "norwegian-register") and s.get("level") in ("1", "2", "3"))
                    for s in check.get("signals", []))
-
-
-def own_page(call: dict) -> bool:
-    """Read on a page of the journal or the organizer, not on a listing site."""
-    return any(s.get("role", "aggregator") != "aggregator" for s in call.get("sources") or [])
 
 
 # ---------- Reading a sentence ----------
@@ -175,8 +170,7 @@ def _fit(call: dict, labels: list[str], words: list[str]) -> int:
 
 
 def find(query: dict, day: str | None = None, calls: list[dict] | None = None) -> list[str]:
-    """Ids of the open calls that fit: those read on the venue's own page first,
-    then by subject, then by deadline. With no subject named, every call in the given kinds and dates."""
+    """Ids of the open calls that fit, by subject and then by deadline. With no subject named, every call in the given kinds and dates."""
     kinds = set().union(*(KINDS[k] for k in query["kinds"])) if query["kinds"] else None
     subject = bool(query["labels"] or query["title_words"])
     rows = []
@@ -190,34 +184,16 @@ def find(query: dict, day: str | None = None, calls: list[dict] | None = None) -
         fit = _fit(call, query["labels"], query["title_words"]) if subject else 0
         if subject and not fit:
             continue
-        rows.append((not own_page(call), -fit, only_openalex(call), call["deadline"], call["id"]))
+        rows.append((-fit, only_openalex(call), call["deadline"], call["id"]))
     return [row[-1] for row in sorted(rows)[:MAX_RESULTS]]
 
 
 ENTRY_KIND = {"special-issue": "journal", "conference": "conference"}
 
 
-@functools.lru_cache(maxsize=1)
-def _entry_paths() -> dict[str, Path]:
-    return {p.stem: p for p in venue_terms.fit_score.entry_files(venue_terms.fit_score.JOURNALS_ROOT)}
-
-
-@functools.lru_cache(maxsize=None)
-def _terms(slug: str) -> dict | None:
-    path = _entry_paths().get(slug)
-    return venue_terms.terms_of(path) if path else None
-
-
-def _entry_calls(day: str, terms: list[str] = ()) -> list[dict]:
-    """What the entries record, without the special issues that CALLS holds one by one."""
-    listed = {c["venue"] for c in CALLS if c.get("venue") and own_page(c)}
-    return [{**c, "terms": _terms(c["entry"])} for c in query_calls.search_entries(date.fromisoformat(day), terms)
-            if c["kind"] != "special-issue" or c["entry"] not in listed]
-
-
 @functools.lru_cache(maxsize=2)
 def _all_entry_calls(day: str) -> list[dict]:
-    return _entry_calls(day)
+    return venue_terms.entry_calls(date.fromisoformat(day))
 
 
 def find_entries(query: dict, day: str | None = None) -> list[dict]:
@@ -226,7 +202,7 @@ def find_entries(query: dict, day: str | None = None) -> list[dict]:
     if query["kinds"] and not set(query["kinds"]) & set(ENTRY_KIND.values()):
         return []
     terms = list(dict.fromkeys(query["title_words"] + query["labels"]))
-    found = _entry_calls(day, terms) if terms else _all_entry_calls(day)
+    found = venue_terms.entry_calls(date.fromisoformat(day), terms) if terms else _all_entry_calls(day)
     return [c for c in found
             if (not query["kinds"] or ENTRY_KIND[c["kind"]] in query["kinds"])
             and (not query["deadline_from"] or c["next_date"] >= query["deadline_from"])
@@ -254,5 +230,5 @@ def related(labels: list[str], slugs: list[str], venue_type: str | None = None,
             continue
         fit = _fit(call, labels, [])
         if of_venue or (fit and not only_openalex(call)):
-            rows.append((not of_venue, not own_page(call), -fit, call["deadline"], call["id"]))
+            rows.append((not of_venue, -fit, call["deadline"], call["id"]))
     return [row[-1] for row in sorted(rows)[:MAX_RELATED]]
