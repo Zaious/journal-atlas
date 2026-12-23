@@ -372,7 +372,8 @@ button.secondary:hover:not(:disabled) {
 
 /* Results grow above the rest of the page. Scroll anchoring would hold on to
    the sections below them and push the results off the top of the screen. */
-html:has(.results > .stages) {
+html:has(.results > .stages),
+html:has(.results > .calls-results) {
   overflow-anchor: none;
 }
 
@@ -1961,6 +1962,11 @@ html:lang(zh-Hant) .faq h2 {
   margin-top: 0.7rem;
 }
 
+.index-filter-row label {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .field-list {
   columns: 2 14rem;
 }
@@ -2717,7 +2723,8 @@ html:lang(zh-Hant) .faq h2 {
 /* Open calls for papers: the list page and the home page's results. */
 .call-list,
 .call-read,
-.call-filters {
+.call-filters,
+.calls-page .call-list {
   margin: 0.8rem 0;
   padding: 0;
   list-style: none;

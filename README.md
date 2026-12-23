@@ -122,6 +122,8 @@ claude plugin marketplace add Zaious/journal-atlas
 claude plugin install journal-atlas@journal-atlas
 ```
 
+To get a newer version later: `claude plugin marketplace update journal-atlas`, then `claude plugin update journal-atlas@journal-atlas`.
+
 Restart Claude Code. Both skills (`journal-atlas` + `journal-atlas-contribute`) and all 8 slash commands become available. The commands carry the plugin's name: `/journal-atlas:ja-recommend`.
 
 ### Option 1b: Claude Code via manual `git clone` (fallback)
@@ -194,6 +196,8 @@ Each command starts with the plugin's name, `/journal-atlas:`. Add details after
 | `/journal-atlas:ja-validate` | Validate & Augment mode — improve an existing entry from your experience. |
 
 Examples and what each command returns: [docs/COMMANDS.md](docs/COMMANDS.md#slash-commands).
+
+Two things need no command, only a question: a direction without a paper ("where does work on generative AI and knowledge work get published?") and open calls ("which special issues on AI ethics close in the next three months?"). Calls come from the entries and from [PhilEvents and WikiCFP](data/calls-for-papers/README.md), each with its source; in the claude.ai and ChatGPT versions only the entries are searched.
 
 ---
 

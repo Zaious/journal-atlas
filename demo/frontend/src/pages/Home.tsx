@@ -465,11 +465,13 @@ export default function Home() {
         </noscript>
 
         {calls && (
-          <ChunkBoundary fallback={<p className="error">{r.loadFailed}</p>}>
-            <Suspense fallback={null}>
-              <CallsResults search={calls} />
-            </Suspense>
-          </ChunkBoundary>
+          <div className="calls-results">
+            <ChunkBoundary fallback={<p className="error">{r.loadFailed}</p>}>
+              <Suspense fallback={null}>
+                <CallsResults search={calls} />
+              </Suspense>
+            </ChunkBoundary>
+          </div>
         )}
 
         {started && (

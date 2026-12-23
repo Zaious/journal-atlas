@@ -17,11 +17,14 @@
   var escaped = function (s) {
     return s.split(BS).join(BS + BS).replace(/[;,]/g, function (c) { return BS + c; }).replace(/[\r\n]+/g, " ");
   };
-  // RFC 5545: no line longer than 75 octets. 24 characters are at most 72.
+  // RFC 5545: no line longer than 75 octets, the space of a continued one included.
   var fold = function (line) {
-    var chars = Array.from(line), out = [];
-    while (chars.length) out.push(chars.splice(0, 24).join(""));
-    return out.join(CRLF + " ");
+    var size = 0;
+    return Array.from(line).map(function (c) {
+      var bytes = new TextEncoder().encode(c).length, next = size + bytes > 75;
+      size = next ? 1 + bytes : size + bytes;
+      return (next ? CRLF + " " : "") + c;
+    }).join("");
   };
   function calendar(b) {
     var day = b.dataset.date, next = new Date(day + "T12:00:00");
