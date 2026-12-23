@@ -173,8 +173,12 @@ function mockApi(callIds) {
   };
 }
 
-/** The translation, in a world of its own. `early`: before the page's script runs. */
-function translator(early) {
+/**
+ * The translation, in a world of its own. `when`: "before" the page's script
+ * runs, "during" (from then on every millisecond, so also between React's
+ * reading of the page and its first change to it), or "after" the page has loaded.
+ */
+function translator(when) {
   const SKIP = "script,style,noscript,textarea,code,pre,font,[translate=no],.notranslate";
   const swap = (text) => {
     if (!text.nodeValue.trim() || !text.parentElement || text.parentElement.closest(SKIP)) return;
@@ -182,6 +186,7 @@ function translator(early) {
     const inner = document.createElement("font");
     outer.append(inner);
     inner.textContent = `\u00ab${text.nodeValue}\u00bb`;
+    if (when === "during") return text.replaceWith(outer);
     text.parentNode.insertBefore(outer, text);
     text.remove();
   };
@@ -193,6 +198,7 @@ function translator(early) {
   };
   const begin = () => {
     all();
+    if (when === "during") return setInterval(all, 1);
     let queued = false;
     new MutationObserver(() => {
       if (queued) return;
@@ -204,7 +210,7 @@ function translator(early) {
       }, 15);
     }).observe(document.body, { childList: true, characterData: true, subtree: true });
   };
-  if (early) document.addEventListener("readystatechange", () => document.readyState === "interactive" && begin());
+  if (when !== "after") document.addEventListener("readystatechange", () => document.readyState === "interactive" && begin());
   else addEventListener("load", () => setTimeout(begin, 150));
 }
 
@@ -356,7 +362,7 @@ async function run(path, steps, translate, callIds) {
   try {
     await Promise.all([page("Page.enable"), page("Runtime.enable")]);
     await page("Page.addScriptToEvaluateOnNewDocument", { source: `(${mockApi})(${JSON.stringify(callIds)});(${helpers})()` });
-    if (translate) await page("Page.addScriptToEvaluateOnNewDocument", { source: `(${translator})(${translate === "before"})`, worldName: "translate" });
+    if (translate) await page("Page.addScriptToEvaluateOnNewDocument", { source: `(${translator})(${JSON.stringify(translate)})`, worldName: "translate" });
     await page("Page.navigate", { url: `http://localhost:${PORT}${path}` });
     await loaded;
     const { result, exceptionDetails } = await page("Runtime.evaluate", {
@@ -404,7 +410,7 @@ try {
     ...pages.map(async ({ name, path, steps }) => {
       const plain = await run(path, steps, null, callIds);
       if (plain.errors.length) failures.push(`${name}, not translated: ${plain.errors[0].slice(0, 300)}`);
-      for (const when of ["after", "before"]) {
+      for (const when of ["after", "before", "during"]) {
         const label = `${when}-${name}`;
         if (only && !label.startsWith(only) && label !== only) continue;
         const r = await run(path, steps, when, callIds);
