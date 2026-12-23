@@ -65,6 +65,13 @@ const endpoint = await new Promise((resolve, reject) => {
   chrome.on("exit", (code) => reject(new Error(`Chrome exited (${code}): ${log.slice(-500)}`)));
   setTimeout(() => reject(new Error(`Chrome did not start: ${log.slice(-500)}`)), 30000).unref();
 });
+// A browser that stops answering would leave every wait below open for ever.
+// A whole run takes well under a minute.
+setTimeout(() => {
+  console.error("translate-check: no result after 4 minutes; the browser stopped answering");
+  chrome.kill();
+  process.exit(1);
+}, Number(process.env.TRANSLATE_CHECK_LIMIT_MS) || 240000).unref();
 const socket = new WebSocket(endpoint);
 await new Promise((resolve, reject) => {
   socket.onopen = resolve;
