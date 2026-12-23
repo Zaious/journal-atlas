@@ -167,6 +167,8 @@ export interface HomeText {
   ask: string;
   thinking: string;
   followupLimit: string;
+  feedbackLead: string;
+  feedbackLink: string;
 }
 
 export const HOME: Record<Lang, HomeText> = {
@@ -477,6 +479,8 @@ export const HOME: Record<Lang, HomeText> = {
     thinking: "Thinking…",
     followupLimit:
       "Two follow-ups is the limit for this demo. Edit your description above and search again to explore a different angle.",
+    feedbackLead: "Was this recommendation right?",
+    feedbackLink: "Tell us what fits or does not (opens the form; nothing you typed here is copied)",
   },
 
   "zh-Hant": {
@@ -758,5 +762,7 @@ export const HOME: Record<Lang, HomeText> = {
     ask: "送出",
     thinking: "思考中…",
     followupLimit: "這個示範最多追問兩次。請修改上方的描述並重新搜尋，以探索不同的角度。",
+    feedbackLead: "這次推薦準不準？",
+    feedbackLink: "告訴我們哪裡對、哪裡不對（會開啟表單，不會帶入你在這裡輸入的內容）",
   },
 };

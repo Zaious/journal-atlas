@@ -33,9 +33,13 @@ export default function ContributeForm() {
   const [status, setStatus] = useState<Status>({ state: "idle" });
   const [missing, setMissing] = useState<string | null>(null);
 
-  // A link from an entry page ("Suggest a change") names the venue.
+  // A link from an entry page ("Suggest a change") names the venue; the link
+  // under a recommendation says only that the message is about one. Nothing the
+  // visitor wrote is ever put into a link.
   useEffect(() => {
-    const slug = new URLSearchParams(window.location.search).get("venue");
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("about") === "recommendation") setKind("other");
+    const slug = params.get("venue");
     if (slug && /^[a-z0-9-]{1,200}$/.test(slug)) {
       setVenue(slug);
       setKind("correction");

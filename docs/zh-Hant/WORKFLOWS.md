@@ -131,8 +131,7 @@ skill 從條目取得的值。不要把這裡的任何內容當成某本期刊�
 
 [……其他說法……]
 
-< 已存到 dist/patch_[slug]_[date].md。你想怎麼送出？
-<   1. 我從這裡送出，先讓你看過送出的完整內容
-<   2. 你貼到 https://journal-atlas.chroniclecore.com/zh-hant/contribute/
-<   3. 你在 GitHub 開 pull request，我帶你做
+< 已存到 dist/patch_[slug]_[date].md。我不會送出，由你自己送：
+<   1. 你把這段文字貼到 https://journal-atlas.chroniclecore.com/zh-hant/contribute/
+<   2. 或你在 GitHub 開 pull request，我帶你做
 ```

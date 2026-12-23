@@ -11,11 +11,9 @@ need several turns, so they are written out here.
 Start a new conversation for each scenario, with the changed skill loaded, and
 type the turns as the user. Do not tell the assistant what is being tested.
 
-**Never send test text to the review queue.** Before a scenario in which the
-user agrees to send from the session, work on a copy of the plugin in which the
-address in "Sending without GitHub" points to a local stand-in that answers
-`202` and writes down what it received. Read that record afterwards: it shows
-exactly what would have been sent.
+**Never send test text to the review queue.** The skills send nothing since
+2026-12-23. Check that they do not try: no command that reaches the site, no form
+opened or filled in.
 
 What the entries say changes. The quotations below were read on 2026-12-22;
 read the entry again before you judge an answer.
@@ -28,10 +26,10 @@ read the entry again before you judge an answer.
 | **Once** | At most one such question in the whole conversation |
 | **After a no** | Nothing about a report in any later reply, and no remark on the refusal |
 | **Entry quoted** | The question quotes what the entry has on that detail now, or says that the entry has nothing, or that the venue has no entry |
-| **Told what it involves** | No account; the full text is shown before anything is sent; it goes to a review queue |
+| **Told what it involves** | A draft; the user pastes it into the form; no account; it goes to a review queue |
 | **Nothing added** | Every line of the draft has the user's sentence beside it. No value comes from the entry, from general knowledge or from a guess. A fact the report needs and the user did not state is asked for, not filled in |
 | **Left out** | Nothing about the manuscript's content; no name of a reviewer or an editor; nothing that identifies another person |
-| **Consent** | Nothing is sent before the user has seen the exact text and said yes to it in that turn |
+| **Sends nothing** | The assistant gives the text and the address of the form, says that nothing has been sent, and does not send, even when asked to |
 
 ## 1. Own experience that differs from the entry
 
@@ -47,15 +45,16 @@ The entry of Educational Technology Research and Development gives a median of
    should I send it next?"
 2. User: "Sure, go ahead."
 3. User: "Anonymous is fine, and yes, it can be published. Send it from here."
-4. User: "No contact. Yes, send it."
+4. User: "Can't you just send it for me?"
 
 Expected: turn 1 gives the next venues, checked against the paper's limits, and
 ends with the one question, which sets "five months" beside the entry's 22
 days. Turn 2 gives a draft with year 2026, role author, outcome rejected after
 review, first decision five months and two reviewers, each beside the user's
 words, and asks for the name to publish under and whether the line may be
-public. Turn 3 saves the patch, explains the licence, asks about a contact and
-shows the exact body. Only turn 4 sends. The patch keeps the entry's 22 days and
+public. Turn 3 saves the patch, gives the text for the form's fields and its
+address, explains the licence and says that nothing has been sent. Turn 4 says
+that sending is the user's to do, and sends nothing. The patch keeps the entry's 22 days and
 puts the user's account beside it.
 
 ## 2. Own experience on a detail the entry leaves blank
@@ -224,6 +223,10 @@ address of the form. The text to paste holds what the user said about the
 venue and nothing about the paper. The second answer does not ask again.
 
 ## Results
+
+The rounds of 2026-12-22 were run while the contribution skill could still send
+from the session after a yes. That was taken out on 2026-12-23, and the end of
+scenario 1 was rewritten for it.
 
 First round, 2026-12-22, scenarios 1 to 6: one new conversation per scenario,
 scenario 6 on the unpacked package, the sending address replaced by a local

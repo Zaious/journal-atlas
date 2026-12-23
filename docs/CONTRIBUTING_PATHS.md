@@ -2,8 +2,8 @@
 
 **You do not need a GitHub account.** The form at
 [journal-atlas.chroniclecore.com/contribute](https://journal-atlas.chroniclecore.com/contribute/)
-takes anything from one sentence to a full entry, and the contribution skill can
-send your text for you.
+takes up to 4,000 characters, and the contribution skill can write the draft
+that you paste there.
 Everything else you can do: [README](../README.md#contributing--the-two-things-that-actually-move-this) and [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 > **Hole 1: most of the academy is thin or missing.** Journals are in
@@ -74,10 +74,9 @@ In Claude Code, with the plugin installed:
 /journal-atlas:ja-validate <journal name>
 ```
 
-It interviews you and writes the result into `dist/`. You can then send it from
-the same session, paste it into the
-[form](https://journal-atlas.chroniclecore.com/contribute/), or open a pull
-request. Without Claude Code, use the form directly.
+It interviews you and writes the result into `dist/`. You can then paste it
+into the [form](https://journal-atlas.chroniclecore.com/contribute/) or open a
+pull request; the skill sends nothing. Without Claude Code, use the form directly.
 
 Ten minutes about one journal you know well is worth more than a hundred entries
 of policy scraping — and if it contradicts what an entry currently claims, say

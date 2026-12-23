@@ -493,8 +493,9 @@ or three sentences:
    entry has nothing on it, or the venue has no entry, say that instead.
 2. Ask whether they would like this written up as a short first-hand report for
    the knowledge base.
-3. Say what it involves: no account is needed, they see the full text before
-   anything is sent, and it goes to a review queue, not straight into the entry.
+3. Say what it involves: you write a draft, they paste it into the form at
+   https://journal-atlas.chroniclecore.com/contribute/ if they want to (no
+   account needed), and it goes to a review queue, not straight into the entry.
 
 This is one question per conversation, however many experiences come up. If the
 user says no, does not answer it, or goes on to something else, do not raise it
@@ -524,12 +525,12 @@ Then follow
 [Coming From a Recommendation, With a Draft](../journal-atlas-contribute/SKILL.md#coming-from-a-recommendation-with-a-draft)
 in the `journal-atlas-contribute` skill: Mode B if the venue has an entry, Mode
 A if not. The user confirms or corrects the draft; there is no interview unless
-they want to say more. Saving, consent and sending are as that skill says:
-nothing is sent without the user's explicit yes to the exact text shown.
+they want to say more. Saving and handing over are as that skill says. Neither
+skill sends anything: give the draft and the address of the form, and leave the
+sending to the user.
 
 **Where that skill or a command line is missing** (this skill was uploaded on
-its own, or the session cannot run commands or reach the network), nothing can
-be sent from the conversation. Show the confirmed draft as plain text for the
+its own, or the session cannot run commands), there is no file to save. Show the confirmed draft as plain text for the
 three fields of the form at https://journal-atlas.chroniclecore.com/contribute/
 ("Journal or conference", "What you want to tell us", "Where and when") and let
 the user paste and send it. The form needs no account and leads to the same

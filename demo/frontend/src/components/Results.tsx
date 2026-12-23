@@ -420,6 +420,14 @@ export default function Results(props: Props) {
         </div>
       )}
       {search.text && !running && !search.failure && <FollowupPanel {...props} />}
+      {search.text && !running && !search.failure && (
+        <p className="no-evidence">
+          {m.feedbackLead}{" "}
+          <a href={`${lang === "en" ? "" : "/zh-hant"}/contribute/?about=recommendation`} target="_blank" rel="noreferrer">
+            {m.feedbackLink}
+          </a>
+        </p>
+      )}
     </>
   );
 }

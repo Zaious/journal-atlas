@@ -2,7 +2,7 @@
 
 **不需要 GitHub 帳號。**
 [journal-atlas.chroniclecore.com/zh-hant/contribute](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)
-的表單收任何長度的內容，從一句話到一整篇條目都可以；貢獻 skill 也能替你把文字送出。
+的表單最多收 4,000 字元；貢獻 skill 可以替你寫好草稿，由你自己貼上去。
 其他貢獻方式，見 [README](../../README.zh-Hant.md#%e8%b2%a2%e7%8d%bb%e7%9c%9f%e6%ad%a3%e6%9c%89%e7%94%a8%e7%9a%84%e5%85%a9%e4%bb%b6%e4%ba%8b) 與 [CONTRIBUTING.md](../../CONTRIBUTING.md)。
 
 > **洞一：學界的大部分領域收得很少，或根本沒有。** 期刊分在
@@ -64,8 +64,8 @@
 /journal-atlas:ja-validate <journal name>
 ```
 
-它會訪談你，然後把結果寫進 `dist/`。之後可以在同一個 session 直接送出、貼到
-[表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)，或開 pull request。
+它會訪談你，然後把結果寫進 `dist/`。之後由你自己貼到
+[表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)，或開 pull request；skill 不會送出任何內容。
 沒有 Claude Code 就直接用表單。
 
 花十分鐘講一本你真的
