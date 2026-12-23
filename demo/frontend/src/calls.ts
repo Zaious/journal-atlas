@@ -21,6 +21,8 @@ const KIND_OF: Record<string, CallKind> = {
 /** What stands behind the venue or the host of a call. */
 export type Basis =
   | { type: "entry" }
+  /** On conference lists that people keep by hand, each with the official page. */
+  | { type: "list"; lists: string[] }
   | { type: "journal"; name: string; publisher: string | null; lists: string[]; byName: boolean; onlyOpenAlex: boolean }
   /** `how`: the call's own page is on the host's site, or a listing merely names the host. */
   | { type: "host"; name: string; how: "address" | "page" | "listed"; page?: string };
@@ -102,6 +104,13 @@ export interface Call {
   sources: CallSource[];
   area: Area | null;
   submit: Submit | null;
+  /** The full name of a conference whose title is an acronym. */
+  series: string | null;
+  /** What is due on the deadline, and the day the paper follows an abstract. */
+  due: Due | null;
+  paperDue: string | null;
+  /** The list marks its dates as provisional. */
+  provisional: boolean;
   terms: Terms | null;
 }
 
@@ -142,9 +151,7 @@ export interface CallsData {
   calls: Call[];
 }
 
-export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List" };
-/** The area of everything on a site that has only one. */
-const SITE_AREA: Record<string, Area> = { philevents: "humanities-social", upenn: "humanities-social", linguistlist: "humanities-social" };
+export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List", "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", ccfddl: "CCF Deadlines" };
 export const siteName = (site: string) => SITE_NAMES[site] ?? site;
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- the JSON is checked by validate_calls.py */
@@ -158,6 +165,14 @@ const LIST_NAMES: Record<string, string> = {
 
 /** "1. multi-agent systems" is numbered in its listing only. */
 const subject = (topic: string) => topic.replace(/^\d+[.)]\s*/, "").trim();
+
+/** An abstract that comes before a paper, told apart from a paper's own date. */
+function dueOn(raw: any): { due: Due | null; paperDue: string | null } {
+  const dates: any[] = raw.dates ?? [];
+  const due = dates.find((d) => d.date === raw.deadline)?.for;
+  const paper = due === "abstract" && raw.submit === "paper" ? dates.find((d) => d.for === "paper" && d.date >= raw.deadline) : null;
+  return { due: due === "abstract" ? "abstract" : due === "paper" ? "manuscript" : null, paperDue: paper?.date ?? null };
+}
 
 function basisOf(raw: any): Basis {
   const check = raw.verification;
@@ -179,6 +194,8 @@ function basisOf(raw: any): Basis {
   if (address) return { type: "host", name: address.name ?? address.society ?? address.host, how: "address" };
   const listed = signals.find((s) => s.basis === "listed-host");
   if (listed) return { type: "host", name: listed.listed_as ?? listed.name, how: "listed" };
+  const curated = signals.filter((s) => s.source === "curated-list").map((s) => siteName(s.site));
+  if (curated.length) return { type: "list", lists: curated };
   throw new Error(`calls: ${raw.id} is ${check.status} with no signal this page can describe`);
 }
 
@@ -218,8 +235,11 @@ export function publicCalls(file: any, terms: Record<string, Terms>): CallsData 
           topics: [...new Map((c.topics as string[]).map(subject).map((t) => [t.toLowerCase(), t])).values()],
           official: c.official_url ?? null,
           basis: basisOf(c),
-          area: areaOf(terms[c.venue]) ?? c.area ?? c.sources.map((s: any) => SITE_AREA[s.site]).find(Boolean) ?? null,
+          area: areaOf(terms[c.venue]) ?? c.area ?? null,
           submit: c.submit ?? null,
+          series: c.dates && c.series && !c.title.includes(c.series) ? c.series : null,
+          ...dueOn(c),
+          provisional: Boolean(c.note),
           terms: terms[c.venue] ?? null,
           sources: c.sources.map((s: any) => ({ site: s.site, url: s.url, read: s.read, deadline: s.deadline ?? null })),
         }))

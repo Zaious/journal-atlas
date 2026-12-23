@@ -61,6 +61,16 @@ function Dates({ call }: { call: EntryCall }) {
 
 const officialLabel = (url: string, t: { journalPage: string; archivedPage: string }) => (url.startsWith("https://web.archive.org/") ? t.archivedPage : t.journalPage);
 
+/** Said of every conference: many take an abstract and publish no paper. */
+function WhatToSend({ submit }: { submit: Submit | null }) {
+  const t = CALLS[useLang()];
+  return (
+    <p>
+      <strong>{t.submitLabel}</strong> {submit ? t.submit[submit] : t.submitUnknown}
+    </p>
+  );
+}
+
 /** What public/calls.js filters by. */
 const filterData = (terms: Terms | null | undefined, area: Area | null, submit?: Submit | null) => ({
   "data-a": area ?? "",
@@ -117,16 +127,22 @@ export function CallItem({ call }: { call: Call }) {
         <span className="entry-tier">{t.kinds[call.kind]}</span> <strong lang="en">{call.title}</strong>
       </p>
       <p className="call-deadline">
-        {t.deadline} <time dateTime={call.deadline}>{call.deadline}</time>
+        {call.due ? t.dueFor[call.due] : t.deadline} <time dateTime={call.deadline}>{call.deadline}</time>
         {call.extended && ` (${t.extended})`} <DaysLeft date={call.deadline} />
+        {call.paperDue && (
+          <span>
+            {" · "}
+            {t.dueFor.manuscript} <time dateTime={call.paperDue}>{call.paperDue}</time>
+          </span>
+        )}
+        {call.provisional && ` · ${t.provisional}`}
       </p>
+      {call.series && <p lang="en">{call.series}</p>}
       {(venue || event) && <p>{[venue, event].filter(Boolean).join(" · ")}</p>}
       {call.kind === "journal" ? (
         call.terms && <CallTerms terms={call.terms} />
       ) : (
-        <p>
-          <strong>{t.submitLabel}</strong> {call.submit ? t.submit[call.submit] : t.submitUnknown}
-        </p>
+        <WhatToSend submit={call.submit} />
       )}
       {call.topics.length > 0 && (
         <p>
@@ -189,16 +205,17 @@ export function EntryCallItem({ call }: { call: EntryCall }) {
   const t = CALLS[useLang()];
   if (call.title) return <SpecialIssue call={call} />;
   const page = `${JOURNALS_PATH}${call.entry}/`;
+  const submit = [call.due, ...call.later.map((d) => d.for)].includes("manuscript") ? "paper" : null;
   const text = call.text.length > TEXT_CHARS ? `${call.text.slice(0, TEXT_CHARS).replace(/\s+\S*$/, "")} …` : call.text;
   return (
-    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms))} data-entry="">
+    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms), submit)} data-entry="">
       <p className="call-title">
         <span className="entry-tier">{call.kind === "conference" ? t.kinds.conference : t.specialIssue}</span>{" "}
         <strong lang="en">{call.venue}</strong>
       </p>
       <Dates call={call} />
       <p lang="en">{text}</p>
-      {call.kind === "special-issue" && <CallTerms terms={call.terms} />}
+      {call.kind === "special-issue" ? <CallTerms terms={call.terms} /> : <WhatToSend submit={submit} />}
       <p className="call-links">
         <span>
           {t.source}{" "}

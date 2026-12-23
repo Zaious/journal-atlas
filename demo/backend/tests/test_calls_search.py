@@ -149,6 +149,12 @@ def test_related_calls_start_with_the_recommended_venues_and_keep_to_the_kind_wa
     assert calls.related([], [], day=DAY, calls=rows) == []
 
 
+def test_a_conference_that_takes_only_late_work_comes_after_the_rest():
+    rows = [call("late", DAY, submit="late", topics=["Ethics"]), call("main", "2027-06-01", submit="abstract", topics=["Ethics"])]
+    assert calls.find({**NOTHING, "labels": ["ethics"]}, DAY, rows) == ["main", "late"]
+    assert calls.related(["ethics"], [], day=DAY, calls=rows) == ["main", "late"]
+
+
 # ---------- The endpoint ----------
 
 def ask(monkeypatch, provider, own=None, query="Philosophy conferences before March"):

@@ -24,6 +24,7 @@ export interface CallsText {
   journalPage: string;
   archivedPage: string;
   noReadDate: string;
+  provisional: string;
   dueFor: Record<Due, string>;
   fee: string;
   feeText: (fee: Terms["fee"]) => string;
@@ -93,10 +94,11 @@ export const CALLS: Record<Lang, CallsText> = {
     nextDate: "Next date:",
     venuePage: "the venue's official page",
     seeEntry: "named in the entry",
-    daysLeft: (n) => `(${n} ${n === 1 ? "day" : "days"} left)`,
+    daysLeft: (n) => (n === 0 ? "(due today)" : `(${n} ${n === 1 ? "day" : "days"} left)`),
     journalPage: "The journal's official page",
     archivedPage: "Archived copy of the official page",
     noReadDate: "read date not recorded",
+    provisional: "the list marks these dates as provisional",
     dueFor: { proposal: "Proposal due:", abstract: "Abstract due:", manuscript: "Manuscript due:" },
     fee: "Fee:",
     feeText: ({ pay, route, open_access, submission, page, asks_to_submit }) => {
@@ -136,6 +138,7 @@ export const CALLS: Record<Lang, CallsText> = {
     termsNote:
       "Fee, length and AI rule are the journal's general ones, from its entry here. A special issue can set its own. \"Not stated\" means that the entry has no such rule on record, not that anything goes.",
     basis: (b) => {
+      if (b.type === "list") return `On ${b.lists.join(" and ")}, kept by hand, with the official page. The date was not checked again here.`;
       if (b.type === "host")
         return b.how === "listed"
           ? `Host as named on the listing: ${b.name}. Not confirmed on the host's own site.`
@@ -184,10 +187,11 @@ export const CALLS: Record<Lang, CallsText> = {
     nextDate: "最近的日期：",
     venuePage: "期刊或研討會官方頁",
     seeEntry: "見條目",
-    daysLeft: (n) => `（剩 ${n} 天）`,
+    daysLeft: (n) => (n === 0 ? "（今天截止）" : `（剩 ${n} 天）`),
     journalPage: "期刊官方頁",
     archivedPage: "官方頁的存檔",
     noReadDate: "讀取日未記",
+    provisional: "清單標示日期為暫定",
     dueFor: { proposal: "提案截止：", abstract: "摘要截止：", manuscript: "全文截止：" },
     fee: "費用：",
     feeText: ({ pay, route, open_access, submission, page, asks_to_submit }) => {
@@ -226,6 +230,7 @@ export const CALLS: Record<Lang, CallsText> = {
     fromVenues: "從官方頁讀到的研討會截止日",
     termsNote: "費用、篇幅和 AI 規則是期刊的一般規定，取自本站條目；特刊可能另有規定。「未載明」是指條目沒有查到這項規定，不代表可以。",
     basis: (b) => {
+      if (b.type === "list") return `收錄於人工維護的清單 ${b.lists.join("、")}，附官方頁；日期沒有在本站逐筆核對。`;
       if (b.type === "host")
         return b.how === "listed"
           ? `主辦單位依來源站所寫：${b.name}，沒有在該單位自己的網站確認過。`

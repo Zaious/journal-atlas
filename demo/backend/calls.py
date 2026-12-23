@@ -170,7 +170,8 @@ def _fit(call: dict, labels: list[str], words: list[str]) -> int:
 
 
 def find(query: dict, day: str | None = None, calls: list[dict] | None = None) -> list[str]:
-    """Ids of the open calls that fit, by subject and then by deadline. With no subject named, every call in the given kinds and dates."""
+    """Ids of the open calls that fit, by subject and then by deadline; late
+    contributions, whose main round is over, after the rest. With no subject named, every call in the given kinds and dates."""
     kinds = set().union(*(KINDS[k] for k in query["kinds"])) if query["kinds"] else None
     subject = bool(query["labels"] or query["title_words"])
     rows = []
@@ -184,7 +185,7 @@ def find(query: dict, day: str | None = None, calls: list[dict] | None = None) -
         fit = _fit(call, query["labels"], query["title_words"]) if subject else 0
         if subject and not fit:
             continue
-        rows.append((-fit, only_openalex(call), call["deadline"], call["id"]))
+        rows.append((-fit, call.get("submit") == "late", only_openalex(call), call["deadline"], call["id"]))
     return [row[-1] for row in sorted(rows)[:MAX_RESULTS]]
 
 
@@ -230,5 +231,5 @@ def related(labels: list[str], slugs: list[str], venue_type: str | None = None,
             continue
         fit = _fit(call, labels, [])
         if of_venue or (fit and not only_openalex(call)):
-            rows.append((not of_venue, -fit, call["deadline"], call["id"]))
+            rows.append((not of_venue, call.get("submit") == "late", -fit, call["deadline"], call["id"]))
     return [row[-1] for row in sorted(rows)[:MAX_RELATED]]
