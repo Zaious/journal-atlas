@@ -859,6 +859,11 @@ def check_cost(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], 
         return None, (f"an open access fee of {fee} is listed, but not whether open access is optional; check it"
                       if fee else "cost not known; the entry does not say whether authors pay")
     if other:
+        # No exchange rate is needed to see that a fee is more than nothing.
+        if paper.apc_budget == 0 and re.search(r"[1-9]", other):
+            if model == OA_FULL and journal.get("fee_cover"):
+                return None, f"fee {other} unless {journal['fee_cover']}; your budget is $0"
+            return f"APC {other} exceeds budget $0", None
         return None, f"open access fee in {other.split()[0]} ({other}), not compared with a budget in US dollars"
     if model == OA_FULL:
         return None, "open access; fee not read, check it"
@@ -2319,7 +2324,7 @@ def elimination_kind(reason: str) -> str:
     """The reason without its figures and names, for counting."""
     if reason.startswith("takes manuscripts in"):
         return "language"
-    if reason.startswith("APC $"):
+    if reason.startswith("APC "):
         return "over the budget"
     return re.sub(r"\s*(?:\(|:|;).*$", "", reason)
 
@@ -2482,7 +2487,9 @@ def main() -> int:
             f"candidates{oa_note} ==="
         )
         for i, r in enumerate(passing[:args.top_n], 1):
-            print(f"\n{i}. {r.name}  ({r.score:.1f}/100)")
+            scored = any(score is not None for score in r.dimension_scores.values())
+            shown = f"({r.score:.1f}/100)" if scored else "(not scored: the entry has no data to score)"
+            print(f"\n{i}. {r.name}  {shown}")
             if topic_basis(paper, r):
                 print(f"     Topic match: {TOPIC_BASIS_NOTES[topic_basis(paper, r)]}")
             print(f"     Cost: {r.cost_note()}")
