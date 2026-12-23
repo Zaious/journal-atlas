@@ -23,6 +23,48 @@
       }
     },
     {
+      "name": "American Literature",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-105690",
+          "title": "“Queer Times, Queer Ecologies” Special Issue",
+          "deadline": "2027-01-07",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/105690"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0002-9831",
+        "name": "American Literature",
+        "publisher": "Duke University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "3"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "2"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Balkan Journal of Philosophy",
       "found_by": [
         "marker"
@@ -65,6 +107,161 @@
       }
     },
     {
+      "name": "Borealis. An International Journal of Hispanic Linguistics",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4304",
+          "title": "Borealis. An International Journal of Hispanic Linguistics - \"Special Issue: Gesture in Oral Languages of the Hispanic World\"",
+          "deadline": "2027-09-01",
+          "urls": [
+            "https://linguistlist.org/issues/37/4304/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1893-3211",
+        "name": "Borealis – An International Journal of Hispanic Linguistics",
+        "publisher": "Septentrio Academic Publishing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Brno Studies in English",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4173",
+          "title": "Brno Studies in English - \"Special Issue: The Discursive Life of Digital Disinformation: Language Production, Circulation and Uptake\"",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://linguistlist.org/issues/37/4173/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0524-6881",
+        "name": "Brno Studies in English",
+        "publisher": "Masaryk University",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Caucasus Survey",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3863",
+          "title": "Caucasus Survey - \"Special Issue: Changing Linguistic Ecologies in the Caucasus\"",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://linguistlist.org/issues/37/3863/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2376-1199",
+        "name": "Caucasus Survey",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Christianity and Literature",
+      "found_by": [
+        "marker"
+      ],
+      "calls": [
+        {
+          "call": "upenn-109887",
+          "title": "Special Issue of Christianity and Literature | When Faith Fails",
+          "deadline": "2027-06-01",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/109887"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0148-3331",
+        "name": "Christianity & Literature",
+        "publisher": "SAGE Publishing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Cinema",
       "found_by": [
         "override"
@@ -75,13 +272,96 @@
           "title": "CINEMA 18: CINEMATIC REPRESENTATIONS OF SUICIDE",
           "deadline": "2027-01-31",
           "urls": [
-            "https://philevents.org/event/show/156573"
+            "https://philevents.org/event/show/156573",
+            "https://call-for-papers.sas.upenn.edu/node/110579"
           ]
         }
       ],
       "verification": {
         "status": "unverified",
         "reason": "a one-word name is not matched without an address or an ISSN"
+      }
+    },
+    {
+      "name": "Clues: A Journal of Detection",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-106215",
+          "title": "Mid-twentieth-century American Women’s Crime Writing (theme issue of Clues: A Journal of Detection)",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/106215"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0742-4248",
+        "name": "Clues A Journal of Detection",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Cogent Arts & Humanities",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-106492",
+          "title": "Writing in A Cage: Creativity Under Structural, Political, Religious Constraints",
+          "deadline": "2027-04-09",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/106492"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2331-1983",
+        "name": "Cogent Arts and Humanities",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "2"
+          }
+        ],
+        "as_of": "2026-07-13"
       }
     },
     {
@@ -105,6 +385,44 @@
       }
     },
     {
+      "name": "Crossings: Journal of Migration & Culture",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-105766",
+          "title": "'Forms, Limits and Future Directions of Storytelling in Migration Research'",
+          "deadline": "2027-02-28",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/105766"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2040-4344",
+        "name": "Crossings Journal of Migration and Culture",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Deleuze and Guattari Studies",
       "found_by": [
         "marker"
@@ -115,7 +433,8 @@
           "title": "Deleuze and Laruelle - A Special Issue of Deleuze and Guattari Studies",
           "deadline": "2026-12-25",
           "urls": [
-            "https://philevents.org/event/show/154709"
+            "https://philevents.org/event/show/154709",
+            "https://call-for-papers.sas.upenn.edu/node/107709"
           ]
         }
       ],
@@ -137,6 +456,48 @@
           {
             "source": "cas",
             "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "English Language Notes",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110265",
+          "title": "Scenes and Senses of Toxicity",
+          "deadline": "2028-03-01",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110265"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0013-8282",
+        "name": "English Language Notes",
+        "publisher": "Duke University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
           }
         ],
         "as_of": "2026-07-13"
@@ -185,6 +546,64 @@
       }
     },
     {
+      "name": "Fashion, Style & Popular Culture",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-105863",
+          "title": "‘Cowboy Carter: Reimagining the American West through Fashion, Music and Performance’",
+          "deadline": "2027-06-01",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/105863"
+          ]
+        },
+        {
+          "call": "upenn-105864",
+          "title": "‘Veteran & Post-Military Appearance & Dress’",
+          "deadline": "2028-07-01",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/105864"
+          ]
+        },
+        {
+          "call": "upenn-105862",
+          "title": "‘Fatness, Fashion and Profession in India’",
+          "deadline": "2028-08-01",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/105862"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2050-0726",
+        "name": "Fashion Style & Popular Culture",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Foundations: Undergraduate Philosophy Journal at the University of Pennsylvania",
       "found_by": [
         "journal-word"
@@ -202,6 +621,48 @@
       "verification": {
         "status": "unverified",
         "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "Gothic Studies",
+      "found_by": [
+        "marker"
+      ],
+      "calls": [
+        {
+          "call": "upenn-109488",
+          "title": "Digital Gothic: Hoax Horror, Collaborative Storytelling, Internet Folklore, and the Contemporary Gothic Online Special Issue of Gothic Studies",
+          "deadline": "2027-03-06",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/109488"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1362-7937",
+        "name": "Gothic Studies",
+        "publisher": "Edinburgh University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
       }
     },
     {
@@ -237,6 +698,373 @@
           {
             "source": "cas",
             "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Horror Studies",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-107958",
+          "title": "'What Did Get Out Get Us?'",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/107958"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2040-3275",
+        "name": "Horror Studies",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Hungarian Journal of English and American Studies",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-107256",
+          "title": "Imagining Decolonial Ecologies - special issue",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/107256",
+            "https://call-for-papers.sas.upenn.edu/node/107121",
+            "https://call-for-papers.sas.upenn.edu/node/107093",
+            "https://call-for-papers.sas.upenn.edu/node/107049"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1218-7364",
+        "name": "Hungarian Journal of English and American Studies",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Community Music",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-108779",
+          "title": "'Music Making with Children in Care'",
+          "deadline": "2027-05-31",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/108779"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1752-6299",
+        "name": "International Journal of Community Music",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Fashion Studies",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-109776",
+          "title": "'Theorizing Fashion Beyond Sustainability'",
+          "deadline": "2027-08-01",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/109776"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2051-7106",
+        "name": "International Journal of Fashion Studies",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "International Journal of Sustainable Fashion & Textiles",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-108415",
+          "title": "‘Sustainable Fashion and Textile Futures: Intersections of Heritage, Craft and Innovation’",
+          "deadline": "2027-04-30",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/108415"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2754-026X",
+        "name": "International Journal of Sustainable Fashion & Textiles",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Journal of Beckett Studies",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110690",
+          "title": "The Colours of Entropy in Beckett's Work",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110690"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0309-5207",
+        "name": "Journal of Beckett Studies",
+        "publisher": "Edinburgh University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Journal of Dance & Somatic Practices",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110585",
+          "title": "‘Embodying Access: Disability, Dance and Somatic Practices’",
+          "deadline": "2027-02-08",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110585"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1757-1871",
+        "name": "Journal of Dance & Somatic Practices",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Journal of Gaming & Virtual Worlds",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-109358",
+          "title": "'Motherplay'",
+          "deadline": "2026-12-31",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/109358"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1757-191X",
+        "name": "Journal of Gaming & Virtual Worlds",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Journal of Illustration",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110586",
+          "title": "Journal of Illustration Volume 15",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110586"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2052-0204",
+        "name": "Journal of Illustration",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
           }
         ],
         "as_of": "2026-07-13"
@@ -297,6 +1125,143 @@
       }
     },
     {
+      "name": "Language and Cognition",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3838",
+          "title": "Language and Cognition - \"Special Issue - Phonaesthetics: From Linguistic Form to Cognitive and Sociocultural Perspectives\"",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://linguistlist.org/issues/37/3838/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1866-9808",
+        "name": "Language and Cognition",
+        "publisher": "Cambridge University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "LIT: Literature Interpretation Theory",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110067",
+          "title": "Special Issue: Interacting with Literary Representations of Sexual Assault",
+          "deadline": "2027-04-15",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110067",
+            "https://call-for-papers.sas.upenn.edu/node/108859"
+          ]
+        },
+        {
+          "call": "upenn-109774",
+          "title": "Women Making Humor",
+          "deadline": "2027-06-15",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/109774"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1043-6928",
+        "name": "LIT Literature Interpretation Theory",
+        "publisher": "Routledge",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "M/C journal",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-111205",
+          "title": "M/C journal issue on the theme of ‘surface’",
+          "deadline": "2027-06-16",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/111205"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1441-2616",
+        "name": "M/C Journal",
+        "publisher": "Queensland University of Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Moral Philosophy and Politics",
       "found_by": [
         "override"
@@ -341,7 +1306,7 @@
     {
       "name": "Mudd Undergraduate Journal of Ethics",
       "found_by": [
-        "journal-word"
+        "field"
       ],
       "calls": [
         {
@@ -349,7 +1314,9 @@
           "title": "Mudd Undergraduate Journal of Ethics (MUJE)",
           "deadline": "2027-01-24",
           "urls": [
-            "https://philevents.org/event/show/155813"
+            "https://philevents.org/event/show/155813",
+            "https://call-for-papers.sas.upenn.edu/node/110714",
+            "https://call-for-papers.sas.upenn.edu/node/110294"
           ]
         }
       ],
@@ -496,6 +1463,44 @@
           {
             "source": "cas",
             "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Polish Journal for American Studies",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-108312",
+          "title": "Art and/as Knowledge in American Contexts",
+          "deadline": "2026-12-31",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/108312"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1733-9154",
+        "name": "Polish Journal for American Studies.",
+        "publisher": "Wydawnictwo Naukowe Uniwersytetu im. Adama Mickiewicza w Poznaniu",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
           }
         ],
         "as_of": "2026-07-13"
@@ -663,6 +1668,207 @@
         "status": "unverified",
         "reason": "no journal of this name in the spine"
       }
+    },
+    {
+      "name": "Studies in Comics",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110392",
+          "title": "Studies in Comics General Call & Special Issue",
+          "deadline": "2027-12-31",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110392"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2040-3232",
+        "name": "Studies in Comics",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Transformative Works and Cultures",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110790",
+          "title": "AO3 Shutdown (Deadline March 1, 2027)",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110790"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1941-2258",
+        "name": "Transformative Works and Cultures",
+        "publisher": "Organization for Transformative Works",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Translation Review",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110762",
+          "title": "Transfiction Research: Challenging Traditions, Charting New Directions",
+          "deadline": "2027-02-28",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110762"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0737-4836",
+        "name": "Translation Review",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "The Velvet Light Trap",
+      "found_by": [
+        "override"
+      ],
+      "calls": [
+        {
+          "call": "upenn-110336",
+          "title": "Work/Play",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/110336"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0149-1830",
+        "name": "The Velvet Light Trap",
+        "publisher": "University of Texas Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Victorians Institute Journal",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "upenn-107260",
+          "title": "Victorians Institute Journal, Vol 54",
+          "deadline": "2026-12-31",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/107260"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0886-3865",
+        "name": "Victorians Institute Journal",
+        "publisher": "Penn State University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
     }
   ],
   "conference_series": [
@@ -713,7 +1919,8 @@
           "title": "The medieval reception of Greek antiquity",
           "deadline": "2027-01-05",
           "urls": [
-            "https://philevents.org/event/show/153805"
+            "https://philevents.org/event/show/153805",
+            "https://call-for-papers.sas.upenn.edu/node/108393"
           ]
         }
       ]
@@ -1241,7 +2448,8 @@
           "title": "Mundane Religion — 2027 Graduate Student Conference",
           "deadline": "2027-01-15",
           "urls": [
-            "https://philevents.org/event/show/156125"
+            "https://philevents.org/event/show/156125",
+            "https://call-for-papers.sas.upenn.edu/node/111043"
           ]
         }
       ]

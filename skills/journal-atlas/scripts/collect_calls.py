@@ -230,6 +230,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--offline", action="store_true", help="read from the cache only")
     ap.add_argument("--delay", type=float, default=fetch.DEFAULT_DELAY,
                     help=f"seconds between requests (default {fetch.DEFAULT_DELAY:g}, never below {fetch.MIN_DELAY:g})")
+    ap.add_argument("--ca-file", type=Path, default=None,
+                    help="root certificates to verify sites with (PEM), where the system's own list is out of date")
     ap.add_argument("--cache-dir", type=Path, default=fetch.DEFAULT_CACHE, help="where pages are kept between runs")
     ap.add_argument("--today", type=dt.date.fromisoformat, default=None, help="the date of the read, YYYY-MM-DD")
     ap.add_argument("--dir", type=Path, default=DATA, help="the calls-for-papers directory")
@@ -253,7 +255,8 @@ def main(argv: list[str] | None = None) -> int:
     sites = load(args.dir / SITES, {}).get("sources", [])
     fetcher = None
     if not args.no_read:
-        fetcher = fetch.Fetcher(cache_dir=args.cache_dir, delay=args.delay, offline=args.offline)
+        fetcher = fetch.Fetcher(cache_dir=args.cache_dir, delay=args.delay, offline=args.offline,
+                                **({"transport": fetch.http_get_with(args.ca_file)} if args.ca_file else {}))
         sites = read_sites(dataset, args.source or [s for s in sorted(SOURCES) if s not in publish.NOT_USED], fetcher, today, not args.no_details, sites, removed)
 
     dataset.records = [r for r in dataset.records if not removed & {s["url"] for s in r["sources"]}]

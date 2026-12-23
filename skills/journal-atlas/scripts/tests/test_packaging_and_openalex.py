@@ -4,6 +4,7 @@ from __future__ import annotations
 import io
 import json
 import re
+import subprocess
 import sys
 import urllib.parse
 from pathlib import Path
@@ -66,6 +67,17 @@ def test_the_claude_ai_package_points_only_to_what_it_holds(tmp_path):
     # The check itself finds faults.
     (root / "SKILL.md").write_text(skill + "\n[x](gone.md) and `scripts/gone.py`\n", encoding="utf-8")
     assert len(package.check_package(root)) == 2
+
+
+def test_every_script_starts_inside_the_claude_ai_package(tmp_path):
+    """A script that imports a module the package leaves out fails here and nowhere in the repository."""
+    root = tmp_path / "journal-atlas"
+    package.build(root)
+    for name in package.INCLUDED_SCRIPTS:
+        if "/" in name:
+            continue
+        run = subprocess.run([sys.executable, "-I", str(root / "scripts" / name), "--help"], capture_output=True, text=True, encoding="utf-8")
+        assert run.returncode == 0, f"{name}: {run.stderr[-400:]}"
 
 
 def test_a_clone_in_the_output_folder_is_left_alone(tmp_path, monkeypatch):

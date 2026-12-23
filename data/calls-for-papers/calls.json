@@ -18,7 +18,12 @@
       "topics": [
         "Epistemology",
         "Metaphysics",
-        "Continental Philosophy"
+        "Continental Philosophy",
+        "general announcements",
+        "interdisciplinary",
+        "journals and collections of essays",
+        "theory",
+        "twentieth century and beyond"
       ],
       "official_url": null,
       "verification": {
@@ -52,6 +57,80 @@
           "deadline": "2026-12-25",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/107709",
+          "listing": "publication",
+          "deadline": "2026-12-25",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3995",
+      "title": "8th Annual Sociolinguistics Symposium",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-30",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics",
+        "Discourse Analysis",
+        "Sociolinguistics",
+        "Text/Corpus Linguistics"
+      ],
+      "event": {
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "city": "Urbana",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://publish.illinois.edu/sociolinguisticssymposium/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "publish.illinois.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "047426m28",
+            "name": "University of Illinois Urbana-Champaign",
+            "domain": "illinois.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3995/",
+          "listing": "event",
+          "deadline": "2026-12-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4228/",
+          "listing": "event",
+          "deadline": "2026-12-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -301,6 +380,58 @@
           "deadline": "2026-12-30",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4168",
+      "title": "5th Argumentation & Language Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Discourse Analysis",
+        "Forensic Linguistics",
+        "General Linguistics",
+        "Pragmatics"
+      ],
+      "event": {
+        "start": "2027-06-09",
+        "end": "2027-06-11",
+        "city": "Brescia",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://centridiricerca.unicatt.it/cluc/it/news/2027/argage-2027.html",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03h7r5v07",
+            "name": "Università Cattolica del Sacro Cuore",
+            "domain": "unicatt.it",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4168/",
+          "listing": "event",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -797,6 +928,175 @@
       ]
     },
     {
+      "id": "upenn-107260",
+      "title": "Victorians Institute Journal, Vol 54",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "journal-word",
+      "venue_name": "Victorians Institute Journal",
+      "organizer": "Victorians Institute Journal",
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "general announcements",
+        "humanities computing and the internet",
+        "journals and collections of essays",
+        "victorian"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0886-3865",
+        "name": "Victorians Institute Journal",
+        "publisher": "Penn State University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/107260",
+          "listing": "publication",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-108312",
+      "title": "Art and/as Knowledge in American Contexts",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Polish Journal for American Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "american",
+        "cultural studies and historical approaches",
+        "ecocriticism and environmental studies",
+        "interdisciplinary",
+        "science and culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1733-9154",
+        "name": "Polish Journal for American Studies.",
+        "publisher": "Wydawnictwo Naukowe Uniwersytetu im. Adama Mickiewicza w Poznaniu",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/108312",
+          "listing": "publication",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Polish Journal for American Studies"
+        }
+      ]
+    },
+    {
+      "id": "upenn-109358",
+      "title": "'Motherplay'",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Journal of Gaming & Virtual Worlds",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "fan studies and fandom",
+        "journals and collections of essays",
+        "popular culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1757-191X",
+        "name": "Journal of Gaming & Virtual Worlds",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109358",
+          "listing": "publication",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Journal of Gaming & Virtual Worlds"
+        }
+      ]
+    },
+    {
       "id": "philevents-152173",
       "title": "Analytic Approaches to the History of Philosophy",
       "kind": "conference",
@@ -1089,6 +1389,56 @@
       ]
     },
     {
+      "id": "linguistlist-37-4216",
+      "title": "New Ways of Analyzing Ancient Greek 3",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-04",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Historical Linguistics",
+        "Text/Corpus Linguistics"
+      ],
+      "event": {
+        "start": "2027-04-21",
+        "end": "2027-04-23",
+        "city": "Lecce",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://nwaag3.unisalento.it/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03fc1k060",
+            "name": "University of Salento",
+            "domain": "unisalento.it",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4216/",
+          "listing": "event",
+          "deadline": "2027-01-04",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-149937",
       "title": "Feminist Accountability and Transformative Justice - Special Issue of Feminist Philosophy Quarterly",
       "kind": "special-issue",
@@ -1287,7 +1637,12 @@
       "topics": [
         "Ancient Greek and Roman Philosophy",
         "Medieval and Renaissance Philosophy",
-        "History of Western Philosophy, Miscellaneous"
+        "History of Western Philosophy, Miscellaneous",
+        "classical studies",
+        "interdisciplinary",
+        "medieval",
+        "poetry",
+        "religion"
       ],
       "event": {
         "start": "2027-04-22",
@@ -1319,6 +1674,15 @@
           "deadline": "2027-01-05",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/108393",
+          "listing": "event",
+          "deadline": "2027-01-05",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -1540,7 +1904,12 @@
       "extended": false,
       "status": "open",
       "topics": [
-        "Philosophical Traditions"
+        "Philosophical Traditions",
+        "african-american",
+        "cultural studies and historical approaches",
+        "ethnicity and national identity",
+        "interdisciplinary",
+        "theory"
       ],
       "official_url": "https://journal.lib.uoguelph.ca/index.php/nnhp/announcement/view/288",
       "verification": {
@@ -1565,6 +1934,81 @@
           "deadline": "2027-01-07",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/108402",
+          "listing": "publication",
+          "deadline": "2027-01-07",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/108401",
+          "listing": "publication",
+          "deadline": "2027-01-07",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-105690",
+      "title": "“Queer Times, Queer Ecologies” Special Issue",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "American Literature",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-07",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "american",
+        "ecocriticism and environmental studies",
+        "gender studies and sexuality"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0002-9831",
+        "name": "American Literature",
+        "publisher": "Duke University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "3"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "2"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/105690",
+          "listing": "publication",
+          "deadline": "2027-01-07",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -1952,6 +2396,171 @@
       ]
     },
     {
+      "id": "linguistlist-37-4115",
+      "title": "30th Annual Ohio State University Congress on Hispanic and Lusophone Linguistics",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Phonetics",
+        "Pragmatics",
+        "Sociolinguistics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-03-05",
+        "end": "2027-03-05",
+        "city": "Columbus",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://sppo.osu.edu/research/osu-congress-on-hispanic-lusophone-linguistics-symposium",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "sppo.osu.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00rs6vg23",
+            "name": "The Ohio State University",
+            "domain": "osu.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4115/",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4174",
+      "title": "Demonstratives and Definites in Discourse",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Discourse Analysis",
+        "Pragmatics",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-05-27",
+        "end": "2027-05-28",
+        "city": "Bologna",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://eventi.unibo.it/red2027",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01111rn36",
+            "name": "University of Bologna",
+            "domain": "unibo.it",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4174/",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4250",
+      "title": "36th Colloquium on Generative Grammar",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Linguistic Theories",
+        "Morphology",
+        "Phonology",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-05-26",
+        "end": "2027-05-28",
+        "city": "Girona",
+        "country": "Spain",
+        "mode": "in-person"
+      },
+      "official_url": "https://esdeveniments.udg.edu/go/cgg2027",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "esdeveniments.udg.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01xdxns91",
+            "name": "Universitat de Girona",
+            "domain": "udg.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4250/",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-152569",
       "title": "Topical Collection: Waiting for Robot: Toward a Philosophy of Technological Failure Artificial Life (MIT Press)",
       "kind": "special-issue",
@@ -2049,7 +2658,12 @@
       "topics": [
         "19th Century Philosophy",
         "European Philosophy",
-        "Social and Political Philosophy"
+        "Social and Political Philosophy",
+        "interdisciplinary",
+        "international conferences",
+        "religion",
+        "theory",
+        "victorian"
       ],
       "event": {
         "start": "2027-05-28",
@@ -2086,6 +2700,15 @@
           "deadline": "2027-01-10",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109654",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -2429,7 +3052,8 @@
       "topics": [
         "Continental Philosophy",
         "Philosophy of Gender, Race, and Sexuality",
-        "Social and Political Philosophy"
+        "Social and Political Philosophy",
+        "gender studies and sexuality"
       ],
       "event": {
         "start": "2027-05-20",
@@ -2461,6 +3085,15 @@
           "deadline": "2027-01-10",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110676",
+          "listing": "publication",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -3010,6 +3643,168 @@
       ]
     },
     {
+      "id": "linguistlist-37-4123",
+      "title": "V Catalan Linguistics at Oxford Day",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Morphology",
+        "Phonetics",
+        "Phonology",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-05-15",
+        "end": "2027-05-15",
+        "city": "Oxford",
+        "country": "United Kingdom",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.ling-phil.ox.ac.uk/events/2027/05/15/v-catalan-linguistics-oxford-day-clox27",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "ling-phil.ox.ac.uk"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "052gg0110",
+            "name": "University of Oxford",
+            "domain": "ox.ac.uk",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4123/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4173",
+      "title": "Brno Studies in English - \"Special Issue: The Discursive Life of Digital Disinformation: Language Production, Circulation and Uptake\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Brno Studies in English",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Discourse Analysis"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0524-6881",
+        "name": "Brno Studies in English",
+        "publisher": "Masaryk University",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4173/",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Brno Studies in English"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4225",
+      "title": "The 21st Workshop in General Linguistics",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-03-11",
+        "end": "2027-03-13",
+        "city": "Madison",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://langsci.wisc.edu/workshop-in-general-linguistics-wigl/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "langsci.wisc.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01y2jtd41",
+            "name": "University of Wisconsin–Madison",
+            "domain": "wisc.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4225/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-149717",
       "title": "Synthese Topical Collection: Against the Grain: Developing the Prospects of Non-Naturalistic Metaphysics of Science",
       "kind": "special-issue",
@@ -3552,7 +4347,10 @@
       "extended": false,
       "status": "open",
       "topics": [
-        "Philosophy of Religion"
+        "Philosophy of Religion",
+        "graduate conferences",
+        "interdisciplinary",
+        "religion"
       ],
       "event": {
         "start": "2027-03-27",
@@ -3584,6 +4382,15 @@
           "deadline": "2027-01-15",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/111043",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -4343,6 +5150,60 @@
       ]
     },
     {
+      "id": "upenn-106215",
+      "title": "Mid-twentieth-century American Women’s Crime Writing (theme issue of Clues: A Journal of Detection)",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Clues: A Journal of Detection",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "american",
+        "gender studies and sexuality",
+        "journals and collections of essays",
+        "popular culture",
+        "twentieth century and beyond"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0742-4248",
+        "name": "Clues A Journal of Detection",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/106215",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-156665",
       "title": "Longing, Self-Transcendence, and the Meaningful Life",
       "kind": "conference",
@@ -4387,6 +5248,72 @@
           "deadline": "2027-01-16",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philevents-155237",
+      "title": "Byung-Chul Han and Contemporary Culture",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Department of Arts & Humanities, European University Cyprus",
+      "series": null,
+      "deadline": "2027-01-17",
+      "previous_deadlines": [
+        {
+          "deadline": "2027-01-18",
+          "replaced": "2026-12-23"
+        }
+      ],
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Asian Philosophy",
+        "European Philosophy",
+        "cultural studies and historical approaches",
+        "interdisciplinary",
+        "international conferences",
+        "online conferences",
+        "twentieth century and beyond"
+      ],
+      "event": {
+        "start": "2027-03-19",
+        "mode": "online"
+      },
+      "official_url": "https://byungchulhanstudies.org",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04xp48827",
+            "name": "European University Cyprus",
+            "listed_as": "European University Cyprus",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/155237",
+          "listing": "event",
+          "deadline": "2027-01-18",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109153",
+          "listing": "event",
+          "deadline": "2027-01-17",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -4643,52 +5570,6 @@
       ]
     },
     {
-      "id": "philevents-155237",
-      "title": "Byung-Chul Han and Contemporary Culture",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Department of Arts & Humanities, European University Cyprus",
-      "series": null,
-      "deadline": "2027-01-18",
-      "extended": false,
-      "status": "open",
-      "topics": [
-        "Asian Philosophy",
-        "European Philosophy"
-      ],
-      "event": {
-        "start": "2027-03-19",
-        "mode": "online"
-      },
-      "official_url": "https://byungchulhanstudies.org",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "04xp48827",
-            "name": "European University Cyprus",
-            "listed_as": "European University Cyprus",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/155237",
-          "listing": "event",
-          "deadline": "2027-01-18",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "philevents-156625",
       "title": "IFS 2027 Bi-Annual Meeting",
       "kind": "conference",
@@ -4797,6 +5678,56 @@
           "deadline": "2027-01-18",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4162",
+      "title": "6th International Conference on Multilingual Digital Terminology Today",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-19",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Computational Linguistics",
+        "Lexicography",
+        "Translation"
+      ],
+      "event": {
+        "start": "2027-07-01",
+        "end": "2027-07-02",
+        "city": "Bolzano / Bozen",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://mdtt2027.dei.unipd.it/en/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00240q980",
+            "name": "University of Padua",
+            "domain": "unipd.it",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4162/",
+          "listing": "event",
+          "deadline": "2027-01-19",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -5429,6 +6360,59 @@
       ]
     },
     {
+      "id": "linguistlist-37-4302",
+      "title": "Kaleidoscope Conference 2027: Who Gets to Speak? Voice, Power and Representation in the Hispanic and Lusophone World",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-22",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-03-05",
+        "end": "2027-03-06",
+        "city": "Madison",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://kaleidoscope.spanport.wisc.edu",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "kaleidoscope.spanport.wisc.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01y2jtd41",
+            "name": "University of Wisconsin–Madison",
+            "domain": "wisc.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4302/",
+          "listing": "event",
+          "deadline": "2027-01-22",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-157241",
       "title": "22nd Annual Bentley Business Ethics Teaching Workshop",
       "kind": "workshop",
@@ -5545,9 +6529,9 @@
       "kind": "journal-call",
       "class": "standalone",
       "venue": null,
-      "venue_rule": "journal-word",
+      "venue_rule": "field",
       "venue_name": "Mudd Undergraduate Journal of Ethics",
-      "organizer": null,
+      "organizer": "Washington and Lee University",
       "series": null,
       "deadline": "2027-01-24",
       "extended": false,
@@ -5555,7 +6539,13 @@
       "topics": [
         "History of Western Philosophy",
         "Philosophical Traditions",
-        "Value Theory"
+        "Value Theory",
+        "general announcements",
+        "interdisciplinary",
+        "classical studies",
+        "journals and collections of essays",
+        "rhetoric and composition",
+        "theory"
       ],
       "official_url": "https://www.wlu.edu/mudd-center/mudd-undergraduate-journal-of-ethics",
       "verification": {
@@ -5574,6 +6564,14 @@
             "name": "Washington and Lee University",
             "domain": "wlu.edu",
             "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05r9xgf14",
+            "name": "Washington and Lee University",
+            "listed_as": "Washington and Lee University",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -5586,6 +6584,78 @@
           "deadline": "2027-01-24",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110714",
+          "listing": "publication",
+          "deadline": "2027-01-24",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Mudd Undergraduate Journal of Ethics"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110294",
+          "listing": "publication",
+          "deadline": "2027-01-24",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4278",
+      "title": "32nd Manchester Phonology Meeting",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-25",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Phonology"
+      ],
+      "event": {
+        "start": "2027-05-27",
+        "end": "2027-05-29",
+        "city": "Manchester",
+        "country": "United Kingdom",
+        "mode": "in-person"
+      },
+      "official_url": "https://phoneybone.ppls.ed.ac.uk/mfm/32mfm.html",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "phoneybone.ppls.ed.ac.uk"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01nrxwf90",
+            "name": "University of Edinburgh",
+            "domain": "ed.ac.uk",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4278/",
+          "listing": "event",
+          "deadline": "2027-01-25",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -5732,6 +6802,342 @@
           "deadline": "2027-01-30",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-2474",
+      "title": "10en Obrador de Lingüistica Occitana",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Discipline of Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-19",
+        "end": "2027-05-20",
+        "city": "Wien",
+        "country": "Austria",
+        "mode": "in-person"
+      },
+      "official_url": "https://obrador.univie.ac.at",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "obrador.univie.ac.at"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "domain": "univie.ac.at",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/2474/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3559/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3115",
+      "title": "12th International Contrastive Linguistics Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Genetic Classification",
+        "Text/Corpus Linguistics",
+        "Translation",
+        "Typology"
+      ],
+      "event": {
+        "start": "2027-10-21",
+        "end": "2027-10-23",
+        "city": "Zagreb",
+        "country": "Croatia",
+        "mode": "in-person"
+      },
+      "official_url": "https://iclc12.ffzg.unizg.hr/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00mv6sv71",
+            "name": "University of Zagreb",
+            "domain": "unizg.hr",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3115/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3652",
+      "title": "Olomouc Linguistics Colloquium 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Cognitive Science",
+        "Phonetics",
+        "Pragmatics",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-06-11",
+        "end": "2027-06-12",
+        "city": "Olomouc",
+        "country": "Czech Republic",
+        "mode": "in-person"
+      },
+      "official_url": "https://olinco.upol.cz/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "04qxnmv42",
+            "name": "Palacký University Olomouc",
+            "domain": "upol.cz",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3652/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3721",
+      "title": "VIII Jornades de Lingüística Catalana a Viena",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-21",
+        "end": "2027-05-22",
+        "city": "Wien",
+        "country": "Austria",
+        "mode": "in-person"
+      },
+      "official_url": "https://jornades.univie.ac.at",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "jornades.univie.ac.at"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "domain": "univie.ac.at",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3721/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3838",
+      "title": "Language and Cognition - \"Special Issue - Phonaesthetics: From Linguistic Form to Cognitive and Sociocultural Perspectives\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Language and Cognition",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Psycholinguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1866-9808",
+        "name": "Language and Cognition",
+        "publisher": "Cambridge University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3838/",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Language and Cognition"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3948",
+      "title": "Identity, Values, and Emotions in Language",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics",
+        "Applied Linguistics",
+        "Cognitive Science",
+        "Discourse Analysis",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-09-15",
+        "end": "2027-09-17",
+        "city": "Bydgoszcz",
+        "country": "Poland",
+        "mode": "in-person"
+      },
+      "official_url": "https://ivel.ukw.edu.pl/jednostka/ivel-2027",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "ivel.ukw.edu.pl"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "018zpxs61",
+            "name": "Kazimierz Wielki University in Bydgoszcz",
+            "domain": "ukw.edu.pl",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3948/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -6531,13 +7937,18 @@
       "venue": null,
       "venue_rule": "override",
       "venue_name": "Cinema",
-      "organizer": null,
+      "organizer": "NOVA Institute of Philosophy",
       "series": null,
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
       "topics": [
-        "Value Theory"
+        "Value Theory",
+        "cultural studies and historical approaches",
+        "film and television",
+        "interdisciplinary",
+        "journals and collections of essays",
+        "theory"
       ],
       "official_url": "https://revistas.fcsh.unl.pt/cinema/announcement",
       "verification": {
@@ -6563,6 +7974,15 @@
           "deadline": "2027-01-31",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110579",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -6745,6 +8165,261 @@
           "deadline": "2027-01-31",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "upenn-107256",
+      "title": "Imagining Decolonial Ecologies - special issue",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Hungarian Journal of English and American Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "african-american",
+        "ecocriticism and environmental studies",
+        "journals and collections of essays",
+        "postcolonial",
+        "world literatures and indigenous studies"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1218-7364",
+        "name": "Hungarian Journal of English and American Studies",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/107256",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Hungarian Journal of English and American Studies"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/107121",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Hungarian Journal of English and American Studies"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/107093",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Hungarian Journal of English and American Studies"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/107049",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Hungarian Journal of English and American Studies"
+        }
+      ]
+    },
+    {
+      "id": "upenn-110336",
+      "title": "Work/Play",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "The Velvet Light Trap",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "fan studies and fandom",
+        "film and television",
+        "popular culture",
+        "theatre and performance studies"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0149-1830",
+        "name": "The Velvet Light Trap",
+        "publisher": "University of Texas Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110336",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-110690",
+      "title": "The Colours of Entropy in Beckett's Work",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Journal of Beckett Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "interdisciplinary",
+        "journals and collections of essays",
+        "modernist studies",
+        "theatre and performance studies",
+        "twentieth century and beyond"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0309-5207",
+        "name": "Journal of Beckett Studies",
+        "publisher": "Edinburgh University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110690",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Journal of Beckett Studies"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4247",
+      "title": "Lavender Languages and Linguistics 33",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics",
+        "Applied Linguistics",
+        "Computational Linguistics",
+        "Discourse Analysis",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-09-08",
+        "end": "2027-09-10",
+        "city": "Hamburg",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.lavlang33.uni-hamburg.de/home.html",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00g30e956",
+            "name": "Universität Hamburg",
+            "domain": "uni-hamburg.de",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4247/",
+          "listing": "event",
+          "deadline": "2027-02-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -7818,6 +9493,58 @@
       ]
     },
     {
+      "id": "upenn-110586",
+      "title": "Journal of Illustration Volume 15",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Journal of Illustration",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "journals and collections of essays"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2052-0204",
+        "name": "Journal of Illustration",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110586",
+          "listing": "publication",
+          "deadline": "2027-02-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Journal of Illustration"
+        }
+      ]
+    },
+    {
       "id": "philevents-156857",
       "title": "2027 Meeting of the Kentucky Philosophical Association",
       "kind": "conference",
@@ -8010,6 +9737,64 @@
       ]
     },
     {
+      "id": "upenn-110585",
+      "title": "‘Embodying Access: Disability, Dance and Somatic Practices’",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Journal of Dance & Somatic Practices",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-08",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "interdisciplinary",
+        "journals and collections of essays",
+        "theatre and performance studies"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1757-1871",
+        "name": "Journal of Dance & Somatic Practices",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110585",
+          "listing": "publication",
+          "deadline": "2027-02-08",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Journal of Dance & Somatic Practices"
+        }
+      ]
+    },
+    {
       "id": "philevents-156045",
       "title": "Oakton College Conference on Indigenous Thought in the Americas: An Interdisciplinary Conference",
       "kind": "conference",
@@ -8197,6 +9982,114 @@
           "deadline": "2027-02-14",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3863",
+      "title": "Caucasus Survey - \"Special Issue: Changing Linguistic Ecologies in the Caucasus\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Caucasus Survey",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2376-1199",
+        "name": "Caucasus Survey",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3863/",
+          "listing": "publication",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Caucasus Survey"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3947",
+      "title": "5th Conference on Food and Communication",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics",
+        "Applied Linguistics",
+        "Discourse Analysis",
+        "General Linguistics",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-09-15",
+        "end": "2027-09-17",
+        "city": "Kulmbach",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.bayceer.uni-bayreuth.de/cfc2027/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "0234wmv40",
+            "name": "University of Bayreuth",
+            "domain": "uni-bayreuth.de",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3947/",
+          "listing": "event",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -8571,6 +10464,61 @@
           "deadline": "2027-02-15",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "upenn-107958",
+      "title": "'What Did Get Out Get Us?'",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Horror Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "african-american",
+        "fan studies and fandom",
+        "film and television",
+        "journals and collections of essays",
+        "popular culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2040-3275",
+        "name": "Horror Studies",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/107958",
+          "listing": "publication",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -9392,6 +11340,120 @@
       ]
     },
     {
+      "id": "upenn-105766",
+      "title": "'Forms, Limits and Future Directions of Storytelling in Migration Research'",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Crossings: Journal of Migration & Culture",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-28",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "ethnicity and national identity",
+        "journals and collections of essays"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2040-4344",
+        "name": "Crossings Journal of Migration and Culture",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/105766",
+          "listing": "publication",
+          "deadline": "2027-02-28",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Crossings: Journal of Migration & Culture"
+        }
+      ]
+    },
+    {
+      "id": "upenn-110762",
+      "title": "Transfiction Research: Challenging Traditions, Charting New Directions",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Translation Review",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-28",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "interdisciplinary",
+        "journals and collections of essays",
+        "popular culture",
+        "theory",
+        "translation studies"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0737-4836",
+        "name": "Translation Review",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110762",
+          "listing": "publication",
+          "deadline": "2027-02-28",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Translation Review"
+        }
+      ]
+    },
+    {
       "id": "philevents-152661",
       "title": "Paradoxes, Theory-Choice, and Logic: Themes from Priest (Synthese Topical Collection)",
       "kind": "special-issue",
@@ -9709,6 +11771,64 @@
       ]
     },
     {
+      "id": "upenn-110790",
+      "title": "AO3 Shutdown (Deadline March 1, 2027)",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Transformative Works and Cultures",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "fan studies and fandom",
+        "humanities computing and the internet",
+        "journals and collections of essays",
+        "popular culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1941-2258",
+        "name": "Transformative Works and Cultures",
+        "publisher": "Organization for Transformative Works",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110790",
+          "listing": "publication",
+          "deadline": "2027-03-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-157149",
       "title": "7th International Conference on Philosophy of Mind: Artificial Intelligence (7ICPH)",
       "kind": "conference",
@@ -9849,6 +11969,65 @@
           "deadline": "2027-03-06",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "upenn-109488",
+      "title": "Digital Gothic: Hoax Horror, Collaborative Storytelling, Internet Folklore, and the Contemporary Gothic Online Special Issue of Gothic Studies",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "marker",
+      "venue_name": "Gothic Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-06",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "film and television",
+        "interdisciplinary",
+        "popular culture",
+        "twentieth century and beyond"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1362-7937",
+        "name": "Gothic Studies",
+        "publisher": "Edinburgh University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109488",
+          "listing": "publication",
+          "deadline": "2027-03-06",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -10245,6 +12424,58 @@
       ]
     },
     {
+      "id": "linguistlist-37-3312",
+      "title": "Advances in Sociotonetics: Suprasegmental Variation in Tonal Languages",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Phonetics",
+        "Phonology",
+        "Sociolinguistics",
+        "Typology"
+      ],
+      "event": {
+        "start": "2027-10-28",
+        "end": "2027-10-29",
+        "city": "Helsinki",
+        "country": "Finland",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.helsinki.fi/en/projects/multilingual-variation/workshop-advances-sociotonetics",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "040af2s02",
+            "name": "University of Helsinki",
+            "domain": "helsinki.fi",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3312/",
+          "listing": "event",
+          "deadline": "2027-04-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-144522",
       "title": "2nd Annual PPEL in the Global South Conference",
       "kind": "conference",
@@ -10580,6 +12811,101 @@
       ]
     },
     {
+      "id": "upenn-106492",
+      "title": "Writing in A Cage: Creativity Under Structural, Political, Religious Constraints",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Cogent Arts & Humanities",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-09",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "interdisciplinary",
+        "journals and collections of essays",
+        "poetry",
+        "theory"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2331-1983",
+        "name": "Cogent Arts and Humanities",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "2"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/106492",
+          "listing": "publication",
+          "deadline": "2027-04-09",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4021",
+      "title": "Frontiers in Psychology - \"Special Issue - Cultural Diversity in Aesthetic Emotions: Concepts, Measurement, and Experience\"",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "frontiers-in-psychology",
+      "venue_rule": "field",
+      "venue_name": "Frontiers in Psychology — Personality and Social Psychology",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4021/",
+          "listing": "publication",
+          "deadline": "2027-04-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Frontiers in Psychology"
+        }
+      ]
+    },
+    {
       "id": "philevents-154377",
       "title": "University of Aberdeen Philosophy Postgraduate Conference 2027: Comparative Approaches to Chinese Philosophy",
       "kind": "conference",
@@ -10624,6 +12950,77 @@
           "deadline": "2027-04-13",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "upenn-110067",
+      "title": "Special Issue: Interacting with Literary Representations of Sexual Assault",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "LIT: Literature Interpretation Theory",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "gender studies and sexuality",
+        "journals and collections of essays",
+        "pedagogy",
+        "postcolonial",
+        "twentieth century and beyond",
+        "american",
+        "popular culture",
+        "theory"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1043-6928",
+        "name": "LIT Literature Interpretation Theory",
+        "publisher": "Routledge",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110067",
+          "listing": "publication",
+          "deadline": "2027-04-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/108859",
+          "listing": "publication",
+          "deadline": "2027-04-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -10840,6 +13237,60 @@
           "deadline": "2027-04-30",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "upenn-108415",
+      "title": "‘Sustainable Fashion and Textile Futures: Intersections of Heritage, Craft and Innovation’",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "International Journal of Sustainable Fashion & Textiles",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-30",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "ecocriticism and environmental studies",
+        "journals and collections of essays"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2754-026X",
+        "name": "International Journal of Sustainable Fashion & Textiles",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/108415",
+          "listing": "publication",
+          "deadline": "2027-04-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "International Journal of Sustainable Fashion & Textiles"
         }
       ]
     },
@@ -11217,6 +13668,63 @@
       ]
     },
     {
+      "id": "upenn-108779",
+      "title": "'Music Making with Children in Care'",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "International Journal of Community Music",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-05-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "journals and collections of essays",
+        "theatre and performance studies"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1752-6299",
+        "name": "International Journal of Community Music",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/108779",
+          "listing": "publication",
+          "deadline": "2027-05-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "International Journal of Community Music"
+        }
+      ]
+    },
+    {
       "id": "philevents-146681",
       "title": "Collective Agency in Classical and Continental Philosophy (Vilnius, 2027)",
       "kind": "conference",
@@ -11271,6 +13779,171 @@
           "deadline": "2027-06-01",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "upenn-105863",
+      "title": "‘Cowboy Carter: Reimagining the American West through Fashion, Music and Performance’",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Fashion, Style & Popular Culture",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "journals and collections of essays",
+        "popular culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2050-0726",
+        "name": "Fashion Style & Popular Culture",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/105863",
+          "listing": "publication",
+          "deadline": "2027-06-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-109887",
+      "title": "Special Issue of Christianity and Literature | When Faith Fails",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "marker",
+      "venue_name": "Christianity and Literature",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "interdisciplinary",
+        "journals and collections of essays",
+        "religion"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0148-3331",
+        "name": "Christianity & Literature",
+        "publisher": "SAGE Publishing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109887",
+          "listing": "publication",
+          "deadline": "2027-06-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-109774",
+      "title": "Women Making Humor",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "LIT: Literature Interpretation Theory",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "american",
+        "gender studies and sexuality",
+        "interdisciplinary",
+        "postcolonial",
+        "theory"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1043-6928",
+        "name": "LIT Literature Interpretation Theory",
+        "publisher": "Routledge",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109774",
+          "listing": "publication",
+          "deadline": "2027-06-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -11371,6 +14044,65 @@
       ]
     },
     {
+      "id": "upenn-111205",
+      "title": "M/C journal issue on the theme of ‘surface’",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "M/C journal",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-16",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "film and television",
+        "humanities computing and the internet",
+        "interdisciplinary",
+        "journals and collections of essays",
+        "popular culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1441-2616",
+        "name": "M/C Journal",
+        "publisher": "Queensland University of Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/111205",
+          "listing": "publication",
+          "deadline": "2027-06-16",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "M/C journal"
+        }
+      ]
+    },
+    {
       "id": "philevents-157785",
       "title": "Journal of Philosophical Theological Research (JPTR)",
       "kind": "journal-call",
@@ -11451,6 +14183,117 @@
           "deadline": "2027-07-31",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "upenn-109776",
+      "title": "'Theorizing Fashion Beyond Sustainability'",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "International Journal of Fashion Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-08-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "journals and collections of essays"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2051-7106",
+        "name": "International Journal of Fashion Studies",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109776",
+          "listing": "publication",
+          "deadline": "2027-08-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "International Journal of Fashion Studies"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4304",
+      "title": "Borealis. An International Journal of Hispanic Linguistics - \"Special Issue: Gesture in Oral Languages of the Hispanic World\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Borealis. An International Journal of Hispanic Linguistics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-09-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Morphology"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1893-3211",
+        "name": "Borealis – An International Journal of Hispanic Linguistics",
+        "publisher": "Septentrio Academic Publishing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4304/",
+          "listing": "publication",
+          "deadline": "2027-09-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Borealis. An International Journal of Hispanic Linguistics"
         }
       ]
     },
@@ -11554,6 +14397,235 @@
           "deadline": "2027-10-12",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "upenn-110392",
+      "title": "Studies in Comics General Call & Special Issue",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Studies in Comics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "fan studies and fandom",
+        "journals and collections of essays",
+        "popular culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2040-3232",
+        "name": "Studies in Comics",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110392",
+          "listing": "publication",
+          "deadline": "2027-12-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-110265",
+      "title": "Scenes and Senses of Toxicity",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "English Language Notes",
+      "organizer": null,
+      "series": null,
+      "deadline": "2028-03-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "ecocriticism and environmental studies",
+        "film and television",
+        "interdisciplinary",
+        "modernist studies",
+        "world literatures and indigenous studies"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0013-8282",
+        "name": "English Language Notes",
+        "publisher": "Duke University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110265",
+          "listing": "publication",
+          "deadline": "2028-03-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-105864",
+      "title": "‘Veteran & Post-Military Appearance & Dress’",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Fashion, Style & Popular Culture",
+      "organizer": null,
+      "series": null,
+      "deadline": "2028-07-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "journals and collections of essays",
+        "veterans studies"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2050-0726",
+        "name": "Fashion Style & Popular Culture",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/105864",
+          "listing": "publication",
+          "deadline": "2028-07-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-105862",
+      "title": "‘Fatness, Fashion and Profession in India’",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Fashion, Style & Popular Culture",
+      "organizer": null,
+      "series": null,
+      "deadline": "2028-08-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cultural studies and historical approaches",
+        "journals and collections of essays"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2050-0726",
+        "name": "Fashion Style & Popular Culture",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/105862",
+          "listing": "publication",
+          "deadline": "2028-08-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     }

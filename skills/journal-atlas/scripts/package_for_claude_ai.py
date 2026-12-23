@@ -37,7 +37,8 @@ GITHUB = "https://github.com/Zaious/journal-atlas/blob/main/"
 NAME_MAX = 64
 DESCRIPTION_MAX = 200
 
-INCLUDED_SCRIPTS = ["fit_score.py", "query_calls.py", "query_journals.py", "similar_journals.py", "validate_structure.py"]
+INCLUDED_SCRIPTS = ["fit_score.py", "query_calls.py", "query_journals.py", "similar_journals.py", "validate_structure.py",
+                    "cfp/__init__.py", "cfp/publish.py"]  # what query_calls.py imports
 EXCLUDED_DIRS = {"__pycache__", "_soft_metadata_drafts"}
 
 CLAUDE_CODE_ONLY = re.compile(

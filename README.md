@@ -197,7 +197,7 @@ Each command starts with the plugin's name, `/journal-atlas:`. Add details after
 
 Examples and what each command returns: [docs/COMMANDS.md](docs/COMMANDS.md#slash-commands).
 
-Two things need no command, only a question: a direction without a paper ("where does work on generative AI and knowledge work get published?") and open calls ("which special issues on AI ethics close in the next three months?"). Calls come from the entries and from [PhilEvents](data/calls-for-papers/README.md), each with its source; in the claude.ai and ChatGPT versions only the entries are searched.
+Two things need no command, only a question: a direction without a paper ("where does work on generative AI and knowledge work get published?") and open calls ("which special issues on AI ethics close in the next three months?"). Calls come from the entries and from [PhilEvents, the LINGUIST List and the University of Pennsylvania's list](data/calls-for-papers/README.md), each with its source; in the claude.ai and ChatGPT versions only the entries are searched.
 
 ---
 

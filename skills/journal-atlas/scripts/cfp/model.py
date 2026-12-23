@@ -323,9 +323,11 @@ class Dataset:
             record["kind"] = listing.kind
         if listing.venue_name:  # kept with the source that states it; collect_calls.py links from there
             source["venue_name"] = " ".join(listing.venue_name.split())
+        # Like the title: among equals, the first one read. A second list may shorten a host's name.
+        first = min(record["sources"], key=lambda s: _rank(s["role"])) is source
         for name in ("organizer", "series"):
             value = getattr(listing, name)
-            if value and (leads or not record[name]):
+            if value and (first or not record[name]):
                 record[name] = " ".join(value.split())
         for topic in listing.topics:
             if topic not in record["topics"]:
