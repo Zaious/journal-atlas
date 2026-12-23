@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { DEFAULT_LANG, LANGS, LANG_NAME, LANG_TAG, localePath, stripLang } from "../i18n";
 import { LAYOUT } from "../locales/layout";
-import { BOARDS_PATH, ISSUES_URL, JOURNALS_PATH, PAGES, SITE, type PageMeta } from "../site";
+import { BOARDS_PATH, CALLS_PATH, ISSUES_URL, JOURNALS_PATH, PAGES, SITE, type PageMeta } from "../site";
 
 /** GitHub mark, inlined rather than fetched: no external asset for one icon. */
 export function GitHubMark() {
@@ -62,6 +62,11 @@ function SiteHeader({ page }: { page: PageMeta }) {
             >
               {text.journals}
               {text.journalsHint && <span className="nav-hint">{text.journalsHint}</span>}
+            </a>
+          </li>
+          <li>
+            <a href={localePath(page.lang, CALLS_PATH)} aria-current={page.id === "calls" ? "page" : undefined}>
+              {text.calls}
             </a>
           </li>
           <li>

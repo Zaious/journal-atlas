@@ -4,11 +4,14 @@
  * the page never uses it. pages/Home.tsx holds the state and loads this file
  * as soon as the page is idle, so it is there before the first answer is.
  */
-import { Fragment, useState, type FormEvent } from "react";
+import { Suspense, lazy, Fragment, useState, type FormEvent } from "react";
+import { ChunkBoundary } from "./ChunkBoundary";
 import ReactMarkdown from "react-markdown";
 import { useLang } from "../i18n";
 import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
 import { HOME, type StartingPoint } from "../locales/home";
+import type { EntryCall } from "../calls";
+import { METER } from "../locales/meter";
 import {
   RESULTS,
   appliedLine,
@@ -22,6 +25,8 @@ import {
   type Failure,
 } from "../locales/results";
 import { JOURNALS_PATH } from "../site";
+
+const RelatedCalls = lazy(() => import("./CallsResults").then((m) => ({ default: m.RelatedCalls })));
 
 export interface ParsedPaper {
   topics: string[];
@@ -82,6 +87,10 @@ export interface SearchState {
   candidates: Candidate[] | null;
   leftOutForLanguage: LeftOut | null;
   leftOut: { reason: string; count: number }[];
+  /** Ids of a few open calls on the subject; null from a server that sends none. */
+  calls: string[] | null;
+  /** What the entries of the recommended venues record. */
+  entryCalls: EntryCall[];
   text: string;
   failure: Failure | null;
 }
@@ -496,7 +505,7 @@ export default function Results(props: Props) {
         </div>
       )}
       {search.paper && <PaperPanel search={search} />}
-      {(search.candidates || search.failure?.code === "no_candidates") && (
+      {(search.candidates || ["no_candidates", "no_topic"].includes(search.failure?.code ?? "")) && (
         <LimitsPanel search={search} running={running} onConditions={onConditions} />
       )}
       {search.candidates && <CandidatesPanel search={search} />}
@@ -506,9 +515,17 @@ export default function Results(props: Props) {
           <div className="synthesis-text">
             <ReactMarkdown>{search.text}</ReactMarkdown>
           </div>
+          <p className="field-note">{METER[lang].aiNote}</p>
         </div>
       )}
       {search.text && !running && !search.failure && <FollowupPanel {...props} />}
+      {search.calls && !running && (
+        <ChunkBoundary fallback={null}>
+          <Suspense fallback={null}>
+            <RelatedCalls ids={search.calls} entries={search.entryCalls} />
+          </Suspense>
+        </ChunkBoundary>
+      )}
       {search.text && !running && !search.failure && (
         <p className="field-note feedback-line">
           {m.feedbackLead}{" "}

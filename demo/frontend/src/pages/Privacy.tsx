@@ -14,7 +14,7 @@ const S = sections([
 ] as const);
 
 /** Bump with any change to what the site or API collects or who receives it. */
-const EFFECTIVE = "2026-12-19";
+const EFFECTIVE = "2026-12-23";
 
 /**
  * What happens to the text a visitor pastes.
@@ -55,7 +55,8 @@ export default function Privacy() {
             {provider ? ` (currently ${provider}, as the API reports it)` : ""}.
             The provider reads it to extract your paper&apos;s attributes and, for the
             written recommendation and any follow-up, receives it again together
-            with excerpts from the knowledge base.
+            with excerpts from the knowledge base. What you type to find open calls
+            goes the same way, once, to read the subject, kind and dates you want.
           </li>
           <li>
             The API has no database and does not write the text you paste
@@ -95,12 +96,18 @@ export default function Privacy() {
           <li>
             It also keeps anonymous daily totals so the maintainer can tell whether
             the demo is used: how many searches ran, whether each started from a
-            paper or from a direction, how each ended (finished,
+            paper, from a direction or as a search for open calls, how each ended (finished,
             stopped to ask a question, found nothing, failed, turned away,
             abandoned), the field of the best match, and how many follow-ups were
             asked. No address, no part of your text and no identifier goes into
             them; they are saved in a small file on the server so they survive
             restarts, are kept for 30 days, and are public on the <a href="/status/">status page</a>.
+          </li>
+          <li>
+            To keep its costs under a monthly cap it adds up what the model calls
+            cost. That file holds the amounts for the month and the day, the cap, the
+            average cost of a search and the lowest number of searches left shown
+            this month. It holds nothing about who searched or for what.
           </li>
           <li>
             If a call to the model provider fails, the error is written to the

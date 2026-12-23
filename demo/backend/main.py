@@ -63,6 +63,7 @@ import fit_score  # noqa: E402
 
 # Local modules, imported after sys.path is set.
 import bodylimit  # noqa: E402
+import calls  # noqa: E402
 import contribute  # noqa: E402
 import corpus  # noqa: E402
 import explain  # noqa: E402
@@ -70,6 +71,7 @@ import model_status  # noqa: E402
 import paper_input  # noqa: E402
 import providers  # noqa: E402
 import ratelimit  # noqa: E402
+import spend  # noqa: E402
 import trim  # noqa: E402
 import money  # noqa: E402
 import usage  # noqa: E402
@@ -124,6 +126,10 @@ MAX_RETRIES = 2
 # selected by LLM_PROVIDER, defaults to gemini. Built once at import so a
 # missing key or SDK surfaces in /api/health rather than on first request.
 PROVIDER, PROVIDER_ERROR = providers.build_provider(REQUEST_TIMEOUT_SECONDS, MAX_RETRIES)
+# Reads the sentences people type to find a call for papers. With a key of its
+# own it can run out, or be stopped, without the recommender and the other way
+# round; without one it is the provider above.
+CALLS_PROVIDER = providers.build_calls_provider(REQUEST_TIMEOUT_SECONDS, MAX_RETRIES)
 
 
 @contextlib.asynccontextmanager
@@ -153,6 +159,11 @@ app.add_middleware(
 # follow-ups. /api/coverage and /api/health are not counted: they cost nothing
 # and blocking them would hide the very message explaining the block.
 LIMITER = ratelimit.RateLimiter(path=ratelimit.default_path())
+# What the model calls cost this month and the caps on it (spend.py). The calls
+# search has a ledger of its own only when it has a key of its own.
+LEDGER = spend.Ledger(spend.budget_env("MONTHLY_BUDGET_USD", 100), spend.default_path("spend.json"))
+CALLS_LEDGER = spend.Ledger(spend.budget_env("CALLS_MONTHLY_BUDGET_USD", 10), spend.default_path("spend_calls.json"),
+                            reserve=0.02, first_guess=0.001)
 # Anonymous daily totals, saved to the data directory on the server so a deploy
 # does not wipe them; see usage.py for exactly what is kept.
 USAGE = usage.UsageCounter(usage.default_path())
@@ -164,6 +175,9 @@ CONTRIB_STORE = contribute.Store()
 MODEL_STATUS = model_status.ModelStatus(model_status.default_path())
 if PROVIDER is None:
     MODEL_STATUS.probe = "failing"
+
+
+TOPIC_WORDS = fit_score.load_topic_words()
 
 
 def the_corpus() -> corpus.Corpus:
@@ -287,8 +301,14 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
         "a match when it is copied near-verbatim from the list below. When the "
         "paper's subject matches or closely overlaps with one of these names, copy "
         "that EXACT string into the topics array (do not paraphrase or shorten "
-        "it). Only add your own free-text phrase if nothing below is a reasonable "
-        f"match.\n\nKnown topic names:\n{vocab_block}\n\n"
+        "it). Some names are narrower than the text: they add a setting, sector or "
+        "group of people that it does not mention, such as services, health care, "
+        "schools, games or law. Do not copy a name like that, even if the rest of it "
+        "fits; copy the broader names that cover the subject. "
+        "When no name on the list stands for the subject itself, give the usual English "
+        "name of the subject instead (it is looked up among the topics' keywords), and do "
+        "not fill in with names that only belong to the same discipline."
+        f"\n\nKnown topic names:\n{vocab_block}\n\n"
         if TOPIC_VOCABULARY else ""
     )
     methods_guidance = (
@@ -300,18 +320,51 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
         + "\n".join(METHOD_VOCABULARY) + "\n\n"
         if METHOD_VOCABULARY else ""
     )
+    calls_guidance = (
+        "For `call_topics`: open calls for papers are filed under the labels below. "
+        "Copy every label that the paper's own subject falls under, and none that is only "
+        "loosely related.\n\nCall labels:\n" + "\n".join(calls.LABELS) + "\n\n"
+        if calls.LABELS else ""
+    )
     return (
         "Extract structured attributes from this paper description for an "
         "academic-journal-matching tool. Do not invent facts not implied by "
         "the text — leave arrays empty / booleans at their conservative "
-        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}"
+        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}{calls_guidance}"
         + (DIRECTION_RULE if start == "direction" else "") + f"{providers.PAPER_FOLLOWS}{freeform_text}"
     )
 
 
+# A name that stands for more topics than this is said of many settings
+# ("generative AI" is in education, health care, law and games).
+PRECISE = 2
+
+
+def direction_topics(reading: Reading) -> list[str]:
+    """The topics of a direction, with the subjects it names.
+
+    A short direction often names a subject that no topic on the list is called
+    after, and a model asked for the nearest name picks another one each time:
+    philosophy of mind became free will, then philosophical thought. The entries'
+    keywords know the subject, so its own name is added when they place it. It
+    never replaces the list's names: the keywords place "digital learning" too,
+    but under one topic that education journals hardly use."""
+    named = fit_score.Paper(topics=reading.subject_names[:3])
+    fit_score.expand_topics(named, [e.data for e in the_corpus().entries if e.parsed], TOPIC_WORDS)
+    precise = [name for name, topics in named.topic_aliases.items() if len(topics) <= PRECISE]
+    have = {t.casefold() for t in reading.paper.topics}
+    return reading.paper.topics + [name for name in precise if name.casefold() not in have]
+
+
 async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper") -> Reading:
     reading = paper_input.read_answer(
-        await provider.extract(_build_extraction_prompt(freeform_text, start), PAPER_SCHEMA))
+        await provider.extract(_build_extraction_prompt(freeform_text, start), PAPER_SCHEMA), freeform_text)
+    if reading.budget is None and money.says_no_budget(freeform_text):
+        budget = money.read_budget(0, None)
+        reading = replace(reading, budget=budget, paper=replace(reading.paper, apc_budget=budget["usd"]))
+    if start == "direction":
+        topics = await asyncio.to_thread(direction_topics, reading)
+        reading = replace(reading, paper=replace(reading.paper, topics=topics))
     # A method the text does not word is a guess about a paper that does not exist.
     if start == "direction" and "methodology_as_written" not in reading.stated:
         return replace(reading, paper=replace(reading.paper, methodology=None), method_as_written=None)
@@ -539,13 +592,12 @@ DIRECTION_CONFERENCES = 4
 
 
 def _both_kinds(paper: fit_score.Paper, passing: list[fit_score.JournalScore]) -> list[fit_score.JournalScore]:
-    """The best journals, then the best conferences. A conference is listed only
-    for its topics: with none that matches, the page says so instead."""
+    """The best journals, then the best conferences."""
     journals, conferences = [], []
     for js in passing:
         if _venue_type_of(js.path) != "conference":
             journals.append(js)
-        elif fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH:
+        else:
             conferences.append(js)
     conferences = conferences[:DIRECTION_CONFERENCES if journals else TOP_N_SCREEN]
     return journals[:TOP_N_SCREEN - len(conferences)] + conferences
@@ -566,11 +618,18 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None,
     irrelevant fields down; an omitted directory is invisible and cannot be
     ranked, or overruled, at all.
     """
+    # "Philosophy of mind" is not the name of a topic in the entries: the words
+    # that are not are looked up in their keywords, as the skill's command does.
+    fit_score.expand_topics(paper, [e.data for e in the_corpus().entries if e.parsed], TOPIC_WORDS)
     results = _score_all(replace(paper, fields=[]), venue_type)
     left_out = fit_score.language_left_out(results)
     for group in left_out["groups"]:
         group["languages"] = language_items(group["languages"])
     passing = _passing(paper, results)
+    if start == "direction" and paper.topics:
+        # A subject is all a direction has. A venue that matches none of it would
+        # be listed for nothing, so the page says that there is none instead.
+        passing = [js for js in passing if fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH]
     both = start == "direction" and venue_type != "conferences"
     top = _both_kinds(paper, passing) if both else passing[:TOP_N_SCREEN]
     return Screening(top, left_out, explain.count_left_out(results),
@@ -683,6 +742,15 @@ DIRECTION_NOTE = (
     ", unless the author wants journals only.\n\n")
 
 
+NO_TOPIC_NOTE = (
+    "None of these candidates matches the subject: they only passed the limits, and their order "
+    "says nothing about fit. So do not recommend one and name no top pick. Say in the first "
+    "sentence that no venue here matches the subject. Then, for at most two of them, say in one "
+    "sentence each what the entry records that bears on this paper, if anything does, and end with "
+    "what to change in the description to search again (a wider or a neighbouring subject). "
+    "Keep it under 150 words")
+
+
 def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore],
                            reading: Reading | None = None, fallbacks: list[tuple] = (),
                            language: str | None = None, start: StartingPoint = "paper") -> str:
@@ -723,6 +791,7 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
                 + _warning_lines(explain.reader_warnings(paper, entry, js))
                 + _cost_line(js) + f"\n{explain.policy_digest(entry)}"
                 for entry, js, source, why in fallbacks))
+    no_topic = bool(paper.topics) and all(fit_score.topic_basis(paper, c) != fit_score.TOPIC_MATCH for c in candidates)
     contract_block = f"{CONSUMPTION_CONTRACT}\n\n---\n\n" if CONSUMPTION_CONTRACT else ""
     before = (
         "You are the Journal Atlas skill. Follow the rules below when citing "
@@ -740,8 +809,12 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
     after = (
         fallback_block + "\n\n---\n\n" + explain.SHOWN_RULE +
         "When you name a venue that has a WARNING line, tell the reader what it warns of.\n\n"
-        + (DIRECTION_NOTE if direction else "") +
-        "Write: (1) your top pick with specific reasoning drawn from that journal's "
+        + (DIRECTION_NOTE if direction else "")
+        + (NO_TOPIC_NOTE if no_topic else
+        "Write: (1) your top pick, which is the first candidate in the order above or one marked as TIED "
+        "with it. The order is the scorer's and is not yours to change; only when the first one's "
+        "own entry shows that it does not take such work may you pass over it, and then you name it and say "
+        "why. Give specific reasoning drawn from that venue's "
         "actual reviewer-culture/framing/sensitive-topics content, (2) 1-2 runners-up "
         "and why they rank below the top pick — but where a candidate is marked TIED, "
         "say it is tied and on what rather than inventing a reason to separate "
@@ -751,7 +824,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         "suggestion if the top pick doesn't work out, chosen only from the candidates"
         + (" and the fallback venues above" if fallbacks else " above") +
         "; name no other venue anywhere in your answer. Keep it under 400 words"
-        + (" (about 700 Chinese characters)." if language == "zh-Hant" else ".") + style_rule(language)
+        + (" (about 700 Chinese characters)" if language == "zh-Hant" else ""))
+        + "." + style_rule(language)
     )
     # What the visitor wrote is not counted: a long description must not cost
     # the entries their evidence.
@@ -842,21 +916,25 @@ async def _closing(stream: AsyncIterator[str], state: dict, stage: str) -> Async
 async def sse_recommend(req: RecommendRequest) -> AsyncIterator[str]:
     """Run the pipeline and record, anonymously, how it ended."""
     state = {"outcome": "abandoned", "top_field": None}
+    tab = spend.Tab(PROVIDER, LEDGER)
     try:
-        async for chunk in _closing(_sse_recommend(req, state), state, "searching"):
-            yield chunk
+        async with contextlib.aclosing(_closing(_sse_recommend(req, state, tab), state, "searching")) as chunks:
+            async for chunk in chunks:
+                yield chunk
     finally:
+        tab.close(finished_search=state["outcome"] == "completed")
         USAGE.record(state["outcome"], state["top_field"], start=req.start)
 
 
-async def _write_answer(prompt: str, state: dict, stage: str) -> AsyncIterator[str]:
+async def _write_answer(prompt: str, state: dict, stage: str, tab: spend.Tab) -> AsyncIterator[str]:
     """Stream the model's text; set the outcome, and end in an error event when
     the text is missing or unfinished."""
     wrote = False
     try:
-        async for text in PROVIDER.stream(prompt):
-            wrote = wrote or bool(text.strip())
-            yield _event("text", {"delta": text})
+        async with contextlib.aclosing(tab.stream(prompt)) as answer:
+            async for text in answer:
+                wrote = wrote or bool(text.strip())
+                yield _event("text", {"delta": text})
         if not wrote:
             raise providers.ModelError("empty", "no text")
     except Exception as exc:
@@ -869,7 +947,7 @@ async def _write_answer(prompt: str, state: dict, stage: str) -> AsyncIterator[s
     state["outcome"] = "completed"
 
 
-async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[str]:
+async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> AsyncIterator[str]:
     if PROVIDER is None:
         state["outcome"] = "error"
         yield _event("error", {"code": "config", "message": PROVIDER_ERROR})
@@ -882,7 +960,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
 
     yield _event("stage", {"stage": "parsing", "status": "start"})
     try:
-        reading = apply_conditions(await read_paper(PROVIDER, freeform_text, req.start), req.conditions)
+        reading = apply_conditions(await read_paper(tab, freeform_text, req.start), req.conditions)
     except Exception as exc:
         code, message = provider_failure(exc, "reading your paper")
         MODEL_STATUS.failed("extract", code)
@@ -925,18 +1003,27 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
 
     found, cards, prompt = await asyncio.to_thread(screen_and_describe)
     state["top_field"] = _field_of(found.candidates[0].path) if found.candidates else None
+    slugs = [c["slug"] for c in cards]
+    related = calls.related(reading.call_topics, slugs, venue_type)
+    entry_calls = await asyncio.to_thread(calls.related_entries, slugs)
     yield _event("stage", {"stage": "screening", "status": "done", "candidates": cards,
+                           "calls": related, "entry_calls": entry_calls,
                            "left_out_for_language": found.left_out_for_language,
                            "left_out": found.left_out})
 
     if not found.candidates:
         state["outcome"] = "no_candidates"
+        if req.start == "direction" and paper.topics:
+            yield _event("error", {"code": "no_topic",
+                                   "message": "No venue in the knowledge base has articles on this subject and fits what you said. "
+                                              "Try a wider or a neighbouring subject."})
+            return
         yield _event("error", {"code": "no_candidates",
                                "message": "No candidates passed hard constraints — try relaxing budget/word-count assumptions."})
         return
 
     yield _event("stage", {"stage": "synthesis", "status": "start"})
-    async for chunk in _write_answer(prompt, state, "writing the recommendation"):
+    async for chunk in _write_answer(prompt, state, "writing the recommendation", tab):
         yield chunk
     if state["outcome"] == "completed":
         yield _event("stage", {"stage": "synthesis", "status": "done"})
@@ -964,14 +1051,24 @@ SSE_HEADERS = {
     "Connection": "keep-alive",
 }
 
-def _rate_limited(request: Request, followup: bool = False, start: StartingPoint = "paper") -> JSONResponse | None:
+def _paid_by(start: str):
+    """The provider a search uses and the ledger its cost goes to."""
+    if start == "calls" and CALLS_PROVIDER is not None:
+        return CALLS_PROVIDER, CALLS_LEDGER
+    return PROVIDER, LEDGER
+
+
+def _rate_limited(request: Request, followup: bool = False, start: str = "paper") -> JSONResponse | None:
     """429 with a plain explanation, or None to proceed.
 
     Returned as JSON rather than as an SSE `error` event because the refusal
     happens before the stream starts, and a 429 the browser can see is more
     useful to anyone deploying this than a 200 carrying bad news.
     """
-    refusal = LIMITER.check(ratelimit.client_key(request))
+    provider, ledger = _paid_by(start)
+    # The money first: a search it refuses should not use up the visitor's own.
+    refusal = ledger.refusal() if getattr(provider, "metered", False) else None
+    refusal = refusal or LIMITER.check(ratelimit.client_key(request))
     if refusal is None:
         return None
     if followup:
@@ -988,6 +1085,44 @@ async def recommend(req: RecommendRequest, request: Request):
         return limited
     return StreamingResponse(sse_recommend(req), media_type="text/event-stream",
                              headers=SSE_HEADERS)
+
+
+# ---------- Calls for papers ----------
+
+class CallsRequest(BaseModel):
+    query: str = Field(min_length=1, max_length=MAX_DESCRIPTION_CHARS)
+
+
+@app.post("/api/calls")
+async def find_calls(req: CallsRequest, request: Request):
+    """Open calls that fit a sentence: what the entries record, then ids of
+    /calls/data.json and /calls/unchecked.json on the site.
+
+    It counts as one search. When the sentence cannot be read the page falls
+    back to its filters, so every failure answers with a code and never with a
+    list that looks like a result."""
+    limited = _rate_limited(request, start="calls")
+    if limited is not None:
+        return limited
+    provider, ledger = _paid_by("calls")
+    tab = spend.Tab(provider, ledger)
+    outcome = "error"
+    try:
+        if provider is None:
+            return JSONResponse(status_code=503, content={"code": "config", "message": PROVIDER_ERROR})
+        query = calls.read_query(await tab.extract(calls.query_prompt(req.query), calls.QUERY_SCHEMA), req.query)
+        ids = calls.find(query)
+        unchecked = calls.find(query, calls=calls.UNCHECKED, most=None)
+        entries = await asyncio.to_thread(calls.find_entries, query)
+        outcome = "completed" if ids or entries or unchecked else "no_candidates"
+        return {"ids": ids, "entries": entries, "unchecked": unchecked, "read": query}
+    except Exception as exc:
+        code, message = provider_failure(exc, "reading your sentence")
+        return JSONResponse(status_code=503, content={"code": code, "message": message})
+    finally:
+        # Only its own ledger counts in searches of this kind.
+        tab.close(finished_search=ledger is CALLS_LEDGER and outcome != "error")
+        USAGE.record(outcome, start="calls")
 
 
 def build_followup_prompt(req: FollowupRequest) -> str:
@@ -1029,11 +1164,16 @@ def build_followup_prompt(req: FollowupRequest) -> str:
 
 async def sse_followup(req: FollowupRequest) -> AsyncIterator[str]:
     state = {"outcome": "error"}
-    async for chunk in _closing(_sse_followup(req, state), state, "answering the follow-up"):
-        yield chunk
+    tab = spend.Tab(PROVIDER, LEDGER)
+    try:
+        async with contextlib.aclosing(_closing(_sse_followup(req, state, tab), state, "answering the follow-up")) as chunks:
+            async for chunk in chunks:
+                yield chunk
+    finally:
+        tab.close()
 
 
-async def _sse_followup(req: FollowupRequest, state: dict) -> AsyncIterator[str]:
+async def _sse_followup(req: FollowupRequest, state: dict, tab: spend.Tab) -> AsyncIterator[str]:
     asked = max(0, req.asked_so_far)
     # A question that got no answer is not used up.
     state["done"] = {"remaining": max(0, MAX_FOLLOWUPS - asked)}
@@ -1048,7 +1188,7 @@ async def _sse_followup(req: FollowupRequest, state: dict) -> AsyncIterator[str]
                                           "Start a new search to explore further."})
         return
     prompt = await asyncio.to_thread(build_followup_prompt, req)
-    async for chunk in _write_answer(prompt, state, "answering the follow-up"):
+    async for chunk in _write_answer(prompt, state, "answering the follow-up", tab):
         yield chunk
     if state["outcome"] == "completed":
         state["done"] = {"remaining": MAX_FOLLOWUPS - asked - 1}
@@ -1218,6 +1358,9 @@ async def health():
         "provider_ready": PROVIDER is not None,
         "provider_error": PROVIDER_ERROR,
         "limits": LIMITER.snapshot(),
+        # Free searches left this month, for the page's meter; null without a cap.
+        "budget": {kind: ledger.snapshot() if getattr(provider, "metered", False) else None
+                   for kind, (provider, ledger) in (("search", _paid_by("paper")), ("calls", _paid_by("calls")))},
         # How many contributions wait for review: a number, never content.
         "contributions_pending": contribute.pending_count(),
         # And how long the oldest has waited, in whole days, flagged ones

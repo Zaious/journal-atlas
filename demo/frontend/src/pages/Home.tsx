@@ -1,16 +1,23 @@
-import { Component, Suspense, lazy, useEffect, useRef, useState, type ReactNode } from "react";
+import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import {
   API_BASE,
+  freshHealth,
   fieldIsAllAi,
   providerLabel,
   useCoverage,
   useHealth,
   type Coverage,
+  type Health,
 } from "../api";
+import type { CallsSearch } from "../components/CallsResults";
+import { ChunkBoundary } from "../components/ChunkBoundary";
+import { CodeBlock, INSTALL_COMMANDS } from "../components/CodeBlock";
 import { HeroShot } from "../components/HeroShot";
 import { EvidenceVisual, UnknownVisual } from "../components/HomeVisuals";
 import { HumanEvidence } from "../components/HumanEvidence";
 import type { Followup, SearchState } from "../components/Results";
+import { SearchMeter } from "../components/SearchMeter";
+import { UsedUp, isUsedUp } from "../components/UsedUp";
 import { VersionLine } from "../components/VersionLine";
 import { useLang } from "../i18n";
 import { HOME, STARTING_POINTS, fieldLabel, type HomeText, type StageName, type StageStatus, type StartingPoint } from "../locales/home";
@@ -18,18 +25,8 @@ import { RESULTS, type Conditions, type Failure } from "../locales/results";
 
 const loadResults = () => import("../components/Results");
 const Results = lazy(loadResults);
-
-/** Shows `fallback` when the results chunk cannot be loaded (a page left open
- * across a deploy asks for a file that is gone). */
-class ChunkBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { failed: boolean }> {
-  state = { failed: false };
-  static getDerivedStateFromError() {
-    return { failed: true };
-  }
-  render() {
-    return this.state.failed ? this.props.fallback : this.props.children;
-  }
-}
+const loadCalls = () => import("../components/CallsResults");
+const CallsResults = lazy(loadCalls);
 
 /**
  * What the corpus covers, stated before the user spends effort on a paste.
@@ -159,70 +156,6 @@ async function streamEvents(
 
 const MAX_DESCRIPTION_CHARS = 12000;
 
-const INSTALL_COMMANDS = `/plugin marketplace add Zaious/journal-atlas
-/plugin install journal-atlas@journal-atlas`;
-
-/**
- * A copyable command block.
- *
- * `navigator.clipboard.writeText` rejects more often than it looks: denied
- * permission, a non-secure context, an embedded browser, or merely an unfocused
- * document. Swallowing that rejection leaves a button that appears to do
- * nothing, so failure falls back to selecting the text — the user still gets
- * one keystroke away from copying, and the label says which state they are in.
- */
-function CodeBlock({ text }: { text: string }) {
-  const m = HOME[useLang()];
-  const [state, setState] = useState<"idle" | "copied" | "select">("idle");
-  const preRef = useRef<HTMLPreElement>(null);
-
-  function selectText() {
-    const node = preRef.current;
-    if (!node) return;
-    const range = document.createRange();
-    range.selectNodeContents(node);
-    const selection = window.getSelection();
-    selection?.removeAllRanges();
-    selection?.addRange(range);
-  }
-
-  function handleCopy() {
-    const done = (next: "copied" | "select") => {
-      setState(next);
-      setTimeout(() => setState("idle"), 2400);
-    };
-    if (!navigator.clipboard?.writeText) {
-      selectText();
-      done("select");
-      return;
-    }
-    navigator.clipboard.writeText(text).then(
-      () => done("copied"),
-      () => {
-        selectText();
-        done("select");
-      }
-    );
-  }
-
-  return (
-    <div className="code-block">
-      <pre ref={preRef} tabIndex={0}>
-        {text}
-      </pre>
-      <button type="button" className="copy-button" onClick={handleCopy}>
-        {/* Labels stay short: the button is absolutely positioned over the
-            command block, and a wider one would sit on top of the text the
-            reserved padding is there to keep clear. */}
-        {state === "copied" ? m.copy.copied : state === "select" ? m.copy.select : m.copy.idle}
-      </button>
-      <span className="sr-only" role="status">
-        {state === "copied" ? m.copy.copiedSr : state === "select" ? m.copy.selectSr : ""}
-      </span>
-    </div>
-  );
-}
-
 /**
  * What this demo is, why it is capped, and what to do instead.
  *
@@ -258,6 +191,8 @@ const NO_RESULTS: SearchState = {
   candidates: null,
   leftOutForLanguage: null,
   leftOut: [],
+  calls: null,
+  entryCalls: [],
   text: "",
   failure: null,
 };
@@ -265,7 +200,10 @@ const MAX_FOLLOWUPS = 2;
 
 export default function Home() {
   const coverage = useCoverage().data;
-  const health = useHealth().data;
+  const loadedHealth = useHealth().data;
+  // Asked again after every search, so the number of searches left is current.
+  const [laterHealth, setLaterHealth] = useState<Health | null>(null);
+  const health = laterHealth ?? loadedHealth;
   const provider = providerLabel(health?.provider);
   const lang = useLang();
   const m = HOME[lang];
@@ -277,6 +215,8 @@ export default function Home() {
   const [running, setRunning] = useState(false);
   const [stages, setStages] = useState(IDLE);
   const [search, setSearch] = useState<SearchState>(NO_RESULTS);
+  // The calls search has its own results; null while the page shows a recommendation.
+  const [calls, setCalls] = useState<CallsSearch | null>(null);
   const [followups, setFollowups] = useState<Followup[]>([]);
   const [followupBusy, setFollowupBusy] = useState(false);
   const [followupFailure, setFollowupFailure] = useState<Failure | null>(null);
@@ -301,6 +241,8 @@ export default function Home() {
     return () => abortRef.current?.abort();
   }, []);
 
+  const updateMeter = () => void freshHealth().then((h) => h && setLaterHealth(h));
+
   const patch = (next: Partial<SearchState>) => setSearch((s) => ({ ...s, ...next }));
 
   /** Progress, errors and results all appear below the form and, on a phone,
@@ -320,6 +262,7 @@ export default function Home() {
     searched.current = query;
     setRunning(true);
     setSearch({ ...NO_RESULTS, start: query.start });
+    setCalls(null);
     setFollowups([]);
     setFollowupFailure(null);
     setStages({ ...IDLE, parsing: "active" });
@@ -352,7 +295,7 @@ export default function Home() {
             if (data.status !== "done") return;
             if (stage === "parsing") patch({ paper: data.paper, unstated: data.unstated ?? [], unstatedKeys: data.unstated_keys ?? [] });
             if (stage === "screening")
-              patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [] });
+              patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [], calls: data.calls ?? null, entryCalls: data.entry_calls ?? [] });
             if (stage === "synthesis") ended = true;
           } else if (name === "text") {
             setSearch((s) => ({ ...s, text: s.text + data.delta }));
@@ -370,6 +313,37 @@ export default function Home() {
       if ((e as Error).name !== "AbortError" && !failed) fail(failureOf(e));
     } finally {
       setRunning(false);
+      updateMeter();
+    }
+  }
+
+  /** Open calls for one sentence. The API reads it and names the calls; the
+   * records are a file of this site. */
+  async function findCalls() {
+    if (!paperText.trim() || running) return;
+    setRunning(true);
+    setStages(IDLE);
+    setSearch(NO_RESULTS);
+    setFollowups([]);
+    setCalls({ running: true, ids: null, read: null, failure: null });
+    showResults();
+    const controller = new AbortController();
+    abortRef.current = controller;
+    try {
+      const res = await fetch(`${API_BASE}/api/calls`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: paperText }),
+        signal: controller.signal,
+      });
+      if (!res.ok) throw new ApiFailure(await describeFailure(res, m));
+      const { ids, entries, unchecked, read } = await res.json();
+      setCalls({ running: false, ids, entries, unchecked, read, failure: null });
+    } catch (e) {
+      if ((e as Error).name !== "AbortError") setCalls({ running: false, ids: null, read: null, failure: failureOf(e) });
+    } finally {
+      setRunning(false);
+      updateMeter();
     }
   }
 
@@ -412,11 +386,12 @@ export default function Home() {
       return false;
     } finally {
       setFollowupBusy(false);
+      updateMeter();
     }
   }
 
   const activeStage = STAGE_ORDER.find((s) => stages[s] === "active");
-  const started = running || stages.parsing !== "pending";
+  const started = !calls && (running || stages.parsing !== "pending");
   const status = activeStage ? `${labels[activeStage]}…` : stages.synthesis === "done" ? m.recommendationReady : "";
 
   return (
@@ -432,7 +407,16 @@ export default function Home() {
               <legend className="sr-only">{m.startLegend}</legend>
               {STARTING_POINTS.map((s) => (
                 <label key={s}>
-                  <input type="radio" name="start" value={s} checked={start === s} onChange={() => setStart(s)} />
+                  <input
+                    type="radio"
+                    name="start"
+                    value={s}
+                    checked={start === s}
+                    onChange={() => {
+                      setStart(s);
+                      if (s === "calls") loadCalls().catch(() => {});
+                    }}
+                  />
                   <span>{m.start[s].choice}</span>
                 </label>
               ))}
@@ -454,11 +438,16 @@ export default function Home() {
               {m.paperNote(provider, m.start[start].advice)}
             </p>
             <div className="try-actions">
+              <SearchMeter budget={health ? (health.budget?.[start === "calls" ? "calls" : "search"] ?? null) : undefined} />
               <button
-                onClick={() => (paperText.trim() ? runRecommendation() : paperRef.current?.focus())}
+                onClick={() => {
+                  if (!paperText.trim()) paperRef.current?.focus();
+                  else if (start === "calls") findCalls();
+                  else runRecommendation();
+                }}
                 disabled={running}
               >
-                {running ? m.working : m.findJournal}
+                {running ? m.working : start === "calls" ? m.findCalls : m.findJournal}
               </button>
               <a className="button-link secondary" href="#install">
                 {m.installCta}
@@ -471,10 +460,20 @@ export default function Home() {
         <HeroShot />
       </section>
 
-      <div className="results" ref={resultsRef} tabIndex={-1} role={started ? "region" : undefined} aria-label={started ? r.region : undefined}>
+      <div className="results" ref={resultsRef} tabIndex={-1} role={started || calls ? "region" : undefined} aria-label={started || calls ? r.region : undefined}>
         <noscript>
           <p className="error">{m.noscript}</p>
         </noscript>
+
+        {calls && (
+          <div className="calls-results">
+            <ChunkBoundary fallback={<p className="error">{r.loadFailed}</p>}>
+              <Suspense fallback={null}>
+                <CallsResults search={calls} />
+              </Suspense>
+            </ChunkBoundary>
+          </div>
+        )}
 
         {started && (
           <>
@@ -504,6 +503,7 @@ export default function Home() {
                 />
               </Suspense>
             </ChunkBoundary>
+            {!running && isUsedUp(search.failure?.code) && <UsedUp text={searched.current.text} start={searched.current.start} />}
           </>
         )}
       </div>

@@ -27,10 +27,14 @@ the API and fail on auth — not on a bad argument.
 """
 from __future__ import annotations
 
+import asyncio
 import json
 import os
 import re
+import sys
 from typing import AsyncIterator, Protocol
+
+import spend
 
 
 # What comes before this line in the extraction prompt is the same for every
@@ -162,6 +166,7 @@ def check_anthropic_stop(reason: str | None, wrote_something: bool) -> None:
 
 class AnthropicProvider:
     name = "anthropic"
+    metered = True  # extract() and stream() report what they used to `meter(model, usage)`
 
     def __init__(self, api_key: str, extraction_model: str, synthesis_model: str,
                  timeout: float, max_retries: int):
@@ -173,7 +178,7 @@ class AnthropicProvider:
             api_key=api_key, timeout=timeout, max_retries=max_retries,
         )
 
-    async def extract(self, prompt: str, schema: dict) -> dict:
+    async def extract(self, prompt: str, schema: dict, meter=None) -> dict:
         # Forced single-tool call, not a JSON response-format parameter:
         # anthropic 0.69.0's Messages API has no such top-level option, and
         # passing one raises TypeError before the request is ever sent.
@@ -185,22 +190,30 @@ class AnthropicProvider:
         constant, mark, paper = prompt.partition(PAPER_FOLLOWS)
         content = [{"type": "text", "text": constant + mark, "cache_control": {"type": "ephemeral"}},
                    {"type": "text", "text": paper}] if mark and paper.strip() else prompt
-        response = await self._client.messages.create(
-            model=self.extraction_model,
-            max_tokens=1024,
-            tools=[{
-                "name": "extract_paper_attributes",
-                "description": "Extract structured attributes from a paper description.",
-                "input_schema": schema,
-            }],
-            tool_choice={"type": "tool", "name": "extract_paper_attributes"},
-            messages=[{"role": "user", "content": content}],
-        )
+        try:
+            response = await self._client.messages.create(
+                model=self.extraction_model,
+                max_tokens=1024,
+                tools=[{
+                    "name": "extract_paper_attributes",
+                    "description": "Extract structured attributes from a paper description.",
+                    "input_schema": schema,
+                }],
+                tool_choice={"type": "tool", "name": "extract_paper_attributes"},
+                messages=[{"role": "user", "content": content}],
+            )
+        except (self._anthropic.APITimeoutError, asyncio.CancelledError):
+            # The model may have run; nobody will say for how much.
+            if meter:
+                meter(self.extraction_model, spend.estimate(prompt))
+            raise
+        if meter:
+            meter(self.extraction_model, response.usage)
         call = next((b for b in response.content if b.type == "tool_use"), None)
         check_anthropic_stop(response.stop_reason, call is not None)
         return call.input
 
-    async def stream(self, prompt: str) -> AsyncIterator[str]:
+    async def stream(self, prompt: str, meter=None) -> AsyncIterator[str]:
         # The newer Claude models think by default, and thinking is paid for out of
         # max_tokens. On the real synthesis prompt (about 49K tokens in) Claude Haiku 5.5,
         # left alone, spent all 2048 tokens thinking and streamed no text in two of three
@@ -210,18 +223,29 @@ class AnthropicProvider:
         # because anthropic 0.69.0's typed `thinking` parameter has no `between_tools`.
         off = thinking_off(self.synthesis_model)
         extra = {"extra_body": {"thinking": off}} if off else {}
-        async with self._client.messages.stream(
-            model=self.synthesis_model,
-            max_tokens=2048,
-            messages=[{"role": "user", "content": prompt}],
-            **extra,
-        ) as stream:
-            wrote = False
-            async for text in stream.text_stream:
-                wrote = wrote or bool(text.strip())
-                yield text
-            final = await stream.get_final_message()
-        check_anthropic_stop(final.stop_reason, wrote)
+        written, used, refused = "", None, False
+        try:
+            async with self._client.messages.stream(
+                model=self.synthesis_model,
+                max_tokens=2048,
+                messages=[{"role": "user", "content": prompt}],
+                **extra,
+            ) as stream:
+                async for text in stream.text_stream:
+                    written += text
+                    yield text
+                final = await stream.get_final_message()
+            used = final.usage if meter else None
+        except self._anthropic.APITimeoutError:
+            raise
+        except (self._anthropic.APIStatusError, self._anthropic.APIConnectionError):
+            refused = not written  # turned away before it began: nothing to pay
+            raise
+        finally:
+            # Also when the visitor leaves in the middle: the prompt was read.
+            if meter and not refused:
+                meter(self.synthesis_model, used or spend.estimate(prompt, written))
+        check_anthropic_stop(final.stop_reason, bool(written.strip()))
 
     async def check_models(self) -> None:
         """Ask for both models by id (GET /v1/models/{id}): no tokens, no cost.
@@ -344,6 +368,25 @@ DEFAULTS = {
 }
 
 KEY_ENV = {"anthropic": "ANTHROPIC_API_KEY", "gemini": "GEMINI_API_KEY"}
+
+
+# The model that reads a search for calls when that search has a key of its own.
+CALLS_MODEL_DEFAULT = "claude-haiku-5-5"
+
+
+def build_calls_provider(timeout: float, max_retries: int) -> Provider | None:
+    """The provider for the calls search when CALLS_ANTHROPIC_API_KEY is set,
+    else None: the search then uses the main provider and its extraction model."""
+    api_key = os.environ.get("CALLS_ANTHROPIC_API_KEY")
+    if not api_key:
+        return None
+    model = os.environ.get("CALLS_MODEL") or CALLS_MODEL_DEFAULT
+    try:
+        return AnthropicProvider(api_key, model, model, timeout, max_retries)
+    except ImportError as exc:
+        print(f"warning: CALLS_ANTHROPIC_API_KEY is set but the anthropic SDK is not installed: {exc}",
+              file=sys.stderr)
+        return None
 
 
 def build_provider(timeout: float, max_retries: int) -> tuple[Provider | None, str | None]:

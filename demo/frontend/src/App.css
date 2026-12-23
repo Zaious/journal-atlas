@@ -372,7 +372,8 @@ button.secondary:hover:not(:disabled) {
 
 /* Results grow above the rest of the page. Scroll anchoring would hold on to
    the sections below them and push the results off the top of the screen. */
-html:has(.results > .stages) {
+html:has(.results > .stages),
+html:has(.results > .calls-results) {
   overflow-anchor: none;
 }
 
@@ -1243,11 +1244,73 @@ html:lang(zh-Hant) .hero h1 {
   margin-top: 0;
 }
 
+/* Beside the buttons, or between the box and the button on a phone. The height
+   is reserved, so nothing moves when the number arrives. */
+.search-meter {
+  order: 1;
+  flex: 1 1 7rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 4.9rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+.search-meter p {
+  margin: 0;
+}
+
+.search-meter meter {
+  width: 100%;
+  height: 0.5rem;
+}
+
+.search-meter meter::-webkit-meter-optimum-value {
+  background: var(--accent);
+}
+
+.search-meter meter::-moz-meter-bar {
+  background: var(--accent);
+}
+
+.panel.used-up {
+  margin-bottom: 2.5rem;
+}
+
+.used-up li a {
+  color: var(--accent-text);
+}
+
+.used-up li {
+  margin: 0.4rem 0;
+}
+
+.code-block.long pre {
+  max-height: 11rem;
+  padding-right: 0.85rem;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.code-block.long button {
+  margin-top: 0.6rem;
+}
+
 /* A row of its own on a phone: the label changes while a search runs, and the
  * page above the results must not change height with it. */
 @media (max-width: 480px) {
   .try-actions button {
     flex: 1 1 100%;
+  }
+
+  .search-meter {
+    order: 0;
+    flex-basis: 100%;
+    min-height: 3.6rem;
   }
 }
 
@@ -1913,6 +1976,11 @@ html:lang(zh-Hant) .faq h2 {
   flex-wrap: wrap;
   gap: 0.5rem 1.2rem;
   margin-top: 0.7rem;
+}
+
+.index-filter-row label {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .field-list {
@@ -2666,4 +2734,69 @@ html:lang(zh-Hant) .faq h2 {
   .candidate-name {
     flex-wrap: wrap;
   }
+}
+
+/* Open calls for papers: the list page and the home page's results. */
+.call-list,
+.call-read,
+.call-filters,
+.calls-page .call-list {
+  margin: 0.8rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.call {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.call[hidden] {
+  display: none;
+}
+
+.call > p,
+.panel .call > p {
+  margin: 0.25rem 0 0;
+  font-size: 0.92rem;
+}
+
+.call > .call-title,
+.panel .call > .call-title {
+  margin-top: 0;
+  font-size: 1rem;
+}
+
+.call-deadline time {
+  font-weight: 600;
+}
+
+.calls-unchecked {
+  margin: 1rem 0;
+}
+
+.calls-unchecked > summary {
+  padding: 0.7rem 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.call-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+}
+
+.call-ics {
+  min-height: 2.75rem;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.88rem;
+}
+
+.call-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }

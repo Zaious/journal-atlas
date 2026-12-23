@@ -132,3 +132,16 @@ export const BOARDS_TEXT: Record<Lang, PageText> = {
       "Journal Atlas 收錄的期刊中，誰同時在不只一本期刊的編輯委員會。依各刊自己的編委頁面列出，附讀取日期，以及申請更正或移除的方式。",
   },
 };
+
+/** The list of open calls for papers (/calls/), also generated (src/calls-page.tsx). */
+export const CALLS_TEXT: Record<Lang, PageText> = {
+  en: {
+    title: "Open calls for papers, with their sources",
+    description:
+      "Open calls for papers from journals, conferences and workshops, by deadline. Each says what is known about its host, links the organizer's page where there is one, and names its source.",
+  },
+  "zh-Hant": {
+    title: "未截止的徵稿，附資料來源",
+    description: "期刊、研討會和工作坊未截止的徵稿，依截止日排列，可以篩選。每一筆都寫明主辦單位查到什麼，附上資料來源；有主辦方頁面的也附連結。",
+  },
+};

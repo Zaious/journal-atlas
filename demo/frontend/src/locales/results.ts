@@ -208,6 +208,7 @@ const FAILURES: Record<Lang, Record<string, string>> = {
     timeout: "語言模型回應太慢，通常再試一次就好。",
     unavailable: "這個示範目前無法使用語言模型，請晚點再試。",
     no_candidates: "沒有任何期刊通過你的條件。試著放寬預算或篇幅。",
+    no_topic: "知識庫裡沒有符合你的條件、又刊過這個主題的期刊或研討會。試著換成更廣或相近的主題。",
     internal: "處理時發生錯誤，請再試一次。如果一直發生，請回報發生的時間和這段訊息，不要附上你的論文內容。",
     too_long: "內容太長了，請刪減後再送出。",
     too_large: "內容太長了，請刪減後再送出。",
@@ -215,6 +216,8 @@ const FAILURES: Record<Lang, Record<string, string>> = {
     rate_hour: "你這個小時的搜尋次數已用完。",
     rate_day: "你今天的搜尋次數已用完，明天會恢復。",
     global_day: "這個示範今天的總次數已用完，明天會恢復。",
+    budget_month: "本月的免費搜尋已用完，下個月 1 日重新計算。",
+    budget_day: "今天的免費搜尋已用完，臺灣時間早上 8 點恢復。",
   },
 };
 

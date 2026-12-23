@@ -26,6 +26,9 @@
  *                              no <script>: nothing on them runs in the browser;
  *                              with the venue's editorial board where
  *                              data/editorial-boards/ has one (src/boards.tsx)
+ *   dist/calls/, dist/zh-hant/calls/, dist/calls/data.json
+ *                              open calls for papers, from
+ *                              data/calls-for-papers/ (src/calls-page.tsx)
  *   dist/boards/, dist/zh-hant/boards/
  *                              who sits on more than one of those boards, from
  *                              people-index.json; no <script> either
@@ -57,7 +60,7 @@ const emailOff = (html) =>
   html.replace(/<a href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g, (link) => `<!--email_off-->${link}<!--/email_off-->`);
 const SEO_MARKER = "<!--seo-->";
 
-const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage } = await import(
+const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage, publicCalls, callsPage, renderCallsPage } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -142,20 +145,23 @@ function lastmod(page) {
 const REPO = join(ROOT, "..", "..");
 const ENTRY_DIR = "skills/journal-atlas/references/journals";
 
-/** The entry list, from the script that shares the scorer's tier detector. */
-function manifest() {
-  const script = join(REPO, "skills", "journal-atlas", "scripts", "site_manifest.py");
+/** The JSON that one of the skill's scripts prints. */
+function fromScript(name, ...args) {
+  const script = join(REPO, "skills", "journal-atlas", "scripts", name);
   for (const exe of [process.env.PYTHON, "python3", "python", "py"].filter(Boolean)) {
     try {
       return JSON.parse(
-        execFileSync(exe, [script], { cwd: REPO, encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "inherit"] }),
+        execFileSync(exe, [script, ...args], { cwd: REPO, encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "inherit"] }),
       );
     } catch (e) {
       if (e.code !== "ENOENT") throw e;
     }
   }
-  throw new Error("prerender: no Python interpreter found for site_manifest.py (set PYTHON)");
+  throw new Error(`prerender: no Python interpreter found for ${name} (set PYTHON)`);
 }
+
+/** The entry list, from the script that shares the scorer's tier detector. */
+const manifest = () => fromScript("site_manifest.py");
 
 /** Last commit date of every entry file, from one `git log` (newest first). */
 function entryDates() {
@@ -251,6 +257,39 @@ for (const lang of LANGS) {
   generated.push(page);
 }
 console.log(`prerender: ${withBoard} entry pages with an editorial board; the cross-board page lists ${boards.multi.length} people`);
+
+// ---------- calls for papers ----------
+
+const readCalls = async (file) => JSON.parse(await readFile(join(REPO, "data/calls-for-papers", file), "utf8"));
+const calls = publicCalls(await readCalls("calls.json"));
+// What the entries record, by the same search the API and the skill use.
+const entryCalls = fromScript("query_calls.py", "--json", "--limit", "10000", "--today", calls.data.asOf).from_entries;
+const callSources = (await readCalls("sources.json")).sources.filter((s) => s.status === "read");
+const unnamed = [...calls.data.calls, ...calls.unchecked].flatMap((c) => c.sources).find((s) => !callSources.some((k) => k.site === s.site));
+if (unnamed) {
+  console.error(`prerender: a call names the source "${unnamed.site}", which sources.json does not list as read`);
+  process.exit(1);
+}
+for (const lang of LANGS) {
+  const page = callsPage(lang, calls.data.asOf);
+  const file = outFile(page);
+  const body = emailOff(renderCallsPage(page, calls.data, calls.unchecked, entryCalls, callSources));
+  await mkdir(dirname(file), { recursive: true });
+  await writeFile(
+    file,
+    staticTemplate
+      .replace('<html lang="en">', `<html lang="${LANG_TAG[lang]}">`)
+      .replace("</head>", '<script src="/calls.js" defer></script></head>')
+      .replace(SEO_MARKER, headTags(page))
+      // A function: a "$" in a title must not be read as a pattern.
+      .replace(EMPTY_ROOT, () => `<div id="root">${body}</div>`),
+  );
+  generated.push(page);
+}
+await writeFile(join(DIST, "calls", "data.json"), JSON.stringify(calls.data));
+await writeFile(join(DIST, "calls", "unchecked.json"), JSON.stringify({ asOf: calls.data.asOf, calls: calls.unchecked }));
+console.log(`prerender: ${calls.data.calls.length} open calls for papers and ${entryCalls.length} from the entries; ${calls.unchecked.length} more have nothing found behind them and are folded`);
+
 const newest = [...dates.values()].sort().at(-1) ?? null;
 const index = indexPage(newest);
 // The one static page with a script: a filter over the list it already holds.

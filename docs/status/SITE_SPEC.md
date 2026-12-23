@@ -375,6 +375,21 @@ a direction"), results come without a question first, fees, length and ethics
 approval are set above the results, and the primary button reads "Find where to
 submit".*
 
+*2026-12-23: a third starting point, "I want open calls", finds open calls for
+papers from one sentence, and `/calls/` lists them all. What the
+entries record from the venues' own pages comes first, then calls from listing
+sites whose journal or host could be checked; those with nothing found behind
+them are folded away with a warning. Every call names its sources; calls are
+never scored or mixed into the ranking. The page states the date the data was
+read and promises no update schedule.*
+
+*2026-12-23: the button row shows how many free searches are left this month,
+read from the ledger that also stops them (`demo/backend/spend.py`: the usage
+the API reports, at list price, against a monthly cap). When they are used up
+the page keeps the text and offers the skill with the request ready to paste,
+the calls list and the entries. The recommendation carries a line saying AI
+wrote it.*
+
 - Hero: kicker, a one-line hook, one sentence, the paste box with a solid
   primary button ("Find my journal") and a secondary one ("Install the skill"),
   and on the right a real screening result in a browser frame with a caption

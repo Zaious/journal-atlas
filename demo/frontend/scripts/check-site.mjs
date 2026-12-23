@@ -363,6 +363,8 @@ async function checkEmailOff() {
  * and the verification rule inside the entry allows denials (see NEGATED).
  */
 const INDEX_FILTER = '<script src="/journals-filter.js" defer></script>';
+const CALLS_SCRIPT = '<script src="/calls.js" defer></script>';
+const isCalls = (path) => path.replace("/zh-hant/", "/") === "/calls/";
 
 async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LANG }, generated) {
   const titles = new Map(PAGES.map((p) => [p.title, p.path]));
@@ -382,8 +384,8 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
     need(html.includes(`<html lang="${LANG_TAG[lang]}"`), `missing <html lang="${LANG_TAG[lang]}">`);
     need((html.match(/<h1[\s>]/g) ?? []).length === 1, "needs exactly one <h1>");
     need(/<main id="main"/.test(html) && /class="skip" href="#main"/.test(html), "missing <main> or the skip link");
-    // The entry index may load its filter, and nothing else.
-    const scripts = (where === EN_ONLY_PREFIX ? html.replace(INDEX_FILTER, "") : html).match(/<script(?![^>]*type="application\/ld\+json")[^>]*>/);
+    // The entry index and the list of calls may load their own script, and nothing else.
+    const scripts = (where === EN_ONLY_PREFIX ? html.replace(INDEX_FILTER, "") : isCalls(where) ? html.replace(CALLS_SCRIPT, "") : html).match(/<script(?![^>]*type="application\/ld\+json")[^>]*>/);
     need(!scripts, "ships a script; entry pages run nothing in the browser");
     need(!/<style[\s>]/.test(html) && !/\sstyle="/.test(html), "inline style (the CSP blocks it)");
     const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "");
@@ -435,6 +437,45 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
       if (!html.includes(`id="${decode(frag)}"`) && !html.includes(`id="${frag}"`)) fail(where, `link #${frag}: no such id on the page`);
     }
   }
+}
+
+// ---------- calls for papers ----------
+
+/**
+ * /calls/ in every language shows every open call whose journal or host could
+ * be checked, each with all its sources, and folds every other one away with a
+ * warning; it names every source site with its read date and its licence; and
+ * the two JSON files hold the same calls.
+ */
+async function checkCalls({ LANGS }, generated) {
+  const dir = join(ROOT, "..", "..", "data", "calls-for-papers");
+  const file = JSON.parse(await read(join(dir, "calls.json")));
+  const sites = JSON.parse(await read(join(dir, "sources.json"))).sources.filter((s) => s.status === "read");
+  const open = file.calls.filter((c) => c.deadline >= file.as_of);
+  const want = open.filter((c) => ["entry", "evidence"].includes(c.verification.status));
+  const rest = open.length - want.length;
+  const pages = generated.filter((p) => isCalls(p.path));
+  if (pages.length !== LANGS.length) fail("/calls/", `generated in ${pages.length} language(s), needs ${LANGS.length}`);
+  for (const page of pages) {
+    const html = await read(join(DIST, page.path, "index.html"));
+    const shown = new Set([...html.matchAll(/data-ics="([^"]+)"/g)].map((m) => m[1]).filter((id) => !id.startsWith("entry-")));
+    if (!html.includes('data-ics="entry-')) fail(page.path, "shows nothing from the entries");
+    const from = html.indexOf('id="calls-unchecked"');
+    const fold = html.slice(from, html.indexOf("</details>", from));
+    const warned = (fold.match(/查不到主辦依據|Nothing found that shows who is behind this call/g) ?? []).length;
+    if (warned !== rest) fail(page.path, `folds ${warned} unchecked calls away with a warning; the data has ${rest}`);
+    if (!html.includes("https://creativecommons.org/licenses/by-sa/3.0/")) fail(page.path, "does not link the licence of WikiCFP");
+    if (shown.size !== want.length || want.some((c) => !shown.has(c.id))) fail(page.path, `shows ${shown.size} calls; the data has ${want.length} to show`);
+    const links = new Set([...html.matchAll(/href="([^"]+)"/g)].map((m) => decode(m[1])));
+    for (const c of open) for (const s of c.sources) if (!links.has(s.url)) fail(page.path, `${c.id} does not link its source ${s.url}`);
+    const list = html.slice(html.indexOf('id="sources"'));
+    for (const s of sites) if (!list.includes(`href="${s.home}"`) || !list.includes(s.read)) fail(page.path, `the source list lacks ${s.site} or its read date`);
+    if (!html.includes(CALLS_SCRIPT)) fail(page.path, "does not load /calls.js");
+  }
+  const data = JSON.parse(await read(join(DIST, "calls", "data.json")));
+  if (data.calls.length !== want.length) fail("/calls/data.json", `holds ${data.calls.length} calls, needs ${want.length}`);
+  const other = JSON.parse(await read(join(DIST, "calls", "unchecked.json")));
+  if (other.calls.length !== rest) fail("/calls/unchecked.json", `holds ${other.calls.length} calls, needs ${rest}`);
 }
 
 // ---------- editorial boards ----------
@@ -671,6 +712,7 @@ await checkTokens();
 await checkPages(ssr);
 await checkGenerated(ssr, generated);
 await checkBoards(ssr, generated);
+await checkCalls(ssr, generated);
 await checkEmailOff();
 await checkCrawlerFiles(ssr, generated);
 const { js, jsGz, jsTotalGz, cssGz } = await checkSourceAndBundle();

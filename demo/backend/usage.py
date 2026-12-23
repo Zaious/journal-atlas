@@ -48,7 +48,7 @@ OUTCOMES = (
 )
 
 # What the visitor said they start from.
-STARTS = ("paper", "direction")
+STARTS = ("paper", "direction", "calls")
 
 KEEP_DAYS = 30
 _FIELD_MAX_LEN = 40
