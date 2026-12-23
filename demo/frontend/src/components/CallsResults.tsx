@@ -100,7 +100,7 @@ function EntryList({ entries }: { entries: EntryCall[] }) {
   useEffect(loadButtons, []);
   return (
     <>
-      <h3>{t.fromVenues}</h3>
+      <h3>{entries.every((c) => c.kind === "conference") ? t.conferences : t.fromVenues}</h3>
       <ul className="call-list">
         {(all ? entries : entries.slice(0, FIRST)).map((c) => (
           <EntryCallItem key={c.entry + c.kind} call={c} />

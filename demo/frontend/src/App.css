@@ -2772,6 +2772,28 @@ html:lang(zh-Hant) .faq h2 {
   font-weight: 600;
 }
 
+.call-terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.4rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.92rem;
+}
+
+.prose .call-terms li,
+.call-terms li {
+  margin: 0;
+}
+
+.call-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+}
+
 .call-links {
   display: flex;
   flex-wrap: wrap;

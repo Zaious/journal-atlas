@@ -1,5 +1,5 @@
 /** Every word about open calls for papers, on the list page and in the home page's results. */
-import type { Basis, CallKind } from "../calls";
+import type { Basis, CallKind, Terms } from "../calls";
 import type { Lang } from "../i18n";
 
 export interface CallsText {
@@ -20,8 +20,21 @@ export interface CallsText {
   nextDate: string;
   venuePage: string;
   seeEntry: string;
-  fromVenues: string;
+  daysLeft: (days: number | string) => string;
+  journalPage: string;
+  fee: string;
+  feeText: (fee: Terms["fee"]) => string;
+  length: string;
+  words: (n: string) => string;
+  characters: (n: string) => string;
+  aiDraft: string;
+  aiText: Record<"banned" | "limited", string>;
+  notStated: string;
+  specialIssues: string;
+  conferences: string;
   fromSites: string;
+  /** Over the special issues: whose rules the three lines are. */
+  termsNote: string;
   /** Under every list of calls. */
   confirm: string;
   coverage: string;
@@ -65,8 +78,27 @@ export const CALLS: Record<Lang, CallsText> = {
     nextDate: "Next date:",
     venuePage: "the venue's official page",
     seeEntry: "named in the entry",
-    fromVenues: "Read on the venues' own pages",
-    fromSites: "From listing sites, rearranged here",
+    daysLeft: (n) => `(${n} ${n === 1 ? "day" : "days"} left)`,
+    journalPage: "The journal's official page",
+    fee: "Fee:",
+    feeText: ({ pay, route, open_access, submission, page }) => {
+      const parts = [submission && `yes, ${submission} to submit`, page && `${submission ? "" : "yes, "}${page} per page`].filter(Boolean);
+      if (route === "open" && open_access && pay === "yes") parts.push(`${parts.length ? "" : "yes, "}${open_access} to publish (open access)`);
+      if (parts.length) return parts.join("; ");
+      if (pay === "no") return route === "open" ? "none to publish (open access)" : `none to publish by subscription${open_access ? `; ${open_access} for open access, if you choose it` : ""}`;
+      return "not stated";
+    },
+    length: "Length:",
+    words: (n) => `up to ${n} words`,
+    characters: (n) => `up to ${n} characters`,
+    aiDraft: "Text drafted by AI:",
+    aiText: { banned: "not allowed", limited: "allowed only within limits" },
+    notStated: "not stated",
+    specialIssues: "Special issues of journals",
+    conferences: "Conferences",
+    fromSites: "From listing sites",
+    termsNote:
+      "Fee, length and AI rule are the journal's general ones, from its entry here. A special issue can set its own. \"Not stated\" means that the entry has no such rule on record, not that anything goes.",
     basis: (b) => {
       if (b.type === "host")
         return b.how === "listed"
@@ -116,8 +148,26 @@ export const CALLS: Record<Lang, CallsText> = {
     nextDate: "最近的日期：",
     venuePage: "期刊或研討會官方頁",
     seeEntry: "見條目",
-    fromVenues: "從期刊與研討會官方頁讀到的",
-    fromSites: "從徵稿彙整站整理的",
+    daysLeft: (n) => `（剩 ${n} 天）`,
+    journalPage: "期刊官方頁",
+    fee: "費用：",
+    feeText: ({ pay, route, open_access, submission, page }) => {
+      const parts = [submission && `投稿費 ${submission}`, page && `版面費每頁 ${page}`].filter(Boolean);
+      if (route === "open" && open_access && pay === "yes") parts.push(`刊登費 ${open_access}（開放近用）`);
+      if (parts.length) return `要，${parts.join("；")}`;
+      if (pay === "no") return route === "open" ? "刊登不用付費（開放近用）" : `走訂閱路線，刊登不用付費${open_access ? `；選開放近用才要 ${open_access}` : ""}`;
+      return "未載明";
+    },
+    length: "篇幅：",
+    words: (n) => `上限 ${n} 字（英文字數）`,
+    characters: (n) => `上限 ${n} 字元`,
+    aiDraft: "用 AI 起草：",
+    aiText: { banned: "不可", limited: "有限制" },
+    notStated: "未載明",
+    specialIssues: "期刊特刊",
+    conferences: "研討會",
+    fromSites: "徵稿彙整站上的",
+    termsNote: "費用、篇幅和 AI 規則是期刊的一般規定，取自本站條目；特刊可能另有規定。「未載明」是指條目沒有查到這項規定，不代表可以。",
     basis: (b) => {
       if (b.type === "host")
         return b.how === "listed"

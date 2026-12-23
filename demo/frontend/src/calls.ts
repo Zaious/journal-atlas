@@ -25,6 +25,16 @@ export type Basis =
   /** `how`: the call's own page is on the host's site, or a listing merely names the host. */
   | { type: "host"; name: string; how: "address" | "page" | "listed"; page?: string };
 
+/** What an entry says about sending something to its venue (venue_terms.py). null: not stated. */
+export interface Terms {
+  field: string;
+  publisher: string | null;
+  fee: { pay: "yes" | "no" | null; route: "open" | "subscription" | null; open_access: string | null; submission?: string; page?: string };
+  words: number | null;
+  characters: number | null;
+  ai_text: "banned" | "limited" | null;
+}
+
 export interface CallSource {
   site: string;
   url: string;
@@ -49,6 +59,10 @@ export interface Call {
   official: string | null;
   basis: Basis;
   sources: CallSource[];
+  /** Read on a page of the journal or the organizer, not on a listing site. */
+  own: boolean;
+  field: string | null;
+  terms: Terms | null;
 }
 
 /** A special issue or deadline that an entry records (search_entries in query_calls.py). */
@@ -60,6 +74,7 @@ export interface EntryCall {
   text: string;
   urls: string[];
   read: string | null;
+  terms?: Terms;
 }
 
 export interface SourceInfo {
@@ -74,6 +89,8 @@ export interface CallsData {
 }
 
 export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List" };
+/** The field of everything on a site that has only one. */
+const SITE_FIELD: Record<string, string> = { philevents: "philosophy", linguistlist: "linguistics" };
 export const siteName = (site: string) => SITE_NAMES[site] ?? site;
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- the JSON is checked by validate_calls.py */
@@ -111,8 +128,24 @@ function basisOf(raw: any): Basis {
   throw new Error(`calls: ${raw.id} is ${check.status} with no signal this page can describe`);
 }
 
+/** In order of deadline, but after two calls of one publisher the next of another comes first, if it is due within two weeks of its turn. */
+export function spread<T>(rows: T[], day: (row: T) => string, publisher: (row: T) => string | null): T[] {
+  const left = [...rows].sort((a, b) => day(a).localeCompare(day(b)));
+  const out: T[] = [];
+  while (left.length) {
+    const house = publisher(left[0]);
+    let next = 0;
+    if (house && out.length > 1 && out.slice(-2).every((r) => publisher(r) === house)) {
+      const other = left.findIndex((r) => publisher(r) !== house);
+      if (other > 0 && Date.parse(day(left[other])) - Date.parse(day(left[0])) <= 14 * 86400000) next = other;
+    }
+    out.push(...left.splice(next, 1));
+  }
+  return out;
+}
+
 /** The open calls whose venue or host could be checked, by deadline. */
-export function publicCalls(file: any): CallsData {
+export function publicCalls(file: any, terms: Record<string, Terms>): CallsData {
   const open = (file.calls as any[]).filter((c) => c.deadline && c.deadline >= file.as_of && c.verification.status !== "unverified");
   const records: Call[] = open
         .map((c) => ({
@@ -131,6 +164,9 @@ export function publicCalls(file: any): CallsData {
           topics: [...new Map((c.topics as string[]).map(subject).map((t) => [t.toLowerCase(), t])).values()],
           official: c.official_url ?? null,
           basis: basisOf(c),
+          own: c.sources.some((s: any) => s.role !== "aggregator"),
+          field: terms[c.venue]?.field ?? c.sources.map((s: any) => SITE_FIELD[s.site]).find(Boolean) ?? null,
+          terms: terms[c.venue] ?? null,
           sources: c.sources.map((s: any) => ({ site: s.site, url: s.url, read: s.read, deadline: s.deadline ?? null })),
         }))
         .sort((a, b) => a.deadline.localeCompare(b.deadline) || a.title.localeCompare(b.title, "en"));

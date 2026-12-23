@@ -57,7 +57,7 @@
   var form = document.getElementById("calls-filter");
   if (!form) return;
   var el = function (id) { return document.getElementById(id); };
-  var FIELDS = ["q", "kind", "within", "topic"];
+  var FIELDS = ["q", "kind", "within", "field", "publisher"], CHECKS = ["nofee", "noban"];
   var now = iso(new Date());
   var plain = function (s) { return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
   var rows = Array.prototype.filter.call(document.querySelectorAll(".call-list > li"), function (li) {
@@ -70,11 +70,15 @@
     }
     li.remove();
     return false;
-  }).map(function (li) { return { li: li, text: plain(li.textContent), topics: (li.dataset.t || "").split("|") }; });
+  }).map(function (li) { return { li: li, text: plain(li.textContent) }; });
   var all = rows.length;
+  document.querySelectorAll("[data-left]").forEach(function (s) {
+    var days = Math.round((Date.parse(s.dataset.left) - Date.parse(now)) / 86400000);
+    if (s !== form && days >= 0) s.textContent = form.dataset.left.replace("{n}", days).replace(/^\(1 days/, "(1 day");
+  });
   function apply() {
     var words = plain(el("calls-q").value).split(/\s+/).filter(Boolean);
-    var kind = el("calls-kind").value, topic = el("calls-topic").value, within = Number(el("calls-within").value);
+    var kind = el("calls-kind").value, field = el("calls-field").value, house = el("calls-publisher").value, within = Number(el("calls-within").value);
     var last = "9999";
     if (within) {
       var d = new Date();
@@ -84,21 +88,26 @@
     var shown = 0;
     rows.forEach(function (r) {
       var ok = words.every(function (w) { return r.text.indexOf(w) >= 0; }) &&
-        (!kind || r.li.dataset.k === kind) && r.li.dataset.d <= last && (!topic || r.topics.indexOf(topic) >= 0);
+        (!kind || r.li.dataset.k === kind) && r.li.dataset.d <= last && (!field || r.li.dataset.f === field) &&
+        (!house || r.li.dataset.p === house) && (!el("calls-nofee").checked || r.li.dataset.pay === "no") &&
+        (!el("calls-noban").checked || r.li.dataset.ai !== "banned");
       r.li.hidden = !ok;
       if (ok) shown++;
     });
     el("calls-count").textContent = form.dataset.count.replace("{n}", shown).replace("{all}", all);
-    ["from-venues", "from-sites"].forEach(function (id) {
-      el(id).hidden = !el(id).nextElementSibling.querySelector("li:not([hidden])");
+    ["special-issues", "conferences", "from-sites"].forEach(function (id) {
+      var note = el(id).nextElementSibling, list = note.tagName === "UL" ? note : note.nextElementSibling;
+      el(id).hidden = note.hidden = !list.querySelector("li:not([hidden])");
     });
     el("calls-none").hidden = shown > 0;
     var query = new URLSearchParams();
     FIELDS.forEach(function (f) { if (el("calls-" + f).value) query.set(f, el("calls-" + f).value); });
+    CHECKS.forEach(function (f) { if (el("calls-" + f).checked) query.set(f, "1"); });
     history.replaceState(null, "", location.pathname + (String(query) ? "?" + query : "") + location.hash);
   }
   var asked = new URLSearchParams(location.search);
   FIELDS.forEach(function (f) { if (asked.has(f)) el("calls-" + f).value = asked.get(f); });
+  CHECKS.forEach(function (f) { el("calls-" + f).checked = asked.get(f) === "1"; });
   form.addEventListener("submit", function (e) { e.preventDefault(); });
   form.addEventListener("input", apply);
   form.addEventListener("change", apply);
