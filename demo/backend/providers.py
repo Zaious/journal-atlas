@@ -235,7 +235,7 @@ class AnthropicProvider:
                     written += text
                     yield text
                 final = await stream.get_final_message()
-            used = final.usage
+            used = final.usage if meter else None
         except self._anthropic.APITimeoutError:
             raise
         except (self._anthropic.APIStatusError, self._anthropic.APIConnectionError):
