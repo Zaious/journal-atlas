@@ -521,6 +521,12 @@
       "url": "https://call-for-papers.sas.upenn.edu/node/110252",
       "kind": "conference",
       "why": "The LINGUIST List gives the days and the place of the event."
+    },
+    {
+      "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml#2027",
+      "deadline": "2027-01-15",
+      "deadline_was": "2027-01-10",
+      "why": "https://2027.ieee-isit.org/ read on 2026-12-23: 10 January is struck out and 15 January 2027 (23:59 AoE) stands beside it."
     }
   ],
   "same_call": [
@@ -642,6 +648,20 @@
         "https://call-for-papers.sas.upenn.edu/node/110252"
       ],
       "why": "The same deadline and one title is the other with words added; the host the second row names is in the town the first row gives."
+    },
+    {
+      "urls": [
+        "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/icm.yml#2027",
+        "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/sces.yml#2027"
+      ],
+      "why": "One joint congress in San Juan, 13 June 2027: the list gives both the same page and the same dates."
+    },
+    {
+      "urls": [
+        "https://github.com/conference-map/conference-map/blob/main/disciplines/life/iupab.yml#2027",
+        "https://github.com/conference-map/conference-map/blob/main/disciplines/life/ebsa.yml#2027"
+      ],
+      "why": "One joint congress in Berlin, 5 September 2027: the list gives both the same page and the same dates."
     }
   ],
   "institution_hosts": [

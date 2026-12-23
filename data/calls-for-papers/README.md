@@ -2,10 +2,12 @@
 
 Open calls: special issues, single rounds of a conference, workshops, summer
 schools, prizes. Each call is a record of facts with the address it was read
-from. Three sites are read: PhilEvents (philosophy, 2026-12-22), the Call for
+from. Three sites that list calls are read: PhilEvents (philosophy, 2026-12-22), the Call for
 Papers site of the University of Pennsylvania's Department of English
 (2026-12-23, literature and the humanities) and the LINGUIST List (2026-12-23,
-linguistics). A call is here only when something shows who is behind it: the rule is under "What gets in".
+linguistics). Conferences of medicine, the sciences, engineering, economics and
+computing come from three lists that people maintain by hand (2026-12-23):
+[CONFERENCE-LISTS.md](CONFERENCE-LISTS.md). A call is here only when something shows who is behind it: the rule is under "What gets in".
 
 A call is not an entry. The journal or the recurring conference has an entry
 under `skills/journal-atlas/references/journals/`; a call is something that
@@ -80,6 +82,9 @@ cannot be cut without guessing is shown as the entry has it.
 | `deadline` | The first date an author has to meet. Where the site gives an earlier deadline for abstracts in a field of its own, that one; else the submission deadline. `null` when the site gives none. |
 | `previous_deadlines`, `extended` | Deadlines this call had before, with the date the change was read. `extended` is true when the deadline moved later, or the title says it was extended. |
 | `status` | `open`, `expired` or `undated`, on the date in `as_of`. An expired call is kept, not deleted. |
+| `submit` | Conferences from the three lists: `abstract`, `paper` or `late`; `null` where the list does not say. See [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md). |
+| `dates` | The same conferences: every date of the edition, with what is due (`for`), whether it is the main round (`track`), the time zone in the list's words (`unstated` stays `unstated`) and the conference's page that states it. |
+| `area` | `biomed`, `engineering` (with the natural sciences and mathematics), `computing`, `humanities-social`, `business-economics`, `education` or `multidisciplinary`; from the source, not from the title. |
 | `topics` | Topic areas in the site's own words. |
 | `event` | For events: `start`, `end`, `city`, `country`, `mode` (`in-person`, `online`, `hybrid`). Present only where the site gives them. |
 | `official_url` | The call's own page: the organizer's or publisher's page when it was read, else the address an aggregator gives for it (not read by this project). |
@@ -118,14 +123,17 @@ A call is written to `calls.json` when at least one of these holds:
    school, or of a society in `references/societies/`;
 4. PhilEvents lists it and names a host that is an institution of the Research
    Organization Registry. Such a record keeps the signal `listed-host`: it is
-   what the listing says, and the host's own site was not seen.
+   what the listing says, and the host's own site was not seen;
+5. it is a conference on one of the three [lists kept by hand](CONFERENCE-LISTS.md),
+   with the address of its own page. The signal is `curated-list`: it says which
+   list has it, not that this project checked it.
 
 These are not enough, alone or together: a journal's name in OpenAlex, a listing
 in DOAJ, a zone of the CAS partition, a level of `0` or `X` in a register, a host
 that a site other than PhilEvents names. OpenAlex gathers whatever is published
 under an ISSN, so a name there says that a journal exists and no more.
 
-A call that meets none of the four is not in the dataset, not even folded away.
+A call that meets none of the five is not in the dataset, not even folded away.
 That is not a finding against it: a sound workshop with a page on a site of its
 own is left out too. The collector prints how many it left out, and the
 validator refuses a record that meets none. The rule is one file,
@@ -413,6 +421,7 @@ stays a `standalone` call of kind `publication`.
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
 | [Call for Papers, University of Pennsylvania](https://call-for-papers.sas.upenn.edu) | aggregator | literature, the humanities | The list of all posts and the list of each of its 41 categories; not each call's page, which adds only a contact's address. `robots.txt` disallows only the site's own machinery and sets `Crawl-delay: 60`. No terms of use were found on the site. The site has no field for an address of the call's own, for the dates of an event or for its place | read, 2026-12-23 |
 | [LINGUIST List](https://linguistlist.org) | aggregator | linguistics | The list of active calls for events (`/conf/search/?type=Call`), the feed of the last 20 calls of journals (`/issues/rss/calls`), and the issue page of each. `robots.txt` allows every path to a reader it does not name, shuts out training crawlers, and signals `search=yes, ai-train=no, use=reference`. The site's policies set no limit on reading | read, 2026-12-23 |
+| [Conference Map](https://confmap.xiangzi34.com), [hci-deadlines](https://github.com/hci-deadlines/conf-database), [CCF Deadlines](https://ccfddl.com) | aggregator | conferences: medicine, sciences, engineering, economics, social sciences; human-computer interaction; computer science | The files of their public GitHub repositories, one copy of each repository per run; not their web sites. See [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md) | read, 2026-12-23 |
 
 Not used, as of 2026-12-23:
 
@@ -552,6 +561,9 @@ the site does not add it back.
 
 The data is licensed CC BY-SA 4.0, like the rest of the knowledge base. The
 scripts, the parsers included, are MIT.
+
+Conference dates come from Conference Map (CC BY 4.0), hci-deadlines (MIT) and
+CCF Deadlines (MIT): [the credits and the licence texts](CONFERENCE-LISTS.md#credits-and-licences).
 
 The `verification` signals restate facts from the sources of the ISSN spine:
 [OpenAlex](https://openalex.org/) (CC0), [DOAJ](https://doaj.org/) (CC BY-SA

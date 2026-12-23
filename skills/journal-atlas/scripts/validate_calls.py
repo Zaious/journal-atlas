@@ -20,8 +20,8 @@ against a closed schema and refuses what the dataset does not record:
     matched on), or "unverified" with the reason;
   - every record rests on something (cfp/publish.py: an entry, a journal at
     level 1 or above in JUFO or the Norwegian Register, an address of an
-    institution or a society, or a host that PhilEvents names and the Research
-    Organization Registry holds); an "unverified" record is refused;
+    institution or a society, a host that PhilEvents names and the Research
+    Organization Registry holds, or a list of conferences kept by hand); an "unverified" record is refused;
   - no record comes from a site that is not used;
   - status is what the deadline gives on the file's own "as_of" date.
 
@@ -43,7 +43,7 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
-from cfp import match, model, publish, verify  # noqa: E402
+from cfp import conferences, match, model, publish, verify  # noqa: E402
 from cfp.sources import SOURCES  # noqa: E402
 
 REPO = SCRIPTS.parents[2]
@@ -62,7 +62,7 @@ FORBIDDEN = {"email", "e-mail", "mail", "contact", "contacts", "person", "people
 # field: required?
 CALL = {"id": True, "title": True, "kind": True, "class": True, "venue": True, "venue_rule": False,
         "venue_name": True, "organizer": True, "series": True, "deadline": True, "previous_deadlines": False,
-        "extended": True, "status": True, "topics": True, "event": False, "official_url": True,
+        "extended": True, "status": True, "submit": False, "dates": False, "area": False, "topics": True, "event": False, "official_url": True,
         "verification": True, "sources": True, "note": False}
 VERIFICATION = {"status": True, "reason": False, "matched_by": False, "issn_l": False, "name": False,
                 "publisher": False, "spine": False, "signals": False, "as_of": False}
@@ -70,6 +70,7 @@ VERIFICATION = {"status": True, "reason": False, "matched_by": False, "issn_l": 
 SIGNALS = {
     "openalex": ({"source", "type"}, None),
     "doaj": ({"source"}, None),
+    "curated-list": ({"source", "site"}, ("site", set(publish.CURATED))),
     "jufo": ({"source", "level"}, ("level", {"0", "1", "2", "3"})),
     "norwegian-register": ({"source", "level"}, ("level", {"0", "1", "2", "X"})),
     "cas": ({"source", "zone"}, ("zone", {"1", "2", "3", "4"})),
@@ -88,10 +89,12 @@ SOURCE = {"site": True, "role": True, "url": True, "listing": True, "deadline": 
 EVENT = {"start": False, "end": False, "city": False, "country": False, "mode": False}
 PREVIOUS = {"deadline": True, "replaced": True}
 CANDIDATE_CALL = {"call": True, "title": True, "deadline": True, "urls": True}
-SITE = {"site": True, "role": True, "home": True, "read": True, "status": True, "reason": False,
+CALL_DATE = {"date": True, "for": True, "track": True, "timezone": False, "page": False}
+LICENCE = {"name": True, "url": True}
+SITE = {"name": False, "licence": False, "site": True, "role": True, "home": True, "read": True, "status": True, "reason": False,
         "listings": False, "lists": False}
 OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind": False, "remove": False,
-            "host_page": False, "read": False}
+            "host_page": False, "read": False, "deadline": False, "deadline_was": False}
 
 
 # An e-mail address, or a handle ("@name" at the start of a word). An "@" that
@@ -302,6 +305,21 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
                 _date(item.get("deadline"), f"{where}.previous_deadlines[{k}].deadline", errors)
                 _date(item.get("replaced"), f"{where}.previous_deadlines[{k}].replaced", errors)
         _url(call.get("official_url"), f"{where}.official_url", errors, optional=True)
+        if call.get("area") not in (None, *conferences.AREAS):
+            errors.append(f"{where}: area '{call['area']}' is not one of {list(conferences.AREAS)}")
+        if call.get("submit") not in (None, *conferences.SUBMITS):
+            errors.append(f"{where}: submit '{call['submit']}' is not one of {list(conferences.SUBMITS)}")
+        for k, item in enumerate(call.get("dates", [])):
+            at = f"{where}.dates[{k}]"
+            if not _fields(item, CALL_DATE, at, errors):
+                continue
+            _date(item.get("date"), f"{at}.date", errors)
+            if item.get("for") not in (None, *conferences.STEPS) or item.get("track") not in conferences.TRACKS:
+                errors.append(f"{at}: 'for' is one of {list(conferences.STEPS)} or null, 'track' one of {list(conferences.TRACKS)}")
+            _name(item.get("timezone"), f"{at}.timezone", errors, 40)
+            _url(item.get("page"), f"{at}.page", errors, optional=True)
+        if "dates" in call and deadline and call["deadline"] not in {d.get("date") for d in call["dates"] if isinstance(d, dict)}:
+            errors.append(f"{where}: the deadline is one of the dates of the edition")
 
         if "event" in call and _fields(call["event"], EVENT, f"{where}.event", errors):
             event = call["event"]
@@ -390,6 +408,8 @@ def validate_sites(data) -> list[str]:
         if site.get("status") != "read" and not site.get("reason"):
             errors.append(f"{where}: a site that was not read says why (reason)")
         _date(site.get("read"), f"{where}.read", errors)
+        if "licence" in site and _fields(site["licence"], LICENCE, f"{where}.licence", errors):
+            _url(site["licence"].get("url"), f"{where}.licence.url", errors)
         if site.get("site") not in SOURCES or site.get("home") != getattr(SOURCES[site["site"]], "HOME", None):
             _url(site.get("home"), f"{where}.home", errors, https=True)
     return errors
@@ -438,6 +458,9 @@ def validate_overrides(data, slugs: set[str]) -> list[str]:
         if "kind" in item and item["kind"] not in model.KINDS:
             errors.append(f"{where}: kind '{item['kind']}' is not one of {list(model.KINDS)}")
         _name(item.get("venue_name"), f"{where}.venue_name", errors)
+        if "deadline" in item or "deadline_was" in item:  # both: the one read, and the one it replaces
+            _date(item.get("deadline"), f"{where}.deadline", errors)
+            _date(item.get("deadline_was"), f"{where}.deadline_was", errors)
         if "remove" in item and item["remove"] is not True:
             errors.append(f"{where}: remove is true or absent")
         if "host_page" in item or "read" in item:
