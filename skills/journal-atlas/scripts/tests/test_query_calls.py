@@ -45,7 +45,7 @@ def test_passed_undated_and_baseless_are_left_out_and_counted():
     calls = [call("A", "2027-01-09"), call("B", None), call("C", status="unverified"), call("E", status="evidence", signals=[{"source": "openalex"}, {"source": "doaj"}]), call("D", "2027-01-10")]
     found, left_out = query_calls.search(calls, TODAY)
     assert [c["title"] for c in found] == ["D"] and found[0]["days_left"] == 0
-    assert left_out == {"passed": 1, "no_deadline": 1, "nothing_found": 2}
+    assert {k: n for k, n in left_out.items() if n} == {"passed": 1, "no_deadline": 1, "nothing_found": 2}
 
 
 def test_filters():
@@ -79,7 +79,7 @@ def test_unknown_kind_and_missing_data(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(query_calls, "DATA", tmp_path)
     assert query_calls.main(["--today", "2026-12-23"]) == 0
     out = capsys.readouterr().out
-    assert "not part of this copy" in out and "Read on the venue's own pages" in out
+    assert "not part of this copy" in out and "read on the venues' own pages" in out
 
 
 @pytest.mark.parametrize("text, expected", [

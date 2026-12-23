@@ -15,7 +15,7 @@ These need nothing but Python. Only `related_papers.py` and
 | `query_journals.py` | Filter by publisher, open-access model, fee, h-index, quartile, AI permission gate, embargo, accepted methods, submission language, word limit or limit in Chinese characters | `--field psychology --publisher Sage --min-word-limit 10000` |
 | `fit_score.py` | Rank venues for one paper: hard constraints first, then a weighted score. A topic gets full marks at a tenth of the venue's articles, and 90 of 100 at 500 articles; small tables stay near neutral. Venues that match at least one topic are listed first ([how it was set](status/TOPIC_SHARE_2026-12.md)) | `--topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000` |
 | `similar_journals.py` | Venues similar to one venue, over eight dimensions | `--target behaviour-and-information-technology --top-n 5` |
-| `query_calls.py` | Open calls for papers by topic and deadline, with the source of each and what shows who is behind it | `--words "generative AI,human-AI" --within-days 90` |
+| `query_calls.py` | Open calls for papers by topic and deadline: first the special issues and conference deadlines that the entries record, one per line with fee, length limit and AI rule, then the calls that aggregators list, with the source of each and what shows who is behind it | `--words "generative AI,human-AI" --within-days 90` |
 | `related_papers.py` | Papers in one venue that match your keywords, from OpenAlex | `--journal JMIR --keywords "nurses,scheduling"` |
 | `topic_trend_scan.py` | How many papers a venue published per OpenAlex topic; do given keywords occur? | `--issn 0144-929X --keywords "nurses"` |
 
