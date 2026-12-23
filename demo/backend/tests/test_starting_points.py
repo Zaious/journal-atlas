@@ -39,9 +39,32 @@ def test_a_direction_lists_journals_then_conferences(monkeypatch):
     assert main.DIRECTION_NOTE in provider.prompt and "no paper yet" in provider.prompt
 
 
-def test_a_conference_that_does_not_match_is_not_listed(monkeypatch):
+def test_a_direction_lists_no_venue_whose_topics_do_not_match(monkeypatch):
     evs = recommend(monkeypatch, Fake({**NLP, "topics": ["zzz nothing here"]}), start="direction", skip_clarify=True)
-    assert kinds(evs) == ["journal"] * 10
+    assert kinds(evs) == []
+    assert [d["code"] for name, d in evs if name == "error"] == ["no_topic"]
+
+
+@pytest.mark.parametrize("topic, venue", [("Philosophy of mind", "mind-and-language"), ("Open Science", "quantitative-science-studies")])
+def test_a_subject_the_entries_call_something_else_is_found(monkeypatch, topic, venue):
+    evs = recommend(monkeypatch, Fake({**NLP, "topics": [topic]}), start="direction", skip_clarify=True)
+    found = stage(evs, "screening")["candidates"]
+    assert venue in [c["slug"] for c in found] and {c["topic_basis"] for c in found} == {"match"}
+
+
+def test_a_paper_that_matches_nothing_is_not_recommended_as_usual(monkeypatch):
+    provider = Recording({**NLP, "topics": ["zzz nothing here"]})
+    evs = recommend(monkeypatch, provider, skip_clarify=True)
+    # Each card says so, which is what puts the page's notice above the list.
+    assert {c["topic_basis"] for c in stage(evs, "screening")["candidates"]} <= {"none", "no-data"}
+    assert main.NO_TOPIC_NOTE in provider.prompt and "your top pick with" not in provider.prompt
+
+
+def test_in_a_paper_too_the_venues_that_match_come_first(monkeypatch):
+    provider = Recording({**NLP, "topics": ["Philosophy of mind", "zzz nothing here"]})
+    first = stage(recommend(monkeypatch, provider, skip_clarify=True), "screening")["candidates"][0]
+    assert first["topic_basis"] == "match"
+    assert main.NO_TOPIC_NOTE not in provider.prompt and "your top pick with" in provider.prompt
 
 
 @pytest.mark.parametrize("wanted,kind", [("journals", "journal"), ("conferences", "conference")])

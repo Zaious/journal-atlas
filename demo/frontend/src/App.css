@@ -1276,6 +1276,10 @@ html:lang(zh-Hant) .hero h1 {
   background: var(--accent);
 }
 
+.panel.used-up {
+  margin-bottom: 2.5rem;
+}
+
 .used-up li a {
   color: var(--accent-text);
 }

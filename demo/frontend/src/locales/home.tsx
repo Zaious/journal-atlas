@@ -484,7 +484,7 @@ export const HOME: Record<Lang, HomeText> = {
     noTopicMatchHeading: "No topic match found: listed on other criteria",
     nothingMatchesHeading: "None of these venues matches your topics",
     nothingMatchesNote:
-      "They are listed on other criteria only and may not suit your paper. Add topics to your description, or put them in other words, and search again.",
+      "No venue here has topics that match your paper, and the order below does not mean that a topic fits. Add the subject to your description, or name it differently, and search again.",
     topicReason: { none: "Listed topics do not match", "no-data": "No topic data" },
     disputedTag: "Disputed",
     evidencePct: (pct) => `${pct}% evidence`,
@@ -784,7 +784,7 @@ export const HOME: Record<Lang, HomeText> = {
     topicMatchHeading: "主題相符",
     noTopicMatchHeading: "主題對不上或沒有主題資料，依其他條件列出",
     nothingMatchesHeading: "以下沒有一個對得上你的主題",
-    nothingMatchesNote: "它們只依其他條件列出，未必適合你的論文。請在描述中補上主題，或換個說法，再搜尋一次。",
+    nothingMatchesNote: "沒有找到主題相符的期刊，以下排序不代表主題適合。請在描述中補上主題，或換個說法，再搜尋一次。",
     topicReason: { none: "所列主題對不上", "no-data": "沒有主題資料" },
     disputedTag: "有爭議（Disputed）",
     evidencePct: (pct) => `證據 ${pct}%`,

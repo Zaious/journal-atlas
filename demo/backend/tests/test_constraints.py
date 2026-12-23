@@ -177,11 +177,10 @@ def test_the_venue_type_elimination_says_why():
 # ---------------------------------------------------------------- the tie
 
 def test_identical_evidence_profiles_are_reported_as_tied():
-    """Eight ACM conferences share one family template and none of the twenty
-    conference entries carries topic data, so topic_density is unknown for all
-    of them and the remaining five dimensions are family-level facts. They score
+    """Eight ACM conferences share one family template. A paper that names no
+    topic leaves topic_density unknown for all of them, and the remaining five dimensions are family-level facts. They score
     identically because they are the same record under different names."""
-    paper = fit_score.Paper(topics=["Human-Computer Interaction"], methodology="qualitative",
+    paper = fit_score.Paper(topics=[], methodology="qualitative",
                             irb=True)
     candidates = main.screen_candidates(paper, "conferences")
     ties = main.tie_sizes(candidates)
@@ -216,7 +215,7 @@ def test_unknown_dimensions_count_as_part_of_the_profile():
 
 
 def test_the_synthesis_prompt_declares_a_tie_and_forbids_inventing_a_reason():
-    paper = fit_score.Paper(topics=["Human-Computer Interaction"], methodology="qualitative",
+    paper = fit_score.Paper(topics=[], methodology="qualitative",
                             irb=True)
     prompt = main.build_synthesis_prompt("an HCI paper", paper,
                                          main.screen_candidates(paper, "conferences"))

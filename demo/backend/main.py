@@ -177,6 +177,9 @@ if PROVIDER is None:
     MODEL_STATUS.probe = "failing"
 
 
+TOPIC_WORDS = fit_score.load_topic_words()
+
+
 def the_corpus() -> corpus.Corpus:
     """The parsed entries. The deployed folder is read once per process; any
     other (a test's) is read again when a file in it changes."""
@@ -560,13 +563,12 @@ DIRECTION_CONFERENCES = 4
 
 
 def _both_kinds(paper: fit_score.Paper, passing: list[fit_score.JournalScore]) -> list[fit_score.JournalScore]:
-    """The best journals, then the best conferences. A conference is listed only
-    for its topics: with none that matches, the page says so instead."""
+    """The best journals, then the best conferences."""
     journals, conferences = [], []
     for js in passing:
         if _venue_type_of(js.path) != "conference":
             journals.append(js)
-        elif fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH:
+        else:
             conferences.append(js)
     conferences = conferences[:DIRECTION_CONFERENCES if journals else TOP_N_SCREEN]
     return journals[:TOP_N_SCREEN - len(conferences)] + conferences
@@ -587,11 +589,18 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None,
     irrelevant fields down; an omitted directory is invisible and cannot be
     ranked, or overruled, at all.
     """
+    # "Philosophy of mind" is not the name of a topic in the entries: the words
+    # that are not are looked up in their keywords, as the skill's command does.
+    fit_score.expand_topics(paper, [e.data for e in the_corpus().entries if e.parsed], TOPIC_WORDS)
     results = _score_all(replace(paper, fields=[]), venue_type)
     left_out = fit_score.language_left_out(results)
     for group in left_out["groups"]:
         group["languages"] = language_items(group["languages"])
     passing = _passing(paper, results)
+    if start == "direction" and paper.topics:
+        # A subject is all a direction has. A venue that matches none of it would
+        # be listed for nothing, so the page says that there is none instead.
+        passing = [js for js in passing if fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH]
     both = start == "direction" and venue_type != "conferences"
     top = _both_kinds(paper, passing) if both else passing[:TOP_N_SCREEN]
     return Screening(top, left_out, explain.count_left_out(results),
@@ -704,6 +713,15 @@ DIRECTION_NOTE = (
     ", unless the author wants journals only.\n\n")
 
 
+NO_TOPIC_NOTE = (
+    "None of these candidates matches the subject: they only passed the limits, and their order "
+    "says nothing about fit. So do not recommend one and name no top pick. Say in the first "
+    "sentence that no venue here matches the subject. Then, for at most two of them, say in one "
+    "sentence each what the entry records that bears on this paper, if anything does, and end with "
+    "what to change in the description to search again (a wider or a neighbouring subject). "
+    "Keep it under 150 words")
+
+
 def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore],
                            reading: Reading | None = None, fallbacks: list[tuple] = (),
                            language: str | None = None, start: StartingPoint = "paper") -> str:
@@ -744,6 +762,7 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
                 + _warning_lines(explain.reader_warnings(paper, entry, js))
                 + _cost_line(js) + f"\n{explain.policy_digest(entry)}"
                 for entry, js, source, why in fallbacks))
+    no_topic = bool(paper.topics) and all(fit_score.topic_basis(paper, c) != fit_score.TOPIC_MATCH for c in candidates)
     contract_block = f"{CONSUMPTION_CONTRACT}\n\n---\n\n" if CONSUMPTION_CONTRACT else ""
     before = (
         "You are the Journal Atlas skill. Follow the rules below when citing "
@@ -761,7 +780,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
     after = (
         fallback_block + "\n\n---\n\n" + explain.SHOWN_RULE +
         "When you name a venue that has a WARNING line, tell the reader what it warns of.\n\n"
-        + (DIRECTION_NOTE if direction else "") +
+        + (DIRECTION_NOTE if direction else "")
+        + (NO_TOPIC_NOTE if no_topic else
         "Write: (1) your top pick with specific reasoning drawn from that journal's "
         "actual reviewer-culture/framing/sensitive-topics content, (2) 1-2 runners-up "
         "and why they rank below the top pick — but where a candidate is marked TIED, "
@@ -772,7 +792,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         "suggestion if the top pick doesn't work out, chosen only from the candidates"
         + (" and the fallback venues above" if fallbacks else " above") +
         "; name no other venue anywhere in your answer. Keep it under 400 words"
-        + (" (about 700 Chinese characters)." if language == "zh-Hant" else ".") + style_rule(language)
+        + (" (about 700 Chinese characters)" if language == "zh-Hant" else ""))
+        + "." + style_rule(language)
     )
     # What the visitor wrote is not counted: a long description must not cost
     # the entries their evidence.
@@ -960,6 +981,11 @@ async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> 
 
     if not found.candidates:
         state["outcome"] = "no_candidates"
+        if req.start == "direction" and paper.topics:
+            yield _event("error", {"code": "no_topic",
+                                   "message": "No venue in the knowledge base has articles on this subject and fits what you said. "
+                                              "Try a wider or a neighbouring subject."})
+            return
         yield _event("error", {"code": "no_candidates",
                                "message": "No candidates passed hard constraints — try relaxing budget/word-count assumptions."})
         return

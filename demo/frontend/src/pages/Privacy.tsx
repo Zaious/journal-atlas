@@ -105,8 +105,9 @@ export default function Privacy() {
           </li>
           <li>
             To keep its costs under a monthly cap it adds up what the model calls
-            cost. That file holds amounts for the month and the day, nothing about
-            who searched or for what.
+            cost. That file holds the amounts for the month and the day, the cap, the
+            average cost of a search and the lowest number of searches left shown
+            this month. It holds nothing about who searched or for what.
           </li>
           <li>
             If a call to the model provider fails, the error is written to the
