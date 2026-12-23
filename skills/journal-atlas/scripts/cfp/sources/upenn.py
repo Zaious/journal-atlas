@@ -173,7 +173,7 @@ def _pages(fetcher: Fetcher, category: str, max_age_days: float) -> Iterator[str
     for number in range(MAX_PAGES):
         page = fetcher.get(list_url(category, number), max_age_days=max_age_days)
         yield page
-        if f"/category/{category}?page={number + 1}\"" not in page:
+        if not re.search(rf'[?;]page={number + 1}"', page):   # a category's links carry another parameter first
             return
 
 

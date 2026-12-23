@@ -31,7 +31,8 @@ ALL_1 = (article(3, "Rivers in Verse", "Monday, February 1, 2027", "Journal of E
 PAGES = {
     upenn.HOME + "/robots.txt": "User-agent: *\nCrawl-delay: 60\nDisallow: /admin/\n",
     upenn.list_url(): ALL_0, upenn.list_url("all", 1): ALL_1,
-    upenn.list_url("poetry"): article(3, "Rivers in Verse", "Monday, February 1, 2027", "x"),
+    upenn.list_url("poetry"): '<a href="/category/poetry?_ab12=cd34&amp;page=1">2</a>',
+    upenn.list_url("poetry", 1): article(3, "Rivers in Verse", "Monday, February 1, 2027", "x"),
     upenn.list_url("international-conferences"): article(1, "A Conference on Rivers", "Friday, January 15, 2027", "x")
     + article(5, "Lakes", "Monday, February 1, 2027", "x"),
 }
@@ -57,6 +58,7 @@ def test_what_a_record_holds():
     assert (first.title, first.listing, first.deadline) == ("A Conference on Rivers", "event", dt.date(2027, 1, 15))
     assert (first.organizer, first.venue_name, first.topics) == ("Example University", None, ["international conferences"])
     assert (second.listing, second.venue_name, second.organizer) == ("publication", "Journal of Example Studies", None)
+    assert second.topics == ["poetry"]          # on the second page of its category
     assert third.listing == "event" and third.organizer is None and third.venue_name is None
     assert first.url == "https://call-for-papers.sas.upenn.edu/node/1" and first.official_url is None
     assert "Jane" not in repr(rows) and "announcement" not in repr(rows)
