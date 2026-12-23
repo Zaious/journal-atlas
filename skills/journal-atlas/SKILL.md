@@ -364,12 +364,22 @@ python "${CLAUDE_SKILL_DIR}/scripts/query_calls.py" --words "generative AI,large
 - Give three to six terms in English, with synonyms and the spelled-out form of
   an abbreviation: the search compares words, not meaning. If little is found,
   try broader terms once.
+- `--no-fee` keeps only venues where nothing has to be paid to publish, by what
+  their entry says. Use it when the user cannot or will not pay.
+- `--ai-drafting` leaves out venues that do not accept text written with AI. Use
+  it when AI wrote part of the paper's text, not for language editing.
 - `--kind special-issue,journal-call` limits the kind, and `--venue <entry file
   name>` lists the calls of one venue.
 - The first list comes from the entries: special issues and conference deadlines
-  read on the venue's own pages. Put these first. A row can name several calls;
-  give the one that fits, with its own date. The date shown may be an abstract
-  deadline.
+  read on the venue's own pages, one item per call. Put these first. For each
+  give the title, the venue, the deadline and what is due on it (an abstract, a
+  proposal or the paper), the fee, the AI rule, the venue's page and the date it
+  was read.
+- "No ban or limit recorded" is not a permission: give the policy that follows
+  it (most ask for disclosure), and where no rule was found say so. "Fee: not
+  known" is not free, and a conference also charges for attending.
+- A few entries record their calls in words that cannot be cut into single
+  calls; they follow the list as the entry has them. Give the part that fits.
 - The second list comes from sites that list calls. It holds only calls whose
   venue has an entry, whose journal is at level 1 or above in a national
   register, or whose host is an institution or a society. A copy without that
