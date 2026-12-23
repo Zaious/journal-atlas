@@ -69,11 +69,14 @@ SIGNALS = {
     "norwegian-register": ({"source", "level"}, ("level", {"0", "1", "2", "X"})),
     "cas": ({"source", "zone"}, ("zone", {"1", "2", "3", "4"})),
     "address": ({"source", "kind", "host", "society"}, ("kind", set(verify.ADDRESS_KINDS))),
-    "ror": ({"source", "basis", "id", "name", "domain", "listed_as", "page", "read", "as_of"},
+    "ror": ({"source", "basis", "id", "name", "domain", "host_from", "listed_as", "page", "read", "as_of"},
             ("basis", set(verify.INSTITUTION_BASES))),
 }
 # what a 'ror' signal was matched on, for each basis
 ROR_MATCHED_ON = {"address": "domain", "host-page": "domain", "listed-host": "listed_as"}
+INSTITUTION_HOST = {"ror": True, "host": True, "page": True, "read": True, "why": True}
+_ROR_ID = re.compile(r"0[a-z0-9]{6}[0-9]{2}")
+_HOST = re.compile(r"(?!www\.)(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}")
 VENUE_ISSN = {"name": True, "issn": True, "why": True}
 SOURCE = {"site": True, "role": True, "url": True, "listing": True, "deadline": True, "first_seen": True,
           "read": True, "venue_name": False}
@@ -208,7 +211,7 @@ def _verification(value, where, errors, linked: bool | None) -> None:
 
 def _ror(signal: dict, at: str, errors: list[str]) -> None:
     """An institution of the list: its ROR id and name, and what it was matched on."""
-    if not isinstance(signal.get("id"), str) or not re.fullmatch(r"0[a-z0-9]{6}[0-9]{2}", signal["id"]):
+    if not isinstance(signal.get("id"), str) or not _ROR_ID.fullmatch(signal["id"]):
         errors.append(f"{at}: a 'ror' signal gives the ROR id of the institution")
     if not isinstance(signal.get("name"), str) or not signal["name"]:
         errors.append(f"{at}: a 'ror' signal gives the name of the institution")
@@ -217,6 +220,8 @@ def _ror(signal: dict, at: str, errors: list[str]) -> None:
         other = next(f for f in ROR_MATCHED_ON.values() if f != matched_on)
         if not isinstance(signal.get(matched_on), str) or not signal[matched_on] or other in signal:
             errors.append(f"{at}: a 'ror' signal on the basis '{signal['basis']}' gives '{matched_on}' and not '{other}'")
+    if "host_from" in signal and (signal["host_from"] != "reviewer" or matched_on != "domain"):
+        errors.append(f"{at}: host_from is 'reviewer', on a signal that gives a domain, or absent")
     for field in ("name", "listed_as"):
         _name(signal.get(field), f"{at}.{field}", errors)
     _date(signal.get("as_of"), f"{at}.as_of", errors, optional=True)
@@ -385,7 +390,7 @@ def validate_sites(data) -> list[str]:
 def validate_overrides(data, slugs: set[str]) -> list[str]:
     errors: list[str] = []
     _walk(data, "$", errors)
-    if not _fields(data, {"calls": False, "same_call": False, "venues": False}, "$", errors):
+    if not _fields(data, {"calls": False, "same_call": False, "venues": False, "institution_hosts": False}, "$", errors):
         return errors
     for n, item in enumerate(data.get("venues") or []):
         where = f"$.venues[{n}]"
@@ -396,6 +401,23 @@ def validate_overrides(data, slugs: set[str]) -> list[str]:
             errors.append(f"{where}: issn must be an ISSN (1234-5678)")
         if not isinstance(item.get("why"), str) or not item["why"].strip() or len(item["why"]) > 300:
             errors.append(f"{where}: why must say, in at most 300 characters, where the ISSN was read")
+    hosts: set[str] = set()
+    for n, item in enumerate(data.get("institution_hosts") or []):
+        where = f"$.institution_hosts[{n}]"
+        if not _fields(item, INSTITUTION_HOST, where, errors):
+            continue
+        if not isinstance(item.get("ror"), str) or not _ROR_ID.fullmatch(item.get("ror")):
+            errors.append(f"{where}: ror must be the ROR id of the institution, without the address before it")
+        if not isinstance(item.get("host"), str) or not _HOST.fullmatch(item.get("host")):
+            errors.append(f"{where}: host must be a host in lower case, without 'www.' and without a path")
+        elif item.get("host") in hosts:
+            errors.append(f"{where}: host '{item.get('host')}' is given twice")
+        else:
+            hosts.add(item.get("host"))
+        _url(item.get("page"), f"{where}.page", errors)
+        _date(item.get("read"), f"{where}.read", errors)
+        if not isinstance(item.get("why"), str) or not item.get("why").strip() or len(item.get("why")) > 300:
+            errors.append(f"{where}: why must say, in at most 300 characters, how the page shows that the host is the institution's")
     for n, item in enumerate(data.get("calls") or []):
         where = f"$.calls[{n}]"
         if not _fields(item, OVERRIDE, where, errors):

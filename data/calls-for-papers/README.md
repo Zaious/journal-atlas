@@ -32,7 +32,7 @@ this folder). When the venue behind a standalone call gets an entry later,
 | `calls.json` | The calls, one record each. Written by `skills/journal-atlas/scripts/collect_calls.py`; never edited by hand. `as_of` is the date of the run that wrote it. |
 | `venue-candidates.json` | Journals and conference series that calls name and that have no entry, each with the calls and addresses it was read from, and for a journal what the ISSN spine holds under that name (`verification`). A list for the editors of the entries; nothing creates an entry from it. |
 | `sources.json` | One row per site: when it was last read, whether it let itself be read, how many calls its lists said they had and how many were read. |
-| `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out on request (`remove`), two addresses that are one call (`same_call`), the ISSN of a journal whose name alone does not single it out (`venues`), a page of the host institution that announces the call (`host_page`, with the date it was `read`). The only file here that is edited by hand. |
+| `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out on request (`remove`), two addresses that are one call (`same_call`), the ISSN of a journal whose name alone does not single it out (`venues`), a page of the host institution that announces the call (`host_page`, with the date it was `read`), a host of an institution that the registry does not give (`institution_hosts`). The only file here that is edited by hand. |
 
 ## What a record holds
 
@@ -247,6 +247,14 @@ rules are narrow on purpose:
   a website with no path. An institution whose website is a page on a hosting
   service (`sites.example.com/a-school`) gives no host, so the other pages of
   that service match nothing.
+- The registry does not give every host of an institution. A reviewer can add
+  one in `overrides.json` (`institution_hosts`: the ROR id, the `host`, the
+  `page` that shows it is the institution's, the date it was `read`, and `why`).
+  It counts when a host the registry gives redirects to it, when it redirects
+  to such a host, or when such a host is below it; a site that only looks like
+  the institution's does not. A signal matched on an added host carries
+  `host_from: "reviewer"`. A host the registry already gives is never
+  reassigned: the run says so and leaves it.
 - The address is matched on its host, then on each host above it, and the first
   one the list holds decides. A host that several institutions give (campuses
   of one university) is not matched.
@@ -276,14 +284,19 @@ On 2026-12-22, with the spine built on 2026-07-13 and the ROR dump of
 2026-12-14, the 372 records were: 13 `entry`, 222 `evidence`, 137 `unverified`.
 
 - Of the 222, 17 name a journal found in the spine (13 by name, 4 by name and
-  address). 52 rest on the address of the call's own page: 48 on an
-  institution's host, 4 on the ending of the domain alone; 10 of the 52 name a
+  address). 56 rest on the address of the call's own page: 52 on an
+  institution's host (4 of them on a host a reviewer added), 4 on the ending of
+  the domain alone; 10 of the 56 name a
   journal the spine does not hold or does not single out. 15 rest on a page of
-  the host that a reviewer found, and 138 on the listed host and nothing else.
-  The host's site was searched by hand for all 153 of these on 2026-12-23: a
+  the host that a reviewer found, and 134 on the listed host and nothing else.
+  The host's site was searched by hand on 2026-12-23 for the 153 that then
+  rested on the listed host: a
   page was accepted for 15 and set aside for 4 (one refused reading, one came
   back empty, one was a news item, one address carried a person's name);
-  nothing was found for 134, on 3 of which the site refused reading.
+  nothing was found for 134, on 3 of which the site refused reading. Six of
+  the 134 were checked again the same day because a host was missing from the
+  registry's record of the institution: the own address of 4 is on a host that
+  was then added, and nothing was found for the other 2.
 - Of the 137, 34 name a journal (30 names the spine does not hold, 2 one-word
   names, 2 names shared by two journals) and 103 name none. Of those 103, 80
   have an address that showed nothing (a site of the event's own, a society, a

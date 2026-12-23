@@ -255,6 +255,9 @@ def main(argv: list[str] | None = None) -> int:
     link(records, entries, overrides)
     spine = verify.Spine.open(args.spine)
     institutions = verify.Institutions.open(args.institutions)
+    if institutions:
+        for line in institutions.add_hosts(overrides.get("institution_hosts", [])):
+            print(f"institution host in {OVERRIDES} not added: {line}")
     pages = {o["url"]: {"page": o["host_page"], "read": o.get("read")} for o in overrides.get("calls", []) if o.get("host_page")}
     host_pages = {r["id"]: pages[s["url"]] for r in records for s in r["sources"] if s["url"] in pages}
     verify.verify(records, spine, verify.load_societies(args.societies),

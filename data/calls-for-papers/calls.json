@@ -3481,6 +3481,15 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "address",
+            "id": "02mks6v46",
+            "name": "DePauw University",
+            "domain": "prindleinstitute.org",
+            "host_from": "reviewer",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "02mks6v46",
             "name": "DePauw University",
@@ -8471,6 +8480,15 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "address",
+            "id": "05gxyna29",
+            "name": "Frankfurt School of Finance & Management",
+            "domain": "frankfurt-school.de",
+            "host_from": "reviewer",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "05gxyna29",
             "name": "Frankfurt School of Finance & Management",
@@ -11996,6 +12014,15 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "address",
+            "id": "041akq887",
+            "name": "Universidade Federal de Santa Catarina",
+            "domain": "ufsc.br",
+            "host_from": "reviewer",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "041akq887",
             "name": "Universidade Federal de Santa Catarina",
@@ -14689,6 +14716,15 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05591te55",
+            "name": "Ludwig-Maximilians-Universität München",
+            "domain": "uni-muenchen.de",
+            "host_from": "reviewer",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",

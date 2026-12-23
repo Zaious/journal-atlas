@@ -446,6 +446,60 @@ def test_validator_refuses_a_host_page_without_its_address_or_date(tmp_path, jou
     assert failures >= 1 and any(message in line for line in lines), lines
 
 
+RIVERTON = {"ror": "0cccccc33", "host": "riverton.example", "page": "https://riverton.pages.example/", "read": "2026-12-23",
+            "why": "The host the registry gives redirects to this one."}
+
+
+def test_a_host_a_reviewer_added_to_an_institution(tmp_path, journals, monkeypatch, institutions, capsys):  # noqa: F811
+    rows = [L(url=HOME + "/event/show/302", title="CFP: Colloquium on Hesitation", deadline=dt.date(2027, 3, 2),
+              organizer="Department of Doubt, Riverton College", official_url="https://events.riverton.example/hesitation")]
+    sites = {"philevents": _fake_site(rows=rows)}
+    where = ["--institutions", str(institutions.path)]
+    data, load = _run(tmp_path, journals, monkeypatch, sites, *where)
+    assert verify.rests_on(load("calls.json")["calls"][0]["verification"]) == "listing"
+
+    (data / "overrides.json").write_text(json.dumps({"institution_hosts": [
+        RIVERTON, {**RIVERTON, "host": "somewhere-u.example"}, {**RIVERTON, "ror": "0zzzzzz99", "host": "nobody.example"}]}),
+        encoding="utf-8")
+    capsys.readouterr()
+    _run(tmp_path, journals, monkeypatch, sites, "--no-read", *where)
+    printed = capsys.readouterr().out
+    assert "not added: somewhere-u.example: the list already gives this host (University of Somewhere)" in printed
+    assert "not added: nobody.example: no institution 0zzzzzz99 in the list" in printed
+    found = load("calls.json")["calls"][0]["verification"]
+    assert found["signals"][0] == {
+        "source": "ror", "basis": "address", "id": "0cccccc33", "name": "Riverton College", "domain": "riverton.example",
+        "host_from": "reviewer", "as_of": "2026-12-14"}
+    assert verify.rests_on(found) == "address"
+    assert validate_calls.validate(data, journals, TODAY)[0] == 0
+
+    before = (data / "calls.json").read_text(encoding="utf-8")
+    _run(tmp_path, journals, monkeypatch, sites, "--no-read")
+    assert (data / "calls.json").read_text(encoding="utf-8") == before
+
+
+def test_a_host_the_registry_gives_is_not_marked_as_added(institutions):
+    institutions.add_hosts([RIVERTON])
+    signals = verify.institution_signals({"official_url": "https://uni-somewhere.example/x"}, institutions)
+    assert signals and "host_from" not in signals[0]
+
+
+@pytest.mark.parametrize("items, message", [
+    ([{**RIVERTON, "ror": "https://ror.org/0cccccc33"}], "ror must be"),
+    ([{**RIVERTON, "host": "www.riverton.example"}], "host must be"),
+    ([{**RIVERTON, "host": "riverton.example/events"}], "host must be"),
+    ([RIVERTON, RIVERTON], "given twice"),
+    ([{**RIVERTON, "why": " "}], "why must say"),
+    ([{**RIVERTON, "read": "yesterday"}], "read"),
+    ([{k: v for k, v in RIVERTON.items() if k != "page"}], "page"),
+])
+def test_validator_refuses_an_institution_host_that_is_not_shown(tmp_path, journals, monkeypatch, items, message):  # noqa: F811
+    data, _ = _run(tmp_path, journals, monkeypatch, {"philevents": _fake_site(rows=ROWS)})
+    (data / "overrides.json").write_text(json.dumps({"institution_hosts": items}), encoding="utf-8")
+    failures, lines = validate_calls.validate(data, journals, TODAY)
+    assert failures >= 1 and any(message in line for line in lines), lines
+
+
 def test_a_reviewer_s_issn_settles_a_shared_name(tmp_path, journals, monkeypatch, spine):  # noqa: F811
     rows = [L(url=HOME + "/event/show/401", title="CFP: Winter Light - Special Issue of Northern Letters",
               listing="publication", deadline=dt.date(2027, 2, 1))]
