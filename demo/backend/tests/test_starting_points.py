@@ -156,9 +156,16 @@ def read_topics(monkeypatch, text, start="direction", **answer):
 
 
 @pytest.mark.parametrize("guess", [["Philosophical Thought and Analysis"], ["Free Will and Agency", "Philosophy, Ethics, and Existentialism"]])
-def test_a_short_direction_is_searched_by_the_subject_it_names(monkeypatch, guess):
+def test_a_direction_is_searched_by_the_subject_it_names_too(monkeypatch, guess):
     topics, slugs = read_topics(monkeypatch, "心靈哲學", topics=guess, subject_names=["philosophy of mind"])
-    assert topics == ["philosophy of mind"] and "mind-and-language" in slugs[:3]
+    assert topics == guess + ["philosophy of mind"]
+    assert {"philosophical-psychology", "mind-and-language", "synthese"} & set(slugs[:4])
+
+
+def test_the_subject_does_not_push_out_the_topics_that_were_read(monkeypatch):
+    listed = ["E-Learning and Knowledge Management", "Online and Blended Learning", "Digital Education and Society"]
+    _, slugs = read_topics(monkeypatch, "數位學習", topics=listed, subject_names=["digital learning"])
+    assert "learning-media-and-technology" in slugs[:3] and "information-technology-and-libraries" not in slugs[:5]
 
 
 def test_a_longer_direction_keeps_its_topics_and_adds_the_subject(monkeypatch):
@@ -180,3 +187,8 @@ def test_a_paper_keeps_the_topics_that_were_read(monkeypatch):
 def test_a_length_in_zi_of_an_english_manuscript_is_in_words(languages, words, chars):
     paper = main.paper_input.read_answer({**NLP, "character_count": 7000, "manuscript_languages": languages}).paper
     assert (paper.word_count, paper.character_count) == (words, chars)
+
+
+@pytest.mark.parametrize("text, words", [("全文約 7,000 字，以英文撰寫", 7000), ("全文約 7,000 字", None), ("7,000 字，研究英文教學", None)])
+def test_the_text_says_the_unit_when_the_model_names_no_language(text, words):
+    assert main.paper_input.read_answer({**NLP, "character_count": 7000}, text).paper.word_count == words
