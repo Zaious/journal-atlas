@@ -335,12 +335,37 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
     )
 
 
+# A name that stands for more topics than this is said of many settings
+# ("generative AI" is in education, health care, law and games).
+PRECISE = 2
+ONE_SUBJECT_CHARS = 40
+
+
+def direction_topics(reading: Reading, text: str) -> list[str]:
+    """The topics of a direction, with the subjects it names.
+
+    A short direction often names a subject that no topic on the list is called
+    after, and a model asked for the nearest name picks another one each time:
+    philosophy of mind became free will, then philosophical thought. The entries'
+    keywords know the subject, so its own name is used when they place it."""
+    named = fit_score.Paper(topics=reading.subject_names[:3])
+    fit_score.expand_topics(named, [e.data for e in the_corpus().entries if e.parsed], TOPIC_WORDS)
+    precise = [name for name, topics in named.topic_aliases.items() if len(topics) <= PRECISE]
+    if len(precise) == len(reading.subject_names) == 1 and len(text.strip()) <= ONE_SUBJECT_CHARS:
+        return precise  # the text is this subject and nothing else
+    have = {t.casefold() for t in reading.paper.topics}
+    return reading.paper.topics + [name for name in precise if name.casefold() not in have]
+
+
 async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper") -> Reading:
     reading = paper_input.read_answer(
         await provider.extract(_build_extraction_prompt(freeform_text, start), PAPER_SCHEMA))
     if reading.budget is None and money.says_no_budget(freeform_text):
         budget = money.read_budget(0, None)
         reading = replace(reading, budget=budget, paper=replace(reading.paper, apc_budget=budget["usd"]))
+    if start == "direction":
+        topics = await asyncio.to_thread(direction_topics, reading, freeform_text)
+        reading = replace(reading, paper=replace(reading.paper, topics=topics))
     # A method the text does not word is a guess about a paper that does not exist.
     if start == "direction" and "methodology_as_written" not in reading.stated:
         return replace(reading, paper=replace(reading.paper, methodology=None), method_as_written=None)

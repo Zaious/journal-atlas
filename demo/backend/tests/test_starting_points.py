@@ -148,3 +148,35 @@ def test_a_budget_the_model_did_read_stands(monkeypatch):
 
 def test_what_rules_venues_out_has_to_be_answered():
     assert {"word_count", "character_count", "budget_amount", "irb", "venue_type"} <= set(main.PAPER_SCHEMA["required"])
+
+
+def read_topics(monkeypatch, text, start="direction", **answer):
+    evs = recommend(monkeypatch, Fake({**NLP, **answer}), text, start=start, skip_clarify=True)
+    return stage(evs, "parsing")["paper"]["topics"], [c["slug"] for c in stage(evs, "screening")["candidates"]]
+
+
+@pytest.mark.parametrize("guess", [["Philosophical Thought and Analysis"], ["Free Will and Agency", "Philosophy, Ethics, and Existentialism"]])
+def test_a_short_direction_is_searched_by_the_subject_it_names(monkeypatch, guess):
+    topics, slugs = read_topics(monkeypatch, "心靈哲學", topics=guess, subject_names=["philosophy of mind"])
+    assert topics == ["philosophy of mind"] and "mind-and-language" in slugs[:3]
+
+
+def test_a_longer_direction_keeps_its_topics_and_adds_the_subject(monkeypatch):
+    topics, _ = read_topics(monkeypatch, "Philosophy of mind and how machine translation changes what we call understanding",
+                            subject_names=["philosophy of mind", "machine translation"])
+    assert topics == NLP["topics"] + ["philosophy of mind"]
+
+
+def test_a_name_said_of_many_settings_is_not_searched_for(monkeypatch):
+    listed = ["Digital Economy and Work Transformation", "Artificial Intelligence Applications"]
+    assert read_topics(monkeypatch, "生成式 AI", topics=listed, subject_names=["generative AI"])[0] == listed
+
+
+def test_a_paper_keeps_the_topics_that_were_read(monkeypatch):
+    assert read_topics(monkeypatch, "心靈哲學", "paper", subject_names=["philosophy of mind"])[0] == NLP["topics"]
+
+
+@pytest.mark.parametrize("languages, words, chars", [(["English"], 7000, None), (["Chinese"], None, 7000), (None, None, 7000)])
+def test_a_length_in_zi_of_an_english_manuscript_is_in_words(languages, words, chars):
+    paper = main.paper_input.read_answer({**NLP, "character_count": 7000, "manuscript_languages": languages}).paper
+    assert (paper.word_count, paper.character_count) == (words, chars)
