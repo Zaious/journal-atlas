@@ -710,6 +710,15 @@ DIRECTION_NOTE = (
     ", unless the author wants journals only.\n\n")
 
 
+NO_TOPIC_NOTE = (
+    "None of these candidates matches the subject: they only passed the limits, and their order "
+    "says nothing about fit. So do not recommend one and name no top pick. Say in the first "
+    "sentence that no venue here matches the subject. Then, for at most two of them, say in one "
+    "sentence each what the entry records that bears on this paper, if anything does, and end with "
+    "what to change in the description to search again (a wider or a neighbouring subject). "
+    "Keep it under 150 words")
+
+
 def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore],
                            reading: Reading | None = None, fallbacks: list[tuple] = (),
                            language: str | None = None, start: StartingPoint = "paper") -> str:
@@ -750,6 +759,7 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
                 + _warning_lines(explain.reader_warnings(paper, entry, js))
                 + _cost_line(js) + f"\n{explain.policy_digest(entry)}"
                 for entry, js, source, why in fallbacks))
+    no_topic = bool(paper.topics) and all(fit_score.topic_basis(paper, c) != fit_score.TOPIC_MATCH for c in candidates)
     contract_block = f"{CONSUMPTION_CONTRACT}\n\n---\n\n" if CONSUMPTION_CONTRACT else ""
     before = (
         "You are the Journal Atlas skill. Follow the rules below when citing "
@@ -767,7 +777,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
     after = (
         fallback_block + "\n\n---\n\n" + explain.SHOWN_RULE +
         "When you name a venue that has a WARNING line, tell the reader what it warns of.\n\n"
-        + (DIRECTION_NOTE if direction else "") +
+        + (DIRECTION_NOTE if direction else "")
+        + (NO_TOPIC_NOTE if no_topic else
         "Write: (1) your top pick with specific reasoning drawn from that journal's "
         "actual reviewer-culture/framing/sensitive-topics content, (2) 1-2 runners-up "
         "and why they rank below the top pick — but where a candidate is marked TIED, "
@@ -778,7 +789,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         "suggestion if the top pick doesn't work out, chosen only from the candidates"
         + (" and the fallback venues above" if fallbacks else " above") +
         "; name no other venue anywhere in your answer. Keep it under 400 words"
-        + (" (about 700 Chinese characters)." if language == "zh-Hant" else ".") + style_rule(language)
+        + (" (about 700 Chinese characters)" if language == "zh-Hant" else ""))
+        + "." + style_rule(language)
     )
     # What the visitor wrote is not counted: a long description must not cost
     # the entries their evidence.

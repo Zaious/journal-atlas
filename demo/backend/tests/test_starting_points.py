@@ -52,6 +52,21 @@ def test_a_subject_the_entries_call_something_else_is_found(monkeypatch, topic, 
     assert venue in [c["slug"] for c in found] and {c["topic_basis"] for c in found} == {"match"}
 
 
+def test_a_paper_that_matches_nothing_is_not_recommended_as_usual(monkeypatch):
+    provider = Recording({**NLP, "topics": ["zzz nothing here"]})
+    evs = recommend(monkeypatch, provider, skip_clarify=True)
+    # Each card says so, which is what puts the page's notice above the list.
+    assert {c["topic_basis"] for c in stage(evs, "screening")["candidates"]} <= {"none", "no-data"}
+    assert main.NO_TOPIC_NOTE in provider.prompt and "your top pick with" not in provider.prompt
+
+
+def test_in_a_paper_too_the_venues_that_match_come_first(monkeypatch):
+    provider = Recording({**NLP, "topics": ["Philosophy of mind", "zzz nothing here"]})
+    first = stage(recommend(monkeypatch, provider, skip_clarify=True), "screening")["candidates"][0]
+    assert first["topic_basis"] == "match"
+    assert main.NO_TOPIC_NOTE not in provider.prompt and "your top pick with" in provider.prompt
+
+
 @pytest.mark.parametrize("wanted,kind", [("journals", "journal"), ("conferences", "conference")])
 def test_a_direction_keeps_to_the_kind_the_author_named(monkeypatch, wanted, kind):
     evs = recommend(monkeypatch, Fake({**NLP, "venue_type": wanted}), start="direction", skip_clarify=True)
