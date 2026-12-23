@@ -24,6 +24,8 @@ The checks, and nothing beyond them:
     (.edu, .edu.xx, .ac.xx), on a host that one institution of the list cut
     from the Research Organization Registry gives as its own, or on the domain
     of a society in references/societies/.
+    A host the registry leaves out can be added in overrides.json
+    (`institution_hosts`); a signal matched on one says so (`host_from`).
   * For a call whose listing names a host, whether that name holds the full
     name of one institution of that list. This is what the listing says and
     not what the venue's own page shows; the signal says so (`listed-host`).
@@ -241,6 +243,8 @@ class Institutions:
         self.path = path
         self.released = data.get("released")
         self._hosts: dict[str, list[dict]] = {}
+        self._orgs = {org["id"]: org for org in data.get("organizations") or []}
+        self.added: set[str] = set()
         self._names: dict[str, dict[str, dict]] = {}
         for org in data.get("organizations") or []:
             for host in org.get("hosts") or []:
@@ -256,6 +260,20 @@ class Institutions:
         if path is None or not Path(path).is_file():
             return None
         return cls(json.loads(Path(path).read_text(encoding="utf-8")), Path(path))
+
+    def add_hosts(self, items: list[dict]) -> list[str]:
+        """Add the hosts a reviewer gave (`ror`, `host`); returns why any of them was not added."""
+        refused = []
+        for item in items:
+            org, host = self._orgs.get(item["ror"]), item["host"]
+            if org is None:
+                refused.append(f"{host}: no institution {item['ror']} in the list")
+            elif host in self._hosts:
+                refused.append(f"{host}: the list already gives this host ({self._hosts[host][0]['name']})")
+            else:
+                self._hosts[host] = [org]
+                self.added.add(host)
+        return refused
 
     def by_address(self, address: str | None) -> tuple[dict, str] | None:
         """(the institution, its host) when the address is on a host one institution gives as its own.
@@ -316,6 +334,8 @@ def institution_signals(record: dict, institutions: Institutions | None, before:
                                 ("listed-host", institutions.by_listing(listed), "listed_as")):
         if found:
             signal = {"source": "ror", "basis": basis, "id": found[0]["id"], "name": found[0]["name"], field: found[1]}
+            if field == "domain" and found[1] in institutions.added:
+                signal["host_from"] = "reviewer"
             if basis == "host-page":
                 signal.update(page=page, read=host_page.get("read"))
             if institutions.released:

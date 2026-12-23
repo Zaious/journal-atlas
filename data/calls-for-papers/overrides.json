@@ -318,5 +318,35 @@
       ],
       "why": "Same call on two sites: same deadline, and the address given is the journal's; one title puts the journal's name in front."
     }
+  ],
+  "institution_hosts": [
+    {
+      "ror": "05gxyna29",
+      "host": "frankfurt-school.de",
+      "page": "https://fs.de/",
+      "read": "2026-12-23",
+      "why": "The host the registry gives, fs.de, redirects to www.frankfurt-school.de, the school's website."
+    },
+    {
+      "ror": "05591te55",
+      "host": "uni-muenchen.de",
+      "page": "https://www.uni-muenchen.de/",
+      "read": "2026-12-23",
+      "why": "Another domain of the university: its root redirects to www.lmu.de, the host the registry gives, and the department sites tried on it redirect to their pages on lmu.de."
+    },
+    {
+      "ror": "041akq887",
+      "host": "ufsc.br",
+      "page": "https://ufsc.br/",
+      "read": "2026-12-23",
+      "why": "The university's own domain. The registry gives only the host of its English pages, en.ufsc.br, which is below it."
+    },
+    {
+      "ror": "02mks6v46",
+      "host": "prindleinstitute.org",
+      "page": "https://www.depauw.edu/academics/centers/prindle/",
+      "read": "2026-12-23",
+      "why": "The site of an institute of the university: the institute's address on depauw.edu, the host the registry gives, redirects to it."
+    }
   ]
 }
