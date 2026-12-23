@@ -34,7 +34,7 @@ export interface Terms {
   fee: { pay: "yes" | "no" | null; route: "open" | "subscription" | null; open_access: string | null; submission: string | null; page: string | null; asks_to_submit: boolean | null };
   words: number | null;
   characters: number | null;
-  ai_text: "banned" | "limited" | null;
+  ai_text: "banned" | "editing_only" | "limited" | null;
   /** What the entry says about AI; null when it records no rule. */
   ai_policy: string | null;
 }

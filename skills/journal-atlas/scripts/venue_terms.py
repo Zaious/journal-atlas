@@ -85,7 +85,7 @@ def terms_of(path: Path) -> dict:
         "fee": fee_terms(conditions, journal),
         "words": conditions["word_limit"],
         "characters": conditions["character_limit"],
-        "ai_text": conditions["ai_text_rule"],  # "banned", "limited" or None: not stated
+        "ai_text": conditions["ai_text_rule"],  # "banned", "editing_only", "limited" or None: not stated
         "ai_policy": conditions["ai_policy"],  # what the entry says about AI; None: no rule on record
     }
 

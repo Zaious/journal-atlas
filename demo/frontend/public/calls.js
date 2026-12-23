@@ -93,7 +93,7 @@
     var inTab = { journals: 0, conferences: 0 }, inArea = { "": 0 };
     rows.forEach(function (r) {
       var d = r.li.dataset, ok = words.every(function (w) { return r.text.indexOf(w) >= 0; }) && d.d <= last;
-      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!free || d.pay === "no") && (!noban || d.ai !== "banned");
+      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!free || d.pay === "no") && (!noban || d.ai !== "banned" && d.ai !== "editing_only");
       if (ok && r.tab === tab) {
         inArea[""]++;
         inArea[d.a] = (inArea[d.a] || 0) + (d.a ? 1 : 0);

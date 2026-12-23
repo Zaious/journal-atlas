@@ -297,7 +297,7 @@ def conditions(journal: dict, content: str) -> dict:
             r"\W*(?:no\b|none\b)", fit_score.table_cell(content, r"Submission fee\b") or "", re.I) else None,
         "fee_cover": journal.get("fee_cover"),  # who may pay it instead of the author
         "word_limit": journal.get("word_limit"), "character_limit": journal.get("character_limit"),
-        # "banned", "limited", or None: the entry records neither. None is not a permission, and it is not "no policy":
+        # "banned", "editing_only", "limited", or None: the entry records none of them. None is not a permission, and it is not "no policy":
         # most such venues ask for disclosure, which `ai_policy` says in the entry's words (None: no rule was found).
         "ai_text_rule": journal.get("ai_text_rule"),
         "ai_policy": _ai_policy(content),

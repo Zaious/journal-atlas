@@ -48,5 +48,5 @@ def test_imprints_count_as_their_publisher(cell, name):
 def test_the_entries_give_all_three_answers():
     assert len(TERMS) > 800
     assert {t["fee"]["pay"] for t in TERMS.values()} == {"yes", "no", None}
-    assert {t["ai_text"] for t in TERMS.values()} == {"banned", "limited", None}
+    assert {t["ai_text"] for t in TERMS.values()} == {"banned", "editing_only", "limited", None}
     assert TERMS["the-review-of-economic-studies"]["fee"]["pay"] == "yes"
