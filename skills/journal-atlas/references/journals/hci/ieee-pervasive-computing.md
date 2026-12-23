@@ -55,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | 1 open call: Real World Deployment (title and abstract by 15 January 2027; full manuscript by 22 January 2027) ([call 1](https://www.computer.org/digital-library/magazines/pc/cfp-real-world-deployment), read 2026-12-23) |
 
 ---
 
@@ -262,3 +262,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 1 open call read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |

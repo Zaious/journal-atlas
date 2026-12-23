@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 13 open calls: Digital Advances in Binocular Vision and Eye Movement Assessment (31 December 2026); Eye Movements and Reading Comprehension (20 January 2027); The Observing Infant: Eye-Tracking Insights into Early Cognitive and Social Development (20 January 2027); Eye Tracking in Language and Context (20 January 2027); The Future Challenges of Eye Tracking Technologies (20 February 2027); Large Language Models and Eye Tracking (20 February 2027); Eye Tracking in Teaching and Education (20 February 2027); Eye-Tracking in Behavioral Decision Making (20 March 2027); Eye Movements in Patients with Brain Injuries (20 April 2027); The Application of Eye Tracking in Color Vision (20 April 2027); Eye Tracking Techniques and Applications (20 May 2027); Eye Tracking in the Age of AI: Explainability, Prediction, and Applications (20 May 2027); Insights from Eye-Tracking on Second Language Learning and Processing (20 June 2027) ([call 1](https://www.mdpi.com/journal/jemr/special_issues/CTGQS6YRU5); [call 2](https://www.mdpi.com/journal/jemr/special_issues/W3C9I41188); [call 3](https://www.mdpi.com/journal/jemr/special_issues/061W4SZOEP); [call 4](https://www.mdpi.com/journal/jemr/special_issues/98CP8080JD); [call 5](https://www.mdpi.com/journal/jemr/special_issues/9R165KN61J); [call 6](https://www.mdpi.com/journal/jemr/special_issues/1F6XR68V6E); [call 7](https://www.mdpi.com/journal/jemr/special_issues/IMMD2YHCA0); [call 8](https://www.mdpi.com/journal/jemr/special_issues/TZOBF9PFHA); [call 9](https://www.mdpi.com/journal/jemr/special_issues/ZX60D1T60I); [call 10](https://www.mdpi.com/journal/jemr/special_issues/2CA9GL79O0); [call 11](https://www.mdpi.com/journal/jemr/special_issues/MZKNV0WMBG); [call 12](https://www.mdpi.com/journal/jemr/special_issues/7NX3D3I604); [call 13](https://www.mdpi.com/journal/jemr/special_issues/4EF19AE1ZA), read 2026-12-23) |
 
 ---
 
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; publisher and home page corrected to MDPI. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 13 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |

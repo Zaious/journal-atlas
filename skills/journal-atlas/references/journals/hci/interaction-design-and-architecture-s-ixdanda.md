@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 4 open calls: From education to societal wellbeing for all: governing the disruptive and transformative power of AI (15 January 2027); Teaching Design After Generative AI: Rethinking Knowledge, Skills, and Pedagogy (21 February 2027); Designing Inclusive Futures: Accessibility, Human-Centred Technologies, Inclusive Communication and Education (15 June 2027); Beyond Human Measures: Rethinking Boundaries in More-than-Human Design (20 September 2027) ([call 1](https://ixdea.org/from-education-to-societal-wellbeing-for-all-governing-the-disruptive-and-transformative-power-of-ai/); [call 2](https://ixdea.org/teaching-design-after-generative-ai-rethinking-knowledge-skills-and-pedagogy/); [call 3](https://ixdea.org/designing-inclusive-futures-accessibility-human-centred-technologies-inclusive-communication-and-education/); [call 4](https://ixdea.org/beyond-human-measures-rethinking-boundaries-in-more-than-human-design/), read 2026-12-23). A separate call asks guest editors for proposals for 2028 issues |
 
 ---
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission language added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; "no APC" corrected in the positioning text. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 4 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
