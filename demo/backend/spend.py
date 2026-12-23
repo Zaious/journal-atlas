@@ -44,7 +44,7 @@ LONG_PROMPT = {"claude-haiku-5-5": (100_000, 5)}
 # A model that is not in the table is counted at a high price, never at none.
 UNKNOWN = (10.00, 12.50, 1.00, 50.00)
 
-RESERVE = 0.15        # the most one recommendation costs: about 50,000 tokens in, 2,048 out
+RESERVE = 0.20        # above the most one recommendation costs: about 60,000 tokens in, 2,048 out
 FIRST_GUESS = 0.11    # a recommendation, until some have been measured
 DAY_SHARES = 3
 HOLD_SECONDS = 600    # a search that never reported its end

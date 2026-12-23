@@ -180,14 +180,24 @@ makes a correctly-streaming backend look like it hangs. See
 
 Every `/api/recommend` is two LLM calls carrying text the caller chose, paid
 for by whoever's key is in `.env`. Unprotected, that is a free LLM proxy with
-an unbounded bill. Three layers, in
-[`backend/ratelimit.py`](backend/ratelimit.py), each failing differently:
+an unbounded bill. Four layers, in
+[`backend/ratelimit.py`](backend/ratelimit.py) and
+[`backend/spend.py`](backend/spend.py), each failing differently:
 
 | Control | What it bounds | Default | Env var |
 |---|---|---|---|
 | Input size caps | The cost of **one** request | 12,000 chars description / 2,000 answer / 20,000 follow-up context | — (constants in `main.py`) |
 | Per-client rate limit | Casual repeated use | 10/hour, 30/day | `RATE_LIMIT_PER_HOUR`, `RATE_LIMIT_PER_DAY` |
-| Global daily cap | **The bill** | 250 requests/day | `GLOBAL_DAILY_LIMIT` |
+| Global daily cap | A day's requests | 250 requests/day | `GLOBAL_DAILY_LIMIT` |
+| Monthly spending cap (Anthropic only) | **The bill** | US$100 a month, and US$10 for the calls search when it has its own key | `MONTHLY_BUDGET_USD`, `CALLS_MONTHLY_BUDGET_USD` |
+
+The spending cap adds up the token counts the API returns, at the list prices
+in `spend.py`, and keeps the total in `spend.json` beside `USAGE_FILE` (without
+that setting it is lost on a restart). A search starts only if the most it can
+cost still fits. One day may use at most three times an even share of what is
+left of the month. The page shows about how many searches are left, from the
+same ledger. It counts this app's calls only, and a call the SDK retries after
+a timeout is counted once.
 
 The input of a recommendation is held to a budget. The prompt that writes the
 answer has at most 120,000 characters besides what the visitor wrote
@@ -214,10 +224,9 @@ recommendations. Check the real number before raising the cap here; raising it
 past what the provider allows only converts a readable refusal into an error.
 
 The size caps come first deliberately: rate limits are useless if a single
-request can carry 500 KB into a prompt. The global cap comes last and matters
-most — it is the only one that holds regardless of how requests are spread
-across clients, so it is what actually turns an unbounded bill into a bounded
-one. When it trips the demo stops calling the provider and says so, pointing
+request can carry 500 KB into a prompt. The two global caps come last and matter
+most: they hold regardless of how requests are spread across clients, so they
+are what turns an unbounded bill into a bounded one. When either trips the demo stops calling the provider and says so, pointing
 at the skill, which runs locally with no such limit.
 
 `/api/coverage` and `/api/health` are not counted: they cost nothing, and

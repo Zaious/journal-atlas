@@ -381,6 +381,13 @@ its journal or host could be checked, with every source it was read on; calls ar
 never scored or mixed into the ranking. The page states the date the data was
 read and promises no update schedule.*
 
+*2026-12-23: the button row shows how many free searches are left this month,
+read from the ledger that also stops them (`demo/backend/spend.py`: the usage
+the API reports, at list price, against a monthly cap). When they are used up
+the page keeps the text and offers the skill with the request ready to paste,
+the calls list and the entries. The recommendation carries a line saying AI
+wrote it.*
+
 - Hero: kicker, a one-line hook, one sentence, the paste box with a solid
   primary button ("Find my journal") and a secondary one ("Install the skill"),
   and on the right a real screening result in a browser frame with a caption

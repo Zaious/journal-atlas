@@ -60,10 +60,10 @@ def test_cost_is_the_reported_tokens_at_list_price():
 
 def test_searches_stop_before_the_cap_and_come_back_the_next_month():
     ledger = spend.Ledger(10)
-    ledger.add(9.8, JAN_1 + 30 * DAY)
+    ledger.add(9.75, JAN_1 + 30 * DAY)
     assert ledger.refusal(JAN_1 + 30 * DAY) is None
     token = ledger.hold(JAN_1 + 30 * DAY)
-    # One is running and may cost 0.15: another does not fit.
+    # One is running and may cost 0.20: another does not fit.
     refusal = ledger.refusal(JAN_1 + 30 * DAY)
     assert refusal.code == "budget_month" and refusal.as_json()["retry_after_minutes"] == 1441
     ledger.release(token)
@@ -81,7 +81,7 @@ def test_no_run_of_searches_passes_the_cap():
         while ledger.refusal(JAN_1 + day * DAY) is None:
             ledger.add(0.14, JAN_1 + day * DAY)
             total, searches = total + 0.14, searches + 1
-    assert 4.7 < total <= 5
+    assert 4.6 < total <= 5
 
 
 def test_one_busy_day_cannot_use_up_the_month():
