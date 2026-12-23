@@ -153,6 +153,20 @@ def test_a_refusal_is_final(answer):
     assert web.asked.count(HOME + "/publicationCfps") == 1  # asked once, not again
 
 
+@pytest.mark.parametrize("path, allowed", [
+    ("/journal/1/collections?filter=Open", True), ("/journal/1/figures", False), ("/other", False), ("/", True), ("/about/x", True),
+])
+def test_robots_wildcards_and_the_longest_rule(path, allowed):
+    rules = ("User-agent: *\nDisallow: /\nAllow: /$\nAllow: /about\nAllow: /journal*\nDisallow: /journal/*/figures\n"
+             "\nUser-agent: OtherBot\nDisallow: /\n")
+    assert fetch.robots_allow(rules, "https://example.org" + path) is allowed
+
+
+def test_robots_rules_that_name_this_reader_come_first():
+    rules = f"User-agent: *\nAllow: /\n\nUser-agent: OtherBot\nUser-agent: {fetch.USER_AGENT.split('/')[0]}\nDisallow: /\n"
+    assert not fetch.robots_allow(rules, "https://example.org/a")
+
+
 def test_a_refused_robots_file_closes_the_site():
     f, web, _ = reader({HOME + "/robots.txt": (403, "Forbidden")})
     with pytest.raises(fetch.Refused):

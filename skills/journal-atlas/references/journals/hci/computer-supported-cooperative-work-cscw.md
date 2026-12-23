@@ -63,7 +63,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 28 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | No open call with a closing date. Six standing collections take papers at any time: five debate collections, for papers on their debate topic, and ECSCW contributions, for papers to be presented at the ECSCW conference ([source](https://link.springer.com/journal/10606/collections?filter=Open), read 2026-12-23) |
 
 ---
 
@@ -272,3 +272,4 @@
 | 2026-12-19 | Added a link to the new ECSCW conference entry, whose journal-track papers are published here (batch 10). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; contradiction inside the entry settled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: the publisher's page of calls read; none open with a closing date. | @Zaious (AI-assisted) |

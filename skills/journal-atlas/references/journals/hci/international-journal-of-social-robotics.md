@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 121 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 9 open calls: Social Robotics and Embodied AI: New Frontiers in Remote Presence and Human-Robot Interaction (31 January 2027); Interactive and Adaptive AI for Human-Centered Social Robotics (31 January 2027); Towards Ethical Deception in HRI (19 February 2027); Multi-Agentic Systems in Human-Robot Interaction: Challenges and Opportunities (28 February 2027); Safe and Social: Foundations of Trustworthy Human-Robot Interaction in the Age of AI (1 March 2027); Creative Robotics (21 March 2027); Biomachinic Touch (28 March 2027); Toward Sustainable Social Robotics: Ecological and Social Pathways for Responsible Socio-Technical Systems (31 May 2027); Failing Forward: Design and Deployment Lessons from Real-World Human-Robot Interaction (1 June 2027) ([call 1](https://link.springer.com/collections/jdhbbejeeb); [call 2](https://link.springer.com/collections/hbffagjiag); [call 3](https://link.springer.com/collections/eebaajcfea); [call 4](https://link.springer.com/collections/cjiaigchbd); [call 5](https://link.springer.com/collections/gfjaihiifa); [call 6](https://link.springer.com/collections/cabbdjbcib); [call 7](https://link.springer.com/collections/hjciffabjb); [call 8](https://link.springer.com/collections/bdghhhajae); [call 9](https://link.springer.com/collections/efjdefgdef), read 2026-12-23). One more collection, Human-mediated Robot Autonomy, takes papers with no closing date |
 
 ---
 
@@ -273,3 +273,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 9 open calls read on the publisher's own pages. | @Zaious (AI-assisted) |
