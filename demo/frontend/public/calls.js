@@ -62,9 +62,16 @@
   var plain = function (s) { return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
   var rows = Array.prototype.filter.call(document.querySelectorAll(".call-list > li"), function (li) {
     if (li.dataset.d >= now) return true;
+    // An entry can record later dates in its text; only the "next" one is over.
+    if ("entry" in li.dataset) {
+      li.querySelector(".call-deadline").hidden = true;
+      li.querySelector(".call-ics").hidden = true;
+      return true;
+    }
     li.remove();
     return false;
-  }).map(function (li) { return { li: li, text: plain(li.textContent), topics: (li.dataset.t || "").split("|") }; });
+  }).map(function (li) { return { li: li, folded: !!li.closest("details"), text: plain(li.textContent), topics: (li.dataset.t || "").split("|") }; });
+  var folded = el("calls-unchecked"), all = rows.filter(function (r) { return !r.folded; }).length;
   function apply() {
     var words = plain(el("calls-q").value).split(/\s+/).filter(Boolean);
     var kind = el("calls-kind").value, topic = el("calls-topic").value, within = Number(el("calls-within").value);
@@ -74,14 +81,20 @@
       d.setDate(d.getDate() + within);
       last = iso(d);
     }
-    var shown = 0;
+    var shown = 0, under = 0;
     rows.forEach(function (r) {
       var ok = words.every(function (w) { return r.text.indexOf(w) >= 0; }) &&
         (!kind || r.li.dataset.k === kind) && r.li.dataset.d <= last && (!topic || r.topics.indexOf(topic) >= 0);
       r.li.hidden = !ok;
-      if (ok) shown++;
+      if (ok && r.folded) under++;
+      else if (ok) shown++;
     });
-    el("calls-count").textContent = form.dataset.count.replace("{n}", shown).replace("{all}", rows.length);
+    el("calls-count").textContent = form.dataset.count.replace("{n}", shown).replace("{all}", all);
+    folded.querySelector("summary").textContent = folded.dataset.count.replace("{n}", under);
+    folded.hidden = !under;
+    ["from-venues", "from-sites"].forEach(function (id) {
+      el(id).hidden = !el(id).nextElementSibling.querySelector("li:not([hidden])");
+    });
     el("calls-none").hidden = shown > 0;
     var query = new URLSearchParams();
     FIELDS.forEach(function (f) { if (el("calls-" + f).value) query.set(f, el("calls-" + f).value); });

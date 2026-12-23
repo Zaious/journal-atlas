@@ -6,11 +6,15 @@ dates (QUERY_SCHEMA); what matches is decided here, so the same reading always
 gives the same list. The page holds the records itself (/calls/data.json, built
 from the same file), so this module answers with ids.
 
+The entries record special issues and deadlines too, read on the venues' own
+pages. query_calls.py finds those, for this module and for the skill alike.
+
 Calls are not scored and never enter the ranking of venues.
 """
 
 from __future__ import annotations
 
+import functools
 import json
 import re
 import sys
@@ -18,6 +22,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 import providers
+import query_calls  # main.py or conftest.py put its folder on the path
 from paper_input import UNREADABLE, read_list, read_text, unquote
 
 CALLS_PATH = Path(__file__).resolve().parents[2] / "data" / "calls-for-papers" / "calls.json"
@@ -36,20 +41,26 @@ MAX_RELATED = 5
 
 
 def _label(topic: str) -> str:
-    return re.sub(r", miscellaneous$", "", topic.strip().lower())
+    """One name for "Ethics, Miscellaneous", "ethics" and "3. Ethics"."""
+    return re.sub(r"^\d+[.)]\s*|, miscellaneous$", "", topic.strip().lower())
 
 
-def load(path: Path = CALLS_PATH) -> list[dict]:
-    """The calls whose venue or host could be checked; the rest are only counted."""
+def load(path: Path = CALLS_PATH) -> tuple[list[dict], list[dict]]:
+    """The calls with a deadline: those whose venue or host could be checked,
+    and those behind which nothing was found. The page folds the second away."""
     try:
         calls = json.loads(path.read_text(encoding="utf-8"))["calls"]
     except (OSError, ValueError, KeyError) as exc:
         print(f"warning: no calls for papers: {type(exc).__name__}", file=sys.stderr)
-        return []
-    return [c for c in calls if c["verification"]["status"] in ("entry", "evidence") and c.get("deadline")]
+        return [], []
+    halves: tuple[list[dict], list[dict]] = ([], [])
+    for c in calls:
+        if c.get("deadline"):
+            halves[c["verification"]["status"] not in ("entry", "evidence")].append(c)
+    return halves
 
 
-CALLS = load()
+CALLS, UNCHECKED = load()
 LABELS = sorted({_label(t) for c in CALLS for t in c["topics"]} - NOT_A_SUBJECT)
 
 
@@ -79,7 +90,7 @@ QUERY_SCHEMA = {
     "type": "object",
     "properties": {
         "labels": {"type": "array", "items": {"type": "string"}, "description": "Every label from the provided list that the wanted subject falls under, copied verbatim. Leave out labels that are only loosely related. Empty if the sentence names no subject."},
-        "title_words": {"type": "array", "items": {"type": "string"}, "description": "Up to 8 specific English words or short phrases that the title of a call on this subject would contain, translated to English if the sentence is in another language. Only words about the subject: not 'conference', 'paper', 'call', 'journal'. Empty if the sentence names no subject."},
+        "title_words": {"type": "array", "items": {"type": "string"}, "description": "Up to 8 specific English words or short phrases that the title of a call on this subject would contain, common synonyms included, and the short name of the wider subject when there is one ('AI' beside 'generative AI'), translated to English if the sentence is in another language. Only words about the subject: not 'conference', 'paper', 'call', 'journal'. Empty if the sentence names no subject."},
         "kinds": {"type": "array", "items": {"type": "string", "enum": list(KINDS)}, "description": "What the person wants to submit to, ONLY when the sentence says so: \"journal\" (special issues and other calls of journals), \"conference\", \"workshop\", \"other\" (books, prizes, summer schools). Empty when it does not say."},
         "deadline_from": {"type": ["string", "null"], "description": "Earliest deadline wanted, YYYY-MM-DD, worked out from today's date. null when the sentence does not limit it."},
         "deadline_to": {"type": ["string", "null"], "description": "Latest deadline wanted, YYYY-MM-DD, worked out from today's date (\"by the end of March\", \"in the next two months\"). null when the sentence does not limit it."},
@@ -110,7 +121,24 @@ def _known_labels(value) -> list[str]:
     return [] if found in (None, UNREADABLE) else list(dict.fromkeys(l for l in map(_label, found) if l in known))
 
 
-def read_query(raw) -> dict:
+# What the Chinese words for a kind mean, fixed here: a model reads 研討會 as a
+# workshop alone. The word in Taiwan covers conferences and workshops.
+CHINESE_KINDS = {"研討會": ("conference", "workshop"), "學術會議": ("conference", "workshop"), "會議": ("conference", "workshop"),
+                 "工作坊": ("workshop",), "特刊": ("journal",), "專刊": ("journal",), "期刊": ("journal",)}
+_CHINESE_KIND = re.compile("(不要|不找|不想投|不是|不含|除了|排除)?(" + "|".join(CHINESE_KINDS) + ")")
+
+
+def chinese_kinds(sentence: str) -> list[str] | None:
+    """The kinds a Chinese sentence names; None when it names none, or names one
+    to leave it out, which is for the model to read."""
+    found = _CHINESE_KIND.findall(sentence)
+    if not found or any(negated for negated, _word in found):
+        return None
+    wanted = {kind for _negated, word in found for kind in CHINESE_KINDS[word]}
+    return [k for k in KINDS if k in wanted]
+
+
+def read_query(raw, sentence: str = "") -> dict:
     """The model's answer, with everything that is not understood left out."""
     if not isinstance(raw, dict):
         raise providers.ModelError("empty", "the reading of the calls query is not an object")
@@ -122,24 +150,21 @@ def read_query(raw) -> dict:
     return {
         "labels": _known_labels(raw.get("labels")),
         "title_words": [] if words in (None, UNREADABLE) else [w for w in words if len(w) > 1][:8],
-        "kinds": [] if kinds in (None, UNREADABLE) else [k for k in KINDS if k in kinds],
+        "kinds": chinese_kinds(sentence) or ([] if kinds in (None, UNREADABLE) else [k for k in KINDS if k in kinds]),
         "deadline_from": start, "deadline_to": end,
     }
 
 
 # ---------- Matching ----------
 
-def _in_title(word: str, title: str) -> bool:
-    return re.search(rf"(?<!\w){re.escape(word.lower())}(?:s|es)?(?!\w)", title.lower()) is not None
-
-
 def _fit(call: dict, labels: list[str], words: list[str]) -> int:
     own = {_label(t) for t in call["topics"]}
-    title = " ".join(filter(None, [call["title"], call.get("venue_name"), call.get("series")]))
-    return 2 * sum(l in own for l in labels) + 3 * sum(_in_title(w, title) for w in words)
+    text = query_calls.words_of(" ".join(filter(None, [call["title"], call.get("venue_name"), call.get("series"), *call["topics"]])))
+    return 2 * sum(l in own for l in labels) + 3 * sum(query_calls.term_matches(w, text) for w in words)
 
 
-def find(query: dict, day: str | None = None, calls: list[dict] | None = None) -> list[str]:
+def find(query: dict, day: str | None = None, calls: list[dict] | None = None,
+         most: int | None = MAX_RESULTS) -> list[str]:
     """Ids of the open calls that fit: by subject first, then by deadline. With
     no subject named, every call in the given kinds and dates."""
     kinds = set().union(*(KINDS[k] for k in query["kinds"])) if query["kinds"] else None
@@ -156,7 +181,36 @@ def find(query: dict, day: str | None = None, calls: list[dict] | None = None) -
         if subject and not fit:
             continue
         rows.append((-fit, only_openalex(call), call["deadline"], call["id"]))
-    return [row[-1] for row in sorted(rows)[:MAX_RESULTS]]
+    return [row[-1] for row in sorted(rows)[:most]]
+
+
+ENTRY_KIND = {"special-issue": "journal", "conference": "conference"}
+
+
+@functools.lru_cache(maxsize=2)
+def _all_entry_calls(day: str) -> list[dict]:
+    return query_calls.search_entries(date.fromisoformat(day))
+
+
+def find_entries(query: dict, day: str | None = None) -> list[dict]:
+    """Special issues and conference deadlines that the entries record and that fit."""
+    day = day or today()
+    if query["kinds"] and not set(query["kinds"]) & set(ENTRY_KIND.values()):
+        return []
+    terms = list(dict.fromkeys(query["title_words"] + query["labels"]))
+    found = query_calls.search_entries(date.fromisoformat(day), terms) if terms else _all_entry_calls(day)
+    return [c for c in found
+            if (not query["kinds"] or ENTRY_KIND[c["kind"]] in query["kinds"])
+            and (not query["deadline_from"] or c["next_date"] >= query["deadline_from"])
+            and (not query["deadline_to"] or c["next_date"] <= query["deadline_to"])][:MAX_RESULTS]
+
+
+def related_entries(slugs: list[str], day: str | None = None) -> list[dict]:
+    """What the entries of the recommended venues record, in their order."""
+    by_slug: dict[str, dict] = {}
+    for c in _all_entry_calls(day or today()):
+        by_slug.setdefault(c["entry"], c)
+    return [by_slug[s] for s in slugs if s in by_slug][:MAX_RELATED]
 
 
 def related(labels: list[str], slugs: list[str], venue_type: str | None = None,

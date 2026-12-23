@@ -11,6 +11,10 @@ those still running, so the cap is not passed by the last ones. One day may use
 at most DAY_SHARES times an even share of what the month has left: a busy day
 cannot end the month, and a quiet one is not wasted.
 
+The number of searches left is what remains divided by what a search has cost on
+average. That average moves, so the page is given the lowest number reached this
+month: one that went up after a search would look like a fault.
+
 The ledger holds amounts, never who searched or for what. It counts what this
 app spends, not what the key spends elsewhere: set a limit at the provider too.
 Only Anthropic calls are priced; with another provider the ledger is off.
@@ -45,7 +49,7 @@ LONG_PROMPT = {"claude-haiku-5-5": (100_000, 5)}
 UNKNOWN = (10.00, 12.50, 1.00, 50.00)
 
 RESERVE = 0.20        # above the most one recommendation costs: about 60,000 tokens in, 2,048 out
-FIRST_GUESS = 0.11    # a recommendation, until some have been measured
+FIRST_GUESS = 0.08    # a recommendation, until some have been measured; the first one cost 0.077
 DAY_SHARES = 3
 HOLD_SECONDS = 600    # a search that never reported its end
 
@@ -98,7 +102,8 @@ class Ledger:
         self._lock = threading.Lock()
         self._holds: dict[int, float] = {}
         self._next = 0
-        self._state = {"month": "", "usd": 0.0, "day": "", "day_usd": 0.0, "average": first_guess}
+        self._state = {"month": "", "usd": 0.0, "day": "", "day_usd": 0.0,
+                       "per_search": first_guess, "least_left": None, "cap": cap}
         self._load()
 
     def _load(self) -> None:
@@ -106,11 +111,15 @@ class Ledger:
             return
         try:
             raw = json.loads(self._path.read_text(encoding="utf-8"))
-            for key, kind in {"month": str, "day": str, "usd": (int, float), "day_usd": (int, float),
-                              "average": (int, float)}.items():
+            for key, kind in {"month": str, "day": str, "usd": (int, float), "day_usd": (int, float)}.items():
                 if not isinstance(raw[key], kind) or (kind is not str and not raw[key] >= 0):
                     raise ValueError(key)
-            self._state = {key: raw[key] for key in self._state}
+                self._state[key] = raw[key]
+            # Only for the number on the page; a file from before they existed has none.
+            if isinstance(raw.get("per_search"), (int, float)) and raw["per_search"] > 0:
+                self._state["per_search"] = raw["per_search"]
+            if isinstance(raw.get("least_left"), int) and raw.get("cap") == self.cap:
+                self._state["least_left"] = raw["least_left"]
         except FileNotFoundError:
             return
         except (OSError, ValueError, KeyError, TypeError) as exc:
@@ -135,7 +144,7 @@ class Ledger:
     def _roll(self, now: float) -> None:
         day = time.strftime("%Y-%m-%d", time.gmtime(now))
         if day[:7] != self._state["month"]:
-            self._state.update(month=day[:7], usd=0.0)
+            self._state.update(month=day[:7], usd=0.0, least_left=None)
         if day != self._state["day"]:
             self._state.update(day=day, day_usd=0.0)
         self._holds = {k: t for k, t in self._holds.items() if t > now - HOLD_SECONDS}
@@ -189,7 +198,7 @@ class Ledger:
     def learn(self, usd: float) -> None:
         """The cost of one finished search, for the number of searches left."""
         with self._lock:
-            self._state["average"] += (usd - self._state["average"]) * 0.1
+            self._state["per_search"] += (usd - self._state["per_search"]) * 0.1
             self._save()
 
     def snapshot(self, now: float | None = None) -> dict | None:
@@ -200,10 +209,14 @@ class Ledger:
         with self._lock:
             closed = self._closed(now)
             left = max(0.0, self.cap - self._state["usd"])
+            count, least = int(left / max(self._state["per_search"], 1e-6)), self._state["least_left"]
+            if least is None or count < least:
+                self._state["least_left"] = least = count
+                self._save()
             t = time.gmtime(now)
             return {
                 "state": closed or "open",
-                "left": 0 if closed == "month" else int(left / max(self._state["average"], 1e-6)),
+                "left": 0 if closed == "month" else least,
                 "left_share": round(left / self.cap, 3),
                 "resets": f"{t.tm_year + t.tm_mon // 12}-{t.tm_mon % 12 + 1:02d}-01",
             }

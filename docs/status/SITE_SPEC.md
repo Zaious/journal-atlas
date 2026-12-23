@@ -376,8 +376,10 @@ approval are set above the results, and the primary button reads "Find where to
 submit".*
 
 *2026-12-23: a third starting point, "I want open calls", finds open calls for
-papers from one sentence, and `/calls/` lists them all. A call is shown only when
-its journal or host could be checked, with every source it was read on; calls are
+papers from one sentence, and `/calls/` lists them all. What the
+entries record from the venues' own pages comes first, then calls from listing
+sites whose journal or host could be checked; those with nothing found behind
+them are folded away with a warning. Every call names its sources; calls are
 never scored or mixed into the ranking. The page states the date the data was
 read and promises no update schedule.*
 

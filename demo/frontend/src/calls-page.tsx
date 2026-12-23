@@ -5,8 +5,8 @@
  */
 import type { ReactNode } from "react";
 import { renderToString } from "react-dom/server";
-import { siteName, type CallKind, type CallsData, type SourceInfo } from "./calls";
-import { CallItem } from "./components/CallItem";
+import { siteName, type Call, type CallKind, type CallsData, type EntryCall, type SourceInfo } from "./calls";
+import { CallItem, EntryCallItem, SiteLicence } from "./components/CallItem";
 import { Layout } from "./components/Layout";
 import { LangContext, localePath, type Lang } from "./i18n";
 import { CALLS } from "./locales/calls";
@@ -30,7 +30,6 @@ interface Words {
   none: string;
   howHead: string;
   shown: ReactNode;
-  hidden: (n: number) => string;
   noVerdict: string;
   sourcesHead: string;
   sourceRead: (day: string) => string;
@@ -65,11 +64,11 @@ const WORDS: Record<Lang, Words> = {
     howHead: "What is listed, and what is not",
     shown: (
       <>
-        A call is listed when its journal or its host could be found outside the listing that announced it, and each
-        call says what was found. {readme("How that is checked")}.
+        The special issues and conference deadlines at the top come from our entries, which were read on the venues&apos;
+        own pages. A call from a listing site stands in the main list when its journal or its host could be found
+        outside that listing, and it says what was found. The others are folded under it. {readme("How that is checked")}.
       </>
     ),
-    hidden: (n) => `${n} more open calls are not listed, because nothing about their journal or host could be checked.`,
     noVerdict: "Being listed is not a recommendation, and it says nothing about the quality of a journal or an event.",
     sourcesHead: "Where the calls come from",
     sourceRead: (day) => `read ${day}`,
@@ -93,8 +92,11 @@ const WORDS: Record<Lang, Words> = {
     count: "未截止的徵稿共 {all} 筆，符合條件的有 {n} 筆",
     none: "這裡沒有符合條件的徵稿。",
     howHead: "哪些列出來，哪些沒有",
-    shown: <>期刊或主辦單位能在來源站以外查到的徵稿才會列出，每一筆都寫明查到什麼。{readme("查核方式（英文）")}。</>,
-    hidden: (n) => `另有 ${n} 筆未截止的徵稿沒有列出，因為查不到期刊或主辦單位的任何佐證。`,
+    shown: (
+      <>
+        最前面的特刊和研討會截止日來自本站條目，是從官方頁讀來的。彙整站的徵稿，期刊或主辦單位能在該站以外查到的列在主清單，每一筆都寫明查到什麼；查不到的收合在主清單下面。{readme("查核方式（英文）")}。
+      </>
+    ),
     noVerdict: "列在這裡不代表推薦，也不代表期刊或活動的品質。",
     sourcesHead: "徵稿從哪裡來",
     sourceRead: (day) => `${day} 讀取`,
@@ -114,20 +116,33 @@ export function callsPage(lang: Lang, asOf: string): PageMeta {
   };
 }
 
+const TOP_SUBJECTS = 20;
 const KINDS: CallKind[] = ["conference", "journal", "workshop", "other"];
 
-export function renderCallsPage(page: PageMeta, data: CallsData, unchecked: number, sources: SourceInfo[]): string {
+export function renderCallsPage(page: PageMeta, data: CallsData, unchecked: Call[], entries: EntryCall[], sources: SourceInfo[]): string {
   const w = WORDS[page.lang];
   const t = CALLS[page.lang];
-  const topics = new Map<string, string>();
-  for (const c of data.calls) for (const topic of c.topics) topics.set(topic.toLowerCase(), topics.get(topic.toLowerCase()) ?? topic);
-  const labels = [...topics].sort((a, b) => a[0].localeCompare(b[0], "en"));
+  // The subjects with the most calls; the search box finds the others.
+  const topics = new Map<string, { label: string; n: number }>();
+  for (const c of [...data.calls, ...unchecked])
+    for (const topic of c.topics) {
+      const key = topic.toLowerCase();
+      if (key === "general") continue; // PhilEvents files calls of any subject under it
+      const seen = topics.get(key);
+      // Of two spellings, the one with capitals reads as a name.
+      topics.set(key, { label: seen && seen.label !== key ? seen.label : topic, n: (seen?.n ?? 0) + 1 });
+    }
+  const labels = [...topics]
+    .sort((a, b) => b[1].n - a[1].n || a[0].localeCompare(b[0], "en"))
+    .slice(0, TOP_SUBJECTS)
+    .map(([key, { label }]) => [key, label[0].toUpperCase() + label.slice(1)])
+    .sort((a, b) => a[0].localeCompare(b[0], "en"));
   return renderToString(
     <LangContext.Provider value={page.lang}>
       <Layout page={page}>
         <article className="prose calls-page">
           <h1>{w.h1}</h1>
-          <p className="lede">{w.lede(data.calls.length, data.asOf)}</p>
+          <p className="lede">{w.lede(entries.length + data.calls.length, data.asOf)}</p>
           <p>{t.coverage}</p>
           <p>
             <strong>{t.confirm}</strong>
@@ -177,15 +192,29 @@ export function renderCallsPage(page: PageMeta, data: CallsData, unchecked: numb
             {w.none} {t.coverage}
           </p>
           <div className="entry-source-text">
+            <h2 id="from-venues">{t.fromVenues}</h2>
+            <ul className="call-list">
+              {entries.map((c) => (
+                <EntryCallItem key={c.entry + c.kind} call={c} />
+              ))}
+            </ul>
+            <h2 id="from-sites">{t.fromSites}</h2>
             <ul className="call-list">
               {data.calls.map((c) => (
                 <CallItem key={c.id} call={c} />
               ))}
             </ul>
+            <details className="calls-unchecked" id="calls-unchecked" data-count={t.unchecked("{n}")}>
+              <summary>{t.unchecked(unchecked.length)}</summary>
+              <ul className="call-list">
+                {unchecked.map((c) => (
+                  <CallItem key={c.id} call={c} brief />
+                ))}
+              </ul>
+            </details>
           </div>
           <h2 id="listed">{w.howHead}</h2>
           <p>{w.shown}</p>
-          <p>{w.hidden(unchecked)}</p>
           <p>{w.noVerdict}</p>
           <h2 id="sources">{w.sourcesHead}</h2>
           <ul>
@@ -194,6 +223,7 @@ export function renderCallsPage(page: PageMeta, data: CallsData, unchecked: numb
                 <a href={s.home} target="_blank" rel="noreferrer">
                   {siteName(s.site)}
                 </a>{" "}
+                <SiteLicence site={s.site} />
                 ({w.sourceRead(s.read)})
               </li>
             ))}

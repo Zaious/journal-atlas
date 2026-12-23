@@ -36,6 +36,7 @@ def journal(id_, signals, **more):
 def test_only_checked_calls_with_a_deadline_are_loaded():
     assert calls.CALLS
     assert {c["verification"]["status"] for c in calls.CALLS} <= {"entry", "evidence"}
+    assert {c["verification"]["status"] for c in calls.UNCHECKED} == {"unverified"}
     assert calls.LABELS and "general" not in calls.LABELS
 
 
@@ -55,9 +56,39 @@ def test_subject_kind_and_dates_are_all_applied():
     assert calls.find(query, DAY, rows) == ["title", "near"]
 
 
-def test_a_word_matches_whole_words_only():
-    assert calls._in_title("AI", "AI in schools") and calls._in_title("agent", "Agents at work")
-    assert not calls._in_title("AI", "Fair trade")
+def test_a_word_matches_as_it_does_in_the_skill():
+    rows = [call("ai", title="AI in schools"), call("agents", title="Agents at work"), call("fair", title="Fair trade"),
+            call("topic", topics=["Large Language Models"])]
+
+    def found(word):
+        return calls.find({**NOTHING, "title_words": [word]}, DAY, rows)
+    assert found("AI") == ["ai"] and found("agent") == ["agents"] and found("large language model") == ["topic"]
+
+
+ENTRY = {"venue": "A Journal", "entry": "a-journal", "matched": [], "next_date": "2027-02-01", "days_left": 22,
+         "kind": "special-issue", "text": "One: 1 February 2027", "urls": ["https://example.org"], "read": "2026-12-22"}
+
+
+def test_what_the_entries_record_is_held_to_the_same_kind_and_dates(monkeypatch):
+    asked = []
+    monkeypatch.setattr(calls.query_calls, "search_entries", lambda day, terms=(): asked.append(list(terms)) or [
+        ENTRY, {**ENTRY, "entry": "a-conference", "kind": "conference", "next_date": "2027-05-01"}])
+    calls._all_entry_calls.cache_clear()
+
+    def slugs(**q):
+        return [c["entry"] for c in calls.find_entries({**NOTHING, "title_words": ["AI"], **q}, DAY)]
+    assert slugs(labels=["ethics"]) == ["a-journal", "a-conference"] and asked == [["AI", "ethics"]]
+    assert slugs(kinds=["conference"]) == ["a-conference"]
+    assert slugs(kinds=["workshop"]) == []
+    assert slugs(deadline_to="2027-03-01") == ["a-journal"]
+    assert slugs(deadline_from="2027-03-01") == ["a-conference"]
+    assert [c["entry"] for c in calls.related_entries(["other", "a-conference", "a-journal"], DAY)] == ["a-conference", "a-journal"]
+    calls._all_entry_calls.cache_clear()
+
+
+def test_the_entries_do_record_open_calls():
+    found = calls.find_entries({**NOTHING, "title_words": ["generative AI", "knowledge work", "future of work"]}, "2026-12-23")
+    assert found and all(c["next_date"] >= "2026-12-23" and c["entry"] and c["text"] for c in found)
 
 
 def test_what_cannot_be_read_is_left_out():
@@ -67,6 +98,31 @@ def test_what_cannot_be_read_is_left_out():
     assert calls.read_query({"deadline_from": "2027-05-01", "deadline_to": "2027-02-01"}) == NOTHING
     with pytest.raises(providers.ModelError):
         calls.read_query("text")
+
+
+@pytest.mark.parametrize("sentence, kinds", [
+    ("生成式 AI 或 AI 倫理，兩個月內截止的研討會", ["conference", "workshop"]),
+    ("心靈哲學的工作坊", ["workshop"]), ("知識工作的特刊", ["journal"]), ("想投期刊，三月前截止", ["journal"]),
+    ("期刊或工作坊都可以", ["journal", "workshop"]), ("AI 倫理的徵稿", None), ("除了工作坊都可以", None),
+    ("a conference on ethics", None),
+])
+def test_chinese_words_for_a_kind_have_a_fixed_meaning(sentence, kinds):
+    assert calls.chinese_kinds(sentence) == kinds
+    # The model's own reading stands only where the sentence settles nothing.
+    assert calls.read_query({"kinds": ["other"]}, sentence)["kinds"] == (kinds or ["other"])
+
+
+def test_a_chinese_search_reaches_conferences_when_the_model_says_workshop(monkeypatch):
+    monkeypatch.setattr(calls, "CALLS", [call("a", "2999-01-01"), call("b", "2999-01-02", kind="workshop"), call("c", "2999-01-01", kind="special-issue")])
+    monkeypatch.setattr(calls, "UNCHECKED", [])
+    monkeypatch.setattr(calls, "find_entries", lambda query: [])
+    res = ask(monkeypatch, Fake({**NOTHING, "kinds": ["workshop"]}), query="兩個月內截止的研討會")
+    assert res.json()["ids"] == ["a", "b"]
+
+
+def test_a_numbered_or_differently_cased_subject_is_the_same_label():
+    assert {calls._label(t) for t in ("1. Ethics", "ETHICS", "Ethics, Miscellaneous")} == {"ethics"}
+    assert not [label for label in calls.LABELS if label[0].isdigit() and "." in label[:3]]
 
 
 def test_a_journal_only_openalex_lists_comes_last_and_is_not_offered_with_a_recommendation():
@@ -97,9 +153,11 @@ def ask(monkeypatch, provider, own=None, query="Philosophy conferences before Ma
 
 def test_a_sentence_gives_ids_and_what_was_read(monkeypatch):
     monkeypatch.setattr(calls, "CALLS", [call("a", "2999-01-01", topics=[calls.LABELS[0]])])
+    monkeypatch.setattr(calls, "UNCHECKED", [call("b", "2999-01-01", topics=[calls.LABELS[0]]), call("c", "2999-01-01", title="Zzz")])
+    monkeypatch.setattr(calls, "find_entries", lambda query: [ENTRY])
     res = ask(monkeypatch, Fake({**NOTHING, "labels": [calls.LABELS[0]]}))
     assert res.status_code == 200
-    assert res.json() == {"ids": ["a"], "read": {**NOTHING, "labels": [calls.LABELS[0]]}}
+    assert res.json() == {"ids": ["a"], "entries": [ENTRY], "unchecked": ["b"], "read": {**NOTHING, "labels": [calls.LABELS[0]]}}
     day = main.USAGE.snapshot()["days"][-1]
     assert day["starts"]["calls"] == 1 and day["outcomes"]["completed"] == 1
 

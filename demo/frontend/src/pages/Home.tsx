@@ -192,6 +192,7 @@ const NO_RESULTS: SearchState = {
   leftOutForLanguage: null,
   leftOut: [],
   calls: null,
+  entryCalls: [],
   text: "",
   failure: null,
 };
@@ -294,7 +295,7 @@ export default function Home() {
             if (data.status !== "done") return;
             if (stage === "parsing") patch({ paper: data.paper, unstated: data.unstated ?? [], unstatedKeys: data.unstated_keys ?? [] });
             if (stage === "screening")
-              patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [], calls: data.calls ?? null });
+              patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [], calls: data.calls ?? null, entryCalls: data.entry_calls ?? [] });
             if (stage === "synthesis") ended = true;
           } else if (name === "text") {
             setSearch((s) => ({ ...s, text: s.text + data.delta }));
@@ -336,8 +337,8 @@ export default function Home() {
         signal: controller.signal,
       });
       if (!res.ok) throw new ApiFailure(await describeFailure(res, m));
-      const { ids, read } = await res.json();
-      setCalls({ running: false, ids, read, failure: null });
+      const { ids, entries, unchecked, read } = await res.json();
+      setCalls({ running: false, ids, entries, unchecked, read, failure: null });
     } catch (e) {
       if ((e as Error).name !== "AbortError") setCalls({ running: false, ids: null, read: null, failure: failureOf(e) });
     } finally {

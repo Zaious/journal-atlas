@@ -10,6 +10,7 @@ import ReactMarkdown from "react-markdown";
 import { useLang } from "../i18n";
 import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
 import { HOME, type StartingPoint } from "../locales/home";
+import type { EntryCall } from "../calls";
 import { METER } from "../locales/meter";
 import {
   RESULTS,
@@ -88,6 +89,8 @@ export interface SearchState {
   leftOut: { reason: string; count: number }[];
   /** Ids of a few open calls on the subject; null from a server that sends none. */
   calls: string[] | null;
+  /** What the entries of the recommended venues record. */
+  entryCalls: EntryCall[];
   text: string;
   failure: Failure | null;
 }
@@ -519,7 +522,7 @@ export default function Results(props: Props) {
       {search.calls && !running && (
         <ChunkBoundary fallback={null}>
           <Suspense fallback={null}>
-            <RelatedCalls ids={search.calls} />
+            <RelatedCalls ids={search.calls} entries={search.entryCalls} />
           </Suspense>
         </ChunkBoundary>
       )}
