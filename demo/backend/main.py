@@ -298,7 +298,11 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
         "a match when it is copied near-verbatim from the list below. When the "
         "paper's subject matches or closely overlaps with one of these names, copy "
         "that EXACT string into the topics array (do not paraphrase or shorten "
-        "it). Only add your own free-text phrase if nothing below is a reasonable "
+        "it). Some names are narrower than the text: they add a setting, sector or "
+        "group of people that it does not mention, such as services, health care, "
+        "schools, games or law. Do not copy a name like that, even if the rest of it "
+        "fits; copy the broader names that cover the subject. "
+        "Only add your own free-text phrase if nothing below is a reasonable "
         f"match.\n\nKnown topic names:\n{vocab_block}\n\n"
         if TOPIC_VOCABULARY else ""
     )
@@ -1048,7 +1052,7 @@ async def find_calls(req: CallsRequest, request: Request):
     try:
         if provider is None:
             return JSONResponse(status_code=503, content={"code": "config", "message": PROVIDER_ERROR})
-        query = calls.read_query(await tab.extract(calls.query_prompt(req.query), calls.QUERY_SCHEMA))
+        query = calls.read_query(await tab.extract(calls.query_prompt(req.query), calls.QUERY_SCHEMA), req.query)
         ids = calls.find(query)
         unchecked = calls.find(query, calls=calls.UNCHECKED, most=None)
         entries = await asyncio.to_thread(calls.find_entries, query)

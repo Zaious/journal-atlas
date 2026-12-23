@@ -100,6 +100,31 @@ def test_what_cannot_be_read_is_left_out():
         calls.read_query("text")
 
 
+@pytest.mark.parametrize("sentence, kinds", [
+    ("生成式 AI 或 AI 倫理，兩個月內截止的研討會", ["conference", "workshop"]),
+    ("心靈哲學的工作坊", ["workshop"]), ("知識工作的特刊", ["journal"]), ("想投期刊，三月前截止", ["journal"]),
+    ("期刊或工作坊都可以", ["journal", "workshop"]), ("AI 倫理的徵稿", None), ("除了工作坊都可以", None),
+    ("a conference on ethics", None),
+])
+def test_chinese_words_for_a_kind_have_a_fixed_meaning(sentence, kinds):
+    assert calls.chinese_kinds(sentence) == kinds
+    # The model's own reading stands only where the sentence settles nothing.
+    assert calls.read_query({"kinds": ["other"]}, sentence)["kinds"] == (kinds or ["other"])
+
+
+def test_a_chinese_search_reaches_conferences_when_the_model_says_workshop(monkeypatch):
+    monkeypatch.setattr(calls, "CALLS", [call("a", "2999-01-01"), call("b", "2999-01-02", kind="workshop"), call("c", "2999-01-01", kind="special-issue")])
+    monkeypatch.setattr(calls, "UNCHECKED", [])
+    monkeypatch.setattr(calls, "find_entries", lambda query: [])
+    res = ask(monkeypatch, Fake({**NOTHING, "kinds": ["workshop"]}), query="兩個月內截止的研討會")
+    assert res.json()["ids"] == ["a", "b"]
+
+
+def test_a_numbered_or_differently_cased_subject_is_the_same_label():
+    assert {calls._label(t) for t in ("1. Ethics", "ETHICS", "Ethics, Miscellaneous")} == {"ethics"}
+    assert not [label for label in calls.LABELS if label[0].isdigit() and "." in label[:3]]
+
+
 def test_a_journal_only_openalex_lists_comes_last_and_is_not_offered_with_a_recommendation():
     weak = journal("weak", [{"source": "openalex"}, {"source": "jufo", "level": "0"}], topics=["Ethics"])
     good = journal("good", [{"source": "openalex"}, {"source": "doaj"}], topics=["Ethics"], deadline="2027-05-01")

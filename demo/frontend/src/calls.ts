@@ -91,6 +91,9 @@ const LIST_NAMES: Record<string, string> = {
   cas: "CAS",
 };
 
+/** "1. multi-agent systems" is numbered in its listing only. */
+const subject = (topic: string) => topic.replace(/^\d+[.)]\s*/, "").trim();
+
 function basisOf(raw: any): Basis {
   const check = raw.verification;
   const signals: any[] = check.signals ?? [];
@@ -132,7 +135,7 @@ export function publicCalls(file: any): { data: CallsData; unchecked: Call[] } {
           mode: c.event?.mode ?? null,
           start: c.event?.start ?? null,
           end: c.event?.end ?? null,
-          topics: c.topics,
+          topics: [...new Map((c.topics as string[]).map(subject).map((t) => [t.toLowerCase(), t])).values()],
           official: c.official_url ?? null,
           basis: basisOf(c),
           sources: c.sources.map((s: any) => ({ site: s.site, url: s.url, read: s.read, deadline: s.deadline ?? null })),

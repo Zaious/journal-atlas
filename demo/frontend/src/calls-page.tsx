@@ -116,14 +116,27 @@ export function callsPage(lang: Lang, asOf: string): PageMeta {
   };
 }
 
+const TOP_SUBJECTS = 20;
 const KINDS: CallKind[] = ["conference", "journal", "workshop", "other"];
 
 export function renderCallsPage(page: PageMeta, data: CallsData, unchecked: Call[], entries: EntryCall[], sources: SourceInfo[]): string {
   const w = WORDS[page.lang];
   const t = CALLS[page.lang];
-  const topics = new Map<string, string>();
-  for (const c of [...data.calls, ...unchecked]) for (const topic of c.topics) topics.set(topic.toLowerCase(), topics.get(topic.toLowerCase()) ?? topic);
-  const labels = [...topics].sort((a, b) => a[0].localeCompare(b[0], "en"));
+  // The subjects with the most calls; the search box finds the others.
+  const topics = new Map<string, { label: string; n: number }>();
+  for (const c of [...data.calls, ...unchecked])
+    for (const topic of c.topics) {
+      const key = topic.toLowerCase();
+      if (key === "general") continue; // PhilEvents files calls of any subject under it
+      const seen = topics.get(key);
+      // Of two spellings, the one with capitals reads as a name.
+      topics.set(key, { label: seen && seen.label !== key ? seen.label : topic, n: (seen?.n ?? 0) + 1 });
+    }
+  const labels = [...topics]
+    .sort((a, b) => b[1].n - a[1].n || a[0].localeCompare(b[0], "en"))
+    .slice(0, TOP_SUBJECTS)
+    .map(([key, { label }]) => [key, label[0].toUpperCase() + label.slice(1)])
+    .sort((a, b) => a[0].localeCompare(b[0], "en"));
   return renderToString(
     <LangContext.Provider value={page.lang}>
       <Layout page={page}>

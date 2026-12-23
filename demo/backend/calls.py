@@ -41,7 +41,8 @@ MAX_RELATED = 5
 
 
 def _label(topic: str) -> str:
-    return re.sub(r", miscellaneous$", "", topic.strip().lower())
+    """One name for "Ethics, Miscellaneous", "ethics" and "3. Ethics"."""
+    return re.sub(r"^\d+[.)]\s*|, miscellaneous$", "", topic.strip().lower())
 
 
 def load(path: Path = CALLS_PATH) -> tuple[list[dict], list[dict]]:
@@ -89,7 +90,7 @@ QUERY_SCHEMA = {
     "type": "object",
     "properties": {
         "labels": {"type": "array", "items": {"type": "string"}, "description": "Every label from the provided list that the wanted subject falls under, copied verbatim. Leave out labels that are only loosely related. Empty if the sentence names no subject."},
-        "title_words": {"type": "array", "items": {"type": "string"}, "description": "Up to 8 specific English words or short phrases that the title of a call on this subject would contain, common synonyms included, translated to English if the sentence is in another language. Only words about the subject: not 'conference', 'paper', 'call', 'journal'. Empty if the sentence names no subject."},
+        "title_words": {"type": "array", "items": {"type": "string"}, "description": "Up to 8 specific English words or short phrases that the title of a call on this subject would contain, common synonyms included, and the short name of the wider subject when there is one ('AI' beside 'generative AI'), translated to English if the sentence is in another language. Only words about the subject: not 'conference', 'paper', 'call', 'journal'. Empty if the sentence names no subject."},
         "kinds": {"type": "array", "items": {"type": "string", "enum": list(KINDS)}, "description": "What the person wants to submit to, ONLY when the sentence says so: \"journal\" (special issues and other calls of journals), \"conference\", \"workshop\", \"other\" (books, prizes, summer schools). Empty when it does not say."},
         "deadline_from": {"type": ["string", "null"], "description": "Earliest deadline wanted, YYYY-MM-DD, worked out from today's date. null when the sentence does not limit it."},
         "deadline_to": {"type": ["string", "null"], "description": "Latest deadline wanted, YYYY-MM-DD, worked out from today's date (\"by the end of March\", \"in the next two months\"). null when the sentence does not limit it."},
@@ -120,7 +121,24 @@ def _known_labels(value) -> list[str]:
     return [] if found in (None, UNREADABLE) else list(dict.fromkeys(l for l in map(_label, found) if l in known))
 
 
-def read_query(raw) -> dict:
+# What the Chinese words for a kind mean, fixed here: a model reads 研討會 as a
+# workshop alone. The word in Taiwan covers conferences and workshops.
+CHINESE_KINDS = {"研討會": ("conference", "workshop"), "學術會議": ("conference", "workshop"), "會議": ("conference", "workshop"),
+                 "工作坊": ("workshop",), "特刊": ("journal",), "專刊": ("journal",), "期刊": ("journal",)}
+_CHINESE_KIND = re.compile("(不要|不找|不想投|不是|不含|除了|排除)?(" + "|".join(CHINESE_KINDS) + ")")
+
+
+def chinese_kinds(sentence: str) -> list[str] | None:
+    """The kinds a Chinese sentence names; None when it names none, or names one
+    to leave it out, which is for the model to read."""
+    found = _CHINESE_KIND.findall(sentence)
+    if not found or any(negated for negated, _word in found):
+        return None
+    wanted = {kind for _negated, word in found for kind in CHINESE_KINDS[word]}
+    return [k for k in KINDS if k in wanted]
+
+
+def read_query(raw, sentence: str = "") -> dict:
     """The model's answer, with everything that is not understood left out."""
     if not isinstance(raw, dict):
         raise providers.ModelError("empty", "the reading of the calls query is not an object")
@@ -132,7 +150,7 @@ def read_query(raw) -> dict:
     return {
         "labels": _known_labels(raw.get("labels")),
         "title_words": [] if words in (None, UNREADABLE) else [w for w in words if len(w) > 1][:8],
-        "kinds": [] if kinds in (None, UNREADABLE) else [k for k in KINDS if k in kinds],
+        "kinds": chinese_kinds(sentence) or ([] if kinds in (None, UNREADABLE) else [k for k in KINDS if k in kinds]),
         "deadline_from": start, "deadline_to": end,
     }
 
