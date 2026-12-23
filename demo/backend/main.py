@@ -560,13 +560,12 @@ DIRECTION_CONFERENCES = 4
 
 
 def _both_kinds(paper: fit_score.Paper, passing: list[fit_score.JournalScore]) -> list[fit_score.JournalScore]:
-    """The best journals, then the best conferences. A conference is listed only
-    for its topics: with none that matches, the page says so instead."""
+    """The best journals, then the best conferences."""
     journals, conferences = [], []
     for js in passing:
         if _venue_type_of(js.path) != "conference":
             journals.append(js)
-        elif fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH:
+        else:
             conferences.append(js)
     conferences = conferences[:DIRECTION_CONFERENCES if journals else TOP_N_SCREEN]
     return journals[:TOP_N_SCREEN - len(conferences)] + conferences
@@ -587,11 +586,18 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None,
     irrelevant fields down; an omitted directory is invisible and cannot be
     ranked, or overruled, at all.
     """
+    # "Philosophy of mind" is not the name of a topic in the entries: the words
+    # that are not are looked up in their keywords, as the skill's command does.
+    fit_score.expand_topics(paper, [e.data for e in the_corpus().entries if e.parsed])
     results = _score_all(replace(paper, fields=[]), venue_type)
     left_out = fit_score.language_left_out(results)
     for group in left_out["groups"]:
         group["languages"] = language_items(group["languages"])
     passing = _passing(paper, results)
+    if start == "direction" and paper.topics:
+        # A subject is all a direction has. A venue that matches none of it would
+        # be listed for nothing, so the page says that there is none instead.
+        passing = [js for js in passing if fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH]
     both = start == "direction" and venue_type != "conferences"
     top = _both_kinds(paper, passing) if both else passing[:TOP_N_SCREEN]
     return Screening(top, left_out, explain.count_left_out(results),
@@ -960,6 +966,11 @@ async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> 
 
     if not found.candidates:
         state["outcome"] = "no_candidates"
+        if req.start == "direction" and paper.topics:
+            yield _event("error", {"code": "no_topic",
+                                   "message": "No venue in the knowledge base has articles on this subject and fits what you said. "
+                                              "Try a wider or a neighbouring subject."})
+            return
         yield _event("error", {"code": "no_candidates",
                                "message": "No candidates passed hard constraints — try relaxing budget/word-count assumptions."})
         return

@@ -39,9 +39,17 @@ def test_a_direction_lists_journals_then_conferences(monkeypatch):
     assert main.DIRECTION_NOTE in provider.prompt and "no paper yet" in provider.prompt
 
 
-def test_a_conference_that_does_not_match_is_not_listed(monkeypatch):
+def test_a_direction_lists_no_venue_whose_topics_do_not_match(monkeypatch):
     evs = recommend(monkeypatch, Fake({**NLP, "topics": ["zzz nothing here"]}), start="direction", skip_clarify=True)
-    assert kinds(evs) == ["journal"] * 10
+    assert kinds(evs) == []
+    assert [d["code"] for name, d in evs if name == "error"] == ["no_topic"]
+
+
+@pytest.mark.parametrize("topic, venue", [("Philosophy of mind", "mind-and-language"), ("Open Science", "quantitative-science-studies")])
+def test_a_subject_the_entries_call_something_else_is_found(monkeypatch, topic, venue):
+    evs = recommend(monkeypatch, Fake({**NLP, "topics": [topic]}), start="direction", skip_clarify=True)
+    found = stage(evs, "screening")["candidates"]
+    assert venue in [c["slug"] for c in found] and {c["topic_basis"] for c in found} == {"match"}
 
 
 @pytest.mark.parametrize("wanted,kind", [("journals", "journal"), ("conferences", "conference")])

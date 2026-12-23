@@ -505,7 +505,7 @@ export default function Results(props: Props) {
         </div>
       )}
       {search.paper && <PaperPanel search={search} />}
-      {(search.candidates || search.failure?.code === "no_candidates") && (
+      {(search.candidates || ["no_candidates", "no_topic"].includes(search.failure?.code ?? "")) && (
         <LimitsPanel search={search} running={running} onConditions={onConditions} />
       )}
       {search.candidates && <CandidatesPanel search={search} />}

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-build_topic_words.py - Build references/topic_words.json, which lets the command
-line understand ordinary topic words.
+build_topic_words.py - Build references/topic_words.json, which lets the scorer
+understand ordinary topic words.
 
 Entries name topics the way OpenAlex does ("Embodied and Extended Cognition"),
 and people write "embodied cognition". For every OpenAlex topic named in a Top
 Topics table the file keeps the keywords OpenAlex publishes for it, so that
-fit_score.expand_topics() can find the topic behind a word. The website does not
-use this file: a language model picks from topic names there.
+fit_score.expand_topics() can find the topic behind a word. On the website
+a language model picks topic names first; this file is for the words it leaves.
 
 Usage (needs the network, no key):
     python skills/journal-atlas/scripts/build_topic_words.py
