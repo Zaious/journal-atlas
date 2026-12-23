@@ -57,7 +57,7 @@
 |--------|--------|
 | **Schedule** | The home page shows "Volume 41, Issue 11, November 2026" (https://link.springer.com/journal/146, retrieved 2026-11-23), so at least 11 issues a year; the earlier entry's "Quarterly" was unsourced and is replaced |
 | **Articles per year (approx.)** | OpenAlex source record, works per year: 2022: 283, 2023: 204, 2024: 332, 2025: 647, 2026 to date: 572 (retrieved 2026-11-23) |
-| **Special issues?** | Yes: the journal runs special issues and topical collections handled by Guest Editors (https://link.springer.com/journal/146/submission-guidelines); proposal rules at https://www.springer.com/journal/146/updates/25294732 (retrieved 2026-11-23) |
+| **Special issues?** | No open call: the collections page filtered to open calls shows none ([source](https://link.springer.com/journal/146/collections?filter=Open), read 2026-12-23), and the four calls on the journal's call for papers page have passed their manuscript deadlines, the latest on 31 July 2026 ([source](https://link.springer.com/journal/146/updates/17229944), read 2026-12-23). The journal runs special issues and topical collections with guest editors; rules for proposals: https://www.springer.com/journal/146/updates/25294732 (retrieved 2026-11-23) |
 
 ---
 
@@ -356,3 +356,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-12-17 | Revision per Claude review on PR #26: note added that Paper 03's early path included AI & Society but is not counted (no submission ID, date or decision on the log); count stays at 3 | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Reviewer-culture blank now notes that the public-log report records desk rejections only | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: old tier wording removed; template instructions removed. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: open calls checked on the journal's collections and call for papers pages; none open. | @Zaious (AI-assisted) |
