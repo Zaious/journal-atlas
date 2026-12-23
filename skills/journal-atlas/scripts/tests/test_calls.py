@@ -19,9 +19,16 @@ sys.path.insert(0, str(SCRIPTS))
 
 import collect_calls  # noqa: E402
 import validate_calls  # noqa: E402
-from cfp import fetch, match, model  # noqa: E402
+from cfp import fetch, match, model, publish  # noqa: E402
 from cfp.model import Listing  # noqa: E402
 from cfp.sources import philevents  # noqa: E402
+
+@pytest.fixture(autouse=True)
+def _write_every_record(monkeypatch):
+    """These tests are about reading and joining; the rule on what is written has test_calls_publish.py."""
+    monkeypatch.setattr(publish, "written", lambda record: True)
+    monkeypatch.setattr(publish, "NOT_USED", {})
+
 
 TODAY = dt.date(2026, 12, 22)
 HOME = "https://philevents.org"
@@ -726,3 +733,11 @@ def test_the_committed_data_holds_no_text_and_no_contact():
     calls = json.loads((validate_calls.DATA / "calls.json").read_text(encoding="utf-8"))["calls"]
     assert calls and all(set(c) <= set(model.FIELD_ORDER) for c in calls)
     assert max(len(c["title"]) for c in calls) <= validate_calls.MAX_TITLE
+
+
+def test_a_second_list_does_not_shorten_the_name_of_the_host():
+    data = model.Dataset([])
+    first = L(url=HOME + "/event/show/201", title="CFP: Mundane Matters Graduate Conference", organizer="Department of Religion, Example University")
+    data.add(first, TODAY)
+    record = data.add(L(url="https://other.example.org/9", title="Mundane Matters Graduate Conference", organizer="Example University"), TODAY)
+    assert record["organizer"] == "Department of Religion, Example University" and len(record["sources"]) == 2

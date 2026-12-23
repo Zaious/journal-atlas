@@ -2,13 +2,9 @@
 
 Open calls: special issues, single rounds of a conference, workshops, summer
 schools, prizes. Each call is a record of facts with the address it was read
-from. Three sites are read: PhilEvents (philosophy, 2026-12-22), WikiCFP
-(2026-12-23, its categories for the fields the entries cover: philosophy,
-psychology, human-computer interaction, education, management and economics,
-law, politics and society, medicine and health, the humanities, information
-science, artificial intelligence) and the Call for Papers site of the
-University of Pennsylvania's Department of English (2026-12-23, literature and
-the humanities).
+from. Two sites are read: PhilEvents (philosophy, 2026-12-22) and the Call for
+Papers site of the University of Pennsylvania's Department of English
+(2026-12-23, literature and the humanities). A call is here only when something shows who is behind it: the rule is under "What gets in".
 
 A call is not an entry. The journal or the recurring conference has an entry
 under `skills/journal-atlas/references/journals/`; a call is something that
@@ -23,7 +19,7 @@ dataset of their own, and no entry file is changed by anything in this folder.
 | A call under a venue that has an entry: a special issue, one year's round | Here, `class: "entry-call"`, with `venue` set to the entry's file name | A topical collection of *Synthese* |
 | A call with no entry behind it: a regional conference, a workshop, a summer school, a prize, a special issue of a journal that has no entry | Here only, `class: "standalone"` | A graduate conference; a special issue of a journal not in the atlas |
 
-All calls are collected, not only those of venues that have an entry. A
+Calls of venues without an entry are kept too, when they meet the rule below. A
 `standalone` call is a notice with an end date: it gets no entry, it is not
 scored and it is never ranked (`fit_score.py` and the site's ranking do not read
 this folder). When the venue behind a standalone call gets an entry later,
@@ -79,7 +75,7 @@ this folder). When the venue behind a standalone call gets an entry later,
 | `topics` | Topic areas in the site's own words. |
 | `event` | For events: `start`, `end`, `city`, `country`, `mode` (`in-person`, `online`, `hybrid`). Present only where the site gives them. |
 | `official_url` | The call's own page: the organizer's or publisher's page when it was read, else the address an aggregator gives for it (not read by this project). |
-| `verification` | What could be checked about the venue behind the call: `status` is `entry`, `evidence` or `unverified`, with what was found (`signals`) or why nothing was (`reason`; `spine` where a journal was not found there and the address still showed something). See "What could be checked about the venue". |
+| `verification` | What the call rests on: `status` is `entry` or `evidence`, with what was found (`signals`; `spine` says why a journal was not found there when the address still showed something). See "What gets in" and "What could be checked about the venue". |
 | `sources` | Every address the call was read from: the site, its `role` (`organizer`, `publisher`, `aggregator`), the deadline that page showed, the first and the latest date it was read. |
 | `note` | Optional. One line, at most 160 characters, in our own words. |
 
@@ -100,24 +96,49 @@ e-mail address or an "@name" handle, and a title too long to be a title.
 A record says that a call was announced, and where. It is not a recommendation:
 an aggregator carries whatever is posted to it, and nothing here judges the
 event or the journal behind a call. The one thing a parser sets aside is a row
-that contradicts itself (on WikiCFP, an event dated before its own deadline);
+that contradicts itself (an event dated before its own deadline);
 `sources.json` counts those as `set_aside`.
+
+## What gets in
+
+A call is written to `calls.json` when at least one of these holds:
+
+1. its venue has an entry in Journal Atlas;
+2. it names a journal that JUFO or the Norwegian Register puts at level 1 or
+   above;
+3. its own address, or a page a reviewer found, is on a site of a university or
+   school, or of a society in `references/societies/`;
+4. PhilEvents lists it and names a host that is an institution of the Research
+   Organization Registry. Such a record keeps the signal `listed-host`: it is
+   what the listing says, and the host's own site was not seen.
+
+These are not enough, alone or together: a journal's name in OpenAlex, a listing
+in DOAJ, a zone of the CAS partition, a level of `0` or `X` in a register, a host
+that a site other than PhilEvents names. OpenAlex gathers whatever is published
+under an ISSN, so a name there says that a journal exists and no more.
+
+A call that meets none of the four is not in the dataset, not even folded away.
+That is not a finding against it: a sound workshop with a page on a site of its
+own is left out too. The collector prints how many it left out, and the
+validator refuses a record that meets none. The rule is one file,
+[`cfp/publish.py`](../../skills/journal-atlas/scripts/cfp/publish.py). On
+2026-12-23 it kept 230 of the 343 calls read from PhilEvents.
 
 ## What could be checked about the venue
 
 Anybody can post a call, so every record says what could be checked about the
-venue behind it. This is not a blacklist and it passes no verdict: no record is
-labelled doubtful, and none is left out. `verification.status` takes one of
-three values.
+venue behind it. The checks only find and record; which findings are enough is
+the rule above. `verification.status` takes one of three values while a run is
+under way, and only the first two are written.
 
 | `status` | Meaning | What the record carries |
 |---|---|---|
 | `entry` | The call belongs to a venue that has an entry (`class: "entry-call"`) | Nothing more. The entry holds the facts |
 | `evidence` | No entry, and a check below found something | `signals`: what was found, as the source gives it |
-| `unverified` | Nothing was found, or nothing could be checked | `reason`: which of the two, in one line |
+| `unverified` | Nothing was found, or nothing could be checked. Not written to the dataset | `reason`: which of the two, in one line |
 
-`unverified` means only that these checks found nothing. Many sound venues are
-unverified: a new journal, a journal OpenAlex does not index under that name, a
+`unverified` means only that these checks found nothing. Many sound venues end
+there: a new journal, a journal OpenAlex does not index under that name, a
 society's meeting announced on the society's own site, a workshop with a page
 on a site of its own.
 
@@ -285,49 +306,24 @@ by name and say nothing for or against a venue), the registry's records of
 other types, and anything the title says about the event.
 
 On 2026-12-23, with the spine built on 2026-07-13 and the ROR dump of
-2026-12-14, the 1414 records were: 13 `entry`, 435 `evidence`, 966 `unverified`.
+2026-12-14, the 258 records were: 13 `entry`, 245 `evidence`.
 
-- Of the 435, 108 name a journal found in the spine (76 by name, 32 by name and
-  address). 81 rest on the address of the call's own page: 73 on an
-  institution's host (4 of them on a host a reviewer added), 7 on the ending of
-  the domain alone, 1 on the site of a society; 12 of the 81 name a journal the
-  spine does not hold or does not single out. 15 rest on a page of the host
-  that a reviewer found, and 231 on the listed host and nothing else.
-- The host's site was searched by hand on 2026-12-23 for the 153 calls that
-  then rested on the listed host: a page was accepted for 15 and set aside for
-  4 (one refused reading, one came back empty, one was a news item, one address
-  carried a person's name); nothing was found for 134, on 3 of which the site
-  refused reading. Six of the 134 were checked again the same day because a
-  host was missing from the registry's record of the institution: the own
-  address of 4 is on a host that was then added, and nothing was found for the
-  other 2.
-- Of the 966, 92 name a journal (82 names the spine does not hold, 5 one-word
-  names, 5 names that several journals share) and 874 name none. Of those 874,
-  605 have an address that showed nothing (a site of the event's own, a
-  society, a hosting service) and 269 have none; 681 have no listed host, and 110
-  have neither an address nor a listed host.
-- Most of the unverified come from WikiCFP, which has no field for the host of
-  an event: of the 603 records it added on 2026-12-23, 64 are `evidence` and
-  539 `unverified`. The Pennsylvania site gives no address for a call, so its
-  records can rest on a name alone: of the 439 it added, 149 are `evidence`
-  (52 on the journal's name, 97 on the listed host, not searched by hand) and 290 `unverified`.
-- No series was a conference source in the spine.
+- Of the 245, 40 name a journal at level 1 or above in a register. 71 rest on an
+  address: 56 on the address of the call's own page and 15 on a page of the host
+  that a reviewer found. 134 rest on the listed host and nothing else.
+- The host's site was searched by hand on 2026-12-23 for the calls that rested
+  on the listed host. For the 134, no page that announces the event was found.
+- 113 calls read from PhilEvents were left out: for 109 nothing was found, and 4
+  name a journal that OpenAlex holds and no register puts at level 1.
 
-**How this is meant to be shown.** A page that lists calls shows the `entry`
-and `evidence` records by default and keeps the `unverified` ones folded away
-behind one control, on the same page, with their reason. They are not removed
-and not marked as anything but unverified. Two kinds of `evidence` carry a
-label of their own, because what they rest on was not read on the venue's own
-page:
+**How this is meant to be shown.** Two kinds of record carry a label of their
+own, because what they rest on was not read on the venue's own page:
 
 - a journal found by its name alone (`matched_by: "name"`) is labelled as a
-  match on the name only, apart from the journals found by ISSN or by name and
-  address;
+  match on the name only;
 - a record whose only signals are `ror` signals on the basis `listed-host` is
   labelled as "host as named on the listing". A record with a `host-page`
   signal is not: a page of the institution was read.
-
-The website does not show calls yet; this is the rule for when it does.
 
 **The spine and the institution list are not in the repository.** Both are
 built locally: the spine is about 250 MB
@@ -407,79 +403,35 @@ stays a `standalone` call of kind `publication`.
 | Site | Role | Field | How it is read | Status |
 |---|---|---|---|---|
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
-| [WikiCFP](http://www.wikicfp.com) | aggregator | the categories listed in `cfp/sources/wikicfp.py` | Each category's list down to its row "Expired CFPs", and each open call's page. The site answers on http only. `robots.txt` disallows nothing for this reader and sets `Crawl-delay: 5`; the site's data page asks for at most one query every five seconds. Its terms set no limit on reading. Licensed CC BY-SA 3.0 | read, 2026-12-23 |
 | [Call for Papers, University of Pennsylvania](https://call-for-papers.sas.upenn.edu) | aggregator | literature, the humanities | The list of all posts and the list of each of its 41 categories; not each call's page, which adds only a contact's address. `robots.txt` disallows only the site's own machinery and sets `Crawl-delay: 60`. No terms of use were found on the site. The site has no field for an address of the call's own, for the dates of an event or for its place | read, 2026-12-23 |
 
-Looked at and not read, on 2026-12-23:
+Not used, as of 2026-12-23:
 
 | Site | Why |
 |---|---|
+| [WikiCFP](http://www.wikicfp.com) | It can be read, and was on 2026-12-23. Anybody can post there and posts are not checked before they appear; for most of the calls nothing showed who organizes them. Its parser stays in the repository and runs with `--dry-run` only; `sources.json` lists it as `not-used` |
 | [EasyChair](https://easychair.org/cfp/) | Its terms of service (3.3) rule out access "through any automated means" |
 | [Fabula](https://www.fabula.org/actualites/appels/) | Its `robots.txt` shuts out the readers of AI companies by name, under a heading that says all of them, and its content is licensed CC BY-NC-ND 2.0, which this dataset's licence does not fit |
 
 First read, 2026-12-22: the two lists named 347 calls (114 publication, 233
 event) and all 347 were read, with 345 requests five seconds apart and no page
-refused. They became 343 records: one call was listed twice under the same
-title and three more pairs were joined by a reviewer in `overrides.json`. 13
-records are linked to 10 entries; 59 name a journal that has no entry (51
-journals in `venue-candidates.json`, with 64 names of conference series beside
-them). Every record has a deadline. Not found on the site: subject headings for
-36 records, the call's own address for 120, the organizer for 2 of the 232
-events, city and country for 8 of them.
+refused. They became 343 calls: one was listed twice under the same title and
+three more pairs were joined by a reviewer in `overrides.json`. 230 of them meet
+the rule above. 13 are linked to 10 entries. PhilEvents has one field,
+"Submission deadline", and none for abstracts: an earlier date for abstracts
+that stands only in the announcement's text is not read, so for such a call the
+stored date can be too late (3 such calls were seen in the 347 pages). Check the
+call's own page before relying on a deadline.
 
-WikiCFP, first read 2026-12-22: seven category lists and 36 call pages, 44
-requests five seconds apart, none refused. Of the 36 open calls listed, 2
-contradicted themselves and were set aside. Of the 34 kept, one was posted
-twice and 4 were already here from PhilEvents (1 joined by the rule below, 3 by
-a reviewer), so 29 records were added and 4 gained a second address. Every one
-has a deadline, subject headings and the call's own address. The site has no
-field for an organizer or a journal; of the 28 events, 4 have no place that
-could be read. The dataset then held 372 records.
-
-WikiCFP, more categories, 2026-12-23: 71 category lists and the page of every
-open call in them, none refused. Of the 759 open calls listed, 16 contradicted
-themselves and were set aside. Of the 743 kept, 44 were calls the dataset
-already had, 96 were the same call posted more than once (same address, same
-deadline, same dates), and 603 records were added: 520 conferences, 29
-workshops, 44 calls of journals. By the site's subject headings, 380 of the 603
-are about artificial intelligence, 70 education, 64 management and economics,
-51 information, 48 the humanities and language, 27 medicine and health, 20 law,
-politics and society, 20 communication; a call can be in several. The dataset
-then held 975 records.
-
-Pennsylvania, first read 2026-12-23: 290 list pages, one a minute, none
-refused. Of 1,608 posts, 509 had a deadline that had not passed; 8 of those
-call for something else than papers (reviewers, staff, applicants, answers to a
-survey) and were left out. Of the 501 kept, 62 were joined to a call already
-here or posted twice on the site (19 pairs of titles by a reviewer), and 439
-records were added: 184 conferences and workshops, 109 calls of journals, 22 of
-books, 4 prizes, and 120 whose title does not say what they are for. The name
-field of a post holds a person as often as an institution: only a part that is
-plainly an institution, a society or a journal is kept, and everything else is
-dropped. Twenty of the 439, drawn at random, were
-compared with their page on the site: title, deadline and the name kept matched
-for all twenty. The site gives no address, so none was compared with the
-organizer's own page.
-
-What WikiCFP says is what somebody typed there, and it is not always what the
-organizer's page says. Twenty of the 603, drawn at random, were compared with
-their WikiCFP page and with the organizer's own page on 2026-12-23. All twenty
-matched WikiCFP in title, deadline, dates and address. On the organizer's page
-the deadline was the same for 12; for 2 it was the later of two (the abstract
-is due earlier); for 3 it was another date, by one day in one case; and for 3
-no deadline could be read. Check the call's own page before relying on a
-deadline.
-
-Two dates on one call: a WikiCFP page may give a date for abstracts beside the
-one for papers. Until 2026-12-23 the date for papers was stored. Since then
-`deadline` is the first date an author has to meet, so 41 records moved to the
-earlier date for abstracts, and 9 of them turned from open to expired. This is
-a change of definition, not of the calls, so it is not in `previous_deadlines`.
-Where the page dates the abstract after the paper, the date for papers stays.
-PhilEvents has one field, "Submission deadline", and none for abstracts (347
-pages looked at): an earlier date for abstracts that stands only in the
-announcement's text is not read, so for such a call the stored date can be too
-late (3 such calls were seen in those 347 pages).
+Pennsylvania, first read 2026-12-23: 290 list pages, one a minute, none refused.
+Of 1,608 posts, 509 had a deadline that had not passed, and 8 of those call for
+something else than papers (reviewers, reviews, staff, applicants, answers to a
+survey). The site gives no address for a call, so what can show who is behind
+one is the journal it names: 28 calls of journals at level 1 or above were
+added, and 9 calls already here gained a second address. The other posts,
+calls for anthologies of fiction and poetry among them, are not in the dataset.
+The name field of a post holds a person as often as an institution: only a part
+that is plainly an institution, a society or a journal is kept.
 
 The reader (`skills/journal-atlas/scripts/cfp/fetch.py`) asks `robots.txt`
 first, waits at least 3 seconds between requests (5 by default, longer when
@@ -514,11 +466,8 @@ python skills/journal-atlas/scripts/collect_calls.py --no-read  # no network: st
 python skills/journal-atlas/scripts/validate_calls.py
 ```
 
-Certificates are always verified. On a machine whose own list of root
-certificates is out of date, `--ca-file path/to/roots.pem` names another one.
-
-The summary a run prints has a line that counts the three verification
-statuses and what the evidence rests on, and two lines that say which spine and
+The summary a run prints says how many calls were left out, and has a line that
+counts the verification statuses and what the evidence rests on, and two lines that say which spine and
 which institution list were read, or that none was found.
 
 The institution list is rebuilt when a newer ROR dump is wanted (the registry
@@ -555,7 +504,9 @@ def read(fetcher, today, details=True, known=None, report=None):
 4. Add tests beside `skills/journal-atlas/scripts/tests/test_calls.py` (a file
    of the site's own, like `test_calls_wikicfp.py`) with pages written by hand in the shape of the site's pages. Do not commit pages
    saved from the site.
-5. Run `collect_calls.py`, look at the pairs it prints as possible duplicates
+5. Look at who can post there and what shows who is behind a call. Where that
+   is mostly nothing, give the reason in `NOT_USED` in `cfp/publish.py`.
+6. Run `collect_calls.py`, look at the pairs it prints as possible duplicates
    and at the new candidates, and commit the three generated files.
 
 Nothing else changes: the same-call rule, the link to entries and the
@@ -582,14 +533,6 @@ the site does not add it back.
 
 The data is licensed CC BY-SA 4.0, like the rest of the knowledge base. The
 scripts, the parsers included, are MIT.
-
-Records with a `wikicfp` source draw on [WikiCFP](http://www.wikicfp.com),
-whose content is licensed under the [Creative Commons Attribution-ShareAlike
-3.0 License](https://creativecommons.org/licenses/by-sa/3.0/). It has been
-adapted here: facts were selected and restated in this dataset's fields (dates,
-places, names, headings), records of one call were joined, and the text of a
-call is never taken. Each record keeps the address of its WikiCFP page in
-`sources`.
 
 The `verification` signals restate facts from the sources of the ISSN spine:
 [OpenAlex](https://openalex.org/) (CC0), [DOAJ](https://doaj.org/) (CC BY-SA

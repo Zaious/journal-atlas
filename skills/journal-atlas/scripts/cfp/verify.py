@@ -7,8 +7,9 @@ Not a blacklist and not a verdict. Every record gets one of three statuses:
                  listed in `signals`, as the source gives it
     unverified   nothing was found, or nothing could be checked; `reason` says which
 
-Nothing is ever dropped for being unverified, and no record is labelled as
-anything worse than that.
+This file only finds and records. Which records are written to the dataset is
+decided in publish.py, which asks for more than "evidence": a name in OpenAlex
+is a signal here and is not enough there.
 
 The checks, and nothing beyond them:
 

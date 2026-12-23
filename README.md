@@ -163,7 +163,7 @@ Browse [`skills/journal-atlas/references/journals/`](skills/journal-atlas/refere
 
 Editorial boards (pilot, 20 venues): who sits on which board, as each venue's own page lists it, with a cross-board index, in [`data/editorial-boards/`](data/editorial-boards/).
 
-Calls for papers (first version): open special issues, conference rounds, workshops and prizes as facts with their source address, kept apart from the entries, in [`data/calls-for-papers/`](data/calls-for-papers/).
+Calls for papers (first version): open special issues, conference rounds, workshops and prizes as facts with their source address, kept apart from the entries, in [`data/calls-for-papers/`](data/calls-for-papers/). A call is listed only when its venue has an entry, its journal is at level 1 or above in JUFO or the Norwegian Register, its page is on a site of an institution or a society, or PhilEvents names a host that is a registered institution. A name in OpenAlex or DOAJ is not enough.
 
 New to terms like SSCI, JCR quartiles, APC or diamond open access? See the [glossary](skills/journal-atlas/references/glossary.md).
 
@@ -197,7 +197,7 @@ Each command starts with the plugin's name, `/journal-atlas:`. Add details after
 
 Examples and what each command returns: [docs/COMMANDS.md](docs/COMMANDS.md#slash-commands).
 
-Two things need no command, only a question: a direction without a paper ("where does work on generative AI and knowledge work get published?") and open calls ("which special issues on AI ethics close in the next three months?"). Calls come from the entries and from [PhilEvents and WikiCFP](data/calls-for-papers/README.md), each with its source; in the claude.ai and ChatGPT versions only the entries are searched.
+Two things need no command, only a question: a direction without a paper ("where does work on generative AI and knowledge work get published?") and open calls ("which special issues on AI ethics close in the next three months?"). Calls come from the entries and from [PhilEvents and the University of Pennsylvania's list](data/calls-for-papers/README.md), each with its source; in the claude.ai and ChatGPT versions only the entries are searched.
 
 ---
 

@@ -62,7 +62,7 @@ _CAMPUS = {"London", "Los Angeles", "Berkeley", "Irvine", "Davis", "San Diego", 
            "Long Beach", "Fresno", "Northridge", "Fullerton", "Sacramento", "Chico", "Bloomington", "Milwaukee", "Madison"}
 # Posts that call for something else than a paper: staff, reviewers, applicants, an audience.
 _NOT_A_CALL = re.compile(r"\bpeer review(?:ers?| coordinator)\b|\b(?:website|social media) (?:editor|manager)\b|\bfreelance\b|"
-                         r"\bfellowships?\b|\bcall for applications\b|\btalk series\b", re.I)
+                         r"\bfellowships?\b|\bcall for reviews\b|\bcall for applications\b|\btalk series\b", re.I)
 _AT_A_MEETING = re.compile(r"\b(?:ALA|ASLE|MLA|NeMLA|ACLA|RMMLA|SCMS|PCA|AACS|PNRS)\b[^a-z]{0,4}(?:Boston[, ]*)?(?:20\d\d|CFP|conf)|\bat ALA\b|"
                            r"\bAmerican Literature Association\b|\bint\. conf\.", re.I)
 _OPENERS = ("the", "department", "dept", "faculty", "school", "college", "institute", "center", "centre", "university",
@@ -142,6 +142,15 @@ def clean(title: str) -> str:
         title = cut
 
 
+def stated_deadline(title: str) -> dt.date | None:
+    """A whole date that the title itself calls the deadline: "(Deadline March 1, 2027)"."""
+    m = re.search(r"\bdeadline:?\s+([A-Z][a-z]+ \d{1,2},? \d{4})\b", title, re.I)
+    try:
+        return dt.datetime.strptime(m.group(1).replace(",", ""), "%B %d %Y").date() if m else None
+    except ValueError:
+        return None
+
+
 def is_event(title: str, topics: list[str]) -> bool:
     """The site does not say whether a post is for an event or a publication: the title does, or the category."""
     if (_EVENT_WORDS.search(title) or _AT_A_MEETING.search(title)) and not re.search(r"\b(?:special issue|edited (?:volume|collection)|chapters?)\b", title, re.I):
@@ -165,6 +174,9 @@ def parse_list(page: str) -> list[dict]:
             deadline = dt.datetime.strptime(_field(block, "due-date"), "%A, %B %d, %Y").date()
         except ValueError:
             deadline = None
+        said = stated_deadline(title)
+        if deadline and said and said < deadline:   # the first date an author has to meet
+            deadline = said
         rows.append({"key": number, "title": title, "deadline": deadline, "name": _field(block, "contact-name")})
     return rows
 
