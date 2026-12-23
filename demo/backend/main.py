@@ -177,6 +177,9 @@ if PROVIDER is None:
     MODEL_STATUS.probe = "failing"
 
 
+TOPIC_WORDS = fit_score.load_topic_words()
+
+
 def the_corpus() -> corpus.Corpus:
     """The parsed entries. The deployed folder is read once per process; any
     other (a test's) is read again when a file in it changes."""
@@ -588,7 +591,7 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None,
     """
     # "Philosophy of mind" is not the name of a topic in the entries: the words
     # that are not are looked up in their keywords, as the skill's command does.
-    fit_score.expand_topics(paper, [e.data for e in the_corpus().entries if e.parsed])
+    fit_score.expand_topics(paper, [e.data for e in the_corpus().entries if e.parsed], TOPIC_WORDS)
     results = _score_all(replace(paper, fields=[]), venue_type)
     left_out = fit_score.language_left_out(results)
     for group in left_out["groups"]:
