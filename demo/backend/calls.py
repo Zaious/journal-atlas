@@ -7,7 +7,7 @@ gives the same list. The page holds the records itself (/calls/data.json, built
 from the same file), so this module answers with ids.
 
 The entries record special issues and deadlines too, read on the venues' own
-pages. query_calls.py finds those, for this module and for the skill alike.
+pages. venue_terms.py gives those, from the same reading that the skill uses.
 
 Calls are not scored and never enter the ranking of venues.
 """
@@ -23,6 +23,7 @@ from pathlib import Path
 
 import providers
 import query_calls  # main.py or conftest.py put its folder on the path
+import venue_terms
 from paper_input import UNREADABLE, read_list, read_text, unquote
 
 CALLS_PATH = Path(__file__).resolve().parents[2] / "data" / "calls-for-papers" / "calls.json"
@@ -169,8 +170,7 @@ def _fit(call: dict, labels: list[str], words: list[str]) -> int:
 
 
 def find(query: dict, day: str | None = None, calls: list[dict] | None = None) -> list[str]:
-    """Ids of the open calls that fit: by subject first, then by deadline. With
-    no subject named, every call in the given kinds and dates."""
+    """Ids of the open calls that fit, by subject and then by deadline. With no subject named, every call in the given kinds and dates."""
     kinds = set().union(*(KINDS[k] for k in query["kinds"])) if query["kinds"] else None
     subject = bool(query["labels"] or query["title_words"])
     rows = []
@@ -193,7 +193,7 @@ ENTRY_KIND = {"special-issue": "journal", "conference": "conference"}
 
 @functools.lru_cache(maxsize=2)
 def _all_entry_calls(day: str) -> list[dict]:
-    return query_calls.search_entries(date.fromisoformat(day))
+    return venue_terms.entry_calls(date.fromisoformat(day))
 
 
 def find_entries(query: dict, day: str | None = None) -> list[dict]:
@@ -202,7 +202,7 @@ def find_entries(query: dict, day: str | None = None) -> list[dict]:
     if query["kinds"] and not set(query["kinds"]) & set(ENTRY_KIND.values()):
         return []
     terms = list(dict.fromkeys(query["title_words"] + query["labels"]))
-    found = query_calls.search_entries(date.fromisoformat(day), terms) if terms else _all_entry_calls(day)
+    found = venue_terms.entry_calls(date.fromisoformat(day), terms) if terms else _all_entry_calls(day)
     return [c for c in found
             if (not query["kinds"] or ENTRY_KIND[c["kind"]] in query["kinds"])
             and (not query["deadline_from"] or c["next_date"] >= query["deadline_from"])

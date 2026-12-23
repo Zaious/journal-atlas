@@ -136,12 +136,12 @@ export const BOARDS_TEXT: Record<Lang, PageText> = {
 /** The list of open calls for papers (/calls/), also generated (src/calls-page.tsx). */
 export const CALLS_TEXT: Record<Lang, PageText> = {
   en: {
-    title: "Open calls for papers, with their sources",
+    title: "Open special issues: fees, length limits, AI rules",
     description:
-      "Open calls for papers from journals, conferences and workshops, by deadline. Each says what is known about its host, links the organizer's page where there is one, and names its source.",
+      "Special issues of journals that are still open, read on the journals' own pages, each with its fee, length limit and rule on AI-drafted text. Conferences and other calls follow.",
   },
   "zh-Hant": {
-    title: "未截止的徵稿，附資料來源",
-    description: "期刊、研討會和工作坊未截止的徵稿，依截止日排列，可以篩選。每一筆都寫明主辦單位查到什麼，附上資料來源；有主辦方頁面的也附連結。",
+    title: "未截止的期刊特刊與徵稿：收費、字數上限、AI 規則",
+    description: "還沒截止的期刊特刊，從期刊官方頁讀來，每筆附收不收費、字數上限、能不能用 AI 起草，可以篩選。另有研討會和其他徵稿。",
   },
 };

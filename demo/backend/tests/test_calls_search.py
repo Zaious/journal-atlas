@@ -70,7 +70,7 @@ ENTRY = {"venue": "A Journal", "entry": "a-journal", "matched": [], "next_date":
 
 def test_what_the_entries_record_is_held_to_the_same_kind_and_dates(monkeypatch):
     asked = []
-    monkeypatch.setattr(calls.query_calls, "search_entries", lambda day, terms=(): asked.append(list(terms)) or [
+    monkeypatch.setattr(calls.venue_terms, "entry_calls", lambda day, terms=(): asked.append(list(terms)) or [
         ENTRY, {**ENTRY, "entry": "a-conference", "kind": "conference", "next_date": "2027-05-01"}])
     calls._all_entry_calls.cache_clear()
 

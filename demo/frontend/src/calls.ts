@@ -25,6 +25,57 @@ export type Basis =
   /** `how`: the call's own page is on the host's site, or a listing merely names the host. */
   | { type: "host"; name: string; how: "address" | "page" | "listed"; page?: string };
 
+/** What an entry says about sending something to its venue (venue_terms.py). null: not stated. */
+export interface Terms {
+  field: string;
+  publisher: string | null;
+  fee: { pay: "yes" | "no" | null; route: "open" | "subscription" | null; open_access: string | null; submission: string | null; page: string | null; asks_to_submit: boolean | null };
+  words: number | null;
+  characters: number | null;
+  ai_text: "banned" | "limited" | null;
+  /** What the entry says about AI; null when it records no rule. */
+  ai_policy: string | null;
+}
+
+/** The subject areas a reader picks from, in the order shown. */
+export const AREAS = ["biomed", "engineering", "computing", "humanities-social", "business-economics", "education", "multidisciplinary"] as const;
+export type Area = (typeof AREAS)[number];
+const AREA_OF_FIELD: Record<string, Area> = {
+  medical: "biomed",
+  biology: "biomed",
+  physics: "engineering",
+  hci: "computing",
+  ml: "computing",
+  nlp: "computing",
+  "data-mining": "computing",
+  "ai-society": "computing",
+  "game-studies": "computing",
+  "library-science": "computing",
+  philosophy: "humanities-social",
+  psychology: "humanities-social",
+  "cognitive-science": "humanities-social",
+  sociology: "humanities-social",
+  anthropology: "humanities-social",
+  "political-science": "humanities-social",
+  communication: "humanities-social",
+  linguistics: "humanities-social",
+  "qualitative-methods": "humanities-social",
+  economics: "business-economics",
+  management: "business-economics",
+  education: "education",
+  multidisciplinary: "multidisciplinary",
+};
+/** An entry's folder names its field, so every folder needs an area. */
+export function areaOf(terms: Terms | null | undefined): Area | null {
+  if (!terms) return null;
+  const area = AREA_OF_FIELD[terms.field];
+  if (!area) throw new Error(`calls: the field "${terms.field}" has no area in calls.ts`);
+  return area;
+}
+
+/** What a conference takes: an abstract alone, a paper, or only late contributions. */
+export type Submit = "abstract" | "paper" | "late";
+
 export interface CallSource {
   site: string;
   url: string;
@@ -49,10 +100,25 @@ export interface Call {
   official: string | null;
   basis: Basis;
   sources: CallSource[];
+  area: Area | null;
+  submit: Submit | null;
+  terms: Terms | null;
 }
 
-/** A special issue or deadline that an entry records (search_entries in query_calls.py). */
+/** What an author hands in on a date. */
+export type Due = "proposal" | "abstract" | "manuscript";
+
+/**
+ * A special issue or deadline that an entry records, read on the venue's own
+ * page (query_calls.py). With a `title` it is one special issue; without one,
+ * the entry's own sentence about its calls.
+ */
 export interface EntryCall {
+  id: string;
+  title: string | null;
+  /** What is due on `next_date`, when the page says so. */
+  due: Due | null;
+  later: { date: string; for: Due | null }[];
   venue: string;
   entry: string;
   kind: "special-issue" | "conference";
@@ -60,12 +126,15 @@ export interface EntryCall {
   text: string;
   urls: string[];
   read: string | null;
+  terms: Terms | null;
 }
 
 export interface SourceInfo {
   site: string;
   home: string;
   read: string;
+  name?: string;
+  licence?: { name: string; url: string };
 }
 
 export interface CallsData {
@@ -74,6 +143,8 @@ export interface CallsData {
 }
 
 export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List" };
+/** The area of everything on a site that has only one. */
+const SITE_AREA: Record<string, Area> = { philevents: "humanities-social", upenn: "humanities-social", linguistlist: "humanities-social" };
 export const siteName = (site: string) => SITE_NAMES[site] ?? site;
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- the JSON is checked by validate_calls.py */
@@ -111,8 +182,24 @@ function basisOf(raw: any): Basis {
   throw new Error(`calls: ${raw.id} is ${check.status} with no signal this page can describe`);
 }
 
+/** In order of deadline, but after two calls of one publisher the next of another comes first, if it is due within two weeks of its turn. */
+export function spread<T>(rows: T[], day: (row: T) => string, publisher: (row: T) => string | null): T[] {
+  const left = [...rows].sort((a, b) => day(a).localeCompare(day(b)));
+  const out: T[] = [];
+  while (left.length) {
+    const house = publisher(left[0]);
+    let next = 0;
+    if (house && out.length > 1 && out.slice(-2).every((r) => publisher(r) === house)) {
+      const other = left.findIndex((r) => publisher(r) !== house);
+      if (other > 0 && Date.parse(day(left[other])) - Date.parse(day(left[0])) <= 14 * 86400000) next = other;
+    }
+    out.push(...left.splice(next, 1));
+  }
+  return out;
+}
+
 /** The open calls whose venue or host could be checked, by deadline. */
-export function publicCalls(file: any): CallsData {
+export function publicCalls(file: any, terms: Record<string, Terms>): CallsData {
   const open = (file.calls as any[]).filter((c) => c.deadline && c.deadline >= file.as_of && c.verification.status !== "unverified");
   const records: Call[] = open
         .map((c) => ({
@@ -131,6 +218,9 @@ export function publicCalls(file: any): CallsData {
           topics: [...new Map((c.topics as string[]).map(subject).map((t) => [t.toLowerCase(), t])).values()],
           official: c.official_url ?? null,
           basis: basisOf(c),
+          area: areaOf(terms[c.venue]) ?? c.area ?? c.sources.map((s: any) => SITE_AREA[s.site]).find(Boolean) ?? null,
+          submit: c.submit ?? null,
+          terms: terms[c.venue] ?? null,
           sources: c.sources.map((s: any) => ({ site: s.site, url: s.url, read: s.read, deadline: s.deadline ?? null })),
         }))
         .sort((a, b) => a.deadline.localeCompare(b.deadline) || a.title.localeCompare(b.title, "en"));

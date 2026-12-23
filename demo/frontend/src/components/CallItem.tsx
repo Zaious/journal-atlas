@@ -1,8 +1,105 @@
-import type { Call, EntryCall } from "../calls";
-import { siteName } from "../calls";
+import type { Area, Call, EntryCall, Submit, Terms } from "../calls";
+import { areaOf, siteName } from "../calls";
 import { useLang } from "../i18n";
 import { CALLS } from "../locales/calls";
 import { JOURNALS_PATH, SITE } from "../site";
+
+/** Days to a deadline: filled in by public/calls.js on /calls/, which is built once. */
+function DaysLeft({ date }: { date: string }) {
+  const t = CALLS[useLang()];
+  const now = typeof window === "undefined" ? null : new Date().toLocaleDateString("sv-SE");
+  const days = now && Math.round((Date.parse(date) - Date.parse(now)) / 86400000);
+  return (
+    <span className="call-left" data-left={date}>
+      {days !== null && days !== "" && days >= 0 && t.daysLeft(days)}
+    </span>
+  );
+}
+
+/** Fee, length limit and AI rule, as the journal's entry states them. */
+function CallTerms({ terms }: { terms: Terms | null | undefined }) {
+  const t = CALLS[useLang()];
+  const length = terms?.words ? t.words(terms.words.toLocaleString("en")) : terms?.characters ? t.characters(terms.characters.toLocaleString("en")) : t.notStated;
+  return (
+    <ul className="call-terms">
+      <li>
+        <strong>{t.fee}</strong> {terms ? t.feeText(terms.fee) : t.notStated}
+      </li>
+      <li>
+        <strong>{t.length}</strong> {length}
+      </li>
+      <li>
+        <strong>{t.aiDraft}</strong> {terms?.ai_text ? t.aiText[terms.ai_text] : terms?.ai_policy ? t.aiOther : t.notStated}
+        {terms?.ai_policy && (
+          <details>
+            <summary>{t.aiPolicy}</summary>
+            <span lang="en">{terms.ai_policy}</span>
+          </details>
+        )}
+      </li>
+    </ul>
+  );
+}
+
+/** The next date of an entry's call, and the dates that follow it. */
+function Dates({ call }: { call: EntryCall }) {
+  const t = CALLS[useLang()];
+  return (
+    <p className="call-deadline">
+      {call.due ? t.dueFor[call.due] : call.title ? t.deadline : t.nextDate} <time dateTime={call.next_date}>{call.next_date}</time> <DaysLeft date={call.next_date} />
+      {call.later
+        .filter((d) => d.for)
+        .map((d) => (
+          <span key={d.date}>
+            {" · "}
+            {t.dueFor[d.for!]} <time dateTime={d.date}>{d.date}</time>
+          </span>
+        ))}
+    </p>
+  );
+}
+
+const officialLabel = (url: string, t: { journalPage: string; archivedPage: string }) => (url.startsWith("https://web.archive.org/") ? t.archivedPage : t.journalPage);
+
+/** What public/calls.js filters by. */
+const filterData = (terms: Terms | null | undefined, area: Area | null, submit?: Submit | null) => ({
+  "data-a": area ?? "",
+  "data-s": submit ?? "",
+  "data-p": terms?.publisher ?? "",
+  "data-pay": terms?.fee.pay ?? "",
+  "data-ai": terms?.ai_text ?? "",
+});
+
+/** One special issue, read on the journal's own page. */
+function SpecialIssue({ call }: { call: EntryCall }) {
+  const t = CALLS[useLang()];
+  const page = `${JOURNALS_PATH}${call.entry}/`;
+  const url = call.urls[0] ?? SITE.url + page;
+  return (
+    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms))}>
+      <p className="call-title">
+        <strong lang="en">{call.title}</strong>
+      </p>
+      <p>
+        <a href={page} target="_blank" lang="en">
+          {call.venue}
+        </a>
+        {call.terms?.publisher && ` · ${call.terms.publisher}`}
+      </p>
+      <Dates call={call} />
+      <CallTerms terms={call.terms} />
+      <p className="call-links">
+        <span>
+          <a href={url} target="_blank" rel="noreferrer">
+            {call.urls[0] ? officialLabel(call.urls[0], t) : t.seeEntry}
+          </a>{" "}
+          ({call.read ? t.readOn(call.read) : t.noReadDate})
+        </span>
+        <CalendarButton id={`entry-${call.id}`} title={`${call.title} (${call.venue})`} date={call.next_date} url={url} />
+      </p>
+    </li>
+  );
+}
 
 /**
  * One open call: the same markup on /calls/ (built once, no React in the
@@ -15,15 +112,22 @@ export function CallItem({ call }: { call: Call }) {
   const event = [call.organizer, call.place, call.mode && t.modes[call.mode], dates].filter(Boolean).join(" · ");
   const venue = call.venueName && !call.title.includes(call.venueName) ? call.venueName : null;
   return (
-    <li className="call" data-d={call.deadline} data-k={call.kind} data-t={call.topics.join("|").toLowerCase()}>
+    <li className="call" data-d={call.deadline} {...filterData(call.terms, call.area, call.submit)}>
       <p className="call-title">
         <span className="entry-tier">{t.kinds[call.kind]}</span> <strong lang="en">{call.title}</strong>
       </p>
       <p className="call-deadline">
         {t.deadline} <time dateTime={call.deadline}>{call.deadline}</time>
-        {call.extended && ` (${t.extended})`}
+        {call.extended && ` (${t.extended})`} <DaysLeft date={call.deadline} />
       </p>
       {(venue || event) && <p>{[venue, event].filter(Boolean).join(" · ")}</p>}
+      {call.kind === "journal" ? (
+        call.terms && <CallTerms terms={call.terms} />
+      ) : (
+        <p>
+          <strong>{t.submitLabel}</strong> {call.submit ? t.submit[call.submit] : t.submitUnknown}
+        </p>
+      )}
       {call.topics.length > 0 && (
         <p>
           {t.subjects} <span lang="en">{call.topics.join(", ")}</span>
@@ -83,34 +187,34 @@ const TEXT_CHARS = 320;
 /** What an entry records about its own venue, from the venue's official page. */
 export function EntryCallItem({ call }: { call: EntryCall }) {
   const t = CALLS[useLang()];
+  if (call.title) return <SpecialIssue call={call} />;
   const page = `${JOURNALS_PATH}${call.entry}/`;
   const text = call.text.length > TEXT_CHARS ? `${call.text.slice(0, TEXT_CHARS).replace(/\s+\S*$/, "")} …` : call.text;
   return (
-    <li className="call" data-d={call.next_date} data-k={call.kind === "conference" ? "conference" : "journal"} data-t="" data-entry="">
+    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms))} data-entry="">
       <p className="call-title">
         <span className="entry-tier">{call.kind === "conference" ? t.kinds.conference : t.specialIssue}</span>{" "}
         <strong lang="en">{call.venue}</strong>
       </p>
-      <p className="call-deadline">
-        {t.nextDate} <time dateTime={call.next_date}>{call.next_date}</time>
-      </p>
+      <Dates call={call} />
       <p lang="en">{text}</p>
+      {call.kind === "special-issue" && <CallTerms terms={call.terms} />}
       <p className="call-links">
         <span>
           {t.source}{" "}
           {call.urls[0] ? (
             <a href={call.urls[0]} target="_blank" rel="noreferrer">
-              {t.venuePage}
+              {officialLabel(call.urls[0], t)}
             </a>
           ) : (
             t.seeEntry
-          )}
-          {call.read && ` (${t.readOn(call.read)})`}
+          )}{" "}
+          ({call.read ? t.readOn(call.read) : t.noReadDate})
         </span>
         <a href={page} target="_blank">
           {t.entry}
         </a>
-        <CalendarButton id={`entry-${call.entry}`} title={`${call.venue}: ${call.next_date}`} date={call.next_date} url={call.urls[0] ?? SITE.url + page} />
+        <CalendarButton id={`entry-${call.id}`} title={`${call.venue}: ${call.next_date}`} date={call.next_date} url={call.urls[0] ?? SITE.url + page} />
       </p>
     </li>
   );

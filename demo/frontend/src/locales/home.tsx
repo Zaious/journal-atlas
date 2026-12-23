@@ -458,8 +458,8 @@ export const HOME: Record<Lang, HomeText> = {
       calls: {
         choice: "I want open calls",
         label: "The calls you are looking for",
-        placeholder: "e.g. Conferences on philosophy of mind or AI ethics with a deadline before the end of March.",
-        advice: "Name a subject, and a kind or a deadline if you have one.",
+        placeholder: "e.g. Special issues on generative AI with a deadline in the next three months.",
+        advice: "Name a subject, and a kind or a deadline if you have one. Special issues of journals come first, with the fee, the length limit and the rule on AI-drafted text.",
       },
     },
     paperNote: (provider, advice) => (
@@ -761,8 +761,8 @@ export const HOME: Record<Lang, HomeText> = {
       calls: {
         choice: "我想找徵稿",
         label: "你想找的徵稿",
-        placeholder: "例如：三月底前截止、關於心靈哲學或 AI 倫理的研討會。",
-        advice: "寫出主題；有想要的類型或截止日也可以寫。",
+        placeholder: "例如：三個月內截止、關於生成式 AI 的期刊特刊。",
+        advice: "寫出主題；有想要的類型或截止日也可以寫。期刊特刊排最前面，附收費、篇幅上限和能不能用 AI 起草。",
       },
     },
     paperNote: (provider, advice) => (
