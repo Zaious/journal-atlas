@@ -67,7 +67,7 @@ skill 不會送出任何內容。維護者決定之前，什麼都不會公開�
 
 ```
 /journal-atlas:ja-compare Behaviour & Information Technology 和 Interacting with Computers，
-同一篇論文，但必須立即開放取用
+同一篇論文，但必須立即開放近用
 ```
 
 **你會拿到**：依維度的表格（主題、方法、AI 政策、字數上限、費用、禁售期、審稿文化、

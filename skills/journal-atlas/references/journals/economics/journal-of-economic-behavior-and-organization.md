@@ -105,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid: authors choose gold open access or subscription, and the choice "will have no effect on the peer review process or acceptance" (https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/publish/open-access-options, retrieved 2026-11-23). Licences offered: CC BY, CC BY-NC, CC BY-NC-ND (same page) |
 | **APC (if OA chosen)** | USD 3,640 for all articles, excluding taxes, with a note that actual APCs may differ by author circumstances (https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/publish/open-access-options and /about/insights, retrieved 2026-11-23). This replaces the $3180 figure the OpenAlex scaffold carried. Subscription route: no publication fee. A separate submission fee of US$175 is charged for new and unsolicited manuscripts, non-refundable (guide for authors); the publisher's price list has the same USD 3,640, with GBP 2,910 and EUR 3,320 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
+| **Submission fee** | USD 175 for new and unsolicited manuscripts, non-refundable; a manuscript moved here by Elsevier's transfer service does not pay it again ([source](https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/publish/guide-for-authors), read 2026-11-23) |
 | **Gold OA offered?** | Yes (same page) |
 | **Read & Publish agreements** | The insights page says an institution "may" have an agreement covering the APC for eligible authors; no list of participating institutions was read (https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/about/insights). Only the corresponding author's affiliation decides eligibility (guide for authors) |
 
@@ -367,3 +368,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |

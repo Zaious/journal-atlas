@@ -2100,6 +2100,10 @@ html:lang(zh-Hant) .faq h2 {
   line-height: 1.45;
 }
 
+.fact-verdict {
+  display: block;
+}
+
 /* Entries hold bare addresses and long identifiers; on a phone one of them
    would otherwise widen the whole page. */
 .entry-source-text {

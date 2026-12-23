@@ -34,6 +34,8 @@ export interface CallsText {
   aiDraft: string;
   aiText: Record<"banned" | "editing_only" | "limited", string>;
   notStated: string;
+  /** The card on an entry's page, where the entry records no verdict: never a permission. */
+  aiNoVerdict: string;
   /** No rule on drafting, but the entry records a policy on AI. */
   aiOther: string;
   aiPolicy: string;
@@ -115,6 +117,7 @@ export const CALLS: Record<Lang, CallsText> = {
     aiDraft: "Text drafted by AI:",
     aiText: { banned: "not allowed", editing_only: "not allowed; AI may only polish the language", limited: "allowed only within limits" },
     notStated: "not stated",
+    aiNoVerdict: "this entry records no verdict; check the journal's rules",
     aiOther: "depends on the journal's rules on AI, below",
     aiPolicy: "What its entry says about AI",
     specialIssues: "Special issues of journals",
@@ -209,6 +212,7 @@ export const CALLS: Record<Lang, CallsText> = {
     aiDraft: "用 AI 起草：",
     aiText: { banned: "不可", editing_only: "不可，AI 只准用來潤飾文字", limited: "有限制" },
     notStated: "未載明",
+    aiNoVerdict: "條目沒有判定，請看期刊的規定",
     aiOther: "要看期刊的 AI 規定，如下",
     aiPolicy: "條目記的 AI 規定（英文）",
     specialIssues: "期刊特刊",

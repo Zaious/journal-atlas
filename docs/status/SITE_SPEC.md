@@ -505,7 +505,20 @@ or local.
 - **Length limits keep their unit**: a limit in Chinese characters is shown as
   "20,000 characters (字)" and never compared with a count in words.
 
-### The journal pages in Chinese (2026-12-23)
+### The card at the top of an entry (2026-12-23)
+
+- The AI cell opens with the verdict on text drafted by AI, in the words of the
+  calls page and from the same answer (`venue_terms.py`). The entry's own words
+  follow, shortened. Where the entry records no verdict the card says so; that is
+  never written as a permission.
+- Cells on fees and length are never shortened. A fee to submit has a cell of its
+  own, with the amount the calls page shows.
+- `scripts/check-site.mjs` compares every card, in both languages, with
+  `venue_terms.py`, and the rows of the calls page with the same answers.
+- Chinese pages and documents say 開放近用 for open access. The glossary notes
+  that 開放取用 is also in use; official names keep their own wording.
+
+## The journal pages in Chinese (2026-12-23)
 
 - `/zh-hant/journals/` and `/zh-hant/journals/<slug>/` exist for every entry.
   The frame, headings, field names, tiers, status and a few fixed values are in
