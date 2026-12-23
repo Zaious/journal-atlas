@@ -89,7 +89,7 @@
 |-------|----------|-------|
 | Pre-submission | Not prohibited in the text read | The instructions warn that if an earlier version was shared on a preprint server, "anonymity cannot be guaranteed" and point to T&F's preprints page (snapshot 2023-06-27 URL above). The T&F preprint page was not read. |
 | Under review | Not stated | Not addressed in the instructions text read. The earlier "No updates (per T&F default)" was not re-checked. |
-| Post-acceptance (AAM) | Not stated | The instructions say only to keep a copy of the Accepted Manuscript and point to T&F's "sharing your work" page, which was not read. The earlier "Estimated 12-month embargo" is unsourced and removed. |
+| Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Not stated | See Open Access. |
 
 ### Open Access
@@ -348,3 +348,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |

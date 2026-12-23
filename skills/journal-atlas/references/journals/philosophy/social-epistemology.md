@@ -99,7 +99,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | The author's original manuscript may be shared widely, including on non-commercial preprint servers such as arXiv or SocArXiv; posting it before submission does not count as duplicate publication. The journal's own instructions copy (2022-08-10) adds that anonymity cannot be guaranteed for a paper already on a preprint server |
 | Under review | Blank | The page speaks of the original manuscript and does not separately address the under-review stage |
-| Post-acceptance (AAM) | Yes, with embargo | Personal website or social media any time after publication; repositories and scholarly networks after an embargo. Embargo: the page says embargoes are typically 12 months for the Science, Technology and Medicine portfolio and 18 months for the Social Sciences and Humanities portfolio, counted from first online publication of the Version of Record, and that each journal's own embargo is listed separately in the publisher's open access cost finder (publisher page above; this journal's own embargo was not looked up, so 18 months is the typical figure for its portfolio, not a confirmed value) |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Eprint links and open-access sharing | Free eprint links (up to 50 uses) or eReader links; open access articles have no sharing restrictions, per the same page |
 
 ### Open Access
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |

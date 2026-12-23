@@ -96,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | *(see note above)* | |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | *(pending)* | |
 
 ### Open Access
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select): open access optional ([source](https://www.tandfonline.com/journals/ndcr20/about-this-journal), read 2026-12-18) |
-| **APC (if OA chosen)** | Charged only if you choose open access; the publisher page gives no amount ([source](https://www.tandfonline.com/journals/ndcr20/about-this-journal), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,743 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23); no charge if open access is not chosen ([source](https://www.tandfonline.com/journals/ndcr20/about-this-journal), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ndcr20), read 2026-12-22); no page charges either |
 
@@ -272,3 +272,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Word limit now cited from the journal's own page; abstract limit now cited from the journal's own page; submission language added; recorded that there is no submission fee; the journal's request for an AI statement added. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

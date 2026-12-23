@@ -88,7 +88,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes (per T&F default) | |
 | Under review | No updates (per T&F default) | |
-| Post-acceptance (AAM) | Yes (per T&F default) | Estimated 12-month embargo for hybrid |
+| Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted unless OA APC paid | |
 
 ### Open Access
@@ -96,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: optional open access via Taylor & Francis Open Select ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
-| **APC (if OA chosen)** | An APC applies to Open Select open access; the amount is not published on the journal's pages (T&F APC finder); no submission, publication or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,536 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). No submission, publication or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
 | **Subscription submission cost** | $0 |
 | **Read & Publish agreements** | Available through participating institutions |
 
@@ -272,3 +272,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

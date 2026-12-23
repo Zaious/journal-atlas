@@ -96,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | Restricted by the journal | The journal's page says its policy is to publish work available for the first time through the journal, asks authors to confirm the manuscript has not been published before "including electronically", and says sharing the unpublished manuscript with a limited audience such as colleagues or students would not prejudice acceptance, but not posting it to a widely accessible website. The publisher's general page, by contrast, says preprints on non-commercial servers are not duplicate publication for its journals. The two statements differ; the journal's is the more restrictive and is the one that applies to this journal's editors |
 | Under review | Blank | Not separately addressed in the pages read |
-| Post-acceptance (AAM) | Yes, with embargo | The accepted manuscript may go on the author's own website after publication; repositories and scholarly networks after an embargo that the publisher page gives as typically 18 months for the social sciences and humanities portfolio. Embargo: 18 months is the publisher's typical figure, not confirmed for this journal |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Open access articles may be shared freely | Per the publisher page; non-open-access articles via publisher eprint links |
 
 ### Open Access
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select) with a free-access editorials page. Evidence: the instructions copy dated 2022-04-18 describes the Open Select route, and the aims copy of 2022-09-04 says authors can choose gold open access (https://web.archive.org/web/20220904173323id_/https://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=rcui20); the journal's own site lists every issue's editorial essay as free access (https://curriculum-inquiry.squarespace.com/openaccess); Open Select described at https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/ |
-| **APC (if OA chosen)** | Blank. The instructions say to use the publisher's APC finder, which was not read. Non-OA route: the instructions (2022-04-18 copy) state no submission fees, publication fees or page charges, with print colour figures charged at GBP 300 per figure |
+| **APC (if OA chosen)** | USD 4,137 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). Non-OA route: the instructions (2022-04-18 copy) state no submission fees, publication fees or page charges, with print colour figures charged at GBP 300 per figure |
 | **Gold OA offered?** | Yes, per the instructions and aims copies above |
 | **Read & Publish agreements** | Blank. No list read |
 
@@ -345,3 +345,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

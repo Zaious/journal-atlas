@@ -98,7 +98,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | Posting on a non-commercial preprint server such as arXiv or SocArXiv is not considered duplicate publication. The journal's own instructions copy adds that anonymity cannot be guaranteed for a manuscript already on a preprint server (https://web.archive.org/web/20221006133515/https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&show=instructions&) |
 | Under review | Blank | The page speaks of the pre-submission version and does not separately address the under-review stage |
-| Post-acceptance (AAM) | Yes, with embargo for repositories | Accepted Manuscript may go on a personal website at any time after publication; repositories and scholarly networks after an embargo, typically 18 months for social sciences and humanities counted from first online publication of the Version of Record. Embargo: 18 months is the publisher's typical figure, not confirmed for this journal |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Open access articles may be shared freely | Per the same page |
 
 ### Open Access
@@ -106,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "part of the Taylor & Francis Open Select publishing program" (journal information page, Wayback copy 2025-11-19) |
-| **APC (if OA chosen)** | Blank. The amount sits behind the publisher's APC finder and was not read. The live instructions state there are no submission fees, publication fees or page charges for this journal (https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&page=instructions, read 2026-11-24); the journal information page copy of 2025-11-19 said no APC applies if the author does not choose open access, and the 2022 copy gave print colour figures as GBP 300 for one figure |
+| **APC (if OA chosen)** | USD 4,137 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). The live instructions state there are no submission fees, publication fees or page charges for this journal (https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&page=instructions, read 2026-11-24); the journal information page copy of 2025-11-19 said no APC applies if the author does not choose open access, and the 2022 copy gave print colour figures as GBP 300 for one figure |
 | **Read & Publish agreements** | Blank. The page says institutional agreements may reduce or waive the APC; no list read |
 
 ---
@@ -368,3 +368,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

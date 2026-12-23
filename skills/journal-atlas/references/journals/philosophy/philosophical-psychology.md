@@ -97,7 +97,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | The original manuscript may be shared freely, including on non-commercial preprint servers, personal sites and social media |
 | Under review | Blank | The page speaks of the pre-submission version; the journal says a preprint can compromise double-anonymous review |
-| Post-acceptance (AAM) | Yes, with embargo | Own website any time after publication; repositories and scholarly networks generally after 18 months for non-open-access articles. Embargo: 18 months (publisher page; not confirmed for this journal) |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Open access articles may be shared without restriction | Non-open-access articles via 50 free eprints or a sharing link |
 
 ### Open Access
@@ -359,3 +359,4 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |

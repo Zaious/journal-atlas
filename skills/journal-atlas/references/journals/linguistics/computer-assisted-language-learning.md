@@ -94,7 +94,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | Publisher-wide: posting a preprint before submission is not treated as duplicate publication ([source](https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/), read 2026-12-22) |
 | Under review | Yes, with a warning | The journal warns that anonymity cannot be guaranteed when an earlier version is on a preprint server ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncal20), read 2026-12-22) |
-| Post-acceptance (AAM) | After an embargo in repositories | Publisher-wide: on a personal website at any point after publication; in repositories typically 18 months after publication for social sciences and humanities titles. The embargo of this title sits in an interactive finder and was not read ([source](https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/), read 2026-12-22) |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | No, unless open access | Publisher-wide: open access articles can be shared without restriction; otherwise by 50 free eprints ([source](https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/), read 2026-12-22) |
 
 ### Open Access
@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: open access is optional (Open Select); no charge for authors who do not choose it ([source](https://www.tandfonline.com/journals/ncal20/about-this-journal), read 2026-12-22) |
-| **APC (if OA chosen)** | Charged only if open access is chosen; the amount is not on the journal's pages, which point to an interactive APC finder ([source](https://www.tandfonline.com/journals/ncal20/about-this-journal), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,977 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23); no charge if open access is not chosen ([source](https://www.tandfonline.com/journals/ncal20/about-this-journal), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None; no publication fees or page charges either, except for colour figures in print ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncal20), read 2026-12-22) |
 
@@ -240,3 +240,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

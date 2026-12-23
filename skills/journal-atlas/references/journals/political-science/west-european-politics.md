@@ -94,7 +94,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | The instructions allow for an earlier version on a preprint server and warn that anonymity then cannot be guaranteed ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=fwep20&page=instructions), read 2026-12-22) |
 | Under review | *(pending)* |  |
-| Post-acceptance (AAM) | *(pending)* |  |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | *(pending)* |  |
 
 ### Open Access
@@ -236,3 +236,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |

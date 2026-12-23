@@ -96,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | The original manuscript may be shared widely, including on non-commercial preprint servers; a pre-submission preprint is not treated as duplicate publication. The journal's instructions (2022-08-08 copy) add that anonymity cannot be guaranteed for a manuscript already on a preprint server (https://web.archive.org/web/20220808212457/https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjec20) |
 | Under review | Blank | The page does not address the under-review stage separately |
-| Post-acceptance (AAM) | Yes, with embargo for non-open-access articles | Own website or social media any time after publication; repositories and scholarly networks after an embargo, typically 18 months for social sciences and humanities journals, counted from first online publication of the version of record. Embargo: 18 months is the publisher's typical figure, not confirmed for this journal. Open access articles have no embargo |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Open access articles may be shared freely; others via eprint links | Per the same page |
 
 ### Open Access
@@ -391,3 +391,4 @@ autoethnography      \bautoethnograph\w*                                        
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |

@@ -96,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | Posting on a non-commercial preprint server such as arXiv or SocArXiv is not considered duplicate publication. The journal's instructions copy adds that anonymity cannot be guaranteed for a manuscript already on a preprint server |
 | Under review | Blank | The page speaks of the pre-submission version and does not separately address the under-review stage |
-| Post-acceptance (AAM) | Yes, with embargo for repositories | Accepted Manuscript may go on a personal website at any time after publication; repositories and scholarly networks after an embargo, typically 18 months for social sciences and humanities counted from first online publication of the Version of Record. Embargo: 18 months is the publisher's typical figure, not confirmed for this journal |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Open access articles may be shared freely | Per the same page |
 
 ### Open Access
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the instructions copy says authors can publish open access through the Open Select programme (https://web.archive.org/web/20240425100215/https://www.tandfonline.com/action/authorSubmission?journalCode=tqse20&show=instructions&cookieSet=1). The home copy of 2025-11-26 marks one article from 31 Oct 2025 as Open Access |
-| **APC (if OA chosen)** | Blank. The amount sits behind the publisher's APC finder and was not read. The live instructions state there are no submission fees, publication fees or page charges for this journal, and that colour figures are free online with a print charge (https://www.tandfonline.com/action/authorSubmission?journalCode=tqse20&page=instructions, read 2026-11-24); the 2023 copy gave GBP 300 per figure, with a lower rate from the fifth figure |
+| **APC (if OA chosen)** | USD 3,743 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). The live instructions state there are no submission fees, publication fees or page charges for this journal, and that colour figures are free online with a print charge (https://www.tandfonline.com/action/authorSubmission?journalCode=tqse20&page=instructions, read 2026-11-24); the 2023 copy gave GBP 300 per figure, with a lower rate from the fifth figure |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -369,3 +369,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: contradiction inside the entry settled. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

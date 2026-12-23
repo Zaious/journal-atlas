@@ -97,7 +97,7 @@
 |-------|----------|-------|
 | Pre-submission | not prohibited on the page read | The journal warns that if an earlier version was shared on a preprint server, "anonymity cannot be guaranteed". |
 | Under review | not stated | Double-anonymized review; see the warning above. |
-| Post-acceptance (AAM) | not stated | The page says to keep a copy of the Accepted Manuscript and points to T&F's sharing guidance, not read. |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Subscription, or open via Open Select | See Open Access. |
 
 ### Open Access
@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the live about page calls it 'a hybrid open access journal' in the Taylor & Francis Open Select programme; if the author does not publish open access there is no APC (https://www.tandfonline.com/journals/rics20/about-this-journal, read in a real browser on 2026-11-24). |
-| **APC (if OA chosen)** | Journal-specific amount not readable: the live pages point to an interactive APC finder, which loads without results unless its form is used (https://www.tandfonline.com/journals/rics20/about-this-journal and https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). The spine has no APC for this title. |
+| **APC (if OA chosen)** | USD 4,536 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | **Read & Publish agreements** | The page says authors may publish at no cost or a reduced APC if an institution or funder has an agreement or membership with Taylor & Francis (same page). |
 
 ---
@@ -330,3 +330,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

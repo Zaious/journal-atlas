@@ -96,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | The page says the original manuscript may be shared as much as the author likes, including on non-commercial preprint servers such as SocArXiv, and that doing so is not duplicate publication. The journal's own instructions (Wayback copy 2022-08-09, https://web.archive.org/web/20220809103843id_/https://www.tandfonline.com/action/authorSubmission?journalCode=core20&show=instructions&) add that anonymity cannot be guaranteed once a version is on a preprint server |
 | Under review | Blank | The page speaks of the pre-submission version; it does not separately address the under-review stage |
-| Post-acceptance (AAM) | Yes, with embargo | The accepted manuscript may go on the author's own website after publication; repositories and scholarly networks after an embargo that the page gives as typically 18 months for the social sciences and humanities portfolio, counted from publication of the Version of Record. Embargo: 18 months is the publisher's typical figure, not confirmed for this journal |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Open access articles may be shared freely | Per the same page; non-open-access articles via publisher eprint links |
 
 ### Open Access
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select). Evidence: the journal home copy dated 2025-12-13 carries the "Open Select: choose to publish open access" label (https://web.archive.org/web/20251213031310id_/https://www.tandfonline.com/journals/core20); OpenAlex open-access status of the 261 records dated 2021-11-23 to 2026-11-23: hybrid 155, closed 86, green 14, bronze 6 (retrieved 2026-11-23); Open Select described at https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/ |
-| **APC (if OA chosen)** | Blank. The live instructions refer to the publisher's APC finder without printing an amount (read 2026-11-24); the finder was not read, and the Open Select page says the choice is made on acceptance. Non-OA route: the live instructions state there are no submission fees, publication fees or page charges, and colour figures are free online (a print charge applies; the 2022-08-09 copy gave GBP 300 per figure) |
+| **APC (if OA chosen)** | USD 4,977 plus taxes if open access is chosen, price shown for an article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). Non-OA route: the live instructions state there are no submission fees, publication fees or page charges, and colour figures are free online (a print charge applies; the 2022-08-09 copy gave GBP 300 per figure) |
 | **Gold OA offered?** | Yes: the aims copy dated 2022-06-21 says authors can choose gold open access, and the instructions describe the Open Select route |
 | **Read & Publish agreements** | Blank. No list read |
 
@@ -342,3 +342,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

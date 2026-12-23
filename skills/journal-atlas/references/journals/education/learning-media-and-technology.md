@@ -96,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | The pre-submission version (Author's Original Manuscript) may be shared on social media, scholarly networks, a personal website or non-commercial preprint servers; the page says posting it is not duplicate publication |
 | Under review | Blank | The page does not separately address the under-review stage |
-| Post-acceptance (AAM) | Yes, with embargo | Personal website or social media any time after publication; repositories and scholarly networks after an embargo that the page gives as 18 months for humanities and social sciences, counted from online publication of the Version of Record. Not confirmed for this journal |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Open access: no restriction; otherwise via the 50 free eprints or sharing links | Per the same page |
 
 ### Open Access
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid, stated by the journal: the live about page calls it 'a hybrid open access journal' in the Taylor & Francis Open Select programme (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). This replaces the earlier inference from article labels |
-| **APC (if OA chosen)** | Amount not readable: the live pages say an APC is charged only if open access is chosen ('If you choose not to publish open access in this journal, there is no APC') and point to an interactive APC finder, which loads without results unless its form is used (https://www.tandfonline.com/journals/cjem20/about-this-journal and https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20, read in a real browser on 2026-11-24). The instructions state no submission fees, publication fees or page charges, with print colour figures charged at GBP 300 per figure (figures 5 and above GBP 50 each) |
+| **APC (if OA chosen)** | USD 5,355 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23); no charge if open access is not chosen |
 | **Read & Publish agreements** | Blank. The Open Select page says institutional agreements may reduce or waive the APC; no list of covered institutions was read |
 
 ---
@@ -331,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
