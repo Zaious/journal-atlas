@@ -370,6 +370,11 @@ pages; that was the gap. The home page now follows the basesmall / SmalLoL
 product-page structure, with one change he asked for: the tool stays in the
 first screen.
 
+*2026-12-23: the box now has two starting points ("I have a paper", "I only have
+a direction"), results come without a question first, fees, length and ethics
+approval are set above the results, and the primary button reads "Find where to
+submit".*
+
 - Hero: kicker, a one-line hook, one sentence, the paste box with a solid
   primary button ("Find my journal") and a secondary one ("Install the skill"),
   and on the right a real screening result in a browser frame with a caption

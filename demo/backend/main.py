@@ -71,6 +71,7 @@ import paper_input  # noqa: E402
 import providers  # noqa: E402
 import ratelimit  # noqa: E402
 import trim  # noqa: E402
+import money  # noqa: E402
 import usage  # noqa: E402
 from corpus import identity_fields  # noqa: E402,F401 - part of this module's interface
 from paper_input import (  # noqa: E402,F401
@@ -215,6 +216,19 @@ def style_rule(language: str | None) -> str:
             "or 'little is known about its reviewers' instead. The evidence tier names stay as they are.")
 
 
+# What the visitor starts from. A direction is a subject without a paper yet.
+StartingPoint = Literal["paper", "direction"]
+
+
+class Conditions(BaseModel):
+    """Limits set on the page after a first result. When sent, the whole set
+    replaces what was read from the text: a field left empty is not applied."""
+    budget_usd: int | None = Field(default=None, ge=0, le=1_000_000)
+    word_count: int | None = Field(default=None, ge=1, le=1_000_000)
+    character_count: int | None = Field(default=None, ge=1, le=1_000_000)
+    irb: bool | None = None
+
+
 class RecommendRequest(BaseModel):
     paper_description: str = Field(max_length=MAX_DESCRIPTION_CHARS)
     # The user's reply to the one clarifying question, appended to the
@@ -223,6 +237,8 @@ class RecommendRequest(BaseModel):
     # Set when the user chose to proceed without answering.
     skip_clarify: bool = False
     language: AnswerLanguage | None = None
+    start: StartingPoint = "paper"
+    conditions: Conditions | None = None
 
 
 MAX_FOLLOWUPS = 2
@@ -239,6 +255,8 @@ class FollowupRequest(BaseModel):
     recommendation: str = Field(max_length=MAX_RECOMMENDATION_CHARS)
     question: str = Field(max_length=MAX_ANSWER_CHARS)
     language: AnswerLanguage | None = None
+    start: StartingPoint = "paper"
+    conditions: Conditions | None = None
     candidate_names: list[Annotated[str, Field(max_length=MAX_NAME_CHARS)]] = Field(
         default=[], max_length=TOP_N_SCREEN)
     # Client-supplied, so it caps an honest client and nothing else. A client
@@ -254,7 +272,14 @@ class FollowupRequest(BaseModel):
 # response schema) and lives in providers.py.
 
 
-def _build_extraction_prompt(freeform_text: str) -> str:
+DIRECTION_RULE = (
+    "The text below is a research direction: its author has no paper yet. Read the "
+    "subject into `topics`, including the established topic names it falls under. Leave "
+    "the method, the length and everything else that the text does not say empty; do not "
+    "work out what such a paper would probably look like.\n\n")
+
+
+def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper") -> str:
     vocab_block = "\n".join(TOPIC_VOCABULARY)
     topics_guidance = (
         "For `topics`: our journal database indexes topic density using specific "
@@ -279,13 +304,43 @@ def _build_extraction_prompt(freeform_text: str) -> str:
         "Extract structured attributes from this paper description for an "
         "academic-journal-matching tool. Do not invent facts not implied by "
         "the text — leave arrays empty / booleans at their conservative "
-        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}{providers.PAPER_FOLLOWS}{freeform_text}"
+        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}"
+        + (DIRECTION_RULE if start == "direction" else "") + f"{providers.PAPER_FOLLOWS}{freeform_text}"
     )
 
 
-async def read_paper(provider, freeform_text: str) -> Reading:
-    return paper_input.read_answer(
-        await provider.extract(_build_extraction_prompt(freeform_text), PAPER_SCHEMA))
+async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper") -> Reading:
+    reading = paper_input.read_answer(
+        await provider.extract(_build_extraction_prompt(freeform_text, start), PAPER_SCHEMA))
+    # A method the text does not word is a guess about a paper that does not exist.
+    if start == "direction" and "methodology_as_written" not in reading.stated:
+        return replace(reading, paper=replace(reading.paper, methodology=None), method_as_written=None)
+    return reading
+
+
+def apply_conditions(reading: Reading, conditions: Conditions | None) -> Reading:
+    """The reading with the limits the visitor set on the page. They are applied
+    as numbers and never pass through the model."""
+    if conditions is None:
+        return reading
+    return replace(reading, budget=money.read_budget(conditions.budget_usd, "USD"), paper=replace(
+        reading.paper, apc_budget=conditions.budget_usd, word_count=conditions.word_count,
+        character_count=conditions.character_count, irb=conditions.irb))
+
+
+def with_conditions(text: str, conditions: Conditions | None) -> str:
+    """The description as the writing model reads it: the limits set since are
+    added, because the text may say something else."""
+    if conditions is None:
+        return text
+    fee, words, chars = conditions.budget_usd, conditions.word_count, conditions.character_count
+    ethics = {True: "obtained", False: "human participants, no approval", None: "not stated"}[conditions.irb]
+    return (text + "\n\n--- The author then set these limits, which replace anything said above ---"
+            + "\npublication fees: "
+            + ("not stated" if fee is None else "cannot pay any" if fee == 0 else f"at most US${fee:,}")
+            + "\nlength: "
+            + (f"{words:,} words" if words else f"{chars:,} Chinese characters" if chars else "not stated")
+            + f"\nethics approval: {ethics}")
 
 
 async def extract_paper(provider, freeform_text: str) -> tuple[fit_score.Paper, str | None]:
@@ -478,7 +533,26 @@ class Screening:
     fallbacks: list[tuple]            # explain.fallback_venues()
 
 
-def screen(paper: fit_score.Paper, venue_type: str | None = None) -> Screening:
+# How many of the TOP_N_SCREEN places conferences may take when someone has only
+# a direction. Ranked together, one kind can fill the whole list.
+DIRECTION_CONFERENCES = 4
+
+
+def _both_kinds(paper: fit_score.Paper, passing: list[fit_score.JournalScore]) -> list[fit_score.JournalScore]:
+    """The best journals, then the best conferences. A conference is listed only
+    for its topics: with none that matches, the page says so instead."""
+    journals, conferences = [], []
+    for js in passing:
+        if _venue_type_of(js.path) != "conference":
+            journals.append(js)
+        elif fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH:
+            conferences.append(js)
+    conferences = conferences[:DIRECTION_CONFERENCES if journals else TOP_N_SCREEN]
+    return journals[:TOP_N_SCREEN - len(conferences)] + conferences
+
+
+def screen(paper: fit_score.Paper, venue_type: str | None = None,
+           start: StartingPoint = "paper") -> Screening:
     """The top candidates, and what was left out and why.
 
     The whole corpus is always scored. `fields` is kept as extracted metadata
@@ -497,7 +571,8 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None) -> Screening:
     for group in left_out["groups"]:
         group["languages"] = language_items(group["languages"])
     passing = _passing(paper, results)
-    top = passing[:TOP_N_SCREEN]
+    both = start == "direction" and venue_type != "conferences"
+    top = _both_kinds(paper, passing) if both else passing[:TOP_N_SCREEN]
     return Screening(top, left_out, explain.count_left_out(results),
                      explain.fallback_venues(the_corpus(), top, passing))
 
@@ -600,9 +675,18 @@ def _shown_attributes(paper: fit_score.Paper, reading: Reading | None) -> str:
     return json.dumps(data, ensure_ascii=False)
 
 
+DIRECTION_NOTE = (
+    "The author has no paper yet, so do not judge a method, a length or a finished argument: "
+    "say what kind of work on this subject each venue takes and what the author would have to "
+    "decide first. When both journals and conferences are among the candidates, name at least "
+    "one of each. When there is no conference among them, say that none here matches the subject"
+    ", unless the author wants journals only.\n\n")
+
+
 def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore],
                            reading: Reading | None = None, fallbacks: list[tuple] = (),
-                           language: str | None = None) -> str:
+                           language: str | None = None, start: StartingPoint = "paper") -> str:
+    direction = start == "direction"
     heads = []
     tied = tie_sizes(candidates)
     for c in candidates:
@@ -643,17 +727,20 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
     before = (
         "You are the Journal Atlas skill. Follow the rules below when citing "
         f"anything from the candidate excerpts.\n\n{contract_block}"
-        "A researcher described their paper; it has already been parsed and "
+        + ("A researcher has a direction but no paper yet; it has already been parsed and "
+           if direction else "A researcher described their paper; it has already been parsed and ") +
         "pre-ranked by a deterministic scorer against a curated knowledge base. "
         f"Here is their original description:\n\n{freeform_text}\n\n"
         f"Parsed attributes: {_shown_attributes(paper, reading)}\n\n"
         "Below are excerpts from the top pre-ranked candidates' curated entries "
         "(policy digest + Subject Density + Soft Metadata + Strategic Notes), in "
-        "rank order. Read them and write a real recommendation — not a "
+        + ("rank order within each kind, journals before conferences. " if direction else "rank order. ") +
+        "Read them and write a real recommendation — not a "
         "restatement of the scores:\n\n")
     after = (
         fallback_block + "\n\n---\n\n" + explain.SHOWN_RULE +
         "When you name a venue that has a WARNING line, tell the reader what it warns of.\n\n"
+        + (DIRECTION_NOTE if direction else "") +
         "Write: (1) your top pick with specific reasoning drawn from that journal's "
         "actual reviewer-culture/framing/sensitive-topics content, (2) 1-2 runners-up "
         "and why they rank below the top pick — but where a candidate is marked TIED, "
@@ -759,7 +846,7 @@ async def sse_recommend(req: RecommendRequest) -> AsyncIterator[str]:
         async for chunk in _closing(_sse_recommend(req, state), state, "searching"):
             yield chunk
     finally:
-        USAGE.record(state["outcome"], state["top_field"])
+        USAGE.record(state["outcome"], state["top_field"], start=req.start)
 
 
 async def _write_answer(prompt: str, state: dict, stage: str) -> AsyncIterator[str]:
@@ -795,7 +882,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
 
     yield _event("stage", {"stage": "parsing", "status": "start"})
     try:
-        reading = await read_paper(PROVIDER, freeform_text)
+        reading = apply_conditions(await read_paper(PROVIDER, freeform_text, req.start), req.conditions)
     except Exception as exc:
         code, message = provider_failure(exc, "reading your paper")
         MODEL_STATUS.failed("extract", code)
@@ -818,7 +905,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
     # Ask once, before spending screening and synthesis on assumptions the
     # user could have corrected in one sentence. Skipped when they already
     # answered or explicitly chose to proceed.
-    if req.clarifications is None and not req.skip_clarify:
+    if req.clarifications is None and req.conditions is None and not req.skip_clarify:
         asked = open_questions(paper, venue_type, reading.budget)
         if asked:
             state["outcome"] = "clarified"
@@ -828,10 +915,11 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
     yield _event("stage", {"stage": "screening", "status": "start"})
 
     def screen_and_describe() -> tuple[Screening, list[dict], str]:
-        found = screen(paper, venue_type)
+        found = screen(paper, venue_type, req.start)
         ties = tie_sizes(found.candidates)
         cards = [candidate_card(paper, c, ties.get(c.name, 1) - 1) for c in found.candidates]
-        prompt = (build_synthesis_prompt(freeform_text, paper, found.candidates, reading, found.fallbacks, req.language)
+        prompt = (build_synthesis_prompt(with_conditions(freeform_text, req.conditions), paper, found.candidates,
+                                         reading, found.fallbacks, req.language, req.start)
                   if found.candidates else "")
         return found, cards, prompt
 
@@ -876,7 +964,7 @@ SSE_HEADERS = {
     "Connection": "keep-alive",
 }
 
-def _rate_limited(request: Request, followup: bool = False) -> JSONResponse | None:
+def _rate_limited(request: Request, followup: bool = False, start: StartingPoint = "paper") -> JSONResponse | None:
     """429 with a plain explanation, or None to proceed.
 
     Returned as JSON rather than as an SSE `error` event because the refusal
@@ -889,13 +977,13 @@ def _rate_limited(request: Request, followup: bool = False) -> JSONResponse | No
     if followup:
         USAGE.record_followup(refused=True)
     else:
-        USAGE.record("refused")
+        USAGE.record("refused", start=start)
     return JSONResponse(status_code=429, content=refusal.as_json())
 
 
 @app.post("/api/recommend")
 async def recommend(req: RecommendRequest, request: Request):
-    limited = _rate_limited(request)
+    limited = _rate_limited(request, start=req.start)
     if limited is not None:
         return limited
     return StreamingResponse(sse_recommend(req), media_type="text/event-stream",
@@ -923,7 +1011,9 @@ def build_followup_prompt(req: FollowupRequest) -> str:
     return (
         "You are the Journal Atlas skill, answering a follow-up about a recommendation "
         "you already gave. Follow these rules when citing anything.\n\n" + contract
-        + "The author's paper:\n\n" + req.paper_description + "\n\n"
+        + ("The author's research direction (no paper yet):\n\n" if req.start == "direction"
+           else "The author's paper:\n\n")
+        + with_conditions(req.paper_description, req.conditions) + "\n\n"
         + "The recommendation you gave:\n\n" + req.recommendation + "\n\n"
         + (("Curated entries for the candidates, to answer from:\n\n"
             + "\n\n".join(entries) + "\n\n") if entries else "")

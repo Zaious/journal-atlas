@@ -13,8 +13,8 @@ import { HumanEvidence } from "../components/HumanEvidence";
 import type { Followup, SearchState } from "../components/Results";
 import { VersionLine } from "../components/VersionLine";
 import { useLang } from "../i18n";
-import { HOME, fieldLabel, type HomeText, type StageName, type StageStatus } from "../locales/home";
-import { RESULTS, type Failure } from "../locales/results";
+import { HOME, STARTING_POINTS, fieldLabel, type HomeText, type StageName, type StageStatus, type StartingPoint } from "../locales/home";
+import { RESULTS, type Conditions, type Failure } from "../locales/results";
 
 const loadResults = () => import("../components/Results");
 const Results = lazy(loadResults);
@@ -251,10 +251,10 @@ function HomeNotes({ coverage }: { coverage: Coverage | null }) {
 const STAGE_ORDER: StageName[] = ["parsing", "screening", "synthesis"];
 const IDLE: Record<StageName, StageStatus> = { parsing: "pending", screening: "pending", synthesis: "pending" };
 const NO_RESULTS: SearchState = {
+  start: "paper",
   paper: null,
   unstated: [],
   unstatedKeys: [],
-  clarify: null,
   candidates: null,
   leftOutForLanguage: null,
   leftOut: [],
@@ -272,6 +272,7 @@ export default function Home() {
   const r = RESULTS[lang];
   const labels = m.stageLabels(coverage?.total ?? null);
 
+  const [start, setStart] = useState<StartingPoint>("paper");
   const [paperText, setPaperText] = useState("");
   const [running, setRunning] = useState(false);
   const [stages, setStages] = useState(IDLE);
@@ -279,9 +280,13 @@ export default function Home() {
   const [followups, setFollowups] = useState<Followup[]>([]);
   const [followupBusy, setFollowupBusy] = useState(false);
   const [followupFailure, setFollowupFailure] = useState<Failure | null>(null);
-  // What was searched, answers included: a follow-up is about that text, not
-  // about whatever the box has been changed to since.
-  const searched = useRef("");
+  // What was searched: a follow-up or an update is about that, not about
+  // whatever the box has been changed to since.
+  const searched = useRef<{ text: string; start: StartingPoint; conditions: Conditions | null }>({
+    text: "",
+    start: "paper",
+    conditions: null,
+  });
   const abortRef = useRef<AbortController | null>(null);
   // The main button stays a solid, clickable call to action, as on the sibling
   // product pages; with nothing typed it puts the cursor in the box instead.
@@ -308,13 +313,13 @@ export default function Home() {
     node.scrollIntoView({ block: "start", behavior: still ? "auto" : "smooth" });
   }
 
-  async function runRecommendation(opts?: { clarifications?: string; skipClarify?: boolean }) {
-    // Answers belong to the text the questions were about.
-    const text = opts ? searched.current : paperText;
-    if (!text.trim() || running) return;
-    if (!opts) searched.current = text;
+  /** A new search, or the last one again with the limits set above its results. */
+  async function runRecommendation(conditions: Conditions | null = null) {
+    const query = conditions ? { ...searched.current, conditions } : { text: paperText, start, conditions };
+    if (!query.text.trim() || running) return;
+    searched.current = query;
     setRunning(true);
-    setSearch(NO_RESULTS);
+    setSearch({ ...NO_RESULTS, start: query.start });
     setFollowups([]);
     setFollowupFailure(null);
     setStages({ ...IDLE, parsing: "active" });
@@ -338,7 +343,7 @@ export default function Home() {
     try {
       await streamEvents(
         "/api/recommend",
-        { paper_description: text, clarifications: opts?.clarifications ?? null, skip_clarify: opts?.skipClarify ?? false, language: lang },
+        { paper_description: query.text, start: query.start, conditions: query.conditions, skip_clarify: true, language: lang },
         m,
         (name, data) => {
           if (name === "stage") {
@@ -349,9 +354,6 @@ export default function Home() {
             if (stage === "screening")
               patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [] });
             if (stage === "synthesis") ended = true;
-          } else if (name === "clarify") {
-            ended = true;
-            patch({ clarify: { question: data.question, missing: data.missing } });
           } else if (name === "text") {
             setSearch((s) => ({ ...s, text: s.text + data.delta }));
           } else if (name === "error") {
@@ -382,7 +384,9 @@ export default function Home() {
       await streamEvents(
         "/api/followup",
         {
-          paper_description: searched.current,
+          paper_description: searched.current.text,
+          start: searched.current.start,
+          conditions: searched.current.conditions,
           recommendation: search.text,
           question,
           language: lang,
@@ -413,7 +417,7 @@ export default function Home() {
 
   const activeStage = STAGE_ORDER.find((s) => stages[s] === "active");
   const started = running || stages.parsing !== "pending";
-  const status = search.clarify ? r.question : activeStage ? `${labels[activeStage]}…` : stages.synthesis === "done" ? m.recommendationReady : "";
+  const status = activeStage ? `${labels[activeStage]}…` : stages.synthesis === "done" ? m.recommendationReady : "";
 
   return (
     <>
@@ -424,21 +428,30 @@ export default function Home() {
           <p className="hero-sub">{m.heroSub}</p>
 
           <div className="try">
+            <fieldset className="starts" disabled={running}>
+              <legend className="sr-only">{m.startLegend}</legend>
+              {STARTING_POINTS.map((s) => (
+                <label key={s}>
+                  <input type="radio" name="start" value={s} checked={start === s} onChange={() => setStart(s)} />
+                  <span>{m.start[s].choice}</span>
+                </label>
+              ))}
+            </fieldset>
             <label className="field-label" htmlFor="paper-text">
-              {m.paperLabel}
+              {m.start[start].label}
             </label>
             <textarea
               ref={paperRef}
               id="paper-text"
               value={paperText}
               onChange={(e) => setPaperText(e.target.value)}
-              placeholder={m.paperPlaceholder}
+              placeholder={m.start[start].placeholder}
               rows={4}
               disabled={running}
               aria-describedby="paper-note"
             />
             <p className="field-note" id="paper-note">
-              {m.paperNote(provider)}
+              {m.paperNote(provider, m.start[start].advice)}
             </p>
             <div className="try-actions">
               <button
@@ -482,7 +495,7 @@ export default function Home() {
                 <Results
                   search={search}
                   running={running}
-                  onClarified={(answer) => runRecommendation(answer === null ? { skipClarify: true } : { clarifications: answer })}
+                  onConditions={runRecommendation}
                   followups={followups}
                   followupsLeft={MAX_FOLLOWUPS - followups.length}
                   followupBusy={followupBusy}

@@ -21,13 +21,18 @@ published automatically; no address or user agent is stored with it (see
 ## Architecture
 
 Three stages per request, streamed to the browser over SSE (see
-[`backend/main.py`](backend/main.py) for the full pipeline docstring), with a
-clarification round before them and up to two follow-ups after:
+[`backend/main.py`](backend/main.py) for the full pipeline docstring), with up to
+two follow-ups after them:
 
-**0. Clarify (once, deterministic, no LLM call).** If the description leaves a
-constraint unstated that would actually change the answer — publication-fee
-budget, length, ethics approval, whether conferences count — the demo asks
-once rather than guessing, and the user can answer or skip. Guessing is what
+**Two starting points, no question first.** The visitor says whether they have a
+paper or only a direction (`start` in the request). A direction is read without a
+guessed method or length, and its list holds journals and, where the topics match,
+conferences. The page shows results straight away; publication-fee budget,
+length and ethics approval can be set above them (`conditions`), which searches
+again and applies them as numbers, without the model. A limit nobody stated is
+never applied, and the page says so. A client of the API that sends neither
+`skip_clarify` nor `conditions` is still asked once about what is missing,
+deterministically and without an LLM call. Guessing is what
 produced the worst bug this pipeline has had: an unstated IRB read as "no
 IRB" eliminated 33 journals for a theoretical paper, invisibly.
 
