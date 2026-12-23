@@ -11,6 +11,7 @@ import { CALLS } from "../locales/calls";
 import { failureText, type Failure } from "../locales/results";
 import { CALLS_PATH, CALLS_SCRIPT } from "../site";
 import { CallItem, EntryCallItem } from "./CallItem";
+import { MissingLine } from "./MissingLine";
 
 const FIRST = 10;
 
@@ -235,6 +236,7 @@ export default function CallsResults({ search }: { search: CallsSearch }) {
         <p className="no-evidence">{ids.length + entries.length > 0 ? t.confirm : t.coverage}</p>
         <Found ids={ids} entries={entries} />
         <FilterLinks />
+        <MissingLine what="call" newTab />
       </div>
     </>
   );

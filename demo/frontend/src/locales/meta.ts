@@ -1,6 +1,7 @@
 /**
  * What each page is called, in each language: the <title>, the description,
- * the label in the navigation. Everything else about a page (path, which source
+ * the label in the navigation (a page without one is linked from the footer
+ * only). Everything else about a page (path, which source
  * files it is built from, whether it is indexable) is language-neutral and
  * lives in site.ts.
  *
@@ -23,6 +24,7 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       title: "Journal Atlas: free journal finder that shows its evidence",
       description:
         "Not sure where to submit? Paste an abstract to get journal and conference candidates, each showing how well it is evidenced. Free, open source, no account.",
+      navLabel: "Find a venue",
     },
     about: {
       title: "About Journal Atlas",
@@ -52,12 +54,10 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       title: "Privacy: what happens to the text you paste",
       description:
         "The text you paste is sent to a model provider to be read. This page says what is kept, what is not, and which third parties are involved.",
-      navLabel: "Privacy",
     },
     status: {
       title: "Status",
       description: "Live status of the Journal Atlas demo: API reachability, models, daily limits and corpus version.",
-      navLabel: "Status",
     },
     notfound: {
       title: "Page not found",
@@ -69,6 +69,7 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       title: "Journal Atlas：論文投稿期刊推薦，附上證據程度",
       description:
         "不知道論文該投哪本期刊？貼上摘要，取得期刊與研討會候選，每筆都標示證據程度。免費、開源、免註冊。",
+      navLabel: "找投稿處",
     },
     about: {
       title: "關於 Journal Atlas",
@@ -96,12 +97,10 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
     privacy: {
       title: "隱私：你貼上的文字會怎麼處理",
       description: "你貼上的文字會送到模型供應商閱讀。本頁說明哪些會被保留、哪些不會，以及涉及哪些第三方。",
-      navLabel: "隱私",
     },
     status: {
       title: "狀態",
       description: "Journal Atlas 示範的即時狀態：API 是否可連線、模型、每日上限與語料版本。",
-      navLabel: "狀態",
     },
     notfound: {
       title: "找不到頁面",

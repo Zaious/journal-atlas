@@ -8,6 +8,7 @@ import { renderToString } from "react-dom/server";
 import { AREAS, siteName, spread, type CallsData, type Submit, type EntryCall, type SourceInfo } from "./calls";
 import { CallItem, EntryCallItem } from "./components/CallItem";
 import { Layout } from "./components/Layout";
+import { MissingLine } from "./components/MissingLine";
 import { LangContext, localePath, type Lang } from "./i18n";
 import { CALLS } from "./locales/calls";
 import { CALLS_TEXT } from "./locales/meta";
@@ -139,7 +140,7 @@ const WORDS: Record<Lang, Words> = {
     howHead: "哪些列出來，哪些沒有",
     shown: (
       <>
-        特刊，以及本站有條目的研討會截止日，是從官方頁讀來的。「不用付費」列出的，是條目查得到免費刊登方式、也沒有查到投稿費的期刊；條目沒寫到的費用，這裡無從得知。彙整站的徵稿，只列期刊或主辦單位能在該站以外查到的，每一筆都寫明查到什麼。另有研討會來自三份人工維護的清單，每場都附官方頁，日期沒有在本站逐筆核對。{readme("查核方式（英文）")}。
+        特刊，以及本站有條目的研討會截止日，是從官方頁讀來的。「不用付費」列出的，是條目查得到免費刊登方式、也沒有查到投稿費的期刊；條目沒寫到的費用，這裡無從得知。彙整站的徵稿，只列期刊或主辦單位能在該站以外查到的，每一筆都寫明查到什麼。另有研討會來自三份人工維護的清單，每場都附官方頁，日期沒有在本站逐筆核對。查核方式見{readme("英文說明")}。
       </>
     ),
     noVerdict: "列在這裡不代表推薦，也不代表期刊或活動的品質。",
@@ -262,6 +263,7 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
               </button>
             </p>
           </div>
+          <MissingLine what="call" />
           <div className="entry-source-text">
             <section id="journals">
               <h2>{t.specialIssues}</h2>

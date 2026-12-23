@@ -505,6 +505,24 @@ or local.
 - **Length limits keep their unit**: a limit in Chinese characters is shown as
   "20,000 characters (字)" and never compared with a count in words.
 
+### Header, footer line and page translation (2026-12-23)
+
+- **Header**: what a visitor can do comes first and stands out (Find a venue,
+  Calls for papers, Journals); what explains the site follows, quieter (About,
+  How it's made, Glossary, Contribute), then GitHub. Privacy and Status are in
+  the footer only (this replaces "linked from the nav" in T11). On a phone of
+  360 px or more each group is one line.
+- **Pages in English only** say so at the top, in both languages, with the way
+  back to the Chinese pages; links to them carry no note.
+- **What is missing**: the first line of every footer says that the site cannot
+  hold everything and asks for corrections. Lists and results ask for what is
+  not in them; the link names the kind of report and nothing the visitor typed.
+- **Translation stays on**: the site never sets `translate="no"` to protect
+  itself. `src/translated.ts` lets React work on a page the browser has
+  translated, and `npm run check:translate` runs the built pages that way in a
+  real Chrome (also in CI). After a render error the page rebuilds itself, with
+  what was typed still there.
+
 ### Decided not to do
 
 - **IndexNow** (decision 12, 2026-11-23): not done. Crawlers will find the

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { DEFAULT_LANG, LANGS, LANG_NAME, LANG_TAG, localePath, stripLang } from "../i18n";
 import { LAYOUT } from "../locales/layout";
-import { BOARDS_PATH, CALLS_PATH, ISSUES_URL, JOURNALS_PATH, PAGES, SITE, type PageMeta } from "../site";
+import { BOARDS_PATH, CALLS_PATH, ISSUES_URL, JOURNALS_PATH, PAGES, SITE, type PageId, type PageMeta } from "../site";
 
 /** GitHub mark, inlined rather than fetched: no external asset for one icon. */
 export function GitHubMark() {
@@ -21,7 +21,16 @@ export function GitHubMark() {
  */
 function SiteHeader({ page }: { page: PageMeta }) {
   const text = LAYOUT[page.lang];
-  const navPages = PAGES.filter((p) => p.lang === page.lang && p.navLabel);
+  const item = (id: PageId) => {
+    const p = PAGES.find((q) => q.lang === page.lang && q.id === id)!;
+    return (
+      <li key={id}>
+        <a href={p.path} aria-current={id === page.id ? "page" : undefined}>
+          {p.navLabel}
+        </a>
+      </li>
+    );
+  };
   return (
     <header className="site-header">
       <div className="brand-row">
@@ -44,31 +53,23 @@ function SiteHeader({ page }: { page: PageMeta }) {
           </a>
         ))}
       </div>
-      <nav aria-label={text.navAria}>
-        <ul className="nav-list">
-          {navPages.map((p) => (
-            <li key={p.id}>
-              <a href={p.path} aria-current={p.id === page.id ? "page" : undefined}>
-                {p.navLabel}
-              </a>
-            </li>
-          ))}
-          <li>
-            {/* English on both sides: the entries are written in English. */}
-            <a
-              href={JOURNALS_PATH}
-              hrefLang="en"
-              aria-current={page.id === "journals" ? "page" : undefined}
-            >
-              {text.journals}
-              {text.journalsHint && <span className="nav-hint">{text.journalsHint}</span>}
-            </a>
-          </li>
+      <nav className="site-nav" aria-label={text.navAria}>
+        {/* What a visitor can do here, first; what explains it, second. */}
+        <ul className="nav-list nav-do">
+          {item("home")}
           <li>
             <a href={localePath(page.lang, CALLS_PATH)} aria-current={page.id === "calls" ? "page" : undefined}>
               {text.calls}
             </a>
           </li>
+          <li>
+            <a href={JOURNALS_PATH} hrefLang="en" aria-current={page.id === "journals" ? "page" : undefined}>
+              {text.journals}
+            </a>
+          </li>
+        </ul>
+        <ul className="nav-list nav-about">
+          {(["about", "ai", "glossary", "contribute"] as const).map(item)}
           <li>
             <a className="nav-github" href={SITE.repoUrl} target="_blank" rel="noreferrer">
               <svg className="nav-github-mark" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
@@ -77,7 +78,7 @@ function SiteHeader({ page }: { page: PageMeta }) {
                   d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"
                 />
               </svg>
-              {text.source}
+              <span className="nav-github-name">{text.source}</span>
               <span className="sr-only">{text.sourceHint}</span>
             </a>
           </li>
@@ -99,10 +100,10 @@ function SiteHeader({ page }: { page: PageMeta }) {
 function SiteFooter({ page }: { page: PageMeta }) {
   const lang = page.lang;
   const text = LAYOUT[lang];
-  const nav = PAGES.filter((p) => p.lang === lang && p.navLabel);
-  const label = (id: string) => nav.find((p) => p.id === id)!;
+  const label = (id: PageId) => PAGES.find((p) => p.lang === lang && p.id === id)!;
   return (
     <footer className="site-footer" aria-label={text.footerAria}>
+      <p className="footer-invite">{text.invite(lang)}</p>
       {text.declarations(lang)}
       <ul className="footer-links">
         <li>

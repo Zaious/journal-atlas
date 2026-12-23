@@ -141,7 +141,7 @@ export interface PageMeta {
   path: string;
   title: string;
   description: string;
-  /** Linked from the header and footer. */
+  /** Its name in the header; a page without one is linked from the footer only. */
   navLabel?: string;
   /** Kept out of search results and out of the sitemap. */
   noindex?: boolean;

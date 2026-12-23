@@ -74,9 +74,17 @@ html:lang(zh-Hant) body {
   letter-spacing: 0.01em;
 }
 
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.4rem;
+}
+
 .nav-list {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0 0.4rem;
   margin: 0;
   padding: 0;
@@ -97,6 +105,30 @@ html:lang(zh-Hant) body {
 
 .nav-list a:hover {
   text-decoration: underline;
+}
+
+/* What a visitor can do here: weight and a ground of its own. The pages that
+   explain the site stand back beside it. The link is 44 px high like every
+   other control; the ground is drawn inside it. */
+.nav-list.nav-do a {
+  margin: 0;
+  padding: 0 0.8rem;
+  border: solid transparent;
+  border-width: 0.3rem 0;
+  border-radius: 0.8rem;
+  background: var(--surface-2) padding-box;
+  color: var(--fg-strong);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.nav-list.nav-do a[aria-current="page"] {
+  background-color: var(--surface-hover);
+}
+
+.nav-list.nav-about a:not(.nav-github) {
+  color: var(--muted);
+  font-size: 0.85rem;
 }
 
 /* The repository link looks like the usual "GitHub" button: the mark, the
@@ -130,6 +162,47 @@ html:lang(zh-Hant) body {
   text-underline-offset: 6px;
 }
 
+/* On a phone each group is one line, down to 360 px: the first keeps its size,
+   the second gives way (GitHub keeps its mark; its name stays for screen readers). */
+@media (max-width: 640px) {
+  .nav-list {
+    width: 100%;
+  }
+
+  .nav-do {
+    gap: 0 0.3rem;
+  }
+
+  .nav-list.nav-do a {
+    padding: 0 0.5rem;
+  }
+
+  .nav-about {
+    justify-content: space-between;
+    gap: 0 0.3rem;
+  }
+
+  .nav-list.nav-about a:not(.nav-github) {
+    margin: 0;
+    padding: 0;
+    font-size: 0.8rem;
+  }
+
+  .nav-list a.nav-github {
+    margin: 0.25rem 0;
+    padding: 0 0.5rem;
+  }
+
+  .nav-github-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
 .page {
   padding: 2rem 0 1rem;
 }
@@ -154,6 +227,7 @@ html:lang(zh-Hant) body {
   align-items: start;
 }
 
+.site-footer > .footer-invite,
 .site-footer > .footer-links {
   grid-column: 1 / -1;
 }
@@ -1912,12 +1986,17 @@ html:lang(zh-Hant) .faq h2 {
   overflow-x: auto;
 }
 
+.in-english {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
 .entry-next {
   margin-top: 2rem;
   font-weight: 600;
 }
 
-.nav-hint,
 .entry-tier {
   overflow-wrap: anywhere;
   color: var(--muted);

@@ -6,6 +6,7 @@
  */
 import { Suspense, lazy, Fragment, useState, type FormEvent } from "react";
 import { ChunkBoundary } from "./ChunkBoundary";
+import { MissingLine } from "./MissingLine";
 import ReactMarkdown from "react-markdown";
 import { useLang } from "../i18n";
 import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
@@ -497,6 +498,7 @@ export default function Results(props: Props) {
   const { search, running, onConditions } = props;
   const lang = useLang();
   const m = HOME[lang];
+  const nothingFound = ["no_candidates", "no_topic"].includes(search.failure?.code ?? "");
   return (
     <>
       {search.failure && (
@@ -505,7 +507,7 @@ export default function Results(props: Props) {
         </div>
       )}
       {search.paper && <PaperPanel search={search} />}
-      {(search.candidates || ["no_candidates", "no_topic"].includes(search.failure?.code ?? "")) && (
+      {(search.candidates || nothingFound) && (
         <LimitsPanel search={search} running={running} onConditions={onConditions} />
       )}
       {search.candidates && <CandidatesPanel search={search} />}
@@ -534,6 +536,7 @@ export default function Results(props: Props) {
           </a>
         </p>
       )}
+      {!running && (nothingFound || (search.text && !search.failure)) && <MissingLine what="venue" newTab />}
     </>
   );
 }

@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { API_BASE } from "../api";
 import { useLang } from "../i18n";
+import { useKept } from "../kept";
 import { CONTRIBUTE, type Kind } from "../locales/contribute";
 
 /** The API's limits (demo/backend/contribute.py). */
@@ -23,29 +24,34 @@ type Status =
 export default function ContributeForm() {
   const lang = useLang();
   const t = CONTRIBUTE[lang];
-  const [kind, setKind] = useState<Kind>("experience");
-  const [venue, setVenue] = useState("");
-  const [message, setMessage] = useState("");
-  const [evidence, setEvidence] = useState("");
-  const [contact, setContact] = useState("");
+  const [kind, setKind] = useKept<Kind>("form-kind", "experience");
+  const [venue, setVenue] = useKept("form-venue", "");
+  const [message, setMessage] = useKept("form-message", "");
+  const [evidence, setEvidence] = useKept("form-evidence", "");
+  const [contact, setContact] = useKept("form-contact", "");
   const [consent, setConsent] = useState(false);
   const [research, setResearch] = useState(false);
+  // Opened from a list of calls: what to write is about a call, not a venue.
+  const [aboutCall, setAboutCall] = useState(false);
   const [trap, setTrap] = useState("");
   const [status, setStatus] = useState<Status>({ state: "idle" });
   const [missing, setMissing] = useState<string | null>(null);
 
-  // A link from an entry page ("Suggest a change") names the venue; the link
-  // under a recommendation says only that the message is about one. Nothing the
-  // visitor wrote is ever put into a link.
+  // A link from an entry page ("Suggest a change") names the venue; a link
+  // under a recommendation or a list says only what the message is about.
+  // Nothing the visitor wrote is ever put into a link.
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    if (params.get("about") === "recommendation") setKind("other");
+    const about = params.get("about");
+    if (about === "recommendation" || about === "call") setKind("other");
+    if (about === "venue") setKind("new_venue");
+    setAboutCall(about === "call");
     const slug = params.get("venue");
     if (slug && /^[a-z0-9-]{1,200}$/.test(slug)) {
       setVenue(slug);
       setKind("correction");
     }
-  }, []);
+  }, [setKind, setVenue]);
 
   const id = (name: string) => `cf-${name}`;
 
@@ -156,7 +162,7 @@ export default function ContributeForm() {
         aria-describedby={`${id("message-hint")} ${id("message-count")}`}
       />
       <p className="field-note contribute-hint-row">
-        <span id={id("message-hint")}>{t.messageHint[kind]}</span>
+        <span id={id("message-hint")}>{kind === "other" && aboutCall ? t.callHint : t.messageHint[kind]}</span>
         {counter(message.length, MAX.message, "message")}
       </p>
 
