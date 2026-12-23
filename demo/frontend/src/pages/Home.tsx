@@ -337,8 +337,8 @@ export default function Home() {
         signal: controller.signal,
       });
       if (!res.ok) throw new ApiFailure(await describeFailure(res, m));
-      const { ids, entries, unchecked, read } = await res.json();
-      setCalls({ running: false, ids, entries, unchecked, read, failure: null });
+      const { ids, entries, read } = await res.json();
+      setCalls({ running: false, ids, entries, read, failure: null });
     } catch (e) {
       if ((e as Error).name !== "AbortError") setCalls({ running: false, ids: null, read: null, failure: failureOf(e) });
     } finally {

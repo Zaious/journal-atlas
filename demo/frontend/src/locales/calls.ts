@@ -22,7 +22,6 @@ export interface CallsText {
   seeEntry: string;
   fromVenues: string;
   fromSites: string;
-  unchecked: (n: number | string) => string;
   /** Under every list of calls. */
   confirm: string;
   coverage: string;
@@ -68,9 +67,7 @@ export const CALLS: Record<Lang, CallsText> = {
     seeEntry: "named in the entry",
     fromVenues: "Read on the venues' own pages",
     fromSites: "From listing sites, rearranged here",
-    unchecked: (n) => `${n} more with nothing found that shows who is behind them`,
     basis: (b) => {
-      if (b.type === "none") return "Nothing found that shows who is behind this call. Check the organizer and the fees yourself before you submit.";
       if (b.type === "host")
         return b.how === "listed"
           ? `Host as named on the listing: ${b.name}. Not confirmed on the host's own site.`
@@ -81,7 +78,7 @@ export const CALLS: Record<Lang, CallsText> = {
       return b.byName ? `${where}; matched by its name only` : where;
     },
     confirm: "Deadlines are as the source gives them, and the abstract deadline when that comes first. Dates can change: go by the organizer's page.",
-    coverage: "The calls collected from listing sites so far are mostly in philosophy and computing. Other fields are thin or missing.",
+    coverage: "The calls collected from listing sites so far are mostly in philosophy. Other fields are thin or missing.",
     searching: "Looking for calls…",
     found: (n) => `${n} open ${n === 1 ? "call" : "calls"}`,
     none: "No open call here fits that.",
@@ -121,9 +118,7 @@ export const CALLS: Record<Lang, CallsText> = {
     seeEntry: "見條目",
     fromVenues: "從期刊與研討會官方頁讀到的",
     fromSites: "從徵稿彙整站整理的",
-    unchecked: (n) => `另有 ${n} 筆查不到主辦單位依據`,
     basis: (b) => {
-      if (b.type === "none") return "查不到主辦依據，投稿前請自行確認主辦單位和收費。";
       if (b.type === "host")
         return b.how === "listed"
           ? `主辦單位依來源站所寫：${b.name}，沒有在該單位自己的網站確認過。`
@@ -134,7 +129,7 @@ export const CALLS: Record<Lang, CallsText> = {
       return b.byName ? `${where}；只依刊名比對` : where;
     },
     confirm: "截止日依來源站所列，有較早的摘要截止時以摘要截止為準；日期可能有變，請以主辦方頁面為準。",
-    coverage: "目前從彙整站收集到的徵稿以哲學和資訊領域為主，其他領域很少或沒有。",
+    coverage: "目前從彙整站收集到的徵稿以哲學為主，其他領域很少或沒有。",
     searching: "正在找徵稿…",
     found: (n) => `${n} 筆未截止的徵稿`,
     none: "這裡沒有符合條件的徵稿。",

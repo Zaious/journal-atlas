@@ -443,9 +443,8 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
 
 /**
  * /calls/ in every language shows every open call whose journal or host could
- * be checked, each with all its sources, and folds every other one away with a
- * warning; it names every source site with its read date and its licence; and
- * the two JSON files hold the same calls.
+ * be checked, each with all its sources, and no other; it names every source
+ * site with its read date; and data.json holds the same calls.
  */
 async function checkCalls({ LANGS }, generated) {
   const dir = join(ROOT, "..", "..", "data", "calls-for-papers");
@@ -453,29 +452,21 @@ async function checkCalls({ LANGS }, generated) {
   const sites = JSON.parse(await read(join(dir, "sources.json"))).sources.filter((s) => s.status === "read");
   const open = file.calls.filter((c) => c.deadline >= file.as_of);
   const want = open.filter((c) => ["entry", "evidence"].includes(c.verification.status));
-  const rest = open.length - want.length;
   const pages = generated.filter((p) => isCalls(p.path));
   if (pages.length !== LANGS.length) fail("/calls/", `generated in ${pages.length} language(s), needs ${LANGS.length}`);
   for (const page of pages) {
     const html = await read(join(DIST, page.path, "index.html"));
     const shown = new Set([...html.matchAll(/data-ics="([^"]+)"/g)].map((m) => m[1]).filter((id) => !id.startsWith("entry-")));
     if (!html.includes('data-ics="entry-')) fail(page.path, "shows nothing from the entries");
-    const from = html.indexOf('id="calls-unchecked"');
-    const fold = html.slice(from, html.indexOf("</details>", from));
-    const warned = (fold.match(/查不到主辦依據|Nothing found that shows who is behind this call/g) ?? []).length;
-    if (warned !== rest) fail(page.path, `folds ${warned} unchecked calls away with a warning; the data has ${rest}`);
-    if (!html.includes("https://creativecommons.org/licenses/by-sa/3.0/")) fail(page.path, "does not link the licence of WikiCFP");
     if (shown.size !== want.length || want.some((c) => !shown.has(c.id))) fail(page.path, `shows ${shown.size} calls; the data has ${want.length} to show`);
     const links = new Set([...html.matchAll(/href="([^"]+)"/g)].map((m) => decode(m[1])));
-    for (const c of open) for (const s of c.sources) if (!links.has(s.url)) fail(page.path, `${c.id} does not link its source ${s.url}`);
+    for (const c of want) for (const s of c.sources) if (!links.has(s.url)) fail(page.path, `${c.id} does not link its source ${s.url}`);
     const list = html.slice(html.indexOf('id="sources"'));
     for (const s of sites) if (!list.includes(`href="${s.home}"`) || !list.includes(s.read)) fail(page.path, `the source list lacks ${s.site} or its read date`);
     if (!html.includes(CALLS_SCRIPT)) fail(page.path, "does not load /calls.js");
   }
   const data = JSON.parse(await read(join(DIST, "calls", "data.json")));
   if (data.calls.length !== want.length) fail("/calls/data.json", `holds ${data.calls.length} calls, needs ${want.length}`);
-  const other = JSON.parse(await read(join(DIST, "calls", "unchecked.json")));
-  if (other.calls.length !== rest) fail("/calls/unchecked.json", `holds ${other.calls.length} calls, needs ${rest}`);
 }
 
 // ---------- editorial boards ----------

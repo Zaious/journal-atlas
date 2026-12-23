@@ -5,8 +5,8 @@
  */
 import type { ReactNode } from "react";
 import { renderToString } from "react-dom/server";
-import { siteName, type Call, type CallKind, type CallsData, type EntryCall, type SourceInfo } from "./calls";
-import { CallItem, EntryCallItem, SiteLicence } from "./components/CallItem";
+import { siteName, type CallKind, type CallsData, type EntryCall, type SourceInfo } from "./calls";
+import { CallItem, EntryCallItem } from "./components/CallItem";
 import { Layout } from "./components/Layout";
 import { LangContext, localePath, type Lang } from "./i18n";
 import { CALLS } from "./locales/calls";
@@ -65,8 +65,8 @@ const WORDS: Record<Lang, Words> = {
     shown: (
       <>
         The special issues and conference deadlines at the top come from our entries, which were read on the venues&apos;
-        own pages. A call from a listing site stands in the main list when its journal or its host could be found
-        outside that listing, and it says what was found. The others are folded under it. {readme("How that is checked")}.
+        own pages. A call from a listing site is shown only when its journal or its host could be found outside
+        that listing, and it says what was found. {readme("How that is checked")}.
       </>
     ),
     noVerdict: "Being listed is not a recommendation, and it says nothing about the quality of a journal or an event.",
@@ -94,7 +94,7 @@ const WORDS: Record<Lang, Words> = {
     howHead: "哪些列出來，哪些沒有",
     shown: (
       <>
-        最前面的特刊和研討會截止日來自本站條目，是從官方頁讀來的。彙整站的徵稿，期刊或主辦單位能在該站以外查到的列在主清單，每一筆都寫明查到什麼；查不到的收合在主清單下面。{readme("查核方式（英文）")}。
+        最前面的特刊和研討會截止日來自本站條目，是從官方頁讀來的。彙整站的徵稿，只列期刊或主辦單位能在該站以外查到的，每一筆都寫明查到什麼。{readme("查核方式（英文）")}。
       </>
     ),
     noVerdict: "列在這裡不代表推薦，也不代表期刊或活動的品質。",
@@ -119,12 +119,12 @@ export function callsPage(lang: Lang, asOf: string): PageMeta {
 const TOP_SUBJECTS = 20;
 const KINDS: CallKind[] = ["conference", "journal", "workshop", "other"];
 
-export function renderCallsPage(page: PageMeta, data: CallsData, unchecked: Call[], entries: EntryCall[], sources: SourceInfo[]): string {
+export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryCall[], sources: SourceInfo[]): string {
   const w = WORDS[page.lang];
   const t = CALLS[page.lang];
   // The subjects with the most calls; the search box finds the others.
   const topics = new Map<string, { label: string; n: number }>();
-  for (const c of [...data.calls, ...unchecked])
+  for (const c of data.calls)
     for (const topic of c.topics) {
       const key = topic.toLowerCase();
       if (key === "general") continue; // PhilEvents files calls of any subject under it
@@ -204,14 +204,6 @@ export function renderCallsPage(page: PageMeta, data: CallsData, unchecked: Call
                 <CallItem key={c.id} call={c} />
               ))}
             </ul>
-            <details className="calls-unchecked" id="calls-unchecked" data-count={t.unchecked("{n}")}>
-              <summary>{t.unchecked(unchecked.length)}</summary>
-              <ul className="call-list">
-                {unchecked.map((c) => (
-                  <CallItem key={c.id} call={c} brief />
-                ))}
-              </ul>
-            </details>
           </div>
           <h2 id="listed">{w.howHead}</h2>
           <p>{w.shown}</p>
@@ -223,7 +215,6 @@ export function renderCallsPage(page: PageMeta, data: CallsData, unchecked: Call
                 <a href={s.home} target="_blank" rel="noreferrer">
                   {siteName(s.site)}
                 </a>{" "}
-                <SiteLicence site={s.site} />
                 ({w.sourceRead(s.read)})
               </li>
             ))}
