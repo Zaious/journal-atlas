@@ -2,13 +2,13 @@
 
 Open calls: special issues, single rounds of a conference, workshops, summer
 schools, prizes. Each call is a record of facts with the address it was read
-from. Three sites are read: PhilEvents (philosophy, 2026-12-22), WikiCFP
+from. Four sites are read: PhilEvents (philosophy, 2026-12-22), WikiCFP
 (2026-12-23, its categories for the fields the entries cover: philosophy,
 psychology, human-computer interaction, education, management and economics,
 law, politics and society, medicine and health, the humanities, information
-science, artificial intelligence) and the Call for Papers site of the
+science, artificial intelligence), the Call for Papers site of the
 University of Pennsylvania's Department of English (2026-12-23, literature and
-the humanities).
+the humanities) and the LINGUIST List (2026-12-23, linguistics).
 
 A call is not an entry. The journal or the recurring conference has an entry
 under `skills/journal-atlas/references/journals/`; a call is something that
@@ -285,12 +285,12 @@ by name and say nothing for or against a venue), the registry's records of
 other types, and anything the title says about the event.
 
 On 2026-12-23, with the spine built on 2026-07-13 and the ROR dump of
-2026-12-14, the 1414 records were: 13 `entry`, 435 `evidence`, 966 `unverified`.
+2026-12-14, the 1478 records were: 14 `entry`, 460 `evidence`, 1004 `unverified`.
 
-- Of the 435, 108 name a journal found in the spine (76 by name, 32 by name and
-  address). 81 rest on the address of the call's own page: 73 on an
+- Of the 460, 115 name a journal found in the spine (83 by name, 32 by name and
+  address). 99 rest on the address of the call's own page: 91 on an
   institution's host (4 of them on a host a reviewer added), 7 on the ending of
-  the domain alone, 1 on the site of a society; 12 of the 81 name a journal the
+  the domain alone, 1 on the site of a society; 12 of the 99 name a journal the
   spine does not hold or does not single out. 15 rest on a page of the host
   that a reviewer found, and 231 on the listed host and nothing else.
 - The host's site was searched by hand on 2026-12-23 for the 153 calls that
@@ -301,10 +301,10 @@ On 2026-12-23, with the spine built on 2026-07-13 and the ROR dump of
   host was missing from the registry's record of the institution: the own
   address of 4 is on a host that was then added, and nothing was found for the
   other 2.
-- Of the 966, 92 name a journal (82 names the spine does not hold, 5 one-word
-  names, 5 names that several journals share) and 874 name none. Of those 874,
-  605 have an address that showed nothing (a site of the event's own, a
-  society, a hosting service) and 269 have none; 681 have no listed host, and 110
+- Of the 1004, 99 name a journal (87 names the spine does not hold, 6 one-word
+  names, 6 names that several journals share) and 905 name none. Of those 905,
+  632 have an address that showed nothing (a site of the event's own, a
+  society, a hosting service) and 273 have none; 712 have no listed host, and 114
   have neither an address nor a listed host.
 - Most of the unverified come from WikiCFP, which has no field for the host of
   an event: of the 603 records it added on 2026-12-23, 64 are `evidence` and
@@ -409,6 +409,7 @@ stays a `standalone` call of kind `publication`.
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
 | [WikiCFP](http://www.wikicfp.com) | aggregator | the categories listed in `cfp/sources/wikicfp.py` | Each category's list down to its row "Expired CFPs", and each open call's page. The site answers on http only. `robots.txt` disallows nothing for this reader and sets `Crawl-delay: 5`; the site's data page asks for at most one query every five seconds. Its terms set no limit on reading. Licensed CC BY-SA 3.0 | read, 2026-12-23 |
 | [Call for Papers, University of Pennsylvania](https://call-for-papers.sas.upenn.edu) | aggregator | literature, the humanities | The list of all posts and the list of each of its 41 categories; not each call's page, which adds only a contact's address. `robots.txt` disallows only the site's own machinery and sets `Crawl-delay: 60`. No terms of use were found on the site. The site has no field for an address of the call's own, for the dates of an event or for its place | read, 2026-12-23 |
+| [LINGUIST List](https://linguistlist.org) | aggregator | linguistics | The list of active calls for events (`/conf/search/?type=Call`), the feed of the last 20 calls of journals (`/issues/rss/calls`), and the issue page of each. `robots.txt` allows every path to a reader it does not name, shuts out training crawlers, and signals `search=yes, ai-train=no, use=reference`. The site's policies set no limit on reading | read, 2026-12-23 |
 
 Looked at and not read, on 2026-12-23:
 
@@ -460,6 +461,16 @@ dropped. Twenty of the 439, drawn at random, were
 compared with their page on the site: title, deadline and the name kept matched
 for all twenty. The site gives no address, so none was compared with the
 organizer's own page.
+
+LINGUIST List, first read 2026-12-23: 27 list pages, the feed and 268 issue
+pages, five seconds apart, none refused. Of the 268 calls (248 events, 20
+journals) 7 have no date in the field "Call Deadline" and were left out, and
+188 had a deadline that had passed. Of the 73 kept, 9 were joined to a call
+already here or posted twice, and 64 records were added: 40 conferences, 9
+workshops, 15 calls of journals; 1 `entry`, 25 `evidence`, 38 `unverified`. Twenty
+drawn at random were compared with their issue page: title, deadline, dates and
+town matched for all twenty. On the organizer's own page the deadline was the
+same for 9 and was not seen for 6; one site refused, and 4 have no address.
 
 What WikiCFP says is what somebody typed there, and it is not always what the
 organizer's page says. Twenty of the 603, drawn at random, were compared with

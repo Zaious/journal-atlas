@@ -465,6 +465,127 @@
       }
     },
     {
+      "name": "Borealis. An International Journal of Hispanic Linguistics",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4304",
+          "title": "Borealis. An International Journal of Hispanic Linguistics - \"Special Issue: Gesture in Oral Languages of the Hispanic World\"",
+          "deadline": "2027-09-01",
+          "urls": [
+            "https://linguistlist.org/issues/37/4304/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1893-3211",
+        "name": "Borealis – An International Journal of Hispanic Linguistics",
+        "publisher": "Septentrio Academic Publishing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Brno Studies in English",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4173",
+          "title": "Brno Studies in English - \"Special Issue: The Discursive Life of Digital Disinformation: Language Production, Circulation and Uptake\"",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://linguistlist.org/issues/37/4173/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0524-6881",
+        "name": "Brno Studies in English",
+        "publisher": "Masaryk University",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Caucasus Survey",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3863",
+          "title": "Caucasus Survey - \"Special Issue: Changing Linguistic Ecologies in the Caucasus\"",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://linguistlist.org/issues/37/3863/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2376-1199",
+        "name": "Caucasus Survey",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Christianity and Literature",
       "found_by": [
         "marker"
@@ -622,6 +743,35 @@
         "issn_l": "2604-9821",
         "name": "Comparative Cinema",
         "publisher": "Pompeu Fabra University",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Computational Linguistics in Bulgaria",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3961",
+          "title": "Computational Linguistics in Bulgaria",
+          "deadline": "2027-03-31",
+          "urls": [
+            "https://linguistlist.org/issues/37/3961/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "3033-1382",
+        "name": "Computational Linguistics in Bulgaria",
         "signals": [
           {
             "source": "openalex",
@@ -849,7 +999,8 @@
     {
       "name": "Digital Social Sciences",
       "found_by": [
-        "override"
+        "override",
+        "field"
       ],
       "calls": [
         {
@@ -859,6 +1010,14 @@
           "urls": [
             "https://philevents.org/event/show/151485",
             "https://call-for-papers.sas.upenn.edu/node/105633"
+          ]
+        },
+        {
+          "call": "linguistlist-37-3992",
+          "title": "Digital Social Sciences - \"Volume 4, Issue 1: Language, Communication and Society in the Digital Age\"",
+          "deadline": "2027-03-30",
+          "urls": [
+            "https://linguistlist.org/issues/37/3992/"
           ]
         }
       ],
@@ -986,6 +1145,26 @@
       "verification": {
         "status": "unverified",
         "reason": "a one-word name is not matched without an address or an ISSN"
+      }
+    },
+    {
+      "name": "English Language and Linguistics",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3885",
+          "title": "English Language and Linguistics - \"Call for Special Issues\"",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://linguistlist.org/issues/37/3885/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "several journals in the spine bear this name"
       }
     },
     {
@@ -1394,6 +1573,26 @@
       "verification": {
         "status": "unverified",
         "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "Glottopol",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4226",
+          "title": "Glottopol - \"Special Issue: Pratiques langagières de jeunes: quelles politisations?\"",
+          "deadline": "2027-04-30",
+          "urls": [
+            "https://linguistlist.org/issues/37/4226/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "a one-word name is not matched without an address or an ISSN"
       }
     },
     {
@@ -2923,6 +3122,26 @@
       }
     },
     {
+      "name": "Journal for German and Scandinavian Studies",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3914",
+          "title": "Journal for German and Scandinavian Studies - \"Special Issue: Language, Literature and Translation in Dialogue Across Time / Sprache, Literatur und Übersetzung im Dialog der Zeiten\"",
+          "deadline": "2027-06-01",
+          "urls": [
+            "https://linguistlist.org/issues/37/3914/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      }
+    },
+    {
       "name": "Journal of Amateur Cinema & Media",
       "found_by": [
         "field"
@@ -3061,6 +3280,26 @@
           }
         ],
         "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Journal of Contemporary Philology",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4274",
+          "title": "Journal of Contemporary Philology - \"Volume 10, Issue 1\"",
+          "deadline": "2027-03-15",
+          "urls": [
+            "https://linguistlist.org/issues/37/4274/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
       }
     },
     {
@@ -3424,6 +3663,71 @@
       "verification": {
         "status": "unverified",
         "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "KUL Social Issues | Zeszyty Naukowe KUL",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4054",
+          "title": "KUL Social Issues | Zeszyty Naukowe KUL - \"Special Issue: Speaking Belonging, Speaking Difference: Migrant and Minority Languages, Identity, and Othering in a Global Context\"",
+          "deadline": "2027-01-10",
+          "urls": [
+            "https://linguistlist.org/issues/37/4054/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      }
+    },
+    {
+      "name": "Language and Cognition",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3838",
+          "title": "Language and Cognition - \"Special Issue - Phonaesthetics: From Linguistic Form to Cognitive and Sociocultural Perspectives\"",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://linguistlist.org/issues/37/3838/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1866-9808",
+        "name": "Language and Cognition",
+        "publisher": "Cambridge University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
       }
     },
     {
@@ -4438,6 +4742,26 @@
       }
     },
     {
+      "name": "Polyphonie",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3964",
+          "title": "Polyphonie - \"Issue 01/2027\"",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://linguistlist.org/issues/37/3964/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      }
+    },
+    {
       "name": "Polysèmes",
       "found_by": [
         "override"
@@ -4455,6 +4779,26 @@
       "verification": {
         "status": "unverified",
         "reason": "a one-word name is not matched without an address or an ISSN"
+      }
+    },
+    {
+      "name": "Pragmatics",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4253",
+          "title": "Pragmatics - \"Special Issue - Pragmatic Meaning in LLM-Mediated Medico-Legal Translation: Inference, Epistemic Authority and Institutional Accountability\"",
+          "deadline": "2027-04-30",
+          "urls": [
+            "https://linguistlist.org/issues/37/4253/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
       }
     },
     {
@@ -5089,6 +5433,35 @@
           {
             "source": "cas",
             "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Studies in Language and Mind",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4217",
+          "title": "Studies in Language and Mind",
+          "deadline": "2027-06-30",
+          "urls": [
+            "https://linguistlist.org/issues/37/4217/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "3042-030X",
+        "name": "Studies in language and mind.",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
           }
         ],
         "as_of": "2026-07-13"

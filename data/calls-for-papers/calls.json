@@ -5924,55 +5924,6 @@
       ]
     },
     {
-      "id": "wikicfp-203634",
-      "title": "6th International Conference on Multilingual Digital Terminology Today",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-28",
-      "extended": false,
-      "status": "open",
-      "topics": [
-        "NLP",
-        "linguistics",
-        "computational linguistics"
-      ],
-      "event": {
-        "start": "2027-07-01",
-        "end": "2027-07-02",
-        "country": "Italy",
-        "mode": "in-person"
-      },
-      "official_url": "https://mdtt2027.dei.unipd.it/en/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "address",
-            "id": "00240q980",
-            "name": "University of Padua",
-            "domain": "unipd.it",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "wikicfp",
-          "role": "aggregator",
-          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203634",
-          "listing": "event",
-          "deadline": "2026-12-28",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
-    },
-    {
       "id": "wikicfp-204794",
       "title": "IEEE 2027 7th International Conference on Neural Networks, Information and Communication Engineering",
       "kind": "conference",
@@ -6009,6 +5960,71 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204794",
           "listing": "event",
           "deadline": "2026-12-29",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3995",
+      "title": "8th Annual Sociolinguistics Symposium",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-30",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics",
+        "Discourse Analysis",
+        "Sociolinguistics",
+        "Text/Corpus Linguistics"
+      ],
+      "event": {
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "city": "Urbana",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://publish.illinois.edu/sociolinguisticssymposium/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "publish.illinois.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "047426m28",
+            "name": "University of Illinois Urbana-Champaign",
+            "domain": "illinois.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3995/",
+          "listing": "event",
+          "deadline": "2026-12-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4228/",
+          "listing": "event",
+          "deadline": "2026-12-30",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -7046,6 +7062,99 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204229",
           "listing": "event",
           "deadline": "2026-12-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4168",
+      "title": "5th Argumentation & Language Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Discourse Analysis",
+        "Forensic Linguistics",
+        "General Linguistics",
+        "Pragmatics"
+      ],
+      "event": {
+        "start": "2027-06-09",
+        "end": "2027-06-11",
+        "city": "Brescia",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://centridiricerca.unicatt.it/cluc/it/news/2027/argage-2027.html",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03h7r5v07",
+            "name": "Università Cattolica del Sacro Cuore",
+            "domain": "unicatt.it",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4168/",
+          "listing": "event",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4188",
+      "title": "Panel at the 40. Romanistiktag: Empirical & Experimental Approaches to Reading in Romance",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Language Acquisition",
+        "Psycholinguistics"
+      ],
+      "event": {
+        "start": "2027-09-29",
+        "end": "2027-09-30",
+        "city": "Gießen",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.romanistiktag.de/sektion-9/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4188/",
+          "listing": "event",
+          "deadline": "2026-12-31",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -11276,6 +11385,49 @@
       ]
     },
     {
+      "id": "linguistlist-37-4254",
+      "title": "27th Workshop on the Roots of Pragmasemantics",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-02",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Cognitive Science",
+        "Linguistic Theories",
+        "Philosophy of Language",
+        "Pragmatics",
+        "Semantics"
+      ],
+      "event": {
+        "start": "2027-02-12",
+        "end": "2027-02-15",
+        "city": "Szklarska Poręba",
+        "country": "Poland",
+        "mode": "in-person"
+      },
+      "official_url": "https://sites.google.com/view/27thszklarskaporebaworkshop/welcome",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4254/",
+          "listing": "event",
+          "deadline": "2027-01-02",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "upenn-110149",
       "title": "The Legacy of Jason Voorhees: Essays on the Friday the 13th Franchise",
       "kind": "publication",
@@ -11567,6 +11719,141 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204431",
           "listing": "event",
           "deadline": "2027-01-03",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4121",
+      "title": "PAC 2027 - Spoken English Varieties: Continua, Boundaries, and Meaning",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-04",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Phonetics",
+        "Phonology",
+        "Psycholinguistics",
+        "Sociolinguistics",
+        "Text/Corpus Linguistics"
+      ],
+      "event": {
+        "start": "2027-06-17",
+        "end": "2027-06-18",
+        "city": "Chambéry",
+        "country": "France",
+        "mode": "in-person"
+      },
+      "official_url": "https://pac2027.sciencesconf.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4121/",
+          "listing": "event",
+          "deadline": "2027-01-04",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4216",
+      "title": "New Ways of Analyzing Ancient Greek 3",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-04",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Historical Linguistics",
+        "Text/Corpus Linguistics"
+      ],
+      "event": {
+        "start": "2027-04-21",
+        "end": "2027-04-23",
+        "city": "Lecce",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://nwaag3.unisalento.it/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03fc1k060",
+            "name": "University of Salento",
+            "domain": "unisalento.it",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4216/",
+          "listing": "event",
+          "deadline": "2027-01-04",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4310",
+      "title": "Non-Ideal Communication and the Architecture of the Common Ground",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-04",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Philosophy of Language",
+        "Pragmatics",
+        "Semantics"
+      ],
+      "event": {
+        "start": "2027-04-24",
+        "end": "2027-04-25",
+        "city": "Amherst",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://shaunak-phadnis.github.io/nictacg-2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4310/",
+          "listing": "event",
+          "deadline": "2027-01-04",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -12490,6 +12777,45 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204909",
           "listing": "event",
           "deadline": "2027-01-04",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4187",
+      "title": "57th Linguistic Symposium on Romance Languages",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-05",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-13",
+        "end": "2027-05-15",
+        "city": "Storrs",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://sites.google.com/view/lsrl57",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4187/",
+          "listing": "event",
+          "deadline": "2027-01-05",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -14218,6 +14544,88 @@
       ]
     },
     {
+      "id": "linguistlist-37-2731",
+      "title": "14th International Corpus Linguistics Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-08",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Text/Corpus Linguistics"
+      ],
+      "event": {
+        "start": "2027-07-12",
+        "end": "2027-07-16",
+        "city": "Venice",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://sites.google.com/view/cl2027/call-for-papers",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/2731/",
+          "listing": "event",
+          "deadline": "2027-01-08",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4191",
+      "title": "20th Workshop on Altaic Formal Linguistics",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-08",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Morphology",
+        "Phonology",
+        "Pragmatics",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-05-26",
+        "end": "2027-05-28",
+        "city": "Göttingen",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": "https://events.gwdg.de/e/wafl20",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4191/",
+          "listing": "event",
+          "deadline": "2027-01-08",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-152997",
       "title": "Legal Philosophy Workshop 2027",
       "kind": "workshop",
@@ -15302,6 +15710,48 @@
       ]
     },
     {
+      "id": "linguistlist-37-4311",
+      "title": "29th Workshop on American Indigenous Languages",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-09",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Historical Linguistics",
+        "Language Acquisition",
+        "Language Documentation",
+        "Morphology"
+      ],
+      "event": {
+        "start": "2027-04-30",
+        "end": "2027-05-01",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.wailconference.org/home",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4311/",
+          "listing": "event",
+          "deadline": "2027-01-09",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-152429",
       "title": "20th Annual Western Michigan University Graduate Student Philosophy Conference",
       "kind": "conference",
@@ -15568,6 +16018,248 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204805",
           "listing": "event",
           "deadline": "2027-01-09",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4054",
+      "title": "KUL Social Issues | Zeszyty Naukowe KUL - \"Special Issue: Speaking Belonging, Speaking Difference: Migrant and Minority Languages, Identity, and Othering in a Global Context\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "KUL Social Issues | Zeszyty Naukowe KUL",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4054/",
+          "listing": "publication",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "KUL Social Issues | Zeszyty Naukowe KUL"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4115",
+      "title": "30th Annual Ohio State University Congress on Hispanic and Lusophone Linguistics",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Phonetics",
+        "Pragmatics",
+        "Sociolinguistics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-03-05",
+        "end": "2027-03-05",
+        "city": "Columbus",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://sppo.osu.edu/research/osu-congress-on-hispanic-lusophone-linguistics-symposium",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "sppo.osu.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00rs6vg23",
+            "name": "The Ohio State University",
+            "domain": "osu.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4115/",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4174",
+      "title": "Demonstratives and Definites in Discourse",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Discourse Analysis",
+        "Pragmatics",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-05-27",
+        "end": "2027-05-28",
+        "city": "Bologna",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://eventi.unibo.it/red2027",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01111rn36",
+            "name": "University of Bologna",
+            "domain": "unibo.it",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4174/",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4227",
+      "title": "Argument Structure, Passives and Non-Agentive Subjects across Modalities",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Morphology",
+        "Pragmatics",
+        "Psycholinguistics",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-04-27",
+        "end": "2027-04-28",
+        "city": "Paris",
+        "country": "France",
+        "mode": "in-person"
+      },
+      "official_url": "https://passivemodality.sciencesconf.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4227/",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4250",
+      "title": "36th Colloquium on Generative Grammar",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Linguistic Theories",
+        "Morphology",
+        "Phonology",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-05-26",
+        "end": "2027-05-28",
+        "city": "Girona",
+        "country": "Spain",
+        "mode": "in-person"
+      },
+      "official_url": "https://esdeveniments.udg.edu/go/cgg2027",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "esdeveniments.udg.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01xdxns91",
+            "name": "Universitat de Girona",
+            "domain": "udg.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4250/",
+          "listing": "event",
+          "deadline": "2027-01-10",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -18655,6 +19347,49 @@
       ]
     },
     {
+      "id": "linguistlist-37-3719",
+      "title": "Computational Affective Linguistics Pre-Conference at SAS 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-11",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Cognitive Science",
+        "Computational Linguistics",
+        "Psycholinguistics",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-03-04",
+        "end": "2027-03-04",
+        "city": "San Diego",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://casworkshop.github.io/cal-sas/about/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3719/",
+          "listing": "event",
+          "deadline": "2027-01-11",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-153901",
       "title": "Dimensions of Radical Embodiment IV",
       "kind": "conference",
@@ -19954,6 +20689,517 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204226",
           "listing": "event",
           "deadline": "2027-01-14",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3718",
+      "title": "APPROX-IA 2027: Approximation, Human Judgments and LLMs",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Computational Linguistics",
+        "Pragmatics",
+        "Psycholinguistics",
+        "Semantics",
+        "Text/Corpus Linguistics"
+      ],
+      "event": {
+        "start": "2027-03-25",
+        "end": "2027-03-26",
+        "city": "Bordeaux",
+        "country": "France",
+        "mode": "in-person"
+      },
+      "official_url": "https://approx-ia.github.io/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3718/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4058/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3817",
+      "title": "60th Annual Meeting of the Societas Linguistica Europaea",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-08-25",
+        "end": "2027-08-28",
+        "city": "Košice",
+        "country": "Slovakia",
+        "mode": "in-person"
+      },
+      "official_url": "https://societaslinguistica.eu/sle2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3817/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4255/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3845",
+      "title": "Morphology as Syntax 5",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Morphology",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-04-16",
+        "end": "2027-04-16",
+        "city": "Newark",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://sites.google.com/udel.edu/mas5/home",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3845/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3964",
+      "title": "Polyphonie - \"Issue 01/2027\"",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Polyphonie",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3964/",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Polyphonie"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4040",
+      "title": "45th West Coast Conference on Formal Linguistics",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Linguistic Theories",
+        "Morphology",
+        "Phonology",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-04-30",
+        "end": "2027-05-02",
+        "city": "Salt Lake City",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://wccfl45.github.io/index.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4040/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4123",
+      "title": "V Catalan Linguistics at Oxford Day",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Morphology",
+        "Phonetics",
+        "Phonology",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-05-15",
+        "end": "2027-05-15",
+        "city": "Oxford",
+        "country": "United Kingdom",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.ling-phil.ox.ac.uk/events/2027/05/15/v-catalan-linguistics-oxford-day-clox27",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "ling-phil.ox.ac.uk"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "052gg0110",
+            "name": "University of Oxford",
+            "domain": "ox.ac.uk",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4123/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4173",
+      "title": "Brno Studies in English - \"Special Issue: The Discursive Life of Digital Disinformation: Language Production, Circulation and Uptake\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Brno Studies in English",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Discourse Analysis"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0524-6881",
+        "name": "Brno Studies in English",
+        "publisher": "Masaryk University",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4173/",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Brno Studies in English"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4184",
+      "title": "36th Meeting of Formal Approaches to Slavic Linguistics",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-21",
+        "end": "2027-05-23",
+        "city": "Urbana",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4184/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3892/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4225",
+      "title": "The 21st Workshop in General Linguistics",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-03-11",
+        "end": "2027-03-13",
+        "city": "Madison",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://langsci.wisc.edu/workshop-in-general-linguistics-wigl/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "langsci.wisc.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01y2jtd41",
+            "name": "University of Wisconsin–Madison",
+            "domain": "wisc.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4225/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4246",
+      "title": "2027 Society for Linguistic Anthropology Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Discourse Analysis",
+        "Pragmatics",
+        "Sociolinguistics",
+        "Writing Systems"
+      ],
+      "event": {
+        "start": "2027-06-03",
+        "end": "2027-06-05",
+        "city": "New York City",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.slaconference.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4246/",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4276",
+      "title": "Workshop at SLE 2027: Mobility of Tone: Tonal Processes, Floating Tones, Grammatical Tones",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Phonetics",
+        "Phonology",
+        "Typology"
+      ],
+      "event": {
+        "start": "2027-08-25",
+        "end": "2027-08-28",
+        "city": "Košice",
+        "country": "Slovakia",
+        "mode": "in-person"
+      },
+      "official_url": "https://societaslinguistica.eu/sle2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4276/",
+          "listing": "event",
+          "deadline": "2027-01-15",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -25577,6 +26823,45 @@
       ]
     },
     {
+      "id": "linguistlist-37-3993",
+      "title": "Manchester Forum in Linguistics 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-17",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-06",
+        "end": "2027-05-07",
+        "city": "Manchester",
+        "country": "United Kingdom",
+        "mode": "in-person"
+      },
+      "official_url": "http://mfilconf.wordpress.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3993/",
+          "listing": "event",
+          "deadline": "2027-01-17",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-155237",
       "title": "Byung-Chul Han and Contemporary Culture",
       "kind": "conference",
@@ -26274,7 +27559,7 @@
     {
       "id": "upenn-110252",
       "title": "Fama Volat: Reputation in Linguistics, Literature, Education and Media Communication (04/29/2027, Milan)",
-      "kind": "publication",
+      "kind": "conference",
       "class": "standalone",
       "venue": null,
       "venue_name": null,
@@ -26288,8 +27573,20 @@
         "english-education",
         "film and television",
         "interdisciplinary",
-        "popular culture"
+        "popular culture",
+        "Applied Linguistics",
+        "Discourse Analysis",
+        "Pragmatics",
+        "Sociolinguistics",
+        "Text/Corpus Linguistics"
       ],
+      "event": {
+        "start": "2027-04-29",
+        "end": "2027-04-29",
+        "city": "Milan",
+        "country": "Italy",
+        "mode": "in-person"
+      },
       "official_url": null,
       "verification": {
         "status": "evidence",
@@ -26310,6 +27607,15 @@
           "role": "aggregator",
           "url": "https://call-for-papers.sas.upenn.edu/node/110252",
           "listing": "publication",
+          "deadline": "2027-01-18",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3888/",
+          "listing": "event",
           "deadline": "2027-01-18",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
@@ -26351,6 +27657,74 @@
           "site": "wikicfp",
           "role": "aggregator",
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191204",
+          "listing": "event",
+          "deadline": "2027-01-19",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-203634",
+      "title": "6th International Conference on Multilingual Digital Terminology Today",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-19",
+      "previous_deadlines": [
+        {
+          "deadline": "2026-12-28",
+          "replaced": "2026-12-23"
+        }
+      ],
+      "extended": true,
+      "status": "open",
+      "topics": [
+        "NLP",
+        "linguistics",
+        "computational linguistics",
+        "Computational Linguistics",
+        "Lexicography",
+        "Translation"
+      ],
+      "event": {
+        "start": "2027-07-01",
+        "end": "2027-07-02",
+        "city": "Bolzano / Bozen",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://mdtt2027.dei.unipd.it/en/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00240q980",
+            "name": "University of Padua",
+            "domain": "unipd.it",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203634",
+          "listing": "event",
+          "deadline": "2026-12-28",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4162/",
           "listing": "event",
           "deadline": "2027-01-19",
           "first_seen": "2026-12-23",
@@ -28475,6 +29849,100 @@
       ]
     },
     {
+      "id": "linguistlist-37-4053",
+      "title": "Philology Meets AI: 2nd Workshop on the Analysis of Rare Scripts",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-22",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Computational Linguistics",
+        "Historical Linguistics",
+        "Writing Systems"
+      ],
+      "event": {
+        "start": "2027-06-21",
+        "end": "2027-06-21",
+        "city": "Stockholm",
+        "country": "Sweden",
+        "mode": "in-person"
+      },
+      "official_url": "https://descrypt-project.github.io/PhilAI/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4053/",
+          "listing": "event",
+          "deadline": "2027-01-22",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4302",
+      "title": "Kaleidoscope Conference 2027: Who Gets to Speak? Voice, Power and Representation in the Hispanic and Lusophone World",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-22",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-03-05",
+        "end": "2027-03-06",
+        "city": "Madison",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://kaleidoscope.spanport.wisc.edu",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "kaleidoscope.spanport.wisc.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01y2jtd41",
+            "name": "University of Wisconsin–Madison",
+            "domain": "wisc.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4302/",
+          "listing": "event",
+          "deadline": "2027-01-22",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-157241",
       "title": "22nd Annual Bentley Business Ethics Teaching Workshop",
       "kind": "workshop",
@@ -29665,6 +31133,45 @@
       ]
     },
     {
+      "id": "linguistlist-37-4275",
+      "title": "Conference on Natural Language Processing / Konferenz zur Verarbeitung natürlicher Sprache 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-24",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Computational Linguistics"
+      ],
+      "event": {
+        "start": "2027-09-06",
+        "end": "2027-09-09",
+        "city": "Trier",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": "https://cl-trier.github.io/konvens-2027",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4275/",
+          "listing": "event",
+          "deadline": "2027-01-24",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-155813",
       "title": "Mudd Undergraduate Journal of Ethics (MUJE)",
       "kind": "journal-call",
@@ -29903,6 +31410,59 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204754",
           "listing": "event",
           "deadline": "2027-01-24",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4278",
+      "title": "32nd Manchester Phonology Meeting",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-25",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Phonology"
+      ],
+      "event": {
+        "start": "2027-05-27",
+        "end": "2027-05-29",
+        "city": "Manchester",
+        "country": "United Kingdom",
+        "mode": "in-person"
+      },
+      "official_url": "https://phoneybone.ppls.ed.ac.uk/mfm/32mfm.html",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "phoneybone.ppls.ed.ac.uk"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01nrxwf90",
+            "name": "University of Edinburgh",
+            "domain": "ed.ac.uk",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4278/",
+          "listing": "event",
+          "deadline": "2027-01-25",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -31296,6 +32856,49 @@
       ]
     },
     {
+      "id": "linguistlist-37-4051",
+      "title": "48th International Child Phonology Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-29",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "General Linguistics",
+        "Language Acquisition",
+        "Phonetics",
+        "Phonology"
+      ],
+      "event": {
+        "start": "2027-06-01",
+        "end": "2027-06-03",
+        "city": "Alicante",
+        "country": "Spain",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4051/",
+          "listing": "event",
+          "deadline": "2027-01-29",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-156173",
       "title": "2027 Rotman Graduate Student Conference: Philosophical Issues in Scientific Uncertainty",
       "kind": "conference",
@@ -32550,6 +34153,546 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203509",
           "listing": "event",
           "deadline": "2027-01-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-2474",
+      "title": "10en Obrador de Lingüistica Occitana",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Discipline of Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-19",
+        "end": "2027-05-20",
+        "city": "Wien",
+        "country": "Austria",
+        "mode": "in-person"
+      },
+      "official_url": "https://obrador.univie.ac.at",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "obrador.univie.ac.at"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "domain": "univie.ac.at",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/2474/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3559/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3115",
+      "title": "12th International Contrastive Linguistics Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Genetic Classification",
+        "Text/Corpus Linguistics",
+        "Translation",
+        "Typology"
+      ],
+      "event": {
+        "start": "2027-10-21",
+        "end": "2027-10-23",
+        "city": "Zagreb",
+        "country": "Croatia",
+        "mode": "in-person"
+      },
+      "official_url": "https://iclc12.ffzg.unizg.hr/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00mv6sv71",
+            "name": "University of Zagreb",
+            "domain": "unizg.hr",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3115/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3174",
+      "title": "Contemporary Trends in English-Language Studies 3",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-06",
+        "end": "2027-05-07",
+        "mode": "online"
+      },
+      "official_url": "https://sites.google.com/view/ctiels/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3174/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3652",
+      "title": "Olomouc Linguistics Colloquium 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Cognitive Science",
+        "Phonetics",
+        "Pragmatics",
+        "Semantics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-06-11",
+        "end": "2027-06-12",
+        "city": "Olomouc",
+        "country": "Czech Republic",
+        "mode": "in-person"
+      },
+      "official_url": "https://olinco.upol.cz/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "04qxnmv42",
+            "name": "Palacký University Olomouc",
+            "domain": "upol.cz",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3652/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3721",
+      "title": "VIII Jornades de Lingüística Catalana a Viena",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-21",
+        "end": "2027-05-22",
+        "city": "Wien",
+        "country": "Austria",
+        "mode": "in-person"
+      },
+      "official_url": "https://jornades.univie.ac.at",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "jornades.univie.ac.at"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "domain": "univie.ac.at",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3721/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3772",
+      "title": "17th International Conference on Austronesian Linguistics",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-08-01",
+        "end": "2027-08-05",
+        "city": "Tokyo",
+        "country": "Japan",
+        "mode": "in-person"
+      },
+      "official_url": "https://sites.google.com/view/17ical/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3772/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/2893/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3838",
+      "title": "Language and Cognition - \"Special Issue - Phonaesthetics: From Linguistic Form to Cognitive and Sociocultural Perspectives\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Language and Cognition",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Psycholinguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1866-9808",
+        "name": "Language and Cognition",
+        "publisher": "Cambridge University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3838/",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Language and Cognition"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3885",
+      "title": "English Language and Linguistics - \"Call for Special Issues\"",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "English Language and Linguistics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "several journals in the spine bear this name"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3885/",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "English Language and Linguistics"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3948",
+      "title": "Identity, Values, and Emotions in Language",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics",
+        "Applied Linguistics",
+        "Cognitive Science",
+        "Discourse Analysis",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-09-15",
+        "end": "2027-09-17",
+        "city": "Bydgoszcz",
+        "country": "Poland",
+        "mode": "in-person"
+      },
+      "official_url": "https://ivel.ukw.edu.pl/jednostka/ivel-2027",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "ivel.ukw.edu.pl"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "018zpxs61",
+            "name": "Kazimierz Wielki University in Bydgoszcz",
+            "domain": "ukw.edu.pl",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3948/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4092",
+      "title": "'R-atics: An International Workshop for All Researchers Working on the Variation of /r/ Within and Between Languages",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Language Acquisition",
+        "Phonetics",
+        "Phonology",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-06-02",
+        "end": "2027-06-04",
+        "city": "Vienna",
+        "country": "Austria",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.r-atics9.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4092/",
+          "listing": "event",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4258",
+      "title": "Sommergarten 2027 2nd International Symposium",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Language Acquisition",
+        "Philosophy of Language",
+        "Pragmatics",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-06-21",
+        "end": "2027-06-22",
+        "city": "Cincinnati",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://lciesociety.org/sommergarten/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4258/",
+          "listing": "event",
+          "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -35696,6 +37839,97 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205026",
           "listing": "event",
           "deadline": "2027-01-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3994",
+      "title": "22nd International Congress of Linguistics",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Discipline of Linguistics"
+      ],
+      "event": {
+        "start": "2028-07-23",
+        "end": "2028-07-29",
+        "city": "Leiden",
+        "country": "Netherlands",
+        "mode": "in-person"
+      },
+      "official_url": "https://icl2028leiden.nl/call-for-workshops/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3994/",
+          "listing": "event",
+          "deadline": "2027-02-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4247",
+      "title": "Lavender Languages and Linguistics 33",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics",
+        "Applied Linguistics",
+        "Computational Linguistics",
+        "Discourse Analysis",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-09-08",
+        "end": "2027-09-10",
+        "city": "Hamburg",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.lavlang33.uni-hamburg.de/home.html",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00g30e956",
+            "name": "Universität Hamburg",
+            "domain": "uni-hamburg.de",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4247/",
+          "listing": "event",
+          "deadline": "2027-02-01",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -39551,6 +41785,49 @@
       ]
     },
     {
+      "id": "linguistlist-37-4190",
+      "title": "2nd Workshop on Multilingual Processing in Psycholinguistics and Technology",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Cognitive Science",
+        "Computational Linguistics",
+        "Psycholinguistics",
+        "Syntax"
+      ],
+      "event": {
+        "start": "2027-05-10",
+        "end": "2027-05-11",
+        "city": "Barcelona",
+        "country": "Spain",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4190/",
+          "listing": "event",
+          "deadline": "2027-02-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-156045",
       "title": "Oakton College Conference on Indigenous Thought in the Americas: An Interdisciplinary Conference",
       "kind": "conference",
@@ -40283,6 +42560,155 @@
           "deadline": "2027-02-14",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3863",
+      "title": "Caucasus Survey - \"Special Issue: Changing Linguistic Ecologies in the Caucasus\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Caucasus Survey",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2376-1199",
+        "name": "Caucasus Survey",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3863/",
+          "listing": "publication",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Caucasus Survey"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3947",
+      "title": "5th Conference on Food and Communication",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics",
+        "Applied Linguistics",
+        "Discourse Analysis",
+        "General Linguistics",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-09-15",
+        "end": "2027-09-17",
+        "city": "Kulmbach",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.bayceer.uni-bayreuth.de/cfc2027/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "0234wmv40",
+            "name": "University of Bayreuth",
+            "domain": "uni-bayreuth.de",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3947/",
+          "listing": "event",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4012",
+      "title": "Vocab@Hiroshima 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Language Acquisition",
+        "Lexicography"
+      ],
+      "event": {
+        "start": "2027-09-13",
+        "end": "2027-09-17",
+        "city": "Hiroshima",
+        "country": "Japan",
+        "mode": "in-person"
+      },
+      "official_url": "https://vocab-at-hiroshima.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4012/",
+          "listing": "event",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
         }
       ]
     },
@@ -45690,6 +48116,48 @@
       ]
     },
     {
+      "id": "linguistlist-37-4114",
+      "title": "1st International Conference on Linguistics Olympiad Problems in Research and Education",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Cognitive Science",
+        "Computational Linguistics",
+        "General Linguistics"
+      ],
+      "event": {
+        "start": "2027-05-21",
+        "end": "2027-05-22",
+        "city": "Bucharest",
+        "country": "Romania",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4114/",
+          "listing": "event",
+          "deadline": "2027-03-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-151269",
       "title": "Mind without Inner Representation? Psychological Discourse, Rationality, and Mental Anti-Representationalism (Special Issue of JCCP)",
       "kind": "special-issue",
@@ -49010,6 +51478,40 @@
       ]
     },
     {
+      "id": "linguistlist-37-4274",
+      "title": "Journal of Contemporary Philology - \"Volume 10, Issue 1\"",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Journal of Contemporary Philology",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4274/",
+          "listing": "publication",
+          "deadline": "2027-03-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Journal of Contemporary Philology"
+        }
+      ]
+    },
+    {
       "id": "philevents-156561",
       "title": "WoW 2027 – Seventh International Workshop on Welfare and Ethics",
       "kind": "workshop",
@@ -49688,12 +52190,16 @@
         "linguistics",
         "anthropology",
         "sociolinguistics",
-        "artificial intelligence"
+        "artificial intelligence",
+        "Anthropological Linguistics",
+        "Sociolinguistics"
       ],
       "event": {
         "start": "2027-09-22",
         "end": "2027-09-25",
-        "mode": "hybrid"
+        "city": "Cambridge",
+        "country": "United Kingdom",
+        "mode": "in-person"
       },
       "official_url": "https://glocal-consortium.link/theglocal2027/",
       "verification": {
@@ -49705,6 +52211,15 @@
           "site": "wikicfp",
           "role": "aggregator",
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204522",
+          "listing": "event",
+          "deadline": "2027-03-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        },
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3949/",
           "listing": "event",
           "deadline": "2027-03-15",
           "first_seen": "2026-12-23",
@@ -50950,6 +53465,92 @@
       ]
     },
     {
+      "id": "linguistlist-37-3992",
+      "title": "Digital Social Sciences - \"Volume 4, Issue 1: Language, Communication and Society in the Digital Age\"",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Digital Social Sciences",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-30",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "3078-4972",
+        "name": "Digital social sciences.",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3992/",
+          "listing": "publication",
+          "deadline": "2027-03-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Digital Social Sciences"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4306",
+      "title": "Anéla Conference 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-30",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics",
+        "Clinical Linguistics",
+        "Computational Linguistics",
+        "Language Acquisition",
+        "Sociolinguistics"
+      ],
+      "event": {
+        "start": "2027-10-14",
+        "end": "2027-10-15",
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "mode": "in-person"
+      },
+      "official_url": "https://anela.nl/activiteiten/anelaconferentie/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4306/",
+          "listing": "event",
+          "deadline": "2027-03-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-156521",
       "title": "Journal of the History of Women Philosophers and Scientists",
       "kind": "journal-call",
@@ -51035,6 +53636,49 @@
           "deadline": "2027-03-30",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3961",
+      "title": "Computational Linguistics in Bulgaria",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Computational Linguistics in Bulgaria",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Computational Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "3033-1382",
+        "name": "Computational Linguistics in Bulgaria",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3961/",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Computational Linguistics in Bulgaria"
         }
       ]
     },
@@ -51690,6 +54334,99 @@
           "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204870",
           "listing": "event",
           "deadline": "2027-03-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3312",
+      "title": "Advances in Sociotonetics: Suprasegmental Variation in Tonal Languages",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics",
+        "Phonetics",
+        "Phonology",
+        "Sociolinguistics",
+        "Typology"
+      ],
+      "event": {
+        "start": "2027-10-28",
+        "end": "2027-10-29",
+        "city": "Helsinki",
+        "country": "Finland",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.helsinki.fi/en/projects/multilingual-variation/workshop-advances-sociotonetics",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "040af2s02",
+            "name": "University of Helsinki",
+            "domain": "helsinki.fi",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3312/",
+          "listing": "event",
+          "deadline": "2027-04-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-3634",
+      "title": "14th ISCA Speech Synthesis Workshop @ Interspeech 2027",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Computational Linguistics",
+        "Phonetics",
+        "Phonology"
+      ],
+      "event": {
+        "start": "2027-09-06",
+        "end": "2027-09-08",
+        "city": "Maceió",
+        "country": "Brazil",
+        "mode": "in-person"
+      },
+      "official_url": "https://nilc-nlp.github.io/ssw-2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3634/",
+          "listing": "event",
+          "deadline": "2027-04-01",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -53066,6 +55803,39 @@
       ]
     },
     {
+      "id": "linguistlist-37-4021",
+      "title": "Frontiers in Psychology - \"Special Issue - Cultural Diversity in Aesthetic Emotions: Concepts, Measurement, and Experience\"",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "frontiers-in-psychology",
+      "venue_rule": "field",
+      "venue_name": "Frontiers in Psychology — Personality and Social Psychology",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Anthropological Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4021/",
+          "listing": "publication",
+          "deadline": "2027-04-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Frontiers in Psychology"
+        }
+      ]
+    },
+    {
       "id": "upenn-105646",
       "title": "2027 Imagining Sustainable Worlds Online Symposium, 12–13 May 2027",
       "kind": "conference",
@@ -53995,6 +56765,74 @@
           "deadline": "2027-04-26",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4226",
+      "title": "Glottopol - \"Special Issue: Pratiques langagières de jeunes: quelles politisations?\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Glottopol",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-30",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Discourse Analysis"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "a one-word name is not matched without an address or an ISSN"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4226/",
+          "listing": "publication",
+          "deadline": "2027-04-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Glottopol"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4253",
+      "title": "Pragmatics - \"Special Issue - Pragmatic Meaning in LLM-Mediated Medico-Legal Translation: Inference, Epistemic Authority and Institutional Accountability\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Pragmatics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-30",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Applied Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4253/",
+          "listing": "publication",
+          "deadline": "2027-04-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Pragmatics"
         }
       ]
     },
@@ -57233,6 +60071,40 @@
       ]
     },
     {
+      "id": "linguistlist-37-3914",
+      "title": "Journal for German and Scandinavian Studies - \"Special Issue: Language, Literature and Translation in Dialogue Across Time / Sprache, Literatur und Übersetzung im Dialog der Zeiten\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Journal for German and Scandinavian Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "General Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/3914/",
+          "listing": "publication",
+          "deadline": "2027-06-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Journal for German and Scandinavian Studies"
+        }
+      ]
+    },
+    {
       "id": "philevents-146681",
       "title": "Collective Agency in Classical and Continental Philosophy (Vilnius, 2027)",
       "kind": "conference",
@@ -58668,6 +61540,49 @@
       ]
     },
     {
+      "id": "linguistlist-37-4217",
+      "title": "Studies in Language and Mind",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Studies in Language and Mind",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-30",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Clinical Linguistics"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "3042-030X",
+        "name": "Studies in language and mind.",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4217/",
+          "listing": "publication",
+          "deadline": "2027-06-30",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Studies in Language and Mind"
+        }
+      ]
+    },
+    {
       "id": "philevents-154057",
       "title": "Dialectics and the Embodied Mind",
       "kind": "publication",
@@ -59992,6 +62907,61 @@
           "deadline": "2027-08-31",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "linguistlist-37-4304",
+      "title": "Borealis. An International Journal of Hispanic Linguistics - \"Special Issue: Gesture in Oral Languages of the Hispanic World\"",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Borealis. An International Journal of Hispanic Linguistics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-09-01",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "Morphology"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1893-3211",
+        "name": "Borealis – An International Journal of Hispanic Linguistics",
+        "publisher": "Septentrio Academic Publishing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "linguistlist",
+          "role": "aggregator",
+          "url": "https://linguistlist.org/issues/37/4304/",
+          "listing": "publication",
+          "deadline": "2027-09-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Borealis. An International Journal of Hispanic Linguistics"
         }
       ]
     },
