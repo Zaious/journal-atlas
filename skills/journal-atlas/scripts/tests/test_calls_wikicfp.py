@@ -17,7 +17,7 @@ sys.path.insert(0, str(SCRIPTS))
 
 import collect_calls  # noqa: E402
 import validate_calls  # noqa: E402
-from cfp import fetch, model  # noqa: E402
+from cfp import fetch, match, model  # noqa: E402
 from cfp.sources import SOURCES, philevents, wikicfp  # noqa: E402
 
 TODAY = dt.date(2026, 12, 22)
@@ -145,6 +145,10 @@ def test_a_row_without_dates_is_a_publication_call_and_one_with_dates_an_event()
     ("Cambridge, MA, USA", ("Cambridge, MA", "USA", "in-person")),
     ("Vancouver, BC", ("Vancouver, BC", None, "in-person")),
     ("Paris", ("Paris", None, "in-person")),
+    ("United Kingdom", (None, "United Kingdom", "in-person")),
+    ("Example University, United Kingdom", (None, "United Kingdom", "in-person")),
+    ("Prague, Czechia and Online", ("Prague", "Czechia", "hybrid")),
+    ("Paris & virtual", ("Paris", None, "hybrid")),
     ("Online", (None, None, "online")),
     ("online (video call)", (None, None, "online")),
     ("Hybrid, Paris, France", ("Paris", "France", "hybrid")),
@@ -168,6 +172,18 @@ def test_a_title_that_says_online_in_brackets_sets_the_mode():
 def test_a_journal_s_new_series_is_not_a_book_series():
     assert model.classify("The Riverton Journal of the Arts. New Series - 1/2027", "publication") == "journal-call"
     assert model.classify("Doors: a volume in the Lantern Book Series", "publication") == "book"
+
+
+def test_an_at_sign_in_a_title_is_written_out():
+    rows, _ = wikicfp.parse_list(_list([_row(306, "4th Workshop on Doors @RIVER 2027"), _row(307, "Doors @ Riverton")], past_rows=[]))
+    assert [r.title for r in rows] == ["4th Workshop on Doors at RIVER 2027", "Doors at Riverton"]
+
+
+def test_an_international_journal_is_not_a_name_by_itself():
+    assert match.guess_venue_name("Doors, Windows and Other Openings: An International Journal") == (
+        "Doors, Windows and Other Openings: An International Journal", "journal-word")
+    assert match.guess_venue_name("Doors, Windows and Other Openings: Riverton Journal of Thresholds") == (
+        "Riverton Journal of Thresholds", "journal-word")
 
 
 # ---------- the call's page ----------

@@ -4,7 +4,7 @@ An aggregator: a listing here is a lead, and the address it gives under
 "Link" is the call's own. The wiki is licensed CC BY-SA 3.0; every record read
 from it keeps its WikiCFP address as a source, which is the attribution.
 
-Read 2026-12-22: plain requests are answered on http (https did not answer);
+First read 2026-12-22: plain requests are answered on http (https did not answer);
 robots.txt disallows nothing for this reader and sets Crawl-delay: 5, and the
 site's data page asks for at most one query every five seconds. The reader
 keeps both.
@@ -42,8 +42,32 @@ NAME = "wikicfp"
 ROLE = "aggregator"
 HOME = "http://www.wikicfp.com"
 # The categories read, chosen for the fields the entries cover most.
-CATEGORIES = ("philosophy", "ethics", "psychology", "cognitive science",
-              "HCI", "human-computer interaction", "human computer interaction")
+# The site's categories are words that posters type, so one field has several.
+# A call in more than one is counted under the first of them in this order.
+CATEGORIES = (
+    "philosophy", "ethics", "psychology", "cognitive science", "neuroscience",
+    "HCI", "human-computer interaction", "human computer interaction",
+    # education
+    "education", "higher education", "e-learning", "elearning", "e-education", "teaching", "learning", "pedagogy",
+    # management and economics
+    "management", "business", "business management", "marketing", "economics", "finance",
+    "innovation", "entrepreneurship", "leadership", "knowledge management",
+    # law, politics, society
+    "law", "politics", "political science", "international relations",
+    "sociology", "social sciences", "social science", "society", "social",
+    "communication", "media", "social media",
+    # medicine and public health
+    "medicine", "medical", "public health", "health", "healthcare", "nursing", "mental health", "health informatics",
+    # culture, language, the humanities
+    "cultural studies", "culture", "popular culture", "anthropology", "history", "humanities", "religion",
+    "linguistics", "language", "games", "interdisciplinary", "multidisciplinary",
+    # information
+    "information systems", "information system", "information management", "information science",
+    "information retrieval", "digital humanities",
+    # artificial intelligence
+    "NLP", "natural language processing", "computational linguistics",
+    "artificial intelligence", "AI", "machine learning", "deep learning",
+)
 MAX_PAGES = 30               # of one category's list; open calls end long before
 DETAIL_MAX_AGE_DAYS = 30.0
 WHERE_CAP = 40               # the site keeps 40 characters of "Where"; a text that long may be cut short
@@ -61,8 +85,20 @@ _ONLINE = re.compile(r"\b(online|virtual|virtually|remote|zoom|webinar)\b", re.I
 _HYBRID = re.compile(r"\bhybrid\b", re.I)
 _BRACKETED_MODE = re.compile(r"[(\[]\s*(online|virtual|hybrid)\s*[)\]]", re.I)
 _PLAIN_PART = re.compile(r"[^\W\d_]+(?:[ .'\-]+[^\W\d_]+)*\.?")   # words of letters: a town, a region, a country
-_NOT_A_PLACE = re.compile(r"\b(?:to be announced|tba|tbd|university|universit\w+|hotel|resort|campus|college|institute|"
+_NOT_A_PLACE = re.compile(r"\b(?:to be announced|tba|tbd|universi\w+|uni|cruise|hotel|resort|campus|college|institute|"
                           r"cent(?:er|re)|hall|building|online|virtual|hybrid)\b", re.I)
+_AND_ONLINE = re.compile(r"\s*(?:\band\b|&|\+)\s*(?:online|virtual(?:ly)?)\s*$", re.I)   # "Prague, Czechia and Online"
+# A place of one word or name is a town unless it is one of these.
+_COUNTRIES = frozenset("""
+argentina|australia|austria|bangladesh|belgium|bosnia and herzegovina|brazil|bulgaria|cambodia|canada|chile|china|colombia|
+croatia|cyprus|czech republic|czechia|denmark|ecuador|egypt|england|estonia|ethiopia|finland|france|georgia|germany|ghana|
+greece|hungary|iceland|india|indonesia|iran|iraq|ireland|israel|italy|japan|jordan|kazakhstan|kenya|kuwait|latvia|lebanon|
+lithuania|malaysia|malta|mexico|montenegro|morocco|nepal|netherlands|new zealand|nigeria|north macedonia|northern ireland|
+norway|oman|pakistan|peru|philippines|poland|portugal|qatar|republic of korea|romania|russia|saudi arabia|scotland|serbia|
+slovakia|slovenia|south africa|south korea|spain|sri lanka|sweden|switzerland|taiwan|tanzania|thailand|the netherlands|
+tunisia|turkey|türkiye|uae|uganda|uk|ukraine|united arab emirates|united kingdom|united states|united states of america|
+uruguay|usa|uzbekistan|vietnam|wales""".replace("\n", "").split("|"))
+_AT = re.compile(r"(?<!\S)@\s*(?=\w)")          # "Workshop on X @EAMT 2027": the sign stands for "at"
 _POSTER_TAG = re.compile(r"^[A-Z]{2,10}--\s*")   # "IEEE--2027 8th ...": a label some posters put in front
 
 
@@ -96,14 +132,19 @@ def _place(where: str, title: str = "") -> tuple[str | None, str | None, str | N
     been cut short by the site."""
     marked = _BRACKETED_MODE.search(title)
     said = f"{where} {marked.group(1) if marked else ''}"
+    both = _AND_ONLINE.search(where)
+    if both and len(where) < WHERE_CAP and re.search(r"\w", where[:both.start()]):   # a place, and online as well
+        where, said = where[:both.start()], "hybrid"
     mode = "hybrid" if _HYBRID.search(said) else "online" if _ONLINE.search(said) else None
     if not where or where.upper() in ("N/A", "TBD", "TBA") or len(where) >= WHERE_CAP or mode == "online":
         return None, None, mode          # an online event has no place, whatever town is named beside it
-    parts = [p.strip() for p in where.split(",")]
+    parts = [p.strip().rstrip(".") for p in where.split(",")]
     parts = [p for p in parts if _PLAIN_PART.fullmatch(p) and not _NOT_A_PLACE.search(p) and len(p.split()) <= 4]
     if not parts:
         return None, None, mode
     mode = mode or "in-person"
+    if len(parts) == 1 and parts[0].lower() in _COUNTRIES:
+        return None, parts[0], mode
     if len(parts) == 1 or re.fullmatch(r"[A-Z]{2}", parts[-1]):  # "Vancouver, BC": a state or province, not a country
         return ", ".join(parts[-2:]), None, mode
     return ", ".join(parts[-3:-1]), parts[-1], mode
@@ -119,7 +160,7 @@ def parse_list(page: str) -> tuple[list[Listing], bool]:
         if not m:
             continue
         event_id, title, when, where, deadline = m.group(1), _text(m.group(2)), _text(m.group(3)), _text(m.group(4)), _text(m.group(5))
-        title = _POSTER_TAG.sub("", title)
+        title = _AT.sub("at ", _POSTER_TAG.sub("", title))
         if not title:
             continue
         held = _dates(when)

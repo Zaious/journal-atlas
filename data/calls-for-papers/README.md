@@ -2,9 +2,11 @@
 
 Open calls: special issues, single rounds of a conference, workshops, summer
 schools, prizes. Each call is a record of facts with the address it was read
-from. The first version reads two sites, both on 2026-12-22: PhilEvents
-(philosophy) and WikiCFP (its categories for philosophy, ethics, psychology,
-cognitive science and human-computer interaction).
+from. Two sites are read: PhilEvents (philosophy, 2026-12-22) and WikiCFP
+(2026-12-23, its categories for the fields the entries cover: philosophy,
+psychology, human-computer interaction, education, management and economics,
+law, politics and society, medicine and health, the humanities, information
+science, artificial intelligence).
 
 A call is not an entry. The journal or the recurring conference has an entry
 under `skills/journal-atlas/references/journals/`; a call is something that
@@ -280,30 +282,32 @@ Not used as signals: the spine's retraction counts (they are joined to journals
 by name and say nothing for or against a venue), the registry's records of
 other types, and anything the title says about the event.
 
-On 2026-12-22, with the spine built on 2026-07-13 and the ROR dump of
-2026-12-14, the 372 records were: 13 `entry`, 222 `evidence`, 137 `unverified`.
+On 2026-12-23, with the spine built on 2026-07-13 and the ROR dump of
+2026-12-14, the 975 records were: 13 `entry`, 286 `evidence`, 676 `unverified`.
 
-- Of the 222, 17 name a journal found in the spine (13 by name, 4 by name and
-  address). 56 rest on the address of the call's own page: 52 on an
-  institution's host (4 of them on a host a reviewer added), 4 on the ending of
-  the domain alone; 10 of the 56 name a
-  journal the spine does not hold or does not single out. 15 rest on a page of
-  the host that a reviewer found, and 134 on the listed host and nothing else.
-  The host's site was searched by hand on 2026-12-23 for the 153 that then
-  rested on the listed host: a
-  page was accepted for 15 and set aside for 4 (one refused reading, one came
-  back empty, one was a news item, one address carried a person's name);
-  nothing was found for 134, on 3 of which the site refused reading. Six of
-  the 134 were checked again the same day because a host was missing from the
-  registry's record of the institution: the own address of 4 is on a host that
-  was then added, and nothing was found for the other 2.
-- Of the 137, 34 name a journal (30 names the spine does not hold, 2 one-word
-  names, 2 names shared by two journals) and 103 name none. Of those 103, 80
-  have an address that showed nothing (a site of the event's own, a society, a
-  hosting service) and 23 have none; 63 have no listed host, and 14 have
-  neither an address nor a listed host.
-- No series was a conference source in the spine, and no address was on the
-  site of a society in the registry of societies.
+- Of the 286, 56 name a journal found in the spine (24 by name, 32 by name and
+  address). 81 rest on the address of the call's own page: 73 on an
+  institution's host (4 of them on a host a reviewer added), 7 on the ending of
+  the domain alone, 1 on the site of a society; 12 of the 81 name a journal the
+  spine does not hold or does not single out. 15 rest on a page of the host
+  that a reviewer found, and 134 on the listed host and nothing else.
+- The host's site was searched by hand on 2026-12-23 for the 153 calls that
+  then rested on the listed host: a page was accepted for 15 and set aside for
+  4 (one refused reading, one came back empty, one was a news item, one address
+  carried a person's name); nothing was found for 134, on 3 of which the site
+  refused reading. Six of the 134 were checked again the same day because a
+  host was missing from the registry's record of the institution: the own
+  address of 4 is on a host that was then added, and nothing was found for the
+  other 2.
+- Of the 676, 40 name a journal (34 names the spine does not hold, 3 one-word
+  names, 3 names that several journals share) and 636 name none. Of those 636,
+  606 have an address that showed nothing (a site of the event's own, a
+  society, a hosting service) and 30 have none; 596 have no listed host, and 21
+  have neither an address nor a listed host.
+- Most of the unverified come from WikiCFP, which has no field for the host of
+  an event: of the 603 records it added on 2026-12-23, 64 are `evidence` and
+  539 `unverified`.
+- No series was a conference source in the spine.
 
 **How this is meant to be shown.** A page that lists calls shows the `entry`
 and `evidence` records by default and keeps the `unverified` ones folded away
@@ -399,7 +403,14 @@ stays a `standalone` call of kind `publication`.
 | Site | Role | Field | How it is read | Status |
 |---|---|---|---|---|
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
-| [WikiCFP](http://www.wikicfp.com) | aggregator | the categories listed in `cfp/sources/wikicfp.py` | Each category's list down to its row "Expired CFPs", and each open call's page. The site answers on http only. `robots.txt` disallows nothing for this reader and sets `Crawl-delay: 5`; the site's data page asks for at most one query every five seconds. Licensed CC BY-SA 3.0 | read, 2026-12-22 |
+| [WikiCFP](http://www.wikicfp.com) | aggregator | the categories listed in `cfp/sources/wikicfp.py` | Each category's list down to its row "Expired CFPs", and each open call's page. The site answers on http only. `robots.txt` disallows nothing for this reader and sets `Crawl-delay: 5`; the site's data page asks for at most one query every five seconds. Its terms set no limit on reading. Licensed CC BY-SA 3.0 | read, 2026-12-23 |
+
+Looked at and not read, on 2026-12-23:
+
+| Site | Why |
+|---|---|
+| [EasyChair](https://easychair.org/cfp/) | Its terms of service (3.3) rule out access "through any automated means" |
+| [Fabula](https://www.fabula.org/actualites/appels/) | Its `robots.txt` shuts out the readers of AI companies by name, under a heading that says all of them, and its content is licensed CC BY-NC-ND 2.0, which this dataset's licence does not fit |
 
 First read, 2026-12-22: the two lists named 347 calls (114 publication, 233
 event) and all 347 were read, with 345 requests five seconds apart and no page
@@ -418,8 +429,27 @@ twice and 4 were already here from PhilEvents (1 joined by the rule below, 3 by
 a reviewer), so 29 records were added and 4 gained a second address. Every one
 has a deadline, subject headings and the call's own address. The site has no
 field for an organizer or a journal; of the 28 events, 4 have no place that
-could be read. The dataset now holds 372 records: 13 linked to 10 entries, 61
-naming a journal that has no entry (53 journals in `venue-candidates.json`).
+could be read. The dataset then held 372 records.
+
+WikiCFP, more categories, 2026-12-23: 71 category lists and the page of every
+open call in them, none refused. Of the 759 open calls listed, 16 contradicted
+themselves and were set aside. Of the 743 kept, 44 were calls the dataset
+already had, 96 were the same call posted more than once (same address, same
+deadline, same dates), and 603 records were added: 520 conferences, 29
+workshops, 44 calls of journals. By the site's subject headings, 380 of the 603
+are about artificial intelligence, 70 education, 64 management and economics,
+51 information, 48 the humanities and language, 27 medicine and health, 20 law,
+politics and society, 20 communication; a call can be in several. The dataset
+now holds 975 records: 13 linked to 10 entries.
+
+What WikiCFP says is what somebody typed there, and it is not always what the
+organizer's page says. Twenty of the 603, drawn at random, were compared with
+their WikiCFP page and with the organizer's own page on 2026-12-23. All twenty
+matched WikiCFP in title, deadline, dates and address. On the organizer's page
+the deadline was the same for 12; for 2 it was the later of two (the abstract
+is due earlier); for 3 it was another date, by one day in one case; and for 3
+no deadline could be read. Check the call's own page before relying on a
+deadline.
 
 The reader (`skills/journal-atlas/scripts/cfp/fetch.py`) asks `robots.txt`
 first, waits at least 3 seconds between requests (5 by default, longer when
