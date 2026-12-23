@@ -107,6 +107,127 @@
       }
     },
     {
+      "name": "Borealis. An International Journal of Hispanic Linguistics",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4304",
+          "title": "Borealis. An International Journal of Hispanic Linguistics - \"Special Issue: Gesture in Oral Languages of the Hispanic World\"",
+          "deadline": "2027-09-01",
+          "urls": [
+            "https://linguistlist.org/issues/37/4304/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1893-3211",
+        "name": "Borealis – An International Journal of Hispanic Linguistics",
+        "publisher": "Septentrio Academic Publishing",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Brno Studies in English",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-4173",
+          "title": "Brno Studies in English - \"Special Issue: The Discursive Life of Digital Disinformation: Language Production, Circulation and Uptake\"",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://linguistlist.org/issues/37/4173/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0524-6881",
+        "name": "Brno Studies in English",
+        "publisher": "Masaryk University",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Caucasus Survey",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3863",
+          "title": "Caucasus Survey - \"Special Issue: Changing Linguistic Ecologies in the Caucasus\"",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://linguistlist.org/issues/37/3863/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2376-1199",
+        "name": "Caucasus Survey",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Christianity and Literature",
       "found_by": [
         "marker"
@@ -998,6 +1119,51 @@
           {
             "source": "norwegian-register",
             "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
+      "name": "Language and Cognition",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "linguistlist-37-3838",
+          "title": "Language and Cognition - \"Special Issue - Phonaesthetics: From Linguistic Form to Cognitive and Sociocultural Perspectives\"",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://linguistlist.org/issues/37/3838/"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1866-9808",
+        "name": "Language and Cognition",
+        "publisher": "Cambridge University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
           }
         ],
         "as_of": "2026-07-13"

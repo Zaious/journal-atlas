@@ -2,9 +2,10 @@
 
 Open calls: special issues, single rounds of a conference, workshops, summer
 schools, prizes. Each call is a record of facts with the address it was read
-from. Two sites are read: PhilEvents (philosophy, 2026-12-22) and the Call for
+from. Three sites are read: PhilEvents (philosophy, 2026-12-22), the Call for
 Papers site of the University of Pennsylvania's Department of English
-(2026-12-23, literature and the humanities). A call is here only when something shows who is behind it: the rule is under "What gets in".
+(2026-12-23, literature and the humanities) and the LINGUIST List (2026-12-23,
+linguistics). A call is here only when something shows who is behind it: the rule is under "What gets in".
 
 A call is not an entry. The journal or the recurring conference has an entry
 under `skills/journal-atlas/references/journals/`; a call is something that
@@ -306,10 +307,10 @@ by name and say nothing for or against a venue), the registry's records of
 other types, and anything the title says about the event.
 
 On 2026-12-23, with the spine built on 2026-07-13 and the ROR dump of
-2026-12-14, the 258 records were: 13 `entry`, 245 `evidence`.
+2026-12-14, the 282 records were: 14 `entry`, 268 `evidence`.
 
-- Of the 245, 40 name a journal at level 1 or above in a register. 71 rest on an
-  address: 56 on the address of the call's own page and 15 on a page of the host
+- Of the 268, 44 name a journal at level 1 or above in a register. 90 rest on an
+  address: 75 on the address of the call's own page and 15 on a page of the host
   that a reviewer found. 134 rest on the listed host and nothing else.
 - The host's site was searched by hand on 2026-12-23 for the calls that rested
   on the listed host. For the 134, no page that announces the event was found.
@@ -404,6 +405,7 @@ stays a `standalone` call of kind `publication`.
 |---|---|---|---|---|
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
 | [Call for Papers, University of Pennsylvania](https://call-for-papers.sas.upenn.edu) | aggregator | literature, the humanities | The list of all posts and the list of each of its 41 categories; not each call's page, which adds only a contact's address. `robots.txt` disallows only the site's own machinery and sets `Crawl-delay: 60`. No terms of use were found on the site. The site has no field for an address of the call's own, for the dates of an event or for its place | read, 2026-12-23 |
+| [LINGUIST List](https://linguistlist.org) | aggregator | linguistics | The list of active calls for events (`/conf/search/?type=Call`), the feed of the last 20 calls of journals (`/issues/rss/calls`), and the issue page of each. `robots.txt` allows every path to a reader it does not name, shuts out training crawlers, and signals `search=yes, ai-train=no, use=reference`. The site's policies set no limit on reading | read, 2026-12-23 |
 
 Not used, as of 2026-12-23:
 
@@ -432,6 +434,16 @@ added, and 9 calls already here gained a second address. The other posts,
 calls for anthologies of fiction and poetry among them, are not in the dataset.
 The name field of a post holds a person as often as an institution: only a part
 that is plainly an institution, a society or a journal is kept.
+
+LINGUIST List, first read 2026-12-23: 27 list pages, the feed and 268 issue
+pages, five seconds apart, none refused. Of the 268 calls (248 events, 20
+journals) 7 have no date in the field "Call Deadline" and were left out, and 188
+had a deadline that had passed. Of the 73 that were open, 24 meet the rule and
+were added: 19 on the address of an institution, 4 on a register level, 1 with
+an entry. A first sample of twenty, drawn at random from the open calls before
+the rule was applied, matched its issue page in title, deadline, dates and town;
+on the organizer's own page the deadline was the same for 9 and was not seen for
+6, one site refused, and 4 have no address.
 
 The reader (`skills/journal-atlas/scripts/cfp/fetch.py`) asks `robots.txt`
 first, waits at least 3 seconds between requests (5 by default, longer when

@@ -516,6 +516,11 @@
       "url": "https://call-for-papers.sas.upenn.edu/node/109882",
       "remove": true,
       "why": "Calls for people to answer a survey, not for papers."
+    },
+    {
+      "url": "https://call-for-papers.sas.upenn.edu/node/110252",
+      "kind": "conference",
+      "why": "The LINGUIST List gives the days and the place of the event."
     }
   ],
   "same_call": [
@@ -630,6 +635,13 @@
         "https://call-for-papers.sas.upenn.edu/node/110067"
       ],
       "why": "The same deadline and the same call: one title is the other with words added, or the same words under another heading."
+    },
+    {
+      "urls": [
+        "https://linguistlist.org/issues/37/3888/",
+        "https://call-for-papers.sas.upenn.edu/node/110252"
+      ],
+      "why": "The same deadline and one title is the other with words added; the host the second row names is in the town the first row gives."
     }
   ],
   "institution_hosts": [
