@@ -375,6 +375,12 @@ a direction"), results come without a question first, fees, length and ethics
 approval are set above the results, and the primary button reads "Find where to
 submit".*
 
+*2026-12-23: a third starting point, "I want open calls", finds open calls for
+papers from one sentence, and `/calls/` lists them all. A call is shown only when
+its journal or host could be checked, with every source it was read on; calls are
+never scored or mixed into the ranking. The page states the date the data was
+read and promises no update schedule.*
+
 - Hero: kicker, a one-line hook, one sentence, the paste box with a solid
   primary button ("Find my journal") and a secondary one ("Install the skill"),
   and on the right a real screening result in a browser frame with a caption

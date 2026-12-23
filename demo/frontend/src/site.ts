@@ -92,7 +92,7 @@ export type { PageId };
  * entries are written in English and there is no translation to pair them with.
  * They are not in PAGES; they share the frame, the head tags and the gate.
  */
-export type GeneratedPageId = "journal" | "journals" | "boards";
+export type GeneratedPageId = "journal" | "journals" | "boards" | "calls";
 export const JOURNALS_PATH = "/journals/";
 
 /**
@@ -102,6 +102,14 @@ export const JOURNALS_PATH = "/journals/";
  * never enters the browser bundle.
  */
 export const BOARDS_PATH = "/boards/";
+
+/**
+ * The list of open calls for papers (/calls/, /zh-hant/calls/), built by
+ * prerender.js from data/calls-for-papers/ (src/calls-page.tsx). Static HTML
+ * with one script, public/calls.js. Its records are also written once as
+ * /calls/data.json, which the home page reads.
+ */
+export const CALLS_PATH = "/calls/";
 
 /** What the structured data says about the venue an entry page describes. */
 export interface VenueFacts {
