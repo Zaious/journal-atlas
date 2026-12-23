@@ -4,7 +4,9 @@ description: >
   Academic journal fit assessment and submission strategy. Use when a researcher
   describes their paper and needs journal recommendations, when they ask which
   journals to submit to, when they want to compare specific journals head-to-head,
-  or when they've been rejected and need fallback options. Knowledge base of
+  when they've been rejected and need fallback options, when they have only a
+  research direction and ask where such work could go, or when they look for open
+  special issues, calls for papers and submission deadlines. Knowledge base of
   per-journal soft metadata (reviewer culture, framing requirements, sensitive
   topic tolerance, rejection fallback chains) lives in references/journals/.
   Open, AI-native, supports rejection recovery and journal comparison.
@@ -47,6 +49,8 @@ A researcher (or their AI assistant) describes a paper and asks:
 - "Compare journal X vs journal Y for my topic."
 - "Does journal X accept interview studies / AI-assisted writing / sensitive topics?"
 - "What's the reviewer culture like at journal X?"
+- "I have no paper yet. Where does work on X get published?"
+- "Which special issues or calls on X are open now?"
 
 ## Your Workflow
 
@@ -78,6 +82,13 @@ Extract or ask for these attributes:
 > Always ask both questions when budget is tight.
 
 If the user hasn't provided enough, ask. Don't guess.
+
+**No paper yet, only a direction.** When the user has no manuscript and asks where
+work in some area could go, do not ask for a word count, a budget or ethics
+approval. Run `fit_score.py` with the topics alone, once for journals and once
+with `--fields conferences`, and present both lists as places to look at. Say
+that nothing was ruled out on length, cost, method or AI use, because none was
+given, and name the one or two facts that would narrow the list most.
 
 **AI use.** Ask what AI did to the text, not only whether it was used, and pass
 the answer as `--ai-usage none`, `editing` or `drafting`. Many venues accept
@@ -340,6 +351,38 @@ If the user is unclear ("show me good psychology journals"), ask whether they wa
 
 - **Query Mode** answers: *"Which journals satisfy criteria X, Y, Z?"*
 - **Recommendation workflow** answers: *"Given my paper, which journals should I target?"*
+
+## Open Calls for Papers
+
+When the user asks for calls, special issues, workshops or deadlines, or has only
+a direction and wants to know what is open now, run `scripts/query_calls.py`:
+
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/query_calls.py" --words "generative AI,large language models,human-AI" --within-days 90
+```
+
+- Give three to six terms in English, with synonyms and the spelled-out form of
+  an abbreviation: the search compares words, not meaning. If little is found,
+  try broader terms once.
+- `--kind special-issue,journal-call` limits the kind, and `--venue <entry file
+  name>` lists the calls of one venue.
+- The first list comes from the entries: special issues and conference deadlines
+  read on the venue's own pages. Put these first. A row can name several calls;
+  give the one that fits, with its own date. The date shown may be an abstract
+  deadline.
+- The second list comes from sites where anybody can post. A copy without that
+  list says so.
+- For each call of the second list give the deadline, the `Checked` line, the call's own page and the
+  source site with its link. Say on which date the data was read: a copy installed
+  weeks ago does not know newer calls.
+- Read the titles and leave out those that match a word but not the user's subject.
+- Calls with nothing found behind them are left out and counted. Mention the
+  number; show them (`--include-unverified`) when the user agrees or when little
+  else is found, under a heading of their own, and tell the user to check who
+  organizes them and what they charge. Do not call them fraudulent.
+- A call is not scored. Never mix calls into the ranking of venues. If a call's
+  venue has an entry, read the entry before you comment on the venue.
+- Always end with: confirm the date on the call's own page.
 
 ## Lateral Discovery: Similar Journals & Related Papers
 

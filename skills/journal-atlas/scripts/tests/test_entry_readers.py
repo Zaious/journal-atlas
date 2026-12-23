@@ -142,10 +142,23 @@ def _cost(oa_required=False, budget=0, **journal):
 
 def test_a_fee_that_is_not_known_passes_with_a_warning():
     assert _cost(oa_model="full_oa") == (None, "open access; fee not read, check it")
-    reason, note = _cost(oa_model="full_oa", apc_other="CHF 1,795")
+    reason, note = _cost(oa_model="full_oa", apc_other="CHF 1,795", budget=2000)
     assert reason is None and "fee in CHF" in note and "not compared" in note
     assert _cost(oa_model="full_oa", apc_usd_oa=0) == (None, None)
     assert "exceeds budget" in _cost(oa_model="full_oa", apc_usd_oa=500)[0]
+
+
+def test_no_budget_rules_out_a_fee_in_any_currency():
+    fee = {"oa_model": "full_oa", "apc_other": "CHF 1,795"}
+    assert _cost(**fee) == ("APC CHF 1,795 exceeds budget $0", None)
+    assert fit_score.elimination_kind(_cost(**fee)[0]) == "over the budget"
+    assert _cost(oa_model="full_oa", apc_other="CHF 0")[0] is None
+    # A hybrid venue still has its free route, unless open access is required.
+    assert _cost(oa_model="hybrid", apc_other="GBP 2,535") == (None, None)
+    assert _cost(oa_model="hybrid", apc_other="GBP 2,535", oa_required=True)[0]
+    # An agreement or a waiver may pay it, as with a fee in US dollars.
+    reason, note = _cost(**fee, fee_cover="a waiver applies to you")
+    assert reason is None and "CHF 1,795 unless a waiver applies" in note
 
 
 def test_a_fee_an_agreement_may_cover_is_a_warning():
