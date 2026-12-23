@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | No open call: the collections page filtered to open calls shows none ([source](https://link.springer.com/journal/11257/collections?filter=Open), read 2026-12-23) |
 
 ---
 
@@ -266,3 +266,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: the publisher's page of calls read; none open with a closing date. | @Zaious (AI-assisted) |

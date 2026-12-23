@@ -79,6 +79,37 @@ def looks_like_challenge(text: str) -> bool:
     return any(mark in head for mark in CHALLENGE_SCRIPTS)
 
 
+def robots_allow(text: str, url: str, agent: str = USER_AGENT) -> bool:
+    """Whether a robots.txt lets `agent` read an address, by RFC 9309: "*" and "$"
+    are wildcards, the longest rule that fits decides, and Allow wins a tie. The
+    parser of the standard library takes the first rule and knows no wildcard."""
+    token = agent.split("/")[0].strip().lower()
+    groups: dict[str, list[tuple[bool, str]]] = {}
+    names: list[str] = []
+    in_rules = False
+    for line in text.splitlines():
+        key, colon, value = line.split("#")[0].partition(":")
+        key, value = key.strip().lower(), value.strip()
+        if key == "user-agent" and colon:
+            if in_rules:
+                names, in_rules = [], False
+            names.append(value.lower())
+            groups.setdefault(value.lower(), [])
+        elif key in ("allow", "disallow") and colon:
+            in_rules = True
+            if value:
+                for name in names:
+                    groups[name].append((key == "allow", value))
+    parts = urllib.parse.urlsplit(url)
+    path = (parts.path or "/") + (f"?{parts.query}" if parts.query else "")
+    fitting = []
+    for allow, rule in groups.get(token, groups.get("*", [])):
+        pattern = ".*".join(re.escape(piece) for piece in rule.removesuffix("$").split("*"))
+        if re.match(pattern + ("$" if rule.endswith("$") else ""), path):
+            fitting.append((len(rule), allow))
+    return max(fitting)[1] if fitting else True
+
+
 class Fetcher:
     def __init__(self, cache_dir: Path | None = DEFAULT_CACHE, delay: float = DEFAULT_DELAY, offline: bool = False,
                  transport: Callable[[str], tuple[int, str]] = http_get,
@@ -93,6 +124,7 @@ class Fetcher:
         self._last: float | None = None
         self._robots: dict[str, urllib.robotparser.RobotFileParser] = {}
         self._crawl_delay: dict[str, float] = {}
+        self._rules: dict[str, str] = {}
 
     # ---------- cache ----------
 
@@ -175,12 +207,13 @@ class Fetcher:
                 text = body if status == 200 else ""  # no robots.txt: nothing is disallowed
                 self._store(robots_url, text)
             rules.parse(text.splitlines())
+            self._rules[host] = text
             self._robots[host] = rules
             try:
                 self._crawl_delay[parts.netloc] = float(rules.crawl_delay(USER_AGENT) or 0.0)
             except (TypeError, ValueError):
                 pass
-        return self._robots[host].can_fetch(USER_AGENT, url)
+        return robots_allow(self._rules[host], url)
 
     def get(self, url: str, max_age_days: float | None = 1.0) -> str:
         """The page's text. `max_age_days` is how old a cached copy may be;

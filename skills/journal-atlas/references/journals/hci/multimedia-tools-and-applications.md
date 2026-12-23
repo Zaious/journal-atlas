@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | No open call with a closing date. The journal's standing tracks take papers at any time, among them Biometrics and HCI, Digital Games, Virtual Reality, and Augmented Reality, and Multimedia and Education ([source](https://link.springer.com/journal/11042/collections?filter=Open), read 2026-12-23) |
 
 ---
 
@@ -270,3 +270,4 @@ Only scattered, unsystematic descriptions: one case on the 小木虫 forum compl
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; abstract limit added; recorded that there is no submission fee. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: the publisher's page of calls read; none open with a closing date. | @Zaious (AI-assisted) |

@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 3 open calls: Immersive Sickness Prevention: Understanding, Predicting, and Mitigating Cybersickness in Extended Reality (1 January 2027); AI Agents and Multi-Agent Systems in VR/AR/MR (31 January 2027); Human-Centered, Context-Aware, and Spatially Intelligent Immersive Worlds: Agentic AI for XR (15 March 2027) ([call 1](https://link.springer.com/collections/bhajhjihgb); [call 2](https://link.springer.com/collections/bieeejgcab); [call 3](https://link.springer.com/collections/cbiabbbeba), read 2026-12-23) |
 
 ---
 
@@ -266,3 +266,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 3 open calls read on the publisher's own pages. | @Zaious (AI-assisted) |

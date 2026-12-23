@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 4 open calls: Semantic Planning and Execution of Robotic Agents in Collaborative Environments (31 January 2027); Human-Centered Physical AI Robotics (28 February 2027); Advancing Robotic Grasping and Manipulation for the Real-World (1 March 2027); Synthetic Data for Robot Learning (31 May 2027) ([call 1](https://link.springer.com/collections/bhdghiccdi); [call 2](https://link.springer.com/collections/aajjjdgbcj); [call 3](https://link.springer.com/collections/ifcjfbbgji); [call 4](https://link.springer.com/collections/dddjahjdji), read 2026-12-23) |
 
 ---
 
@@ -266,3 +266,4 @@ SciRev ratings: review report quality 4.0/5.0 (fairly high), overall handling ra
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Special issues: 4 open calls read on the publisher's own pages. | @Zaious (AI-assisted) |
