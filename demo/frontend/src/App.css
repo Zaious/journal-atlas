@@ -2772,7 +2772,8 @@ html:lang(zh-Hant) .faq h2 {
   font-weight: 600;
 }
 
-.call-terms {
+.call-terms,
+.prose .call-terms {
   display: flex;
   flex-wrap: wrap;
   gap: 0.2rem 1.4rem;

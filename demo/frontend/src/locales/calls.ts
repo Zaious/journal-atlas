@@ -31,6 +31,8 @@ export interface CallsText {
   aiText: Record<"banned" | "limited", string>;
   notStated: string;
   specialIssues: string;
+  /** Journals whose entry describes its calls in a sentence. */
+  moreIssues: string;
   conferences: string;
   fromSites: string;
   /** Over the special issues: whose rules the three lines are. */
@@ -95,6 +97,7 @@ export const CALLS: Record<Lang, CallsText> = {
     aiText: { banned: "not allowed", limited: "allowed only within limits" },
     notStated: "not stated",
     specialIssues: "Special issues of journals",
+    moreIssues: "Special issues, as their entries describe them",
     conferences: "Conferences",
     fromSites: "From listing sites",
     termsNote:
@@ -165,6 +168,7 @@ export const CALLS: Record<Lang, CallsText> = {
     aiText: { banned: "不可", limited: "有限制" },
     notStated: "未載明",
     specialIssues: "期刊特刊",
+    moreIssues: "條目裡記的特刊",
     conferences: "研討會",
     fromSites: "徵稿彙整站上的",
     termsNote: "費用、篇幅和 AI 規則是期刊的一般規定，取自本站條目；特刊可能另有規定。「未載明」是指條目沒有查到這項規定，不代表可以。",

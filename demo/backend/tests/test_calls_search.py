@@ -149,6 +149,23 @@ def test_related_calls_start_with_the_recommended_venues_and_keep_to_the_kind_wa
     assert calls.related([], [], day=DAY, calls=rows) == []
 
 
+def test_a_call_read_on_the_journals_own_page_comes_first():
+    listed = call("listed", DAY, topics=["Ethics"])
+    own = call("own", "2027-06-01", kind="special-issue", title="Ethics now", sources=[{"site": "x", "role": "publisher"}])
+    assert calls.find({**NOTHING, "labels": ["ethics"], "title_words": ["ethics"]}, DAY, [listed, own]) == ["own", "listed"]
+    assert calls.find(NOTHING, DAY, [listed, own]) == ["own", "listed"]
+
+
+def test_an_entrys_sentence_gives_way_to_its_special_issues_one_by_one(monkeypatch):
+    row = {"entry": "mind-and-language", "kind": "special-issue", "next_date": "2999-01-01"}
+    monkeypatch.setattr(calls.query_calls, "search_entries", lambda day, terms=(): [row])
+    monkeypatch.setattr(calls, "CALLS", [])
+    found = calls._entry_calls(DAY)
+    assert [c["entry"] for c in found] == ["mind-and-language"] and found[0]["terms"]["publisher"]
+    monkeypatch.setattr(calls, "CALLS", [call("a", venue="mind-and-language", sources=[{"site": "x", "role": "publisher"}])])
+    assert calls._entry_calls(DAY) == []
+
+
 # ---------- The endpoint ----------
 
 def ask(monkeypatch, provider, own=None, query="Philosophy conferences before March"):

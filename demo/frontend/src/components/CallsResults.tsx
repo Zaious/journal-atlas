@@ -94,13 +94,13 @@ function FilterLinks() {
   );
 }
 
-function EntryList({ entries }: { entries: EntryCall[] }) {
+function EntryList({ entries, heading }: { entries: EntryCall[]; heading: string }) {
   const t = CALLS[useLang()];
   const [all, setAll] = useState(false);
   useEffect(loadButtons, []);
   return (
     <>
-      <h3>{entries.every((c) => c.kind === "conference") ? t.conferences : t.fromVenues}</h3>
+      <h3>{heading}</h3>
       <ul className="call-list">
         {(all ? entries : entries.slice(0, FIRST)).map((c) => (
           <EntryCallItem key={c.entry + c.kind} call={c} />
@@ -115,14 +115,14 @@ function EntryList({ entries }: { entries: EntryCall[] }) {
   );
 }
 
-function CallList({ ids }: { ids: string[] }) {
+function CallList({ calls, heading, note }: { calls: Call[]; heading: string; note?: string }) {
   const t = CALLS[useLang()];
-  const calls = useCalls(ids);
   const [all, setAll] = useState(false);
-  if (calls === undefined) return <p>{t.searching}</p>;
-  if (calls === null) return <p className="error">{t.noData}</p>;
+  if (!calls.length) return null;
   return (
     <>
+      <h3>{heading}</h3>
+      {note && <p className="no-evidence">{note}</p>}
       <ul className="call-list">
         {(all ? calls : calls.slice(0, FIRST)).map((c) => (
           <CallItem key={c.id} call={c} />
@@ -133,6 +133,26 @@ function CallList({ ids }: { ids: string[] }) {
           {t.more(calls.length - FIRST)}
         </button>
       )}
+    </>
+  );
+}
+
+/** What was found, in the order of the list page: special issues, conferences, listing sites. */
+function Found({ ids, entries }: { ids: string[]; entries: EntryCall[] }) {
+  const t = CALLS[useLang()];
+  const calls = useCalls(ids);
+  if (ids.length && calls === undefined) return <p>{t.searching}</p>;
+  const issues = entries.filter((c) => c.kind === "special-issue");
+  const conferences = entries.filter((c) => c.kind === "conference");
+  const own = (calls ?? []).filter((c) => c.own);
+  return (
+    <>
+      <CallList calls={own.filter((c) => c.kind === "journal")} heading={t.specialIssues} note={t.termsNote} />
+      {issues.length > 0 && <EntryList entries={issues} heading={own.some((c) => c.kind === "journal") ? t.moreIssues : t.specialIssues} />}
+      <CallList calls={own.filter((c) => c.kind !== "journal")} heading={t.conferences} />
+      {conferences.length > 0 && <EntryList entries={conferences} heading={t.conferences} />}
+      <CallList calls={(calls ?? []).filter((c) => !c.own)} heading={t.fromSites} />
+      {ids.length > 0 && calls === null && <p className="error">{t.noData}</p>}
     </>
   );
 }
@@ -151,13 +171,7 @@ export function RelatedCalls({ ids, entries }: { ids: string[]; entries: EntryCa
       ) : (
         <p className="no-evidence">{t.confirm}</p>
       )}
-      {entries.length > 0 && <EntryList entries={entries} />}
-      {ids.length > 0 && (
-        <>
-          <h3>{t.fromSites}</h3>
-          <CallList ids={ids} />
-        </>
-      )}
+      <Found ids={ids} entries={entries} />
       <p>
         <a href={localePath(lang, CALLS_PATH)} target="_blank">
           {t.all}
@@ -217,13 +231,7 @@ export default function CallsResults({ search }: { search: CallsSearch }) {
       <div className="panel">
         <h2>{ids.length + entries.length > 0 ? t.found(ids.length + entries.length) : t.none}</h2>
         <p className="no-evidence">{ids.length + entries.length > 0 ? t.confirm : t.coverage}</p>
-        {entries.length > 0 && <EntryList entries={entries} />}
-        {ids.length > 0 && (
-          <>
-            <h3>{t.fromSites}</h3>
-            <CallList ids={ids} />
-          </>
-        )}
+        <Found ids={ids} entries={entries} />
         <FilterLinks />
       </div>
     </>
