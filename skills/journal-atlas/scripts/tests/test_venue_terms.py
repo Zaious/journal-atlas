@@ -1,5 +1,6 @@
 """What an author has to know before submitting, as the entries state it."""
 import datetime as dt
+import re
 import sys
 from pathlib import Path
 
@@ -7,8 +8,10 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import fit_score  # noqa: E402
+import query_calls  # noqa: E402
 import venue_terms  # noqa: E402
 
+REPO = Path(__file__).resolve().parents[4]
 TERMS = venue_terms.all_terms()
 CONDITIONS = {"no_fee": None, "apc": None, "submission_fee": None, "page_charge": None, "submission_fee_status": None}
 
@@ -50,3 +53,13 @@ def test_the_entries_give_all_three_answers():
     assert {t["fee"]["pay"] for t in TERMS.values()} == {"yes", "no", None}
     assert {t["ai_text"] for t in TERMS.values()} == {"banned", "editing_only", "limited", None}
     assert TERMS["the-review-of-economic-studies"]["fee"]["pay"] == "yes"
+
+
+def test_the_page_and_the_filters_refuse_ai_drafts_by_the_same_rules():
+    """calls.ts, query_calls.py and the scorer each filter; one list of rules decides."""
+    source = (REPO / "demo/frontend/src/calls.ts").read_text(encoding="utf-8")
+    table = dict(re.findall(r"(\w+): (true|false)", re.search(r"REFUSES_DRAFTS[^=]*= \{([^}]*)\}", source).group(1)))
+    assert {rule for rule, refuses in table.items() if refuses == "true"} == set(fit_score.REFUSES_AI_DRAFTS)
+    assert set(table) == {t["ai_text"] for t in TERMS.values()} - {None}
+    for rule, refuses in table.items():
+        assert (query_calls.fits({"ai_text_rule": rule}, False, True) == "ai") == (refuses == "true")

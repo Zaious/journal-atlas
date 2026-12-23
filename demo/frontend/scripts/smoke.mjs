@@ -12,6 +12,8 @@
  * Exit 1 if anything fails. On the live site before this branch is deployed it
  * is expected to fail, which is the point: the failures are the gap list.
  */
+import { createHash } from "node:crypto";
+
 const args = process.argv.slice(2);
 const apiFlag = args.indexOf("--api");
 const api = apiFlag >= 0 ? args.splice(apiFlag, 2)[1] : "https://api.journal-atlas.chroniclecore.com";
@@ -151,7 +153,10 @@ try {
   /* reported below */
 }
 check("/calls/ lists calls, and /calls/data.json holds the same ones", listed > 0 && listed === records, `${listed} on the page, ${records} in the file`);
-check("/calls/ loads its filter", callsPage.text.includes('<script src="/calls.js" defer></script>') && (await get(base + "/calls.js")).r?.status === 200);
+// The page and its script are cached apart: the script must be the one the page was built with.
+const [callsScript, callsHash] = callsPage.text.match(/\/calls\.js\?v=([0-9a-f]{10})/) ?? [];
+const servedHash = callsScript && createHash("sha256").update((await get(base + callsScript)).text).digest("hex").slice(0, 10);
+check("/calls/ gets the filter it was built with", !!callsHash && servedHash === callsHash, `page ${callsHash}, served ${servedHash}`);
 
 const llms = await get(base + "/llms.txt");
 check("/llms.txt is plain text starting with an H1", llms.r?.status === 200 && /^# /.test(llms.text), llms.r ? `${llms.r.status} ${llms.r.headers.get("content-type")}` : "no response");

@@ -60,7 +60,7 @@ const emailOff = (html) =>
   html.replace(/<a href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g, (link) => `<!--email_off-->${link}<!--/email_off-->`);
 const SEO_MARKER = "<!--seo-->";
 
-const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage, publicCalls, callsPage, renderCallsPage } = await import(
+const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage, publicCalls, callsPage, renderCallsPage, CALLS_SCRIPT } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -280,7 +280,7 @@ for (const lang of LANGS) {
     file,
     staticTemplate
       .replace('<html lang="en">', `<html lang="${LANG_TAG[lang]}">`)
-      .replace("</head>", '<script src="/calls.js" defer></script></head>')
+      .replace("</head>", `<script src="${CALLS_SCRIPT}" defer></script></head>`)
       .replace(SEO_MARKER, headTags(page))
       // A function: a "$" in a title must not be read as a pattern.
       .replace(EMPTY_ROOT, () => `<div id="root">${body}</div>`),

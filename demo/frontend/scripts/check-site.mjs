@@ -31,6 +31,7 @@
  *                           on its entry page, and no page that shows board
  *                           data marks anyone up as a schema.org Person
  */
+import { createHash } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
 import { dirname, extname, join, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -363,7 +364,7 @@ async function checkEmailOff() {
  * and the verification rule inside the entry allows denials (see NEGATED).
  */
 const INDEX_FILTER = '<script src="/journals-filter.js" defer></script>';
-const CALLS_SCRIPT = '<script src="/calls.js" defer></script>';
+const CALLS_SCRIPT = /<script src="\/calls\.js\?v=([0-9a-f]{10})" defer><\/script>/;
 const isCalls = (path) => path.replace("/zh-hant/", "/") === "/calls/";
 
 async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LANG }, generated) {
@@ -463,7 +464,16 @@ async function checkCalls({ LANGS }, generated) {
     for (const c of want) for (const s of c.sources) if (!links.has(s.url)) fail(page.path, `${c.id} does not link its source ${s.url}`);
     const list = html.slice(html.indexOf('id="sources"'));
     for (const s of sites) if (!list.includes(`href="${s.home}"`) || !list.includes(s.read)) fail(page.path, `the source list lacks ${s.site} or its read date`);
-    if (!html.includes(CALLS_SCRIPT)) fail(page.path, "does not load /calls.js");
+    const version = createHash("sha256").update(await readFile(join(DIST, "calls.js"))).digest("hex").slice(0, 10);
+    if (html.match(CALLS_SCRIPT)?.[1] !== version) fail(page.path, `does not load /calls.js under the hash of its content (${version})`);
+    // What a row says about drafts and what the filter goes by must agree.
+    const refuses = page.path === "/calls/" ? "not allowed" : "不可";
+    for (const [, tag, row] of html.matchAll(/<li class="call"([^>]*)>([\s\S]*?)<p class="call-links">/g)) {
+      if (!row.includes('class="call-terms"')) continue; // a conference: no AI line, and no such filter on its tab
+      const says = textOf(row.replace(/<details>[\s\S]*?<\/details>/g, " ")).includes(`${page.path === "/calls/" ? "Text drafted by AI:" : "用 AI 起草："} ${refuses}`);
+      if (says !== tag.includes('data-noai="1"')) fail(page.path, `a row ${says ? "says" : "does not say"} "${refuses}" and its filter disagrees: ${textOf(row).slice(0, 100)}`);
+    }
+    if (!html.includes('data-noai="1"')) fail(page.path, "no row refuses drafts; the check above proves nothing");
   }
   const data = JSON.parse(await read(join(DIST, "calls", "data.json")));
   if (data.calls.length !== want.length) fail("/calls/data.json", `holds ${data.calls.length} calls, needs ${want.length}`);

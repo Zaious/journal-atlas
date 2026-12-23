@@ -35,6 +35,11 @@ interface Words {
   all: string;
   count: string;
   none: string;
+  /** On a tab with nothing to show: what the other tab has, in the chosen area alone or under the filters set. */
+  elsewhere: Record<"journals" | "conferences", { area: string; any: string }>;
+  clear: string;
+  /** `{n}`: how many calls are not shown yet. */
+  showMore: string;
   howHead: string;
   shown: ReactNode;
   noVerdict: string;
@@ -52,7 +57,7 @@ const readme = (label: string) => (
 const WORDS: Record<Lang, Words> = {
   en: {
     h1: "Open calls for papers",
-    lede: "Special issues of journals that are still open, read on the journals' own pages. See before you submit: whether you pay, how long it may be, and whether AI may write it.",
+    lede: "Special issues of journals that are still open, read on the journals' own pages. See before you submit: whether you pay, how long it may be, and what the journal says about text written by AI.",
     counts: (issues, first, last) => `${issues} special issues, read ${first === last ? `on ${last}` : `between ${first} and ${last}`}.`,
     tabs: { journals: "Journals", conferences: "Conferences" },
     sentence: (lang) => (
@@ -74,6 +79,12 @@ const WORDS: Record<Lang, Words> = {
     all: "All",
     count: "{n} open calls",
     none: "No open call here fits that.",
+    elsewhere: {
+      journals: { area: "See the {n} journal calls in this area", any: "See the {n} journal calls that fit" },
+      conferences: { area: "See the {n} conferences in this area", any: "See the {n} conferences that fit" },
+    },
+    clear: "Clear the filters",
+    showMore: "Show more ({n} left)",
     howHead: "What is listed, and what is not",
     shown: (
       <>
@@ -91,7 +102,7 @@ const WORDS: Record<Lang, Words> = {
   },
   "zh-Hant": {
     h1: "未截止的徵稿",
-    lede: "還沒截止的期刊特刊，從期刊官方頁讀來。投之前先看：收不收費、字數上限、能不能用 AI 寫。",
+    lede: "還沒截止的期刊特刊，從期刊官方頁讀來。投之前先看：收不收費、字數上限、對 AI 寫稿怎麼規定。",
     counts: (issues, first, last) => `特刊 ${issues} 筆，${first === last ? `${last} 讀取` : `讀取日從 ${first} 到 ${last}`}。`,
     tabs: { journals: "期刊", conferences: "研討會" },
     sentence: (lang) => (
@@ -112,6 +123,12 @@ const WORDS: Record<Lang, Words> = {
     all: "全部",
     count: "符合條件的有 {n} 筆",
     none: "這裡沒有符合條件的徵稿。",
+    elsewhere: {
+      journals: { area: "這個領域有 {n} 筆期刊徵稿，去看看", any: "期刊分頁有 {n} 筆符合，去看看" },
+      conferences: { area: "這個領域有 {n} 場研討會，去看看", any: "研討會分頁有 {n} 場符合，去看看" },
+    },
+    clear: "清除篩選條件",
+    showMore: "顯示更多（還有 {n} 筆）",
     howHead: "哪些列出來，哪些沒有",
     shown: (
       <>
@@ -227,9 +244,17 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
             </details>
             <p id="calls-count" role="status" />
           </form>
-          <p id="calls-none" hidden>
-            {w.none}
-          </p>
+          <div id="calls-none" hidden>
+            <p>{w.none}</p>
+            <p className="call-links">
+              {(["journals", "conferences"] as const).map((tab) => (
+                <button key={tab} type="button" className="secondary" data-go={tab} data-in-area={w.elsewhere[tab].area} data-in-any={w.elsewhere[tab].any} hidden />
+              ))}
+              <button type="button" className="secondary" id="calls-clear">
+                {w.clear}
+              </button>
+            </p>
+          </div>
           <div className="entry-source-text">
             <section id="journals">
               <h2>{t.specialIssues}</h2>
@@ -252,6 +277,9 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
               <ul className="call-list">{conferences.map(row)}</ul>
             </section>
           </div>
+          <p>
+            <button type="button" className="secondary" id="calls-next" data-more={w.showMore} hidden />
+          </p>
           <p>{w.sentence(page.lang)}</p>
           <h2 id="listed">{w.howHead}</h2>
           <p>{t.confirm}</p>

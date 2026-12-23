@@ -447,11 +447,11 @@ def test_what_a_policy_says_about_drafting(summary, rule):
     assert _ai_rule(summary) == rule
 
 
-def test_a_venue_that_takes_ai_for_editing_only_is_kept_with_a_note(corpus):
+def test_a_venue_that_takes_ai_for_editing_only_refuses_a_drafted_paper(corpus):
     rules = {p.stem: j["ai_text_rule"] for p, j in zip(FILES, corpus["fit"])}
     assert rules["human-relations"] == "editing_only" and rules["artificial-intelligence"] is None
     venue = {"ai_text_rule": "editing_only"}
     drafting, editing = fit_score.Paper(ai_usage="drafting"), fit_score.Paper(ai_usage="editing")
-    assert fit_score.check_hard_constraints(drafting, venue) is None
-    assert any("editing only" in n for n in fit_score.constraint_notes(drafting, venue))
+    assert "editing only" in fit_score.check_hard_constraints(drafting, venue)
+    assert fit_score.check_hard_constraints(editing, venue) is None
     assert not fit_score.constraint_notes(editing, venue)

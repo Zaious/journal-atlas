@@ -2809,6 +2809,8 @@ html:lang(zh-Hant) .faq h2 {
 }
 
 .call-tabs[hidden],
+#calls-none [hidden],
+#calls-next[hidden],
 [data-only][hidden],
 .calls-page section[hidden],
 .calls-page section > div[hidden] {
@@ -2840,6 +2842,16 @@ html:lang(zh-Hant) .faq h2 {
   border-color: var(--accent);
   background: var(--accent);
   color: var(--on-accent);
+}
+
+#calls-none button,
+#calls-next {
+  min-height: 2.75rem;
+  margin: 0;
+}
+
+#calls-next {
+  width: 100%;
 }
 
 .call-check {

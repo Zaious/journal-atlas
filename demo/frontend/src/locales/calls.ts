@@ -125,7 +125,8 @@ export const CALLS: Record<Lang, CallsText> = {
     areas: {
       biomed: "Biomedicine",
       engineering: "Engineering and physical sciences",
-      computing: "HCI and computing",
+      hci: "HCI",
+      computing: "Computing",
       "humanities-social": "Humanities and social sciences",
       "business-economics": "Business and economics",
       education: "Education",
@@ -218,7 +219,8 @@ export const CALLS: Record<Lang, CallsText> = {
     areas: {
       biomed: "生醫",
       engineering: "工程與理學",
-      computing: "HCI／資訊",
+      hci: "HCI",
+      computing: "資訊",
       "humanities-social": "人文社會",
       "business-economics": "商管經濟",
       education: "教育",

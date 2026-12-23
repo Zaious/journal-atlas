@@ -39,14 +39,17 @@ export interface Terms {
   ai_policy: string | null;
 }
 
+/** Whether a rule refuses a text drafted by AI: the wording and the filter both go by this. */
+export const REFUSES_DRAFTS: Record<NonNullable<Terms["ai_text"]>, boolean> = { banned: true, editing_only: true, limited: false };
+
 /** The subject areas a reader picks from, in the order shown. */
-export const AREAS = ["biomed", "engineering", "computing", "humanities-social", "business-economics", "education", "multidisciplinary"] as const;
+export const AREAS = ["biomed", "engineering", "hci", "computing", "humanities-social", "business-economics", "education", "multidisciplinary"] as const;
 export type Area = (typeof AREAS)[number];
 const AREA_OF_FIELD: Record<string, Area> = {
   medical: "biomed",
   biology: "biomed",
   physics: "engineering",
-  hci: "computing",
+  hci: "hci",
   ml: "computing",
   nlp: "computing",
   "data-mining": "computing",
@@ -74,6 +77,13 @@ export function areaOf(terms: Terms | null | undefined): Area | null {
   if (!area) throw new Error(`calls: the field "${terms.field}" has no area in calls.ts`);
   return area;
 }
+
+/**
+ * Computing conferences come from lists that say which are on human-computer
+ * interaction: one lists nothing else, the other files them under "HI".
+ */
+const onHciList = (raw: { sources: { site: string; url: string }[] }) =>
+  raw.sources.some((s) => s.site === "hci-deadlines" || (s.site === "ccfddl" && s.url.includes("/conference/HI/")));
 
 /** What a conference takes: an abstract alone, a paper, or only late contributions. */
 export type Submit = "abstract" | "paper" | "late";
@@ -235,7 +245,7 @@ export function publicCalls(file: any, terms: Record<string, Terms>): CallsData 
           topics: [...new Map((c.topics as string[]).map(subject).map((t) => [t.toLowerCase(), t])).values()],
           official: c.official_url ?? null,
           basis: basisOf(c),
-          area: areaOf(terms[c.venue]) ?? c.area ?? null,
+          area: onHciList(c) ? "hci" : areaOf(terms[c.venue]) ?? c.area ?? null,
           submit: c.submit ?? null,
           series: c.dates && c.series && !c.title.includes(c.series) ? c.series : null,
           ...dueOn(c),
