@@ -4,6 +4,6 @@
 
 and nothing else is asked of it. To add a site, write the module and list it here.
 """
-from . import philevents, wikicfp
+from . import philevents, upenn, wikicfp
 
-SOURCES = {module.NAME: module for module in (philevents, wikicfp)}
+SOURCES = {module.NAME: module for module in (philevents, wikicfp, upenn)}
