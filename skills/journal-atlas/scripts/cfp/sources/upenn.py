@@ -33,6 +33,8 @@ from ..fetch import Fetcher
 from ..model import JOURNAL_WORDS, Listing, fold
 
 NAME = "upenn"
+LABEL = "UPenn CFP"
+AREA = "humanities-social"
 ROLE = "aggregator"
 HOME = "https://call-for-papers.sas.upenn.edu"
 MAX_PAGES = 80               # of one list; the list of all posts had 33 on the first read

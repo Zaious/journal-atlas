@@ -1886,6 +1886,19 @@
       ]
     },
     {
+      "name": "AAA Global Connect Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-econ-aaa-2027",
+          "title": "AAA Annual Meeting 2027",
+          "deadline": "2027-01-13",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/aaa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "ABSP Triennial Congress",
       "calls": [
         {
@@ -1899,6 +1912,214 @@
       ]
     },
     {
+      "name": "Academy of International Business Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-econ-aib-2027",
+          "title": "AIB Annual Meeting 2027",
+          "deadline": "2027-01-12",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/aib.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Conference on Computer and Communications Security",
+      "calls": [
+        {
+          "call": "ccfddl-sc-ccs-2027",
+          "title": "CCS 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Conference on Management of Data",
+      "calls": [
+        {
+          "call": "ccfddl-db-sigmod-2028",
+          "title": "SIGMOD 2028",
+          "deadline": "2027-01-10",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Creativity & Cognition (C&C)",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-cc-2027",
+          "title": "ACM Creativity & Cognition (C&C) 2027",
+          "deadline": "2027-02-19",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/cc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM International Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+      "calls": [
+        {
+          "call": "ccfddl-nw-sigcomm-2027",
+          "title": "SIGCOMM 2027",
+          "deadline": "2027-02-02",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sigcomm.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM International Conference on Computing Frontiers",
+      "calls": [
+        {
+          "call": "ccfddl-ds-cf-2027",
+          "title": "CF 2027",
+          "deadline": "2027-01-18",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cf.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Internet Measurement Conference",
+      "calls": [
+        {
+          "call": "ccfddl-nw-imc-2027",
+          "title": "IMC 2027",
+          "deadline": "2027-03-31",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM SIGMM International Conference on Multimedia Retrieval",
+      "calls": [
+        {
+          "call": "ccfddl-cg-icmr-2027",
+          "title": "ICMR 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM SIGOPS Annual Technical Conference",
+      "calls": [
+        {
+          "call": "ccfddl-ds-atc-2027",
+          "title": "SIGOPS ATC 2027",
+          "deadline": "2027-01-19",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/atc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+      "calls": [
+        {
+          "call": "ccfddl-se-issta-2027",
+          "title": "ISSTA 2027",
+          "deadline": "2027-01-08",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Special Interest Group on Measurement and Evaluation",
+      "calls": [
+        {
+          "call": "ccfddl-ds-sigmetrics-2027",
+          "title": "SIGMETRICS 2027",
+          "deadline": "2027-01-04",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sigmetrics.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Symposium on Access Control Models and Technologies",
+      "calls": [
+        {
+          "call": "ccfddl-sc-sacmat-2027",
+          "title": "SACMAT 2027",
+          "deadline": "2027-02-12",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sacmat.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Symposium on High-Performance Parallel and Distributed Computing",
+      "calls": [
+        {
+          "call": "ccfddl-ds-hpdc-2027",
+          "title": "HPDC 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Symposium on Parallelism in Algorithms and Architectures",
+      "calls": [
+        {
+          "call": "ccfddl-ds-spaa-2027",
+          "title": "SPAA 2027",
+          "deadline": "2027-01-22",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACM Symposium on Principles of Database Systems",
+      "calls": [
+        {
+          "call": "ccfddl-db-pods-2028",
+          "title": "PODS 2028",
+          "deadline": "2027-05-26",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ACR Convergence, the American College of Rheumatology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-acr-2027",
+          "title": "ACR Convergence 2027",
+          "deadline": "2027-04-05",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/acr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "AI and Philosophy",
       "calls": [
         {
@@ -1907,6 +2128,318 @@
           "deadline": "2027-01-12",
           "urls": [
             "https://philevents.org/event/show/157173"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alzheimer's Association International Conference",
+      "calls": [
+        {
+          "call": "conference-map-medicine-aaic-2027",
+          "title": "AAIC 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/aaic.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Academy of Dermatology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-aad-2027",
+          "title": "AAD Annual Meeting 2027",
+          "deadline": "2027-01-20",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/aad.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Academy of Neurology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-aan-2027",
+          "title": "AAN Annual Meeting 2027",
+          "deadline": "2027-02-10",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/aan.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The American Association of Immunologists Annual Meeting (IMMUNOLOGY2026, IMMUNOLOGY2027, ...)",
+      "calls": [
+        {
+          "call": "conference-map-life-aai-2027",
+          "title": "AAI Annual Meeting 2027",
+          "deadline": "2027-01-27",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/aai.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Chemical Society Fall Meeting",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-acs-fall-2027",
+          "title": "ACS Fall 2027",
+          "deadline": "2027-03-29",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/acs-fall.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American College of Surgeons Clinical Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-acs-2027",
+          "title": "ACS Clinical Congress 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/acs.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Diabetes Association Scientific Sessions",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ada-2027",
+          "title": "ADA Scientific Sessions 2027",
+          "deadline": "2027-01-05",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ada.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Marketing Association Summer Academic Conference",
+      "calls": [
+        {
+          "call": "conference-map-econ-ama-summer-2027",
+          "title": "AMA Summer Academic Conference 2027",
+          "deadline": "2027-01-27",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/ama-summer.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Physiology Summit",
+      "calls": [
+        {
+          "call": "conference-map-life-physiology-summit-2027",
+          "title": "American Physiology Summit 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/physiology-summit.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Political Science Association Annual Meeting & Exhibition",
+      "calls": [
+        {
+          "call": "conference-map-social-apsa-2027",
+          "title": "APSA Annual Meeting 2027",
+          "deadline": "2027-01-13",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/apsa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Psychiatric Association Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-apa-2027",
+          "title": "APA Annual Meeting 2027",
+          "deadline": "2027-01-08",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/apa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Psychological Association Convention",
+      "calls": [
+        {
+          "call": "conference-map-social-apa-convention-2027",
+          "title": "APA Convention 2027",
+          "deadline": "2027-01-13",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/apa-convention.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Society for Biochemistry and Molecular Biology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-asbmb-2027",
+          "title": "ASBMB Annual Meeting 2027",
+          "deadline": "2027-01-27",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/asbmb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Society for Nutrition Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-nutrition-2027",
+          "title": "NUTRITION 2027",
+          "deadline": "2027-03-08",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/nutrition.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Society for Radiation Oncology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-astro-2027",
+          "title": "ASTRO Annual Meeting 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/astro.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Society for Virology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-asv-2027",
+          "title": "ASV Annual Meeting 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/asv.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Society of Anesthesiologists Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-asa-2027",
+          "title": "ANESTHESIOLOGY 2027",
+          "deadline": "2027-03-30",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/asa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Society of Clinical Oncology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-asco-2027",
+          "title": "ASCO Annual Meeting 2027",
+          "deadline": "2027-01-26",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/asco.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Society of Criminology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-social-asc-2027",
+          "title": "ASC Annual Meeting 2027",
+          "deadline": "2027-03-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/asc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Society of Tropical Medicine and Hygiene Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-astmh-2027",
+          "title": "ASTMH Annual Meeting 2027",
+          "deadline": "2027-03-24",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/astmh.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Sociological Association Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-social-asa-2027",
+          "title": "ASA Annual Meeting 2027",
+          "deadline": "2027-02-25",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/asa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Thoracic Society International Conference",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ats-2027",
+          "title": "ATS International Conference 2027",
+          "deadline": "2027-01-27",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ats.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Urological Association Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-aua-2027",
+          "title": "AUA Annual Meeting 2027",
+          "deadline": "2027-01-22",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/aua.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Americas Conference on Information Systems",
+      "calls": [
+        {
+          "call": "conference-map-econ-amcis-2027",
+          "title": "AMCIS 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/amcis.yml#2027"
           ]
         }
       ]
@@ -1926,6 +2459,97 @@
       ]
     },
     {
+      "name": "Annual European Association of Urology Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-eau-2027",
+          "title": "EAU Congress 2027",
+          "deadline": "2027-01-23",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/eau.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society",
+      "calls": [
+        {
+          "call": "conference-map-engineering-embc-2027",
+          "title": "IEEE EMBC 2027",
+          "deadline": "2027-01-24",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/embc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annual Meeting of the Academy of Management",
+      "calls": [
+        {
+          "call": "conference-map-econ-aom-2027",
+          "title": "AOM Annual Meeting 2027",
+          "deadline": "2027-01-12",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/aom.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annual Meeting of the Association for Tropical Biology and Conservation",
+      "calls": [
+        {
+          "call": "conference-map-life-atbc-2027",
+          "title": "ATBC Annual Meeting 2027",
+          "deadline": "2027-02-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/atbc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annual Meeting of the European Association for the Study of Diabetes",
+      "calls": [
+        {
+          "call": "conference-map-medicine-easd-2027",
+          "title": "EASD Annual Meeting 2027",
+          "deadline": "2027-04-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/easd.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annual Meeting of the European Meteorological Society",
+      "calls": [
+        {
+          "call": "conference-map-earth-ems-2027",
+          "title": "EMS Annual Meeting 2027",
+          "deadline": "2027-03-24",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/ems.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annual Meeting of the International Society of Electrochemistry",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-ise-annual-2027",
+          "title": "ISE Annual Meeting 2027",
+          "deadline": "2027-03-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/ise-annual.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Annual Meeting of the Society for Exact Philosophy",
       "calls": [
         {
@@ -1934,6 +2558,19 @@
           "deadline": "2027-02-21",
           "urls": [
             "https://philevents.org/event/show/155469"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annual Meeting of the Society for Molecular Biology and Evolution",
+      "calls": [
+        {
+          "call": "conference-map-life-smbe-2027",
+          "title": "SMBE Annual Meeting 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/smbe.yml#2027"
           ]
         }
       ]
@@ -1952,6 +2589,136 @@
       ]
     },
     {
+      "name": "Applied Cryptography and Network Security",
+      "calls": [
+        {
+          "call": "ccfddl-sc-acns-2027",
+          "title": "ACNS 2027",
+          "deadline": "2027-01-21",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acns.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "APWeb-WAIM joint international conference on Web and Big Data",
+      "calls": [
+        {
+          "call": "ccfddl-db-apweb-2027",
+          "title": "APWeb-WAIM 2027",
+          "deadline": "2027-03-09",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/apweb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aquatic Sciences Meeting of the Association for the Sciences of Limnology and Oceanography",
+      "calls": [
+        {
+          "call": "conference-map-earth-aslo-2027",
+          "title": "ASLO Aquatic Sciences Meeting 2027",
+          "deadline": "2027-01-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/aslo.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Asia Oceania Geosciences Society Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-earth-aogs-2027",
+          "title": "AOGS Annual Meeting 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/aogs.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ASM Microbe, the annual meeting of the American Society for Microbiology",
+      "calls": [
+        {
+          "call": "conference-map-life-asm-microbe-2027",
+          "title": "ASM Microbe 2027",
+          "deadline": "2027-01-20",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/asm-microbe.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ASMS Conference on Mass Spectrometry and Allied Topics",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-asms-2027",
+          "title": "ASMS 2027",
+          "deadline": "2027-02-05",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/asms.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Association for Consumer Research Annual Conference",
+      "calls": [
+        {
+          "call": "conference-map-econ-acr-2027",
+          "title": "ACR Conference 2027",
+          "deadline": "2027-03-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/acr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Association for Education in Journalism and Mass Communication Annual Conference",
+      "calls": [
+        {
+          "call": "conference-map-social-aejmc-2027",
+          "title": "AEJMC Annual Conference 2027",
+          "deadline": "2027-04-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/aejmc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Association for Slavic, East European, and Eurasian Studies Annual Convention",
+      "calls": [
+        {
+          "call": "conference-map-social-aseees-2027",
+          "title": "ASEEES Annual Convention 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/aseees.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Australasia Conference on Information Security and Privacy",
+      "calls": [
+        {
+          "call": "ccfddl-sc-acisp-2027",
+          "title": "ACISP 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Bielefeld-Southampton-Berlin (BiSoBer) Normativity Workshop",
       "calls": [
         {
@@ -1960,6 +2727,19 @@
           "deadline": "2027-01-15",
           "urls": [
             "https://philevents.org/event/show/155285"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Biophysical Society Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-bps-2027",
+          "title": "BPS Annual Meeting 2027",
+          "deadline": "2027-01-05",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/bps.yml#2027"
           ]
         }
       ]
@@ -1986,6 +2766,214 @@
           "deadline": "2027-04-07",
           "urls": [
             "https://philevents.org/event/show/157777"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chinese Conference on Pattern Recognition and Computer Vision",
+      "calls": [
+        {
+          "call": "ccfddl-cg-prcv-2027",
+          "title": "PRCV 2027",
+          "deadline": "2027-06-10",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/prcv.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CHItaly",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-chitaly-2027",
+          "title": "CHItaly 2027",
+          "deadline": "2027-04-09",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/chitaly.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cognitive Neuroscience Society Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-cns-2027",
+          "title": "CNS Annual Meeting 2027",
+          "deadline": "2027-01-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/cns.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Committee on Space Research Scientific Assembly",
+      "calls": [
+        {
+          "call": "conference-map-physics-cospar-2028",
+          "title": "COSPAR Scientific Assembly 2028",
+          "deadline": "2028-02-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/cospar.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Computational Complexity Conference",
+      "calls": [
+        {
+          "call": "ccfddl-ct-ccc-2027",
+          "title": "CCC 2027",
+          "deadline": "2027-02-05",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Computer Graphics International",
+      "calls": [
+        {
+          "call": "ccfddl-cg-cgi-2027",
+          "title": "CGI 2027",
+          "deadline": "2027-04-20",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cgi.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Conference on Automated Deduction",
+      "calls": [
+        {
+          "call": "ccfddl-ct-cade-2027",
+          "title": "CADE 2027",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cade.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
+      "calls": [
+        {
+          "call": "ccfddl-se-oopsla-2027",
+          "title": "OOPSLA 2027",
+          "deadline": "2027-04-07",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Conference on Retroviruses and Opportunistic Infections",
+      "calls": [
+        {
+          "call": "conference-map-medicine-croi-2027",
+          "title": "CROI 2027",
+          "deadline": "2027-01-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/croi.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Conference on Stochastic Processes and their Applications",
+      "calls": [
+        {
+          "call": "conference-map-math-spa-2027",
+          "title": "SPA 2027",
+          "deadline": "2027-04-13",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/math/spa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Congress of the European Academy of Neurology",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ean-2027",
+          "title": "EAN Congress 2027",
+          "deadline": "2027-01-14",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ean.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Congress of the European Society for Evolutionary Biology",
+      "calls": [
+        {
+          "call": "conference-map-life-eseb-2027",
+          "title": "ESEB Congress 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/eseb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Congress of the European Society of Biomechanics",
+      "calls": [
+        {
+          "call": "conference-map-engineering-esb-2027",
+          "title": "ESB Congress 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/esb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Congress of the Federation of European Biochemical Societies",
+      "calls": [
+        {
+          "call": "conference-map-life-febs-2027",
+          "title": "FEBS Congress 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/febs.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Congress of the International Association of Hydrogeologists",
+      "calls": [
+        {
+          "call": "conference-map-earth-iah-2027",
+          "title": "IAH Congress 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/iah.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Congress of the International Union of Biochemistry and Molecular Biology",
+      "calls": [
+        {
+          "call": "conference-map-life-iubmb-2027",
+          "title": "IUBMB Congress 2027",
+          "deadline": "2027-02-12",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/iubmb.yml#2027"
           ]
         }
       ]
@@ -2038,6 +3026,97 @@
       ]
     },
     {
+      "name": "EAGE Annual Conference & Exhibition",
+      "calls": [
+        {
+          "call": "conference-map-earth-eage-2027",
+          "title": "EAGE Annual 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/eage.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ecological Society of America Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-esa-2027",
+          "title": "ESA Annual Meeting 2027",
+          "deadline": "2027-02-18",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/esa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Electrochemical Society Fall Meeting",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-ecs-fall-2027",
+          "title": "ECS Fall Meeting 2027",
+          "deadline": "2027-04-02",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/ecs-fall.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Electrochemical Society Spring Meeting",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-ecs-spring-2028",
+          "title": "ECS Spring Meeting 2028",
+          "deadline": "2027-12-03",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/ecs-spring.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Endocrine Society Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-endo-2027",
+          "title": "ENDO 2027",
+          "deadline": "2027-01-14",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/endo.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Entomological Society of America Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-entsoc-2027",
+          "title": "Entomology 2027",
+          "deadline": "2027-05-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/entsoc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EPS Conference on Plasma Physics",
+      "calls": [
+        {
+          "call": "conference-map-physics-eps-plasma-2027",
+          "title": "EPS Plasma 2027",
+          "deadline": "2027-02-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/eps-plasma.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "ETICA Internationnal Annual Conferences",
       "calls": [
         {
@@ -2046,6 +3125,444 @@
           "deadline": "2027-01-30",
           "urls": [
             "https://philevents.org/event/show/155461"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Academy of Allergy and Clinical Immunology Annual Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-eaaci-2027",
+          "title": "EAACI Congress 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/eaaci.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Academy of Management Annual Conference",
+      "calls": [
+        {
+          "call": "conference-map-econ-euram-2027",
+          "title": "EURAM Conference 2027",
+          "deadline": "2027-01-12",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/euram.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Association for the Study of the Liver Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-easl-2027",
+          "title": "EASL Congress 2027",
+          "deadline": "2027-01-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/easl.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Association of Archaeologists Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-social-eaa-2027",
+          "title": "EAA Annual Meeting 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/eaa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Biophysics Congress",
+      "calls": [
+        {
+          "call": "conference-map-life-ebsa-2027",
+          "title": "EBSA Congress 2027",
+          "deadline": "2027-03-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/ebsa.yml#2027",
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/iupab.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference for AeroSpace Sciences",
+      "calls": [
+        {
+          "call": "conference-map-engineering-eucass-2027",
+          "title": "EUCASS 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/eucass.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Combinatorics, Graph Theory and Applications",
+      "calls": [
+        {
+          "call": "conference-map-math-eurocomb-2027",
+          "title": "EUROCOMB 2027",
+          "deadline": "2027-03-22",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/math/eurocomb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Educational Research",
+      "calls": [
+        {
+          "call": "conference-map-social-ecer-2027",
+          "title": "ECER 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/ecer.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Information Systems",
+      "calls": [
+        {
+          "call": "conference-map-econ-ecis-2027",
+          "title": "ECIS 2027",
+          "deadline": "2027-02-17",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/ecis.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Lasers and Electro-Optics and European Quantum Electronics Conference",
+      "calls": [
+        {
+          "call": "conference-map-physics-cleo-europe-2027",
+          "title": "CLEO/Europe-EQEC 2027",
+          "deadline": "2027-01-25",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/cleo-europe.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
+      "calls": [
+        {
+          "call": "ccfddl-db-pkdd-2027",
+          "title": "ECML-PKDD 2027",
+          "deadline": "2027-03-05",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Numerical Mathematics and Advanced Applications",
+      "calls": [
+        {
+          "call": "conference-map-math-enumath-2027",
+          "title": "ENUMATH 2027",
+          "deadline": "2027-04-02",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/math/enumath.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Object-Oriented Programming",
+      "calls": [
+        {
+          "call": "ccfddl-se-ecoop-2027",
+          "title": "ECOOP 2027",
+          "deadline": "2027-02-11",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Operational Research",
+      "calls": [
+        {
+          "call": "conference-map-math-euro-2027",
+          "title": "EURO 2027",
+          "deadline": "2027-02-27",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/math/euro.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Conference on Optical Communication",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ecoc-2027",
+          "title": "ECOC 2027",
+          "deadline": "2027-04-25",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ecoc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Congress and Exhibition on Advanced Materials and Processes",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-euromat-2027",
+          "title": "FEMS EUROMAT 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/euromat.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Congress of Chemical Engineering and European Congress of Applied Biotechnology",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ecce-ecab-2027",
+          "title": "ECCE & ECAB 2027",
+          "deadline": "2027-01-25",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ecce-ecab.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Congress of Endocrinology",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ece-2027",
+          "title": "ECE 2027",
+          "deadline": "2027-01-20",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ece.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Congress of Immunology (European Federation of Immunological Societies)",
+      "calls": [
+        {
+          "call": "conference-map-life-eci-2027",
+          "title": "ECI 2027",
+          "deadline": "2027-03-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/eci.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Congress of Psychology",
+      "calls": [
+        {
+          "call": "conference-map-social-ecp-2027",
+          "title": "ECP 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/ecp.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Congress of Radiology",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ecr-2027",
+          "title": "ECR 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ecr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Congress of Rheumatology",
+      "calls": [
+        {
+          "call": "conference-map-medicine-eular-2027",
+          "title": "EULAR Congress 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/eular.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Congress on Catalysis",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-europacat-2027",
+          "title": "EuropaCat 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/europacat.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Consortium for Political Research General Conference",
+      "calls": [
+        {
+          "call": "conference-map-social-ecpr-2027",
+          "title": "ECPR General Conference 2027",
+          "deadline": "2027-01-07",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/ecpr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Control Conference",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ecc-2027",
+          "title": "ECC 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ecc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Economic Association Annual Congress and European Meeting of the Econometric Society",
+      "calls": [
+        {
+          "call": "conference-map-econ-eea-esem-2027",
+          "title": "EEA-ESEM Congress 2027",
+          "deadline": "2027-02-23",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/eea-esem.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Finance Association Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-econ-efa-2027",
+          "title": "EFA Annual Meeting 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/efa.yml#2027"
+          ]
+        },
+        {
+          "call": "conference-map-econ-efa-2028",
+          "title": "EFA Annual Meeting 2028",
+          "deadline": "2028-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/efa.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Geosciences Union General Assembly",
+      "calls": [
+        {
+          "call": "conference-map-earth-egu-2027",
+          "title": "EGU General Assembly 2027",
+          "deadline": "2027-01-12",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/egu.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Group for Organizational Studies Colloquium",
+      "calls": [
+        {
+          "call": "conference-map-econ-egos-2027",
+          "title": "EGOS Colloquium 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/egos.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Hematology Association Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-eha-2027",
+          "title": "EHA Congress 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/eha.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Human Genetics Conference (European Society of Human Genetics)",
+      "calls": [
+        {
+          "call": "conference-map-life-eshg-2027",
+          "title": "ESHG Conference 2027",
+          "deadline": "2027-02-04",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/eshg.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Materials Research Society Spring Meeting & Exhibit",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-emrs-spring-2027",
+          "title": "E-MRS Spring Meeting 2027",
+          "deadline": "2027-01-20",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/emrs-spring.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Microwave Week",
+      "calls": [
+        {
+          "call": "conference-map-engineering-eumw-2027",
+          "title": "EuMW 2027",
+          "deadline": "2027-03-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/eumw.yml#2027"
           ]
         }
       ]
@@ -2064,6 +3581,162 @@
       ]
     },
     {
+      "name": "European Physical Society Conference on High Energy Physics",
+      "calls": [
+        {
+          "call": "conference-map-physics-eps-hep-2027",
+          "title": "EPS-HEP 2027",
+          "deadline": "2027-04-29",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/eps-hep.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Polymer Congress",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-epc-2027",
+          "title": "European Polymer Congress 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/epc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Renal Association Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-era-2027",
+          "title": "ERA Congress 2027",
+          "deadline": "2027-01-27",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/era.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Respiratory Society International Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ers-2027",
+          "title": "ERS Congress 2027",
+          "deadline": "2027-02-04",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ers.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Society for Medical Oncology Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-esmo-2027",
+          "title": "ESMO Congress 2027",
+          "deadline": "2027-05-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/esmo.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Society for Radiotherapy and Oncology Annual Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-estro-2027",
+          "title": "ESTRO Congress 2027",
+          "deadline": "2027-03-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/estro.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Society of Cardiology Congress",
+      "calls": [
+        {
+          "call": "conference-map-medicine-esc-2027",
+          "title": "ESC Congress 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/esc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Society of Clinical Microbiology and Infectious Diseases Global Congress (formerly ECCMID)",
+      "calls": [
+        {
+          "call": "conference-map-medicine-escmid-2027",
+          "title": "ESCMID Global 2027",
+          "deadline": "2027-02-12",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/escmid.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Society of Human Reproduction and Embryology Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-eshre-2027",
+          "title": "ESHRE Annual Meeting 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/eshre.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Stroke Organisation Conference",
+      "calls": [
+        {
+          "call": "conference-map-medicine-esoc-2027",
+          "title": "ESOC 2027",
+          "deadline": "2027-01-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/esoc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Symposium on Organic Chemistry",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-esoc-2027",
+          "title": "ESOC 2027",
+          "deadline": "2027-04-05",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/esoc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Symposium on Research in Computer Security",
+      "calls": [
+        {
+          "call": "ccfddl-sc-esorics-2027",
+          "title": "ESORICS 2027",
+          "deadline": "2027-01-08",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "European Workshop on Ecological Psychology",
       "calls": [
         {
@@ -2072,6 +3745,32 @@
           "deadline": "2027-02-04",
           "urls": [
             "https://philevents.org/event/show/157617"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Evolution, the joint annual meeting of the Society for the Study of Evolution, the American Society of Naturalists and the Society of Systematic Biologists",
+      "calls": [
+        {
+          "call": "conference-map-life-evolution-2027",
+          "title": "Evolution Meeting 2027",
+          "deadline": "2027-04-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/evolution.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FIGO World Congress of Gynecology and Obstetrics",
+      "calls": [
+        {
+          "call": "conference-map-medicine-figo-2027",
+          "title": "FIGO World Congress 2027",
+          "deadline": "2027-04-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/figo.yml#2027"
           ]
         }
       ]
@@ -2103,6 +3802,84 @@
       ]
     },
     {
+      "name": "General Assembly of the International Astronomical Union",
+      "calls": [
+        {
+          "call": "conference-map-physics-iau-ga-2027",
+          "title": "IAU General Assembly 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/iau-ga.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "General Assembly of the International Union of Geodesy and Geophysics",
+      "calls": [
+        {
+          "call": "conference-map-earth-iugg-2027",
+          "title": "IUGG General Assembly 2027",
+          "deadline": "2027-02-16",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/iugg.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Genetic and Evolutionary Computation Conference",
+      "calls": [
+        {
+          "call": "ccfddl-ai-gecco-2027",
+          "title": "GECCO 2027",
+          "deadline": "2027-01-18",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Geological Society of America Annual Meeting (GSA Connects)",
+      "calls": [
+        {
+          "call": "conference-map-earth-gsa-2027",
+          "title": "GSA Connects 2027",
+          "deadline": "2027-05-18",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/gsa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Goldschmidt Conference (Geochemical Society and European Association of Geochemistry)",
+      "calls": [
+        {
+          "call": "conference-map-earth-goldschmidt-2027",
+          "title": "Goldschmidt 2027",
+          "deadline": "2027-02-25",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/goldschmidt.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Graphics Interface",
+      "calls": [
+        {
+          "call": "ccfddl-hi-gi-2027",
+          "title": "GI 2027",
+          "deadline": "2027-02-05",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/gi.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Groningen Metaethics Workshop",
       "calls": [
         {
@@ -2129,6 +3906,45 @@
       ]
     },
     {
+      "name": "Human-AI Interaction Conference",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-haic-2027",
+          "title": "HAIC 2027",
+          "deadline": "2027-01-21",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/haic.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Human Genome Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-hgm-2027",
+          "title": "HGM 2027",
+          "deadline": "2027-01-10",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/hgm.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Human Proteome Organization World Congress",
+      "calls": [
+        {
+          "call": "conference-map-life-hupo-2027",
+          "title": "HUPO World Congress 2027",
+          "deadline": "2027-05-28",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/hupo.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "IACAP",
       "calls": [
         {
@@ -2137,6 +3953,409 @@
           "deadline": "2027-01-15",
           "urls": [
             "https://philevents.org/event/show/154925"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IADR General Session & Exhibition",
+      "calls": [
+        {
+          "call": "conference-map-medicine-iadr-2027",
+          "title": "IADR General Session 2027",
+          "deadline": "2027-01-26",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/iadr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IAHR World Congress",
+      "calls": [
+        {
+          "call": "conference-map-engineering-iahr-2027",
+          "title": "IAHR World Congress 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/iahr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IASLC World Conference on Lung Cancer",
+      "calls": [
+        {
+          "call": "conference-map-medicine-wclc-2027",
+          "title": "WCLC 2027",
+          "deadline": "2027-04-02",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/wclc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IBRO World Congress of Neuroscience",
+      "calls": [
+        {
+          "call": "conference-map-life-ibro-2027",
+          "title": "IBRO World Congress 2027",
+          "deadline": "2027-03-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/ibro.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE/ACM International Symposium on Quality of Service",
+      "calls": [
+        {
+          "call": "ccfddl-nw-iwqos-2027",
+          "title": "IWQoS 2027",
+          "deadline": "2027-01-24",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Asian Solid-State Circuits Conference",
+      "calls": [
+        {
+          "call": "conference-map-engineering-a-sscc-2028",
+          "title": "A-SSCC 2028",
+          "deadline": "2028-06-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/a-sscc.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Computer Security Foundations Symposium",
+      "calls": [
+        {
+          "call": "ccfddl-sc-csfw-2027",
+          "title": "CSFW 2027",
+          "deadline": "2027-01-28",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/csfw.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Conference on Decision and Control",
+      "calls": [
+        {
+          "call": "conference-map-engineering-cdc-2027",
+          "title": "CDC 2027",
+          "deadline": "2027-03-17",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/cdc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Congress on Evolutionary Computation",
+      "calls": [
+        {
+          "call": "ccfddl-ai-cec-2027",
+          "title": "IEEE CEC 2027",
+          "deadline": "2027-02-28",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Electronic Components and Technology Conference",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ectc-2028",
+          "title": "ECTC 2028",
+          "deadline": "2027-10-10",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ectc.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Energy Conversion Congress and Exposition",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ecce-2027",
+          "title": "IEEE ECCE 2027",
+          "deadline": "2027-02-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ecce.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE European Solid-State Electronics Research Conference",
+      "calls": [
+        {
+          "call": "conference-map-engineering-esserc-2027",
+          "title": "ESSERC 2027",
+          "deadline": "2027-04-02",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/esserc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Conference on Computer Communications and Networks",
+      "calls": [
+        {
+          "call": "ccfddl-nw-icccn-2027",
+          "title": "ICCCN 2027",
+          "deadline": "2027-02-12",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Conference on Data Mining",
+      "calls": [
+        {
+          "call": "ccfddl-db-icdm-2027",
+          "title": "ICDM 2027",
+          "deadline": "2027-06-06",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Conference on Distributed Computing Systems",
+      "calls": [
+        {
+          "call": "ccfddl-ds-icdcs-2027",
+          "title": "ICDCS 2027",
+          "deadline": "2027-01-06",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The IEEE International Conference on Image Processing",
+      "calls": [
+        {
+          "call": "ccfddl-cg-icip-2027",
+          "title": "ICIP 2027",
+          "deadline": "2027-03-31",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Conference on Mobile Data Management",
+      "calls": [
+        {
+          "call": "ccfddl-db-mdm-2027",
+          "title": "MDM 2027",
+          "deadline": "2027-01-25",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/mdm.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The IEEE International Conference on Multimedia & Expo",
+      "calls": [
+        {
+          "call": "ccfddl-cg-icme-2027",
+          "title": "ICME 2027",
+          "deadline": "2026-12-30",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Geoscience and Remote Sensing Symposium",
+      "calls": [
+        {
+          "call": "conference-map-earth-igarss-2027",
+          "title": "IGARSS 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/igarss.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Magnetics Conference",
+      "calls": [
+        {
+          "call": "conference-map-physics-intermag-2027",
+          "title": "INTERMAG 2027",
+          "deadline": "2026-12-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/intermag.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Requirements Engineering Conference",
+      "calls": [
+        {
+          "call": "ccfddl-se-re-2027",
+          "title": "RE 2027",
+          "deadline": "2027-02-22",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ap-s-2027",
+          "title": "IEEE AP-S/URSI 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ap-s.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Symposium on Information Theory",
+      "calls": [
+        {
+          "call": "ccfddl-ct-isit-2027",
+          "title": "ISIT 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Symposium on Power Semiconductor Devices and ICs",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ispsd-2027",
+          "title": "ISPSD 2027",
+          "deadline": "2026-12-23",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ispsd.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE MTT-S International Microwave Symposium",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ims-2027",
+          "title": "IMS 2027",
+          "deadline": "2027-01-06",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ims.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Photovoltaic Specialists Conference",
+      "calls": [
+        {
+          "call": "conference-map-engineering-pvsc-2027",
+          "title": "IEEE PVSC 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/pvsc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+      "calls": [
+        {
+          "call": "ccfddl-ai-iros-2027",
+          "title": "IROS 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Symposium on Field-Programmable Custom Computing Machines",
+      "calls": [
+        {
+          "call": "ccfddl-ds-fccm-2027",
+          "title": "FCCM 2027",
+          "deadline": "2027-01-10",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE Symposium on Logic in Computer Science",
+      "calls": [
+        {
+          "call": "ccfddl-ct-lics-2027",
+          "title": "LICS 2027",
+          "deadline": "2027-01-14",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE World Haptics Conference",
+      "calls": [
+        {
+          "call": "ccfddl-hi-whc-2027",
+          "title": "WHC 2027",
+          "deadline": "2027-01-29",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/whc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IFIP International Conference on Networking",
+      "calls": [
+        {
+          "call": "ccfddl-nw-networking-2027",
+          "title": "Networking 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml#2027"
           ]
         }
       ]
@@ -2155,6 +4374,32 @@
       ]
     },
     {
+      "name": "IJCAI 2027 Special Track on AI, the Arts and Creativity",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-ijcai-aiarts-2027",
+          "title": "IJCAI-AIArts 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/ijcai-aiarts.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IMWUT (Ubicomp/ISWC)",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-imwut-2027",
+          "title": "IMWUT (Ubicomp/ISWC) 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/imwut.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Information Ethics Roundtable",
       "calls": [
         {
@@ -2163,6 +4408,837 @@
           "deadline": "2027-01-20",
           "urls": [
             "https://philevents.org/event/show/157269"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INFORMS Manufacturing and Service Operations Management (MSOM) Annual Conference",
+      "calls": [
+        {
+          "call": "conference-map-econ-msom-2027",
+          "title": "MSOM Conference 2027",
+          "deadline": "2027-01-04",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/msom.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INFORMS Society for Marketing Science (ISMS) Marketing Science Conference",
+      "calls": [
+        {
+          "call": "conference-map-econ-isms-2027",
+          "title": "ISMS Marketing Science Conference 2027",
+          "deadline": "2027-02-17",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/isms.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Institute of Mathematical Statistics Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-math-ims-2027",
+          "title": "IMS Annual Meeting 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/math/ims.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International AIDS Conference / IAS Conference on HIV Science",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ias-2027",
+          "title": "AIDS / IAS Conference 2027",
+          "deadline": "2027-01-20",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ias.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Association for Bridge and Structural Engineering Congress and Symposium",
+      "calls": [
+        {
+          "call": "conference-map-engineering-iabse-2027",
+          "title": "IABSE Congress / Symposium 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/iabse.yml#2027"
+          ]
+        },
+        {
+          "call": "conference-map-engineering-iabse-2028",
+          "title": "IABSE Congress / Symposium 2028",
+          "deadline": "2027-05-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/iabse.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Association for Landscape Ecology World Congress",
+      "calls": [
+        {
+          "call": "conference-map-earth-iale-2027",
+          "title": "IALE World Congress 2027",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/iale.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Association for Media and Communication Research Conference",
+      "calls": [
+        {
+          "call": "conference-map-social-iamcr-2027",
+          "title": "IAMCR Conference 2027",
+          "deadline": "2027-02-12",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/iamcr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Astronautical Congress",
+      "calls": [
+        {
+          "call": "conference-map-engineering-iac-2027",
+          "title": "IAC 2027",
+          "deadline": "2027-02-28",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/iac.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Computer Software and Applications Conference",
+      "calls": [
+        {
+          "call": "ccfddl-se-compsac-2027",
+          "title": "COMPSAC 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+      "calls": [
+        {
+          "call": "ccfddl-ds-sc-2027",
+          "title": "SC 2027",
+          "deadline": "2027-03-25",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Arabidopsis Research",
+      "calls": [
+        {
+          "call": "conference-map-life-icar-2027",
+          "title": "ICAR 2027",
+          "deadline": "2027-03-10",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/icar.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Artificial Neural Networks",
+      "calls": [
+        {
+          "call": "ccfddl-ai-icann-2027",
+          "title": "ICANN 2027",
+          "deadline": "2027-03-16",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Automated Software Engineering",
+      "calls": [
+        {
+          "call": "ccfddl-se-ase-2027",
+          "title": "ASE 2027",
+          "deadline": "2027-03-04",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",
+      "calls": [
+        {
+          "call": "ccfddl-sc-blocksys-2027",
+          "title": "BlockSys 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/blocksys.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Composite Materials",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-iccm-2027",
+          "title": "ICCM 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/iccm.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Computer-Aided Verification",
+      "calls": [
+        {
+          "call": "ccfddl-ct-cav-2027",
+          "title": "CAV 2027",
+          "deadline": "2027-01-20",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cav.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Computer Animation and Social Agents",
+      "calls": [
+        {
+          "call": "ccfddl-cg-casa-2027",
+          "title": "CASA 2027",
+          "deadline": "2027-02-04",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/casa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Cryptographic Hardware and Embedded Systems",
+      "calls": [
+        {
+          "call": "ccfddl-sc-ches-2027",
+          "title": "CHES 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Document Analysis and Recognition",
+      "calls": [
+        {
+          "call": "ccfddl-ai-icdar-2027",
+          "title": "ICDAR 2027",
+          "deadline": "2027-02-26",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Emerging Networking Experiments and Technologies",
+      "calls": [
+        {
+          "call": "ccfddl-nw-conext-2027",
+          "title": "CoNEXT 2027",
+          "deadline": "2027-05-28",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Evaluation and Assessment in Software Engineering",
+      "calls": [
+        {
+          "call": "ccfddl-se-ease-2027",
+          "title": "EASE 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Formal Structures for Computation and Deduction",
+      "calls": [
+        {
+          "call": "ccfddl-ct-fscd-2027",
+          "title": "FSCD 2027",
+          "deadline": "2027-04-19",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Function Programming",
+      "calls": [
+        {
+          "call": "ccfddl-se-icfp-2027",
+          "title": "ICFP 2027",
+          "deadline": "2027-02-25",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Intelligent Computing",
+      "calls": [
+        {
+          "call": "ccfddl-mx-icic-2027",
+          "title": "ICIC 2027",
+          "deadline": "2027-03-15",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/icic.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Intelligent Systems for Molecular Biology",
+      "calls": [
+        {
+          "call": "ccfddl-mx-ismb-2027",
+          "title": "ISMB 2027",
+          "deadline": "2027-01-14",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Magnetism",
+      "calls": [
+        {
+          "call": "conference-map-physics-icm-2027",
+          "title": "ICM 2027",
+          "deadline": "2027-03-26",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/icm.yml#2027",
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/sces.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+      "calls": [
+        {
+          "call": "ccfddl-mx-miccai-2027",
+          "title": "MICCAI 2027",
+          "deadline": "2027-02-11",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/miccai.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Model Driven Engineering Languages and Systems",
+      "calls": [
+        {
+          "call": "ccfddl-se-models-2027",
+          "title": "MoDELS 2027",
+          "deadline": "2027-03-12",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/models.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Monte Carlo and Quasi-Monte Carlo Methods in Scientific Computing",
+      "calls": [
+        {
+          "call": "conference-map-math-mcqmc-2028",
+          "title": "MCQMC 2028",
+          "deadline": "2028-05-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/math/mcqmc.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Ocean, Offshore & Arctic Engineering",
+      "calls": [
+        {
+          "call": "conference-map-engineering-omae-2027",
+          "title": "OMAE 2027",
+          "deadline": "2027-01-14",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/omae.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Pattern Recognition",
+      "calls": [
+        {
+          "call": "ccfddl-ai-icpr-2027",
+          "title": "ICPR 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Photonic, Electronic and Atomic Collisions",
+      "calls": [
+        {
+          "call": "conference-map-physics-icpeac-2027",
+          "title": "ICPEAC 2027",
+          "deadline": "2027-03-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/icpeac.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Principles of Knowledge Representation and Reasoning",
+      "calls": [
+        {
+          "call": "ccfddl-ai-kr-2027",
+          "title": "KR 2027",
+          "deadline": "2027-04-23",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Security and Privacy in Communication Networks",
+      "calls": [
+        {
+          "call": "ccfddl-sc-securecomm-2027",
+          "title": "SecureComm 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Software Maintenance and Evolution",
+      "calls": [
+        {
+          "call": "ccfddl-se-icsme-2027",
+          "title": "ICSME 2027",
+          "deadline": "2027-02-19",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Solid-State Sensors, Actuators and Microsystems",
+      "calls": [
+        {
+          "call": "conference-map-engineering-transducers-2027",
+          "title": "Transducers 2027",
+          "deadline": "2027-03-09",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/transducers.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Theory and Applications of Satisfiability Testing",
+      "calls": [
+        {
+          "call": "ccfddl-ct-sat-2027",
+          "title": "SAT 2027",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Very Large Data Bases",
+      "calls": [
+        {
+          "call": "ccfddl-db-vldb-2027",
+          "title": "VLDB 2027",
+          "deadline": "2026-12-25",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Congress and Exposition on Noise Control Engineering",
+      "calls": [
+        {
+          "call": "conference-map-engineering-internoise-2027",
+          "title": "INTER-NOISE 2027",
+          "deadline": "2027-02-28",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/internoise.yml#2027"
+          ]
+        },
+        {
+          "call": "conference-map-engineering-internoise-2028",
+          "title": "INTER-NOISE 2028",
+          "deadline": "2028-02-28",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/internoise.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Congress for Conservation Biology",
+      "calls": [
+        {
+          "call": "conference-map-life-iccb-2027",
+          "title": "ICCB 2027",
+          "deadline": "2027-02-11",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/iccb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Congress of Entomology",
+      "calls": [
+        {
+          "call": "conference-map-life-ice-2028",
+          "title": "ICE 2028",
+          "deadline": "2027-10-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/ice.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Congress of Theoretical and Applied Mechanics",
+      "calls": [
+        {
+          "call": "conference-map-engineering-ictam-2028",
+          "title": "ICTAM 2028",
+          "deadline": "2028-01-14",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ictam.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Congress on Catalysis",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-icc-2028",
+          "title": "ICC 2028",
+          "deadline": "2027-08-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/icc.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Cosmic Ray Conference",
+      "calls": [
+        {
+          "call": "conference-map-physics-icrc-2027",
+          "title": "ICRC 2027",
+          "deadline": "2027-02-08",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/icrc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Design Engineering Technical Conferences & Computers and Information in Engineering Conference",
+      "calls": [
+        {
+          "call": "conference-map-engineering-idetc-2027",
+          "title": "IDETC-CIE 2027",
+          "deadline": "2027-02-22",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/idetc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Geographical Congress",
+      "calls": [
+        {
+          "call": "conference-map-earth-igu-2028",
+          "title": "IGC (IGU) 2028",
+          "deadline": "2027-09-03",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/igu.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Joint Conference on Biometrics",
+      "calls": [
+        {
+          "call": "ccfddl-ai-ijcb-2027",
+          "title": "IJCB 2027",
+          "deadline": "2027-04-09",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Joint Conference on Neural Networks",
+      "calls": [
+        {
+          "call": "ccfddl-ai-ijcnn-2027",
+          "title": "IJCNN 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Mechanical Engineering Congress & Exposition",
+      "calls": [
+        {
+          "call": "conference-map-engineering-imece-2027",
+          "title": "IMECE 2027",
+          "deadline": "2027-03-02",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/imece.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Meeting for Applied Geoscience & Energy",
+      "calls": [
+        {
+          "call": "conference-map-earth-image-2027",
+          "title": "IMAGE 2027",
+          "deadline": "2027-03-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/image.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Middleware Conference",
+      "calls": [
+        {
+          "call": "ccfddl-se-middleware-2027",
+          "title": "Middleware 2027",
+          "deadline": "2027-05-28",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Society for Stem Cell Research Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-life-isscr-2027",
+          "title": "ISSCR Annual Meeting 2027",
+          "deadline": "2027-01-27",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/isscr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Symposium on High Performance Liquid Phase Separations and Related Techniques",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-hplc-2027",
+          "title": "HPLC 2027",
+          "deadline": "2027-01-22",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/hplc.yml#2027"
+          ]
+        },
+        {
+          "call": "conference-map-chemistry-hplc-2028",
+          "title": "HPLC 2028",
+          "deadline": "2028-01-17",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/hplc.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Symposium on Lattice Field Theory",
+      "calls": [
+        {
+          "call": "conference-map-physics-lattice-2027",
+          "title": "Lattice 2027",
+          "deadline": "2027-05-06",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/physics/lattice.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Symposium on Mathematical Programming",
+      "calls": [
+        {
+          "call": "conference-map-math-ismp-2027",
+          "title": "ISMP 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/math/ismp.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Symposium on Spatial and Temporal Data",
+      "calls": [
+        {
+          "call": "ccfddl-db-sstd-2027",
+          "title": "SSTD 2027",
+          "deadline": "2027-04-04",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sstd.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Workshop on Network and Operating System Support for Digital Audio and Video",
+      "calls": [
+        {
+          "call": "ccfddl-nw-nossdav-2027",
+          "title": "NOSSDAV 2027",
+          "deadline": "2027-01-11",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ISMRM & ISMRT Annual Meeting & Exhibition",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ismrm-2028",
+          "title": "ISMRM Annual Meeting 2028",
+          "deadline": "2027-11-03",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ismrm.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IUPAC World Chemistry Congress",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-iupac-wcc-2027",
+          "title": "IUPAC WCC 2027",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/iupac-wcc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IUPAC World Polymer Congress",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-macro-2028",
+          "title": "MACRO 2028",
+          "deadline": "2028-03-30",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/macro.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Japan Geoscience Union Meeting",
+      "calls": [
+        {
+          "call": "conference-map-earth-jpgu-2027",
+          "title": "JpGU Meeting 2027",
+          "deadline": "2027-02-16",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/jpgu.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Joint Statistical Meetings",
+      "calls": [
+        {
+          "call": "conference-map-math-jsm-2027",
+          "title": "JSM 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/math/jsm.yml#2027"
           ]
         }
       ]
@@ -2181,6 +5257,19 @@
       ]
     },
     {
+      "name": "Lunar and Planetary Science Conference",
+      "calls": [
+        {
+          "call": "conference-map-earth-lpsc-2027",
+          "title": "LPSC 2027",
+          "deadline": "2027-01-05",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/lpsc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "MAP-Penn Annual Conference",
       "calls": [
         {
@@ -2189,6 +5278,19 @@
           "deadline": "2027-01-20",
           "urls": [
             "https://philevents.org/event/show/157249"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Materials Science & Technology Technical Meeting and Exhibition",
+      "calls": [
+        {
+          "call": "conference-map-chemistry-mst-2027",
+          "title": "MS&T 2027",
+          "deadline": "2027-05-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/chemistry/mst.yml#2027"
           ]
         }
       ]
@@ -2233,6 +5335,19 @@
       ]
     },
     {
+      "name": "Middle East Studies Association Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-social-mesa-2027",
+          "title": "MESA Annual Meeting 2027",
+          "deadline": "2027-02-16",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/mesa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "MindGrad-Warwick Graduate Conference in the Philosophy of Mind",
       "calls": [
         {
@@ -2241,6 +5356,19 @@
           "deadline": "2027-01-31",
           "urls": [
             "https://philevents.org/event/show/152113"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "National Communication Association Annual Convention",
+      "calls": [
+        {
+          "call": "conference-map-social-nca-2027",
+          "title": "NCA Annual Convention 2027",
+          "deadline": "2027-03-31",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/nca.yml#2027"
           ]
         }
       ]
@@ -2267,6 +5395,19 @@
           "deadline": "2027-01-01",
           "urls": [
             "https://philevents.org/event/show/153349"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "North American Summer Meeting of the Econometric Society",
+      "calls": [
+        {
+          "call": "conference-map-econ-nasm-2027",
+          "title": "NASM 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/nasm.yml#2027"
           ]
         }
       ]
@@ -2324,6 +5465,19 @@
       ]
     },
     {
+      "name": "Pacific Asia Conference on Information Systems",
+      "calls": [
+        {
+          "call": "conference-map-econ-pacis-2027",
+          "title": "PACIS 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/pacis.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Philosophy of Medicine Roundtable 2027",
       "calls": [
         {
@@ -2332,6 +5486,19 @@
           "deadline": "2027-01-15",
           "urls": [
             "https://philevents.org/event/show/157641"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plant Biology, the annual meeting of the American Society of Plant Biologists",
+      "calls": [
+        {
+          "call": "conference-map-life-plant-biology-2027",
+          "title": "ASPB Plant Biology 2027",
+          "deadline": "2027-01-08",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/plant-biology.yml#2027"
           ]
         }
       ]
@@ -2363,6 +5530,97 @@
       ]
     },
     {
+      "name": "Privacy Enhancing Technologies Symposium",
+      "calls": [
+        {
+          "call": "ccfddl-sc-pets-2027",
+          "title": "PETS 2027",
+          "deadline": "2027-02-28",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Royal Economic Society Annual Conference",
+      "calls": [
+        {
+          "call": "conference-map-econ-res-2027",
+          "title": "RES Annual Conference 2027",
+          "deadline": "2027-01-18",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/res.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Royal Geographical Society (with the Institute of British Geographers) Annual International Conference",
+      "calls": [
+        {
+          "call": "conference-map-earth-rgs-ibg-2027",
+          "title": "RGS-IBG Annual International Conference 2027",
+          "deadline": "2027-02-19",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/rgs-ibg.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RSNA Scientific Assembly and Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-medicine-rsna-2027",
+          "title": "RSNA Annual Meeting 2027",
+          "deadline": "2027-05-05",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/rsna.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Seismological Society of America Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-earth-ssa-2027",
+          "title": "SSA Annual Meeting 2027",
+          "deadline": "2027-01-13",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/ssa.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SER World Conference on Ecological Restoration",
+      "calls": [
+        {
+          "call": "conference-map-earth-ser-2027",
+          "title": "SER World Conference 2027",
+          "deadline": "2027-02-10",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/ser.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shape Modeling International",
+      "calls": [
+        {
+          "call": "ccfddl-cg-smi-2027",
+          "title": "SMI 2027",
+          "deadline": "2027-03-08",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/smi.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Social Ontology",
       "calls": [
         {
@@ -2376,6 +5634,32 @@
       ]
     },
     {
+      "name": "Society for Economic Dynamics Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-econ-sed-2027",
+          "title": "SED Annual Meeting 2027",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/sed.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Society for Neuroscience Annual Meeting (Neuroscience 2026, Neuroscience 2027, ...)",
+      "calls": [
+        {
+          "call": "conference-map-life-sfn-2027",
+          "title": "SfN Annual Meeting 2027",
+          "deadline": "2027-05-25",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/sfn.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Society of Christian Philosophers Mountain-Pacific Region Conference",
       "calls": [
         {
@@ -2384,6 +5668,32 @@
           "deadline": "2027-02-01",
           "urls": [
             "https://philevents.org/event/show/156113"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Society of Environmental Toxicology and Chemistry Europe Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-earth-setac-europe-2027",
+          "title": "SETAC Europe Annual Meeting 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/setac-europe.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Society of Environmental Toxicology and Chemistry North America Annual Meeting",
+      "calls": [
+        {
+          "call": "conference-map-earth-setac-na-2027",
+          "title": "SETAC North America Annual Meeting 2027",
+          "deadline": "2027-06-02",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/setac-na.yml#2027"
           ]
         }
       ]
@@ -2428,6 +5738,19 @@
       ]
     },
     {
+      "name": "Strategic Management Society Annual Conference",
+      "calls": [
+        {
+          "call": "conference-map-econ-sms-2027",
+          "title": "SMS Annual Conference 2027",
+          "deadline": "2027-02-24",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/sms.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "SURe",
       "calls": [
         {
@@ -2436,6 +5759,45 @@
           "deadline": "2027-01-21",
           "urls": [
             "https://philevents.org/event/show/155717"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Symposium on Engineering Interactive Computing Systems",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-eics-2027",
+          "title": "EICS PACM 2027",
+          "deadline": "2027-02-19",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/eics.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Symposium on Solid and Physical Modeling",
+      "calls": [
+        {
+          "call": "ccfddl-cg-spm-2027",
+          "title": "SPM 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Symposium on VLSI Technology and Circuits",
+      "calls": [
+        {
+          "call": "conference-map-engineering-vlsi-symposium-2027",
+          "title": "VLSI Symposium 2027",
+          "deadline": "2027-01-25",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/vlsi-symposium.yml#2027"
           ]
         }
       ]
@@ -2494,6 +5856,19 @@
       ]
     },
     {
+      "name": "Turbomachinery Technical Conference & Exposition",
+      "calls": [
+        {
+          "call": "conference-map-engineering-turbo-expo-2027",
+          "title": "ASME Turbo Expo 2027",
+          "deadline": "2027-01-07",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/turbo-expo.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "UAPA Graduate Philosophy Conference",
       "calls": [
         {
@@ -2502,6 +5877,19 @@
           "deadline": "2027-01-10",
           "urls": [
             "https://philevents.org/event/show/155781"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "United European Gastroenterology Week",
+      "calls": [
+        {
+          "call": "conference-map-medicine-ueg-2027",
+          "title": "UEG Week 2027",
+          "deadline": "2027-04-16",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ueg.yml#2027"
           ]
         }
       ]
@@ -2533,6 +5921,45 @@
       ]
     },
     {
+      "name": "USENIX Conference on File and Storage Technologies",
+      "calls": [
+        {
+          "call": "ccfddl-ds-fast-2028",
+          "title": "FAST 2028",
+          "deadline": "2027-03-16",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml#2028"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "USENIX Security Symposium",
+      "calls": [
+        {
+          "call": "ccfddl-sc-uss-2027",
+          "title": "USENIX Security 2027",
+          "deadline": "2027-01-19",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "USENIX Workshop on Hot Topics in Operating Systems",
+      "calls": [
+        {
+          "call": "ccfddl-se-hotos-2027",
+          "title": "HotOS 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/hotos.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "William & Mary Annual Undergraduate Philosophy Conference",
       "calls": [
         {
@@ -2541,6 +5968,32 @@
           "deadline": "2027-01-10",
           "urls": [
             "https://philevents.org/event/show/156817"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "World Congress of Neurology",
+      "calls": [
+        {
+          "call": "conference-map-medicine-wcn-2027",
+          "title": "WCN 2027",
+          "deadline": "2027-04-05",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/wcn.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "World Congress of Philosophy",
+      "calls": [
+        {
+          "call": "conference-map-social-wcp-2028",
+          "title": "WCP 2028",
+          "deadline": "2027-11-01",
+          "urls": [
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/social/wcp.yml#2028"
           ]
         }
       ]

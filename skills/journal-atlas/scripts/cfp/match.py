@@ -207,6 +207,21 @@ def find_named(name: str, entries: list[Entry]) -> tuple[str, str] | None:
     return (found.pop(), "field") if len(found) == 1 else None
 
 
+def _acronyms(title: str) -> set[str]:
+    """"ACM CHI (Conference on ...)" is CHI; "... Transparency (ACM FAccT)" is FAccT."""
+    before, _, inside = title.partition(" (")
+    names = [before, inside.partition(")")[0]] + before.split(" / ")
+    return {re.sub(r"^(?:(?:acm|ieee|cvf|ifip) )+", "", name_key(n)) for n in names if len(n.split()) <= 3} - {""}
+
+
+def find_conference(title: str, entries: list[Entry]) -> tuple[str, str] | None:
+    """(entry slug, "series") for "CHI 2028" on a list of computing conferences,
+    by the acronym. Not for other fields, where the same letters mean another congress."""
+    name = re.sub(r"^(?:(?:acm|ieee|cvf|ifip) )+", "", re.sub(r" \d{4}$", "", name_key(title)))
+    found = {e.slug for e in entries if e.conference and name in _acronyms(e.title)}
+    return (found.pop(), "series") if len(found) == 1 else None
+
+
 def find_venue(title: str, listing: str, entries: list[Entry], series: str | None = None) -> tuple[str, str] | None:
     """(entry slug, rule) for the entry this call belongs to, or None."""
     if listing == "event":

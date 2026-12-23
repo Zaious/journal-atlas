@@ -1,0 +1,168 @@
+"""Conferences from lists kept by hand: rounds, what is due, joining, corrections. No network."""
+from __future__ import annotations
+
+import datetime as dt
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from cfp import conferences as conf, match, model, publish, verify  # noqa: E402
+from cfp.sources import ccfddl, conference_map, hci_deadlines  # noqa: E402
+
+TODAY = dt.date(2027, 1, 10)
+
+
+def cm(*rows, today=TODAY):
+    """(deadline, submit) of an edition with these (key, date, comment) rows."""
+    timeline = [{("abstract_deadline" if k == "a" else "deadline"): d, "comment": c} for k, d, c in rows]
+    one = conf.listing(conf.Edition("X", 2027, conference_map.tracks_of({"timeline": timeline, "source": "https://x.org"})),
+                       "conference-map", "https://github.com/a/b/blob/main/d/m/x.yml#2027", today)
+    return one and (one.deadline.isoformat(), one.submit)
+
+
+def test_what_is_due_and_when():
+    assert cm(("a", "2027-02-01", "Regular abstracts"), ("a", "2027-03-01", "Late-breaking abstracts")) == ("2027-02-01", "abstract")
+    assert cm(("a", "2026-12-01", "Regular abstracts"), ("a", "2027-03-01", "Late-breaking abstracts")) == ("2027-03-01", "late")
+    assert cm(("a", "2027-02-01", "Regular abstracts and late-breaking placeholders")) == ("2027-02-01", "abstract")
+    assert cm(("a", "2027-02-01", "Abstract submission"), ("d", "2027-04-01", "Full papers")) == ("2027-02-01", "paper")
+    assert cm(("a", "2027-02-01", "Presentation abstracts"), ("d", "2027-04-01", "Optional proceedings papers")) == ("2027-02-01", "abstract")
+    assert cm(("d", "2026-12-01", "Papers"), ("a", "2027-02-01", "Industry abstracts")) == ("2027-02-01", "late")
+
+
+def test_a_paper_whose_abstract_was_due_is_closed():
+    assert cm(("a", "2026-12-01", "Regular abstracts"), ("d", "2027-04-01", "Full manuscripts")) is None
+    assert cm(("a", "2026-12-01", "Initial abstracts"), ("a", "2027-02-01", "Extended abstracts")) is None
+    assert cm(("a", "2026-12-01", "Poster abstracts"), ("d", "2027-04-01", "Invited Stage 1 reports")) is None
+
+
+@pytest.mark.parametrize("value, zone, day", [
+    ("2027-02-10 23:59:59", "AoE", "2027-02-10"), ("2027-02-10 11:59:59", "UTC+0", "2027-02-09"),
+    ("2027-02-10 11:59:00", "America/New_York", "2027-02-10"), ("2027-04-06 00:00:00", "unstated", "2027-04-05"),
+    (dt.date(2027, 2, 10), None, "2027-02-10"), ("TBD", "AoE", None),
+])
+def test_last_day(value, zone, day):
+    assert conf.last_day(value, zone) == (day and dt.date.fromisoformat(day))
+
+
+@pytest.mark.parametrize("place, expected", [
+    ("Suntec Centre, Singapore", (None, "Singapore", None)), ("Hall, Houston, Texas, USA", ("Houston", "United States", None)),
+    ("University of Bristol, Bristol, UK", ("Bristol", "United Kingdom", None)), ("Atlanta, USA", ("Atlanta", "United States", None)),
+    ("Guiyang, China / Online", ("Guiyang", "China", "hybrid")), ("Virtual", (None, None, "online")), ("TBD", (None, None, None)),
+])
+def test_where(place, expected):
+    assert conf.where(place) == expected
+
+
+def test_event_dates():
+    assert conf.event_dates("April 30-May 2, 2027") == (dt.date(2027, 4, 30), dt.date(2027, 5, 2))
+    assert conf.event_dates("TBD") == (None, None)
+
+
+class Copy:
+    """Stands in for the reader: the repository is a folder of the test."""
+    def __init__(self, root):
+        self.root = root
+
+    def checkout(self, repository):
+        return self.root, "0" * 40
+
+
+def test_ccfddl_takes_rated_conferences_and_their_next_round(tmp_path):
+    folder = tmp_path / "conference" / "AI"
+    folder.mkdir(parents=True)
+    page = """- title: {name}
+  description: Conference on {name}
+  sub: AI
+  rank: {{ccf: {ccf}, core: {core}}}
+  confs:
+    - year: 2027
+      link: https://{name}.org/
+      timezone: AoE
+      date: June 1-3, 2027
+      place: Rome, Italy
+      timeline:
+        - {{abstract_deadline: '2026-10-01 23:59:59', deadline: '2026-10-08 23:59:59', comment: round 1}}
+        - {{abstract_deadline: '2027-02-01 23:59:59', deadline: '2027-02-08 23:59:59', comment: round 2 (tentative)}}
+        - {{deadline: '2027-01-20 23:59:59', comment: Commitment deadline for reviewed papers}}
+"""
+    (folder / "a.yml").write_text(page.format(name="good", ccf="C", core="N"), encoding="utf-8")
+    (folder / "b.yml").write_text(page.format(name="unrated", ccf="N", core="C"), encoding="utf-8")
+    report = {}
+    found = list(ccfddl.read(Copy(tmp_path), TODAY, report=report))
+    assert [(c.title, c.deadline.isoformat(), c.submit, c.key) for c in found] == [("good 2027", "2027-02-01", "paper", "ai-a-2027")]
+    assert found[0].note == conf.TENTATIVE_NOTE and len(found[0].dates) == 4
+    assert report["editions"]["set_aside"] == 1
+
+
+def test_hci_rounds_are_one_edition_and_one_date_says_nothing(tmp_path):
+    (tmp_path / "conferences").mkdir()
+    row = "- {{title: {t}, year: 2027, link: 'https://e.org', deadline: '{d} 23:59:59', timezone: UTC-12, place: 'Rome, Italy'}}\n"
+    (tmp_path / "conferences" / "e.yml").write_text(
+        row.format(t="E (Round 1)", d="2026-10-01") + row.format(t="E (Round 2)", d="2027-02-01") + row.format(t="E - resubmission only", d="2027-01-15"),
+        encoding="utf-8")
+    found = list(hci_deadlines.read(Copy(tmp_path), TODAY))
+    assert [(c.title, c.deadline.isoformat(), c.submit) for c in found] == [("E 2027", "2027-02-01", None)]
+
+
+def listing(site, title="DIS", day="2027-02-01", start=dt.date(2027, 6, 1), url="https://dis.acm.org/", **more):
+    day = dt.date.fromisoformat(day)
+    return model.Listing(site=site, role="aggregator", key=title, url=f"https://github.com/{site}/{title}{start}", title=f"{title} 2027", listing="event",
+                         deadline=day, official_url=url, event_start=start, kind="conference", submit="paper", area="computing",
+                         dates=[{"date": day.isoformat(), "for": "paper", "track": "regular"}], **more)
+
+
+def test_one_edition_on_two_lists_is_one_record_and_the_first_list_decides():
+    for order in (("hci-deadlines", "ccfddl"), ("ccfddl", "hci-deadlines")):
+        data = model.Dataset()
+        for site in order:
+            data.add(listing(site, title="ACM DIS" if site == "ccfddl" else "DIS", day="2027-02-01" if site == "hci-deadlines" else "2027-02-08"), TODAY)
+        assert len(data.records) == 1 and data.records[0]["deadline"] == "2027-02-01"
+        assert data.records[0]["dates"][0]["date"] == "2027-02-01"
+
+
+def test_the_same_letters_are_not_the_same_congress():
+    data = model.Dataset()
+    data.add(listing("conference-map", "ESOC", url="https://chem.org/"), TODAY)
+    data.add(listing("ccfddl", "ESOC", url="https://stroke.org/", start=dt.date(2027, 5, 1)), TODAY)
+    assert len(data.records) == 2
+
+
+def test_the_next_round_is_not_an_extension():
+    data = model.Dataset()
+    one = listing("ccfddl")
+    data.add(one, TODAY)
+    one.deadline = dt.date(2027, 5, 1)
+    one.dates = one.dates + [{"date": "2027-05-01", "for": "paper", "track": "regular"}]
+    record = data.add(one, dt.date(2027, 2, 2))
+    assert record["deadline"] == "2027-05-01" and not record["extended"] and "previous_deadlines" not in record
+
+
+def test_a_correction_ends_when_the_list_changes():
+    fix = {"deadline": "2027-02-06", "deadline_was": "2027-02-01"}
+    one, later = listing("ccfddl"), listing("ccfddl", day="2027-02-09")
+    conf.correct(one, fix)
+    conf.correct(later, fix)
+    assert (one.deadline.isoformat(), one.dates[0]["date"], later.deadline.isoformat()) == ("2027-02-06", "2027-02-06", "2027-02-09")
+
+
+def test_the_basis_says_which_list_and_needs_the_official_page():
+    data = model.Dataset()
+    record = data.add(listing("ccfddl"), TODAY)
+    verify.verify(data.records, None, {})
+    assert record["verification"] == {"status": "evidence", "signals": [{"source": "curated-list", "site": "ccfddl"}]}
+    assert publish.basis(record) == "curated-list"
+    assert publish.basis({**record, "official_url": None}) is None
+
+
+def test_an_entry_is_found_by_its_acronym():
+    entries = match.load_entries(Path(__file__).resolve().parents[2] / "references" / "journals")
+    assert match.find_conference("DIS 2027", entries) == ("acm-dis", "series")
+    assert match.find_conference("ACM SIGGRAPH 2027", entries) == ("acm-siggraph", "series")
+    assert match.find_conference("XYZ 2027", entries) is None
+
+
+def test_an_address_with_a_document_key_is_not_kept_for_a_date():
+    assert conf.date_page("https://x.org/view?DocumentKey=example") is None
+    assert conf.date_page("https://x.org/dates?id=3") == "https://x.org/dates?id=3"

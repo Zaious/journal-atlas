@@ -30,6 +30,8 @@ import unicodedata
 from dataclasses import dataclass, field
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+from .publish import CURATED
+
 KINDS = ("special-issue", "journal-call", "publication", "book", "prize",
          "summer-school", "workshop", "conference", "other")
 ROLES = ("organizer", "publisher", "aggregator")  # most authoritative first
@@ -166,6 +168,10 @@ class Listing:
     city: str | None = None
     country: str | None = None
     mode: str | None = None          # in-person | online | hybrid
+    area: str | None = None          # one of conferences.AREAS
+    submit: str | None = None        # one of conferences.SUBMITS
+    note: str | None = None          # one line of ours, never the site's text
+    dates: list[dict] = field(default_factory=list)  # every date of the edition (conferences.py)
 
 
 # ---------- records ----------
@@ -208,7 +214,28 @@ def _shared(a: set[str], b: set[str]) -> bool:
     return False
 
 
+def _edition_key(title: str) -> str:
+    return re.sub(r"^(?:(?:acm|ieee|cvf) )+", "", title_key(title))
+
+
+def same_edition(record: dict, listing: Listing) -> bool:
+    """One edition of one conference on two of the lists: the acronym and the
+    year, and the first day or the host of its own site. The acronym alone is
+    not enough: ESOC is a congress of chemists and one of stroke physicians."""
+    if any(s["site"] == listing.site for s in record["sources"]) or _edition_key(record["title"]) != _edition_key(listing.title):
+        return False
+    mine, theirs = (urlsplit(u or "").netloc.removeprefix("www.") for u in (record.get("official_url"), listing.official_url))
+    start = (record.get("event") or {}).get("start")
+    return bool((mine and mine == theirs) or (start and start == _iso(listing.event_start)))
+
+
+def _place(site: str) -> int:
+    return CURATED.index(site) if site in CURATED else 0
+
+
 def same_call(record: dict, listing: Listing) -> bool:
+    if listing.site in CURATED and any(s["site"] in CURATED for s in record["sources"]):
+        return same_edition(record, listing)
     key = title_key(listing.title)
     if title_key(record["title"]) != key:
         return False
@@ -304,15 +331,26 @@ class Dataset:
         # The deadline of the most authoritative source; among equals, the one read last.
         dated = [s for s in record["sources"] if s["deadline"]]
         if dated:
-            top = min(dated, key=lambda s: (_rank(s["role"]), -dt.date.fromisoformat(s["read"]).toordinal(),
+            top = min(dated, key=lambda s: (_rank(s["role"]), _place(s["site"]), -dt.date.fromisoformat(s["read"]).toordinal(),
                                             -dt.date.fromisoformat(s["deadline"]).toordinal()))
             old, new = record["deadline"], top["deadline"]
-            if old and new != old:
+            if old and new != old and any(d["date"] == old for d in listing.dates):
+                pass  # the next round of the same edition, not a later date for the same round
+            elif old and new != old:
                 record.setdefault("previous_deadlines", []).append({"deadline": old, "replaced": day})
                 self.stats["deadline_changed"] += 1
                 if new > old:
                     record["extended"] = True
             record["deadline"] = new
+            if top is source and listing.dates:
+                record.pop("note", None)
+                if listing.note:
+                    record["note"] = listing.note
+                record.update(area=listing.area, submit=listing.submit, dates=listing.dates)
+                if listing.official_url:
+                    record["official_url"] = clean_url(listing.official_url)  # the page that states this date
+        if listing.area and not record.get("area"):
+            record["area"] = listing.area
         if says_extended(listing.title):
             record["extended"] = True
 
@@ -361,7 +399,7 @@ class Dataset:
 
 
 FIELD_ORDER = ("id", "title", "kind", "class", "venue", "venue_rule", "venue_name", "organizer", "series",
-               "deadline", "previous_deadlines", "extended", "status", "topics", "event", "official_url",
+               "deadline", "previous_deadlines", "extended", "status", "submit", "dates", "area", "topics", "event", "official_url",
                "verification", "sources", "note")
 
 

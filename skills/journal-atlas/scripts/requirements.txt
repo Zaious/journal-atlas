@@ -1,1 +1,2 @@
 pyalex>=0.15
+PyYAML>=6.0

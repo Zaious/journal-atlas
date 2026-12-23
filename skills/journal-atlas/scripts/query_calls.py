@@ -33,7 +33,8 @@ one ("philosoph" finds "philosophy"); a shorter one must match exactly, so that
 nearest deadline.
 
 The dataset holds only calls whose venue has an entry, whose journal a national
-register puts at level 1 or above, or whose host is an institution or a society
+register puts at level 1 or above, or whose host is an institution or a society,
+and conferences from three lists that people maintain by hand
 (data/calls-for-papers/README.md). Calls whose deadline has passed on the day of
 the search are left out and counted.
 
@@ -54,13 +55,15 @@ from cfp import official, publish  # noqa: E402
 from cfp.official import dates_in  # noqa: E402,F401  (demo/backend and the tests read it here)
 
 DATA = Path(__file__).resolve().parent / "../../../data/calls-for-papers"
-SITE_NAMES = {"philevents": "PhilEvents", "wikicfp": "WikiCFP", "upenn": "UPenn CFP", "linguistlist": "LINGUIST List"}
+SITE_NAMES = {"philevents": "PhilEvents", "wikicfp": "WikiCFP", "upenn": "UPenn CFP", "linguistlist": "LINGUIST List",
+              "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", "ccfddl": "CCF Deadlines"}
 KINDS = ["special-issue", "journal-call", "publication", "book", "prize", "summer-school", "workshop", "conference", "other"]
 CHECKED = {
     "entry": "its venue has an entry in Journal Atlas",
     "listed-host": "the listing names an institution as host; the host's own site was not seen",
     "register": "its journal is at level 1 or above in a national register (JUFO or the Norwegian Register)",
     "address": "its page is on a site of an institution or a society",
+    "curated-list": "on a list of conferences that people maintain by hand, with the conference's own page; not each date was compared with it",
 }
 
 
@@ -119,7 +122,8 @@ def search(calls: list[dict], today: dt.date, terms: list[str] = (), within_days
         found.append({
             "title": call["title"], "kind": call.get("kind"), "deadline": call["deadline"], "days_left": days,
             "matched": hits, "entry": call.get("venue"), "venue_name": call.get("venue_name"),
-            "organizer": call.get("organizer"),
+            "organizer": call.get("organizer"), "submit": call.get("submit"), "dates": call.get("dates") or [],
+            "area": call.get("area"), "note": call.get("note"),
             "place": ", ".join(p for p in (event.get("city"), event.get("country")) if p) or event.get("mode"),
             "conditions": terms_of, "checked": level, "checked_means": CHECKED.get(level, level), "official_url": call.get("official_url"),
             "sources": [{"name": SITE_NAMES.get(s["site"], s["site"]), "url": s["url"], "read": s.get("read")}
@@ -288,11 +292,27 @@ def official_as_text(calls: list[dict], whole: list[dict], left_out: dict, limit
     return "\n".join(lines)
 
 
+SUBMIT = {"abstract": "an abstract; the list names no paper after it", "paper": "a paper", None: "abstract or paper: the list does not say",
+          "late": "late-breaking or side formats only; the main deadline has passed"}
+STEP = {"abstract": "abstract", "paper": "paper", "optional-paper": "optional paper", None: "date"}
+
+
+def dates_after(call: dict) -> str:
+    """What is due on the deadline and on the dates after it, in brackets."""
+    ahead = [d for d in call["dates"] if d["date"] >= call["deadline"] and d["track"] != "invited"]
+    shown = [f"{STEP[d['for']]}{'' if d['track'] == 'regular' else ' (' + d['track'] + ')'} {d['date']}" for d in ahead[:4]]
+    return f" ({', '.join(shown)}{', ...' if len(ahead) > 4 else ''})"
+
+
 def as_text(found: list[dict], left_out: dict, as_of: str, limit: int) -> str:
     lines = [f"{len(found)} open calls from aggregator sites match" + (f", first {limit} shown" if len(found) > limit else "")
              + f". Data read up to {as_of}."]
     for c in found[:limit]:
         lines += ["", f"- {c['title']}  [{c['kind']}]", f"  Deadline: {c['deadline']} ({c['days_left']} days left)"]
+        if c["dates"]:
+            lines.append(f"  To submit: {SUBMIT[c['submit']]}" + dates_after(c))
+        if c["note"]:
+            lines.append(f"  Note: {c['note']}")
         for label, value in (("Journal", c["venue_name"]), ("Entry", c["entry"]), ("Organizer", c["organizer"]),
                              ("Place", c["place"]), ("Call's own page", c["official_url"] or "not given by the source")):
             if value:
