@@ -340,8 +340,12 @@ class Reading:
         return out
 
 
-def read_answer(raw) -> Reading:
-    """The model's answer to PAPER_SCHEMA as a Reading."""
+_IN_ENGLISH = re.compile(r"英文(?:來|所)?(?:撰寫|寫|稿|投稿|發表)|(?:written|write|manuscript|paper is) in English", re.IGNORECASE)
+
+
+def read_answer(raw, text: str = "") -> Reading:
+    """The model's answer to PAPER_SCHEMA as a Reading. The text itself settles
+    only the unit of a length, when the model names no language."""
     if not isinstance(raw, dict):
         raise providers.ModelError("empty", "extraction did not return an object")
     data = normalise(raw)
@@ -350,7 +354,7 @@ def read_answer(raw) -> Reading:
         old = read_number(unquote(raw["apc_budget"]))
         if old is not None and old is not UNREADABLE:
             data["budget_amount"], data["budget_currency"] = old, "USD"
-    languages = data["manuscript_languages"]
+    languages = data["manuscript_languages"] or (["English"] if _IN_ENGLISH.search(text) else None)
     if (languages and data["character_count"] and data["word_count"] is None
             and not any("chinese" in name.lower() for name in languages)):
         # "7,000 字, written in English": 字 counts the words of an English text.
