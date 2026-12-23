@@ -2667,3 +2667,57 @@ html:lang(zh-Hant) .faq h2 {
     flex-wrap: wrap;
   }
 }
+
+/* Open calls for papers: the list page and the home page's results. */
+.call-list,
+.call-read,
+.call-filters {
+  margin: 0.8rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.call {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.call[hidden] {
+  display: none;
+}
+
+.call > p,
+.panel .call > p {
+  margin: 0.25rem 0 0;
+  font-size: 0.92rem;
+}
+
+.call > .call-title,
+.panel .call > .call-title {
+  margin-top: 0;
+  font-size: 1rem;
+}
+
+.call-deadline time {
+  font-weight: 600;
+}
+
+.call-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+}
+
+.call-ics {
+  min-height: 2.75rem;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.88rem;
+}
+
+.call-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

@@ -51,6 +51,7 @@ PAPER_SCHEMA = {
         "manuscript_languages": {"type": ["array", "null"], "items": {"type": "string"}, "description": "English names of the languages the author will submit the manuscript in, ONLY when the text says so (e.g. \"the paper is in Chinese\", \"I can write in English or French\"); list every one it names. null when the text does not state it. The language the description itself is written in is NOT a statement: do not infer it from that."},
         "multilingual_venues": {"type": ["string", "null"], "description": "What the author wants done with journals that accept English AND other languages, ONLY when the text says so: \"exclude\" if it rules them out, \"last\" if it wants them after the rest, \"include\" if it says they are fine. null when the text is silent."},
         "venue_type": {"type": ["string", "null"], "description": "Which venue types the author will submit to, but ONLY when the text says so: \"journals\" if it rules conferences out (e.g. \"journals only\"), \"conferences\" if it rules journals out, \"either\" if it says both are fine. null when the text is silent. null leaves the constraint unapplied and the interface asks once; do not infer a preference from the subject matter."},
+        "call_topics": {"type": "array", "items": {"type": "string"}, "description": "Labels from the provided list of call labels that the paper's subject falls under, verbatim; empty if none fits"},
         "fields": {"type": "array", "items": {"type": "string"}, "description": "Which curated directories to search. Journals: psychology, hci, philosophy, education, ai-society (AI and technology studies, philosophy and sociology of technology), economics, management (organization studies and management), library-science (library and information science, digital libraries, scientometrics), communication (communication and media studies), sociology, anthropology, political-science, linguistics, game-studies (video-game and games research), cognitive-science, biology, medical, physics, multidisciplinary, qualitative-methods. Conferences (include these whenever conference proceedings are a plausible venue, which for HCI/ML/NLP work they usually are): conferences/hci, conferences/ml, conferences/nlp, conferences/data-mining. Prefer listing several over guessing one, and leave empty to search everything — a directory you omit is never seen by the user."},
     },
     "required": ["topics", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
@@ -243,6 +244,7 @@ _READERS = {
     "manuscript_languages": read_languages,
     "multilingual_venues": read_multilingual,
     "venue_type": read_venue_type,
+    "call_topics": read_list,
     "fields": read_list,
 }
 assert set(_READERS) == set(PAPER_SCHEMA["properties"])
@@ -297,6 +299,7 @@ class Reading:
     budget: dict | None = None              # money.read_budget()
     method_as_written: str | None = None
     stated: set[str] = field(default_factory=set)  # fields the text gave a value for
+    call_topics: list[str] = field(default_factory=list)  # calls.LABELS, lower case
 
     def applied(self) -> list[dict]:
         """Every attribute read from the text that affects the result. `fields`
@@ -361,4 +364,5 @@ def read_answer(raw) -> Reading:
     })
     return Reading(paper, data["venue_type"], budget,
                    data["methodology_as_written"] or data["methodology"],
-                   {k for k, v in data.items() if v is not None})
+                   {k for k, v in data.items() if v is not None},
+                   [t.lower() for t in data["call_topics"] or []])

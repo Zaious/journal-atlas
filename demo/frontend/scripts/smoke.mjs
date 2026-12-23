@@ -43,7 +43,7 @@ async function get(url) {
 
 // Every page in both languages. The Chinese ones live under /zh-hant/ and must
 // say so in <html lang> and point back at their English counterpart.
-const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/privacy/", "/status/", "/boards/"];
+const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/privacy/", "/status/", "/boards/", "/calls/"];
 for (const lang of ["en", "zh-Hant"]) {
   for (const page of PAGES) {
     const path = lang === "en" ? page : `/zh-hant${page}`;
@@ -138,6 +138,20 @@ if (boardEntry) {
 } else {
   check("/boards/ links an entry page with a board", false, "no /journals/<slug>/#editorial-board link found");
 }
+
+// Open calls (src/calls-page.tsx): the page and the file the home page reads
+// hold the same number of calls.
+const callsPage = await get(base + "/calls/");
+const listed = (callsPage.text.match(/data-ics="/g) ?? []).length;
+const callsData = await get(base + "/calls/data.json");
+let records = -1;
+try {
+  records = JSON.parse(callsData.text).calls.length;
+} catch {
+  /* reported below */
+}
+check("/calls/ lists calls, and /calls/data.json holds the same ones", listed > 0 && listed === records, `${listed} on the page, ${records} in the file`);
+check("/calls/ loads its filter", callsPage.text.includes('<script src="/calls.js" defer></script>') && (await get(base + "/calls.js")).r?.status === 200);
 
 const llms = await get(base + "/llms.txt");
 check("/llms.txt is plain text starting with an H1", llms.r?.status === 200 && /^# /.test(llms.text), llms.r ? `${llms.r.status} ${llms.r.headers.get("content-type")}` : "no response");

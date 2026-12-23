@@ -92,9 +92,9 @@ export interface ShotFacts {
   date: string;
 }
 
-/** What the visitor starts from; the API's `start`. */
-export type StartingPoint = "paper" | "direction";
-export const STARTING_POINTS: StartingPoint[] = ["paper", "direction"];
+/** What the visitor starts from: the API's `start`, or a search for open calls (/api/calls). */
+export type StartingPoint = "paper" | "direction" | "calls";
+export const STARTING_POINTS: StartingPoint[] = ["paper", "direction", "calls"];
 
 /** The words that change with the starting point. The box itself does not. */
 interface StartText {
@@ -147,6 +147,7 @@ export interface HomeText {
   paperNote: (provider: string | null, advice: string) => ReactNode;
   working: string;
   findJournal: string;
+  findCalls: string;
   noscript: string;
   recommendationReady: string;
   readHeading: string;
@@ -454,6 +455,12 @@ export const HOME: Record<Lang, HomeText> = {
           "e.g. How people come to trust, or stop trusting, AI tools at work. Nothing written yet; I want to see where this kind of research is published.",
         advice: "A sentence or two is enough.",
       },
+      calls: {
+        choice: "I want open calls",
+        label: "The calls you are looking for",
+        placeholder: "e.g. Conferences on philosophy of mind or AI ethics with a deadline before the end of March.",
+        advice: "Name a subject, and a kind or a deadline if you have one.",
+      },
     },
     paperNote: (provider, advice) => (
       <>
@@ -464,6 +471,7 @@ export const HOME: Record<Lang, HomeText> = {
     ),
     working: "Working…",
     findJournal: "Find where to submit",
+    findCalls: "Find open calls",
     noscript:
       "The recommender needs JavaScript. The knowledge base itself is plain Markdown in the repository.",
     recommendationReady: "Recommendation ready",
@@ -750,6 +758,12 @@ export const HOME: Record<Lang, HomeText> = {
         placeholder: "例如：人在工作中怎麼開始信任、或不再信任 AI 工具。還沒動筆，想知道這類研究都發表在哪裡。",
         advice: "寫一兩句就夠。",
       },
+      calls: {
+        choice: "我想找徵稿",
+        label: "你想找的徵稿",
+        placeholder: "例如：三月底前截止、關於心靈哲學或 AI 倫理的研討會。",
+        advice: "寫出主題；有想要的類型或截止日也可以寫。",
+      },
     },
     paperNote: (provider, advice) => (
       <>
@@ -759,6 +773,7 @@ export const HOME: Record<Lang, HomeText> = {
     ),
     working: "處理中…",
     findJournal: "找投稿的地方",
+    findCalls: "找徵稿",
     noscript: "推薦功能需要 JavaScript。知識庫本身是儲存庫裡的純 Markdown。",
     recommendationReady: "推薦已就緒",
     readHeading: "我從你的描述讀到的內容",

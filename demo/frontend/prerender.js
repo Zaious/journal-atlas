@@ -26,6 +26,9 @@
  *                              no <script>: nothing on them runs in the browser;
  *                              with the venue's editorial board where
  *                              data/editorial-boards/ has one (src/boards.tsx)
+ *   dist/calls/, dist/zh-hant/calls/, dist/calls/data.json
+ *                              open calls for papers, from
+ *                              data/calls-for-papers/ (src/calls-page.tsx)
  *   dist/boards/, dist/zh-hant/boards/
  *                              who sits on more than one of those boards, from
  *                              people-index.json; no <script> either
@@ -57,7 +60,7 @@ const emailOff = (html) =>
   html.replace(/<a href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g, (link) => `<!--email_off-->${link}<!--/email_off-->`);
 const SEO_MARKER = "<!--seo-->";
 
-const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage } = await import(
+const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage, publicCalls, callsPage, renderCallsPage } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -251,6 +254,36 @@ for (const lang of LANGS) {
   generated.push(page);
 }
 console.log(`prerender: ${withBoard} entry pages with an editorial board; the cross-board page lists ${boards.multi.length} people`);
+
+// ---------- calls for papers ----------
+
+const readCalls = async (file) => JSON.parse(await readFile(join(REPO, "data/calls-for-papers", file), "utf8"));
+const calls = publicCalls(await readCalls("calls.json"));
+const callSources = (await readCalls("sources.json")).sources.filter((s) => s.status === "read");
+const unnamed = calls.data.calls.flatMap((c) => c.sources).find((s) => !callSources.some((k) => k.site === s.site));
+if (unnamed) {
+  console.error(`prerender: a call names the source "${unnamed.site}", which sources.json does not list as read`);
+  process.exit(1);
+}
+for (const lang of LANGS) {
+  const page = callsPage(lang, calls.data.asOf);
+  const file = outFile(page);
+  const body = emailOff(renderCallsPage(page, calls.data, calls.unchecked, callSources));
+  await mkdir(dirname(file), { recursive: true });
+  await writeFile(
+    file,
+    staticTemplate
+      .replace('<html lang="en">', `<html lang="${LANG_TAG[lang]}">`)
+      .replace("</head>", '<script src="/calls.js" defer></script></head>')
+      .replace(SEO_MARKER, headTags(page))
+      // A function: a "$" in a title must not be read as a pattern.
+      .replace(EMPTY_ROOT, () => `<div id="root">${body}</div>`),
+  );
+  generated.push(page);
+}
+await writeFile(join(DIST, "calls", "data.json"), JSON.stringify(calls.data));
+console.log(`prerender: ${calls.data.calls.length} open calls for papers; ${calls.unchecked} more have nothing checked and are only counted`);
+
 const newest = [...dates.values()].sort().at(-1) ?? null;
 const index = indexPage(newest);
 // The one static page with a script: a filter over the list it already holds.

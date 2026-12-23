@@ -30,6 +30,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 from typing import AsyncIterator, Protocol
 
 
@@ -344,6 +345,25 @@ DEFAULTS = {
 }
 
 KEY_ENV = {"anthropic": "ANTHROPIC_API_KEY", "gemini": "GEMINI_API_KEY"}
+
+
+# The model that reads a search for calls when that search has a key of its own.
+CALLS_MODEL_DEFAULT = "claude-haiku-5-5"
+
+
+def build_calls_provider(timeout: float, max_retries: int) -> Provider | None:
+    """The provider for the calls search when CALLS_ANTHROPIC_API_KEY is set,
+    else None: the search then uses the main provider and its extraction model."""
+    api_key = os.environ.get("CALLS_ANTHROPIC_API_KEY")
+    if not api_key:
+        return None
+    model = os.environ.get("CALLS_MODEL") or CALLS_MODEL_DEFAULT
+    try:
+        return AnthropicProvider(api_key, model, model, timeout, max_retries)
+    except ImportError as exc:
+        print(f"warning: CALLS_ANTHROPIC_API_KEY is set but the anthropic SDK is not installed: {exc}",
+              file=sys.stderr)
+        return None
 
 
 def build_provider(timeout: float, max_retries: int) -> tuple[Provider | None, str | None]:

@@ -101,6 +101,6 @@ def test_starting_points_are_counted_without_content(monkeypatch, tmp_path):
     recommend(monkeypatch, Fake(NLP), start="direction", skip_clarify=True)
     recommend(monkeypatch, Fake(NLP), skip_clarify=True)
     recommend(monkeypatch, Fake(NLP), skip_clarify=True)
-    assert usage.UsageCounter(path).snapshot()["days"][-1]["starts"] == {"paper": 2, "direction": 1}
+    assert usage.UsageCounter(path).snapshot()["days"][-1]["starts"] == {"paper": 2, "direction": 1, "calls": 0}
     with pytest.raises(ValueError):
         main.USAGE.record("completed", start="my secret paper")

@@ -36,6 +36,16 @@ deterministically and without an LLM call. Guessing is what
 produced the worst bug this pipeline has had: an unstated IRB read as "no
 IRB" eliminated 33 journals for a theoretical paper, invisibly.
 
+**A third one finds open calls for papers.** `POST /api/calls` sends one sentence
+to the small model, which returns subject labels, title words, kinds and dates;
+[`backend/calls.py`](backend/calls.py) matches them against
+[`data/calls-for-papers/`](../data/calls-for-papers/README.md) and answers with
+ids. The records are in the site's own `/calls/data.json`, and `/calls/` lists
+them with filters that need no model, which is also what the page offers when the
+model is unavailable. A recommendation shows a few related calls below its
+candidates; calls are never scored or ranked with them. `CALLS_ANTHROPIC_API_KEY`
+and `CALLS_MODEL` give this search a key and model of its own.
+
 1. **Extract** (cheap model, schema-constrained) — freeform text → the same `Paper`
    dataclass `fit_score.py` scores against. Topic phrasing is guided by
    [`topic_vocabulary.json`](backend/topic_vocabulary.json) (built by

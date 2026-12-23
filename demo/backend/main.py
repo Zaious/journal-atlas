@@ -63,6 +63,7 @@ import fit_score  # noqa: E402
 
 # Local modules, imported after sys.path is set.
 import bodylimit  # noqa: E402
+import calls  # noqa: E402
 import contribute  # noqa: E402
 import corpus  # noqa: E402
 import explain  # noqa: E402
@@ -124,6 +125,10 @@ MAX_RETRIES = 2
 # selected by LLM_PROVIDER, defaults to gemini. Built once at import so a
 # missing key or SDK surfaces in /api/health rather than on first request.
 PROVIDER, PROVIDER_ERROR = providers.build_provider(REQUEST_TIMEOUT_SECONDS, MAX_RETRIES)
+# Reads the sentences people type to find a call for papers. With a key of its
+# own it can run out, or be stopped, without the recommender and the other way
+# round; without one it is the provider above.
+CALLS_PROVIDER = providers.build_calls_provider(REQUEST_TIMEOUT_SECONDS, MAX_RETRIES)
 
 
 @contextlib.asynccontextmanager
@@ -300,11 +305,17 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
         + "\n".join(METHOD_VOCABULARY) + "\n\n"
         if METHOD_VOCABULARY else ""
     )
+    calls_guidance = (
+        "For `call_topics`: open calls for papers are filed under the labels below. "
+        "Copy every label that the paper's own subject falls under, and none that is only "
+        "loosely related.\n\nCall labels:\n" + "\n".join(calls.LABELS) + "\n\n"
+        if calls.LABELS else ""
+    )
     return (
         "Extract structured attributes from this paper description for an "
         "academic-journal-matching tool. Do not invent facts not implied by "
         "the text — leave arrays empty / booleans at their conservative "
-        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}"
+        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}{calls_guidance}"
         + (DIRECTION_RULE if start == "direction" else "") + f"{providers.PAPER_FOLLOWS}{freeform_text}"
     )
 
@@ -925,7 +936,9 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
 
     found, cards, prompt = await asyncio.to_thread(screen_and_describe)
     state["top_field"] = _field_of(found.candidates[0].path) if found.candidates else None
+    related = calls.related(reading.call_topics, [c["slug"] for c in cards], venue_type)
     yield _event("stage", {"stage": "screening", "status": "done", "candidates": cards,
+                           "calls": related,
                            "left_out_for_language": found.left_out_for_language,
                            "left_out": found.left_out})
 
@@ -964,7 +977,7 @@ SSE_HEADERS = {
     "Connection": "keep-alive",
 }
 
-def _rate_limited(request: Request, followup: bool = False, start: StartingPoint = "paper") -> JSONResponse | None:
+def _rate_limited(request: Request, followup: bool = False, start: str = "paper") -> JSONResponse | None:
     """429 with a plain explanation, or None to proceed.
 
     Returned as JSON rather than as an SSE `error` event because the refusal
@@ -988,6 +1001,38 @@ async def recommend(req: RecommendRequest, request: Request):
         return limited
     return StreamingResponse(sse_recommend(req), media_type="text/event-stream",
                              headers=SSE_HEADERS)
+
+
+# ---------- Calls for papers ----------
+
+class CallsRequest(BaseModel):
+    query: str = Field(min_length=1, max_length=MAX_DESCRIPTION_CHARS)
+
+
+@app.post("/api/calls")
+async def find_calls(req: CallsRequest, request: Request):
+    """Open calls that fit a sentence, as ids of /calls/data.json on the site.
+
+    It counts as one search. When the sentence cannot be read the page falls
+    back to its filters, so every failure answers with a code and never with a
+    list that looks like a result."""
+    limited = _rate_limited(request, start="calls")
+    if limited is not None:
+        return limited
+    provider = CALLS_PROVIDER or PROVIDER
+    outcome = "error"
+    try:
+        if provider is None:
+            return JSONResponse(status_code=503, content={"code": "config", "message": PROVIDER_ERROR})
+        query = calls.read_query(await provider.extract(calls.query_prompt(req.query), calls.QUERY_SCHEMA))
+        ids = calls.find(query)
+        outcome = "completed" if ids else "no_candidates"
+        return {"ids": ids, "read": query}
+    except Exception as exc:
+        code, message = provider_failure(exc, "reading your sentence")
+        return JSONResponse(status_code=503, content={"code": code, "message": message})
+    finally:
+        USAGE.record(outcome, start="calls")
 
 
 def build_followup_prompt(req: FollowupRequest) -> str:
