@@ -155,7 +155,7 @@ def test_the_file_holds_only_the_closed_sets(tmp_path):
     usage.UsageCounter(path).record("completed", "psychology")
     stored = json.loads(path.read_text(encoding="utf-8"))
     assert set(stored) == {"since", "days"}
-    assert set(stored["days"][TODAY]) == {"outcomes", "top_field", "followups", "followups_refused"}
+    assert set(stored["days"][TODAY]) == {"outcomes", "top_field", "starts", "followups", "followups_refused"}
 
 
 def test_a_tampered_or_damaged_file_cannot_put_text_into_the_output(tmp_path):

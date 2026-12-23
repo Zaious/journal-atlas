@@ -92,6 +92,18 @@ export interface ShotFacts {
   date: string;
 }
 
+/** What the visitor starts from; the API's `start`. */
+export type StartingPoint = "paper" | "direction";
+export const STARTING_POINTS: StartingPoint[] = ["paper", "direction"];
+
+/** The words that change with the starting point. The box itself does not. */
+interface StartText {
+  choice: string;
+  label: string;
+  placeholder: string;
+  advice: string;
+}
+
 export interface HomeText {
   // ---- hero ----
   kicker: string;
@@ -130,9 +142,9 @@ export interface HomeText {
   // ---- the tool ----
   stageLabels: (total: number | null) => Record<StageName, string>;
   stageState: Record<StageStatus, string>;
-  paperLabel: string;
-  paperPlaceholder: string;
-  paperNote: (provider: string | null) => ReactNode;
+  startLegend: string;
+  start: Record<StartingPoint, StartText>;
+  paperNote: (provider: string | null, advice: string) => ReactNode;
   working: string;
   findJournal: string;
   noscript: string;
@@ -141,11 +153,6 @@ export interface HomeText {
   topics: string;
   methodology: string;
   sensitive: string;
-  clarifyHeading: string;
-  clarifyAnswersLabel: string;
-  clarifyPlaceholder: string;
-  clarifyAnswer: string;
-  clarifySkip: string;
   candidatesHeading: (n: number) => string;
   topicMatchHeading: string;
   noTopicMatchHeading: string;
@@ -173,10 +180,10 @@ export interface HomeText {
 
 export const HOME: Record<Lang, HomeText> = {
   en: {
-    kicker: "Free journal finder · Open source",
-    heroTitle: "Where your paper fits, and how sure we are.",
+    kicker: "Free venue finder · Open source",
+    heroTitle: "Find where to submit, and see how sure we are.",
     heroSub:
-      "Describe your paper. Journal Atlas ranks journals and conferences from an open knowledge base and shows, for each one, how much of what it says is evidenced. No account, no install.",
+      "Bring an abstract, or just a direction you want to work in. Journal Atlas lists journals and conferences from an open knowledge base and shows, for each one, how much of what it says is evidenced. No account, no install.",
     installCta: "Install the skill",
     paperLink: (
       <>
@@ -426,23 +433,37 @@ export const HOME: Record<Lang, HomeText> = {
       </>
     ),
     stageLabels: (total) => ({
-      parsing: "Reading your paper",
+      parsing: "Reading your text",
       screening: total ? `Screening ${total} entries` : "Screening the knowledge base",
       synthesis: "Writing your recommendation",
     }),
     stageState: { pending: "waiting", active: "in progress", done: "done", failed: "stopped" },
-    paperLabel: "Your paper",
-    paperPlaceholder:
-      "e.g. A survey of how graduate students choose and use reference managers, with follow-up interviews. About 7,000 words, no budget for open-access fees, discloses AI-assisted copyediting…",
-    paperNote: (provider) => (
+    startLegend: "What do you have?",
+    start: {
+      paper: {
+        choice: "I have a paper",
+        label: "Your paper",
+        placeholder:
+          "e.g. A survey of how graduate students choose and use reference managers, with follow-up interviews. About 7,000 words, no budget for open-access fees, discloses AI-assisted copyediting…",
+        advice: "Paste an abstract, not a manuscript that is under review.",
+      },
+      direction: {
+        choice: "I only have a direction",
+        label: "The direction you have in mind",
+        placeholder:
+          "e.g. How people come to trust, or stop trusting, AI tools at work. Nothing written yet; I want to see where this kind of research is published.",
+        advice: "A sentence or two is enough.",
+      },
+    },
+    paperNote: (provider, advice) => (
       <>
         What you paste is sent to a language-model provider
-        {provider ? ` (currently ${provider})` : ""} to be read, and this site does not save it. Paste an abstract,
-        not a manuscript that is under review. <a href="/privacy/">What happens to it</a>.
+        {provider ? ` (currently ${provider})` : ""} to be read, and this site does not save it. {advice}{" "}
+        <a href="/privacy/">What happens to it</a>.
       </>
     ),
     working: "Working…",
-    findJournal: "Find my journal",
+    findJournal: "Find where to submit",
     noscript:
       "The recommender needs JavaScript. The knowledge base itself is plain Markdown in the repository.",
     recommendationReady: "Recommendation ready",
@@ -450,11 +471,6 @@ export const HOME: Record<Lang, HomeText> = {
     topics: "Topics:",
     methodology: "Methodology:",
     sensitive: "Flagged sensitive content:",
-    clarifyHeading: "A couple of questions first",
-    clarifyAnswersLabel: "Your answers",
-    clarifyPlaceholder: "e.g. no budget at all; about 8,000 words; conferences are fine too",
-    clarifyAnswer: "Answer and search",
-    clarifySkip: "Skip — search anyway",
     candidatesHeading: (n) => `Top ${n} candidates after screening`,
     topicMatchHeading: "Topic match",
     noTopicMatchHeading: "No topic match found: listed on other criteria",
@@ -484,10 +500,10 @@ export const HOME: Record<Lang, HomeText> = {
   },
 
   "zh-Hant": {
-    kicker: "免費選期刊工具 · 開源",
-    heroTitle: "你的論文該投哪裡，以及我們有多確定。",
+    kicker: "免費找投稿去處 · 開源",
+    heroTitle: "找到投稿的地方，也看得到我們有多確定。",
     heroSub:
-      "描述你的論文。Journal Atlas 從一份開放知識庫排出期刊與研討會，並為每一個標示它所說的內容有多少有證據。免註冊、免安裝。",
+      "有稿子就貼摘要，還沒有題目就寫想做的方向。Journal Atlas 從一份開放知識庫列出期刊與研討會，並標明每一個有多少依據。免註冊、免安裝。",
     installCta: "安裝 skill",
     paperLink: (
       <>
@@ -714,33 +730,41 @@ export const HOME: Record<Lang, HomeText> = {
       </>
     ),
     stageLabels: (total) => ({
-      parsing: "讀取你的論文",
+      parsing: "讀取你寫的內容",
       screening: total ? `篩選 ${total} 筆條目` : "篩選知識庫",
       synthesis: "撰寫你的推薦",
     }),
     stageState: { pending: "等待中", active: "進行中", done: "完成", failed: "已中止" },
-    paperLabel: "你的論文",
-    paperPlaceholder:
-      "例如：一項關於研究生如何選擇與使用書目管理工具的問卷研究，並附追蹤訪談。約 7,000 字，沒有開放近用費用的預算，並揭露使用 AI 輔助文字編修…",
-    paperNote: (provider) => (
+    startLegend: "你手上有什麼？",
+    start: {
+      paper: {
+        choice: "我有稿子",
+        label: "你的論文",
+        placeholder:
+          "例如：一項關於研究生如何選擇與使用書目管理工具的問卷研究，並附追蹤訪談。約 7,000 字，沒有開放近用費用的預算，並揭露使用 AI 輔助文字編修…",
+        advice: "請貼摘要，不要貼審查中的稿件。",
+      },
+      direction: {
+        choice: "我只有方向",
+        label: "你想做的方向",
+        placeholder: "例如：人在工作中怎麼開始信任、或不再信任 AI 工具。還沒動筆，想知道這類研究都發表在哪裡。",
+        advice: "寫一兩句就夠。",
+      },
+    },
+    paperNote: (provider, advice) => (
       <>
-        你貼上的內容會送到語言模型供應商{provider ? `（目前為 ${provider}）` : ""}閱讀，本站不會儲存。請貼摘要，不要貼審查中的稿件。{" "}
+        你貼上的內容會送到語言模型供應商{provider ? `（目前為 ${provider}）` : ""}閱讀，本站不會儲存。{advice}{" "}
         <a href={localePath("zh-Hant", "/privacy/")}>它會被怎麼處理</a>。
       </>
     ),
     working: "處理中…",
-    findJournal: "找我的期刊",
+    findJournal: "找投稿的地方",
     noscript: "推薦功能需要 JavaScript。知識庫本身是儲存庫裡的純 Markdown。",
     recommendationReady: "推薦已就緒",
     readHeading: "我從你的描述讀到的內容",
     topics: "主題：",
     methodology: "方法：",
     sensitive: "標記的敏感內容：",
-    clarifyHeading: "先問幾個問題",
-    clarifyAnswersLabel: "你的回答",
-    clarifyPlaceholder: "例如：完全沒有預算；約 8,000 字；研討會也可以",
-    clarifyAnswer: "回答並搜尋",
-    clarifySkip: "略過——直接搜尋",
     candidatesHeading: (n) => `篩選後的前 ${n} 名候選`,
     topicMatchHeading: "主題相符",
     noTopicMatchHeading: "主題對不上或沒有主題資料，依其他條件列出",

@@ -10,6 +10,7 @@ That is all this module records, and it is deliberately narrow:
 * For searches that reached a ranking: the field directory of the best match
   (``psychology``, ``philosophy`` ...), which is one of about a dozen values the
   corpus itself defines, never free text.
+* Which of the page's starting points was chosen (see STARTS).
 * How many follow-up questions were asked, and how many were refused by a limit.
 
 It never sees an address, a header, a user agent, or any part of what was
@@ -45,6 +46,9 @@ OUTCOMES = (
     "refused",        # turned away by the rate or daily limit
     "abandoned",      # the visitor left before the stream ended
 )
+
+# What the visitor said they start from.
+STARTS = ("paper", "direction")
 
 KEEP_DAYS = 30
 _FIELD_MAX_LEN = 40
@@ -122,7 +126,8 @@ class UsageCounter:
             for name, n in _table(b.get("top_field")).items():
                 if _closed_name(name):
                     fields[name] = _count(n)
-            self._days[key] = {"outcomes": +outcomes, "top_field": +fields,
+            starts = Counter({s: _count(_table(b.get("starts")).get(s)) for s in STARTS})
+            self._days[key] = {"outcomes": +outcomes, "top_field": +fields, "starts": +starts,
                                "followups": _count(b.get("followups")),
                                "followups_refused": _count(b.get("followups_refused"))}
         self._prune(time.time())
@@ -142,6 +147,7 @@ class UsageCounter:
         data = {
             "since": self._since,
             "days": {k: {"outcomes": dict(b["outcomes"]), "top_field": dict(b["top_field"]),
+                         "starts": dict(b["starts"]),
                          "followups": b["followups"],
                          "followups_refused": b["followups_refused"]} for k, b in self._days.items()},
         }
@@ -158,19 +164,23 @@ class UsageCounter:
         day = _day(now)
         bucket = self._days.get(day)
         if bucket is None:
-            bucket = {"outcomes": Counter(), "top_field": Counter(), "followups": 0,
+            bucket = {"outcomes": Counter(), "top_field": Counter(), "starts": Counter(), "followups": 0,
                       "followups_refused": 0}
             self._days[day] = bucket
             self._prune(now)
         return bucket
 
-    def record(self, outcome: str, top_field: str | None = None, now: float | None = None) -> None:
+    def record(self, outcome: str, top_field: str | None = None, now: float | None = None,
+               start: str = "paper") -> None:
         if outcome not in OUTCOMES:
             raise ValueError(f"unknown outcome {outcome!r}")
+        if start not in STARTS:
+            raise ValueError("unknown starting point")
         now = time.time() if now is None else now
         with self._lock:
             bucket = self._bucket(now)
             bucket["outcomes"][outcome] += 1
+            bucket["starts"][start] += 1
             if top_field and len(top_field) <= _FIELD_MAX_LEN:
                 bucket["top_field"][top_field] += 1
             self._save()
@@ -195,6 +205,8 @@ class UsageCounter:
                     "searches": sum(b["outcomes"].values()),
                     "outcomes": {o: b["outcomes"].get(o, 0) for o in OUTCOMES},
                     "top_field": dict(b["top_field"].most_common()),
+                    # Counted since 2026-12-23: earlier days show zeros.
+                    "starts": {s: b["starts"].get(s, 0) for s in STARTS},
                     "followups": b["followups"],
                     "followups_refused": b["followups_refused"],
                 })
