@@ -114,7 +114,7 @@ def test_no_cap():
 def test_the_ledger_survives_a_restart_and_holds_only_amounts(tmp_path):
     path = tmp_path / "spend.json"
     spend.Ledger(10, path).add(1.5, JAN_1)
-    assert set(json.loads(path.read_text())) == {"month", "usd", "day", "day_usd", "average"}
+    assert set(json.loads(path.read_text())) == {"month", "usd", "day", "day_usd", "per_search", "least_left", "cap"}
     assert spend.Ledger(10, path).snapshot(JAN_1)["left_share"] == 0.85
 
 
@@ -127,6 +127,47 @@ def test_a_damaged_ledger_stops_spending_and_is_left_alone(tmp_path, text):
     assert ledger.refusal().code == "budget_month"
     ledger.add(1)
     assert path.read_text() == text
+
+
+def test_the_number_left_never_goes_up_within_a_month(tmp_path):
+    path = tmp_path / "spend.json"
+    ledger = spend.Ledger(100, path, first_guess=0.11)
+    seen = [ledger.snapshot(JAN_1)["left"]]
+    for _ in range(40):  # searches much cheaper than the guess
+        ledger.add(0.02, JAN_1)
+        ledger.learn(0.02)
+        seen.append(ledger.snapshot(JAN_1)["left"])
+    assert seen == sorted(seen, reverse=True) and seen[0] == 909
+    # Not after a restart either; the next month starts from what was measured.
+    assert spend.Ledger(100, path).snapshot(JAN_1)["left"] == seen[-1]
+    assert spend.Ledger(100, path).snapshot(JAN_1 + 31 * DAY)["left"] > 909
+    # A cap that was changed is a new count.
+    assert spend.Ledger(200, path).snapshot(JAN_1)["left"] > 909
+
+
+def test_the_number_left_does_fall_as_money_is_spent():
+    ledger = spend.Ledger(100)
+    before = ledger.snapshot(JAN_1)["left"]
+    ledger.add(1, JAN_1)
+    assert ledger.snapshot(JAN_1)["left"] < before
+
+
+def test_searches_still_running_do_not_leave_the_number_at_zero():
+    ledger = spend.Ledger(1)
+    holds = [ledger.hold(JAN_1) for _ in range(5)]
+    assert ledger.snapshot(JAN_1)["left"] == 0
+    for token in holds:
+        ledger.release(token)
+    assert ledger.snapshot(JAN_1)["left"] == int(1 / spend.FIRST_GUESS)
+
+
+def test_a_ledger_from_before_keeps_its_amounts_and_drops_its_average(tmp_path):
+    path = tmp_path / "spend.json"
+    path.write_text('{"month": "2027-01", "usd": 0.5, "day": "2027-01-01", "day_usd": 0.25, "average": 0.1067}')
+    ledger = spend.Ledger(100, path)
+    assert (ledger._state["usd"], ledger._state["day_usd"]) == (0.5, 0.25)
+    assert ledger.snapshot(JAN_1)["left"] == int(99.5 / spend.FIRST_GUESS)
+    assert json.loads(path.read_text())["usd"] == 0.5
 
 
 def test_a_budget_that_is_not_a_number_keeps_the_default(monkeypatch):
@@ -143,7 +184,7 @@ def test_a_budget_that_is_not_a_number_keeps_the_default(monkeypatch):
 def test_a_search_and_a_follow_up_are_paid_from_the_same_ledger(monkeypatch):
     recommend(monkeypatch, Metered())
     assert main.LEDGER._state["usd"] == pytest.approx(SEARCH)
-    assert main.LEDGER._state["average"] == pytest.approx(0.11 + (SEARCH - 0.11) * 0.1)
+    assert main.LEDGER._state["per_search"] == pytest.approx(spend.FIRST_GUESS + (SEARCH - spend.FIRST_GUESS) * 0.1)
     TestClient(main.app).post("/api/followup", json=FOLLOWUP)
     assert main.LEDGER._state["usd"] == pytest.approx(SEARCH + 0.09)
     assert not main.LEDGER._holds
@@ -189,7 +230,7 @@ def test_without_its_own_key_the_calls_search_pays_from_the_shared_ledger(monkey
     TestClient(main.app).post("/api/calls", json={"query": "x"})
     assert main.LEDGER._state["usd"] == pytest.approx(0.00125) and main.CALLS_LEDGER._state["usd"] == 0
     # A cheap calls search does not change what a recommendation is expected to cost.
-    assert main.LEDGER._state["average"] == spend.FIRST_GUESS
+    assert main.LEDGER._state["per_search"] == spend.FIRST_GUESS
 
 
 def test_a_provider_that_reports_no_usage_has_no_meter(monkeypatch):
