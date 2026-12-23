@@ -2844,6 +2844,18 @@ html:lang(zh-Hant) .faq h2 {
   color: var(--on-accent);
 }
 
+.call-rest {
+  padding: 0 0 0.9rem;
+}
+
+.call-rest button {
+  width: 100%;
+  min-height: 2.75rem;
+  margin: 0;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
 #calls-none button,
 #calls-next {
   min-height: 2.75rem;

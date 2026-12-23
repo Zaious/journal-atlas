@@ -71,8 +71,9 @@ function WhatToSend({ submit }: { submit: Submit | null }) {
   );
 }
 
-/** What public/calls.js filters by. */
-const filterData = (terms: Terms | null | undefined, area: Area | null, submit?: Submit | null) => ({
+/** What public/calls.js filters by, and the journal whose calls it folds together. */
+const filterData = (terms: Terms | null | undefined, area: Area | null, submit?: Submit | null, journal?: string | null) => ({
+  "data-j": journal ?? undefined,
   "data-a": area ?? "",
   "data-s": submit ?? "",
   "data-p": terms?.publisher ?? "",
@@ -86,7 +87,7 @@ function SpecialIssue({ call }: { call: EntryCall }) {
   const page = `${JOURNALS_PATH}${call.entry}/`;
   const url = call.urls[0] ?? SITE.url + page;
   return (
-    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms))}>
+    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms), null, call.venue)}>
       <p className="call-title">
         <strong lang="en">{call.title}</strong>
       </p>
@@ -122,7 +123,7 @@ export function CallItem({ call }: { call: Call }) {
   const event = [call.organizer, call.place, call.mode && t.modes[call.mode], dates].filter(Boolean).join(" · ");
   const venue = call.venueName && !call.title.includes(call.venueName) ? call.venueName : null;
   return (
-    <li className="call" data-d={call.deadline} {...filterData(call.terms, call.area, call.submit)}>
+    <li className="call" data-d={call.deadline} {...filterData(call.terms, call.area, call.submit, call.kind === "journal" ? call.venueName : null)}>
       <p className="call-title">
         <span className="entry-tier">{t.kinds[call.kind]}</span> <strong lang="en">{call.title}</strong>
       </p>

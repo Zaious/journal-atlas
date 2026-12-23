@@ -40,6 +40,9 @@ interface Words {
   clear: string;
   /** `{n}`: how many calls are not shown yet. */
   showMore: string;
+  /** Under two calls of one journal: the rest of its calls. */
+  rest: string;
+  fold: string;
   howHead: string;
   shown: ReactNode;
   noVerdict: string;
@@ -85,6 +88,8 @@ const WORDS: Record<Lang, Words> = {
     },
     clear: "Clear the filters",
     showMore: "Show more ({n} left)",
+    rest: "{journal}: show {n} more",
+    fold: "{journal}: hide {n}",
     howHead: "What is listed, and what is not",
     shown: (
       <>
@@ -129,6 +134,8 @@ const WORDS: Record<Lang, Words> = {
     },
     clear: "清除篩選條件",
     showMore: "顯示更多（還有 {n} 筆）",
+    rest: "{journal} 另有 {n} 筆，展開",
+    fold: "收起 {journal} 的 {n} 筆",
     howHead: "哪些列出來，哪些沒有",
     shown: (
       <>
@@ -186,7 +193,7 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
               </button>
             ))}
           </div>
-          <form className="index-filter" id="calls-filter" role="search" aria-label={w.filter} data-count={w.count} data-left={t.daysLeft("{n}")} data-today={t.daysLeft(0)} hidden>
+          <form className="index-filter" id="calls-filter" role="search" aria-label={w.filter} data-count={w.count} data-left={t.daysLeft("{n}")} data-today={t.daysLeft(0)} data-rest={w.rest} data-fold={w.fold} hidden>
             <div className="call-areas" role="group" aria-label={w.area}>
               {["", ...AREAS].map((area) => (
                 <button key={area} type="button" className="secondary" data-area={area}>
