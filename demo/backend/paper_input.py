@@ -57,7 +57,7 @@ PAPER_SCHEMA = {
     # What rules venues out is asked for by name: left optional, the small model
     # skipped a budget and a length that the text gave.
     "required": ["word_count", "character_count", "budget_amount", "budget_currency", "irb", "venue_type",
-                 "manuscript_languages", "methodology_as_written", "topics", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
+                 "methodology_as_written", "topics", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
     "additionalProperties": False,
 }
 
