@@ -32,11 +32,14 @@ function glossary(): Plugin {
 }
 
 /**
- * The address of public/calls.js carries a hash of its content. The file is
- * cached for hours; without this, a new page ran with the script of the last one.
+ * public/calls.js is served as /assets/calls-<hash of its content>.js
+ * (prerender.js moves it there). The hash is in the file name and not in a
+ * query: while a deploy spreads, a server that is still on the last one answers
+ * `calls.js?v=<new>` with the old script, and the cache keeps that for hours.
+ * It has no file of the new name, so it can only say 404, which is not stored.
  */
 const callsScript = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'public/calls.js'))
-const CALLS_SCRIPT = `/calls.js?v=${createHash('sha256').update(callsScript).digest('hex').slice(0, 10)}`
+const CALLS_SCRIPT = `/assets/calls-${createHash('sha256').update(callsScript).digest('hex').slice(0, 10)}.js`
 
 // https://vite.dev/config/
 export default defineConfig({

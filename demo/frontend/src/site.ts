@@ -112,7 +112,7 @@ export const BOARDS_PATH = "/boards/";
 export const CALLS_PATH = "/calls/";
 
 declare const __CALLS_SCRIPT__: string;
-/** public/calls.js with a hash of its content, set in vite.config.ts. */
+/** Where public/calls.js is served, with a hash of its content in the name; set in vite.config.ts. */
 export const CALLS_SCRIPT = __CALLS_SCRIPT__;
 
 /** What the structured data says about the venue an entry page describes. */
