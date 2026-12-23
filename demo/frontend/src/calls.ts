@@ -4,7 +4,8 @@
  *
  * prerender.js writes the result to /calls/data.json; the home page reads that
  * file and the API answers with ids. What each field means is in that folder's
- * README. A call that nothing could be checked about is counted, not shown.
+ * README. A call that nothing could be checked about stands apart, folded away,
+ * in /calls/unchecked.json.
  */
 
 export type CallKind = "journal" | "conference" | "workshop" | "other";
@@ -21,6 +22,7 @@ const KIND_OF: Record<string, CallKind> = {
 /** What stands behind the venue or the host of a call. */
 export type Basis =
   | { type: "entry" }
+  | { type: "none" }
   | { type: "journal"; name: string; publisher: string | null; lists: string[]; byName: boolean; onlyOpenAlex: boolean }
   /** `how`: the call's own page is on the host's site, or a listing merely names the host. */
   | { type: "host"; name: string; how: "address" | "page" | "listed"; page?: string };
@@ -51,6 +53,17 @@ export interface Call {
   sources: CallSource[];
 }
 
+/** A special issue or deadline that an entry records (search_entries in query_calls.py). */
+export interface EntryCall {
+  venue: string;
+  entry: string;
+  kind: "special-issue" | "conference";
+  next_date: string;
+  text: string;
+  urls: string[];
+  read: string | null;
+}
+
 export interface SourceInfo {
   site: string;
   home: string;
@@ -63,6 +76,10 @@ export interface CallsData {
 }
 
 export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", wikicfp: "WikiCFP" };
+/** Sites whose licence asks to be named with what is taken from them. */
+export const SITE_LICENCES: Record<string, { name: string; url: string }> = {
+  wikicfp: { name: "CC BY-SA 3.0", url: "https://creativecommons.org/licenses/by-sa/3.0/" },
+};
 export const siteName = (site: string) => SITE_NAMES[site] ?? site;
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- the JSON is checked by validate_calls.py */
@@ -78,6 +95,7 @@ function basisOf(raw: any): Basis {
   const check = raw.verification;
   const signals: any[] = check.signals ?? [];
   if (check.status === "entry") return { type: "entry" };
+  if (check.status === "unverified") return { type: "none" };
   if (check.matched_by) {
     const lists = signals
       .filter((s) => LIST_NAMES[s.source])
@@ -97,15 +115,10 @@ function basisOf(raw: any): Basis {
   throw new Error(`calls: ${raw.id} is ${check.status} with no signal this page can describe`);
 }
 
-/** The records a page may show, by deadline, and how many open ones it may not. */
-export function publicCalls(file: any): { data: CallsData; unchecked: number } {
+/** The open calls by deadline: the checked ones, and those with nothing found behind them. */
+export function publicCalls(file: any): { data: CallsData; unchecked: Call[] } {
   const open = (file.calls as any[]).filter((c) => c.deadline && c.deadline >= file.as_of);
-  const shown = open.filter((c) => ["entry", "evidence"].includes(c.verification.status));
-  return {
-    unchecked: open.length - shown.length,
-    data: {
-      asOf: file.as_of,
-      calls: shown
+  const records: Call[] = open
         .map((c) => ({
           id: c.id,
           title: c.title,
@@ -124,7 +137,9 @@ export function publicCalls(file: any): { data: CallsData; unchecked: number } {
           basis: basisOf(c),
           sources: c.sources.map((s: any) => ({ site: s.site, url: s.url, read: s.read, deadline: s.deadline ?? null })),
         }))
-        .sort((a, b) => a.deadline.localeCompare(b.deadline) || a.title.localeCompare(b.title, "en")),
-    },
+        .sort((a, b) => a.deadline.localeCompare(b.deadline) || a.title.localeCompare(b.title, "en"));
+  return {
+    unchecked: records.filter((c) => c.basis.type === "none"),
+    data: { asOf: file.as_of, calls: records.filter((c) => c.basis.type !== "none") },
   };
 }

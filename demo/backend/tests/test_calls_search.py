@@ -36,6 +36,7 @@ def journal(id_, signals, **more):
 def test_only_checked_calls_with_a_deadline_are_loaded():
     assert calls.CALLS
     assert {c["verification"]["status"] for c in calls.CALLS} <= {"entry", "evidence"}
+    assert {c["verification"]["status"] for c in calls.UNCHECKED} == {"unverified"}
     assert calls.LABELS and "general" not in calls.LABELS
 
 
@@ -55,9 +56,39 @@ def test_subject_kind_and_dates_are_all_applied():
     assert calls.find(query, DAY, rows) == ["title", "near"]
 
 
-def test_a_word_matches_whole_words_only():
-    assert calls._in_title("AI", "AI in schools") and calls._in_title("agent", "Agents at work")
-    assert not calls._in_title("AI", "Fair trade")
+def test_a_word_matches_as_it_does_in_the_skill():
+    rows = [call("ai", title="AI in schools"), call("agents", title="Agents at work"), call("fair", title="Fair trade"),
+            call("topic", topics=["Large Language Models"])]
+
+    def found(word):
+        return calls.find({**NOTHING, "title_words": [word]}, DAY, rows)
+    assert found("AI") == ["ai"] and found("agent") == ["agents"] and found("large language model") == ["topic"]
+
+
+ENTRY = {"venue": "A Journal", "entry": "a-journal", "matched": [], "next_date": "2027-02-01", "days_left": 22,
+         "kind": "special-issue", "text": "One: 1 February 2027", "urls": ["https://example.org"], "read": "2026-12-22"}
+
+
+def test_what_the_entries_record_is_held_to_the_same_kind_and_dates(monkeypatch):
+    asked = []
+    monkeypatch.setattr(calls.query_calls, "search_entries", lambda day, terms=(): asked.append(list(terms)) or [
+        ENTRY, {**ENTRY, "entry": "a-conference", "kind": "conference", "next_date": "2027-05-01"}])
+    calls._all_entry_calls.cache_clear()
+
+    def slugs(**q):
+        return [c["entry"] for c in calls.find_entries({**NOTHING, "title_words": ["AI"], **q}, DAY)]
+    assert slugs(labels=["ethics"]) == ["a-journal", "a-conference"] and asked == [["AI", "ethics"]]
+    assert slugs(kinds=["conference"]) == ["a-conference"]
+    assert slugs(kinds=["workshop"]) == []
+    assert slugs(deadline_to="2027-03-01") == ["a-journal"]
+    assert slugs(deadline_from="2027-03-01") == ["a-conference"]
+    assert [c["entry"] for c in calls.related_entries(["other", "a-conference", "a-journal"], DAY)] == ["a-conference", "a-journal"]
+    calls._all_entry_calls.cache_clear()
+
+
+def test_the_entries_do_record_open_calls():
+    found = calls.find_entries({**NOTHING, "title_words": ["generative AI", "knowledge work", "future of work"]}, "2026-12-23")
+    assert found and all(c["next_date"] >= "2026-12-23" and c["entry"] and c["text"] for c in found)
 
 
 def test_what_cannot_be_read_is_left_out():
@@ -97,9 +128,11 @@ def ask(monkeypatch, provider, own=None, query="Philosophy conferences before Ma
 
 def test_a_sentence_gives_ids_and_what_was_read(monkeypatch):
     monkeypatch.setattr(calls, "CALLS", [call("a", "2999-01-01", topics=[calls.LABELS[0]])])
+    monkeypatch.setattr(calls, "UNCHECKED", [call("b", "2999-01-01", topics=[calls.LABELS[0]]), call("c", "2999-01-01", title="Zzz")])
+    monkeypatch.setattr(calls, "find_entries", lambda query: [ENTRY])
     res = ask(monkeypatch, Fake({**NOTHING, "labels": [calls.LABELS[0]]}))
     assert res.status_code == 200
-    assert res.json() == {"ids": ["a"], "read": {**NOTHING, "labels": [calls.LABELS[0]]}}
+    assert res.json() == {"ids": ["a"], "entries": [ENTRY], "unchecked": ["b"], "read": {**NOTHING, "labels": [calls.LABELS[0]]}}
     day = main.USAGE.snapshot()["days"][-1]
     assert day["starts"]["calls"] == 1 and day["outcomes"]["completed"] == 1
 

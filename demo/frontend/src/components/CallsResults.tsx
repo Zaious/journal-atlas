@@ -5,12 +5,12 @@
  * said which.
  */
 import { useEffect, useState } from "react";
-import type { Call, CallKind, CallsData } from "../calls";
+import type { Call, CallKind, CallsData, EntryCall } from "../calls";
 import { localePath, useLang } from "../i18n";
 import { CALLS } from "../locales/calls";
 import { failureText, type Failure } from "../locales/results";
 import { CALLS_PATH } from "../site";
-import { CallItem } from "./CallItem";
+import { CallItem, EntryCallItem } from "./CallItem";
 
 const FIRST = 10;
 
@@ -25,6 +25,9 @@ export interface CallsRead {
 export interface CallsSearch {
   running: boolean;
   ids: string[] | null;
+  /** What the entries record, and ids with nothing found behind them. */
+  entries?: EntryCall[];
+  unchecked?: string[];
   read: CallsRead | null;
   failure: Failure | null;
 }
@@ -40,23 +43,28 @@ function loadButtons() {
   document.head.append(script);
 }
 
-let loading: Promise<CallsData> | null = null;
-function loadData(): Promise<CallsData> {
-  loading ??= fetch(`${CALLS_PATH}data.json`, { cache: "no-cache" }).then((r) => {
-    if (!r.ok) throw new Error(String(r.status));
-    return r.json();
-  });
-  loading.catch(() => (loading = null));
-  return loading;
+type File = "data" | "unchecked";
+const loading = new Map<File, Promise<CallsData>>();
+function loadData(file: File): Promise<CallsData> {
+  let data = loading.get(file);
+  if (!data) {
+    data = fetch(`${CALLS_PATH}${file}.json`, { cache: "no-cache" }).then((r) => {
+      if (!r.ok) throw new Error(String(r.status));
+      return r.json() as Promise<CallsData>;
+    });
+    loading.set(file, data);
+    data.catch(() => loading.delete(file));
+  }
+  return data;
 }
 
 /** undefined while loading, null when it failed. */
-function useCalls(ids: string[]): Call[] | null | undefined {
+function useCalls(ids: string[], file: File): Call[] | null | undefined {
   const [data, setData] = useState<CallsData | null>();
   useEffect(() => {
     loadButtons();
-    loadData().then(setData, () => setData(null));
-  }, []);
+    loadData(file).then(setData, () => setData(null));
+  }, [file]);
   if (!data) return data;
   const byId = new Map(data.calls.map((c) => [c.id, c]));
   return ids.map((id) => byId.get(id)).filter((c): c is Call => !!c && c.deadline >= today());
@@ -90,21 +98,47 @@ function FilterLinks() {
   );
 }
 
-function CallList({ ids, empty }: { ids: string[]; empty: string }) {
+function EntryList({ entries }: { entries: EntryCall[] }) {
   const t = CALLS[useLang()];
-  const calls = useCalls(ids);
+  const [all, setAll] = useState(false);
+  useEffect(loadButtons, []);
+  return (
+    <>
+      <h3>{t.fromVenues}</h3>
+      <ul className="call-list">
+        {(all ? entries : entries.slice(0, FIRST)).map((c) => (
+          <EntryCallItem key={c.entry + c.kind} call={c} />
+        ))}
+      </ul>
+      {!all && entries.length > FIRST && (
+        <button type="button" className="secondary" onClick={() => setAll(true)}>
+          {t.more(entries.length - FIRST)}
+        </button>
+      )}
+    </>
+  );
+}
+
+/** Folded, and only then loaded. */
+function Unchecked({ ids }: { ids: string[] }) {
+  const t = CALLS[useLang()];
+  const [open, setOpen] = useState(false);
+  return (
+    <details className="calls-unchecked" onToggle={(e) => e.currentTarget.open && setOpen(true)}>
+      <summary>{t.unchecked(ids.length)}</summary>
+      {open && <CallList ids={ids} file="unchecked" />}
+    </details>
+  );
+}
+
+function CallList({ ids, file = "data" }: { ids: string[]; file?: File }) {
+  const t = CALLS[useLang()];
+  const calls = useCalls(ids, file);
   const [all, setAll] = useState(false);
   if (calls === undefined) return <p>{t.searching}</p>;
   if (calls === null) return <p className="error">{t.noData}</p>;
-  if (!calls.length)
-    return (
-      <p>
-        {empty} {t.coverage}
-      </p>
-    );
   return (
     <>
-      <p className="no-evidence">{t.confirm}</p>
       <ul className="call-list">
         {(all ? calls : calls.slice(0, FIRST)).map((c) => (
           <CallItem key={c.id} call={c} />
@@ -119,14 +153,27 @@ function CallList({ ids, empty }: { ids: string[]; empty: string }) {
   );
 }
 
-export function RelatedCalls({ ids }: { ids: string[] }) {
+export function RelatedCalls({ ids, entries }: { ids: string[]; entries: EntryCall[] }) {
   const lang = useLang();
   const t = CALLS[lang];
   return (
     <div className="panel related-calls">
       <h2>{t.relatedHeading}</h2>
       <p className="no-evidence">{t.relatedNote}</p>
-      <CallList ids={ids} empty={t.relatedNone} />
+      {!ids.length && !entries.length ? (
+        <p>
+          {t.relatedNone} {t.coverage}
+        </p>
+      ) : (
+        <p className="no-evidence">{t.confirm}</p>
+      )}
+      {entries.length > 0 && <EntryList entries={entries} />}
+      {ids.length > 0 && (
+        <>
+          <h3>{t.fromSites}</h3>
+          <CallList ids={ids} />
+        </>
+      )}
       <p>
         <a href={localePath(lang, CALLS_PATH)} target="_blank">
           {t.all}
@@ -143,7 +190,7 @@ export default function CallsResults({ search }: { search: CallsSearch }) {
   const lang = useLang();
   const t = CALLS[lang];
   const sep = lang === "en" ? ", " : "、";
-  const { ids, read, failure } = search;
+  const { ids, read, failure, entries = [], unchecked = [] } = search;
   if (search.running) return <p role="status">{t.searching}</p>;
   if (failure)
     return (
@@ -184,8 +231,16 @@ export default function CallsResults({ search }: { search: CallsSearch }) {
         </ul>
       </div>
       <div className="panel">
-        <h2>{ids.length > 0 ? t.found(ids.length) : t.none}</h2>
-        <CallList key={ids.join()} ids={ids} empty="" />
+        <h2>{ids.length + entries.length > 0 ? t.found(ids.length + entries.length) : t.none}</h2>
+        <p className="no-evidence">{ids.length + entries.length > 0 ? t.confirm : t.coverage}</p>
+        {entries.length > 0 && <EntryList entries={entries} />}
+        {ids.length > 0 && (
+          <>
+            <h3>{t.fromSites}</h3>
+            <CallList ids={ids} />
+          </>
+        )}
+        {unchecked.length > 0 && <Unchecked ids={unchecked} />}
         <FilterLinks />
       </div>
     </>

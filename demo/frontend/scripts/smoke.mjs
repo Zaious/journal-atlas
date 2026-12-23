@@ -142,7 +142,7 @@ if (boardEntry) {
 // Open calls (src/calls-page.tsx): the page and the file the home page reads
 // hold the same number of calls.
 const callsPage = await get(base + "/calls/");
-const listed = (callsPage.text.match(/data-ics="/g) ?? []).length;
+const listed = (callsPage.text.match(/data-ics="(?!entry-)/g) ?? []).length;
 const callsData = await get(base + "/calls/data.json");
 let records = -1;
 try {

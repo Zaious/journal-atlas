@@ -40,7 +40,11 @@ IRB" eliminated 33 journals for a theoretical paper, invisibly.
 to the small model, which returns subject labels, title words, kinds and dates;
 [`backend/calls.py`](backend/calls.py) matches them against
 [`data/calls-for-papers/`](../data/calls-for-papers/README.md) and answers with
-ids. The records are in the site's own `/calls/data.json`, and `/calls/` lists
+ids. Before them it puts the special issues and conference deadlines that the
+entries record from the venues' own pages, found by the skill's
+`query_calls.py`. Calls with nothing found that shows who is behind them are
+folded away with a warning. The records are in the site's own
+`/calls/data.json` and `/calls/unchecked.json`, and `/calls/` lists
 them with filters that need no model, which is also what the page offers when the
 model is unavailable. A recommendation shows a few related calls below its
 candidates; calls are never scored or ranked with them. `CALLS_ANTHROPIC_API_KEY`

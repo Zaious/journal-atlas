@@ -946,9 +946,11 @@ async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> 
 
     found, cards, prompt = await asyncio.to_thread(screen_and_describe)
     state["top_field"] = _field_of(found.candidates[0].path) if found.candidates else None
-    related = calls.related(reading.call_topics, [c["slug"] for c in cards], venue_type)
+    slugs = [c["slug"] for c in cards]
+    related = calls.related(reading.call_topics, slugs, venue_type)
+    entry_calls = await asyncio.to_thread(calls.related_entries, slugs)
     yield _event("stage", {"stage": "screening", "status": "done", "candidates": cards,
-                           "calls": related,
+                           "calls": related, "entry_calls": entry_calls,
                            "left_out_for_language": found.left_out_for_language,
                            "left_out": found.left_out})
 
@@ -1031,7 +1033,8 @@ class CallsRequest(BaseModel):
 
 @app.post("/api/calls")
 async def find_calls(req: CallsRequest, request: Request):
-    """Open calls that fit a sentence, as ids of /calls/data.json on the site.
+    """Open calls that fit a sentence: what the entries record, then ids of
+    /calls/data.json and /calls/unchecked.json on the site.
 
     It counts as one search. When the sentence cannot be read the page falls
     back to its filters, so every failure answers with a code and never with a
@@ -1047,8 +1050,10 @@ async def find_calls(req: CallsRequest, request: Request):
             return JSONResponse(status_code=503, content={"code": "config", "message": PROVIDER_ERROR})
         query = calls.read_query(await tab.extract(calls.query_prompt(req.query), calls.QUERY_SCHEMA))
         ids = calls.find(query)
-        outcome = "completed" if ids else "no_candidates"
-        return {"ids": ids, "read": query}
+        unchecked = calls.find(query, calls=calls.UNCHECKED, most=None)
+        entries = await asyncio.to_thread(calls.find_entries, query)
+        outcome = "completed" if ids or entries or unchecked else "no_candidates"
+        return {"ids": ids, "entries": entries, "unchecked": unchecked, "read": query}
     except Exception as exc:
         code, message = provider_failure(exc, "reading your sentence")
         return JSONResponse(status_code=503, content={"code": code, "message": message})
