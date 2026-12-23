@@ -180,9 +180,23 @@ def _cell(page: str, heading: str) -> str | None:
     return _text(m.group(1)) if m else None
 
 
+def _due(page: str, label: str) -> dt.date | None:
+    """The date in the row `label` of a call's page."""
+    m = re.search(rf"<th>\s*{label}\s*</th>(.*?)</tr>", page, re.S)
+    if not m:
+        return None
+    iso = re.search(r"content=\"(\d{4})-(\d{2})-(\d{2})T", m.group(1))
+    try:
+        return dt.date(*map(int, iso.groups())) if iso else (_dates(_text(m.group(1))) or [None])[0]
+    except ValueError:
+        return None
+
+
 def parse_detail(page: str) -> dict:
     """The fields of a call's page: deadline, the dates and place of the event,
-    categories, the call's own address."""
+    categories, the call's own address. `submission` is the row "Submission
+    Deadline"; `deadline` is the first date an author has to meet: the row
+    "Abstract Registration Due" where that is earlier, else `submission`."""
     out: dict = {}
     held = _dates(_cell(page, "When") or "")
     if held:
@@ -190,13 +204,10 @@ def parse_detail(page: str) -> dict:
     where = _cell(page, "Where")
     if where and where.upper() != "N/A":
         out["where"] = where
-    m = re.search(r"<th>\s*Submission Deadline\s*</th>(.*?)</tr>", page, re.S)
-    if m:
-        iso = re.search(r"content=\"(\d{4})-(\d{2})-(\d{2})T", m.group(1))
-        try:
-            out["deadline"] = dt.date(*map(int, iso.groups())) if iso else (_dates(_text(m.group(1))) or [None])[0]
-        except ValueError:
-            pass
+    submission, abstract = _due(page, "Submission Deadline"), _due(page, "Abstract Registration Due")
+    if submission:
+        out["submission"] = submission
+        out["deadline"] = min(submission, abstract or submission)
     m = re.search(r"<b>\s*Categories\s*</b>(.*?)</h5>", page, re.S)
     if m:
         out["topics"] = [t for t in (_text(a) for a in re.findall(r"<a href=\"[^\"]*call\?conference=[^\"]*\">(.*?)</a>", m.group(1), re.S)) if t]
@@ -211,7 +222,8 @@ def read(fetcher: Fetcher, today: dt.date, details: bool = True,
     """Every open call in the categories read. A call listed in several
     categories is returned once. `known` maps the address of a call already in
     the dataset to its deadline there: its page is read again only when the
-    list shows another deadline (or the cached copy is a month old)."""
+    list shows another deadline than the page did (or the cached copy is a
+    month old). The list shows the submission deadline alone."""
     known = known or {}
     report = report if report is not None else {}
     seen: set[str] = set()
@@ -227,15 +239,18 @@ def read(fetcher: Fetcher, today: dt.date, details: bool = True,
         report[category] = {"listed": None, "read": len(rows), "pages_not_read": 0, "set_aside": 0}
         for row in rows:
             row.topics = [category]
+            submission = row.deadline
             if details:
                 changed = row.url in known and known[row.url] != (row.deadline.isoformat() if row.deadline else None)
                 try:
-                    detail = parse_detail(fetcher.get(row.url, max_age_days=0 if changed else DETAIL_MAX_AGE_DAYS))
+                    detail = parse_detail(fetcher.get(row.url, max_age_days=DETAIL_MAX_AGE_DAYS))
+                    if changed and detail.get("submission") != row.deadline:
+                        detail = parse_detail(fetcher.get(row.url, max_age_days=0))
                 except FetchError:  # one page missing does not lose the row; a refusal still stops the site
                     report[category]["pages_not_read"] += 1
                     detail = {}
                 if detail.get("deadline"):
-                    row.deadline = detail["deadline"]
+                    row.deadline, submission = detail["deadline"], detail["submission"]
                 if detail.get("topics"):
                     row.topics = detail["topics"]
                 if detail.get("official_url"):
@@ -244,7 +259,7 @@ def read(fetcher: Fetcher, today: dt.date, details: bool = True,
                     row.listing, row.event_start, row.event_end = "event", detail["event_start"], detail["event_end"]
                 if row.listing == "event" and detail.get("where"):
                     row.city, row.country, row.mode = _place(detail["where"], row.title)
-            if row.event_start and row.deadline and row.event_start < row.deadline:
+            if row.event_start and submission and row.event_start < submission:
                 # The row contradicts itself (an event held before its own deadline): not taken.
                 report[category]["set_aside"] += 1
                 continue

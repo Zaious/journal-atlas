@@ -191,10 +191,10 @@ def test_an_international_journal_is_not_a_name_by_itself():
 
 def test_detail_fields_and_nothing_else():
     detail = wikicfp.parse_detail(SITE[wikicfp.call_url("302")][1])
-    assert detail == {"deadline": dt.date(2027, 1, 9), "topics": ["philosophy", "logic"], "official_url": "https://riverbank.example.org/",
+    assert detail == {"deadline": dt.date(2027, 1, 9), "submission": dt.date(2027, 1, 9), "topics": ["philosophy", "logic"], "official_url": "https://riverbank.example.org/",
                       "event_start": dt.date(2027, 5, 6), "event_end": dt.date(2027, 5, 8), "where": "Riverbank Hall, Riverton, Freedonia"}
     assert wikicfp.parse_detail(SITE[wikicfp.call_url("301")][1]) == {
-        "deadline": dt.date(2027, 1, 5), "topics": ["philosophy", "logic"], "official_url": "https://lantern.example.org/calls/slow-reasons"}
+        "deadline": dt.date(2027, 1, 5), "submission": dt.date(2027, 1, 5), "topics": ["philosophy", "logic"], "official_url": "https://lantern.example.org/calls/slow-reasons"}
     text = json.dumps(detail, default=str)
     assert "Ada Example" not in text and "never read" not in text and "2031" not in text
 
@@ -306,3 +306,16 @@ def test_an_http_address_is_accepted_only_on_a_site_that_answers_on_http(tmp_pat
     (data / "calls.json").write_text(json.dumps(content), encoding="utf-8")
     failures, lines = validate_calls.validate(data, journals, TODAY)
     assert failures >= 1 and any("must be an https address" in line for line in lines), lines
+
+
+@pytest.mark.parametrize("abstract, deadline", [
+    ("2027-01-10", dt.date(2027, 1, 10)),   # due before the paper: the first date an author has to meet
+    ("2027-03-10", dt.date(2027, 2, 1)),    # due after the paper: not taken
+    (None, dt.date(2027, 2, 1)),
+])
+def test_the_deadline_is_the_first_one_an_author_has_to_meet(abstract, deadline):
+    def row(label, day):
+        return f'<tr><th>{label}</th><td><span property="v:startDate" content="{day}T00:00:00">x</span></td></tr>'
+    page = (row("Abstract Registration Due", abstract) if abstract else "") + row("Submission Deadline", "2027-02-01")
+    detail = wikicfp.parse_detail(page)
+    assert (detail["deadline"], detail["submission"]) == (deadline, dt.date(2027, 2, 1))
