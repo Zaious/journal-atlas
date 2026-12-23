@@ -375,6 +375,13 @@
         "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204843"
       ],
       "why": "Same call on two sites: same deadline, and the address given is the journal's; one title puts the journal's name in front."
+    },
+    {
+      "urls": [
+        "https://linguistlist.org/issues/37/3949/",
+        "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204522"
+      ],
+      "why": "The same address for the call's own page, the same deadline and the same event dates; the second title adds the theme."
     }
   ],
   "institution_hosts": [
