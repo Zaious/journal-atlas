@@ -36,7 +36,6 @@ def journal(id_, signals, **more):
 def test_only_checked_calls_with_a_deadline_are_loaded():
     assert calls.CALLS
     assert {c["verification"]["status"] for c in calls.CALLS} <= {"entry", "evidence"}
-    assert {c["verification"]["status"] for c in calls.UNCHECKED} == {"unverified"}
     assert calls.LABELS and "general" not in calls.LABELS
 
 
@@ -122,7 +121,6 @@ def test_a_sentence_that_names_no_kind_leaves_none_out(sentence, kept):
 
 def test_a_chinese_search_reaches_conferences_when_the_model_says_workshop(monkeypatch):
     monkeypatch.setattr(calls, "CALLS", [call("a", "2999-01-01"), call("b", "2999-01-02", kind="workshop"), call("c", "2999-01-01", kind="special-issue")])
-    monkeypatch.setattr(calls, "UNCHECKED", [])
     monkeypatch.setattr(calls, "find_entries", lambda query: [])
     res = ask(monkeypatch, Fake({**NOTHING, "kinds": ["workshop"]}), query="兩個月內截止的研討會")
     assert res.json()["ids"] == ["a", "b"]
@@ -161,11 +159,10 @@ def ask(monkeypatch, provider, own=None, query="Philosophy conferences before Ma
 
 def test_a_sentence_gives_ids_and_what_was_read(monkeypatch):
     monkeypatch.setattr(calls, "CALLS", [call("a", "2999-01-01", topics=[calls.LABELS[0]])])
-    monkeypatch.setattr(calls, "UNCHECKED", [call("b", "2999-01-01", topics=[calls.LABELS[0]]), call("c", "2999-01-01", title="Zzz")])
     monkeypatch.setattr(calls, "find_entries", lambda query: [ENTRY])
     res = ask(monkeypatch, Fake({**NOTHING, "labels": [calls.LABELS[0]]}))
     assert res.status_code == 200
-    assert res.json() == {"ids": ["a"], "entries": [ENTRY], "unchecked": ["b"], "read": {**NOTHING, "labels": [calls.LABELS[0]]}}
+    assert res.json() == {"ids": ["a"], "entries": [ENTRY], "read": {**NOTHING, "labels": [calls.LABELS[0]]}}
     day = main.USAGE.snapshot()["days"][-1]
     assert day["starts"]["calls"] == 1 and day["outcomes"]["completed"] == 1
 

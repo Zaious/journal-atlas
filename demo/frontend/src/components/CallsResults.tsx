@@ -25,9 +25,8 @@ export interface CallsRead {
 export interface CallsSearch {
   running: boolean;
   ids: string[] | null;
-  /** What the entries record, and ids with nothing found behind them. */
+  /** What the entries record. */
   entries?: EntryCall[];
-  unchecked?: string[];
   read: CallsRead | null;
   failure: Failure | null;
 }
@@ -43,28 +42,25 @@ function loadButtons() {
   document.head.append(script);
 }
 
-type File = "data" | "unchecked";
-const loading = new Map<File, Promise<CallsData>>();
-function loadData(file: File): Promise<CallsData> {
-  let data = loading.get(file);
-  if (!data) {
-    data = fetch(`${CALLS_PATH}${file}.json`, { cache: "no-cache" }).then((r) => {
+let loading: Promise<CallsData> | null = null;
+function loadData(): Promise<CallsData> {
+  if (!loading) {
+    loading = fetch(`${CALLS_PATH}data.json`, { cache: "no-cache" }).then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.json() as Promise<CallsData>;
     });
-    loading.set(file, data);
-    data.catch(() => loading.delete(file));
+    loading.catch(() => (loading = null));
   }
-  return data;
+  return loading;
 }
 
 /** undefined while loading, null when it failed. */
-function useCalls(ids: string[], file: File): Call[] | null | undefined {
+function useCalls(ids: string[]): Call[] | null | undefined {
   const [data, setData] = useState<CallsData | null>();
   useEffect(() => {
     loadButtons();
-    loadData(file).then(setData, () => setData(null));
-  }, [file]);
+    loadData().then(setData, () => setData(null));
+  }, []);
   if (!data) return data;
   const byId = new Map(data.calls.map((c) => [c.id, c]));
   return ids.map((id) => byId.get(id)).filter((c): c is Call => !!c && c.deadline >= today());
@@ -119,21 +115,9 @@ function EntryList({ entries }: { entries: EntryCall[] }) {
   );
 }
 
-/** Folded, and only then loaded. */
-function Unchecked({ ids }: { ids: string[] }) {
+function CallList({ ids }: { ids: string[] }) {
   const t = CALLS[useLang()];
-  const [open, setOpen] = useState(false);
-  return (
-    <details className="calls-unchecked" onToggle={(e) => e.currentTarget.open && setOpen(true)}>
-      <summary>{t.unchecked(ids.length)}</summary>
-      {open && <CallList ids={ids} file="unchecked" />}
-    </details>
-  );
-}
-
-function CallList({ ids, file = "data" }: { ids: string[]; file?: File }) {
-  const t = CALLS[useLang()];
-  const calls = useCalls(ids, file);
+  const calls = useCalls(ids);
   const [all, setAll] = useState(false);
   if (calls === undefined) return <p>{t.searching}</p>;
   if (calls === null) return <p className="error">{t.noData}</p>;
@@ -190,7 +174,7 @@ export default function CallsResults({ search }: { search: CallsSearch }) {
   const lang = useLang();
   const t = CALLS[lang];
   const sep = lang === "en" ? ", " : "、";
-  const { ids, read, failure, entries = [], unchecked = [] } = search;
+  const { ids, read, failure, entries = [] } = search;
   if (search.running) return <p role="status">{t.searching}</p>;
   if (failure)
     return (
@@ -240,7 +224,6 @@ export default function CallsResults({ search }: { search: CallsSearch }) {
             <CallList ids={ids} />
           </>
         )}
-        {unchecked.length > 0 && <Unchecked ids={unchecked} />}
         <FilterLinks />
       </div>
     </>

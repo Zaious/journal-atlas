@@ -263,17 +263,17 @@ console.log(`prerender: ${withBoard} entry pages with an editorial board; the cr
 const readCalls = async (file) => JSON.parse(await readFile(join(REPO, "data/calls-for-papers", file), "utf8"));
 const calls = publicCalls(await readCalls("calls.json"));
 // What the entries record, by the same search the API and the skill use.
-const entryCalls = fromScript("query_calls.py", "--json", "--limit", "10000", "--today", calls.data.asOf).from_entries;
+const entryCalls = fromScript("query_calls.py", "--json", "--limit", "10000", "--today", calls.asOf).from_entries;
 const callSources = (await readCalls("sources.json")).sources.filter((s) => s.status === "read");
-const unnamed = [...calls.data.calls, ...calls.unchecked].flatMap((c) => c.sources).find((s) => !callSources.some((k) => k.site === s.site));
+const unnamed = calls.calls.flatMap((c) => c.sources).find((s) => !callSources.some((k) => k.site === s.site));
 if (unnamed) {
   console.error(`prerender: a call names the source "${unnamed.site}", which sources.json does not list as read`);
   process.exit(1);
 }
 for (const lang of LANGS) {
-  const page = callsPage(lang, calls.data.asOf);
+  const page = callsPage(lang, calls.asOf);
   const file = outFile(page);
-  const body = emailOff(renderCallsPage(page, calls.data, calls.unchecked, entryCalls, callSources));
+  const body = emailOff(renderCallsPage(page, calls, entryCalls, callSources));
   await mkdir(dirname(file), { recursive: true });
   await writeFile(
     file,
@@ -286,9 +286,8 @@ for (const lang of LANGS) {
   );
   generated.push(page);
 }
-await writeFile(join(DIST, "calls", "data.json"), JSON.stringify(calls.data));
-await writeFile(join(DIST, "calls", "unchecked.json"), JSON.stringify({ asOf: calls.data.asOf, calls: calls.unchecked }));
-console.log(`prerender: ${calls.data.calls.length} open calls for papers and ${entryCalls.length} from the entries; ${calls.unchecked.length} more have nothing found behind them and are folded`);
+await writeFile(join(DIST, "calls", "data.json"), JSON.stringify(calls));
+console.log(`prerender: ${calls.calls.length} open calls for papers and ${entryCalls.length} from the entries`);
 
 const newest = [...dates.values()].sort().at(-1) ?? null;
 const index = indexPage(newest);
