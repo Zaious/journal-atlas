@@ -41,12 +41,11 @@ def test_more_matches_first_then_the_nearest_deadline():
     assert titles(calls, terms=["ethics", "AI"]) == ["Ethics of AI", "Ethics soon", "Ethics late"]
 
 
-def test_passed_undated_and_unverified_are_left_out_and_counted():
-    calls = [call("A", "2027-01-09"), call("B", None), call("C", status="unverified"), call("D", "2027-01-10")]
+def test_passed_undated_and_baseless_are_left_out_and_counted():
+    calls = [call("A", "2027-01-09"), call("B", None), call("C", status="unverified"), call("E", status="evidence", signals=[{"source": "openalex"}, {"source": "doaj"}]), call("D", "2027-01-10")]
     found, left_out = query_calls.search(calls, TODAY)
     assert [c["title"] for c in found] == ["D"] and found[0]["days_left"] == 0
-    assert left_out == {"passed": 1, "no_deadline": 1, "unverified": 1}
-    assert titles(calls, include_unverified=True) == ["D", "C"]
+    assert left_out == {"passed": 1, "no_deadline": 1, "nothing_found": 2}
 
 
 def test_filters():
@@ -58,8 +57,9 @@ def test_filters():
 
 def test_a_host_named_only_by_the_listing_is_not_shown_as_found():
     listed = {"source": "ror", "basis": "listed-host"}
-    assert query_calls.checked(call("A", status="evidence", signals=[listed])) == "listed-host"
-    assert query_calls.checked(call("A", status="evidence", signals=[listed, {"source": "ror", "basis": "host-page"}])) == "evidence"
+    here = {"sources": [{"site": "philevents", "url": "https://philevents.org/event/show/1"}]}
+    assert query_calls.checked({**call("A", status="evidence", signals=[listed]), **here}) == "listed-host"
+    assert query_calls.checked(call("A", status="evidence", signals=[listed, {"source": "ror", "basis": "host-page"}])) == "address"
 
 
 def test_text_names_the_source_and_asks_to_confirm(capsys):

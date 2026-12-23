@@ -370,16 +370,15 @@ python "${CLAUDE_SKILL_DIR}/scripts/query_calls.py" --words "generative AI,large
   read on the venue's own pages. Put these first. A row can name several calls;
   give the one that fits, with its own date. The date shown may be an abstract
   deadline.
-- The second list comes from sites where anybody can post. A copy without that
+- The second list comes from sites that list calls. It holds only calls whose
+  venue has an entry, whose journal is at level 1 or above in a national
+  register, or whose host is an institution or a society. A copy without that
   list says so.
 - For each call of the second list give the deadline, the `Checked` line, the call's own page and the
   source site with its link. Say on which date the data was read: a copy installed
   weeks ago does not know newer calls.
 - Read the titles and leave out those that match a word but not the user's subject.
-- Calls with nothing found behind them are left out and counted. Mention the
-  number; show them (`--include-unverified`) when the user agrees or when little
-  else is found, under a heading of their own, and tell the user to check who
-  organizes them and what they charge. Do not call them fraudulent.
+- When the `Checked` line says that only the listing names the host, say so.
 - A call is not scored. Never mix calls into the ranking of venues. If a call's
   venue has an entry, read the entry before you comment on the venue.
 - Always end with: confirm the date on the call's own page.
