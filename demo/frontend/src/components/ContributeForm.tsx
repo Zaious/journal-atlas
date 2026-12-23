@@ -29,6 +29,7 @@ export default function ContributeForm() {
   const [evidence, setEvidence] = useState("");
   const [contact, setContact] = useState("");
   const [consent, setConsent] = useState(false);
+  const [research, setResearch] = useState(false);
   const [trap, setTrap] = useState("");
   const [status, setStatus] = useState<Status>({ state: "idle" });
   const [missing, setMissing] = useState<string | null>(null);
@@ -66,6 +67,7 @@ export default function ContributeForm() {
           evidence: evidence.trim() || null,
           contact: contact.trim() || null,
           consent,
+          research_use: kind === "experience" && research,
           source: "site",
           [TRAP]: trap,
         }),
@@ -92,6 +94,7 @@ export default function ContributeForm() {
             setMessage("");
             setEvidence("");
             setConsent(false);
+            setResearch(false);
             setStatus({ state: "idle" });
           }}
         >
@@ -210,6 +213,12 @@ export default function ContributeForm() {
         <input type="checkbox" name="consent" checked={consent} onChange={(e) => setConsent(e.target.checked)} />
         <span>{t.consent}</span>
       </label>
+      {kind === "experience" && (
+        <label className="contribute-consent">
+          <input type="checkbox" name="research_use" checked={research} onChange={(e) => setResearch(e.target.checked)} />
+          <span>{t.researchConsent}</span>
+        </label>
+      )}
 
       {(missing || status.state === "error") && (
         <p className="error" role="alert">

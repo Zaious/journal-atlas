@@ -235,6 +235,11 @@ export const CONTRIBUTE_PROSE: Record<Lang, Prose> = {
               published under CC BY-SA 4.0 after review
             </li>
             <li>
+              <code>research_use</code>: optional, <code>true</code> or <code>false</code>, for an{" "}
+              <code>experience</code> only: the person also agreed to later research use, asked apart from{" "}
+              <code>consent</code>
+            </li>
+            <li>
               <code>source</code>: <code>site</code> or <code>skill</code>
             </li>
           </ul>
@@ -381,6 +386,10 @@ export const CONTRIBUTE_PROSE: Record<Lang, Prose> = {
             </li>
             <li>
               <code>consent</code>：必須為 <code>true</code>，而且只能在當事人同意文字於審閱後依 CC BY-SA 4.0 公開之後
+            </li>
+            <li>
+              <code>research_use</code>：選填，<code>true</code> 或 <code>false</code>，只用於 <code>experience</code>：
+              當事人另外同意日後用於研究，要和 <code>consent</code> 分開詢問
             </li>
             <li>
               <code>source</code>：<code>site</code> 或 <code>skill</code>

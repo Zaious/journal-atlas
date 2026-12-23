@@ -21,6 +21,8 @@ export interface ContributeText {
   contactHint: string;
   optional: string;
   consent: string;
+  /** Optional, and shown for an experience only. */
+  researchConsent: string;
   trap: string;
   submit: string;
   sending: string;
@@ -65,6 +67,8 @@ export const CONTRIBUTE: Record<Lang, ContributeText> = {
     optional: "optional",
     consent:
       "I agree that what I send may be published in the knowledge base under CC BY-SA 4.0 after review. My contact, if I give one, is never published.",
+    researchConsent:
+      "Optional: what I send may also be used later, without my name or contact, in research, if a research ethics review approves it. No such study is planned or under review yet. Your report is handled the same way if you leave this empty.",
     trap: "Leave this field empty",
     submit: "Send for review",
     sending: "Sending…",
@@ -105,6 +109,8 @@ export const CONTRIBUTE: Record<Lang, ContributeText> = {
     contactHint: "電子郵件或帳號，只在你願意回答後續問題時填寫。它永遠不會公開。",
     optional: "選填",
     consent: "我同意送出的內容在審閱後，可以依 CC BY-SA 4.0 授權公開在知識庫中。我留下的聯絡方式永遠不會公開。",
+    researchConsent:
+      "選填：日後若通過研究倫理審查，我送出的內容也可以在不含姓名與聯絡方式的情況下用於研究。目前還沒有這樣的研究，也還沒有送審。不勾選，你的回報一樣會照常處理。",
     trap: "此欄請留空",
     submit: "送出審閱",
     sending: "送出中…",
