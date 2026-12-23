@@ -68,7 +68,7 @@ def screening_event(monkeypatch, provider) -> dict:
 
     async def run():
         req = main.RecommendRequest(paper_description="一篇論文", skip_clarify=True)
-        return [chunk async for chunk in main._sse_recommend(req, {})]
+        return [chunk async for chunk in main._sse_recommend(req, {}, main.spend.Tab(provider, main.spend.Ledger(0)))]
 
     for chunk in asyncio.run(run()):
         data = json.loads(chunk.split("data: ", 1)[1])
