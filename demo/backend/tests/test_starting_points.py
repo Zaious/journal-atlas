@@ -57,14 +57,14 @@ def test_a_paper_that_matches_nothing_is_not_recommended_as_usual(monkeypatch):
     evs = recommend(monkeypatch, provider, skip_clarify=True)
     # Each card says so, which is what puts the page's notice above the list.
     assert {c["topic_basis"] for c in stage(evs, "screening")["candidates"]} <= {"none", "no-data"}
-    assert main.NO_TOPIC_NOTE in provider.prompt and "your top pick with" not in provider.prompt
+    assert main.NO_TOPIC_NOTE in provider.prompt and "your top pick, which is" not in provider.prompt
 
 
 def test_in_a_paper_too_the_venues_that_match_come_first(monkeypatch):
     provider = Recording({**NLP, "topics": ["Philosophy of mind", "zzz nothing here"]})
     first = stage(recommend(monkeypatch, provider, skip_clarify=True), "screening")["candidates"][0]
     assert first["topic_basis"] == "match"
-    assert main.NO_TOPIC_NOTE not in provider.prompt and "your top pick with" in provider.prompt
+    assert main.NO_TOPIC_NOTE not in provider.prompt and "your top pick, which is" in provider.prompt
 
 
 @pytest.mark.parametrize("wanted,kind", [("journals", "journal"), ("conferences", "conference")])
@@ -127,3 +127,24 @@ def test_starting_points_are_counted_without_content(monkeypatch, tmp_path):
     assert usage.UsageCounter(path).snapshot()["days"][-1]["starts"] == {"paper": 2, "direction": 1, "calls": 0}
     with pytest.raises(ValueError):
         main.USAGE.record("completed", start="my secret paper")
+
+
+@pytest.mark.parametrize("text, none", [
+    ("全文約 7,000 字，以英文撰寫，沒有開放近用費預算。", True), ("沒有預算", True), ("沒有出版費的預算", True), ("付不出刊登費", True),
+    ("無 APC 預算", True), ("no budget for open-access fees", True), ("We have no publication budget.", True), ("I cannot pay any fees", True),
+    ("沒有預算限制", False), ("還沒有出版費預算的數字", False), ("沒有設定預算", False), ("預算 500 美元", False), ("no budget limit", False),
+    ("沒有研究經費", False), ("沒有參與者，預算 500 美元", False), ("a study of a no-frills budget airline", False),
+])
+def test_no_budget_is_read_by_the_code_when_the_model_leaves_it_out(monkeypatch, text, none):
+    evs = recommend(monkeypatch, Fake(NLP), text, skip_clarify=True)
+    assert ("budget" not in stage(evs, "parsing")["unstated_keys"]) == none
+
+
+def test_a_budget_the_model_did_read_stands(monkeypatch):
+    evs = recommend(monkeypatch, Fake({**NLP, "budget_amount": 300, "budget_currency": "USD"}),
+                    "no budget at the school, 300 dollars of my own", skip_clarify=True)
+    assert stage(evs, "parsing")["paper"]["apc_budget"] == 300
+
+
+def test_what_rules_venues_out_has_to_be_answered():
+    assert {"word_count", "character_count", "budget_amount", "irb", "venue_type"} <= set(main.PAPER_SCHEMA["required"])

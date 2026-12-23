@@ -305,8 +305,10 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
         "group of people that it does not mention, such as services, health care, "
         "schools, games or law. Do not copy a name like that, even if the rest of it "
         "fits; copy the broader names that cover the subject. "
-        "Only add your own free-text phrase if nothing below is a reasonable "
-        f"match.\n\nKnown topic names:\n{vocab_block}\n\n"
+        "When no name on the list stands for the subject itself, give the usual English "
+        "name of the subject instead (it is looked up among the topics' keywords), and do "
+        "not fill in with names that only belong to the same discipline."
+        f"\n\nKnown topic names:\n{vocab_block}\n\n"
         if TOPIC_VOCABULARY else ""
     )
     methods_guidance = (
@@ -336,6 +338,9 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
 async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper") -> Reading:
     reading = paper_input.read_answer(
         await provider.extract(_build_extraction_prompt(freeform_text, start), PAPER_SCHEMA))
+    if reading.budget is None and money.says_no_budget(freeform_text):
+        budget = money.read_budget(0, None)
+        reading = replace(reading, budget=budget, paper=replace(reading.paper, apc_budget=budget["usd"]))
     # A method the text does not word is a guess about a paper that does not exist.
     if start == "direction" and "methodology_as_written" not in reading.stated:
         return replace(reading, paper=replace(reading.paper, methodology=None), method_as_written=None)
@@ -782,7 +787,10 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         "When you name a venue that has a WARNING line, tell the reader what it warns of.\n\n"
         + (DIRECTION_NOTE if direction else "")
         + (NO_TOPIC_NOTE if no_topic else
-        "Write: (1) your top pick with specific reasoning drawn from that journal's "
+        "Write: (1) your top pick, which is the first candidate in the order above or one marked as TIED "
+        "with it. The order is the scorer's and is not yours to change; only when the first one's "
+        "own entry shows that it does not take such work may you pass over it, and then you name it and say "
+        "why. Give specific reasoning drawn from that venue's "
         "actual reviewer-culture/framing/sensitive-topics content, (2) 1-2 runners-up "
         "and why they rank below the top pick — but where a candidate is marked TIED, "
         "say it is tied and on what rather than inventing a reason to separate "
