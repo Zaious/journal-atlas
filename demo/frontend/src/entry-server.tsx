@@ -45,3 +45,4 @@ export { entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderInd
 export { boardData, boardSection, boardsPage, renderBoardsPage } from './boards.tsx'
 export { publicCalls } from './calls.ts'
 export { callsPage, renderCallsPage } from './calls-page.tsx'
+export { CALLS_SCRIPT } from './site.ts'
