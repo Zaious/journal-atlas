@@ -41,7 +41,7 @@ export function prepareContribute(changes: RecentChange[]): void {
 export { PAGES, SITE, absoluteUrl } from './site.ts'
 export { LANG_TAG, LANGS, DEFAULT_LANG, langOfPath } from './i18n.ts'
 export { headTags, sitemapXml, robotsTxt, llmsTxt } from './seo.ts'
-export { entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage } from './journals.tsx'
+export { entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, zhReport, INDEX_SCRIPT } from './journals.tsx'
 export { boardData, boardSection, boardsPage, renderBoardsPage } from './boards.tsx'
 export { publicCalls } from './calls.ts'
 export { callsPage, renderCallsPage } from './calls-page.tsx'

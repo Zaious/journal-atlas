@@ -88,9 +88,9 @@ export type { PageId };
 
 /**
  * The entry pages (/journals/<slug>/) and their index (/journals/) are built
- * from the knowledge base by prerender.js, one per entry, in English only: the
- * entries are written in English and there is no translation to pair them with.
- * They are not in PAGES; they share the frame, the head tags and the gate.
+ * from the knowledge base by prerender.js, one per entry and language. The entries
+ * are written in English; the Chinese pages translate what surrounds them
+ * (src/journals.tsx). They are not in PAGES; they share the frame, the head tags and the gate.
  */
 export type GeneratedPageId = "journal" | "journals" | "boards" | "calls";
 export const JOURNALS_PATH = "/journals/";
@@ -114,6 +114,9 @@ export const CALLS_PATH = "/calls/";
 declare const __CALLS_SCRIPT__: string;
 /** Where public/calls.js is served, with a hash of its content in the name; set in vite.config.ts. */
 export const CALLS_SCRIPT = __CALLS_SCRIPT__;
+declare const __INDEX_SCRIPT__: string;
+/** The same for public/journals-filter.js. */
+export const INDEX_SCRIPT = __INDEX_SCRIPT__;
 
 /** What the structured data says about the venue an entry page describes. */
 export interface VenueFacts {
@@ -125,8 +128,8 @@ export interface VenueFacts {
 
 export interface PageMeta {
   id: PageId | GeneratedPageId;
-  /** Exists in English only; hreflang names English and x-default and nothing else. */
-  enOnly?: boolean;
+  /** The page in the other language is noindex: hreflang names this one and x-default and nothing else. */
+  noindexOther?: boolean;
   /** For an entry page: the venue it describes. */
   venue?: VenueFacts;
   /**

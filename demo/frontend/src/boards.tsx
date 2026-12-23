@@ -23,7 +23,7 @@
 import type { ReactNode } from "react";
 import { renderToString } from "react-dom/server";
 import { Layout } from "./components/Layout";
-import { LangContext, localePath, type Lang } from "./i18n";
+import { LANG_TAG, LangContext, localePath, type Lang } from "./i18n";
 import { BOARDS_TEXT } from "./locales/meta";
 import { BOARDS_PATH, type PageMeta } from "./site";
 
@@ -155,20 +155,78 @@ const CLASS_WORDS: Record<Lang, Record<RoleClass, ClassWords>> = {
   },
 };
 
-const entryHref = (slug: string) => `/journals/${slug}/`;
+const entryHref = (slug: string, lang: Lang) => localePath(lang, `/journals/${slug}/`);
 
-function JournalLink({ venue, data, slugs, hash = "" }: { venue: string; data: BoardData; slugs: Set<string>; hash?: string }) {
+function JournalLink({ venue, data, slugs, lang, hash = "" }: { venue: string; data: BoardData; slugs: Set<string>; lang: Lang; hash?: string }) {
   const title = data.boards.get(venue)?.title ?? venue;
-  return slugs.has(venue) ? <a href={`${entryHref(venue)}${hash}`}>{title}</a> : <>{title}</>;
+  return slugs.has(venue) ? <a href={`${entryHref(venue, lang)}${hash}`}>{title}</a> : <>{title}</>;
 }
 
 function joinNodes(nodes: ReactNode[], sep: string): ReactNode[] {
   return nodes.flatMap((n, i) => (i === 0 ? [n] : [sep, n]));
 }
 
-// ---------- the section on an entry page (English, as the entry pages are) ----------
+// ---------- the section on an entry page ----------
 
-function MemberLine({ m, venue, data, slugs }: { m: BoardMember; venue: string; data: BoardData; slugs: Set<string> }) {
+interface SectionWords {
+  heading: string;
+  also: string;
+  intro: (url: string, read: string) => ReactNode;
+  all: (n: number, counts: string) => string;
+  sep: string;
+  count: (n: number, name: string) => string;
+  fix: (venue: string) => ReactNode;
+}
+
+const SECTION: Record<Lang, SectionWords> = {
+  en: {
+    heading: "Editorial board",
+    also: "also on:",
+    intro: (url, read) => (
+      <>
+        As listed on the journal&apos;s own{" "}
+        <a href={url} target="_blank" rel="noreferrer">
+          board page
+        </a>
+        , read {read}. Current members only.
+      </>
+    ),
+    all: (n, counts) => `All ${n} members: ${counts}`,
+    sep: ", ",
+    count: (n, name) => `${n} ${name}`,
+    fix: (venue) => (
+      <>
+        Listed and want to be removed or corrected? Use the{" "}
+        <a href={`/contribute/?venue=${encodeURIComponent(venue)}`}>contribute form</a> — removal is made without asking
+        why. Who sits on more than one board: <a href={BOARDS_PATH}>Editorial boards across journals</a>.
+      </>
+    ),
+  },
+  "zh-Hant": {
+    heading: "編輯委員會",
+    also: "也擔任：",
+    intro: (url, read) => (
+      <>
+        依期刊自己的
+        <a href={url} target="_blank" rel="noreferrer">
+          編委名單頁
+        </a>
+        所列，{read} 讀取。只列現任成員；職稱照原文。
+      </>
+    ),
+    all: (n, counts) => `全部 ${n} 人：${counts}`,
+    sep: "、",
+    count: (n, name) => `${name} ${n} 人`,
+    fix: (venue) => (
+      <>
+        名列其中，想移除或更正？請用<a href={`/zh-hant/contribute/?venue=${encodeURIComponent(venue)}`}>貢獻表單</a>
+        ，移除不問原因。同時擔任多本期刊編委的人，見<a href={localePath("zh-Hant", BOARDS_PATH)}>跨刊編委</a>。
+      </>
+    ),
+  },
+};
+
+function MemberLine({ m, venue, data, slugs, lang }: { m: BoardMember; venue: string; data: BoardData; slugs: Set<string>; lang: Lang }) {
   const also = data.others.get(listingKey(venue, m.name)) ?? [];
   return (
     <li>
@@ -185,9 +243,9 @@ function MemberLine({ m, venue, data, slugs }: { m: BoardMember; venue: string; 
       {also.length > 0 && (
         <span className="board-also">
           {" "}
-          also on:{" "}
+          <span lang={lang === "en" ? undefined : LANG_TAG[lang]}>{SECTION[lang].also}</span>{" "}
           {joinNodes(
-            also.map((v) => <JournalLink key={v} venue={v} data={data} slugs={slugs} />),
+            also.map((v) => <JournalLink key={v} venue={v} data={data} slugs={slugs} lang={lang} />),
             ", ",
           )}
         </span>
@@ -197,46 +255,39 @@ function MemberLine({ m, venue, data, slugs }: { m: BoardMember; venue: string; 
 }
 
 /** The "Editorial board" section of an entry page, or null if the venue has no board file. */
-export function boardSection(data: BoardData, venue: string, slugs: Set<string>): ReactNode {
+export function boardSection(data: BoardData, venue: string, slugs: Set<string>, lang: Lang = "en"): ReactNode {
   const board = data.boards.get(venue);
   if (!board || board.members.length === 0) return null;
-  const words = CLASS_WORDS.en;
+  const words = CLASS_WORDS[lang];
+  const t = SECTION[lang];
   const groups = RANK.map((rc) => [rc, board.members.filter((m) => m.role_class === rc)] as const).filter(([, ms]) => ms.length > 0);
   const list = groups.map(([rc, ms]) => (
     <div key={rc} className="board-group">
       <h3>{words[rc].heading}</h3>
-      <ul className="board-list">
+      <ul className="board-list" lang={lang === "en" ? undefined : "en"}>
         {ms.map((m) => (
-          <MemberLine key={m.name} m={m} venue={venue} data={data} slugs={slugs} />
+          <MemberLine key={m.name} m={m} venue={venue} data={data} slugs={slugs} lang={lang} />
         ))}
       </ul>
     </div>
   ));
-  const counts = groups.map(([rc, ms]) => `${ms.length} ${ms.length === 1 ? words[rc].one : words[rc].many}`).join(", ");
+  const counts = groups.map(([rc, ms]) => t.count(ms.length, ms.length === 1 ? words[rc].one : words[rc].many)).join(t.sep);
   return (
     <section className="prose entry-board" aria-labelledby="editorial-board">
-      <h2 id="editorial-board">Editorial board</h2>
+      <h2 id="editorial-board">{t.heading}</h2>
       <p className="entry-meta">
-        As listed on the journal&apos;s own{" "}
-        <a href={board.board_url} target="_blank" rel="noreferrer">
-          board page
-        </a>
-        , read {board.read}. Current members only.
+        {t.intro(board.board_url, board.read)}
       </p>
       {board.members.length > LONG_BOARD ? (
         <details className="board-details">
-          <summary>
-            All {board.members.length} members: {counts}
-          </summary>
+          <summary>{t.all(board.members.length, counts)}</summary>
           {list}
         </details>
       ) : (
         list
       )}
       <p className="entry-meta">
-        Listed and want to be removed or corrected? Use the{" "}
-        <a href={`/contribute/?venue=${encodeURIComponent(venue)}`}>contribute form</a> — removal is made without asking
-        why. Who sits on more than one board: <a href={BOARDS_PATH}>Editorial boards across journals</a>.
+        {t.fix(venue)}
       </p>
     </section>
   );
@@ -384,7 +435,7 @@ export function renderBoardsPage(page: PageMeta, data: BoardData, slugs: Set<str
                 <ul>
                   {p.boards.map((b) => (
                     <li key={b.venue}>
-                      {b.role}, <JournalLink venue={b.venue} data={data} slugs={slugs} />
+                      {b.role}, <JournalLink venue={b.venue} data={data} slugs={slugs} lang={page.lang} />
                     </li>
                   ))}
                 </ul>
@@ -407,7 +458,7 @@ export function renderBoardsPage(page: PageMeta, data: BoardData, slugs: Set<str
                 {journals.map((j) => (
                   <tr key={j.venue}>
                     <th scope="row">
-                      <JournalLink venue={j.venue} data={data} slugs={slugs} hash="#editorial-board" />
+                      <JournalLink venue={j.venue} data={data} slugs={slugs} lang={page.lang} hash="#editorial-board" />
                     </th>
                     <td>
                       {j.read} (

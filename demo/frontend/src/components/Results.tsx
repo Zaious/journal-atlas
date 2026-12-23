@@ -8,7 +8,7 @@ import { Suspense, lazy, Fragment, useState, type FormEvent } from "react";
 import { ChunkBoundary } from "./ChunkBoundary";
 import { MissingLine } from "./MissingLine";
 import ReactMarkdown from "react-markdown";
-import { useLang } from "../i18n";
+import { localePath, useLang } from "../i18n";
 import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
 import { HOME, type StartingPoint } from "../locales/home";
 import type { EntryCall } from "../calls";
@@ -400,7 +400,7 @@ function CandidateCard({ c }: { c: Candidate }) {
           {/* A new tab: this page keeps nothing, so leaving it loses the results. */}
           {c.slug && (
             <p className="candidate-entry">
-              <a href={`${JOURNALS_PATH}${c.slug}/`} target="_blank">
+              <a href={localePath(lang, `${JOURNALS_PATH}${c.slug}/`)} target="_blank">
                 {r.readEntry}
                 <span className="sr-only">
                   {" "}

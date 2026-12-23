@@ -505,7 +505,31 @@ or local.
 - **Length limits keep their unit**: a limit in Chinese characters is shown as
   "20,000 characters (字)" and never compared with a count in words.
 
-### Header, footer line and page translation (2026-12-23)
+### The journal pages in Chinese (2026-12-23)
+
+- `/zh-hant/journals/` and `/zh-hant/journals/<slug>/` exist for every entry.
+  The frame, headings, field names, tiers, status and a few fixed values are in
+  Chinese; the text of the entry stays in English, in a container marked
+  `lang="en"`, and the first line of the page says so and links the English page.
+- One table holds the Chinese (`src/locales/entry.ts`), applied while the site is
+  built. The Markdown is not changed. A field with no Chinese keeps its English
+  name; the build prints the coverage and writes the rest to
+  `dist-ssr/untranslated-entry-labels.json`. A value is replaced only when it is
+  the whole cell, so a sentence about fees, AI or length is never altered.
+- Search engines: the two lists are a pair (hreflang both ways, both in the
+  sitemap). The Chinese entry pages are `noindex` and stay out of the sitemap,
+  and the English ones name only themselves: Google counts a language version
+  whose main text is not translated as a duplicate
+  (<https://developers.google.com/search/docs/specialty/international/localized-versions>,
+  read 2026-12-23). To index them later, change `entryPage` in `src/journals.tsx`.
+- Every link from a Chinese page to a journal leads to its Chinese page, and the
+  language switch stays on the same entry. `scripts/check-site.mjs` fails the
+  build otherwise, and also when the two pages of an entry differ in rows,
+  section ids or outside links, or a list misses an entry.
+- Size, measured 2026-12-23: 1,789 files, 74 MB, largest file 1.4 MB. Cloudflare Pages takes
+  20,000 files on the free plan and 25 MiB per file.
+
+## Header, footer line and page translation (2026-12-23)
 
 - **Header**: what a visitor can do comes first and stands out (Find a venue,
   Calls for papers, Journals); what explains the site follows, quieter (About,

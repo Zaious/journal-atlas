@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useCoverage, type Coverage, type CoverageField } from "../api";
-import { useLang, type Lang } from "../i18n";
+import { localePath, useLang, type Lang } from "../i18n";
 import { fieldLabel } from "../locales/home";
 import { JOURNALS_PATH } from "../site";
 import { slugify } from "../slug";
@@ -261,8 +261,7 @@ function Bars({ coverage, lang }: { coverage: Coverage; lang: Lang }) {
             <li key={f.field}>
               <a
                 className={`fieldmap-row${isActive ? " is-active" : ""}`}
-                href={`${JOURNALS_PATH}#${slugify(f.field)}`}
-                hrefLang="en"
+                href={`${localePath(lang, JOURNALS_PATH)}#${slugify(f.field)}`}
                 aria-label={`${t.row(name, f)}. ${t.rowLink}`}
                 onMouseEnter={() => setActive(f.field)}
                 onMouseLeave={() => setActive(null)}

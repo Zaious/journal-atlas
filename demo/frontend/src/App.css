@@ -1986,6 +1986,12 @@ html:lang(zh-Hant) .faq h2 {
   overflow-x: auto;
 }
 
+/* Chinese breaks between any two characters: without a width, a long cell beside
+   a field name leaves it a column of single characters. */
+.entry td:first-child:is([lang], :has(> strong[lang])) {
+  min-width: 9em;
+}
+
 .in-english {
   margin: 0 0 1rem;
   color: var(--muted);

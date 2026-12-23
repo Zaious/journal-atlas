@@ -164,8 +164,10 @@ const FORBIDDEN_CLAIMS_ZH = /(已|經|由)(經)?(人工|人類|專家|編輯|學
 // venue's process, not a claim about the entry.
 const NEGATED = /\b(?:not|no|never|nor|without|un)[- ](?:yet[- ])?(?:been[- ])?(?:human[- ]verified|expert[- ]reviewed|verified by (?:a |an )?(?:human|expert|editor|scholar))/gi;
 const ENTRY_FORBIDDEN = /human[- ]verified|expert[- ]reviewed|verified by (a |an )?(human|expert|editor|scholar)/i;
-/** English-only generated pages every language may link to (site.ts JOURNALS_PATH). */
-const EN_ONLY_PREFIX = "/journals/";
+/** The entry pages and their list, in both languages (site.ts JOURNALS_PATH). */
+const JOURNALS = { en: "/journals/", "zh-Hant": "/zh-hant/journals/" };
+const isList = (path) => Object.values(JOURNALS).includes(path);
+const isEntryPage = (path) => /^(\/zh-hant)?\/journals\/[^/]+\/$/.test(path);
 const THIRD_PARTY_CODE = /adsbygoogle|googlesyndication|doubleclick|posthog|gtag\(|google-analytics|googletagmanager|cloudflareinsights|plausible\.io|hotjar|mixpanel/i;
 // The one third-party script allowed (maintainer, 2026-12-19): the Cloudflare
 // Web Analytics beacon. Cloudflare injects it at the edge, so dist/ normally
@@ -275,7 +277,7 @@ async function checkPages({ PAGES, SITE, absoluteUrl, LANG_TAG, LANGS, DEFAULT_L
       const [withQuery, frag] = decode(href).split("#");
       const path = withQuery.split("?")[0];
       // A page links to its own language's pages; only the language switch crosses over.
-      if (!/class="lang-switch"/.test(tag) && !/^\/(assets|favicon)/.test(path) && !path.startsWith(EN_ONLY_PREFIX) && langOfPath(path) !== page.lang) {
+      if (!/class="lang-switch"/.test(tag) && !/^\/(assets|favicon)/.test(path) && langOfPath(path) !== page.lang) {
         fail(where, `links to ${href}, a page in the other language (only the language switch may)`);
       }
       const target = PAGES.find((p) => p.path === path);
@@ -363,13 +365,13 @@ async function checkEmailOff() {
  * text is the knowledge base's, so the email rule applies to the frame only,
  * and the verification rule inside the entry allows denials (see NEGATED).
  */
-const INDEX_FILTER = '<script src="/journals-filter.js" defer></script>';
+const INDEX_FILTER = /<script src="\/assets\/journals-filter-([0-9a-f]{10})\.js" defer><\/script>/;
 const CALLS_SCRIPT = /<script src="\/assets\/calls-([0-9a-f]{10})\.js" defer><\/script>/;
 const isCalls = (path) => path.replace("/zh-hant/", "/") === "/calls/";
 
 async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LANG }, generated) {
   const titles = new Map(PAGES.map((p) => [p.title, p.path]));
-  if (!generated.some((p) => p.path === EN_ONLY_PREFIX)) fail(EN_ONLY_PREFIX, "the entry index was not generated");
+  for (const path of Object.values(JOURNALS)) if (!generated.some((p) => p.path === path)) fail(path, "the entry index was not generated");
   for (const page of generated) {
     const where = page.path;
     const need = (cond, msg) => cond || fail(where, msg);
@@ -379,14 +381,12 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
       continue;
     }
     const html = await read(file);
-    // Entry pages are English only; a generated page in every language (the
-    // cross-board page) carries its own language and names all of them.
     const lang = page.lang ?? "en";
     need(html.includes(`<html lang="${LANG_TAG[lang]}"`), `missing <html lang="${LANG_TAG[lang]}">`);
     need((html.match(/<h1[\s>]/g) ?? []).length === 1, "needs exactly one <h1>");
     need(/<main id="main"/.test(html) && /class="skip" href="#main"/.test(html), "missing <main> or the skip link");
     // The entry index and the list of calls may load their own script, and nothing else.
-    const scripts = (where === EN_ONLY_PREFIX ? html.replace(INDEX_FILTER, "") : isCalls(where) ? html.replace(CALLS_SCRIPT, "") : html).match(/<script(?![^>]*type="application\/ld\+json")[^>]*>/);
+    const scripts = (isList(where) ? html.replace(INDEX_FILTER, "") : isCalls(where) ? html.replace(CALLS_SCRIPT, "") : html).match(/<script(?![^>]*type="application\/ld\+json")[^>]*>/);
     need(!scripts, "ships a script; entry pages run nothing in the browser");
     need(!/<style[\s>]/.test(html) && !/\sstyle="/.test(html), "inline style (the CSP blocks it)");
     const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "");
@@ -401,7 +401,7 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
     const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]} ${m[2]}`);
     const wantAlt = page.noindex
       ? []
-      : page.langPaths
+      : page.langPaths && !page.noindexOther
         ? [...LANGS.map((l) => `${LANG_TAG[l]} ${absoluteUrl(page.langPaths[l])}`), `x-default ${absoluteUrl(page.langPaths[DEFAULT_LANG])}`]
         : [`en ${absoluteUrl(page.path)}`, `x-default ${absoluteUrl(page.path)}`];
     need(JSON.stringify(alternates) === JSON.stringify(wantAlt), `hreflang ${alternates.join(", ") || "none"}; expected ${wantAlt.join(", ") || "none"}`);
@@ -421,7 +421,7 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
     // Entry text sits in elements marked entry-source-text (the facts list,
     // the entry, the provenance note); everything else is the site's own words.
     const sourceParts = [...html.matchAll(/<(article|dl|div)\b[^>]*class="[^"]*\bentry-source-text\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2]);
-    const isEntry = page.path.startsWith(EN_ONLY_PREFIX) && page.path !== EN_ONLY_PREFIX;
+    const isEntry = isEntryPage(page.path);
     need(sourceParts.length >= (isEntry ? 2 : 0), "entry text is not marked entry-source-text");
     const article = sourceParts.join(" ");
     const frame = textOf(sourceParts.reduce((h, part) => h.replace(part, " "), html));
@@ -434,9 +434,61 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
       const path = decode(href).split("?")[0];
       if (path !== "/" && !(await exists(join(DIST, path)))) fail(where, `link to ${path} does not resolve`);
     }
+    // A page keeps its reader in its own language; only the switch, and the
+    // line on a Chinese entry page that offers the English one, leave it.
+    for (const [tag, href] of html.matchAll(/<a [^>]*href="(\/[^"]*)"[^>]*>/g)) {
+      const path = href.split(/[?#]/)[0];
+      if (/\.\w+$/.test(path) || /class="lang-switch"|hrefLang="|hreflang="/.test(tag)) continue;
+      if (path.startsWith("/zh-hant/") !== (lang !== "en")) fail(where, `links to ${path}, in the other language`);
+    }
+    if (page.langPaths) {
+      const other = page.langPaths[LANGS.find((l) => l !== lang)];
+      need(new RegExp(`<a (?=[^>]*class="lang-switch")[^>]*href="${other}"`).test(html), `the language switch does not lead to ${other}`);
+    }
     for (const [, frag] of html.matchAll(/<a [^>]*href="#([^"]+)"/g)) {
       if (!html.includes(`id="${decode(frag)}"`) && !html.includes(`id="${frag}"`)) fail(where, `link #${frag}: no such id on the page`);
     }
+  }
+}
+
+// ---------- entries ----------
+
+/**
+ * Every entry file has its page in both languages, each list links every one of
+ * them, and the two pages of an entry say the same: same rows, same section
+ * ids, same outside links, and in the Chinese one Chinese headings around text
+ * that is marked as English. The list loads its filter under a hashed name.
+ */
+async function checkEntries({ LANGS }, generated) {
+  const dir = join(ROOT, "..", "..", "skills", "journal-atlas", "references", "journals");
+  const slugs = (await readdir(dir, { recursive: true })).filter((f) => f.endsWith(".md")).map((f) => f.split(/[\\/]/).pop().slice(0, -3));
+  for (const lang of LANGS) {
+    const list = await read(join(DIST, JOURNALS[lang], "index.html"));
+    const linked = [...list.matchAll(/<li data-t="[^"]+"[^>]*><a href="([^"]+)"/g)].map((m) => m[1]);
+    if (linked.length !== slugs.length || slugs.some((s) => !linked.includes(`${JOURNALS[lang]}${s}/`))) fail(JOURNALS[lang], `lists ${linked.length} entries; the knowledge base has ${slugs.length}`);
+    const n = generated.filter((p) => p.lang === lang && isEntryPage(p.path)).length;
+    if (n !== slugs.length) fail(JOURNALS[lang], `${n} entry pages; the knowledge base has ${slugs.length} entries`);
+    const version = list.match(INDEX_FILTER)?.[1];
+    const script = version && (await readFile(join(DIST, "assets", `journals-filter-${version}.js`)).catch(() => null));
+    if (!script || createHash("sha256").update(script).digest("hex").slice(0, 10) !== version) fail(JOURNALS[lang], "does not load journals-filter.js under the hash of its content");
+  }
+  const parts = (html) => {
+    const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+    const list = (re) => [...main.matchAll(re)].map((m) => m[1]);
+    return {
+      rows: list(/<(tr|dt|li)[ >]/g).length,
+      ids: list(/<h[2-6][^>]* id="([^"]+)"/g).join(" "),
+      links: list(/<a href="(https?:[^"]+)"/g).join(" "),
+      numbers: textOf(main.slice(main.indexOf("<article"), main.indexOf("</article>"))).match(/\d+/g)?.length,
+    };
+  };
+  for (const slug of slugs) {
+    const [en, zh] = await Promise.all(LANGS.map((l) => read(join(DIST, JOURNALS[l], slug, "index.html"))));
+    const [a, b] = [parts(en), parts(zh)];
+    for (const k of ["rows", "ids", "links"]) if (a[k] !== b[k]) fail(`${JOURNALS["zh-Hant"]}${slug}/`, `not the same ${k} as the English page`);
+    if (!/<article class="prose entry entry-source-text" lang="en">/.test(zh)) fail(`${JOURNALS["zh-Hant"]}${slug}/`, "the entry's text is not marked as English");
+    if (!/<h2 id="identity" lang="zh-Hant">基本資料<\/h2>/.test(zh)) fail(`${JOURNALS["zh-Hant"]}${slug}/`, "the headings are not in Chinese");
+    if (!zh.includes(`href="${JOURNALS.en}${slug}/" hrefLang="en"`)) fail(`${JOURNALS["zh-Hant"]}${slug}/`, "no line that leads to the English page");
   }
 }
 
@@ -504,7 +556,7 @@ async function checkBoards({ LANGS, absoluteUrl }, generated) {
   for (const page of boardsPages) {
     const html = await read(join(DIST, page.path, "index.html"));
     if (!(html.match(/class="board-person"/g) ?? []).length) fail(page.path, "lists no person on more than one board");
-    if (!/<table class="plain-table">[\s\S]*?<a href="\/journals\/[a-z0-9-]+\/#editorial-board">/.test(html)) fail(page.path, "the list of journals covered links no entry page");
+    if (!/<table class="plain-table">[\s\S]*?<a href="(\/zh-hant)?\/journals\/[a-z0-9-]+\/#editorial-board">/.test(html)) fail(page.path, "the list of journals covered links no entry page");
     noPerson(page.path, html);
   }
   const boardDir = join(ROOT, "..", "..", "data", "editorial-boards");
@@ -512,16 +564,16 @@ async function checkBoards({ LANGS, absoluteUrl }, generated) {
     .filter((f) => f.endsWith(".json") && !["people-index.json", "aliases.json", "removals.json"].includes(f))
     .map((f) => f.slice(0, -".json".length));
   if (!venues.length) fail("data/editorial-boards", "no board files found");
-  for (const venue of venues) {
-    const where = `${EN_ONLY_PREFIX}${venue}/`;
-    const file = join(DIST, "journals", venue, "index.html");
+  for (const [venue, lang] of venues.flatMap((v) => LANGS.map((l) => [v, l]))) {
+    const where = `${JOURNALS[lang]}${venue}/`;
+    const file = join(DIST, where, "index.html");
     if (!(await exists(file))) {
       fail(where, "has a board file but no entry page");
       continue;
     }
     const html = await read(file);
-    if (!html.includes('<h2 id="editorial-board">Editorial board</h2>')) fail(where, 'has a board file but no "Editorial board" section');
-    if (!html.includes(`href="/contribute/?venue=${venue}"`)) fail(where, "the board section lacks the removal and correction link");
+    if (!html.includes(`<h2 id="editorial-board">${lang === "en" ? "Editorial board" : "編輯委員會"}</h2>`)) fail(where, 'has a board file but no "Editorial board" section');
+    if (!html.includes(`href="${lang === "en" ? "" : "/zh-hant"}/contribute/?venue=${venue}"`)) fail(where, "the board section lacks the removal and correction link");
     noPerson(where, html);
   }
   if (!generated.some((p) => absoluteUrl(p.path) === absoluteUrl("/boards/"))) fail("/boards/", "not generated");
@@ -543,8 +595,9 @@ async function checkCrawlerFiles({ PAGES, SITE, absoluteUrl, LANGS }, generated)
   for (const [block] of sitemap.matchAll(/<url>[\s\S]*?<\/url>/g)) {
     const loc = block.match(/<loc>([^<]*)<\/loc>/)?.[1];
     const links = [...block.matchAll(/<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)];
-    const enOnly = loc.startsWith(absoluteUrl(EN_ONLY_PREFIX));
-    const needLinks = enOnly ? 2 : LANGS.length + 1;
+    // The Chinese page of an entry is noindex, so the English one stands alone.
+    const alone = isEntryPage(new URL(loc).pathname);
+    const needLinks = alone ? 2 : LANGS.length + 1;
     if (links.length !== needLinks) fail("sitemap.xml", `${loc} lists ${links.length} language alternates, needs ${needLinks}`);
     if (!links.some((m) => m[2] === loc)) fail("sitemap.xml", `${loc} does not list itself among its alternates`);
   }
@@ -693,6 +746,8 @@ async function checkWorker({ SITE }, js) {
   need("/zh-hant/", zhHome.status === 200, `status ${zhHome.status}`);
   need("/zh-hant/", /Content-Security-Policy|content-security-policy/i.test([...zhHome.headers.keys()].join(",")), "the Chinese pages lack the security headers");
   // A renamed entry keeps its old address. Entry pages exist in English only.
+  const renamedZh = await get("/zh-hant/journals/computers-and-compositioncomputers-and-composition/");
+  need("renamed entry, Chinese", renamedZh.status === 301 && new URL(renamedZh.headers.get("location"), "http://x").pathname === "/zh-hant/journals/computers-and-composition/", `got ${renamedZh.status}`);
   const renamed = await get("/journals/computers-and-compositioncomputers-and-composition/");
   const renamedTo = new URL(renamed.headers.get("location") ?? "https://x/").pathname;
   need("renamed entry", renamed.status === 301 && renamedTo === "/journals/computers-and-composition/", `got ${renamed.status} to ${renamedTo}`);
@@ -717,6 +772,7 @@ const generated = JSON.parse(await read(join(ROOT, "dist-ssr", "generated-pages.
 await checkTokens();
 await checkPages(ssr);
 await checkGenerated(ssr, generated);
+await checkEntries(ssr, generated);
 await checkBoards(ssr, generated);
 await checkCalls(ssr, generated);
 await checkEmailOff();

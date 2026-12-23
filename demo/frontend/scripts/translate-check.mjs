@@ -317,6 +317,42 @@ const STEPS = {
   async status() {
     await window.t.settled();
   },
+  /** The list of journals: its filter works on a translated page, and counts the same. */
+  async journals() {
+    const { sleep, until, type } = window.t;
+    await until("the filter", () => !document.querySelector("#index-filter").hidden);
+    const shown = () => [...document.querySelectorAll(".entry-list > li")].filter((li) => !li.hidden).length;
+    const pick = (id, value) => {
+      const el = document.querySelector(id);
+      el.value = value;
+      el.dispatchEvent(new Event("change", { bubbles: true }));
+    };
+    const counts = [shown()];
+    type("#index-q", "journal of");
+    await sleep(40);
+    counts.push(shown());
+    pick("#index-tier", "Sourced");
+    await sleep(40);
+    counts.push(shown());
+    pick("#index-type", "j");
+    type("#index-q", "");
+    await sleep(40);
+    counts.push(shown());
+    pick("#index-tier", "");
+    pick("#index-lang", "Chinese");
+    await sleep(40);
+    counts.push(shown());
+    pick("#index-lang", "");
+    type("#index-q", "人類學刊"); // inside a longer Chinese name
+    await sleep(40);
+    counts.push(shown());
+    if (counts.some((n) => !n) || new Set(counts).size !== counts.length) throw new Error(`the filter shows ${counts.join(", ")}`);
+  },
+  /** An entry page has no script; it only has to survive with its text and links. */
+  async entry() {
+    if (!document.querySelector("#identity") || !document.querySelector(".lang-switch")) throw new Error("the entry is not there");
+    await window.t.settled();
+  },
   /** A render error of any kind: the page comes back by itself, with the text still in the box. */
   async recover() {
     const { sleep, until, type } = window.t;
@@ -404,6 +440,8 @@ try {
       { name: `contribute-${lang}`, path: `${root}/contribute/`, steps: "contribute" },
       { name: `status-${lang}`, path: `${root}/status/`, steps: "status" },
       { name: `status-down-${lang}`, path: `${root}/status/?down`, steps: "status" },
+      { name: `journals-${lang}`, path: `${root}/journals/`, steps: "journals" },
+      { name: `entry-${lang}`, path: `${root}/journals/mind/`, steps: "entry" },
     ];
   });
   await Promise.all([

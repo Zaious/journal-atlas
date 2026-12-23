@@ -137,7 +137,7 @@ export function jsonLd(page: PageMeta): object[] {
         breadcrumb: {
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Journals", item: absoluteUrl(JOURNALS_PATH) },
+            { "@type": "ListItem", position: 1, name: page.lang === "en" ? "Journals" : "期刊", item: absoluteUrl(localePath(page.lang, JOURNALS_PATH)) },
             { "@type": "ListItem", position: 2, name: v.name, item: url },
           ],
         },
@@ -211,7 +211,7 @@ export function headTags(page: PageMeta): string {
   // a broken pair.
   const alternates = page.noindex
     ? []
-    : page.enOnly
+    : page.noindexOther
       ? [
           `<link rel="alternate" hreflang="${LANG_TAG[page.lang]}" href="${esc(url)}" />`,
           `<link rel="alternate" hreflang="x-default" href="${esc(url)}" />`,
@@ -222,7 +222,7 @@ export function headTags(page: PageMeta): string {
         ),
         `<link rel="alternate" hreflang="x-default" href="${esc(absoluteUrl(pathInLang(page, DEFAULT_LANG)))}" />`,
       ];
-  const otherLocales = page.noindex || page.enOnly
+  const otherLocales = page.noindex || page.noindexOther
     ? []
     : LANGS.filter((l) => l !== page.lang).map(
         (l) => `<meta property="og:locale:alternate" content="${OG_LOCALE[l]}" />`,
@@ -268,9 +268,9 @@ export function sitemapXml(lastmod: (page: PageMeta) => string | null, generated
       // Generated pages carry their own date (null when git has none); the rest are dated by their sources.
       const lm = p.lastmod !== undefined ? p.lastmod : lastmod(p);
       // Every URL lists the full set of its language versions, itself included,
-      // as hreflang requires, plus x-default. An English-only page has one.
+      // as hreflang requires, plus x-default. A page whose other version is noindex has one.
       const alternates = (
-        p.enOnly
+        p.noindexOther
           ? [
               { hreflang: LANG_TAG[p.lang], href: absoluteUrl(p.path) },
               { hreflang: "x-default", href: absoluteUrl(p.path) },
@@ -337,7 +337,7 @@ ${SITE.paper.author}. ${SITE.paper.year}. ${SITE.paper.title}. ${SITE.paper.venu
 
 ## Translations
 
-The same pages exist in Traditional Chinese under ${SITE.url}/zh-hant/ ; the English pages are the original and win where the two differ. The translations carry the same claims and no stronger ones. The recommendation text the demo writes is produced by a model from English-language entries; this site does not translate it.
+The same pages exist in Traditional Chinese under ${SITE.url}/zh-hant/ ; the English pages are the original and win where the two differ. The translations carry the same claims and no stronger ones. The recommendation text the demo writes is produced by a model from English-language entries; this site does not translate it. The journal and conference pages exist there too, with their headings and field names in Chinese and the text of the entries in English.
 
 ## Source
 

@@ -264,7 +264,7 @@ export const CONTRIBUTE_PROSE: Record<Lang, Prose> = {
           <ul>
             <li>
               每一本期刊或研討會就是一個純文字檔。你在本站讀到的頁面，就是那個檔案以網頁形式呈現：例如{" "}
-              <a href={`/journals/${EXAMPLE.slug}/`}>Theory &amp; Psychology 的頁面</a>就是
+              <a href={`/zh-hant/journals/${EXAMPLE.slug}/`}>Theory &amp; Psychology 的頁面</a>就是
               <a href={FILE_URL} {...ext}>
                 這個檔案
               </a>
