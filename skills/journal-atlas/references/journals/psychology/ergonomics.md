@@ -97,14 +97,14 @@
 |-------|----------|-------|
 | Pre-submission | *(see note above)* | |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | |
+| Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | *(pending)* | |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Hybrid: open access is optional (Open Select) ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
@@ -269,3 +269,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit filled; submission fee added; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript; open access model. | @Zaious (AI-assisted) |

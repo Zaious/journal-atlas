@@ -92,14 +92,14 @@
 |-------|----------|-------|
 | Pre-submission | Yes (T&F permits preprints on subject-specific servers) | |
 | Under review | No updates (per T&F default) | |
-| Post-acceptance (AAM) | Yes | Embargo: 12 months |
+| Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted unless OA APC paid | |
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) |
-| **APC (if OA chosen)** | An APC may apply to open access; no fixed amount is stated on the journal's pages (T&F APC finder) ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,536 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -274,3 +274,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission fee added; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

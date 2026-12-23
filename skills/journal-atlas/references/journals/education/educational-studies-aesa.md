@@ -96,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | The author's original manuscript may be shared widely, including on non-commercial preprint servers; the page says this does not count as duplicate publication and will not jeopardise consideration |
 | Under review | Blank | The page does not address sharing during peer review directly |
-| Post-acceptance (AAM) | Yes, with embargo | May be posted on a personal website at any time after publication; repositories and scholarly networks for non-open-access articles after an embargo of 18 months for social sciences and humanities, counted from first online publication of the version of record. The embargo is the publisher's general figure, not confirmed for this journal |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Open access articles may be shared freely; others via publisher eprint links | Per the same page |
 
 ### Open Access
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the live about page calls it 'a hybrid open access journal that is part of the Taylor & Francis Open Select publishing program' (https://www.tandfonline.com/journals/heds20/about-this-journal, read in a real browser on 2026-11-24), consistent with the 2025-11-17 home-page copy. Open Select lets authors make a single article open after acceptance; without that choice there is no APC (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/, retrieved 2026-11-23). The journal page marks some articles 'Open Access' |
-| **APC (if OA chosen)** | Amount not readable: the live pages say an APC is charged only if open access is chosen and point to an interactive APC finder, which loads without results unless its form is used (https://www.tandfonline.com/journals/heds20/about-this-journal and https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=heds20, read in a real browser on 2026-11-24). The live instructions state no submission, publication or page charges. The spine row has no APC |
+| **APC (if OA chosen)** | USD 3,743 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). The live instructions state no submission, publication or page charges. The spine row has no APC |
 | **Read & Publish agreements** | Blank. The Open Select page says institutional agreements may reduce or waive APCs; no list read |
 
 ---
@@ -339,3 +339,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

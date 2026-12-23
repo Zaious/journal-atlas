@@ -92,7 +92,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes (T&F permits preprints on subject-specific servers) | |
 | Under review | No updates (per T&F default) | |
-| Post-acceptance (AAM) | Yes | Embargo: 12 months |
+| Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted unless OA APC paid | |
 ### Open Access
 
@@ -279,3 +279,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit now cites the journal; submission fee added; submission language added; word limit now cites the journal. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |

@@ -87,7 +87,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/journals/ntcn20/about-this-journal), read 2026-12-19) |
-| **APC (if OA chosen)** | An APC may apply to open access; the amount is not published on the journal's pages (T&F APC finder) ([source](https://www.tandfonline.com/journals/ntcn20/about-this-journal), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 5,355 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -264,3 +264,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |

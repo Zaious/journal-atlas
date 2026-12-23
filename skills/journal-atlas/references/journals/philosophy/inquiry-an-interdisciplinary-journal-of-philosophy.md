@@ -96,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | Taylor & Francis says a pre-submission draft may be shared widely, including on non-commercial preprint servers, and this is not duplicate publication. This journal is double anonymised, so a posted preprint can reveal authorship to reviewers (the page read does not discuss that) |
 | Under review | Not stated separately | |
-| Post-acceptance (AAM) | Yes, with embargo | Accepted manuscript on a personal site any time after publication; in repositories after an embargo, stated as 18 months for social sciences and humanities journals. The journal-specific embargo is on the publisher's open-access cost finder, which was not read |
+| Post-acceptance (AAM) | After 18 months | 18-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted | Free only for open-access articles; otherwise via publisher eprint or sharing links |
 
 ### Open Access
@@ -316,3 +316,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |

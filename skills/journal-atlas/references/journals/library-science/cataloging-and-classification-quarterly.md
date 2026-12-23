@@ -92,7 +92,7 @@
 |-------|----------|-------|
 | Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Post-acceptance (AAM) | At once | No embargo for this title, on a personal website or in repositories and networks ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | *(pending)* | |
 
 ### Open Access
@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) |
-| **APC (if OA chosen)** | The open access option carries an APC (amount through the Taylor & Francis APC finder, not stated on the page); no APC when not publishing open access ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,743 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23); no charge if open access is not chosen ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -224,3 +224,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
