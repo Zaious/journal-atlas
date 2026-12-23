@@ -2772,16 +2772,6 @@ html:lang(zh-Hant) .faq h2 {
   font-weight: 600;
 }
 
-.calls-unchecked {
-  margin: 1rem 0;
-}
-
-.calls-unchecked > summary {
-  padding: 0.7rem 0;
-  font-weight: 600;
-  cursor: pointer;
-}
-
 .call-links {
   display: flex;
   flex-wrap: wrap;

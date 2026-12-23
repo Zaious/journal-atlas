@@ -1,5 +1,5 @@
 import type { Call, EntryCall } from "../calls";
-import { SITE_LICENCES, siteName } from "../calls";
+import { siteName } from "../calls";
 import { useLang } from "../i18n";
 import { CALLS } from "../locales/calls";
 import { JOURNALS_PATH, SITE } from "../site";
@@ -7,10 +7,9 @@ import { JOURNALS_PATH, SITE } from "../site";
 /**
  * One open call: the same markup on /calls/ (built once, no React in the
  * browser) and in the home page's results. The calendar button does its work
- * in public/calls.js, which reads its data attributes on both. `brief` is for
- * the long folded list on /calls/.
+ * in public/calls.js, which reads its data attributes on both.
  */
-export function CallItem({ call, brief = false }: { call: Call; brief?: boolean }) {
+export function CallItem({ call }: { call: Call }) {
   const t = CALLS[useLang()];
   const dates = call.start && (call.end && call.end !== call.start ? `${call.start} – ${call.end}` : call.start);
   const event = [call.organizer, call.place, call.mode && t.modes[call.mode], dates].filter(Boolean).join(" · ");
@@ -25,7 +24,7 @@ export function CallItem({ call, brief = false }: { call: Call; brief?: boolean 
         {call.extended && ` (${t.extended})`}
       </p>
       {(venue || event) && <p>{[venue, event].filter(Boolean).join(" · ")}</p>}
-      {!brief && call.topics.length > 0 && (
+      {call.topics.length > 0 && (
         <p>
           {t.subjects} <span lang="en">{call.topics.join(", ")}</span>
         </p>
@@ -59,29 +58,14 @@ export function CallItem({ call, brief = false }: { call: Call; brief?: boolean 
               <a href={s.url} target="_blank" rel="noreferrer">
                 {siteName(s.site)}
               </a>{" "}
-              <SiteLicence site={s.site} />
               ({t.readOn(s.read)}
               {s.deadline && s.deadline !== call.deadline ? `; ${t.saysDeadline(s.deadline)}` : ""})
             </span>
           ))}
         </span>
-        {!brief && (
-          <CalendarButton id={call.id} title={`${t.deadline}: ${call.title}`} date={call.deadline} url={call.official ?? call.sources[0].url} />
-        )}
+        <CalendarButton id={call.id} title={`${t.deadline}: ${call.title}`} date={call.deadline} url={call.official ?? call.sources[0].url} />
       </p>
     </li>
-  );
-}
-
-export function SiteLicence({ site }: { site: string }) {
-  const licence = SITE_LICENCES[site];
-  if (!licence) return null;
-  return (
-    <>
-      <a href={licence.url} target="_blank" rel="noreferrer">
-        {licence.name}
-      </a>{" "}
-    </>
   );
 }
 

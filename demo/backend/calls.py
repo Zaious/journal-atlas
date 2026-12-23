@@ -45,22 +45,18 @@ def _label(topic: str) -> str:
     return re.sub(r"^\d+[.)]\s*|, miscellaneous$", "", topic.strip().lower())
 
 
-def load(path: Path = CALLS_PATH) -> tuple[list[dict], list[dict]]:
-    """The calls with a deadline: those whose venue or host could be checked,
-    and those behind which nothing was found. The page folds the second away."""
+def load(path: Path = CALLS_PATH) -> list[dict]:
+    """The calls with a deadline whose venue or host could be checked. One behind
+    which nothing was found is not shown anywhere on the site."""
     try:
         calls = json.loads(path.read_text(encoding="utf-8"))["calls"]
     except (OSError, ValueError, KeyError) as exc:
         print(f"warning: no calls for papers: {type(exc).__name__}", file=sys.stderr)
-        return [], []
-    halves: tuple[list[dict], list[dict]] = ([], [])
-    for c in calls:
-        if c.get("deadline"):
-            halves[c["verification"]["status"] not in ("entry", "evidence")].append(c)
-    return halves
+        return []
+    return [c for c in calls if c.get("deadline") and c["verification"]["status"] in ("entry", "evidence")]
 
 
-CALLS, UNCHECKED = load()
+CALLS = load()
 LABELS = sorted({_label(t) for c in CALLS for t in c["topics"]} - NOT_A_SUBJECT)
 
 
@@ -172,8 +168,7 @@ def _fit(call: dict, labels: list[str], words: list[str]) -> int:
     return 2 * sum(l in own for l in labels) + 3 * sum(query_calls.term_matches(w, text) for w in words)
 
 
-def find(query: dict, day: str | None = None, calls: list[dict] | None = None,
-         most: int | None = MAX_RESULTS) -> list[str]:
+def find(query: dict, day: str | None = None, calls: list[dict] | None = None) -> list[str]:
     """Ids of the open calls that fit: by subject first, then by deadline. With
     no subject named, every call in the given kinds and dates."""
     kinds = set().union(*(KINDS[k] for k in query["kinds"])) if query["kinds"] else None
@@ -190,7 +185,7 @@ def find(query: dict, day: str | None = None, calls: list[dict] | None = None,
         if subject and not fit:
             continue
         rows.append((-fit, only_openalex(call), call["deadline"], call["id"]))
-    return [row[-1] for row in sorted(rows)[:most]]
+    return [row[-1] for row in sorted(rows)[:MAX_RESULTS]]
 
 
 ENTRY_KIND = {"special-issue": "journal", "conference": "conference"}

@@ -1096,7 +1096,7 @@ class CallsRequest(BaseModel):
 @app.post("/api/calls")
 async def find_calls(req: CallsRequest, request: Request):
     """Open calls that fit a sentence: what the entries record, then ids of
-    /calls/data.json and /calls/unchecked.json on the site.
+    /calls/data.json on the site.
 
     It counts as one search. When the sentence cannot be read the page falls
     back to its filters, so every failure answers with a code and never with a
@@ -1112,10 +1112,9 @@ async def find_calls(req: CallsRequest, request: Request):
             return JSONResponse(status_code=503, content={"code": "config", "message": PROVIDER_ERROR})
         query = calls.read_query(await tab.extract(calls.query_prompt(req.query), calls.QUERY_SCHEMA), req.query)
         ids = calls.find(query)
-        unchecked = calls.find(query, calls=calls.UNCHECKED, most=None)
         entries = await asyncio.to_thread(calls.find_entries, query)
-        outcome = "completed" if ids or entries or unchecked else "no_candidates"
-        return {"ids": ids, "entries": entries, "unchecked": unchecked, "read": query}
+        outcome = "completed" if ids or entries else "no_candidates"
+        return {"ids": ids, "entries": entries, "read": query}
     except Exception as exc:
         code, message = provider_failure(exc, "reading your sentence")
         return JSONResponse(status_code=503, content={"code": code, "message": message})
