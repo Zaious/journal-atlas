@@ -93,11 +93,11 @@ def test_the_entries_do_record_open_calls():
 
 def test_what_cannot_be_read_is_left_out():
     read = calls.read_query({"labels": [calls.LABELS[0].title(), "No such label"], "title_words": ["none", "agency"],
-                             "kinds": ["conference", "party"], "deadline_from": "soon", "deadline_to": "2027-02-31"})
+                             "kinds": ["conference", "party"], "deadline_from": "soon", "deadline_to": "2027-02-31"}, "a conference")
     assert read == {**NOTHING, "labels": [calls.LABELS[0]], "title_words": ["agency"], "kinds": ["conference"]}
-    assert calls.read_query({"deadline_from": "2027-05-01", "deadline_to": "2027-02-01"}) == NOTHING
+    assert calls.read_query({"deadline_from": "2027-05-01", "deadline_to": "2027-02-01"}, "") == NOTHING
     with pytest.raises(providers.ModelError):
-        calls.read_query("text")
+        calls.read_query("text", "")
 
 
 @pytest.mark.parametrize("sentence, kinds", [
@@ -109,7 +109,15 @@ def test_what_cannot_be_read_is_left_out():
 def test_chinese_words_for_a_kind_have_a_fixed_meaning(sentence, kinds):
     assert calls.chinese_kinds(sentence) == kinds
     # The model's own reading stands only where the sentence settles nothing.
-    assert calls.read_query({"kinds": ["other"]}, sentence)["kinds"] == (kinds or ["other"])
+    assert calls.read_query({"kinds": ["other"]}, sentence)["kinds"] == (kinds or (["other"] if "工作坊" in sentence or "conference" in sentence else []))
+
+
+@pytest.mark.parametrize("sentence, kept", [
+    ("AI 倫理的徵稿，三月前截止", False), ("open calls on AI ethics", False), ("ethics on Facebook", False),
+    ("a symposium on ethics", True), ("Special Issues on ethics", True), ("a book on ethics", True), ("倫理學專書", True),
+])
+def test_a_sentence_that_names_no_kind_leaves_none_out(sentence, kept):
+    assert calls.read_query({"kinds": ["conference"]}, sentence)["kinds"] == (["conference"] if kept else [])
 
 
 def test_a_chinese_search_reaches_conferences_when_the_model_says_workshop(monkeypatch):

@@ -128,6 +128,13 @@ CHINESE_KINDS = {"研討會": ("conference", "workshop"), "學術會議": ("conf
 _CHINESE_KIND = re.compile("(不要|不找|不想投|不是|不含|除了|排除)?(" + "|".join(CHINESE_KINDS) + ")")
 
 
+# Without one of these a sentence names no kind, and nothing is left out on a guess.
+_KIND_WORD = re.compile(
+    r"conference|symposi|congress|colloqui|workshop|seminar|meeting|proceedings|journal|special (?:issue|section)|"
+    r"\bbooks?\b|chapter|volume|prize|award|summer school|winter school|"
+    r"會議|研討|工作坊|論壇|年會|座談|特刊|專刊|期刊|專輯|專書|書籍|章節|獎|暑期|夏令|冬令", re.IGNORECASE)
+
+
 def chinese_kinds(sentence: str) -> list[str] | None:
     """The kinds a Chinese sentence names; None when it names none, or names one
     to leave it out, which is for the model to read."""
@@ -138,12 +145,14 @@ def chinese_kinds(sentence: str) -> list[str] | None:
     return [k for k in KINDS if k in wanted]
 
 
-def read_query(raw, sentence: str = "") -> dict:
+def read_query(raw, sentence: str) -> dict:
     """The model's answer, with everything that is not understood left out."""
     if not isinstance(raw, dict):
         raise providers.ModelError("empty", "the reading of the calls query is not an object")
     raw = unquote(raw)
     words, kinds = read_list(raw.get("title_words")), read_list(raw.get("kinds"))
+    if not _KIND_WORD.search(sentence):
+        kinds = None
     start, end = _day(raw.get("deadline_from")), _day(raw.get("deadline_to"))
     if start and end and start > end:
         start = end = None
