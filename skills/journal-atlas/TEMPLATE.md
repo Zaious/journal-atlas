@@ -251,7 +251,9 @@ Cognitive science reviewers less common but present.")*
 > *Optional — leave the section out when there is nothing.* What the editors
 > have said in public: editorials, interviews, the journal's own guidelines,
 > special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
+> is inferred to **do**; restate, do not quote at length. A statement belongs
+> to the person who made it: give their name, role and date, and when the
+> editor changes, set the status of that editor's rows to "Superseded".
 
 **signal_quality (0-4)**: N/4 — 0 no public statement; 1 scope page only;
 2 one dated statement; 3 several, or one long interview; 4 the editor's

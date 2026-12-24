@@ -7,4 +7,4 @@ Use the `journal-atlas` skill (${CLAUDE_PLUGIN_ROOT}/skills/journal-atlas/SKILL.
 
 The paper, as the user described it: $ARGUMENTS
 
-If that is empty, ask for the attributes listed in Step 1. If it is not, ask only for those that are missing and that could rule a venue out: length, budget, open access, ethics approval, language, and what AI did to the text (nothing, editing or drafting).
+If that is empty, ask for the attributes listed in Step 1. If it is not, ask what the publication has to do for the author if they have not said, and otherwise only for those that are missing and that could rule a venue out: length, budget, open access, ethics approval, language, and what AI did to the text (nothing, editing or drafting).

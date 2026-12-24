@@ -387,6 +387,7 @@ See [`use-cases/`](use-cases/) for the contribution template and how to submit y
 
 ## What This Is NOT
 
+- **Not a paper writer or a topic generator.** It does not choose what you study, write your manuscript or submit it. It starts from an idea you already have, and tells you which communities it could speak to and what each venue requires, including its rules on AI use where they are recorded.
 - **Not a journal ranking.** We provide metadata; you decide what matters.
 - **Not a predatory journal blacklist.** Use [Cabells](https://www2.cabells.com/) for that.
 - **Not a replacement for Scimago/JCR.** We aggregate their quantitative metrics as a convenience. Our value is the soft metadata they don't have.
