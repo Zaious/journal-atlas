@@ -502,31 +502,45 @@ async function checkEntries({ LANGS }, generated) {
   // what the calls page and its filter say: both are held to venue_terms.py.
   const terms = venueTerms();
   const verdicts = { en: ["Text drafted by AI: ", "not allowed", "not allowed; AI may only polish the language", "allowed only within limits", "this entry records no verdict; check the journal&#x27;s rules"], "zh-Hant": ["用 AI 起草：", "不可", "不可，AI 只准用來潤飾文字", "有限制", "條目沒有判定，請看期刊的規定"] };
+  // Where the entry records no limit on AI text but something else (ai_notice.py). None of these may read as a permission.
+  const notices = {
+    en: { lead: "AI rule: ", journal: "AI use must be disclosed (the journal&#x27;s own rule)", conference: "AI use must be disclosed (the conference&#x27;s own rule)", publisher: "AI use must be disclosed (the publisher&#x27;s general rule)", cited: "AI use must be disclosed (by the rule this entry cites)", silent: "the official pages read do not mention AI; that is not a permission", not_a_target: "not applicable: it has ceased or is not open to submissions" },
+    "zh-Hant": { lead: "AI 規定：", journal: "使用 AI 須揭露（期刊自己的規定）", conference: "使用 AI 須揭露（會議自己的規定）", publisher: "使用 AI 須揭露（出版社通用規定）", cited: "使用 AI 須揭露（依條目所引的規定）", silent: "官方頁面沒有提到 AI，不代表允許", not_a_target: "不適用，已停刊或不開放投稿" },
+  };
+  /** The sentence for one entry: on its card, and with its lead beside a call. */
+  const answer = (lang, { ai_text, ai_notice }) => {
+    const [lead, ...words] = verdicts[lang];
+    const notice = !ai_text && ai_notice && notices[lang][ai_notice.by ?? ai_notice.kind];
+    const text = notice || words[{ banned: 0, editing_only: 1, limited: 2 }[ai_text] ?? 3];
+    return notice ? { card: text[0].toUpperCase() + text.slice(1), call: notices[lang].lead + text } : { card: lead + text, call: lead + text };
+  };
   const seen = {};
   for (const slug of slugs) {
     for (const lang of LANGS) {
       const at = `${JOURNALS[lang]}${slug}/`;
       const html = await read(join(DIST, at, "index.html"));
       const card = html.match(/<dl class="entry-facts[\s\S]*?<\/dl>/)?.[0] ?? "";
-      const [lead, ...words] = verdicts[lang];
-      const { ai_text, fee } = terms[slug];
-      const want = words[{ banned: 0, editing_only: 1, limited: 2 }[ai_text] ?? 3];
+      const { ai_text, ai_notice, fee } = terms[slug];
+      const want = answer(lang, terms[slug]).card;
       const cell = card.match(/<dt>(?:AI policy|AI 規定)<\/dt><dd>([\s\S]*?)<\/dd>/)?.[1];
-      if (cell ? !cell.startsWith(`<strong class="fact-verdict">${lead}${want}</strong>`) : ai_text) fail(at, `the card does not open its AI cell with "${lead}${want}"`);
+      if (cell ? !cell.startsWith(`<strong class="fact-verdict">${want}</strong>`) : ai_text || ai_notice) fail(at, `the card does not open its AI cell with "${want}"`);
       if (cell) seen[want] = (seen[want] ?? 0) + 1;
       const asks = card.match(/<dt>(?:Submission fee|投稿費)<\/dt><dd>(?:<span lang="en">)?([^<]*)/)?.[1] ?? null;
       if (asks !== fee.submission) fail(at, `the card says "${asks}" about a fee to submit; the calls page goes by "${fee.submission}"`);
     }
   }
-  if (Object.keys(seen).length !== 8) fail("/journals/", `the cards show ${Object.keys(seen).length} of 8 verdicts on AI drafts; the check above proves little`);
+  if (Object.keys(seen).length !== 20) fail("/journals/", `the cards show ${Object.keys(seen).length} of 20 answers on AI; the check above proves little`);
   for (const lang of LANGS) {
-    const [lead, ...words] = verdicts[lang];
     const html = await read(join(DIST, CALLS_PAGE[lang], "index.html"));
+    let compared = 0;
     for (const [, slug, row] of html.matchAll(/<li class="call"[^>]*data-j="[^"]*"[^>]*>(?:(?!<\/ul>)[\s\S])*?\/journals\/([a-z0-9-]+)\/"((?:(?!<\/ul>)[\s\S])*)<\/ul>/g)) {
-      const said = textOf(row.replace(/<details>[\s\S]*?<\/details>/g, " "));
-      const verdict = { banned: 0, editing_only: 1, limited: 2 }[terms[slug]?.ai_text];
-      if (verdict !== undefined && !said.includes(`${lead.trim()} ${words[verdict]}`)) fail(CALLS_PAGE[lang], `${slug}: its call and its entry's card disagree on AI drafts`);
+      const flat = (s) => textOf(s).replace(/\s+/g, "");
+      const said = flat(row.replace(/<details>[\s\S]*?<\/details>/g, " "));
+      if (!terms[slug]) continue;
+      compared++;
+      if (!said.includes(flat(answer(lang, terms[slug]).call))) fail(CALLS_PAGE[lang], `${slug}: its call and its entry's card disagree on AI`);
     }
+    if (compared < 20) fail(CALLS_PAGE[lang], `only ${compared} calls were compared with their entries on AI`);
   }
   for (const slug of slugs) {
     const [en, zh] = await Promise.all(LANGS.map((l) => read(join(DIST, JOURNALS[l], slug, "index.html"))));

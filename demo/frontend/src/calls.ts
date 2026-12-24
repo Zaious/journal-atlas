@@ -35,6 +35,8 @@ export interface Terms {
   words: number | null;
   characters: number | null;
   ai_text: "banned" | "editing_only" | "limited" | null;
+  /** Where ai_text is null: what else the entry records (ai_notice.py). For display only, and never a permission. */
+  ai_notice: { kind: "disclose"; by: "journal" | "conference" | "publisher" | "cited" } | { kind: "silent" } | { kind: "not_a_target" } | null;
   /** What the entry says about AI; null when it records no rule. */
   ai_policy: string | null;
 }

@@ -1,7 +1,7 @@
 import type { Area, Call, EntryCall, Submit, Terms } from "../calls";
 import { areaOf, REFUSES_DRAFTS, siteName } from "../calls";
 import { localePath, useLang } from "../i18n";
-import { CALLS } from "../locales/calls";
+import { aiAnswer, CALLS } from "../locales/calls";
 import { JOURNALS_PATH, SITE } from "../site";
 
 /** Days to a deadline: filled in by public/calls.js on /calls/, which is built once. */
@@ -29,7 +29,7 @@ function CallTerms({ terms }: { terms: Terms | null | undefined }) {
         <strong>{t.length}</strong> {length}
       </li>
       <li>
-        <strong>{t.aiDraft}</strong> {terms?.ai_text ? t.aiText[terms.ai_text] : terms?.ai_policy ? t.aiOther : t.notStated}
+        <strong>{terms?.ai_notice ? t.aiRule : t.aiDraft}</strong> {terms ? aiAnswer(t, terms) : t.notStated}
         {terms?.ai_policy && (
           <details>
             <summary>{t.aiPolicy}</summary>

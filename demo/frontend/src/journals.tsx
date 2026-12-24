@@ -38,7 +38,7 @@ import { Layout } from "./components/Layout";
 import { MissingLine } from "./components/MissingLine";
 import { LANGS, LangContext, localePath, type Lang } from "./i18n";
 import type { Terms } from "./calls";
-import { CALLS } from "./locales/calls";
+import { aiAnswer, CALLS } from "./locales/calls";
 import { FACT_LABELS, languageZh, localizeEntry, newReport, valueZh } from "./locales/entry";
 import { fieldLabel } from "./locales/home";
 import { INDEX_SCRIPT, ISSUES_URL, JOURNALS_PATH, SITE, type PageMeta } from "./site";
@@ -63,6 +63,7 @@ export interface ManifestEntry {
   facts: { label: string; value: string; links?: { text: string; url: string }[]; more?: boolean }[];
   /** Whether the venue takes text drafted by AI: the calls page's answer (venue_terms.py). null: no verdict, not a permission. */
   ai_text: Terms["ai_text"];
+  ai_notice: Terms["ai_notice"];
   abbreviation: string | null;
   /** From the entry's Publication status banner (fit_score.publication_status). */
   publication_status: { status: "ceased" | "closed" | "paused" | "dormant"; note: string | null } | null;
@@ -161,7 +162,7 @@ export function entryPage(e: ManifestEntry, lastmod: string | null, lang: Lang =
   const factLine = (n: number) =>
     e.facts
       .slice(0, n)
-      .map((f) => f.label === "AI policy" && e.ai_text ? aiVerdict(e, "en") : `${f.label}: ${clause(f.value)}`)
+      .map((f) => f.label === "AI policy" && (e.ai_text || e.ai_notice) ? aiVerdict(e, "en") : `${f.label}: ${clause(f.value)}`)
       .join(". ");
   const generic = `What ${short} expects from submissions, from its own pages and public sources. ${TIER_LINE.en[e.tier]}`;
   // What a reader needs first about a venue nobody can submit to is that.
@@ -360,7 +361,8 @@ function factValue(f: ManifestEntry["facts"][number], lang: Lang): { text: strin
 /** The conclusion above the entry's own words on AI, worded as on the calls page. */
 const aiVerdict = (e: ManifestEntry, lang: Lang) => {
   const t = CALLS[lang];
-  return `${t.aiDraft}${lang === "en" ? " " : ""}${e.ai_text ? t.aiText[e.ai_text] : t.aiNoVerdict}`;
+  const answer = aiAnswer(t, e);
+  return e.ai_notice ? answer[0].toUpperCase() + answer.slice(1) : `${t.aiDraft}${lang === "en" ? " " : ""}${answer}`;
 };
 
 /** `lang="en"` for the English text on a page in another language. */
@@ -399,8 +401,16 @@ export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, 
             {NOT_A_TARGET.includes(e.publication_status.status) && t.kept}
           </p>
         )}
-        {e.facts.length > 0 ? (
+        {e.facts.length > 0 || e.ai_notice ? (
           <dl className="entry-facts entry-source-text">
+            {e.ai_notice && !e.facts.some((f) => f.label === "AI policy") && (
+              <div>
+                <dt>{lang === "en" ? "AI policy" : FACT_LABELS["AI policy"]}</dt>
+                <dd>
+                  <strong className="fact-verdict">{aiVerdict(e, lang)}</strong>
+                </dd>
+              </div>
+            )}
             {e.facts.map((f) => {
               const label = lang === "en" ? f.label : (FACT_LABELS[f.label] ?? f.label);
               const value = factValue(f, lang);

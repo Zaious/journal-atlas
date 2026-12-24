@@ -511,6 +511,14 @@ or local.
   calls page and from the same answer (`venue_terms.py`). The entry's own words
   follow, shortened. Where the entry records no verdict the card says so; that is
   never written as a permission.
+- An entry without a verdict on AI text can still answer something, and the card
+  and the calls page then say that (`ai_notice.py`, 2026-12-24): AI use must be
+  disclosed, with whose rule it is (the journal's or conference's own, the
+  publisher's general rule, or "the rule this entry cites" where the entry does
+  not tell); the official pages read do not mention AI, which is not a
+  permission; or not applicable, for a venue that takes no submissions. A rule
+  on AI in the research alone is not a rule on disclosing AI in the writing. The
+  three limits come first, and the filter and the scores go by those alone.
 - Cells on fees and length are never shortened. A fee to submit has a cell of its
   own, with the amount the calls page shows.
 - `scripts/check-site.mjs` compares every card, in both languages, with

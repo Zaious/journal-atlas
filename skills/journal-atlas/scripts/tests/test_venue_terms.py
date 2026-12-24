@@ -64,6 +64,7 @@ def test_the_card_of_every_entry_goes_by_the_same_answers(capsys):
     assert site_manifest.main() == 0
     items = {item["slug"]: item for item in json.loads(capsys.readouterr().out)}
     assert {slug: item["ai_text"] for slug, item in items.items()} == {slug: t["ai_text"] for slug, t in TERMS.items()}
+    assert {slug: item["ai_notice"] for slug, item in items.items()} == {slug: t["ai_notice"] for slug, t in TERMS.items()}
     assert items["behaviour-and-information-technology"]["ai_text"] == "banned"
     for slug, item in items.items():
         facts = {f["label"]: f for f in item["facts"]}
