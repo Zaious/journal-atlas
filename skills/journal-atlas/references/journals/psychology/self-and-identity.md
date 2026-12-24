@@ -96,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal page shows "Open Select: choose to publish open access" (home snapshot 2025-11-24). |
-| **APC (if OA chosen)** | Not found: the T&F open access cost finder and the journal's fee pages were not readable. The earlier "typically $2,500–$3,500 for T&F hybrid" had no source and is dropped. |
+| **APC (if OA chosen)** | USD 4,536 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24) |
 | **Subscription submission cost** | Not stated on the pages read. |
 | **Read & Publish agreements** | Not read for this journal. |
 
@@ -265,9 +265,9 @@ Overall `signal_quality` for this pass: **2/5**. Per layer: policy and format 1/
 - Crossref: 219 records for 2021 to 2026-11-23, no abstracts; Semantic Scholar batch API returned abstracts for 182 DOIs; most-cited list by Crossref citation count; issue numbers for 2024-2026.
 - OpenAlex: over its keyless budget on 2026-11-23 (HTTP 429); metrics and Subject Density date from 2026-05. `topic_trend_scan.py` not run.
 - SciRev re-read 2026-11-23: "No reviews have yet been submitted for this journal"; all fields n/a. One web search for current instructions, editor and word limits returned only the T&F home pages and an old third-party copy of the instructions. LetPub, Reddit and Chinese-language sources were not searched again for this journal in this pass; the 2026-07-13 results above stand (0 first-hand posts).
-- Not re-checked: SCImago quartile, JCR, CiteScore, APC, current editor and board, journal-specific embargo period, the instructions page.
+- Not re-checked: SCImago quartile, JCR, CiteScore, current editor and board, journal-specific embargo period, the instructions page.
 
-**Open problems recorded, not resolved:** all Format fields; APC; board; journal-specific AI, data and preprint rules; ISSN online confirmation; Subject Density counts are topic-assignment counts of unstated window; Semantic Scholar abstracts are a third-party copy.
+**Open problems recorded, not resolved:** all Format fields; board; journal-specific AI, data and preprint rules; ISSN online confirmation; Subject Density counts are topic-assignment counts of unstated window; Semantic Scholar abstracts are a third-party copy.
 
 ---
 
@@ -333,3 +333,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |

@@ -90,7 +90,7 @@
 
 ### Preprint Policy
 
-> Publisher-level policy, not journal-specific. Source: https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/ (retrieved 2026-11-23). The journal-specific embargo period is listed on the publisher's open access cost finder, which was not read.
+> Publisher-level policy, not journal-specific. Source: https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/ (retrieved 2026-11-23).
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select): the instructions copy of 2022-08-08 offers the option to publish open access via Open Select, and the home copy of 2025-11-23 carries the line "Open Select: choose to publish open access" (links in Identity). OpenAlex open-access status of the 181 records of 2021-2026: closed 90, hybrid 50, green 30, bronze 11 (https://api.openalex.org/works?filter=primary_location.source.issn:1350-178X,publication_year:2021-2026&group_by=open_access.oa_status), retrieved 2026-11-23 |
-| **APC (if OA chosen)** | Blank. The live instructions refer to the publisher's APC finder without printing an amount (read 2026-11-24), and the finder was not read. The live instructions state there are no submission fees, publication fees or page charges for this journal |
+| **APC (if OA chosen)** | USD 3,743 plus taxes if open access is chosen, price shown for an original manuscript by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24); the instructions state no submission fees, publication fees or page charges (read 2026-11-24) |
 | **Read & Publish agreements** | Blank. No source read |
 
 ---
@@ -252,7 +252,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Encouraged, not required: the journal applies the publisher's Basic Data Sharing Policy; authors are encouraged to share data and cite data sets, and submitters are asked whether a data set exists (instructions copy dated 2022-08-08) |
 | **OPSEC compatibility** | Double-blind review, with names and affiliations on the cover page; a manuscript already on a preprint server loses any anonymity guarantee (instructions copy). Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/), retrieved 2026-11-23 |
 | **AI use** | Disclosure statement required; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid; no submission fees, publication fees or page charges, and print colour figures are charged (GBP 300 per figure at the date of the 2022 instructions copy); the APC for open access was not read (instructions copy) |
+| **Open access and cost** | Hybrid; no submission fees, publication fees or page charges, and print colour figures are charged (GBP 300 per figure at the date of the 2022 instructions copy); open access costs USD 3,743 plus taxes |
 | **Originality screening** | All submissions are screened for unoriginal material with Crossref similarity checking (instructions copy) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -314,11 +314,10 @@ autoethnography      \bautoethnograph\w*                                        
 
 **Unreadable pages (never filled from memory):**
 - None among the journal's own main pages as of 2026-11-24: the instructions page (https://www.tandfonline.com/action/authorSubmission?journalCode=rjec20&page=instructions) and the about page with metrics and board (https://www.tandfonline.com/journals/rjec20/about-this-journal), both HTTP 403 to curl on 2026-11-23, were read in a real browser; nothing was clicked. The live metrics block confirms the figures a search summary had reported on 2026-11-23 (16%, 102 and 128 days). The about page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded. Notes: chrome2/jem-pages.txt in the researcher's scratch folder.
-- The publisher's APC finder and open access cost finder were not read, so the APC amount and the journal-specific embargo are blank.
 - Current editorial board: read from the live about page on 2026-11-24 (39 people); the 2022 copy is kept as older.
 
 **Fields deliberately left blank, and why:**
-- Abbreviation, acceptance rate, desk rejection rate, time to first review, acceptance and publication times, cascade policy, reviewer reports published, R+R rounds, APC, Read & Publish, ethics-approval rule, word-limit negotiability, whether references count: no readable source.
+- Abbreviation, acceptance rate, desk rejection rate, time to first review, acceptance and publication times, cascade policy, reviewer reports published, R+R rounds, Read & Publish, ethics-approval rule, word-limit negotiability, whether references count: no readable source.
 - Reviewer culture, reviewer competence variance, quantitative bias: no first-hand source exists (SciRev has one immediate-rejection entry with no ratings).
 - Impact factor, quartile, CiteScore, SJR: paywalled or non-commercial licensed; not stated.
 
@@ -350,7 +349,7 @@ autoethnography      \bautoethnograph\w*                                        
 ### Soft Tax
 
 - **Time**: the publisher's live block gives an average of 102 days to first decision and 128 days to the first post-review decision (no period printed); SciRev's single entry is a 72-day immediate rejection (Review Cycle Time).
-- **Open access cost**: green deposit of the accepted manuscript for a non-open-access article is subject to a typical 18-month embargo at the publisher level (Preprint Policy; not confirmed for this journal); gold open access via Open Select carries an APC whose amount was not found (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript for a non-open-access article has an 18-month embargo in repositories (Preprint Policy); gold open access via Open Select costs USD 3,743 plus taxes (Open Access).
 - **Anonymisation**: double-blind review, with a preprint removing any anonymity guarantee (Peer Review, Practical Concerns).
 - **Print colour**: colour figures in print are charged (Practical Concerns).
 
@@ -392,3 +391,4 @@ autoethnography      \bautoethnograph\w*                                        
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |

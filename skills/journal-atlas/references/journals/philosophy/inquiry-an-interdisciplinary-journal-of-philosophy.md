@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: part of the Taylor & Francis Open Select programme, with an open-access option; no APC if the author does not choose open access (https://www.tandfonline.com/journals/sinq20/about-this-journal, snapshot 2026-10-17) |
-| **APC (if OA chosen)** | Not read: the page points to the publisher's APC finder, which was not queried. Institutional agreements may reduce or remove the charge (same page) |
+| **APC (if OA chosen)** | USD 4,137 plus taxes if open access is chosen, price shown for an original article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24); no charge if open access is not chosen ([source](https://www.tandfonline.com/journals/sinq20/about-this-journal), snapshot 2026-10-17) |
 | **Read & Publish agreements** | The page says institutional or funder agreements and memberships exist; the list of participating institutions was not read |
 
 ---
@@ -233,7 +233,7 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 - Submission route: ScholarOne at mc.manuscriptcentral.com/inquiry; the journal states it accepts only manuscripts submitted through that service (same page).
 - AI: authors must disclose generative-AI use; AI may not draft sections or build the argument (https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/, read 2026-11-23).
 - Preprints and archiving: pre-submission preprints are allowed; accepted-manuscript embargo for social sciences and humanities journals is stated as 18 months (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/, read 2026-11-23); the journal-specific embargo was not read.
-- OA and charges: hybrid, no APC unless open access is chosen (https://www.tandfonline.com/journals/sinq20/about-this-journal, snapshot 2026-10-17); the APC amount was not read.
+- OA and charges: hybrid, no APC unless open access is chosen (https://www.tandfonline.com/journals/sinq20/about-this-journal, snapshot 2026-10-17); open access costs USD 4,137 plus taxes, read 2026-12-24.
 - Ethics and data (instructions snapshot 2025-06-30): research on humans or animals needs a Methods statement of approval by the relevant ethics committee, or, where no formal committee exists, a statement that the study follows the Declaration of Helsinki; participant consent is required; the Basic Data Sharing Policy encourages data sharing and a Data Availability Statement; authorship follows the Taylor & Francis criteria. Independent-scholar rules: not stated on the snapshot (it asks only for the affiliation where the research was conducted).
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -252,7 +252,6 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 **Deliberately blank, and why:**
 - JCR impact factor, quartile and CiteScore: paywalled or third-party; shown on the journal page and not reproduced.
 - Instructions for authors: the live page returned HTTP 403; the Wayback snapshot 20250630172041 exists (an earlier statement here that no archived copy existed was wrong) and was read raw with curl --compressed and the id_ form. Not stated on it: the name of the reference style (a PDF guide is linked and was not opened), the APC amount, and any AI wording.
-- APC amount and journal-specific embargo: publisher finder tools not queried.
 - Society or association: none stated.
 - First-person use and abstract openings: no abstracts available from Crossref; article pages blocked.
 - Reviewer culture: no first-hand source found.
@@ -317,3 +316,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |

@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (Open Select option offered; instructions copy 2022-01-20 and journal home 2025-11-30 say "Open Select: choose to publish open access"). OpenAlex open-access status of the 820 works dated 2021-2026: closed 398, hybrid 260, green 141, bronze 21 (https://api.openalex.org/works, retrieved 2026-11-23). Crossref carries a Creative Commons licence URL on 259 of 825 journal-article records in the same window (https://api.crossref.org/journals/0951-5089/works) |
-| **APC (if OA chosen)** | Blank. The amount is behind the publisher's APC finder, which the live instructions page links to but does not print (read 2026-11-24). The live instructions say there are no submission fees, publication fees or page charges, and that print colour figures are charged: GBP 300 per figure (USD 400, AUD 500, EUR 350), and GBP 50 each from the fifth colour figure; colour online is free (https://www.tandfonline.com/action/authorSubmission?journalCode=cphp20&page=instructions) |
+| **APC (if OA chosen)** | USD 4,536 plus taxes if open access is chosen, price shown for an original paper by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24); the instructions state no submission fees, publication fees or page charges and charge print colour figures: GBP 300 per figure (USD 400, AUD 500, EUR 350), and GBP 50 each from the fifth; colour online is free ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=cphp20&page=instructions), read 2026-11-24) |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -245,7 +245,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Taylor & Francis basic data-sharing policy: sharing is encouraged, not required; a data availability statement is requested and authors are asked whether a data set exists at submission (archived instructions, 2022-01-20) |
 | **OPSEC compatibility** | Review is double anonymized (aims page, Wayback copy 2025-06-27), and the instructions warn that a manuscript on a preprint server cannot be guaranteed anonymity (archived instructions, 2022-01-20). Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/) |
 | **AI use** | Disclosure required; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid (Open Select); no submission or page charges on the non-OA route (archived instructions); open-access APC not read |
+| **Open access and cost** | Hybrid (Open Select); no submission or page charges on the non-OA route (archived instructions); open access costs USD 4,536 plus taxes |
 | **Originality screening** | All submissions are screened for unoriginal material with Crossref similarity checking (archived instructions, 2022-01-20) |
 
 ### Editorial Statements
@@ -284,9 +284,8 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 
 **Unreadable pages (never filled from memory):**
 - None among the journal's own pages as of 2026-11-24: the instructions page (https://www.tandfonline.com/action/authorSubmission?journalCode=cphp20&page=instructions) and the about-this-journal page with metrics and board (https://www.tandfonline.com/journals/cphp20/about-this-journal), both 403 to curl on 2026-11-23, were read in a real browser. Nothing was clicked; neither page prints a date. Board size and countries are counted from the live about page; disciplines are not on it and are not counted. The separate board URL https://www.tandfonline.com/action/journalInformation?show=editorialBoard&journalCode=cphp20 was not opened. Excerpts: chrome2/philpsych-pages.txt in the researcher's scratch folder.
-- not read: the publisher's APC finder for this journal.
 
-**Fields deliberately left blank, and why:** desk rejection rate (no source), transfer policy, reviewer reports published, reviewer recommendations (no source read), APC (finder not read), board disciplines (not on the page), independent-scholar rule (none stated), impact factor and quartile (paywalled, not stated).
+**Fields deliberately left blank, and why:** desk rejection rate (no source), transfer policy, reviewer reports published, reviewer recommendations (no source read), board disciplines (not on the page), independent-scholar rule (none stated), impact factor and quartile (paywalled, not stated).
 
 **Cross-language and forum checks performed:**
 - SciRev (English): baseline figures are n=3 as recorded Nov 2026, but NOT reproduced from the SciRev page as read 2026-12-16 (page showed no review data; popularity 95.0 only; all editor fields n/a) — see flag in Review Cycle Time. https://scirev.org/journal/philosophical-psychology/
@@ -314,7 +313,7 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 
 - **Time**: SciRev n=3 reports an average first review round of 5.2 months and 8.8 months total handling, against the publisher's 42 to 65 days for a decision (Review Cycle Time); the sources differ and n is small.
 - **Competition**: publisher-reported acceptance rate 26%; the editor reports 12.4% for research articles in 2022 after 290 submissions in ten months (Metrics, Publication Frequency). The same post reports research-article submissions rising from 190 (2021) to 290 (first ten months of 2022).
-- **Open access cost**: green deposit of the accepted manuscript is generally delayed 18 months for non-open-access articles under the publisher page (Preprint Policy; not confirmed for this journal); the APC for open access was not read.
+- **Open access cost**: green deposit of the accepted manuscript is delayed 18 months in repositories for non-open-access articles (Preprint Policy); open access costs USD 4,536 plus taxes.
 
 ### Best Suited For
 
@@ -360,3 +359,4 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 | 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |

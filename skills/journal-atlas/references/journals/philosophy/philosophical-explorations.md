@@ -107,7 +107,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (Open Select option). Evidence: the home page copy dated 2025-12-14 carries the label "Open Select: choose to publish open access" (https://web.archive.org/web/20251214104954/https://www.tandfonline.com/journals/rpex20). OpenAlex open-access status of the 109 articles dated 2021-11-23 to 2026-11-23: closed 55, hybrid 32, green 21, bronze 1 (https://api.openalex.org/works?filter=primary_location.source.id:S125458434), retrieved 2026-11-23 |
-| **APC (if OA chosen)** | Blank. The live about page calls the journal "a hybrid open access journal" in the Open Select programme (https://www.tandfonline.com/journals/rpex20/about-this-journal) and the live instructions refer to the publisher's APC finder without printing an amount (read 2026-11-24); the finder was not read. The live instructions state there are no submission fees, publication fees or page charges for this journal (https://www.tandfonline.com/action/authorSubmission?journalCode=rpex20&page=instructions); the 2022-06-23 copy gave colour figures in print as GBP 300 for a first figure (not re-read on the live page) |
+| **APC (if OA chosen)** | USD 3,391 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24); the instructions state no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rpex20&page=instructions), read 2026-11-24); print colour figures cost GBP 300 for a first figure in the 2022-06-23 copy |
 | **Read & Publish agreements** | Blank. No list read. The instructions copy also says the editorial team is interested in open access supplements and invites proposals through the editorial office |
 
 ---
@@ -246,7 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal applies the publisher's Basic Data Sharing Policy: sharing is encouraged, not required, where human-subject protection permits; a data availability statement is encouraged (instructions copy 2022-06-23) |
 | **OPSEC compatibility** | The live instructions say single anonymous review and the live about page says double anonymized (see Peer Review), and the live instructions warn that a preprint removes any anonymity guarantee (read 2026-11-24); the 2022 instructions copy asked for names and affiliations on the cover page; pre-submission preprints are allowed (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/). Crossref similarity screening is standard for the publisher |
 | **AI use** | Disclosure statement required; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid; 32 of 109 recent articles are hybrid open access in OpenAlex; no submission or page charges (instructions copy 2022-06-23); the APC amount was not obtained |
+| **Open access and cost** | Hybrid; 32 of 109 recent articles are hybrid open access in OpenAlex; no submission or page charges (instructions copy 2022-06-23); open access costs USD 3,391 plus taxes |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -274,13 +274,13 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - None among the journal's own pages as of 2026-11-24: the instructions page (https://www.tandfonline.com/action/authorSubmission?journalCode=rpex20&page=instructions) and the about page (https://www.tandfonline.com/journals/rpex20/about-this-journal), both 403 to curl on 2026-11-23, were read in a real browser. Nothing was clicked. The about page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded. The live 112-day and 13% figures match what a search summary had shown on 2026-11-23. Excerpts: chrome2/philexp-pages.txt in the researcher's scratch folder.
-- not read: the publisher's APC finder (amount not obtained), and the journal's special-issues page
+- not read: the journal's special-issues page
 - journal website philexpl.nl: the archived copy is an empty frame page with no content
 - LetPub: not queried for this journal beyond the general search; no journal record was read
 
 **Fields deliberately left blank, and why:**
 - Desk rejection rate, transferability, published reviewer reports, reviewer recommendations: no source states them.
-- APC amount, read-and-publish list: finder pages not read.
+- Read-and-publish list: page not read.
 - Reviewer culture and any quantitative bias: no first-hand source beyond the two small samples; those samples are recorded only as counts.
 - Impact factor, quartile: paywalled, not stated by policy.
 
@@ -311,7 +311,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: the publisher's live block gives an average of 35 days to first decision and 112 days to the first post-review decision (no period printed; older copy of 2022-06-23: 84 and 110 days), whereas the 27 timed author reports to the APA survey average 3.6 months to a response (median 3.5, range 0.2 to 13.5) and the 1 SciRev review gives 4.5 months for the first round (Review Cycle Time). The samples are small.
-- **Open access cost**: green deposit of the accepted manuscript is subject to an embargo that the publisher page gives as typically 12 months (STM) and 18 months (social sciences and humanities), with each journal's own embargo on a separate list that was not looked up, so this journal's embargo is unverified (Preprint Policy); gold open access carries an APC whose amount was not obtained (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript has the embargo given for this title under Preprint Policy; gold open access costs USD 3,391 plus taxes (Open Access).
 - **Style burden**: the journal asks for systematic, accessible papers without excessive jargon, elaborate cross-referencing, lengthy bibliographies or argumentative footnotes (Format).
 - **Anonymisation work**: names and affiliations go on the cover page while review is double blind (Peer Review; Format), so the author must keep identifying content out of the manuscript body.
 
@@ -355,3 +355,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |

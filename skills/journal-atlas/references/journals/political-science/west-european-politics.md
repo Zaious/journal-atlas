@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, or open access for a charge through Open Select ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=fwep20&page=instructions), read 2026-12-22) |
-| **APC (if OA chosen)** | *(pending)* (the publisher's cost finder gave no price for this title on 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,355 plus taxes if open access is chosen, price shown for an original article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=fwep20&page=instructions), read 2026-12-22) |
 
@@ -237,3 +237,4 @@
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
