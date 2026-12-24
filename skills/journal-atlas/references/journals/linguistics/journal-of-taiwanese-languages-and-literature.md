@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read do not mention AI in papers: the call for papers ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -222,3 +222,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

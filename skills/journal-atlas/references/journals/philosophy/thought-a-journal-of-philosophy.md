@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No: the submission guidelines do not mention AI ([source](https://www.pdcnet.org/tht/Submission-Guidelines), read 2026-12-22) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read do not mention AI in papers: the submission guidelines and the publisher's general pages ([source 1](https://www.pdcnet.org/tht/Submission-Guidelines); [source 2](https://www.pdcnet.org/wp/about/faqs), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -233,3 +233,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P6: philosophy and history of science): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

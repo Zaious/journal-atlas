@@ -75,10 +75,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No evidence found — official Submission Guidelines and Editorial Policies pages checked verbatim (2026-07-20); neither mentions AI/generative AI/LLM disclosure or authorship rules |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | Unknown / not stated |
 | **Leniency (1-5)** | *(no data — do not assume publisher-default leniency; journal is independently published by the Chinese Institute of Design, not bound to a major publisher's group-wide AI policy)* |
-| **Summary** | No journal-specific AI policy is published as of 2026-07. Authors should default to general academic norms (disclose AI-assisted writing, do not list AI as author) and re-check the author guidelines before submission in case a policy is added later. |
+| **Summary** | The pages read do not mention AI in papers: the submission guidelines, the editorial policies and the page for authors ([source 1](https://www.ijdesign.org/index.php/IJDesign/about/submissions); [source 2](https://www.ijdesign.org/index.php/IJDesign/about/editorialPolicies), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://www.ijdesign.org/index.php/IJDesign/about/submissions ; https://www.ijdesign.org/index.php/IJDesign/about/editorialPolicies (both checked verbatim 2026-07-20, no AI policy found) |
 
 ### Preprint Policy
@@ -260,3 +260,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Clarivate figures removed (subscription data); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

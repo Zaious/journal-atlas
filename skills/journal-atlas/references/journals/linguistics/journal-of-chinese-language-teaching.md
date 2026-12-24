@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source 1](http://www.wcla.org.tw/auto_page.aspx?id=qu8gq6dvznb7v); [source 2](http://www.wcla.org.tw/auto_page.aspx?id=qqtgd6ch2q6cs), read 2026-12-22) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read do not mention AI in papers: the submission rules, the review procedure and the author form ([source 1](http://www.wcla.org.tw/auto_page.aspx?id=t3wwep4b63syw); [source 2](http://www.wcla.org.tw/auto_page.aspx?id=pq4swj5hu9en4); [source 3](https://drive.google.com/uc?export=download&id=1X_8aByPbQQNGKUJBKSxbbqpMP7H44lNZ), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -231,3 +231,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the 2021–2025 topic counts were filled from OpenAlex on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

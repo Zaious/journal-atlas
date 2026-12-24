@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | The guidelines, dated July 2022, do not mention AI ([source](https://www.press.jhu.edu/journals/world-politics), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal page silent; no publisher policy was read ([source](https://www.press.jhu.edu/journals/world-politics), read 2026-12-22) |
-| **Source URL** | https://www.press.jhu.edu/journals/world-politics |
+| **Summary** | The journal's guidelines, dated July 2022, have no AI rule of their own ([source](https://www.press.jhu.edu/journals/world-politics), read 2026-12-22). Publisher-wide (Johns Hopkins University Press), as printed in the guidelines of another of its journals: substantive use of generative AI, in the methodology or to create significant content, must be disclosed and fully described in the manuscript ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
+| **Source URL** | https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines |
 
 ### Preprint Policy
 
@@ -235,3 +235,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI rule added from the publisher's policy, as another entry of this publisher records it; the site refuses automated reading today, so it was not opened again. | @Zaious (AI-assisted) |

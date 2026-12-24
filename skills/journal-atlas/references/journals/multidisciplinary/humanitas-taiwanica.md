@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://homepage.ntu.edu.tw/~bcla/Submissions.pdf), read 2026-12-23) |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, in the submission form of 2026; the submission rules do not mention AI ([source](https://homepage.ntu.edu.tw/~bcla/submit2026.docx), read 2026-12-24) |
+| **Explicit permission gate?** | No permission needed; use must be disclosed ([source](https://homepage.ntu.edu.tw/~bcla/submit2026.docx), read 2026-12-24) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://homepage.ntu.edu.tw/~bcla/Submissions.pdf), read 2026-12-23) |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal rule, in the submission form: authors tick whether AI helped in the research or the writing. If it did, they must disclose the AI tool or platform in a footnote at the place concerned, and they answer for any error or breach of ethics ([source](https://homepage.ntu.edu.tw/~bcla/submit2026.docx), read 2026-12-24) |
+| **Source URL** | https://homepage.ntu.edu.tw/~bcla/submit2026.docx |
 
 ### Preprint Policy
 
@@ -227,3 +227,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule added from the submission form; earlier only the submission rules had been read. | @Zaious (AI-assisted) |

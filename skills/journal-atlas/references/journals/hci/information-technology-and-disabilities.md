@@ -85,10 +85,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](http://itd.athenpro.org/guidelines.html), read 2026-12-23) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](http://itd.athenpro.org/guidelines.html), read 2026-12-23) |
+| **Summary** | The pages read do not mention AI in papers: the guidelines and the page about the journal ([source 1](http://itd.athenpro.org/guidelines.html); [source 2](http://itd.athenpro.org/about.html), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -257,3 +257,4 @@
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

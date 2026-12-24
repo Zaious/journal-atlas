@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1687758806719&lang=tw), read 2026-12-23) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1687758806719&lang=tw), read 2026-12-23) |
+| **Summary** | The pages read do not mention AI in papers: the submission notice and the style guide, in both languages ([source 1](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1687758806719&lang=tw); [source 2](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1687857210095&lang=tw); [source 3](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1712805004482&lang=en), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -222,3 +222,4 @@
 | 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

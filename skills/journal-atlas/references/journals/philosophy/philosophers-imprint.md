@@ -82,12 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes: ethical guidelines published on the journal's site in December 2026; its site refuses automated reading, so they were read as quoted in a news report ([source](https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/), read 2026-12-24) |
+| **Explicit permission gate?** | No permission needed; all use must be disclosed on submission ([source](https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/), read 2026-12-24) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No journal-specific AI-use policy located. Neither the journal's own submissions page (blocked by an Anubis bot-checkpoint at journals.publishing.umich.edu/phimp/submissions/, HTTP access-denied on every fetch attempt) nor Michigan Publishing's general site yielded a public generative-AI policy for this title. General searches for 'Philosophers Imprint AI policy ChatGPT disclose' returned only unrelated publishers (Elsevier, Wiley, APA, Philosophy and Technology/Springer) and generic surveys, none naming this journal. A Philosophers' Cocoon blog post on reviewer attitudes to AI use in philosophy journals (https://philosopherscocoon.com/2025/11/06/how-reviewers-think-about-permitted-and-declared-ai-usage/) discusses the topic generally but does not mention Philosophers' Imprint specifically. |
-| **AI help with writing** | Not known; the site refuses automated reading ([submissions page](https://journals.publishing.umich.edu/phimp/submissions/)) |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal rule, as quoted in a news report of 2026-12-18: all use of AI tools must be disclosed on submission, and the disclosure is published with the article. AI use is allowed only within limits: AI may not make any contribution that would count as authorship, and the journal counts drafting or substantively revising the work among such contributions, so a paper substantially written by generative AI is not accepted. AI cannot be an author ([source](https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/), read 2026-12-24) |
+| **Source URL** | https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/ |
 
 ### Preprint Policy
 
@@ -256,3 +255,4 @@
 | 2026-12-22 | Submission fee added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule added: the journal published ethical guidelines in December 2026. | @Zaious (AI-assisted) |

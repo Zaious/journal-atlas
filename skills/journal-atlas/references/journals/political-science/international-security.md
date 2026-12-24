@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | The submission page does not mention AI use ([source](https://direct.mit.edu/isec/pages/submission-guidelines), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal page silent; no publisher policy was read ([source](https://direct.mit.edu/isec/pages/submission-guidelines), read 2026-12-22) |
-| **Source URL** | https://direct.mit.edu/isec/pages/submission-guidelines |
+| **Summary** | The submission page has no AI rule of its own ([source](https://direct.mit.edu/isec/pages/submission-guidelines), read 2026-12-22). Publisher-wide (MIT Press): generative AI is permitted if disclosed, drafting of text included; basic spelling, grammar and formatting help need not be declared; prompts must be kept and shared on request; AI cannot be an author ([source](https://direct.mit.edu/journals/pages/ai_guidelines), read 2026-12-22) |
+| **Source URL** | https://direct.mit.edu/journals/pages/ai_guidelines |
 
 ### Preprint Policy
 
@@ -233,3 +233,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI rule added from the publisher's policy, as another entry of this publisher records it; the site refuses automated reading today, so it was not opened again. | @Zaious (AI-assisted) |

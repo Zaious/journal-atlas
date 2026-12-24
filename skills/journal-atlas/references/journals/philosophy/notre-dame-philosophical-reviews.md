@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages for reviewers and about the journal do not mention AI ([source 1](https://ndpr.nd.edu/for-reviewers/); [source 2](https://ndpr.nd.edu/about/), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the pages for reviewers and about the journal ([source 1](https://ndpr.nd.edu/for-reviewers/); [source 2](https://ndpr.nd.edu/about/), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://ndpr.nd.edu/for-reviewers/ |
 
 ### Preprint Policy
@@ -252,3 +252,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | Both pages opened again: neither mentions AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

@@ -79,11 +79,12 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The submission rules read (last revised 2026-11-23) do not mention AI ([source](https://jepr.ntue.edu.tw/p/412-1063-4605.php?Lang=zh-tw), read 2026-12-24) |
+| **Has journal-specific AI policy?** | No rule in the submission rules, the ethics page or the copyright form ([source](https://jepr.ntue.edu.tw/p/412-1063-4597.php?Lang=zh-tw), read 2026-12-24); the editors' note of August 2025 gives advice ([source](https://jepr.ntue.edu.tw/var/file/63/1063/img/1174/798518236.pdf), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://jepr.ntue.edu.tw/p/412-1063-4605.php?Lang=zh-tw), read 2026-12-24) |
-| **Source URL** | https://jepr.ntue.edu.tw/p/412-1063-4605.php?Lang=zh-tw |
+| **Summary** | Editors' note, August 2025: authors are reminded to use generative AI in writing papers with care. It cites Elsevier's policy as an example: AI may polish sentences for readability, and authors remain responsible for the paper ([source](https://jepr.ntue.edu.tw/var/file/63/1063/img/1174/798518236.pdf), read 2026-12-24) |
+| **AI help with writing** | Polishing allowed; the rule does not mention drafting ([source](https://jepr.ntue.edu.tw/var/file/63/1063/img/1174/798518236.pdf), read 2026-12-24) |
+| **Source URL** | https://jepr.ntue.edu.tw/var/file/63/1063/img/1174/798518236.pdf |
 
 ### Preprint Policy
 
@@ -228,3 +229,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI: the editors' note of August 2025 was read; it gives advice, not a formal rule. | @Zaious (AI-assisted) |

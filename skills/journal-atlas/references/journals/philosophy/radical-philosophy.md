@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | no explicit policy found |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Radical Philosophy's public submission guidelines (radicalphilosophy.com/submissions) do not mention any AI/generative AI use policy, and no separate statement page was found. The journal is a small independent left-wing philosophy magazine (not under a large publisher such as Elsevier/Sage/T&F), so there is no group-level AI policy to invoke. |
+| **Summary** | The pages read do not mention AI in papers: the submission page and the page about the journal ([source 1](https://www.radicalphilosophy.com/submissions); [source 2](https://www.radicalphilosophy.com/about), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://www.radicalphilosophy.com/submissions |
 
 ### Preprint Policy
@@ -251,3 +251,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source](https://www.pdcnet.org/faithphil/Submission-Guidelines), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://www.pdcnet.org/faithphil/Submission-Guidelines), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the submission guidelines, the page for submitting an article and the publisher's general pages ([source 1](https://www.pdcnet.org/faithphil/Submission-Guidelines); [source 2](https://place.asburyseminary.edu/faithandphilosophy/submitarticle.html); [source 3](https://www.pdcnet.org/wp/about/faqs), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://www.pdcnet.org/faithphil/Submission-Guidelines |
 
 ### Preprint Policy
@@ -253,3 +253,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

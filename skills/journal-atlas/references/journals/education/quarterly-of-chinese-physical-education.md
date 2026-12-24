@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The submission rules read (revised 2023-06-25) do not mention AI ([source](https://www.airitilibrary.com/jnltitledo/10247300-n.pdf), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://www.airitilibrary.com/jnltitledo/10247300-n.pdf), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the submission rules (revised 2023-06-25); no ethics statement or form was found on a page open to automated reading ([source](https://www.airitilibrary.com/jnltitledo/10247300-n.pdf), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://www.airitilibrary.com/jnltitledo/10247300-n.pdf |
 
 ### Preprint Policy
@@ -228,3 +228,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

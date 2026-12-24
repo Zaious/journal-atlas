@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI/generative-AI use policy found anywhere on the journal's own site. Checked the Ethics and Malpractice Statement (https://ijvr.eu/ethics), Submissions guidelines (https://ijvr.eu/about/submissions), and FAQ (https://ijvr.eu/faq) — none mention AI, ChatGPT, generative AI, or LLM disclosure requirements for authors or reviewers. Publisher is Arts et Métiers Institute of Technology / hosted at Université de Bordeaux; no separate publisher-wide AI policy page was located for this specific journal (not on a major platform like Elsevier/Springer with a blanket policy). |
+| **Summary** | The pages read do not mention AI in papers: the submission guidelines, the ethics statement and the FAQ ([source 1](https://ijvr.eu/about/submissions); [source 2](https://ijvr.eu/ethics); [source 3](https://ijvr.eu/faq), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://ijvr.eu/ethics ; https://ijvr.eu/about/submissions ; https://ijvr.eu/faq |
 
 ### Preprint Policy
@@ -252,3 +252,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC, time to first decision), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

@@ -77,10 +77,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The submission, review and research-ethics rules read do not mention AI ([source](http://contemporary.cere.ntnu.edu.tw/node/34), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](http://contemporary.cere.ntnu.edu.tw/node/34), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the submission, review and research-ethics rules, the style guide of 2024 and the news pages ([source 1](http://contemporary.cere.ntnu.edu.tw/node/34); [source 2](http://contemporary.cere.ntnu.edu.tw/), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | http://contemporary.cere.ntnu.edu.tw/node/34 |
 
 ### Preprint Policy
@@ -222,3 +222,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

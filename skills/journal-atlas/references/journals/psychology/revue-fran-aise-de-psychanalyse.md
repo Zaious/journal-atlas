@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author instructions read (June 2025) do not mention AI ([source](https://www.rfpsy.fr/wp-content/uploads/2025/06/RFP-Instructions-aux-auteurs-juin-2025-DEF.pdf), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://www.rfpsy.fr/wp-content/uploads/2025/06/RFP-Instructions-aux-auteurs-juin-2025-DEF.pdf), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the author instructions of June 2025 and the pages about the journal; the platform that hosts it refuses automated reading ([source 1](https://www.rfpsy.fr/wp-content/uploads/2025/06/RFP-Instructions-aux-auteurs-juin-2025-DEF.pdf); [source 2](https://www.rfpsy.fr/presentation/), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://www.rfpsy.fr/wp-content/uploads/2025/06/RFP-Instructions-aux-auteurs-juin-2025-DEF.pdf |
 
 ### Preprint Policy
@@ -266,3 +266,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

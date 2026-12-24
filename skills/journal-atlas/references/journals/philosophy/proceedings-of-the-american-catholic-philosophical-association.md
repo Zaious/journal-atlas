@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-23) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-23) |
+| **Summary** | The pages read do not mention AI in papers: the call for 2026, the submission guidelines and the publisher's general pages ([source 1](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf); [source 2](https://www.pdcnet.org/acpaproc/Submission-Guidelines); [source 3](https://www.pdcnet.org/wp/about/faqs), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -254,3 +254,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

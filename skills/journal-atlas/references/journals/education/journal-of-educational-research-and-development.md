@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source](https://naeraj.naer.edu.tw/wSite/lp?ctNode=667&mp=journal&idPath=588_623_664_667&pagesize=50&ctNode=593&idPath=588_589_593), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://naeraj.naer.edu.tw/wSite/lp?ctNode=667&mp=journal&idPath=588_623_664_667&pagesize=50&ctNode=593&idPath=588_589_593), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the author guidelines, the style guide and the submission form; the copyright form lets the publisher use articles to train AI, which is not a rule about authors' use ([source 1](https://naeraj.naer.edu.tw/wSite/lp?ctNode=667&mp=journal&idPath=588_623_664_667&pagesize=50&ctNode=593&idPath=588_589_593); [source 2](https://naeraj.naer.edu.tw/wSite/admin/public/Attachment/f1754465453237.pdf); [source 3](https://naeraj.naer.edu.tw/wSite/admin/public/Attachment/f1754465463097.pdf); [source 4](https://naeraj.naer.edu.tw/wSite/admin/public/Attachment/f1791274514011.pdf), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://naeraj.naer.edu.tw/wSite/lp?ctNode=667&mp=journal&idPath=588_623_664_667&pagesize=50&ctNode=593&idPath=588_589_593 |
 
 ### Preprint Policy
@@ -221,3 +221,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

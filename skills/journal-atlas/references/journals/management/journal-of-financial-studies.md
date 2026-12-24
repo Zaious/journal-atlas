@@ -77,10 +77,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://www.ipress.tw/J0206), read 2026-12-23) |
+| **Has journal-specific AI policy?** | *(pending)*: only the front page of the submission system was read ([source](https://www.ipress.tw/J0206), read 2026-12-23); the submission rules themselves were not found on a page open to automated reading, so whether there is an AI rule is unknown |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://www.ipress.tw/J0206), read 2026-12-23) |
+| **Summary** | *(pending)* |
+| **AI help with writing** | Not known; part of the rules could not be read ([source](https://www.ipress.tw/J0206), read 2026-12-23) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -226,3 +227,4 @@
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): skeleton. The journal's own site and the association's site did not answer on 2026-12-22; the only facts here come from the official HSSRC list. Whether it takes English papers is not known. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Languages, publication fee, anonymity of the manuscript and special issues filled from calls for special issues with a 2024 deadline; ISSN, founding year and schedule from Wikipedia, labelled. Stays a Skeleton: the regular author guidelines were not read. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | Corrected: the submission rules have not been read, so the entry no longer says that the pages do not mention AI. | @Zaious (AI-assisted) |

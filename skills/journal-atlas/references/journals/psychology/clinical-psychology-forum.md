@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The guidelines for contributors (July 2022) and the page on the editorial board do not mention AI in papers ([source 1](https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf); [source 2](https://www.bps.org.uk/clinical-psychology-forum-cpf-reviewer-panel-and-editorial-board), read 2026-12-24). The guidelines are older than most AI rules, so ask the editors |
+| **Summary** | The pages read do not mention AI in papers: the guidelines for contributors (July 2022), the page on the editorial board and the society's general policies; the guidelines are older than most AI rules, so ask the editors ([source 1](https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf); [source 2](https://www.bps.org.uk/clinical-psychology-forum-cpf-reviewer-panel-and-editorial-board), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf |
 
 ### Preprint Policy
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | Guidelines for contributors opened again: no rule on AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
