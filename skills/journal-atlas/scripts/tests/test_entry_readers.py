@@ -328,6 +328,20 @@ def test_ordinary_words_find_venues(corpus):
     assert "WARNING" in text and '"catalysis"' in text
 
 
+def test_words_in_another_order_find_the_topic(corpus):
+    """Until 2026-12-25 "philosophy of education" was read as one topic name, and
+    two central journals of the field got no topic match."""
+    paper = fit_score.Paper(topics=["philosophy of education", "ethics of ai", "science education"])
+    report = fit_score.expand_topics(paper, corpus["fit"])
+    assert "Pragmatism in Philosophy and Education" in report["philosophy of education"]["read_as"]
+    assert "Ethics and Social Impacts of AI" in report["ethics of ai"]["read_as"]
+    # A topic that stands in the names as it is gets no looser reading.
+    assert report["science education"]["read_as"] == []
+    field = {j["name"]: fit_score.score_topic_density(paper, j) for j in corpus["fit"]}
+    for name in ("Educational Theory", "Journal of Philosophy of Education"):
+        assert field[name] > 0, name
+
+
 def test_topic_aliases_cannot_come_from_a_profile():
     """The website passes topics through from_dict(); its matching is unchanged."""
     assert fit_score.Paper.from_dict({"topics": ["x"], "topic_aliases": {"x": ["y"]}}).topic_aliases == {}

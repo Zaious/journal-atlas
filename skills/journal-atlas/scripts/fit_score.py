@@ -2265,6 +2265,10 @@ def collect_journals(paper: Paper, journals_root: Path) -> list[Path]:
 TOPIC_WORDS_PATH = Path(__file__).resolve().parents[1] / "references" / "topic_words.json"
 
 
+# Words that join a topic's own words and say nothing about its subject.
+_JOINING_WORDS = frozenset("a an and at by for from in of on or the to with".split())
+
+
 def load_topic_words() -> dict[str, Any]:
     """{"synonyms": {phrase: [names]}, "topics": {topic name: "keyword; ..."}},
     empty when the file is not there: matching by name still works then."""
@@ -2291,7 +2295,9 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
     {"read_as": topic names used as well, "nearest": suggestions}. A word that
     stands in a topic name needs nothing. Otherwise the topics that have it as
     an OpenAlex keyword are used: those with exactly that keyword, else those
-    with a longer one around it. "nearest" is filled only when no venue matches.
+    with a longer one around it. Topic names that hold all the words in another
+    order are used too: "philosophy of education" stands for "Pragmatism in
+    Philosophy and Education". "nearest" is filled only when no venue matches.
     """
     words = load_topic_words() if words is None else words
     names = {name: _words(name) for journal in journals for name in topic_rows(journal)}
@@ -2311,6 +2317,9 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
             read_as = [name for name in names if wanted in keywords[name]]
         if not direct and not read_as and len(wanted) > 1:
             read_as = [name for name in names if any(phrase_in(wanted, k) for k in keywords[name])]
+        subject = set(wanted) - _JOINING_WORDS
+        if not direct and len(subject) > 1:
+            read_as += [name for name, listed in names.items() if subject <= set(listed)]
         read_as = sorted(set(read_as) - set(direct))
         if read_as:
             paper.topic_aliases[topic] = read_as
