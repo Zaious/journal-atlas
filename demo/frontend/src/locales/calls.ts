@@ -33,11 +33,14 @@ export interface CallsText {
   characters: (n: string) => string;
   aiDraft: string;
   aiText: Record<"banned" | "editing_only" | "limited", string>;
+  /** The lead before a notice. "Text drafted by AI: must be disclosed" would read as a permission to draft. */
+  aiRule: string;
+  aiDisclose: Record<"journal" | "conference" | "publisher" | "cited", string>;
+  aiSilent: string;
+  aiNotATarget: string;
   notStated: string;
-  /** The card on an entry's page, where the entry records no verdict: never a permission. */
+  /** The entry records no verdict: never a permission. */
   aiNoVerdict: string;
-  /** No rule on drafting, but the entry records a policy on AI. */
-  aiOther: string;
   aiPolicy: string;
   specialIssues: string;
   /** Journals whose entry describes its calls in a sentence. */
@@ -118,7 +121,15 @@ export const CALLS: Record<Lang, CallsText> = {
     aiText: { banned: "not allowed", editing_only: "not allowed; AI may only polish the language", limited: "allowed only within limits" },
     notStated: "not stated",
     aiNoVerdict: "this entry records no verdict; check the journal's rules",
-    aiOther: "depends on the journal's rules on AI, below",
+    aiRule: "AI rule:",
+    aiDisclose: {
+      journal: "AI use must be disclosed (the journal's own rule)",
+      conference: "AI use must be disclosed (the conference's own rule)",
+      publisher: "AI use must be disclosed (the publisher's general rule)",
+      cited: "AI use must be disclosed (by the rule this entry cites)",
+    },
+    aiSilent: "the official pages read do not mention AI; that is not a permission",
+    aiNotATarget: "not applicable: it has ceased or is not open to submissions",
     aiPolicy: "What its entry says about AI",
     specialIssues: "Special issues of journals",
     moreIssues: "Special issues, as their entries describe them",
@@ -213,7 +224,15 @@ export const CALLS: Record<Lang, CallsText> = {
     aiText: { banned: "不可", editing_only: "不可，AI 只准用來潤飾文字", limited: "有限制" },
     notStated: "未載明",
     aiNoVerdict: "條目沒有判定，請看期刊的規定",
-    aiOther: "要看期刊的 AI 規定，如下",
+    aiRule: "AI 規定：",
+    aiDisclose: {
+      journal: "使用 AI 須揭露（期刊自己的規定）",
+      conference: "使用 AI 須揭露（會議自己的規定）",
+      publisher: "使用 AI 須揭露（出版社通用規定）",
+      cited: "使用 AI 須揭露（依條目所引的規定）",
+    },
+    aiSilent: "官方頁面沒有提到 AI，不代表允許",
+    aiNotATarget: "不適用，已停刊或不開放投稿",
     aiPolicy: "條目記的 AI 規定（英文）",
     specialIssues: "期刊特刊",
     moreIssues: "條目裡記的特刊",
@@ -269,3 +288,12 @@ export const CALLS: Record<Lang, CallsText> = {
     relatedNone: "這裡沒有主題相符的徵稿。",
   },
 };
+
+/** What an entry says about AI, in the same words on its card and beside its calls. */
+export function aiAnswer(t: CallsText, { ai_text, ai_notice }: Pick<Terms, "ai_text" | "ai_notice">): string {
+  if (ai_text) return t.aiText[ai_text];
+  if (ai_notice?.kind === "disclose") return t.aiDisclose[ai_notice.by];
+  if (ai_notice?.kind === "silent") return t.aiSilent;
+  if (ai_notice?.kind === "not_a_target") return t.aiNotATarget;
+  return t.aiNoVerdict;
+}

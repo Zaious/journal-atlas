@@ -24,6 +24,8 @@ Each item:
     ai_text       "banned" | "editing_only" | "limited" | null (the entry records
                   none of them, which is not a permission): the same answer the
                   calls page and its filter go by (venue_terms.py)
+    ai_notice     where ai_text is null: {kind: "disclose", by}, {kind: "silent"},
+                  {kind: "not_a_target"} or null (ai_notice.py)
     abbreviation  from the Identity table, or null
     publication_status  {status, note} from the entry's banner, or null
     language_class  english-only | english-and-other | non-english | unverified
@@ -298,6 +300,7 @@ def main() -> int:
             "fields": fields,
             "facts": facts,
             "ai_text": terms["ai_text"],
+            "ai_notice": terms["ai_notice"],
             "language_class": fit_score.language_class(languages),
             "submission_languages": languages,
             "indexable": tier in INDEXABLE_TIERS and enough,
