@@ -80,6 +80,7 @@
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Summary** | AAAI-27 cycle: authors may judiciously use generative AI tools such as large language models and image generators in preparing manuscripts, and remain fully responsible for all submitted material ([source](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/), read 2026-12-19) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/), read 2026-12-24) |
 | **Source URL** | https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/ |
 
 ### Preprint Policy
@@ -282,3 +283,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 10,629 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

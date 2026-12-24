@@ -55,11 +55,31 @@ def test_silence_needs_pages_that_were_read():
     assert notice("Publisher-wide (Springer Nature): AI may support judgement" + LINK, "The editorial page does not mention AI" + LINK) is None
 
 
+def test_the_row_on_writing_answers_last_and_only_in_fixed_phrases():
+    def entry(phrase, summary="AI cannot be an author" + LINK, leniency="*(pending)*"):
+        return f"# X\n\n### AI Policy\n\n| **Leniency (1-5)** | {leniency} |\n| **Summary** | {summary} |\n| **AI help with writing** | {phrase}{LINK} |\n\n## Y\n"
+    for phrase, (kind, by) in ai_notice.ROW.items():
+        assert ai_notice.notice(entry(phrase)) == {"kind": kind, "by": by}
+    allowed = "Allowed; the rule asks for no disclosure"
+    assert ai_notice.notice(entry(allowed, "Authors must disclose any use of AI in the manuscript" + LINK))["kind"] == "disclose"
+    assert ai_notice.notice(entry(allowed, leniency="1")) is None
+    with pytest.raises(ValueError):
+        ai_notice.notice(entry("Probably fine"))
+
+
+def test_a_row_never_contradicts_the_rest_of_its_entry():
+    for p in fit_score.entry_files(fit_score.JOURNALS_ROOT):
+        t = p.read_text(encoding="utf-8")
+        row = ai_notice.writing_row(fit_score._extract_subsection(t, "AI Policy") or "")
+        assert row is None or ai_notice.notice(t) == row, p.stem
+
+
 def test_the_corpus():
     found = {p.stem: (fit_score._extract_ai_text_rule(t), ai_notice.notice(t)) for p in fit_score.entry_files(fit_score.JOURNALS_ROOT) for t in [p.read_text(encoding="utf-8")]}
     assert not [slug for slug, (limit, said) in found.items() if limit and said], "a limit on AI text comes first"
-    for slug in ("ecai", "aamas", "neurips", "acm-chi", "mis-quarterly", "management-science"):
-        assert found[slug] == (None, None), slug
+    for slug, said in {"ecai": "authorship_research", "aamas": "polishing", "neurips": "allowed", "acm-chi": "no_disclosure", "mis-quarterly": "unread", "ecir": "two_rules"}.items():
+        assert found[slug] == (None, {"kind": "unknown" if said in ("unread", "two_rules") else "writing", "by": said}), slug
+    assert not [slug for slug, answers in found.items() if answers == (None, None)], "every entry answers something, if only why the rule is not known"
     for slug in ("neuroscience-and-biobehavioral-reviews", "journal-of-communication", "npj-digital-medicine", "immunity"):
         assert found[slug][1]["kind"] == "disclose", slug
     assert found["dialectica"][1] == {"kind": "not_a_target"} == found["mental-health-weekly"][1]

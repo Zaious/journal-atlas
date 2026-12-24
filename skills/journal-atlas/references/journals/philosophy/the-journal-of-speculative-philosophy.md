@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (Penn State University Press): AI technology may support scholarly work but may not replace human credit, responsibility, judgment, or authorship; the policy takes effect 1 January 2027 and applies to projects contracted on or after that date ([source](https://www.psupress.org/about/AI_policy.html), read 2026-12-18) |
+| **Summary** | Publisher-wide (Penn State University Press), in effect from 1 January 2027 for projects contracted on or after that date: authors must disclose AI used to generate, substantially draft or reorganise text, or to analyse or translate material the work relies on, or declare that there was none, and acknowledge it in the article. Grammar correction, spell-checking and light copyediting need no disclosure. AI may not replace human credit, responsibility, judgment or authorship; interpretation, research questions and work with primary sources may not be handed over to it. A journal whose owner has its own AI policy follows that one ([source](https://www.psupress.org/about/AI_policy.html), read 2026-12-24) |
 | **Source URL** | https://www.psupress.org/about/AI_policy.html |
 
 ### Preprint Policy
@@ -249,3 +249,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule completed from the publisher's policy page: substantive use must be disclosed. | @Zaious (AI-assisted) |

@@ -81,7 +81,7 @@
 | **Has journal-specific AI policy?** | No own rule: the call points to Springer's policies ([source](https://www.aied-conference.org/2027/call-for-papers/main-track), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Submissions must follow Springer's policies on publication, including its policies on the use of AI in the authoring process; the call adds no rule of its own ([source](https://www.aied-conference.org/2027/call-for-papers/main-track), read 2026-12-22) |
+| **Summary** | The call holds submissions to Springer's policies, including those on AI in the authoring process, and adds no rule of its own ([source](https://www.aied-conference.org/2027/call-for-papers/main-track), read 2026-12-22). Publisher-wide (Springer Nature): AI use is sorted by risk. Help with grammar, language and translation is low risk and is described; outlines and drafting from the author's own input need care, are labelled and described; AI writing results or discussion on its own, making claims or interpretations, or producing data or figures as if empirical is not permitted, and AI cannot be an author. An AI Use Declaration goes at the end of the paper ([source](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation), read 2026-12-16) |
 | **Source URL** | https://www.aied-conference.org/2027/call-for-papers/main-track |
 
 ### Preprint Policy
@@ -288,3 +288,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |

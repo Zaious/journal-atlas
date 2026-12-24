@@ -502,10 +502,12 @@ async function checkEntries({ LANGS }, generated) {
   // what the calls page and its filter say: both are held to venue_terms.py.
   const terms = venueTerms();
   const verdicts = { en: ["Text drafted by AI: ", "not allowed", "not allowed; AI may only polish the language", "allowed only within limits", "this entry records no verdict; check the journal&#x27;s rules"], "zh-Hant": ["用 AI 起草：", "不可", "不可，AI 只准用來潤飾文字", "有限制", "條目沒有判定，請看期刊的規定"] };
-  // Where the entry records no limit on AI text but something else (ai_notice.py). None of these may read as a permission.
+  // Where the entry records no limit on AI text but something else (ai_notice.py). "May" is said only where the rule itself says so.
   const notices = {
-    en: { lead: "AI rule: ", journal: "AI use must be disclosed (the journal&#x27;s own rule)", conference: "AI use must be disclosed (the conference&#x27;s own rule)", publisher: "AI use must be disclosed (the publisher&#x27;s general rule)", cited: "AI use must be disclosed (by the rule this entry cites)", silent: "the official pages read do not mention AI; that is not a permission", not_a_target: "not applicable: it has ceased or is not open to submissions" },
-    "zh-Hant": { lead: "AI 規定：", journal: "使用 AI 須揭露（期刊自己的規定）", conference: "使用 AI 須揭露（會議自己的規定）", publisher: "使用 AI 須揭露（出版社通用規定）", cited: "使用 AI 須揭露（依條目所引的規定）", silent: "官方頁面沒有提到 AI，不代表允許", not_a_target: "不適用，已停刊或不開放投稿" },
+    en: { lead: "AI rule: ", journal: "AI use must be disclosed (the journal&#x27;s own rule)", conference: "AI use must be disclosed (the conference&#x27;s own rule)", publisher: "AI use must be disclosed (the publisher&#x27;s general rule)", cited: "AI use must be disclosed (by the rule this entry cites)", silent: "the official pages read do not mention AI; that is not a permission", not_a_target: "not applicable: it has ceased or is not open to submissions",
+      no_disclosure: "AI help with writing needs no disclosure; use in the research itself must be described", allowed: "AI may help with the writing; the rule asks for no disclosure", polishing: "AI may polish the text; the rule does not mention drafting", research: "the rule covers only use in the research; it does not mention writing", authorship: "the rule covers only authorship; it does not mention writing", authorship_research: "the rule covers only authorship and use in the research; it does not mention writing", short_type: "the rule covers only one short article type; it does not mention other papers", refused: "no verdict: the site refuses automated reading", unread: "no verdict: part of the rules could not be read", unpublished: "no verdict: the rule is not published yet", two_rules: "no verdict: it cites two publishers whose rules differ" },
+    "zh-Hant": { lead: "AI 規定：", journal: "使用 AI 須揭露（期刊自己的規定）", conference: "使用 AI 須揭露（會議自己的規定）", publisher: "使用 AI 須揭露（出版社通用規定）", cited: "使用 AI 須揭露（依條目所引的規定）", silent: "官方頁面沒有提到 AI，不代表允許", not_a_target: "不適用，已停刊或不開放投稿",
+      no_disclosure: "AI 協助寫作不須揭露；用在研究本身仍須說明", allowed: "可用 AI 協助寫作，條文沒有要求揭露", polishing: "可用 AI 潤飾文字，條文沒有提到起草", research: "條文只提到研究用途，沒有提到寫作", authorship: "條文只提到作者資格，沒有提到寫作", authorship_research: "條文只提到作者資格和研究用途，沒有提到寫作", short_type: "條文只提到一種短文，沒有提到一般論文", refused: "沒有判定：網站拒絕程式讀取", unread: "沒有判定：有部分規定沒讀到", unpublished: "沒有判定：規定尚未公布", two_rules: "沒有判定：引用兩家出版社，規定不同" },
   };
   /** The sentence for one entry: on its card, and with its lead beside a call. */
   const answer = (lang, { ai_text, ai_notice }) => {
@@ -529,7 +531,7 @@ async function checkEntries({ LANGS }, generated) {
       if (asks !== fee.submission) fail(at, `the card says "${asks}" about a fee to submit; the calls page goes by "${fee.submission}"`);
     }
   }
-  if (Object.keys(seen).length !== 20) fail("/journals/", `the cards show ${Object.keys(seen).length} of 20 answers on AI; the check above proves little`);
+  if (Object.keys(seen).length !== 38) fail("/journals/", `the cards show ${Object.keys(seen).length} of 38 answers on AI; the check above proves little`);
   for (const lang of LANGS) {
     const html = await read(join(DIST, CALLS_PAGE[lang], "index.html"));
     let compared = 0;

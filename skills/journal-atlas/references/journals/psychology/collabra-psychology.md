@@ -79,7 +79,7 @@
 | **Has journal-specific AI policy?** | No. The author guidelines say "Collabra: Psychology follows the AI policy of UC Press" (Google Doc above, retrieved 2026-11-23). |
 | **Explicit permission gate?** | Conditional: fixing grammar, spelling, punctuation and formatting of human-written text is allowed; using AI to generate text or images, or to collect or process data, requires telling the editor and stating it in the manuscript. AI cannot be an author. Reviewers may not use AI to write reports. Source: https://www.ucpress.edu/about/ai-policies , page marked updated 2026-11-16, retrieved 2026-11-23. |
 | **Leniency (1-5)** | 3 (my judgment from the rule above: assistive use free, generative use allowed with disclosure) |
-| **Summary** | Publisher-wide policy of UC Press, applied by reference. Authors remain fully responsible for the content, notes and citations. Uploading manuscripts to AI tools is prohibited for reviewers and editorial helpers. |
+| **Summary** | Publisher-wide (UC Press), applied by reference: authors who use AI to produce text or images, or to collect or process data, must disclose it to their editor and in the manuscript; correcting grammar, spelling, punctuation and formatting of human-written text is permitted. AI cannot be an author, and authors answer for the content, notes and citations. Reviewers may not use AI to write reports ([source](https://www.ucpress.edu/about/ai-policies), read 2026-12-24) |
 | **Source URL** | https://www.ucpress.edu/about/ai-policies (the earlier entry cited https://www.ucpress.edu/about/ai-guidelines, which is only a menu page) |
 
 ### Preprint Policy
@@ -355,3 +355,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; 2027 publication fee added. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule: the duty to disclose, until now only in the row on permission, is in the summary. | @Zaious (AI-assisted) |

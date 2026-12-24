@@ -82,7 +82,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | yes |
+| **Explicit permission gate?** | No permission needed; use of generative AI must be declared on submission ([source](https://www.sciencedirect.com/journal/infant-behavior-and-development/publish/guide-for-authors), read 2026-12-22) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/infant-behavior-and-development/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
 | **Source URL** | https://www.sciencedirect.com/journal/infant-behavior-and-development/publish/guide-for-authors |
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,190 to USD 3,490; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-24 | Corrected: the guide asks for a declaration, not for permission; the row said "yes" without a source. | @Zaious (AI-assisted) |

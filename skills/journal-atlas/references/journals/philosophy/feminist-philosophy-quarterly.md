@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, under "Authorship criteria" on the policies page ([source](https://ojs.lib.uwo.ca/index.php/fpq/en/policies), read 2026-12-24) |
+| **Explicit permission gate?** | No permission needed; use must be disclosed ([source](https://ojs.lib.uwo.ca/index.php/fpq/en/policies), read 2026-12-24) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No statement of any AI/generative AI use policy could be found on the journal's official Submissions/About/Information for Authors pages; the Publisher is Western Libraries (University of Western Ontario) on its self-run OJS platform, which does not apply the standard AI policy template of large publishers such as Elsevier/Springer, and the site has no separate AI policy page. Since no first-hand policy text was found, leniency and gate are honestly left blank, with no speculation. |
-| **Source URL** | https://ojs.lib.uwo.ca/index.php/fpq/about/submissions |
+| **Summary** | Journal's policies page: AI tools cannot be authors. It adopts the COPE statement, by which authors who use AI in writing the manuscript, in making images, or in collecting and analysing data must disclose in the paper how it was used and which tool, and answer for all of the content ([source](https://ojs.lib.uwo.ca/index.php/fpq/en/policies), read 2026-12-24) |
+| **Source URL** | https://ojs.lib.uwo.ca/index.php/fpq/en/policies |
 
 ### Preprint Policy
 
@@ -202,7 +202,7 @@
 - publisher self-report: https://ojs.lib.uwo.ca/index.php/fpq/information/readers
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate / ai_policy.leniency_1_5**: The journal is a small OJS publication run by a university library; none of its Submissions/About/Information for Authors pages mentions rules on the use of AI or generative AI, and no separate policy page or statement was found; there is no first-hand source to cite, so it is left blank rather than applying a general industry assumption.
+- **ai_policy.gate / ai_policy.leniency_1_5**: The journal is a small OJS publication run by a university library; its AI rule is on the policies page, read 2026-12-24 (see AI Policy); it sets no scale, so the leniency score stays blank.
 - **preprint.allowed**: The official pages (About, Submissions, Information for Authors) do not mention a preprint policy, and no third-party (such as Sherpa Romeo) entry was found; no first-hand source, left blank.
 - **experiential.reviewer_culture**: No SciRev entry for this journal, no Reddit r/AskAcademia thread, and no first-hand experience post on 小木虫 (Muchong)/知乎 (Zhihu)/發表吧 (fabiaoji) mentioning this journal was found; the only credible information related to review culture is the statistics the journal discloses itself on its official Information for Readers page (see the sources of review_time_months/desk_reject_pct), but that is quantitative data rather than a qualitative account of review culture, so the qualitative reviewer_culture field is left blank, and no narrative such as 'reviewer-friendly/harsh' is speculated.
 
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule added: it is on the policies page, which the earlier pass had not opened. | @Zaious (AI-assisted) |

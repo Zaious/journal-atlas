@@ -82,6 +82,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Authors who used generative AI are sent to the journal's guidelines on self-disclosure; the text of those guidelines was not reachable ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22) |
+| **AI help with writing** | Not known; part of the rules could not be read ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22) |
 | **Source URL** | https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf |
 
 ### Preprint Policy
@@ -227,3 +228,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | A row says why the rule on AI help with writing cannot be told: the separate AI guidelines were not reachable. | @Zaious (AI-assisted) |

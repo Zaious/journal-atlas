@@ -84,6 +84,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Authors who use generative AI in the research must say in the paper what it was used for; AI cannot be an author and the author answers for accuracy. Reviewers may not upload manuscripts to generative AI ([source](http://om.taom.org.tw/redirect.php?ID=010), read 2026-12-22) |
+| **AI help with writing** | Not covered; the rule is about authorship and use in the research ([source](http://om.taom.org.tw/redirect.php?ID=010), read 2026-12-24) |
 | **Source URL** | http://om.taom.org.tw/redirect.php?ID=010 |
 
 ### Preprint Policy
@@ -229,3 +230,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

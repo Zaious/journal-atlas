@@ -86,6 +86,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Journal rule: authors may use generative AI in preparing the manuscript; submitting is a declaration that they reviewed and edited any AI-generated content. No disclosure is asked for in this text ([source](https://pubsonline.informs.org/page/mnsc/submission-guidelines), read 2026-12-22). Publisher-wide (INFORMS): AI tools cannot be authors; submitting declares that AI-generated content was reviewed, edited and verified; made-up references may breach publication ethics ([source](https://pubsonline.informs.org/authorportal/authorship), read 2026-12-22) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://pubsonline.informs.org/page/mnsc/submission-guidelines), read 2026-12-22) |
 | **Source URL** | https://pubsonline.informs.org/page/mnsc/submission-guidelines |
 
 ### Preprint Policy
@@ -238,3 +239,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |

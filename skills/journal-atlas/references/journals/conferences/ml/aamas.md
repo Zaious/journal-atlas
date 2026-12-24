@@ -82,6 +82,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | AI may be used to polish and format text and to write code for proofs of concept, demonstrations and experiments. Where AI helped to create hypotheses or methodology, the paper or its supplement gives the prompt, the tool and its version. AI cannot be an author; AI-generated images are allowed only when generative AI is the topic; hallucinated citations and similar misuse can lead to desk rejection ([source](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/), read 2026-12-23) |
+| **AI help with writing** | Polishing allowed; the rule does not mention drafting ([source](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/), read 2026-12-24) |
 | **Source URL** | https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/ |
 
 ### Preprint Policy
@@ -288,3 +289,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

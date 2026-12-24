@@ -519,6 +519,14 @@ or local.
   permission; or not applicable, for a venue that takes no submissions. A rule
   on AI in the research alone is not a rule on disclosing AI in the writing. The
   three limits come first, and the filter and the scores go by those alone.
+- Where none of that applies, whoever read the rule writes the answer in a row
+  "AI help with writing" of the entry's AI Policy table, in one of the fixed
+  phrases of `ai_notice.ROW`, with its source. The site then says that writing
+  needs no disclosure, that AI may help and no disclosure is asked, that only
+  polishing is mentioned, that the rule is about something else (authorship, the
+  research, one article type), or why the rule is not known. "May" is written
+  only where the rule itself says it. The row never overrides a limit or a duty
+  to disclose, and it changes no score.
 - Cells on fees and length are never shortened. A fee to submit has a cell of its
   own, with the amount the calls page shows.
 - `scripts/check-site.mjs` compares every card, in both languages, with

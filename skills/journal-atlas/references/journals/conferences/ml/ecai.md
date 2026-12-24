@@ -82,6 +82,7 @@
 | **Explicit permission gate?** | No permission needed; use in the methodology or analysis must be documented ([source](https://ecai2027.org/calls/main-track.html), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Generative AI systems do not qualify as authors, and authors are fully responsible for all content. Any use of generative AI that forms part of the research methodology or experimental analysis must be documented. The call sets no rule for AI help with the writing itself ([source](https://ecai2027.org/calls/main-track.html), read 2026-12-22) |
+| **AI help with writing** | Not covered; the rule is about authorship and use in the research ([source](https://ecai2027.org/calls/main-track.html), read 2026-12-24) |
 | **Source URL** | https://ecai2027.org/calls/main-track.html |
 
 ### Preprint Policy
@@ -288,3 +289,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

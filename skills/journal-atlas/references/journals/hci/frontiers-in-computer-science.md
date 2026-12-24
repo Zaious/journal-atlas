@@ -84,8 +84,8 @@
 | **Has journal-specific AI policy?** | Follows Frontiers publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Publisher-wide (Frontiers): a generative AI technology must not be listed as a co-author or author of a submitted manuscript ([source](https://registration-ui.frontiersin.org/guidelines/author-guidelines), read 2026-12-18) |
-| **Source URL** | https://registration-ui.frontiersin.org/guidelines/author-guidelines |
+| **Summary** | Publisher-wide (Frontiers): AI may support research and manuscript preparation without replacing human judgement. Authors must disclose any use of AI in their research or manuscript preparation on submission, with the tool, its version, its purpose and how the output was checked; the disclosure is published with the article. Uses that affect methods, analysis or interpretation go in the methods section. AI cannot be an author and must not fabricate data or images ([source](https://www.frontiersin.org/guidelines/policies-and-publication-ethics), read 2026-12-24) |
+| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics |
 
 ### Preprint Policy
 
@@ -286,3 +286,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule completed from the publisher's policy page: use must be disclosed. | @Zaious (AI-assisted) |

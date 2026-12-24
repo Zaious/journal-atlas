@@ -79,7 +79,8 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | NeurIPS 2026 main track: the use of agents or LLMs in implementing the method should be described in the experimental setup section if it is an important, original or non-standard component ([source](https://nips.cc/Conferences/2026/MainTrackHandbook), read 2026-12-19) |
+| **Summary** | NeurIPS 2026 main track: authors may use any tool they wish to prepare and write the paper, and must make sure that all of it is correct and original. Spell checkers, grammar suggestions, help with editing and basic code help need not be documented; agents or LLMs used to carry out the method are described in the experimental setup section if they are an important, original or non-standard component. Agents and LLMs cannot be authors ([source](https://nips.cc/Conferences/2026/MainTrackHandbook), read 2026-12-24) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://nips.cc/Conferences/2026/MainTrackHandbook), read 2026-12-24) |
 | **Source URL** | https://nips.cc/Conferences/2026/MainTrackHandbook |
 
 ### Preprint Policy
@@ -282,3 +283,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 18,997 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule completed from the handbook: the sentence on preparing and writing the paper was missing. | @Zaious (AI-assisted) |

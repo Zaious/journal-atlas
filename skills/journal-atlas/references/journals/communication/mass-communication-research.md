@@ -83,6 +83,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | AI cannot be an author; use of AI tools for data collection, analysis or figures must be disclosed; grammar, spelling, format and language checks need no disclosure ([source](https://mcr.nccu.edu.tw/web/submission/submission.jsp?cp_no=CP1566204378357), read 2026-12-21) |
+| **AI help with writing** | Polishing allowed; the rule does not mention drafting ([source](https://mcr.nccu.edu.tw/web/submission/submission.jsp?cp_no=CP1566204378357), read 2026-12-24) |
 | **Source URL** | https://mcr.nccu.edu.tw/web/submission/submission.jsp?cp_no=CP1566204378357 |
 
 ### Preprint Policy
@@ -225,3 +226,4 @@
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

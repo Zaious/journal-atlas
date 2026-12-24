@@ -87,7 +87,7 @@ def terms_of(path: Path) -> dict:
         "words": conditions["word_limit"],
         "characters": conditions["character_limit"],
         "ai_text": conditions["ai_text_rule"],  # "banned", "editing_only", "limited" or None: not stated
-        "ai_notice": ai_notice.notice(content),  # where ai_text is None: disclosure, silence, or no submissions; never a permission
+        "ai_notice": ai_notice.notice(content),  # where ai_text is None: what else it says about AI, for display only
         "ai_policy": conditions["ai_policy"],  # what the entry says about AI; None: no rule on record
     }
 

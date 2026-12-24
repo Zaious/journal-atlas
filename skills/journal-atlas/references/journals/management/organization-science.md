@@ -86,6 +86,7 @@
 | **Explicit permission gate?** | No permission gate found on the INFORMS authorship page; it sets a declaration of review and no AI authorship |
 | **Leniency (1-5)** | Blank. The policy text read sets no scale; the Editor-in-Chief states that the journal desk rejected nearly all primarily AI-written papers it received in 2025 (https://orgsci.substack.com/p/the-annual-report, 2026-02-21), which concerns primarily AI-written manuscripts, not assistive use |
 | **Summary** | AI use is allowed under INFORMS wording with no AI authorship and full author responsibility; the journal adds nothing of its own |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://pubsonline.informs.org/authorportal/authorship-and-contributor-roles), read 2026-11-24) |
 | **Source URL** | https://pubsonline.informs.org/authorportal/authorship-and-contributor-roles (read in a real browser 2026-11-24); editor statement: https://orgsci.substack.com/p/the-annual-report |
 
 ### Preprint Policy
@@ -400,3 +401,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |

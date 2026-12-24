@@ -84,6 +84,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Journal guidelines: authors may use AI tools but stay accountable for all content, must check AI output and must protect data privacy and intellectual property; AI software may not be listed as an author. The page asks for no disclosure statement. The journal itself runs conditionally accepted papers through an AI checking tool, and submission implies consent ([source](https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies), read 2026-12-22) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies), read 2026-12-24) |
 | **Source URL** | https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies |
 
 ### Preprint Policy
@@ -237,3 +238,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

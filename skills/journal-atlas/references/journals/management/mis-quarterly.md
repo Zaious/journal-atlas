@@ -84,6 +84,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Not verified in full: the guidelines, policies, review-process and FAQ pages carry no author rule on AI, but the Research Transparency template that authors must upload could not be opened (403), so whether it asks about AI is unknown. This is not a finding that the journal has no AI rule ([source 1](https://misq.umn.edu/pages/publication_policies); [source 2](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
+| **AI help with writing** | Not known; part of the rules could not be read ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
 | **Source URL** | https://misq.umn.edu/pages/publication_policies |
 
 ### Preprint Policy
@@ -236,3 +237,4 @@
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Research transparency requirement and supplementary material filled from the June 2021 editorial that introduced the policy (University of Warwick repository copy). | AI-assisted (maintainer-directed) |
+| 2026-12-24 | A row says why the rule on AI help with writing cannot be told: the transparency template could not be opened. | @Zaious (AI-assisted) |

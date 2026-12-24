@@ -82,6 +82,7 @@
 | **Explicit permission gate?** | None stated (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Rule for 2026: authors may use any tools they find productive in preparing a paper, but are responsible for its entire content. Papers with citations of material that does not exist or with obvious factual errors are rejected when found; prompt injection may lead to desk rejection and further sanctions ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-24) |
 | **Source URL** | https://eccv.ecva.net/Conferences/2026/SubmissionPolicies |
 
 ### Preprint Policy
@@ -289,3 +290,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

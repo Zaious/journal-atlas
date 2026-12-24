@@ -84,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is Cambridge University Press's publisher-level (not BEQ journal-specific) AI research ethics policy: AI/LLMs may not be listed as authors (no capacity for accountability), authors must disclose and explain how AI was used (as with disclosing other tools/methods), and must not breach originality/plagiarism policy. The policy was published on 2023-03-14 and applies to all Cambridge journal publications. Neither BEQ's own Author Instructions page (cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions) nor its Publishing Ethics page contains any BEQ-specific additional AI rule, so it is judged a general publisher rule, not journal-customised, and signal_quality is therefore on the low side (2). Leniency is set at 3 (conditionally open: usable but disclosure required, no authorship), gate=conditional. |
-| **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **Summary** | Publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions/preparing-your-materials), read 2026-12-24) |
+| **Source URL** | https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
@@ -250,3 +250,4 @@ A single recent SciRev review reflects a negative experience: one reviewer's rep
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule completed from the journal's instructions, which print the publisher's text: AI-generated text must be declared. | @Zaious (AI-assisted) |

@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/ISP), read 2026-12-22). Publisher-wide (SAGE, reading of 2026-07-13): Assistive AI (grammar/language/structural editing) needs no disclosure. Generative AI whose output affects methodology, analysis, results, or conclusions must be disclosed at submission for editorial evaluation. AI tools cannot be credited as an author. Undisclosed GenAI use is grounds for rejection; fabricating data, AI-conducted interviews, and AI-generated images presented as original data are explicitly prohibited |
+| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/ISP), read 2026-12-22). Publisher-wide (Sage): spelling, grammar and formatting help normally needs no disclosure; translation, coding, data analysis, literature synthesis and images made with AI should be disclosed on the title page and in the manuscript, with the tool, its purpose and the human checks; AI cannot be an author and must not fabricate data, sources or primary research images ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-22) |
 | **Source URL** | https://journals.sagepub.com/author-instructions/ISP |
 
 ### Preprint Policy
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule: the publisher's text as read on 2026-12-22 replaces the reading of 2026-07-13. | @Zaious (AI-assisted) |

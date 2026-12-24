@@ -82,6 +82,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | The call lists the ACM policy on authorship and Springer's AI policy among the standards authors must follow. Its paragraph on AI tools is about reviewing: AI may be used only for language editing of one's own review text, and submissions must not be uploaded to external AI services ([source](https://www.ecir2027.co.uk/call-for-full-papers), read 2026-12-22). Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **AI help with writing** | Not known; two publishers' rules apply and they differ ([source](https://www.ecir2027.co.uk/call-for-full-papers), read 2026-12-24) |
 | **Source URL** | https://www.ecir2027.co.uk/call-for-full-papers |
 
 ### Preprint Policy
@@ -289,3 +290,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says why the rule on AI help with writing cannot be told: the call cites both ACM and Springer. | @Zaious (AI-assisted) |

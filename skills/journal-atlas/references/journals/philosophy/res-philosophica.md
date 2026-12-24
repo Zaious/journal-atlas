@@ -84,6 +84,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Res Phil Shorts: AI generated or assisted work is not wanted ([archived copy](https://web.archive.org/web/20250413114606/https://resphilosophica.org/submissions/styled/) of 2025-04-13, read 2026-12-22). No AI rule for full articles was found on the journal's instruction pages |
+| **AI help with writing** | Not covered; the rule is about one short article type ([archived copy](https://web.archive.org/web/20250413114606/https://resphilosophica.org/submissions/styled/) of 2025-04-13, read 2026-12-22) |
 | **Source URL** | https://web.archive.org/web/20250413114606/https://resphilosophica.org/submissions/styled/ |
 
 ### Preprint Policy
@@ -249,3 +250,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule for the short essays added; recorded that there is no submission fee. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here. | @Zaious (AI-assisted) |

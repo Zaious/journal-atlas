@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Cambridge University Press): AI and LLM tools may not be listed as an author ([source](https://www.cambridge.org/core/journals/kantian-review/information/author-instructions/preparing-your-materials), read 2026-12-18) |
+| **Summary** | Publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/kantian-review/information/author-instructions/preparing-your-materials), read 2026-12-24) |
 | **Source URL** | https://www.cambridge.org/core/journals/kantian-review/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
@@ -252,3 +252,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule completed from the journal's instructions, which print the publisher's text: AI-generated text must be declared. | @Zaious (AI-assisted) |

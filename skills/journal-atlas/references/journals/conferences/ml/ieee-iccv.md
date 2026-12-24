@@ -82,6 +82,7 @@
 | **Explicit permission gate?** | None stated (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Rule for 2025: authors may use any tools they find productive in preparing a paper, but are responsible for any misrepresentation, factual inaccuracy or plagiarism in it. Papers that cite material that does not exist are rejected when found ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-24) |
 | **Source URL** | https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines |
 
 ### Preprint Policy
@@ -288,3 +289,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

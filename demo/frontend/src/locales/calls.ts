@@ -38,6 +38,10 @@ export interface CallsText {
   aiDisclose: Record<"journal" | "conference" | "publisher" | "cited", string>;
   aiSilent: string;
   aiNotATarget: string;
+  /** From the entry's row "AI help with writing": only what the rule itself says. */
+  aiWriting: Record<"no_disclosure" | "allowed" | "polishing" | "research" | "authorship" | "authorship_research" | "short_type", string>;
+  /** Why the rule cannot be told. */
+  aiUnknown: Record<"refused" | "unread" | "unpublished" | "two_rules", string>;
   notStated: string;
   /** The entry records no verdict: never a permission. */
   aiNoVerdict: string;
@@ -130,6 +134,21 @@ export const CALLS: Record<Lang, CallsText> = {
     },
     aiSilent: "the official pages read do not mention AI; that is not a permission",
     aiNotATarget: "not applicable: it has ceased or is not open to submissions",
+    aiWriting: {
+      no_disclosure: "AI help with writing needs no disclosure; use in the research itself must be described",
+      allowed: "AI may help with the writing; the rule asks for no disclosure",
+      polishing: "AI may polish the text; the rule does not mention drafting",
+      research: "the rule covers only use in the research; it does not mention writing",
+      authorship: "the rule covers only authorship; it does not mention writing",
+      authorship_research: "the rule covers only authorship and use in the research; it does not mention writing",
+      short_type: "the rule covers only one short article type; it does not mention other papers",
+    },
+    aiUnknown: {
+      refused: "no verdict: the site refuses automated reading",
+      unread: "no verdict: part of the rules could not be read",
+      unpublished: "no verdict: the rule is not published yet",
+      two_rules: "no verdict: it cites two publishers whose rules differ",
+    },
     aiPolicy: "What its entry says about AI",
     specialIssues: "Special issues of journals",
     moreIssues: "Special issues, as their entries describe them",
@@ -233,6 +252,21 @@ export const CALLS: Record<Lang, CallsText> = {
     },
     aiSilent: "官方頁面沒有提到 AI，不代表允許",
     aiNotATarget: "不適用，已停刊或不開放投稿",
+    aiWriting: {
+      no_disclosure: "AI 協助寫作不須揭露；用在研究本身仍須說明",
+      allowed: "可用 AI 協助寫作，條文沒有要求揭露",
+      polishing: "可用 AI 潤飾文字，條文沒有提到起草",
+      research: "條文只提到研究用途，沒有提到寫作",
+      authorship: "條文只提到作者資格，沒有提到寫作",
+      authorship_research: "條文只提到作者資格和研究用途，沒有提到寫作",
+      short_type: "條文只提到一種短文，沒有提到一般論文",
+    },
+    aiUnknown: {
+      refused: "沒有判定：網站拒絕程式讀取",
+      unread: "沒有判定：有部分規定沒讀到",
+      unpublished: "沒有判定：規定尚未公布",
+      two_rules: "沒有判定：引用兩家出版社，規定不同",
+    },
     aiPolicy: "條目記的 AI 規定（英文）",
     specialIssues: "期刊特刊",
     moreIssues: "條目裡記的特刊",
@@ -295,5 +329,7 @@ export function aiAnswer(t: CallsText, { ai_text, ai_notice }: Pick<Terms, "ai_t
   if (ai_notice?.kind === "disclose") return t.aiDisclose[ai_notice.by];
   if (ai_notice?.kind === "silent") return t.aiSilent;
   if (ai_notice?.kind === "not_a_target") return t.aiNotATarget;
+  if (ai_notice?.kind === "writing") return t.aiWriting[ai_notice.by];
+  if (ai_notice?.kind === "unknown") return t.aiUnknown[ai_notice.by];
   return t.aiNoVerdict;
 }

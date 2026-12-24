@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | The editorial policies page does not mention AI ([source](https://www.nature.com/mp/editorial-policies), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (Springer Nature): AI may support but not replace scholarly judgement; hypotheses, analyses or conclusions made by AI may not be presented as the author's own ([source](https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500), read 2026-12-22) |
+| **Summary** | Publisher-wide (Springer Nature): AI use is sorted by risk. Help with grammar, language and translation is low risk and is described; outlines and drafting from the author's own input need care, are labelled and described; AI writing results or discussion on its own, making claims or interpretations, or producing data or figures as if empirical is not permitted, and AI cannot be an author. An AI Use Declaration goes at the end of the paper ([source](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation), read 2026-12-16) |
 | **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 |
 
 ### Preprint Policy
@@ -236,3 +236,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |

@@ -79,6 +79,7 @@
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
 | **Summary** | CSHL Press journals: AI tools and LLMs may not be listed as authors ([source](https://genome.cshlp.org/ifora_Artificial), read 2026-12-19) |
+| **AI help with writing** | Not covered; the rule is about authorship ([source](https://genome.cshlp.org/ifora_Artificial), read 2026-12-19) |
 | **Source URL** | https://genome.cshlp.org/ifora_Artificial |
 
 ### Preprint Policy
@@ -227,3 +228,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the site now sends automated readers to a login page. | @Zaious (AI-assisted) |
