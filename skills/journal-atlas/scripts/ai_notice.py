@@ -11,7 +11,14 @@ entries without one, for display only. No answer here is a permission:
         for all its journals) or "cited" (the entry does not say which)
     {"kind": "silent"}      somebody read the venue's pages; they do not mention AI
     {"kind": "not_a_target"}  the venue has ceased or takes no manuscripts
+    {"kind": "writing", "by": ...}  what the rule says of AI help with writing, or
+        which other subjects it keeps to: see ROW
+    {"kind": "unknown", "by": ...}  why the rule cannot be told
     None                    none of these can be told from the entry
+
+The last two are never worked out from prose. Whoever read the rule writes the
+answer in a row "AI help with writing" of the AI Policy table, opening with one
+of the phrases in ROW and followed by the source.
 
     python scripts/ai_notice.py            # how many entries get each answer
     python scripts/ai_notice.py synthese   # one entry, with the words it rests on
@@ -82,6 +89,20 @@ _NOT_READ = re.compile(
     r"not verified|could not be (?:read|opened|fetched|retrieved|checked|verified|accessed)|did not open|returned? (?:HTTP|40\d)|\b40[1-3]\b|not (?:been )?read\b|"
     r"extrapolat|inferred|presumed|WebSearch summary|search summary", re.IGNORECASE)
 _LINK = re.compile(r"https?://")
+# The phrases that open the row "AI help with writing". An entry says "allowed" only where the rule itself says so.
+ROW = {
+    "No disclosure needed; use in the research itself must be described": ("writing", "no_disclosure"),
+    "Allowed; the rule asks for no disclosure": ("writing", "allowed"),
+    "Polishing allowed; the rule does not mention drafting": ("writing", "polishing"),
+    "Not covered; the rule is about use in the research": ("writing", "research"),
+    "Not covered; the rule is about authorship": ("writing", "authorship"),
+    "Not covered; the rule is about authorship and use in the research": ("writing", "authorship_research"),
+    "Not covered; the rule is about one short article type": ("writing", "short_type"),
+    "Not known; the site refuses automated reading": ("unknown", "refused"),
+    "Not known; part of the rules could not be read": ("unknown", "unread"),
+    "Not known; the rule is not published yet": ("unknown", "unpublished"),
+    "Not known; two publishers' rules apply and they differ": ("unknown", "two_rules"),
+}
 
 
 def _segments(text: str) -> list[tuple[Optional[str], str]]:
@@ -118,9 +139,23 @@ def disclosure(text: str) -> list[tuple[str, str]]:
     return found
 
 
+def writing_row(section: str) -> Optional[dict]:
+    """The answer in the row "AI help with writing", or None without one. A phrase
+    that is not in ROW is an error in the entry, never a guess."""
+    cell = fit_score.table_cell(section, r"AI help with writing")
+    if not cell:
+        return None
+    phrase = cell.split(" (")[0].strip()
+    if phrase not in ROW:
+        raise ValueError(f'"AI help with writing" opens with "{phrase}", which ai_notice.ROW does not list')
+    kind, by = ROW[phrase]
+    return {"kind": kind, "by": by}
+
+
 def notice(content: str, evidence: Optional[list] = None) -> Optional[dict]:
     """The answer for one entry; see the top of this file. An entry with a limit
-    on AI text has no notice: that limit is what the site shows."""
+    on AI text has no notice: that limit is what the site shows. A duty to disclose comes before the row
+    "AI help with writing", so a row can never hide one."""
     if fit_score._extract_ai_text_rule(content):
         return None
     section = fit_score._extract_subsection(content, "AI Policy") or ""
@@ -144,7 +179,7 @@ def notice(content: str, evidence: Optional[list] = None) -> Optional[dict]:
         if evidence is not None:
             evidence.append(("silent", _SILENT.search(said).group()))
         return {"kind": "silent"}
-    return None
+    return writing_row(section)
 
 
 def main() -> int:

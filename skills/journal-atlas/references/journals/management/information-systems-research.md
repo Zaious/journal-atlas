@@ -83,6 +83,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Journal page (INFORMS text): generative AI tools are welcome in manuscript preparation but may not be authors; submitting declares that AI-generated content was reviewed, verified and edited. Publisher-wide (INFORMS author portal): the same, and fabricated references may be an ethics breach ([source 1](https://pubsonline.informs.org/page/isre/guidelines-for-ethical-behavior-in-publishing); [source 2](https://pubsonline.informs.org/authorportal/authorship), read 2026-12-22) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://pubsonline.informs.org/page/isre/guidelines-for-ethical-behavior-in-publishing), read 2026-12-22) |
 | **Source URL** | https://pubsonline.informs.org/page/isre/guidelines-for-ethical-behavior-in-publishing |
 
 ### Preprint Policy
@@ -228,3 +229,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |

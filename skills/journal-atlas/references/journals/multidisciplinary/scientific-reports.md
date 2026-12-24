@@ -78,7 +78,7 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Large Language Models such as ChatGPT do not currently satisfy the journal's authorship criteria ([source](https://www.nature.com/srep/author-instructions/submission-guidelines), read 2026-12-19) |
+| **Summary** | Journal's guidelines: large language models do not satisfy its authorship criteria ([source](https://www.nature.com/srep/author-instructions/submission-guidelines), read 2026-12-19). Publisher-wide (Springer Nature): AI use is sorted by risk. Help with grammar, language and translation is low risk and is described; outlines and drafting from the author's own input need care, are labelled and described; AI writing results or discussion on its own, making claims or interpretations, or producing data or figures as if empirical is not permitted, and AI cannot be an author. An AI Use Declaration goes at the end of the paper ([source](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation), read 2026-12-16) |
 | **Source URL** | https://www.nature.com/srep/author-instructions/submission-guidelines |
 
 ### Preprint Policy
@@ -225,3 +225,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |

@@ -81,6 +81,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | *(pending)* |
+| **AI help with writing** | Not known; the rule is not published yet ([source](https://www.airitilibrary.com/jnltitledo/1027507x-n.pdf), read 2026-12-22) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -220,3 +221,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | A row says why the rule on AI help with writing cannot be told. | @Zaious (AI-assisted) |

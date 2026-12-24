@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No NDPR-specific or University of Notre Dame Press AI-use policy for reviewers/reviews could be located on ndpr.nd.edu (About, Editorial Board, For Reviewers pages) or via search. Only general Notre Dame *university/student honor-code* AI policies exist (honorcode.nd.edu, ai.nd.edu), which are unrelated to journal editorial policy and were NOT used to infer a journal-level stance. |
+| **Summary** | The pages for reviewers and about the journal do not mention AI ([source 1](https://ndpr.nd.edu/for-reviewers/); [source 2](https://ndpr.nd.edu/about/), read 2026-12-24) |
 | **Source URL** | https://ndpr.nd.edu/for-reviewers/ |
 
 ### Preprint Policy
@@ -251,3 +251,4 @@
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | Both pages opened again: neither mentions AI. | @Zaious (AI-assisted) |

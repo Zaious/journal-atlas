@@ -85,6 +85,7 @@
 | **Explicit permission gate?** | Blank |
 | **Leniency (1-5)** | Not scored (no journal rule read) |
 | **Summary** | None read. Needs real-browser read: https://direct.mit.edu/journals/pages/ai_guidelines |
+| **AI help with writing** | Not known; the site refuses automated reading ([publisher's page](https://direct.mit.edu/journals/pages/ai_guidelines), refused 2026-12-24) |
 | **Source URL** | https://web.archive.org/web/20261115113327id_/https://direct.mit.edu/journals/pages/authors (pointer to the publisher policy) |
 
 ### Preprint Policy
@@ -332,3 +333,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says why the rule on AI help with writing cannot be told. | @Zaious (AI-assisted) |

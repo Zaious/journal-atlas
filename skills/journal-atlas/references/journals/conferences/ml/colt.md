@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Announced, not out yet: the LLM policy section of the call says "Coming soon"; the call also mentions an AI statement as a section outside the page limit ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-22) |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes: an LLM policy in the call ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-24) |
+| **Explicit permission gate?** | No permission needed; use must be declared in the paper ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-24) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The call for 2027 has an LLM policy section that says only "Coming soon"; check it again before you submit. It lists an "AI statement" among the special sections that do not count toward the page limit ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-22) |
+| **Summary** | Conference rule for 2027: authors may use large language models for writing, mathematics and general research, and answer for the quality of the submission. They must declare any use in an "AI usage" section: whether a model was used to find the problem, to support the writing or to supply an idea or proof, which model, and how it was prompted. The extent of use does not affect the decision ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-24) |
 | **Source URL** | https://learningtheory.org/colt2027/cfp.html |
 
 ### Preprint Policy
@@ -288,3 +288,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | The LLM policy of the 2027 call is out (it said "Coming soon" on 2026-12-22): use must be declared in an "AI usage" section. | @Zaious (AI-assisted) |

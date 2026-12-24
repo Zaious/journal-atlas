@@ -81,6 +81,7 @@
 | **Explicit permission gate?** | No permission needed for rephrasing ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Summary** | 2027 research tracks: LLMs such as ChatGPT cannot be considered authors; LLMs may be used to rephrase the author's own text, and the author is solely responsible for the text in the paper ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-22). Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **AI help with writing** | Polishing allowed; the rule does not mention drafting ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-24) |
 | **Source URL** | https://www2027.thewebconf.org/research-track-papers/ |
 
 ### Preprint Policy
@@ -284,3 +285,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 2,012 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

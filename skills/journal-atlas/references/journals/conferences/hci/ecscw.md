@@ -81,7 +81,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Springer Nature AI guidelines apply to all tracks; random-sample verbal (video-call) accountability checks, and refusing to attend leads to desk rejection (2027) ([source](https://ecscw.eusset.eu/2027/submissions/ai-policy/), read 2026-12-19) |
+| **Summary** | The 2027 AI policy follows Springer Nature's guidelines for all tracks. A random sample of authors is asked to discuss the paper in a video call, and refusing without good reason leads to desk rejection ([source](https://ecscw.eusset.eu/2027/submissions/ai-policy/), read 2026-12-24). Publisher-wide (Springer Nature): AI use is sorted by risk. Help with grammar, language and translation is low risk and is described; outlines and drafting from the author's own input need care, are labelled and described; AI writing results or discussion on its own, making claims or interpretations, or producing data or figures as if empirical is not permitted, and AI cannot be an author. An AI Use Declaration goes at the end of the paper ([source](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation), read 2026-12-16) |
 | **Source URL** | https://ecscw.eusset.eu/2027/submissions/ai-policy/ |
 
 ### Preprint Policy
@@ -284,3 +284,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 127 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Acceptance rate filled from the EUSSET Digital Library's page on the series; anonymity rule filled from the 2027 call on EasyChair. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |

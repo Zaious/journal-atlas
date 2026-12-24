@@ -81,10 +81,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI/generative-AI use policy found. eWiC's own page (bcs.org/about-us/learned-publishing/electronic-workshops-in-computing-ewic/) has no policy content beyond template/quality-criteria requirements. The parent BCS Publishing Policy PDF (v1.2, Aug 2021) covers plagiarism/libel only and predates the generative-AI wave, with no mention of AI, ChatGPT, or machine-generated content. eWiC is a proceedings series covering many independently-organized conferences/workshops, each of which may set its own author instructions (e.g. via EasyChair CFPs) that were not individually surveyed here. |
+| **Summary** | The series page and the BCS publishing policy (version 1.2, August 2021) do not mention AI in papers ([source 1](https://www.bcs.org/about-us/learned-publishing/electronic-workshops-in-computing-ewic/); [source 2](https://www.bcs.org/media/9409/publishing-policy.pdf), read 2026-12-24). Each conference in the series may set its own instructions; those were not surveyed |
 | **Source URL** | https://www.bcs.org/media/9409/publishing-policy.pdf |
 
 ### Preprint Policy
@@ -267,3 +267,4 @@
 | 2026-12-18 | Status recorded from the publisher/source page. Key submission facts from publisher pages (status (proceedings series), open access model, APC), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-24 | Series page and publishing policy opened again: neither has a rule on AI in papers. | @Zaious (AI-assisted) |

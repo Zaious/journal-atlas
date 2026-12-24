@@ -88,6 +88,7 @@
 | **Explicit permission gate?** | No gate. The page states no mandatory disclosure statement |
 | **Leniency (1-5)** | 4 (assistance with editing, language, idea generation and data analysis is allowed; no disclosure form is required on the page read; the core contributions must come from the authors) |
 | **Summary** | Authors are fully responsible for originality, accuracy and integrity. AI tools, including large language models, may assist with editing, language, generating ideas or analysing data. AI cannot be credited as an author or cited as an independent source. Any AI use in the paper, references or metadata should be carefully reviewed for accuracy and attribution. Source: https://jair.org/index.php/jair/about/submissions, retrieved 2026-11-23 |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://jair.org/index.php/jair/about/submissions), read 2026-12-24) |
 | **Source URL** | https://jair.org/index.php/jair/about/submissions |
 
 ### Preprint Policy
@@ -374,3 +375,4 @@ structured_abstract       ^\s*Background[:.]   (case-sensitive; abstract only; `
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

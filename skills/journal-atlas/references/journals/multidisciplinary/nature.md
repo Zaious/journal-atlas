@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Nature Portfolio-wide policy: AI is treated as a supporting technology; scholarly judgement, accountability and responsibility always remain human ([source](https://www.nature.com/nature-portfolio/editorial-policies/ai), read 2026-12-19) |
+| **Summary** | Publisher-wide (Springer Nature): AI use is sorted by risk. Help with grammar, language and translation is low risk and is described; outlines and drafting from the author's own input need care, are labelled and described; AI writing results or discussion on its own, making claims or interpretations, or producing data or figures as if empirical is not permitted, and AI cannot be an author. An AI Use Declaration goes at the end of the paper ([source](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation), read 2026-12-16) |
 | **Source URL** | https://www.nature.com/nature-portfolio/editorial-policies/ai |
 
 ### Preprint Policy
@@ -232,3 +232,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |

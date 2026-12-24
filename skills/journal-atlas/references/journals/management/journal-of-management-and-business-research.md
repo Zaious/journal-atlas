@@ -82,6 +82,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | AI tools cannot be co-authors and the authors answer for the whole text. Submitting a manuscript declares that the authors reviewed, verified and edited all AI-generated content themselves; no separate statement on AI use is asked for ([source](https://jom.management.org.tw/about.php?gid=5), read 2026-12-23) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://jom.management.org.tw/about.php?gid=5), read 2026-12-24) |
 | **Source URL** | https://jom.management.org.tw/about.php?gid=5 |
 
 ### Preprint Policy
@@ -227,3 +228,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: AI rule; fees now cited to the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

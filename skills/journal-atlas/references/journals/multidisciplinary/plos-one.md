@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | AI tools may be used to support development or revision of a submission; articles should report the listed authors' own work and ideas; AI tools cannot be listed as authors ([source](https://journals.plos.org/plosone/s/ethical-publishing-practice#loc-artificial-intelligence-tools-and-technologies), read 2026-12-19) |
+| **Summary** | Publisher-wide (PLOS): AI tools may support writing and revision, but the article must report the authors' own work and ideas, and an AI tool cannot be an author. Any use to generate or revise content or to support the research must be disclosed in the article, with the tool, how it was used and how its output was checked. Corrections of spelling or grammar and rephrasing for clarity need no disclosure ([source](https://journals.plos.org/plosone/s/ethical-publishing-practice), read 2026-12-24) |
 | **Source URL** | https://journals.plos.org/plosone/s/ethical-publishing-practice#loc-artificial-intelligence-tools-and-technologies |
 
 ### Preprint Policy
@@ -234,3 +234,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule corrected: the page also asks for disclosure of AI use, which this entry had left out. | @Zaious (AI-assisted) |

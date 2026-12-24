@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | Yes — JoCN-specific policy supplementing MIT Press Journal Publication Ethics |
 | **Explicit permission gate?** | Conditional — permitted for language/clarity editing (author-verified) and synthetic/simulated data for methodological development (e.g. algorithm testing); prohibited for generating primary research data (incl. synthetic neuroimaging fMRI/EEG/MEG/fNIRS or fabricated statistical output) or unsupervised generation of substantive research content; agentic AI used for research tasks (e.g. code, data pipelines) must be disclosed in Methods with tool/model name |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal-specific: AI tools cannot be authors; permitted uses are limited (clarity and readability, synthetic data for methods development, diagrammatic figures); research work done by AI agents must be documented in the Methods section ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
+| **Summary** | Journal-specific: use is allowed only in the listed categories (language and clarity editing that the author checks, synthetic data for developing methods, diagrammatic figures); generating substantive research content without supervision and generating primary research data are prohibited. AI tools cannot be authors; research work done by AI agents must be documented in the Methods section ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 | **Source URL** | https://direct.mit.edu/jocn/pages/submission-guidelines |
 ### Preprint Policy
 
@@ -280,3 +280,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule: the prohibitions, until now only in the row on permission, are in the summary; the page refuses automated reading and was not opened again. | @Zaious (AI-assisted) |

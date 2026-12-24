@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No journal-specific or BPS-wide generative-AI authorship/disclosure policy for Clinical Psychology Forum could be located. BPS has held general 'AI in psychological practice' conferences/policy workshops (topic-level, not an authorship rule), and BPS ran a 2025 cross-journal 'digital futures' Landmark Issue theme, but neither is an AI-use gate for authors/reviewers of CPF specifically. CPF is published directly on the BPS explore.bps.org.uk (HighWire) platform, not via Wiley, so Wiley's AI-for-authors guidance (used for BPS's Wiley-hosted journals like British Journal of Clinical Psychology) does not apply here without confirmation. |
-| **Source URL** | https://www.bps.org.uk/clinical-psychology-forum-cpf-reviewer-panel-and-editorial-board |
+| **Summary** | The guidelines for contributors (July 2022) and the page on the editorial board do not mention AI in papers ([source 1](https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf); [source 2](https://www.bps.org.uk/clinical-psychology-forum-cpf-reviewer-panel-and-editorial-board), read 2026-12-24). The guidelines are older than most AI rules, so ask the editors |
+| **Source URL** | https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf |
 
 ### Preprint Policy
 
@@ -266,3 +266,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | Guidelines for contributors opened again: no rule on AI. | @Zaious (AI-assisted) |

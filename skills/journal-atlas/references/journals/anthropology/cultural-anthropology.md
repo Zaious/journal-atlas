@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | Yes: a dedicated policy page, and the submission checklist requires authors to confirm compliance (https://journal.culanth.org/index.php/ca/about/policies and https://journal.culanth.org/index.php/ca/about/submissions, retrieved 2026-11-23) |
 | **Explicit permission gate?** | No gate for language editing. AI-assisted tools may be used to improve readability and style without disclosure; AI-generated content (images, text, video) is allowed only when directly referenced in submissions on AI, computing, machine learning or related technology, and must be labelled and disclosed; any AI use in a project's methodology (for example data collection or interviews) or analysis must be disclosed |
 | **Leniency (1-5)** | 3 (this pass's judgement: language editing free, generated content restricted to AI-topic papers) |
-| **Summary** | Reviewers should not upload a manuscript to an AI engine and should flag authors' inappropriate AI use; guest editors of a Colloquy are responsible for compliance; the journal follows COPE guidance (policies page) |
+| **Summary** | Journal rule: in papers on other subjects than AI, computing or related technology, AI may be used only for copyediting and readability of text the author wrote, and that needs no disclosure. AI-generated text, images or video are accepted only where a paper on those subjects refers to them directly, and are labelled and disclosed. AI used in a project's methods or analysis must be disclosed. Reviewers should not upload a manuscript to an AI engine ([source](https://journal.culanth.org/index.php/ca/about/policies), read 2026-12-24) |
 | **Source URL** | https://journal.culanth.org/index.php/ca/about/policies |
 
 ### Preprint Policy
@@ -329,3 +329,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI rule: the limit on generated text, until now only in the row on permission, is in the summary. | @Zaious (AI-assisted) |

@@ -84,6 +84,7 @@
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Journal guidelines: AI software may help draft or edit text and improve code; authors stay solely accountable and must check the output; they may briefly describe the use, and AI cannot be a co-author. Where AI created or classified data, authors are asked to use open-source models or time-stamped versions and to document the prompts ([source](https://afajof.org/submissions/), read 2026-12-22) |
+| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://afajof.org/submissions/), read 2026-12-24) |
 | **Source URL** | https://afajof.org/submissions/ |
 
 ### Preprint Policy
@@ -231,3 +232,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |

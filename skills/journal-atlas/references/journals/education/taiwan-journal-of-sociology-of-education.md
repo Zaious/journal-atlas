@@ -79,10 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* — the contributor information form and the publication ethics statement, both linked from [the journal's English page](https://en.tase.url.tw/journal), have not been read yet, so whether they carry an AI rule is unknown ([journal page](https://sites.google.com/view/tase2022/%E6%9C%9F%E5%88%8A%E8%88%87%E5%87%BA%E7%89%88%E5%93%81/%E8%87%BA%E7%81%A3%E6%95%99%E8%82%B2%E7%A4%BE%E6%9C%83%E5%AD%B8%E7%A0%94%E7%A9%B6%E6%9C%9F%E5%88%8A), read 2026-12-24) |
+| **Has journal-specific AI policy?** | *(pending)*: the contributor information form linked from [the journal's English page](https://en.tase.url.tw/journal) carries no AI wording; the publication ethics statement linked there could not be opened (the file answers 404), so whether it has an AI rule is unknown (read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | *(pending)* |
+| **AI help with writing** | Not known; part of the rules could not be read ([source](https://en.tase.url.tw/journal), read 2026-12-24) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -226,3 +227,4 @@
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy stays pending: two documents that may carry a rule are named as not read yet. | @Zaious (AI-assisted) |
+| 2026-12-24 | The contributor form was read: no AI wording. The ethics statement could not be opened. | @Zaious (AI-assisted) |
