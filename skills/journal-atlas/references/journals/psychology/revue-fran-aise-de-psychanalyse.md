@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | The author instructions read (June 2025) do not mention AI ([source](https://www.rfpsy.fr/wp-content/uploads/2025/06/RFP-Instructions-aux-auteurs-juin-2025-DEF.pdf), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI/generative-AI use policy found on the journal's own author instructions page (rfpsy.fr), its instructions-aux-auteurs PDF, the SPP 'Écrire dans la RFP' page, or the Cairn.info journal profile. Searches for a Cairn/PUF-wide generative-AI author charter and for an SPP-specific charter returned nothing applicable to this title. Treated as genuinely absent, not merely unfound. |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://www.rfpsy.fr/wp-content/uploads/2025/06/RFP-Instructions-aux-auteurs-juin-2025-DEF.pdf), read 2026-12-24) |
+| **Source URL** | https://www.rfpsy.fr/wp-content/uploads/2025/06/RFP-Instructions-aux-auteurs-juin-2025-DEF.pdf |
 
 ### Preprint Policy
 
@@ -265,3 +265,4 @@
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |

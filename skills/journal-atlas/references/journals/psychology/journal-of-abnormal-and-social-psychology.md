@@ -84,11 +84,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal is defunct (ceased publication Dec. 1964, Vol. 69 No. 6). No active editorial office, no current submission system, hence no AI-use policy exists to research. This journal predates generative AI by six decades. |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Not applicable: the journal ceased publication in 1964 |
+| **Explicit permission gate?** | N/A |
+| **Leniency (1-5)** | N/A |
+| **Summary** | Not applicable: the journal ceased publication in 1964 |
+| **Source URL** | N/A |
 
 ### Preprint Policy
 
@@ -245,3 +245,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (ceased, split 1965) recorded from the APA PsycNet record. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |

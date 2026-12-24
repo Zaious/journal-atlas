@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | The journal's page has a section on generative AI; it repeats the APA rule, and no stricter rule of the journal was found ([source](https://www.apa.org/pubs/journals/met/submit), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: disclosure-based ([source](https://www.apa.org/pubs/journals/met/submit), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | AI used in drafting a manuscript must be disclosed in the methods section and cited. AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/met/submit), read 2026-12-24) |
+| **Source URL** | https://www.apa.org/pubs/journals/met/submit |
 
 ### Preprint Policy
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): structural data from OpenAlex only; the APA pages answered with a security check and were not read, so submission facts are pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024); open access model from the same document. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy added from the journal's submission page. | @Zaious (AI-assisted) |

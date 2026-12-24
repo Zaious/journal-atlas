@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | The submission rules read (last revised 2023-01-11) do not mention AI ([source](https://epa.ncnu.edu.tw/var/file/65/1065/img/852/909459244.pdf), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://epa.ncnu.edu.tw/var/file/65/1065/img/852/909459244.pdf), read 2026-12-24) |
+| **Source URL** | https://epa.ncnu.edu.tw/var/file/65/1065/img/852/909459244.pdf |
 
 ### Preprint Policy
 
@@ -228,3 +228,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |

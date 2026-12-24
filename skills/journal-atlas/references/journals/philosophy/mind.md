@@ -81,10 +81,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | OUP/Mind requires mandatory disclosure of any Gen AI use (content generation, images, code, data processing, translation) both in the cover letter to editors and in the Methods/Acknowledgements section; authors must complete an AI Use Declaration Form. AI tools (e.g. ChatGPT) cannot be listed as authors. This is OUP's general policy, surfaced on Mind's own General Instructions page (not a Mind-specific bespoke policy). |
+| **Has journal-specific AI policy?** | Yes: the journal's instructions carry a disclosure rule ([source](https://academic.oup.com/mind/pages/General_Instructions), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: disclosure-based ([source](https://academic.oup.com/mind/pages/General_Instructions), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | AI use, for example to help generate content or images, write code, process data or translate, is to be disclosed both in the cover letter and in the Methods or Acknowledgements section ([source](https://academic.oup.com/mind/pages/General_Instructions), read 2026-12-24). The entry of 2026-07-13 also recorded an AI use declaration form and that AI tools cannot be listed as authors. |
 | **Source URL** | https://academic.oup.com/mind/pages/General_Instructions |
 
 ### Preprint Policy
@@ -252,3 +252,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy re-read on the journal's page; date and source added. | @Zaious (AI-assisted) |

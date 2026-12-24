@@ -84,11 +84,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | No publisher AI-use policy page found for this specific journal or for the Philosophy Documentation Center (PDC) generally. PDC's site (pdcnet.org) returned HTTP 403 to automated fetch attempts, and no cached/indexed AI-policy text surfaced in web search. |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Not applicable: the journal appears to have ceased publication and takes no manuscripts (see Publication status) |
+| **Explicit permission gate?** | N/A |
+| **Leniency (1-5)** | N/A |
+| **Summary** | Not applicable: the journal appears to have ceased publication and takes no manuscripts (see Publication status) |
+| **Source URL** | N/A |
 
 ### Preprint Policy
 
@@ -251,3 +251,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (suspended) recorded from the publisher page. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |

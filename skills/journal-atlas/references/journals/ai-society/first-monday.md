@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Not applicable: the journal appears to have ceased publication and takes no manuscripts (see Publication status) |
+| **Explicit permission gate?** | N/A |
+| **Leniency (1-5)** | N/A |
+| **Summary** | Not applicable: the journal appears to have ceased publication and takes no manuscripts (see Publication status) |
+| **Source URL** | N/A |
 
 ### Preprint Policy
 
@@ -225,3 +225,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods). Skeleton: the journal's own site timed out and third parties report that it closed with the May 2026 issue; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |

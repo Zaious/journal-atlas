@@ -85,11 +85,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI-use policy found. The journal is defunct as an active submission venue (see positioning layer), so no current-era policy page specific to it exists; ACM's general Digital Library AI policies were not found tied to this ISSN. |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Not applicable: the Bulletin no longer takes manuscripts (see Publication status) |
+| **Explicit permission gate?** | N/A |
+| **Leniency (1-5)** | N/A |
+| **Summary** | Not applicable: the Bulletin no longer takes manuscripts (see Publication status) |
+| **Source URL** | N/A |
 
 ### Preprint Policy
 
@@ -252,3 +252,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status recorded from a library catalogue record (IUCAT): it states no cessation date. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |

@@ -84,11 +84,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | Not applicable — journal defunct under this title/ISSN since 1989 (see sensitive_topics_note); no policy page exists to check. |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Not applicable: this title has not been in use since 1989 and takes no manuscripts (see Publication status) |
+| **Explicit permission gate?** | N/A |
+| **Leniency (1-5)** | N/A |
+| **Summary** | Not applicable: this title has not been in use since 1989 and takes no manuscripts (see Publication status) |
+| **Source URL** | N/A |
 
 ### Preprint Policy
 
@@ -248,3 +248,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (continued as American Catholic Philosophical Quarterly since 1990) recorded from the publisher page. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |

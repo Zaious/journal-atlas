@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | No journal-specific AI/LLM-use policy could be located. dialectica left Wiley in 2020 and has been independently run via philosophie.ch since; as of the 2026-07-13 check the journal's own site (dialectica.philosophie.ch) redirects to a philosophie.ch "Under Construction" splash page stating the journal is being restructured with submissions temporarily closed, so no current author-guidelines/AI-policy page is publicly reachable. Wiley's generic 2023 generative-AI disclosure policy (https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf) is NOT applicable since dialectica has not been a Wiley title since 2020 — excluded per the facts-only rule against using an unrelated publisher's boilerplate as journal fact. |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Not applicable: the journal is not open to submissions, and no way to submit was found (see Publication status) |
+| **Explicit permission gate?** | N/A |
+| **Leniency (1-5)** | N/A |
+| **Summary** | Not applicable: the journal is not open to submissions, and no way to submit was found (see Publication status) |
+| **Source URL** | N/A |
 
 ### Preprint Policy
 
@@ -248,3 +248,4 @@ SciRev respondents rated review-report quality 4.0/5 and rated the review commen
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: publisher corrected; submission status added; topic names updated to OpenAlex's current ones; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |

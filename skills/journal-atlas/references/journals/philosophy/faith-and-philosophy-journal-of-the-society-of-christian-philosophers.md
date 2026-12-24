@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source](https://www.pdcnet.org/faithphil/Submission-Guidelines), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI/generative-AI use policy could be found on the journal's Aims/Scope, About, or Submit Article pages (Asbury Theological Seminary Digital Commons host), and the detailed PDC Net submission-guidelines page returned HTTP 403 and could not be fetched. No journal-specific or SCP-level AI policy statement was located via web search. |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://www.pdcnet.org/faithphil/Submission-Guidelines), read 2026-12-24) |
+| **Source URL** | https://www.pdcnet.org/faithphil/Submission-Guidelines |
 
 ### Preprint Policy
 
@@ -252,3 +252,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |

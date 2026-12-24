@@ -5,8 +5,10 @@
 > **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Note**: Partial entry. The journal's own site did not accept a connection on 2026-12-22; rows marked third-party come from its DOAJ record (last full review 2024-11-09), Crossref, OpenAlex and a special-issue call of 2016, everything else is pending.
+> **Note**: Partial entry. The journal's own site did not accept a connection on 2026-12-22; its submission page was read on 2026-12-24; rows marked third-party come from its DOAJ record (last full review 2024-11-09), Crossref, OpenAlex and a special-issue call of 2016, everything else is pending.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
+
+> **Publication status:** Paused — closed to submissions until 2027-02-01 (the journal pauses the processing of new submissions from 2026-12-01) ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-24).
 
 ---
 
@@ -80,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-24) |
+| **Source URL** | https://journals.le.ac.uk/index.php/mas/about/submissions |
 
 ### Preprint Policy
 
@@ -226,3 +228,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the journal's own site did not accept a connection; open access, fee and peer review rows from DOAJ, metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Schedule counted from Crossref; submission-to-publication time from DOAJ; special-issue length from a 2016 call. Stays a Skeleton: the university's own site refused automated reading. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy: the submission page was read and does not mention AI. Publication status added: new submissions paused until 2027-02-01. | @Zaious (AI-assisted) |

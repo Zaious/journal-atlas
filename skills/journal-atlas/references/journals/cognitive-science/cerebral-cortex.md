@@ -75,10 +75,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
-| **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 3-4 |
-| **Summary** | Authors must follow OUP's central Policy on AI Use & Disclosure for OUP Journals Authors ([source](https://academic.oup.com/cercor/pages/author-guidelines), read 2026-12-18) |
+| **Has journal-specific AI policy?** | Yes: the journal's instructions carry a disclosure rule ([source](https://academic.oup.com/cercor/pages/author-guidelines), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: disclosure-based ([source](https://academic.oup.com/cercor/pages/author-guidelines), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | AI use, for example to help generate content or images, write code, process data or translate, is to be disclosed both in the cover letter and in the Methods or Acknowledgements section ([source](https://academic.oup.com/cercor/pages/author-guidelines), read 2026-12-24) |
 | **Source URL** | https://academic.oup.com/cercor/pages/author-guidelines |
 
 ### Preprint Policy
@@ -259,3 +259,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 5,397. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy re-read on the journal's page; date and source added. | @Zaious (AI-assisted) |

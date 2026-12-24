@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://www.journals.uchicago.edu/journals/jar/instruct), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: AI drafting is not accepted, and language help needs no report ([source](https://www.journals.uchicago.edu/journals/jar/instruct), read 2026-12-24) |
+| **Leniency (1-5)** | 2 (language help only) |
+| **Summary** | Contributions composed with generative AI or LLMs, whether to generate content or to enhance content or ideas, are not accepted. In the text, AI tools may be used only to polish the language (spelling, grammar, general editing) and to translate the author's own words; that use needs no report ([source](https://www.journals.uchicago.edu/journals/jar/instruct), read 2026-12-24) |
+| **Source URL** | https://www.journals.uchicago.edu/journals/jar/instruct |
 
 ### Preprint Policy
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the publisher's site refused automated reading; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Founding, ownership, scope, article types and peer review from the owner's page (University of New Mexico); schedule from the press's list of issues. Stays a Skeleton: the author guidelines were not read. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy added from the journal's instructions. | @Zaious (AI-assisted) |

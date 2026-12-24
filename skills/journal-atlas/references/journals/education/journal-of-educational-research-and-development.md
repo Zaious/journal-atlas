@@ -78,11 +78,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source](https://naeraj.naer.edu.tw/wSite/lp?ctNode=667&mp=journal&idPath=588_623_664_667&pagesize=50&ctNode=593&idPath=588_589_593), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://naeraj.naer.edu.tw/wSite/lp?ctNode=667&mp=journal&idPath=588_623_664_667&pagesize=50&ctNode=593&idPath=588_589_593), read 2026-12-24) |
+| **Source URL** | https://naeraj.naer.edu.tw/wSite/lp?ctNode=667&mp=journal&idPath=588_623_664_667&pagesize=50&ctNode=593&idPath=588_589_593 |
 
 ### Preprint Policy
 
@@ -220,3 +220,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |

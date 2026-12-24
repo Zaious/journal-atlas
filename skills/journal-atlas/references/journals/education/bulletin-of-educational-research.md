@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, in the contributor information form that authors submit (version of July 2026), not in the submission guidelines, which do not mention AI ([form](https://ber.ed.ntnu.edu.tw/upload/2026/10/202610020700595030.docx); [guidelines](https://ber.ed.ntnu.edu.tw/submission/1), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: use is reported on the form ([source](https://ber.ed.ntnu.edu.tw/upload/2026/10/202610020700595030.docx), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | The contributor information form asks authors who used generative AI or other AI tools in writing, for anything beyond making the text more fluent and correct, to state how and why. Authors must check and revise the output, keep its use ethical and take full responsibility for the content ([source](https://ber.ed.ntnu.edu.tw/upload/2026/10/202610020700595030.docx), read 2026-12-24) |
+| **Source URL** | https://ber.ed.ntnu.edu.tw/upload/2026/10/202610020700595030.docx |
 
 ### Preprint Policy
 
@@ -225,3 +225,4 @@
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: disclosure rule added from the contributor information form. | @Zaious (AI-assisted) |

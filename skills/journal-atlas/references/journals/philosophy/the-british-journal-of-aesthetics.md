@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
-| **Summary** | No BJA-specific AI policy page: a full-text search of 'Instructions to Authors' (academic.oup.com/bjaesthetics/pages/general_instructions) finds no mention of ChatGPT/generative AI/LLM, only a requirement to anonymise manuscripts. So this field is extrapolated from OUP's general publisher policy: generative AI may not be listed as an author or take on primary authorship responsibility (making arguments, writing analysis, drawing conclusions), and use must be disclosed at submission (some OUP journals require the tool, version, purpose and checking method to be explained in the cover letter and Methods/Acknowledgements); permitted uses are limited to supporting work such as grammar proofreading, translation checking and generating abstract keywords. This is extrapolated group-level policy, not stated directly on the BJA journal page, so signal_quality is low. |
-| **Source URL** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **Has journal-specific AI policy?** | Yes, by reference: the journal's instructions say that authors must follow OUP's central policy on AI use and disclosure for journal authors ([source](https://academic.oup.com/bjaesthetics/pages/general_instructions), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: disclosure-based ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | The journal's instructions bind authors to the OUP policy for journals. Publisher policy for journals (OUP, updated 2026-07-13): use of generative AI tools is to be disclosed both in the cover letter and in the Acknowledgements; substantial editing, rewriting or reorganising of text with AI is typically permitted with disclosure; AI output may not be presented as original research data or results created by humans ([source 1](https://academic.oup.com/bjaesthetics/pages/general_instructions); [source 2](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-24) |
+| **Source URL** | https://academic.oup.com/bjaesthetics/pages/general_instructions |
 
 ### Preprint Policy
 
@@ -198,7 +198,7 @@
 - https://academic.oup.com/bjaesthetics/pages/call-for-special-issue-proposals
 - https://academic.oup.com/bjaesthetics/pages/general_instructions
 - https://academic.oup.com/bjaesthetics/pages/why-submit
-- https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence
+- https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
 - https://scirev.org/journal/british-journal-of-aesthetics/ (shows 0 reviews submitted, all quantitative fields n/a)
 
 **Fields deliberately left blank, and why:**
@@ -253,3 +253,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy corrected: the text rested on the publisher's policy for book authors; replaced by the journal's instructions and the publisher's policy for journals. | @Zaious (AI-assisted) |

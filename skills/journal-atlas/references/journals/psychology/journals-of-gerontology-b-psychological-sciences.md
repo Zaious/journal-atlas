@@ -75,11 +75,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
-| **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (OUP): any use of generative AI tools should be disclosed in the cover letter to editors and in the Acknowledgements section ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-18) |
-| **Source URL** | https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors |
+| **Has journal-specific AI policy?** | Yes: the journal's instructions have their own section on AI-assisted technology ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: disclosure-based ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | Authors who use AI tools in writing the manuscript, in producing images or graphics, or in collecting and analysing data must say in the Materials and Methods, or a similar section, which tool was used and how ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-24) |
+| **Source URL** | https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2 |
 
 ### Preprint Policy
 
@@ -262,3 +262,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,813. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: the journal's own section replaces the publisher-wide summary. | @Zaious (AI-assisted) |
