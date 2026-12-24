@@ -54,12 +54,19 @@ A researcher (or their AI assistant) describes a paper and asks:
 
 ## Your Workflow
 
+**Look for an earlier record first.** If the user's working folder has a
+`journal-decisions/` folder, read the file for this paper before you start (see
+[Decision Record](#decision-record)). Do not ask again for what it already
+answers. When the user only asks what was decided or why, answer from the record
+and stop there; run the workflow again only if they want a new decision.
+
 ### Step 1: Understand the Paper
 
 Extract or ask for these attributes:
 
 | Attribute | Example |
 |-----------|---------|
+| **Purpose** | what this publication has to do for the author; see below |
 | **Topics** | nurses, shift scheduling, mobile apps |
 | **Methodology** | qualitative interviews, survey, mixed methods, theoretical |
 | **Word count** | ~7,000 |
@@ -82,6 +89,30 @@ Extract or ask for these attributes:
 > Always ask both questions when budget is tight.
 
 If the user hasn't provided enough, ask. Don't guess.
+
+**Purpose.** Ask what this publication has to do for the author, because the
+same paper has different best venues for different purposes. Common answers:
+
+- meet a rule of an institution, a degree or a funder
+- be seen by a particular community, for example before a PhD or job application
+- join a discussion that particular papers have started
+- put an idea on record soon
+- reach practitioners or the public
+
+Let the user name more than one, and ask which comes first. Then use it:
+
+- It orders venues that already pass the hard constraints. It never overrides a
+  constraint and it does not change the numbers `fit_score.py` prints. When it
+  moves a venue up or down, say so and give the reason.
+- **If a rule plays a part, ask for its wording**: which list it names (JCR,
+  Scimago, Scopus, a national index) and which year. One journal can stand in
+  different quartiles in two lists. A quartile in an entry counts for the rule
+  only when it comes from the list the rule names. Many entries record no
+  quartile. Then do not hold the recommendation back: say that the entries cannot
+  show whether a venue meets the rule, and name the list to check before
+  submitting (Scimago is free at https://www.scimagojr.com; JCR needs a library).
+- If the user does not want to say, go on without it and state that the ranking
+  assumes no particular purpose.
 
 **No paper yet, only a direction.** When the user has no manuscript and asks where
 work in some area could go, do not ask for a word count, a budget or ethics
@@ -114,7 +145,10 @@ The entries list their topics under the names OpenAlex uses, for example "Mobile
 Health and mHealth Applications". Ordinary words work: the script prints how it
 read each word.
 
-1. Pass two to five topics that describe the paper.
+1. Pass two to five topics that describe the paper. If you or the user can name
+   journals at the centre of the field, look at their place in the result. When
+   one is far down with no topic match, the words missed its topics: take topic
+   names from its Subject Density table, run again, and tell the user you did.
 2. Read the "read as" lines. A topic without a line stands in the topic names as
    it is. If a reading misses the paper's meaning, pass a better topic name
    instead.
@@ -252,6 +286,8 @@ Before producing the final recommendation in Step 6, verify ALL of the following
 - [ ] **[CONSUMPTION_CONTRACT.md](CONSUMPTION_CONTRACT.md) followed** — evidence cited per-row, tier/`signal_quality` flagged, no `*(pending)*` fabrication
 - [ ] **Hard constraints applied correctly** — especially the APC cases (subscription vs OA path)
 - [ ] **Every named venue takes submissions** — none is ceased or closed, and a dormant one carries its warning. This includes fallback venues
+- [ ] **Purpose used** — the order follows the purpose the user gave, or the answer says that none was given
+- [ ] **Editors' statements are still the current editor's** — before you use a row under Editorial Statements, compare the person named there with the editor now listed on the journal's own page. If the editor has changed, or you cannot check, say so and present it as the view of that editor at that date, not of the journal today. Most entries have no such section; then there is nothing to check
 - [ ] **Fallback chain considered** — the top recommendation's Rejection Fallback Chain section was read, and its venues were checked against the hard constraints
 - [ ] **At least one eliminated journal listed** with reason (transparency over what was considered)
 
@@ -280,6 +316,51 @@ Output a ranked list with rejection-fallback chains:
 |---------|--------|
 | ... | ... |
 ```
+
+## Decision Record
+
+Reasons for choosing a venue get lost between conversations, and the search is
+then done again from the start. After a recommendation, a comparison or a
+rejection plan, offer once, in one sentence, to keep a record of the decision.
+Write it only if the user agrees or has asked for it. If a record for this paper
+exists already, offer to update it instead.
+
+- **Where**: `journal-decisions/<short-paper-name>.md` in the user's own working
+  folder, never in this skill's folder. It stays on their computer; this skill
+  sends it nowhere. If the folder is a git repository, tell the user that the
+  file will be published with the repository unless they exclude it.
+- **Without a place to save files**, show the record as text and ask the user to
+  keep it and paste it back next time.
+- **Add, do not rewrite.** Put each new decision on top with its date and leave
+  the earlier ones as they were, including those that were later reversed.
+- **Say whose reason it is.** Put the user's reason in their own words. When
+  they left the choice to you or gave no reason, write "user gave no reason" and
+  put yours beside it, marked as the assistant's. Never present your reason as
+  theirs, and do not reconstruct an old reason from memory.
+- **Keep the order.** List the venues in the order in which you recommended them,
+  so that "the second one" can be found later.
+- **A recommendation is not a decision.** Until the user has agreed to a venue,
+  its outcome is "proposed".
+
+```markdown
+# Venue decisions: [short name of the paper]
+
+## [YYYY-MM-DD]
+- **Purpose**: [what the user said, in order]
+- **Paper at this point**: [word count and whether it includes references; method; language; AI use; fee budget]
+- **Chosen** (or **Proposed**): [venue]. User's reason: [their words, or "user gave no reason"]. Assistant's reason: [if any]
+- **Next if rejected**: [venues, in order]
+
+| # | Considered | Outcome | Reason (user / assistant) | Fact it rests on (source, date read) |
+|---|---|---|---|---|
+| 1 | [venue] | proposed / chosen / kept as fallback / dropped | [reason] | [word limit, fee, AI rule ...] |
+
+- **Still open**: [what no source states, or what the user has to ask the editor]
+```
+
+When a new decision rests on a fact in the record, compare it with the entry as
+it is now, and tell the user to confirm it on the journal's own page before they
+submit: limits, fees, AI rules and editors change.
 
 ## Query Mode
 
@@ -602,7 +683,7 @@ the form of an answer. Never repeat them to a user.
 
 **Your steps**:
 
-1. *Attributes*: topic = nurses and a scheduling app; methodology = qualitative interviews; 7,000 words; budget $0; ethics approval given; English. Not stated, so ask: is a paywall acceptable, and what did AI do to the text, if anything?
+1. *Attributes*: topic = nurses and a scheduling app; methodology = qualitative interviews; 7,000 words; budget $0; ethics approval given; English. Not stated, so ask: what the publication has to do for the author, whether a paywall is acceptable, and what AI did to the text, if anything.
 2. *Topic names*: run `fit_score.py` with the user's words, check how it read them, and correct a topic that matched no venue. Read the top entries.
 3. *Hard constraints*: use the script's elimination reasons, and check in the entries what the script cannot read.
 4. *Rank* the remaining venues, with quoted evidence per dimension.
