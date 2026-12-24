@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | No journal-specific AI-use policy found for Mental Health Weekly, because it has no author-submission/manuscript workflow. Only Wiley's corporate-wide Generative AI Guidelines for Authors exist (applies to research-manuscript journals generally: no AI listed as author; AI-assisted content use must be disclosed; AI barred from generating/altering original research data or figures). Applicability to this title is uncertain since it does not publish externally authored research manuscripts — flagging as publisher-level, not journal-verified. |
-| **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Has journal-specific AI policy?** | Not applicable: a staff-written news weekly that takes no research manuscripts |
+| **Explicit permission gate?** | N/A |
+| **Leniency (1-5)** | N/A |
+| **Summary** | Not applicable: a staff-written news weekly that takes no research manuscripts |
+| **Source URL** | N/A |
 
 ### Preprint Policy
 
@@ -264,3 +264,4 @@
 | 2026-12-18 | Status recorded from the publisher/source page. Key submission facts from publisher pages (status (newsletter), word limit for reader submissions, open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: author guidelines link removed: it led to a general Wiley AI policy. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |

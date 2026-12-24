@@ -77,11 +77,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | The submission, review and research-ethics rules read do not mention AI ([source](http://contemporary.cere.ntnu.edu.tw/node/34), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](http://contemporary.cere.ntnu.edu.tw/node/34), read 2026-12-24) |
+| **Source URL** | http://contemporary.cere.ntnu.edu.tw/node/34 |
 
 ### Preprint Policy
 
@@ -221,3 +221,4 @@
 | 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |

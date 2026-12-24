@@ -83,10 +83,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes: the QHR guidelines require disclosure of generative AI and of other technologies such as NVivo, ATLAS.ti and Quirkos, wherever they were used to conceive ideas, develop design, generate data, assist analysis, present findings or "other activities formative of qualitative research" (https://journals.sagepub.com/author-instructions/qhr, snapshot 2025-08-07, sections 3.4 and 5.2) |
-| **Explicit permission gate?** | No: disclosure-based, but its scope is broad (it also covers qualitative-analysis software) |
-| **Leniency (1-5)** | 3 |
-| **Summary** | Disclosure must describe the technology, when it was accessed and how it was used; it must be identified in the text and in the Acknowledgements. AI bots cannot be authors. Sage's publisher policy (https://uk.sagepub.com/en-gb/eur/chatgpt-and-generative-ai, Wayback snapshot 2024-12-03) adds that language, grammar and structure tools need no disclosure, that disclosed use does not lead to rejection, and that undisclosed inappropriate use is for the editor to act on. The earlier summary that listed only generative AI is corrected: qualitative-analysis software is also within the disclosure rule |
+| **Has journal-specific AI policy?** | Yes: authors must disclose generative AI and other technologies such as NVivo, ATLAS.ti and Quirkos, whether used to conceive ideas, develop the design, generate data, assist analysis, present findings or for other formative work ([source](https://journals.sagepub.com/author-instructions/qhr), read 2026-12-24) |
+| **Explicit permission gate?** | No: disclosure-based, but its scope is broad (it also covers qualitative-analysis software) ([source](https://journals.sagepub.com/author-instructions/qhr), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | Journal: use of generative AI must be disclosed, including to conceive ideas, generate data or present findings; AI bots should not be listed as an author; AI for producing or changing images is discouraged unless the research design or methods need it ([source](https://journals.sagepub.com/author-instructions/qhr), read 2026-12-24). The publisher's policy is stricter: AI tools may assist in preparing the work where they do not materially contribute to the scholarly content, methodology, analysis, interpretation or conclusions ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-24). The guidelines of 2025-08-07 also asked for the technology, the date of access and the way it was used, in the text and in the Acknowledgements. |
 | **Source URL** | https://journals.sagepub.com/author-instructions/qhr |
 
 ### Preprint Policy
@@ -394,3 +394,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy re-read on the journal's page; the publisher's stricter sentence added. | @Zaious (AI-assisted) |

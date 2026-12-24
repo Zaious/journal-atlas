@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
-| **Summary** | This is Oxford University Press's publisher-wide general policy, not a page specific to the journal The Monist (The Monist's General Instructions page does not mention AI). Policy points (from a WebSearch summary, not verbatim quotation): generative AI may not be listed as an author or take primary authorship responsibility (producing arguments, scientific insights, analysis or conclusions); to use AI-generated content in a submission (including data collection and analysis, producing figures), written permission from OUP must be obtained in advance (permission gate=conditional); uses allowed without permission include: image alt text, grammar and spelling proofreading, translation checking, checking citations, generating abstracts and keywords, generating index terms. Authors bear full responsibility for the accuracy, completeness and originality of works containing AI-generated content. Another general guidance page mentions that AI use must be disclosed in the cover letter and Methods/Acknowledgements. Because this is publisher-level policy rather than a journal-tailored page, and the full text of the original page could not be retrieved directly with WebFetch (the page returns the navigation menu rather than the body to automated fetching), signal_quality is set to 2. |
-| **Source URL** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **Has journal-specific AI policy?** | The journal's instructions do not mention AI ([source](https://academic.oup.com/monist/pages/General_Instructions), read 2026-12-24); the OUP policy for journals applies ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: disclosure-based ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure, publisher policy) |
+| **Summary** | The journal's page does not mention AI; the OUP policy for journals applies: AI may be used, with disclosure. Publisher policy for journals (OUP, updated 2026-07-13): use of generative AI tools is to be disclosed both in the cover letter and in the Acknowledgements; substantial editing, rewriting or reorganising of text with AI is typically permitted with disclosure; AI output may not be presented as original research data or results created by humans ([source 1](https://academic.oup.com/monist/pages/General_Instructions); [source 2](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-24) |
+| **Source URL** | https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors |
 
 ### Preprint Policy
 
@@ -200,7 +200,7 @@
 **Sources cited across this entry:**
 - https://academic.oup.com/monist/pages/General_Instructions
 - https://academic.oup.com/monist/pages/cfp-noam-chomsky
-- https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence
+- https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
 - https://apasurvey.philx.org/?direction=asc&order=acceptance_rate
 - https://scirev.org/journal/the-monist/
 
@@ -254,3 +254,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; how papers are taken; word limit added; abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy corrected: the text rested on the publisher's policy for book authors, permission requirement included; replaced by the publisher's policy for journals. | @Zaious (AI-assisted) |

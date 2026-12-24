@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | The submission rules read (last revised 2026-11-23) do not mention AI ([source](https://jepr.ntue.edu.tw/p/412-1063-4605.php?Lang=zh-tw), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://jepr.ntue.edu.tw/p/412-1063-4605.php?Lang=zh-tw), read 2026-12-24) |
+| **Source URL** | https://jepr.ntue.edu.tw/p/412-1063-4605.php?Lang=zh-tw |
 
 ### Preprint Policy
 
@@ -227,3 +227,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |

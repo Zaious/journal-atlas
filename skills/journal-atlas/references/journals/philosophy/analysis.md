@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | No Analysis journal-specific AI policy page was found (the General Instructions page does not mention AI/generative AI); what applies is Oxford University Press's publisher-wide generic policy: generative AI (such as ChatGPT) may not be listed as an author, and OUP screens author lists; if AI is used to produce content/images/code/translation, this must be disclosed in the cover letter to the editor and in the Methods or Acknowledgements of the main text; pure grammar/spelling check tools are exempt from disclosure. Because this is a publisher-level (not journal-level) policy and was not confirmed on Analysis's own author guidelines page, it is marked as a medium signal. |
-| **Source URL** | https://academic.oup.com/pages/for-authors/books/author-use-of-artificial-intelligence |
+| **Has journal-specific AI policy?** | Yes, by reference: the journal's instructions say that authors must follow OUP's central policy on AI use and disclosure for journal authors ([source](https://academic.oup.com/analysis/pages/General_Instructions), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: disclosure-based ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | The journal's instructions bind authors to the OUP policy for journals. The journal also wants any declaration of AI use on the first page of the manuscript. Publisher policy for journals (OUP, updated 2026-07-13): use of generative AI tools is to be disclosed both in the cover letter and in the Acknowledgements; substantial editing, rewriting or reorganising of text with AI is typically permitted with disclosure; AI output may not be presented as original research data or results created by humans ([source 1](https://academic.oup.com/analysis/pages/General_Instructions); [source 2](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-24) |
+| **Source URL** | https://academic.oup.com/analysis/pages/General_Instructions |
 
 ### Preprint Policy
 
@@ -197,7 +197,7 @@
 - https://academic.oup.com/analysis/advance-articles
 - https://academic.oup.com/analysis/pages/General_Instructions
 - https://academic.oup.com/analysis/pages/why-submit
-- https://academic.oup.com/pages/for-authors/books/author-use-of-artificial-intelligence
+- https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
 - https://philosophyofbrains.com/2009/01/28/a-new-trend-in-philosophy-journals-editorial-process.aspx
 - https://scirev.org/journal/analysis/
 - https://www.pjip.org/journal/1000008/analysis
@@ -251,3 +251,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy corrected: the text rested on the publisher's policy for book authors; replaced by the journal's instructions and the publisher's policy for journals. | @Zaious (AI-assisted) |

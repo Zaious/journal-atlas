@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | The author instructions (last updated 2014-07-30) and the publisher's journal page do not mention AI ([source 1](https://cdn.uclouvain.be/groups/cms-editors-isp/Instructions_auteurs_-_RPL_-_072014.pdf); [source 2](https://poj.peeters-leuven.be/content.php?url=journal&journal_code=RPL), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI-use policy found on UCLouvain submission page, Peeters journal page, or in general web search for a Peeters-wide policy. Left blank rather than inferring from generic publisher norms. |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source 1](https://cdn.uclouvain.be/groups/cms-editors-isp/Instructions_auteurs_-_RPL_-_072014.pdf); [source 2](https://poj.peeters-leuven.be/content.php?url=journal&journal_code=RPL), read 2026-12-24) |
+| **Source URL** | https://cdn.uclouvain.be/groups/cms-editors-isp/Instructions_auteurs_-_RPL_-_072014.pdf |
 
 ### Preprint Policy
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |

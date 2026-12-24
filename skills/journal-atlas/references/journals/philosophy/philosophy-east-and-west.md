@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | The journal's page, with its submission instructions, has no AI rule ([source](https://uhpress.hawaii.edu/title/pew/), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No public AI use policy page of Philosophy East and West or its publisher University of Hawai'i Press was found; the journal page (uhpress.hawaii.edu/title/pew/) lists only Chicago Manual of Style 16th ed. format requirements and does not mention rules on generative AI/LLM use or a permission threshold. |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://uhpress.hawaii.edu/title/pew/), read 2026-12-24) |
+| **Source URL** | https://uhpress.hawaii.edu/title/pew/ |
 
 ### Preprint Policy
 
@@ -250,3 +250,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |

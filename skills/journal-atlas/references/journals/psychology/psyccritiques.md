@@ -84,11 +84,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | No journal-specific AI-use policy exists: the journal stopped accepting submissions in 2017, years before generative-AI disclosure policies emerged. APA's general org-wide generative-AI policy (disclosure in methods section + no AI authorship) exists at apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai, but it is not journal-specific and is not meaningfully attributable to a title with no active submission pipeline. |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Not applicable: the journal has taken no submissions since 2017 |
+| **Explicit permission gate?** | N/A |
+| **Leniency (1-5)** | N/A |
+| **Summary** | Not applicable: the journal has taken no submissions since 2017 |
+| **Source URL** | N/A |
 
 ### Preprint Policy
 
@@ -250,3 +250,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (ceased 2017) recorded from the APA notice. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |

@@ -81,10 +81,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | AI use permitted for authors (e.g. content/image generation, code, data processing, translation) but must be disclosed in both the cover letter and the Methods/Acknowledgements section; AI tools cannot be listed as authors and are screened for in author lists. Reviewers are explicitly barred from using LLMs/AI as a substitute for their own expert judgment and must not upload manuscript content to any AI tool (confidentiality breach). This is SLEEP's own author-guidelines page, treated as journal-specific. Leniency scored 3/5: disclosure-gated 'yes with conditions' rather than an outright ban, but reviewer-side use is a hard no. |
+| **Has journal-specific AI policy?** | Yes: the journal's guidelines carry a disclosure rule ([source](https://academic.oup.com/sleep/pages/author-guidelines), read 2026-12-24) |
+| **Explicit permission gate?** | No gate found: disclosure-based ([source](https://academic.oup.com/sleep/pages/author-guidelines), read 2026-12-24) |
+| **Leniency (1-5)** | 3 (allowed with disclosure) |
+| **Summary** | AI use, for example to help generate content or images, write code, process data or translate, is to be disclosed in the cover letter ([source](https://academic.oup.com/sleep/pages/author-guidelines), read 2026-12-24). The publisher's policy for journals also asks for disclosure in the Acknowledgements ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-24). The entry of 2026-07-13 also recorded that AI tools cannot be listed as authors. |
 | **Source URL** | https://academic.oup.com/sleep/pages/author-guidelines |
 
 ### Preprint Policy
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,018 to USD 4,814; open access model filled. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy re-read on the journal's page; date and source added. | @Zaious (AI-assisted) |
