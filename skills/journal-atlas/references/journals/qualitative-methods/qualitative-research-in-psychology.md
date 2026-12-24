@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal is part of T&F's Open Select programme (about page, Wayback 2025-01-04 URL above) |
-| **APC (if OA chosen)** | Not recorded. The pages say an APC applies if open access is chosen and send authors to an "APC finder" (dynamic page, not retrieved). The earlier "typically $2,500-$3,500" is a generic estimate and is not repeated as fact. |
+| **APC (if OA chosen)** | USD 4,977 plus taxes if open access is chosen, price shown for an original article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24) |
 | **Subscription submission cost** | None: "There are no submission fees, publication fees or page charges for this journal"; colour figures in print cost £300 for the first figure (instructions snapshot 2023-06-27) |
 | **Read & Publish agreements** | The about page says an APC may be reduced or waived if the institution or funder has an open access agreement with T&F (about page, Wayback 2025-01-04) |
 | **Source URL** | https://web.archive.org/web/20250104103517/https://www.tandfonline.com/journals/uqrp20/about-this-journal |
@@ -275,7 +275,7 @@ Overall `signal_quality` for this pass: **3/5**. Per layer: policy and format 3/
 - T&F pages live: not fetched in this pass. Read via Wayback: about page (2025-01-04, includes the publisher's speed and acceptance metrics, board list, calls for papers, society note), journal home (2025-11-06), instructions for authors (2023-06-27), T&F AI policy (2026-11-20). The older author PDF https://files.taylorandfrancis.com/uqrpauth.pdf was fetched directly (it is an e-mail-submission-era document).
 - T&F "sharing your work" / preprint policy pages: a live fetch returned HTTP 404 and the only archive copy found is from 2020, so preprint and accepted-manuscript embargo rules were not read.
 - SciRev (https://scirev.org/journal/qualitative-research-in-psychology/): page exists, popularity score only; every journal-info and review field is "n/a".
-- APC finder and T&F editorial-board page: dynamic or without an archive copy, not retrieved.
+- T&F editorial-board page: without an archive copy, not retrieved.
 - Semantic Scholar batch API: 120 DOIs requested, 80 abstracts returned (67%); used only for voice and cross-checks.
 - OpenAlex: out of daily budget on 2026-11-23, so Metrics and Subject Density date from 2026-05 and top-cited lists and author-country counts were not pulled; Crossref counts replace them. `topic_trend_scan.py` was not run (known broken).
 - Cross-language checks (小木虫, 知乎, fabiaoji, Reddit) were not repeated; the 2026-07-13 results above stand.
@@ -349,3 +349,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |

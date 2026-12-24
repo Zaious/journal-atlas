@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: open access is optional (Open Select) ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | USD 4,536 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24) |
 | **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type corrected; abstract limit filled; submission fee added; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript; open access model. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |

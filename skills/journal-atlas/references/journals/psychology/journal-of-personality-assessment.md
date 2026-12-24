@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) |
-| **APC (if OA chosen)** | An APC may be charged if open access is chosen; amount not published on the journal's page ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,536 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24) |
 | **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -280,3 +280,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit now cites the journal; submission fee added; submission language added; word limit now cites the journal. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
