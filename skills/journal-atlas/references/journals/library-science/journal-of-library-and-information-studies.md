@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://jlis.lis.ntu.edu.tw/html/author-guide.html), read 2026-12-23) |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, in the publication ethics statement of 2026 ([source](https://jlis.lis.ntu.edu.tw/files/download/Publication%20Ethics%20and%20Malpractice%20Statement.pdf), read 2026-12-24) |
+| **Explicit permission gate?** | No permission needed; use must be disclosed ([source](https://jlis.lis.ntu.edu.tw/files/download/Publication%20Ethics%20and%20Malpractice%20Statement.pdf), read 2026-12-24) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://jlis.lis.ntu.edu.tw/html/author-guide.html), read 2026-12-23) |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal rule: AI may be used solely to improve readability and language of the text, under human supervision. Any use must be disclosed in the manuscript, and a statement appears in the published article. AI cannot be an author or be cited as one ([source](https://jlis.lis.ntu.edu.tw/files/download/Publication%20Ethics%20and%20Malpractice%20Statement.pdf), read 2026-12-24) |
+| **Source URL** | https://jlis.lis.ntu.edu.tw/files/download/Publication%20Ethics%20and%20Malpractice%20Statement.pdf |
 
 ### Preprint Policy
 
@@ -228,3 +228,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule added from the publication ethics statement; earlier only the submission rules had been read. | @Zaious (AI-assisted) |

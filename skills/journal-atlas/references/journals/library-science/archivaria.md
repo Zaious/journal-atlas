@@ -82,10 +82,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-23) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-23) |
+| **Summary** | The pages read do not mention AI in papers: the submission procedures, the types of submission and the page about the journal with its policies ([source 1](https://archivaria.github.io/style-guide/submitting/submission-procedures); [source 2](https://archivaria.github.io/style-guide/submitting/types-of-submissions); [source 3](https://archivaria.ca/index.php/archivaria/about), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -224,3 +224,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Peer review, languages, article types, length, abstract, open access model and self-archiving filled from the journal's style guide and its Érudit page. Upgraded from Skeleton to AI-Researched: policies, format and scope now each cite the journal's own pages; reviewer culture stays pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

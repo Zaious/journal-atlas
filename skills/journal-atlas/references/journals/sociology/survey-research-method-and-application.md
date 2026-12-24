@@ -77,11 +77,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source 1](https://www.rchss.sinica.edu.tw/srma/pages/255); [source 2](https://www.rchss.sinica.edu.tw/srma/pages/257), read 2026-12-22) |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, an AI statement on the journal's ethics page ([source](https://www.rchss.sinica.edu.tw/srma/pages/258), read 2026-12-24) |
+| **Explicit permission gate?** | No permission needed; use must be disclosed ([source](https://www.rchss.sinica.edu.tw/srma/pages/258), read 2026-12-24) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal rule: AI may be used only for copyediting and readability, not to analyse data and draw conclusions from it. Use must be disclosed in the manuscript. AI cannot be an author or be cited as one, and authors check what it produces and answer for the paper. The page prints the statement of the Journal of Social Sciences and Philosophy, a sister journal, on this journal's site ([source](https://www.rchss.sinica.edu.tw/srma/pages/258), read 2026-12-24) |
+| **Source URL** | https://www.rchss.sinica.edu.tw/srma/pages/258 |
 
 ### Preprint Policy
 
@@ -231,3 +231,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI rule added from the ethics page; earlier only the submission rules had been read. | @Zaious (AI-assisted) |

@@ -77,10 +77,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62f0039), read 2026-12-23) |
+| **Has journal-specific AI policy?** | *(pending)*: the journal's page on the open access platform carries no AI wording ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62f0039), read 2026-12-24); the journal's own site, with its submission rules, refuses automated reading, so whether it has a rule is unknown |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62f0039), read 2026-12-23) |
+| **Summary** | *(pending)* |
+| **AI help with writing** | Not known; part of the rules could not be read ([journal's site](http://wenti.nccu.edu.tw/), refused 2026-12-24) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -225,3 +226,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the 2021–2025 topic counts were filled from OpenAlex on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | Corrected: the submission rules have not been read, so the entry no longer says that the pages do not mention AI. | @Zaious (AI-assisted) |

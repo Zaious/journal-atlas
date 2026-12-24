@@ -82,10 +82,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the author guidelines, the page about the journal and the page for authors ([source 1](https://journals.le.ac.uk/index.php/mas/about/submissions); [source 2](https://journals.le.ac.uk/index.php/mas/about), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://journals.le.ac.uk/index.php/mas/about/submissions |
 
 ### Preprint Policy
@@ -229,3 +229,4 @@
 | 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the journal's own site did not accept a connection; open access, fee and peer review rows from DOAJ, metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Schedule counted from Crossref; submission-to-publication time from DOAJ; special-issue length from a 2016 call. Stays a Skeleton: the university's own site refused automated reading. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy: the submission page was read and does not mention AI. Publication status added: new submissions paused until 2027-02-01. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

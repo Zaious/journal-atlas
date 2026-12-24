@@ -81,10 +81,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The FAQ page and the submission, style and review rules read do not mention AI ([source 1](https://jntnu.ntnu.edu.tw/jres/Graphic.aspx?ItemId=77); [source 2](https://www.airitilibrary.cn/jnltitledo/2073753x-n.pdf), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source 1](https://jntnu.ntnu.edu.tw/jres/Graphic.aspx?ItemId=77); [source 2](https://www.airitilibrary.cn/jnltitledo/2073753x-n.pdf), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the submission rules, the review rules, the FAQ page and the forms for authors ([source 1](https://jntnu.ntnu.edu.tw/jres/Graphic.aspx?loc=tw&ItemId=2); [source 2](https://jntnu.ntnu.edu.tw/jres/Graphic.aspx?loc=tw&ItemId=4); [source 3](https://jntnu.ntnu.edu.tw/jres/Graphic.aspx?ItemId=77); [source 4](https://jntnu.ntnu.edu.tw/jres/Graphic.aspx?loc=tw&ItemId=11), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://jntnu.ntnu.edu.tw/jres/Graphic.aspx?ItemId=77 |
 
 ### Preprint Policy
@@ -228,3 +228,4 @@
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

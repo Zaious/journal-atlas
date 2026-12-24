@@ -81,10 +81,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The journal's page, with its submission instructions, has no AI rule ([source](https://uhpress.hawaii.edu/title/pew/), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source](https://uhpress.hawaii.edu/title/pew/), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the journal's page, and the publisher's ethics statement and author guidelines ([source 1](https://uhpress.hawaii.edu/title/pew/); [source 2](https://uhpress.hawaii.edu/journals/ethics-statement); [source 3](https://uhpress.hawaii.edu/journals/author-guidelines), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://uhpress.hawaii.edu/title/pew/ |
 
 ### Preprint Policy
@@ -251,3 +251,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

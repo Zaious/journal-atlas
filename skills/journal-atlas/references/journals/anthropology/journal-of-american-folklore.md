@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The submission page does not mention AI ([source](https://americanfolkloresociety.org/journal/submissions/), read 2026-12-22) |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | The submission page does not mention AI; the publisher has a policy ([source](https://www.press.uillinois.edu/about/ai_policy.html), read 2026-12-24) |
+| **Explicit permission gate?** | No permission needed; use must be disclosed to the editors ([source](https://www.press.uillinois.edu/about/ai_policy.html), read 2026-12-24) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal page silent; no publisher policy was read ([source](https://americanfolkloresociety.org/journal/submissions/), read 2026-12-22) |
-| **Source URL** | https://americanfolkloresociety.org/journal/submissions/ |
+| **Summary** | Publisher-wide (University of Illinois Press): authors must disclose to their editors any use of generative AI in their work, including text generation, images, charts, translation, text editing and bibliographies. AI cannot be an author, and authors answer for the whole of their work ([source](https://www.press.uillinois.edu/about/ai_policy.html), read 2026-12-24) |
+| **Source URL** | https://www.press.uillinois.edu/about/ai_policy.html |
 
 ### Preprint Policy
 
@@ -241,3 +241,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule added from the publisher's policy page; earlier only the submission rules had been read. | @Zaious (AI-assisted) |

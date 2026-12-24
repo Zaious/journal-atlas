@@ -77,10 +77,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source 1](https://anthro.ntu.edu.tw/?p=12867); [source 2](https://anthro.ntu.edu.tw/%e5%af%a9%e6%9f%a5%e4%bd%9c%e6%a5%ad%e8%a6%81%e9%bb%9e%e6%9a%a8%e6%b5%81%e7%a8%8b%e5%8e%9f%e5%89%87/), read 2026-12-22) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read do not mention AI in papers: the call for papers, the style guide and the review rules ([source 1](https://anthro.ntu.edu.tw/?p=12867); [source 2](https://anthro.ntu.edu.tw/%e5%af%a9%e6%9f%a5%e4%bd%9c%e6%a5%ad%e8%a6%81%e9%bb%9e%e6%9a%a8%e6%b5%81%e7%a8%8b%e5%8e%9f%e5%89%87/), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

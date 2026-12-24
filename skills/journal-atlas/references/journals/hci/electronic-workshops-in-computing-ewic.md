@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The series page and the BCS publishing policy (version 1.2, August 2021) do not mention AI in papers ([source 1](https://www.bcs.org/about-us/learned-publishing/electronic-workshops-in-computing-ewic/); [source 2](https://www.bcs.org/media/9409/publishing-policy.pdf), read 2026-12-24). Each conference in the series may set its own instructions; those were not surveyed |
+| **Summary** | The pages read do not mention AI in papers: the series page, the BCS publishing policy (version 1.2, August 2021) and the list of BCS policies; each conference in the series may set its own instructions, and those were not surveyed ([source 1](https://www.bcs.org/about-us/learned-publishing/electronic-workshops-in-computing-ewic/); [source 2](https://www.bcs.org/media/9409/publishing-policy.pdf); [source 3](https://www.bcs.org/contact-us/policies/), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://www.bcs.org/media/9409/publishing-policy.pdf |
 
 ### Preprint Policy
@@ -268,3 +268,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-24 | Series page and publishing policy opened again: neither has a rule on AI in papers. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

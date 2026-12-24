@@ -79,10 +79,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://thjcs.site.nthu.edu.tw/p/412-1452-21680.php?Lang=zh-tw), read 2026-12-23) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://thjcs.site.nthu.edu.tw/p/412-1452-21680.php?Lang=zh-tw), read 2026-12-23) |
+| **Summary** | The pages read do not mention AI in papers: the submission guidelines and the academic ethics page ([source 1](https://thjcs.site.nthu.edu.tw/p/412-1452-17088.php?Lang=zh-tw); [source 2](https://thjcs.site.nthu.edu.tw/p/412-1452-21681.php?Lang=en), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -228,3 +228,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

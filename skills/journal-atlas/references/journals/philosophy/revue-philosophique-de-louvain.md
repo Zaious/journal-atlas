@@ -82,10 +82,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author instructions (last updated 2014-07-30) and the publisher's journal page do not mention AI ([source 1](https://cdn.uclouvain.be/groups/cms-editors-isp/Instructions_auteurs_-_RPL_-_072014.pdf); [source 2](https://poj.peeters-leuven.be/content.php?url=journal&journal_code=RPL), read 2026-12-24) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal pages silent; no rule for authors was found. This is not a statement that AI use is allowed ([source 1](https://cdn.uclouvain.be/groups/cms-editors-isp/Instructions_auteurs_-_RPL_-_072014.pdf); [source 2](https://poj.peeters-leuven.be/content.php?url=journal&journal_code=RPL), read 2026-12-24) |
+| **Summary** | The pages read do not mention AI in papers: the author instructions (last updated 2014-07-30), the page for authors and the publisher's journal page ([source 1](https://cdn.uclouvain.be/groups/cms-editors-isp/Instructions_auteurs_-_RPL_-_072014.pdf); [source 2](https://uclouvain.be/en/research-institutes/isp/vous-etes-auteur-e-et-souhaitez-nous-soumettre-un-article); [source 3](https://poj.peeters-leuven.be/content.php?url=journal&journal_code=RPL), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://cdn.uclouvain.be/groups/cms-editors-isp/Instructions_auteurs_-_RPL_-_072014.pdf |
 
 ### Preprint Policy
@@ -254,3 +254,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

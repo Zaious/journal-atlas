@@ -75,11 +75,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found on the pages read ([source](https://www.ssept.org.tw/contents/text?id=44), read 2026-12-23) |
+| **Has journal-specific AI policy?** | Yes, in part 2 of the journal's statement on academic and publication ethics ([source](https://www.ssept.org.tw/assets/upload/ckfinder_rwd/files/%E3%80%8A%E8%87%BA%E7%81%A3%E9%81%8B%E5%8B%95%E5%BF%83%E7%90%86%E5%AD%B8%E5%A0%B1%E3%80%8B%E5%AD%B8%E8%A1%93%E8%88%87%E5%87%BA%E7%89%88%E5%80%AB%E7%90%86%E8%81%B2%E6%98%8E%202026_10_01.pdf), read 2026-12-24) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read state no rule on AI use ([source](https://www.ssept.org.tw/contents/text?id=44), read 2026-12-23) |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal rule: authors should not copy generative AI output straight into a paper as its content; they check it, judge it and answer for the paper. AI may be used only as an aid to expression or for other technical help, without harm to professional judgement. The rule asks for no disclosure ([source](https://www.ssept.org.tw/assets/upload/ckfinder_rwd/files/%E3%80%8A%E8%87%BA%E7%81%A3%E9%81%8B%E5%8B%95%E5%BF%83%E7%90%86%E5%AD%B8%E5%A0%B1%E3%80%8B%E5%AD%B8%E8%A1%93%E8%88%87%E5%87%BA%E7%89%88%E5%80%AB%E7%90%86%E8%81%B2%E6%98%8E%202026_10_01.pdf), read 2026-12-24) |
+| **Source URL** | https://www.ssept.org.tw/assets/upload/ckfinder_rwd/files/%E3%80%8A%E8%87%BA%E7%81%A3%E9%81%8B%E5%8B%95%E5%BF%83%E7%90%86%E5%AD%B8%E5%A0%B1%E3%80%8B%E5%AD%B8%E8%A1%93%E8%88%87%E5%87%BA%E7%89%88%E5%80%AB%E7%90%86%E8%81%B2%E6%98%8E%202026_10_01.pdf |
 
 ### Preprint Policy
 
@@ -215,3 +215,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI rule added from the ethics statement; earlier only the submission rules had been read. | @Zaious (AI-assisted) |

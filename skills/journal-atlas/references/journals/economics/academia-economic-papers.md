@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source 1](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/385); [source 2](https://www.econ.sinica.edu.tw/archives/079733b884a6cb6d); [source 3](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/387), read 2026-12-22) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read do not mention AI in papers: the submission rules, the review procedure, the call for special issues and the ethics statement of the same publisher ([source 1](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/385); [source 2](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/388); [source 3](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/63); [source 4](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/761), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -223,3 +223,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

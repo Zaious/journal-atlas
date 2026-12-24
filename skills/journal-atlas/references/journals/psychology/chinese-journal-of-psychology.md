@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The author guidelines read do not mention AI ([source](https://www.cjpsy.com/_i/assets/upload/files/Guidelines%20for%20Submissions%20to%20the%20Chinese%20Journal%20of%20Psychology%202026_02.pdf), read 2026-12-22) |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read do not mention AI in papers: the submission guidelines of February 2026, the publication ethics statement and the review procedure ([source 1](https://www.cjpsy.com/_i/assets/upload/files/Guidelines%20for%20Submissions%20to%20the%20Chinese%20Journal%20of%20Psychology%202026_02.pdf); [source 2](https://www.cjpsy.com/journal_tw.php?id=2420); [source 3](https://www.cjpsy.com/faq_tw.php?id=66), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -234,3 +234,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the 2021–2025 topic counts were filled from OpenAlex on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |

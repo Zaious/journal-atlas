@@ -82,10 +82,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI/ChatGPT/generative-AI usage policy found on the journal's own submissions page (logiqueetanalyse.be/submissions.html), on the Peeters Online Journals platform page (poj.peeters-leuven.be), or in general searches for a Peeters Publishers-wide AI policy. The journal's public author guidelines cover format, peer-review type, and postprint archiving but are silent on AI/LLM use. |
+| **Summary** | The pages read do not mention AI in papers: the submission page and the page about the journal; no AI policy of the publisher was found ([source 1](https://logiqueetanalyse.be/submissions.html); [source 2](https://logiqueetanalyse.be/about.html), read 2026-12-24). This is not a statement that AI use is allowed |
 | **Source URL** | https://logiqueetanalyse.be/submissions.html |
 
 ### Preprint Policy
@@ -254,3 +254,4 @@
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
