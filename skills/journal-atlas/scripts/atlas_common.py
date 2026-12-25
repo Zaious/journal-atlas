@@ -57,21 +57,29 @@ def abbreviations(content: str) -> set[str]:
 
 def find_entry(query: str, journals_root: Path = JOURNALS_ROOT) -> Path:
     """The one entry named by a file name, an abbreviation, a title, or a part
-    of either. An exact match always wins over a partial one."""
+    of either. An exact match always wins over a partial one, and a part is
+    whole words: "JPE" is not found in "EJPE"."""
     words = query.strip()
     slug = _slugify(words)
     entries = sorted(p for p in journals_root.rglob("*.md") if p.name != "README.md")
     if not entries:
         raise LookupFailed(f"no journal entries under {journals_root}")
-    if not slug:
+    if not words:
         raise LookupFailed("the journal name is empty")
     texts = {p: p.read_text(encoding="utf-8") for p in entries}
+    # A Chinese title has no slug, and no spaces between its words.
+    edge = r"[^\W_]"
+    part_of_title = re.compile(rf"(?<!{edge}){re.escape(words)}(?!{edge})" if slug else re.escape(words), re.IGNORECASE)
     for found in (
-        [p for p in entries if p.stem == slug],
+        [p for p in entries if slug and p.stem == slug],
         [p for p in entries if words.lower() in abbreviations(texts[p])],
-        [p for p in entries if _slugify(_title(texts[p])) == slug],
-        [p for p in entries if slug in p.stem],
-        [p for p in entries if words.lower() in _title(texts[p]).lower()],
+        [p for p in entries if slug and _slugify(_title(texts[p])) == slug],
+        [p for p in entries if slug and _slugify(_title(texts[p]).split(":")[0]) == slug],
+        [p for p in entries if f"({words})" in _title(texts[p]).replace("（", "(").replace("）", ")")],
+        [p for p in entries if slug and re.sub(r"^the-", "", p.stem) == re.sub(r"^the-", "", slug)],
+        [p for p in entries if slug and f"-{slug}-" in f"-{p.stem}-"],
+        [p for p in entries if part_of_title.search(_title(texts[p]))],
+        [p for p in entries if slug and p.stem.startswith(slug)],
     ):
         if len(found) == 1:
             return found[0]

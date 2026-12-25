@@ -255,9 +255,6 @@ def read_deadlines(cell: str) -> list[dict]:
     return [r["stages"] for r in rounds]
 
 
-_AMOUNT = re.compile(r"(?:USD|EUR|GBP|CHF|NT\$|TWD|CNY|[$\u20ac\u00a3])\s?[1-9][\d,]*|\b[1-9][\d,]* (?:USD|EUR|GBP|CHF|euros?|dollars?)\b", re.I)
-
-
 POLICY_LENGTH = 420
 
 
@@ -278,26 +275,31 @@ def _ai_policy(content: str) -> str | None:
 def conditions(journal: dict, content: str) -> dict:
     """What the entry says a paper here costs, how long it may be, and what it
     may owe to AI. Every "not known" stays None."""
-    charges = {}
-    for key, label in (("submission_fee", r"Submission fee\b"), ("page_charge", r"(?:Page|Other) charges?\b")):
-        cell = fit_score.table_cell(content, label)
-        amount = _AMOUNT.search(cell) if cell else None
-        charges[key] = amount.group() if amount else None
-    # Charged only above the page limit, so it does not make publishing cost money: it is shown, not counted.
-    over = _AMOUNT.search(fit_score.table_cell(content, r"Over-length page charge\b") or "")
-    apc = journal.get("apc_usd_oa")
+    # The same reader as the scorer's, so that the two cannot disagree about a venue.
+    charges = journal.get("charges") or ()
+    owed = [c for c in charges if c.applies != fit_score.CHARGE_CONDITIONAL]
+
+    def amount_of(at_submission: bool) -> str | None:
+        found = [c.amount if c.low is not None else "amount not read" for c in owed
+                 if (c.kind == "submission fee") == at_submission]
+        return " and ".join(found) or None
+
+    apc, other = journal.get("apc_usd_oa"), journal.get("apc_other")
+    if any(c.kind == "publication fee" for c in owed) and journal.get("oa_model") == fit_score.OA_UNKNOWN:
+        apc = other = None  # given as page_charge: not a price for open access
     to_publish = fit_score.effective_apc(journal, False)
-    free = None if to_publish is None and not journal.get("apc_other") else to_publish == 0
+    free = None if to_publish is None and not other else to_publish == 0
     return {
         "oa_model": journal.get("oa_model"),
-        "apc": f"USD {apc:,}" if apc else ("0" if apc == 0 else journal.get("apc_other")),
-        **charges,
-        "over_length_charge": over.group() if over else None,
-        # True: a paper can appear here without a payment. None: the entry does not say.
-        "no_fee": False if any(charges.values()) else free,
+        "apc": other or (f"USD {apc:,}" if apc else "0" if apc == 0 else None),
+        "submission_fee": amount_of(True),
+        "page_charge": amount_of(False),  # page charges and publication fees
+        # What only a longer paper, or one with colour or the like, pays; in the entry's words.
+        "extra_charges": [c.text for c in charges if c.applies == fit_score.CHARGE_CONDITIONAL],
+        # True: a paper can appear here without a payment, extra_charges apart. None: the entry does not say.
+        "no_fee": False if owed else free,
         # "none", "charged", or None: the entry does not record whether one is asked for.
-        "submission_fee_status": "charged" if charges["submission_fee"] else "none" if re.match(
-            r"\W*(?:no\b|none\b)", fit_score.table_cell(content, r"Submission fee\b") or "", re.I) else None,
+        "submission_fee_status": journal.get("submission_fee_status"),
         "fee_cover": journal.get("fee_cover"),  # who may pay it instead of the author
         "word_limit": journal.get("word_limit"), "character_limit": journal.get("character_limit"),
         # "banned", "editing_only", "limited", or None: the entry records none of them. None is not a permission, and it is not "no policy":

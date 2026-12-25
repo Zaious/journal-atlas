@@ -154,14 +154,25 @@ read each word.
    one is far down with no topic match, the words missed its topics: take topic
    names from its Subject Density table, run again, and tell the user you did.
 2. Read the "read as" lines. A topic without a line stands in the topic names as
-   it is. If a reading misses the paper's meaning, pass a better topic name
+   it is; singular, plural and British spellings count as one word. "also looked
+   for, at half the marks" names topics that only have the word among their
+   keywords. If a reading misses the paper's meaning, pass a better topic name
    instead.
 3. If the script warns that a topic matches no venue, use one of the suggested
    names or a name from `references/topic_words.json` (search that file, do not
    read it whole), and run again. The suggestions go by shared words
    and spelling, not meaning: take one only if it fits the paper. If none fits,
    leave the topic out and tell the user that the ranking does not rest on it.
-4. Tell the user which topic names were used.
+4. Give topics in English, whatever language the paper is in.
+5. Read the line "Venues found by topic" and every line that starts with
+   WARNING or "Note:". When it says that the entries do not cover the subject well,
+   say so first, call the venues leads, and name no top pick. When it says that the
+   paper's limits ruled out the venues on the subject, name the limit and ask
+   whether it can change. When the first place matches few of the topics, name the
+   venues that match more of them beside it. When nobody has checked whether the
+   venues take the paper's language, say so with each one you name. A topic that finds two
+   venues, or half of all, needs another word.
+6. Tell the user which topic names were used.
 
 ```bash
 python "${CLAUDE_SKILL_DIR}/scripts/fit_score.py" --topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000 --apc-budget 0 --ai-usage none --top-n 15
@@ -172,6 +183,7 @@ python "${CLAUDE_SKILL_DIR}/scripts/fit_score.py" --topics "Mobile Health and mH
 - Ethics approval, sensitive content and timeline can only be given in
   `--paper-json`; `--help` shows its fields. Give them whenever the user stated
   them. Put the JSON file in a temporary folder, not among the user's files.
+  A flag given beside the file wins over it, so one file serves for several runs.
 - `--fields` limits the search to folders, for example
   `--fields psychology,cognitive-science`. `hci` means journals only;
   `conferences` means all conferences and `conferences/hci` the HCI ones, so
@@ -196,7 +208,13 @@ For each venue that stays, **read the lines the script prints under it**:
   AI policy. Pass them on to the user.
 - When a fee note names an agreement or a waiver, the listed fee is above the
   budget and somebody else may pay it. Tell the user to check that they are
-  covered before they submit, and do not call the venue free.
+  covered before they submit, and do not call the venue free. Such venues come
+  after those that fit the budget (`needs_waiver` in `--json`); keep that order.
+- The **Cost** line gives the open access fee and, after "plus", what is owed on
+  any route: a submission fee, a page charge, a publication fee. Repeat all of it.
+  "may charge" means that the entry records a charge and the script could not tell
+  the amount or whether it applies; never present that as free. When the line says
+  that nothing records whether there is a submission fee, say that it must be checked.
 
 Eliminate journals that fail any hard constraint:
 
@@ -215,8 +233,16 @@ Eliminate journals that fail any hard constraint:
     could confirm that it takes manuscripts. Do not put such a venue first, and
     tell the user to write to it before preparing anything.
 - Venue accepts manuscripts in none of the user's languages (never eliminate one
-  whose submission languages are not verified; say that they are not)
-- Word limit too low for the paper. A limit in Chinese characters (字) is not a
+  whose submission languages are not verified; say that they are not). For a
+  manuscript that is not in English the script puts these after the venues known
+  to take it and prints a warning. Keep that order, and tell the user to check the
+  journal's page, because many of them publish in English only
+- Word limit too low for the paper. When the limit leaves out references or notes,
+  or the entry says that longer papers are considered, the script keeps the venue
+  and prints a note: pass on what to check. If the user's count has no references
+  in it, add `--word-count-without-references`. "5,000 words for research
+  articles, 8,000 at most" means that the higher figure is for another article
+  type; ask which type the paper is. A limit in Chinese characters (字) is not a
   word limit: never compare it with an English word count or convert it. It
   applies to a Chinese manuscript, whose length goes in `--character-count`
 - **APC exceeds budget** — apply this carefully:
@@ -227,6 +253,11 @@ Eliminate journals that fail any hard constraint:
   - Full-OA journal → effective cost = listed APC; eliminate if it exceeds budget
   - Fee not known → do not eliminate and do not call it free; say that the fee
     must be checked
+  - **Submission fee, page charge or publication fee** → owed on the subscription
+    route too, so the script adds it to the APC. With no budget it eliminates the
+    venue, unless the entry names authors who do not pay; then it is a note, and
+    you ask the user whether that applies. Charges for extra length or for
+    colour are notes and never eliminate
 - AI policy forbids what the user did with AI (editing or drafting), or asks for
   permission first and the user won't email ahead
 - IRB hard gate (and user has no IRB). Exemptions exist, so state the rule and
@@ -306,7 +337,7 @@ Output a ranked list with rejection-fallback chains:
 - **Why it fits**: [2-3 sentences with specific evidence from the journal file]
 - **Watch out for**: [risks or adaptation needed]
 - **Key stats**: IF X.X | h-index XX | Review ~X months
-- **Cost**: [Subscription-only: $0 / Hybrid: $0 sub or $X OA / Full OA: $X]
+- **Cost**: [Subscription-only: $0 / Hybrid: $0 sub or $X OA / Full OA: $X] [+ submission fee or page charge, if any]
 - **Evidence**: [tier] | coverage X%
 - **If rejected, try next**: [Fallback A] → [Fallback B] → [Fallback C]
   *(pulled from the Rejection Fallback Chain section of [Journal Name]'s file)*
