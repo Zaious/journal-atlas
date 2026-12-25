@@ -4,10 +4,12 @@
 
 # The Journal of Philosophy
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+> **Publication status:** Paused — whether it takes new papers now is uncertain: it closed on 16 January 2026, the reopening date it gives, 17 August 2026, has passed, and its pages still say that submissions "will reopen" on that day; ask the editors before you submit ([source](https://www.journalofphilosophy.org/memotoauthors.html), read 2026-12-25).
 
 ---
 
@@ -80,10 +82,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | One line in the Memo to Authors, on disclosure ([source](https://www.journalofphilosophy.org/memotoauthors.html), read 2026-12-25) |
 | **Explicit permission gate?** | no |
-| **Leniency (1-5)** | 1 |
-| **Summary** | Journal-specific ban, not a generic publisher boilerplate. Memo to Authors states: "We cannot consider papers that are composed by ChatGPT or other artificial intelligence systems." No graded disclosure regime (no "assistive use OK if disclosed" tier) — reads as a flat prohibition on AI-composed text, leniency=1 (ban). No permission/disclosure gate is offered as an alternative to the ban. |
+| **Leniency (1-5)** | *(pending: the memo asks for a disclosure and does not say which uses are accepted)* |
+| **Summary** | Journal's own: the title page must carry a disclosure statement regarding AI use. The memo does not say which uses are accepted, and it states no ban ([source](https://www.journalofphilosophy.org/memotoauthors.html), read 2026-12-25). Older copy of the memo, read 2026-07-13: papers composed by ChatGPT or other AI systems could not be considered; that sentence is no longer on the page |
 | **Source URL** | https://www.journalofphilosophy.org/memotoauthors.html |
 
 ### Preprint Policy
@@ -114,9 +116,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 12,000 words, with abstract, keywords and references; longer papers are returned. Comments and Criticism: 5,000 words ([source](https://www.journalofphilosophy.org/memotoauthors.html), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words, with at least two keywords ([source](https://www.journalofphilosophy.org/memotoauthors.html), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -150,7 +152,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** The journal closed to new submissions on 2026-01-16 to work through its backlog. Its site gives 17 August 2026 as the reopening date, now past, and shows no later notice ([source](https://www.journalofphilosophy.org/memotoauthors.html), read 2026-12-22).
+**Current positioning (what the journal accepts now):** The journal closed to new submissions on 2026-01-16 to work through its backlog. Its site gives 17 August 2026 as the reopening date, now past, and shows no later notice ([source 1](https://www.journalofphilosophy.org/memotoauthors.html); [source 2](https://www.journalofphilosophy.org/), read 2026-12-25).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Analytic philosophy making a "sustained, original contribution" to an active debate
 
@@ -201,7 +203,7 @@ One first-hand Daily Nous commenter (2024) reported unusually responsive/proacti
 
 **Fields deliberately left blank, and why:**
 - **preprint.allowed**: No preprint/self-archiving policy found on journalofphilosophy.org (memo to authors or elsewhere); general philosophy-field commentary (Philosophers' Cocoon, PhilSci-Archive policy pages) does not name this specific journal. Left null rather than assuming standard practice.
-- **ai_policy.leniency numeric confidence**: Policy text is unambiguous (flat ban) but very short/terse — no separate disclosure clause, no distinction between drafting assistance vs. full composition, so nuance beyond '1=ban' can't be extracted; signal_quality capped at 2 because it's a single sentence from one page, not corroborated elsewhere.
+- **ai_policy.leniency**: The memo now asks only for a disclosure statement on AI use. It does not say which uses are accepted, so no level is given. The ban read on 2026-07-13 is no longer on the page (checked 2026-12-25).
 - **positioning.methods_welcome breadth**: Could not retrieve a live table of contents or recent (2024-2026) article title list for journalofphilosophy.org itself (search kept surfacing the unrelated Journal of the History of Philosophy at jhp.wisc.edu). Only the memo's self-description ('sustained original contributions,' explicit exclusion of primarily historical/expository work and experimental philosophy) is confirmed; no CFP for a special issue found beyond the recurring Isaac Levi Prize.
 - **experiential.reviewer_culture cross-language**: Zero results on 小木虫/muchong and 知乎 specifically naming this journal — Chinese academic-forum coverage of a narrow, invitation-poor analytic philosophy journal appears to be essentially nil; recorded honestly as 0 results rather than omitted.
 
@@ -248,3 +250,4 @@ One first-hand Daily Nous commenter (2024) reported unusually responsive/proacti
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic; submission status corrected. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee. | @Zaious (AI-assisted) |
+| 2026-12-25 | Memo to Authors read again: the ban on AI-composed papers is no longer there and a disclosure statement is asked for, so leniency 1 was removed; word and abstract limits filled; status banner added, because the announced reopening date has passed without a later notice. | @Zaious (AI-assisted) |
