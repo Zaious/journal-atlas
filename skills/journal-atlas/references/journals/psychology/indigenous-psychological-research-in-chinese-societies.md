@@ -2,7 +2,7 @@
 
 # Indigenous Psychological Research in Chinese Societies (本土心理學研究)
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -19,12 +19,12 @@
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | 1993 ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61f0004), read 2026-12-22) |
 | **URL** | https://indi-psychology.org/ |
-| **Author Guidelines** | https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10 |
+| **Author Guidelines** | https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | Chinese (Traditional), English ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| **Submission Languages** | Chinese (Traditional), English ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 | **English Share of Research Articles** | 0 of 74 (0%), 2021–2025, counted from the language label of each article on the journal's TOAJ contents pages; commentaries on target articles included ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61f0004), read 2026-12-22) |
 | **Regional Indexes** | TSSCI core journal, Tier 1 (2024 evaluation by the HSSRC, 國科會人文社會科學研究中心, valid 2025-01-01 to 2027-12-31) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2024%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE_11502.pdf), read 2026-12-22) |
-| **Stated scope** | Psychology, behaviour and daily life in Chinese societies and their local cultural communities, studied from an indigenous point of view ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| **Stated scope** | Psychology, behaviour and daily life in Chinese societies and their local cultural communities, studied from an indigenous point of view ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 
 ---
 
@@ -55,7 +55,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | 2 issues a year (June, December) ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| **Schedule** | 2 issues a year (June, December) ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 | **Articles per year (approx.)** | About 15 articles, commentaries included, a year (74 in 2021–2025, counted from the journal's TOAJ contents pages) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61f0004), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
@@ -67,11 +67,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | At least two reviewers for every type of paper, target articles too ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| **Type** | At least two reviewers for every type of paper, target articles too ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Authors may name up to three possible reviewers ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| **Reviewer recommendations** | Authors may name up to three possible reviewers ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 
 ### AI Policy
 
@@ -80,7 +80,7 @@
 | **Has journal-specific AI policy?** | None found on the pages read |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The pages read do not mention AI in papers: the submission file (it no longer opened on 2026-12-24) ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22). This is not a statement that AI use is allowed |
+| **Summary** | The pages read do not mention AI in papers: the journal's submission rules ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25). This is not a statement that AI use is allowed |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -90,14 +90,14 @@
 | Pre-submission | *(pending)* |  |
 | Under review | *(pending)* |  |
 | Post-acceptance (AAM) | *(pending)* |  |
-| Version of Record | *(pending)* | Authors sign a licence; they may reprint the article in a book of their own and use it in teaching, naming the source ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| Version of Record | *(pending)* | Authors sign a licence; they may reprint the article in a book of their own and use it in teaching, naming the source ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA: published on Taiwan Open Access Journals (TOAJ, 臺灣學術期刊開放取用平台), the national open access platform; no licence seen on the pages read ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61f0004), read 2026-12-22) |
-| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-23) |
+| **APC (if OA chosen)** | None: the journal's page on TOAJ states that no article processing charge is taken (不收取文章處理費用) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61f0004), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -107,11 +107,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Research papers, target articles (靶子論文), focus articles on theory or method, research notes, brief reports ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
-| **Word limit** | Up to 30,000 characters (字); research notes and brief reports 10,000 characters (字). Notes, references, appendices, figures and tables count ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| **Article types accepted** | Research papers, target articles (靶子論文), focus articles on theory or method, research notes, brief reports ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
+| **Word limit** | Research papers and focus articles up to 30,000 characters (字), target articles about 30,000 as a rule; research notes and brief reports 10,000 characters (字). Notes, references, appendices, figures and tables count ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | Chinese up to 400 characters (字), English up to 250 words; at most 6 keywords; after acceptance an English long abstract of 600 to 1,000 words ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
-| **Reference limit** | APA style, 7th edition; Chinese references also in English translation ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| **Abstract limit** | Chinese up to 400 characters (字), English up to 250 words; at most 6 keywords; after acceptance an English long abstract of 600 to 1,000 words ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
+| **Reference limit** | APA style, 7th edition; Chinese references also in English translation ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 | **Data and preregistration** | *(pending)* |
@@ -154,8 +154,8 @@
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22)
-- **If yes, what kind?** Research done from an indigenous point of view and with indigenous strategies (本土化研究觀點與策略), rooted in Chinese societies and their local cultures ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22)
+- **Mandatory framing?** Yes ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25)
+- **If yes, what kind?** Research done from an indigenous point of view and with indigenous strategies (本土化研究觀點與策略), rooted in Chinese societies and their local cultures ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25)
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -165,7 +165,7 @@
 | Quantitative experimental | *(pending)* |  |
 | Qualitative interviews | *(pending)* |  |
 | Autoethnography | *(pending)* |  |
-| Theoretical / Conceptual | *(pending)* | Articles on theory or method are a named type ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22) |
+| Theoretical / Conceptual | *(pending)* | Articles on theory or method are a named type ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25) |
 | Mixed methods | *(pending)* |  |
 | Meta-analysis | *(pending)* |  |
 
@@ -203,7 +203,7 @@
 
 ### Best Suited For
 
-- Indigenous psychology of Chinese societies, also by anthropologists, sociologists and other scholars ([source](https://toaj.stpi.niar.org.tw/file/download/8f13d706-d031-4526-b02c-49a35fcf3c10), read 2026-12-22)
+- Indigenous psychology of Chinese societies, also by anthropologists, sociologists and other scholars ([source](https://drive.google.com/file/d/1X9PsXwxiTL4Vxq3ZTWsv1cOvQYwoZSH-/view?usp=sharing), read 2026-12-25)
 
 ### Not Recommended For
 
@@ -222,3 +222,4 @@
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the entry says which pages were read and which could not be opened. | @Zaious (AI-assisted) |
+| 2026-12-25 | Links to the author guidelines replaced: the old file no longer opened, and the current file, read on 2026-12-25, gives the same rules (in force from issue 67; target articles have a guide length, not a limit). The journal's page on TOAJ states that no article processing charge is taken. | @Zaious (AI-assisted) |

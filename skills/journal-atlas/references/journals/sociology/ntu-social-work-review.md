@@ -2,7 +2,7 @@
 
 # NTU Social Work Review (臺大社會工作學刊)
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -19,12 +19,12 @@
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | 1999 ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025), read 2026-12-22) |
 | **URL** | https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025 |
-| **Author Guidelines** | https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772 |
+| **Author Guidelines** | https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | Chinese, English ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **Submission Languages** | Chinese, English ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 | **English Share of Research Articles** | 0 of 43 (0%), 2021–2025, counted from the language label of each article on the journal's TOAJ contents pages ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025), read 2026-12-22) |
 | **Regional Indexes** | TSSCI core journal, Tier 1 (2024 evaluation by the HSSRC, 國科會人文社會科學研究中心, valid 2025-01-01 to 2027-12-31) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2024%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE_11502.pdf), read 2026-12-22) |
-| **Stated scope** | Social work, social welfare and social policy, and their methods ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **Stated scope** | Social work, social welfare and social policy, and their methods ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 
 ---
 
@@ -55,7 +55,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | 2 issues a year (June, December) ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **Schedule** | 2 issues a year (June, December) ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 | **Articles per year (approx.)** | About 9 research articles a year (43 in 2021–2025, counted from the journal's TOAJ contents pages) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
@@ -67,21 +67,21 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous on both sides; the board first votes whether to take the paper; then two reviewers, a third if they disagree ([source 1](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025); [source 2](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **Type** | Anonymous on both sides; the board first votes whether to take the paper; then two reviewers, a third if they disagree ([source 1](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025); [source 2](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Authors may suggest up to two reviewers ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **Reviewer recommendations** | Authors may suggest up to two reviewers ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes: section 11 of the ethics statement ([source](https://toaj.stpi.niar.org.tw/file/download/ed2e84ac-012b-4d02-b534-87f430b878c4), read 2026-12-22) |
+| **Has journal-specific AI policy?** | Yes: section 11 of the ethics statement, read on 2026-12-22; its file no longer opened on 2026-12-25, and [the journal's page](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025) shows no other link to it |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | AI cannot be an author or be cited as one; use in writing, figures, data collection or analysis is disclosed in the section concerned, with the name of the tool; the author answers for the whole text ([source](https://toaj.stpi.niar.org.tw/file/download/ed2e84ac-012b-4d02-b534-87f430b878c4), read 2026-12-22) |
-| **Source URL** | https://toaj.stpi.niar.org.tw/file/download/ed2e84ac-012b-4d02-b534-87f430b878c4 |
+| **Summary** | AI cannot be an author or be cited as one; use in writing, figures, data collection or analysis is disclosed in the section concerned, with the name of the tool; the author answers for the whole text. This is from the ethics statement as read on 2026-12-22; the file no longer opened on 2026-12-25, so ask the journal for the current text ([the journal's page](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025)) |
+| **Source URL** | https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025 (the journal's page; the link to the ethics statement no longer opened on 2026-12-25) |
 
 ### Preprint Policy
 
@@ -89,7 +89,7 @@
 |-------|----------|-------|
 | Pre-submission | *(pending)* |  |
 | Under review | *(pending)* |  |
-| Post-acceptance (AAM) | *(pending)* | Authors keep the copyright and give a free, non-exclusive licence ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| Post-acceptance (AAM) | *(pending)* | Authors keep the copyright and give a free, non-exclusive licence ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 | Version of Record | *(pending)* |  |
 
 ### Open Access
@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA since 2024, on TOAJ; no licence seen on the pages read ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025), read 2026-12-22) |
-| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-23) |
+| **APC (if OA chosen)** | None: the journal's page on TOAJ states that no article processing charge is taken (不收取文章處理費用) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -107,15 +107,15 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Research articles, review articles on research issues, research notes, book reviews (books of the last two years) ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
-| **Word limit** | Research articles about 20,000 characters (字) in Chinese or 10,000 words in English; review articles 15,000 characters (字) or 10,000 words; research notes 10,000 characters (字) ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **Article types accepted** | Research articles, review articles on research issues, research notes, book reviews (books of the last two years) ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
+| **Word limit** | Research articles about 20,000 characters (字) in Chinese or 10,000 words in English; review articles 15,000 characters (字) or 10,000 words; research notes 10,000 characters (字) ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | Chinese up to 400 characters (字), English up to 600 words; at most 5 keywords ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
-| **Reference limit** | Latest APA format ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **Abstract limit** | Chinese up to 400 characters (字), English up to 600 words; at most 5 keywords ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
+| **Reference limit** | Latest APA format ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 | **Data and preregistration** | *(pending)* |
-| **Book reviews** | About 5,000 characters (字) ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **Book reviews** | About 5,000 characters (字) ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 
 ---
 
@@ -189,7 +189,7 @@
 
 | Concern | Detail |
 |---------|--------|
-| **IRB requirement strictness** | The author states whether the study passed ethics review and gives the approval number; if there was no application, the paper itself must explain how ethics were handled ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22) |
+| **IRB requirement strictness** | The author states whether the study passed ethics review and gives the approval number; if there was no application, the paper itself must explain how ethics were handled ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25) |
 | **Single-author acceptance** | *(pending)* |
 | **Independent scholar friendliness** | *(pending)* |
 | **Data transparency requirement** | *(pending)* |
@@ -203,15 +203,15 @@
 
 ### Hard Blockers
 
-- A paper that does not follow the format rules is returned at the first check ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22)
+- A paper that does not follow the format rules is returned at the first check ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25)
 
 ### Soft Tax
 
-- A rejection can be appealed once, within one month ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22)
+- A rejection can be appealed once, within one month ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25)
 
 ### Best Suited For
 
-- Work on social work, social welfare or social policy ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-22)
+- Work on social work, social welfare or social policy ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b62b0025/attachments/f29cf773-26e4-4fb8-b393-1d1552977ded), read 2026-12-25)
 
 ### Not Recommended For
 
@@ -229,3 +229,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-25 | Links to the author guidelines replaced: the old file no longer opened, and the current file, read on 2026-12-25, gives the same rules. The journal's page on TOAJ states that no article processing charge is taken. The link to the ethics statement, which holds the AI rule, no longer opens; the entry says so. | @Zaious (AI-assisted) |

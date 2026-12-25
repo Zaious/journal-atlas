@@ -2,7 +2,7 @@
 
 # Journal of Taiwanese Languages and Literature (臺灣語文研究)
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -19,13 +19,13 @@
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | 2003 ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b63e0098), read 2026-12-22) |
 | **URL** | https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b63e0098 |
-| **Author Guidelines** | https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca |
+| **Author Guidelines** | https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b |
 | **Society / Association** | Taiwan Languages and Literature Society (台灣語文學會) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b63e0098), read 2026-12-22) |
-| **Submission Languages** | Chinese, English ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22; manuscripts written in Taiwanese (台文) are accepted too) |
+| **Submission Languages** | Chinese, English ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25; manuscripts written in Taiwanese (台文) are accepted too) |
 | **English Share of Research Articles** | 9 of 39 (23%), 2021–2025, counted from the language label of each article on the journal's TOAJ contents pages ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b63e0098), read 2026-12-22) |
 | **Regional Indexes** | THCI core journal, Tier 1 (2023 evaluation by the HSSRC, 國科會人文社會科學研究中心, valid 2024-01-01 to 2026-12-31; the listing expires 2026-12-31, so check for a newer list) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2023%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE.pdf), read 2026-12-22) |
 | **Other English title** | Journal of Taiwan Languages (on TOAJ) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b63e0098), read 2026-12-22) |
-| **Stated scope** | The languages of Taiwan (Southern Min, Hakka, Austronesian languages, Mandarin and others), mainly linguistics; also script, literature and culture related to language ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22) |
+| **Stated scope** | The languages of Taiwan (Southern Min, Hakka, Austronesian languages, Mandarin and others), mainly linguistics; also script, literature and culture related to language ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25) |
 
 ---
 
@@ -56,7 +56,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | 2 issues a year (April, October) ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22) |
+| **Schedule** | 2 issues a year (April, October) ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25) |
 | **Articles per year (approx.)** | About 8 research articles a year (39 in 2021–2025, counted from the journal's TOAJ contents pages) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b63e0098), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22) |
+| **Type** | Double-blind ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -88,7 +88,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Not stated; ask first | Papers already in an online journal, an online book or post-conference proceedings count as published; the call does not name preprint servers ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22) |
+| Pre-submission | Not stated; ask first | Papers already in an online journal, an online book or post-conference proceedings count as published; the call does not name preprint servers ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25) |
 | Under review | *(pending)* |  |
 | Post-acceptance (AAM) | *(pending)* |  |
 | Version of Record | *(pending)* |  |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA: published on Taiwan Open Access Journals (TOAJ, 臺灣學術期刊開放取用平台), the national open access platform; no licence seen on the pages read ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b63e0098), read 2026-12-22) |
-| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-23) |
+| **APC (if OA chosen)** | None: the journal's page on TOAJ states that no article processing charge is taken (不收取文章處理費用) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b63e0098), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -108,10 +108,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Research papers and book reviews ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22) |
-| **Word limit** | Up to 20,000 characters (字) as a rule ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22) |
+| **Article types accepted** | Research papers and book reviews ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25) |
+| **Word limit** | Up to 20,000 characters (字) as a rule ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | Chinese up to 500 characters (字) and English up to one page; 5 keywords in each language ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22) |
+| **Abstract limit** | Chinese up to 500 characters (字) and English up to one page; 5 keywords in each language ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -196,7 +196,7 @@
 
 ### Hard Blockers
 
-- A paper published in an online journal, an online book or post-conference proceedings counts as published and is not accepted ([source](https://toaj.stpi.niar.org.tw/file/download/909ea35a-7a4e-4cd6-871c-e7d7a4ab05ca), read 2026-12-22)
+- A paper published in an online journal, an online book or post-conference proceedings counts as published and is not accepted ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b63e0098/attachments/265fa69c-61cd-47d2-b4d6-b8099fb6425b), read 2026-12-25)
 
 ### Soft Tax
 
@@ -223,3 +223,4 @@
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-25 | Links to the author guidelines replaced: the old file no longer opened, and the current file, read on 2026-12-25, gives the same rules. The journal's page on TOAJ states that no article processing charge is taken. | @Zaious (AI-assisted) |
