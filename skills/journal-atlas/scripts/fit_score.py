@@ -13,8 +13,9 @@ backtest cases (real submissions with known outcomes), tune the weights and
 extraction rules accordingly. See TODO markers below.
 
 Usage:
-    # From a JSON file describing the paper
+    # From a JSON file describing the paper; a flag given as well wins
     python scripts/fit_score.py --paper-json my-paper.json
+    python scripts/fit_score.py --paper-json my-paper.json --apc-budget 0
 
     # From CLI args (subset of attributes)
     python scripts/fit_score.py \\
@@ -32,6 +33,7 @@ Paper JSON schema:
       "methodology": "qualitative" | "theoretical" | "mixed-methods" | ...,
       "word_count": 7000,
       "apc_budget": 0,
+      "oa_required": false,
       "ai_usage": "none" | "editing" | "drafting",
       "ai_disclosed": true,
       "sensitive_content": ["mental health"],
@@ -47,6 +49,9 @@ Paper JSON schema:
     The example is an invented 7,000-word interview study of how nurses use a
     scheduling app, with no budget for fees. "fields" limits the search to
     those folders; leave it out to search all.
+
+    ai_disclosed, opsec_concerns and preprint_intent are kept with the paper
+    but change no score here; check them against the entry by hand.
 
     ai_usage: "editing" = AI only polished the author's own wording; "drafting"
     = AI wrote some of the text. true means "drafting", false or absent "none".
@@ -129,6 +134,29 @@ AI_DRAFTING = "drafting"
 AI_USES = (AI_NONE, AI_EDITING, AI_DRAFTING)
 
 
+def _list_of(data: dict, key: str) -> list[str]:
+    """A list of names, given as a list or as one comma-separated string."""
+    value = data.get(key) or []
+    if isinstance(value, str):
+        value = value.split(",")
+    if not isinstance(value, (list, tuple)):
+        raise ValueError(f"{key} must be a list of names, not {value!r}")
+    return [item.strip() for item in value if isinstance(item, str) and item.strip()]
+
+
+def _whole_number(data: dict, key: str) -> Optional[int]:
+    """A count or an amount, also when it is given as text ("7,000")."""
+    value = data.get(key)
+    if isinstance(value, str):
+        text = value.replace(",", "").strip()
+        value = float(text) if re.fullmatch(r"\d+(?:\.\d+)?", text) else value if text else None
+    if value is None:
+        return None
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or value < 0:
+        raise ValueError(f"{key} must be a number of 0 or more, not {data[key]!r}")
+    return int(value)
+
+
 @dataclass
 class Paper:
     """A paper described by its attributes — input to scoring."""
@@ -167,10 +195,10 @@ class Paper:
 
     @classmethod
     def from_dict(cls, data: dict) -> "Paper":
-        languages = data.get("manuscript_languages") or []
-        if isinstance(languages, str):
-            languages = languages.split(",")
-        languages = [name.strip() for name in languages if isinstance(name, str) and name.strip()]
+        """Raises ValueError, with a message for the user, for a value that
+        cannot be meant. A list may be given as one comma-separated string:
+        until 2026-12-25 "topics": "nursing" was read as seven topics."""
+        languages = _list_of(data, "manuscript_languages")
         multilingual = data.get("multilingual_venues") or "include"
         if multilingual not in MULTILINGUAL_CHOICES:
             raise ValueError(f"multilingual_venues must be one of {', '.join(MULTILINGUAL_CHOICES)}, "
@@ -179,20 +207,20 @@ class Paper:
         if ai_usage is not True and ai_usage not in AI_USES:
             raise ValueError(f"ai_usage must be true, false or one of {', '.join(AI_USES)}, not {ai_usage!r}")
         return cls(
-            topics=data.get("topics", []),
+            topics=_list_of(data, "topics"),
             methodology=data.get("methodology"),
-            word_count=data.get("word_count"),
-            character_count=data.get("character_count"),
-            apc_budget=data.get("apc_budget"),
+            word_count=_whole_number(data, "word_count"),
+            character_count=_whole_number(data, "character_count"),
+            apc_budget=_whole_number(data, "apc_budget"),
             oa_required=data.get("oa_required", False),
             ai_usage=ai_usage,
             ai_disclosed=data.get("ai_disclosed", True),
-            sensitive_content=data.get("sensitive_content", []),
+            sensitive_content=_list_of(data, "sensitive_content"),
             irb=data.get("irb"),
             opsec_concerns=data.get("opsec_concerns", False),
             preprint_intent=data.get("preprint_intent", False),
             timeline_priority=data.get("timeline_priority", "normal"),
-            fields=data.get("fields", []),
+            fields=_list_of(data, "fields"),
             manuscript_languages=languages or ["English"],
             multilingual_venues=multilingual,
         )
@@ -2750,9 +2778,9 @@ def parse_args() -> argparse.Namespace:
         epilog=__doc__,
     )
 
-    group = parser.add_mutually_exclusive_group(required=True)
-    group.add_argument("--paper-json", type=Path, help="Path to JSON describing the paper")
-    group.add_argument("--topics", type=str, help="Comma-separated topic keywords")
+    parser.add_argument("--paper-json", type=Path,
+                        help="Path to JSON describing the paper; a flag given as well wins over the file")
+    parser.add_argument("--topics", type=str, help="Comma-separated topic keywords")
 
     parser.add_argument("--methodology", type=str, help="e.g. qualitative, theoretical")
     parser.add_argument("--word-count", type=int)
@@ -2790,37 +2818,50 @@ def parse_args() -> argparse.Namespace:
         "--top-n", type=int, default=5, help="Show top N recommendations (default 5)"
     )
 
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.paper_json is None and args.topics is None:
+        parser.error("one of the arguments --paper-json --topics is required")
+    return args
+
+
+# Flag -> the paper attribute it sets.
+FLAG_ATTRIBUTES = {
+    "topics": "topics", "methodology": "methodology", "word_count": "word_count",
+    "character_count": "character_count", "apc_budget": "apc_budget", "ai_usage": "ai_usage",
+    "fields": "fields", "manuscript_languages": "manuscript_languages",
+    "multilingual_venues": "multilingual_venues",
+}
+_SET_BY_THE_SCORER = {"topic_aliases", "loose_aliases"}
 
 
 def build_paper(args: argparse.Namespace) -> Paper:
+    """The paper in --paper-json, with every flag that was given on top of it.
+    Until 2026-12-25 most flags were dropped without a word when there was a file."""
+    data: dict[str, Any] = {}
     if args.paper_json:
         data = json.loads(args.paper_json.read_text(encoding="utf-8"))
-        if args.manuscript_languages:
-            data["manuscript_languages"] = args.manuscript_languages
-        if args.multilingual_venues:
-            data["multilingual_venues"] = args.multilingual_venues
-        if args.ai_usage:
-            data["ai_usage"] = args.ai_usage
-        return Paper.from_dict(data)
-    return Paper(
-        manuscript_languages=[name.strip() for name in (args.manuscript_languages or "").split(",")
-                              if name.strip()] or ["English"],
-        multilingual_venues=args.multilingual_venues or "include",
-        topics=[t.strip() for t in (args.topics or "").split(",") if t.strip()],
-        methodology=args.methodology,
-        word_count=args.word_count,
-        character_count=args.character_count,
-        apc_budget=args.apc_budget,
-        oa_required=args.require_oa,
-        ai_usage=args.ai_usage or AI_NONE,
-        fields=[f.strip() for f in (args.fields or "").split(",") if f.strip()],
-    )
+        if not isinstance(data, dict):
+            raise ValueError(f"{args.paper_json} must hold one JSON object")
+        unknown = sorted(set(data) - (set(Paper.__dataclass_fields__) - _SET_BY_THE_SCORER))
+        if unknown:
+            print(f"WARNING: not read from {args.paper_json.name}: {', '.join(unknown)}. "
+                  "--help lists the names.", file=sys.stderr)
+    for flag, attribute in FLAG_ATTRIBUTES.items():
+        value = getattr(args, flag, None)
+        if value is not None:
+            data[attribute] = value
+    if args.require_oa:  # a switch: leaving it out says nothing
+        data["oa_required"] = True
+    return Paper.from_dict(data)
 
 
 def main() -> int:
     args = parse_args()
-    paper = build_paper(args)
+    try:
+        paper = build_paper(args)
+    except (ValueError, OSError) as exc:  # a JSON error is a ValueError
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 2
 
     candidate_paths = collect_journals(paper, args.journals_root)
     problem = unknown_fields(args.journals_root, paper.fields) if paper.fields else None

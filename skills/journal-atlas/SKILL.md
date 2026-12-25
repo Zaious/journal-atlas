@@ -170,6 +170,7 @@ python "${CLAUDE_SKILL_DIR}/scripts/fit_score.py" --topics "Mobile Health and mH
 - Ethics approval, sensitive content and timeline can only be given in
   `--paper-json`; `--help` shows its fields. Give them whenever the user stated
   them. Put the JSON file in a temporary folder, not among the user's files.
+  A flag given beside the file wins over it, so one file serves for several runs.
 - `--fields` limits the search to folders, for example
   `--fields psychology,cognitive-science`. `hci` means journals only;
   `conferences` means all conferences and `conferences/hci` the HCI ones, so
