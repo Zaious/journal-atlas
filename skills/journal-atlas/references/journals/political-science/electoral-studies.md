@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | No; the guide carries the publisher's text ([source](https://www.sciencedirect.com/journal/electoral-studies/publish/guide-for-authors), read 2026-12-22) |
 | **Explicit permission gate?** | No permission needed; a declaration at submission is ([source](https://www.sciencedirect.com/journal/electoral-studies/publish/guide-for-authors), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher's text in the journal's guide: the use of generative AI tools in preparing the manuscript must be declared at submission; AI tools cannot be authors; basic grammar, spelling and reference tools need no statement ([source 1](https://www.sciencedirect.com/journal/electoral-studies/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Summary** | Publisher's text in the journal's guide: the use of generative AI tools in preparing the manuscript must be declared at submission; AI tools cannot be authors; basic grammar, spelling and reference tools need no statement ([source 1](https://www.sciencedirect.com/journal/electoral-studies/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.sciencedirect.com/journal/electoral-studies/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -235,3 +235,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

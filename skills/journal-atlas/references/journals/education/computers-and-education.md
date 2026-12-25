@@ -87,7 +87,7 @@
 | **Has journal-specific AI policy?** | The journal guide carries a section "Declaration of generative AI in scientific writing", which reproduces Elsevier's house policy; no C&E-specific variation was found. |
 | **Explicit permission gate?** | conditional — AI tools may be used to support preparing the manuscript, not only for language, with human oversight and a declaration; images that are primary research data are excluded ([source](https://www.sciencedirect.com/journal/computers-and-education/publish/guide-for-authors), read 2026-12-22) |
 | **Leniency (1-5)** | 3 (raised from 2 on 2026-12-22, because the guide no longer limits use to language and readability; same scale as the other Elsevier journals here) |
-| **Summary** | AI tools must not be listed as author or co-author. Authors disclose use in a statement placed before the References, using the prescribed wording (tool name, reason, and a statement that authors reviewed the output); basic grammar, spelling and reference checking is exempt. The rule covers the writing process only, not the use of AI to analyse data as part of the research. |
+| **Summary** | AI tools must not be listed as author or co-author. Authors disclose use in a statement placed before the References, using the prescribed wording (tool name, reason, and a statement that authors reviewed the output); basic grammar, spelling and reference checking is exempt. The rule covers the writing process only, not the use of AI to analyse data as part of the research. Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://web.archive.org/web/20230601095431/https://www.elsevier.com/journals/computers-and-education/0360-1315/guide-for-authors (archive 2023-06-01; the wording may have been updated since) |
 
 ### Preprint Policy
@@ -325,3 +325,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Abstract limit of 250 words added and the AI permission row and its score corrected from the current guide. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
