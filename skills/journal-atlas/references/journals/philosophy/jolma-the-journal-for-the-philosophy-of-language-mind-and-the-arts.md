@@ -4,7 +4,7 @@
 
 # JoLMA — The Journal for the Philosophy of Language, Mind and the Arts
 
-> **Last verified**: 2026-12-18
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -58,7 +58,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 1 open call: After Wittgenstein: Philosophy and the Arts in Dialogue (30 April 2027) ([source](https://edizionicafoscari.unive.it/en/edizioni4/riviste/the-journal-for-the-philosophy-of-language-mind-an/), read 2026-12-25) |
 
 ---
 
@@ -197,7 +197,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- Current open CFP 'Spinoza on Language' (ed. Emanuela Scribano), deadline 2026-04-30, notification 2026-06-30, per the same journal page
+- Earlier call 'Spinoza on Language', closed on 2026-04-30 (read on the journal page on 2026-07-13); the open call is in the Special issues row above
 - https://edizionicafoscari.unive.it/en/edizioni4/riviste/the-journal-for-the-philosophy-of-language-mind-an/ (issue list 2023-2025: 'Together: Non-Representational Accounts of Social Cognition', 'On the Philosophy of J.-P. Cometti', 'Habits Between Sensibility and Action', 'The Art of Mapping Between Land and Mind', 'The Dark Side of Being: On What There is Not', 'Perspectives on Wittgenstein's Philosophical Investigations', 'Unframing/Reframing in the Contemporary Visual, Performing, and Media Arts', 'De-Humanizing Cognition, Intelligence, and Agency')
 - https://philevents.org/event/show/86190 (CFP: 'Leibniz on Language and Cognition', special issue of JoLMA — title/existence confirmed via search snippet; page itself returned 403 so full CFP text not verified first-hand)
 
@@ -250,3 +250,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review (publisher-wide), word limit, abstract limit, open access model, APC (publisher-wide), review time (third-party), AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: the open call (30 April 2027) added; the call that closed on 30 April 2026 no longer described as open. | @Zaious (AI-assisted) |

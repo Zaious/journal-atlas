@@ -4,7 +4,7 @@
 
 # Frontiers in Human Neuroscience
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-25
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide policy (not journal-specific): generative AI cannot be listed as author (fails ICMJE criteria). Text-generation use is permitted but must be disclosed in Acknowledgements (and Methods if applicable), naming tool/version/model. Authors remain fully responsible for factual accuracy and plagiarism checks of AI-assisted content. AI-generated figures/images/illustrations are explicitly prohibited. Optional: authors encouraged (not required) to upload prompts/outputs as supplementary material. No evidence this journal has a stricter section-specific addendum beyond the site-wide policy. |
-| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics |
+| **Has journal-specific AI policy?** | Follows Frontiers publisher AI policy |
+| **Explicit permission gate?** | No — disclosure-based |
+| **Leniency (1-5)** | 4 |
+| **Summary** | Publisher-wide (Frontiers): AI may support research and manuscript preparation without replacing human judgement. Authors must disclose any use of AI in their research or manuscript preparation on submission, with the tool, its version, its purpose and how the output was checked; the disclosure is published with the article. Uses that affect methods, analysis or interpretation go in the methods section. AI cannot be an author and must not fabricate data or images; prompts and outputs are to be kept, since they may be asked for ([source](https://www.frontiersin.org/guidelines/policies-and-publication-ethics), read 2026-12-25). The publisher's text in the journal's author guidelines also wants AI use named in the acknowledgements, and in the methods if applicable, and encourages uploading prompts and outputs as supplementary files ([source](https://www.frontiersin.org/journals/human-neuroscience/for-authors/author-guidelines), read 2026-12-25). Neither page bans figures made with AI; they must match the data |
+| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics ; https://www.frontiersin.org/journals/human-neuroscience/for-authors/author-guidelines |
 
 ### Preprint Policy
 
@@ -264,3 +264,4 @@ SciRev respondents rate reviewer-comment difficulty 3.7/5 ('difficult') and revi
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,950 to CHF 3,250; open access model sourced. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |

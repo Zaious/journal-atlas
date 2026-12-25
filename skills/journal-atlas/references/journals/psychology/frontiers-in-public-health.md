@@ -4,7 +4,7 @@
 
 # Frontiers in Public Health
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-25
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | This is a publisher-wide (Frontiers-group) policy, not journal-specific — no Frontiers in Public Health–specific AI policy page was found, separate from the general Frontiers editorial policy. Facts (per 2026-07 fetch of the Frontiers policies page): generative AI may be used for text/figure generation and editing, but must be disclosed in the acknowledgments (name, version, model, source of the tool); AI cannot be listed as author/co-author; authors remain responsible for factual accuracy/citations of AI-assisted content; uploading of prompts/outputs as supplementary files is encouraged but not mandatory; editors/reviewers are barred from uploading unpublished manuscript content into external AI tools during review (confidentiality). Frontiers also announced (April 2026, per frontiersin.org/news and EurekAlert press release) a broader 'AI practical guidance' framework covering the whole publication lifecycle, moving from binary allow/ban toward disclosed, responsible-use routes — directional/leniency-raising but not journal-section-specific in the sources found. Leniency scored 3/5: disclosure-gated use is allowed (not banned), but unverified/undisclosed AI content and AI-authorship are prohibited; independent commentary (pivot-to-ai.com, 2026-07-02) frames the newer policy as effectively pushing editors toward AI-tool use — an adversarial framing not corroborated first-hand here. |
-| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics |
+| **Has journal-specific AI policy?** | Follows Frontiers publisher AI policy |
+| **Explicit permission gate?** | No — disclosure-based |
+| **Leniency (1-5)** | 4 |
+| **Summary** | Publisher-wide (Frontiers): AI may support research and manuscript preparation without replacing human judgement. Authors must disclose any use of AI in their research or manuscript preparation on submission, with the tool, its version, its purpose and how the output was checked; the disclosure is published with the article. Uses that affect methods, analysis or interpretation go in the methods section. AI cannot be an author and must not fabricate data or images; prompts and outputs are to be kept, since they may be asked for ([source](https://www.frontiersin.org/guidelines/policies-and-publication-ethics), read 2026-12-25). The publisher's text in the journal's author guidelines also wants AI use named in the acknowledgements, and in the methods if applicable, and encourages uploading prompts and outputs as supplementary files ([source](https://www.frontiersin.org/journals/public-health/for-authors/author-guidelines), read 2026-12-25). Neither page bans figures made with AI; they must match the data |
+| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics ; https://www.frontiersin.org/journals/public-health/for-authors/author-guidelines |
 
 ### Preprint Policy
 
@@ -267,3 +267,4 @@ A zhihu article ("Frontiers in Public Health：'灌水神刊'，审稿超快的�
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,490 to CHF 3,250; open access model sourced. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
