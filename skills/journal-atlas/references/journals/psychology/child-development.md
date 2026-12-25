@@ -4,7 +4,7 @@
 
 # Child Development
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-25
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -23,7 +23,7 @@
 | **ISSN (Online)** | 1467-8624 |
 | **Founded** | *(pending)* |
 | **URL** | https://academic.oup.com/chidev |
-| **Author / Submission Guidelines** | https://www.srcd.org/publications/journals/srcd-generative-artificial-intelligence-ai-policy |
+| **Author / Submission Guidelines** | https://academic.oup.com/chidev/pages/author-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous (double-blind); handled by Editors-in-Chief with Consulting Editors/ad hoc reviewers; cover sheets removed, decision letters and reviews blinded by SRCD Editorial Office staff |
+| **Type** | Double-anonymized; a manuscript is typically sent to two or three reviewers ([source](https://academic.oup.com/chidev/pages/author-guidelines), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | SRCD policy (applies to all its journals including Child Development; not journal-specific but the official policy of the publishing body). Authors may use generative AI to draft text, generate images and assist non-native English writing, but must disclose how it was used in methods/materials and submit the complete AI output as supplementary material; authors are fully responsible for errors, bias or falsehoods produced by AI. AI may not be listed as an author (following COPE). Reviewers are explicitly prohibited from using AI tools in peer review (confidentiality and copyright). Spelling/grammar checks, reference management and plagiarism detection tools are exempt from disclosure. The policy is reviewed annually. |
-| **Source URL** | https://www.srcd.org/publications/journals/srcd-generative-artificial-intelligence-ai-policy |
+| **Has journal-specific AI policy?** | The society follows its publisher's policy, adopted by its Governing Council in September 2026 ([source](https://www.srcd.org/publications/journals/srcd-generative-artificial-intelligence-ai-policy), read 2026-12-25) |
+| **Explicit permission gate?** | No — disclosure-based |
+| **Leniency (1-5)** | 4 |
+| **Summary** | Journal's own: AI tools do not qualify as authors; use of AI, for example to help generate content, write code or process data, should be disclosed in the cover letter and in the Methods or Acknowledgments section ([source](https://academic.oup.com/chidev/pages/author-guidelines), read 2026-12-25). Publisher-wide (OUP, updated 13 July 2026): correcting spelling and grammar or formatting references needs no disclosure; rewriting, translating, data work, code and explanatory images made with AI are typically permitted if disclosed in the cover letter and the Acknowledgements, at first submission; presenting AI content as original data and creating or altering primary images are not permitted ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-25) |
+| **Source URL** | https://www.srcd.org/publications/journals/srcd-generative-artificial-intelligence-ai-policy ; https://academic.oup.com/chidev/pages/author-guidelines ; https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors |
 
 ### Preprint Policy
 
@@ -105,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **APC (if OA chosen)** | USD 4,360 excl. tax if open access is chosen ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22); 20% off for society members |
+| **Page charge** | None ([source](https://academic.oup.com/chidev/pages/author-guidelines), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Limits are given in pages for the main types: empirical articles and reviews at most 40 double-spaced manuscript pages, with tables and figures, without references and appendices. Brief Reports: 4,000 words, counted the same way ([source](https://academic.oup.com/chidev/pages/author-guidelines), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200 words, unstructured ([source](https://academic.oup.com/chidev/pages/author-guidelines), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -263,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; publisher corrected (Oxford University Press, before that Wiley). | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,070 to USD 4,360; open access model filled. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI policy replaced: the society now follows Oxford University Press's policy (September 2026), and sending in the complete AI output is no longer asked for; length, abstract limit, page charge and guideline address read on the author guidelines. | @Zaious (AI-assisted) |

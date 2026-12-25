@@ -66,7 +66,7 @@
     },
     {
      "field": "experiential.acceptance_note",
-     "why": "無第一手來源;LetPub僅有50人評分之籠統『7.0/10』整體評等,評分維度不明(可能混雜投稿速度/態度等多因素),不足以拆解為具體acceptance相關事實陳述"
+     "why": "無第一手來源;LetPub僅有50人評分之籠統整體評等,評分維度不明(可能混雜投稿速度/態度等多因素),不足以拆解為具體acceptance相關事實陳述"
     },
     {
      "field": "ai_policy.leniency/gate細節",
@@ -81,7 +81,7 @@
     "小木虫 muchong.com: 搜尋未直接命中小木虫站內討論串,僅返回其他中文期刊資訊聚合站(維普、LetPub等),等同0筆一手經驗結果",
     "知乎 zhihu.com: 0 直接命中知乎投稿經驗討論串,搜尋僅返回SEO聚合頁面(zhichengyz.com, fabiao.com.cn)",
     "fabiaoji/發表云 fabiao.com.cn: 找到分區/等級介紹頁(是幾區期刊等),但無審稿週期/退稿率等經驗性數據,欄目性質為期刊基本資料而非投稿人經驗分享",
-    "LetPub letpub.com.cn: 頁面存在(50人評分7.0/10),但『審稿週期』『接受率』網友分享欄位確認為空白,僅有官方引用指標(IF 4.81, CiteScore 9.70)",
+    "LetPub letpub.com.cn: 頁面存在(50人評分),但『審稿週期』『接受率』網友分享欄位確認為空白,僅有官方引用指標(CiteScore 9.70)",
     "Reddit r/AskAcademia: 0 results — 搜尋未返回任何相關討論串"
    ],
    "sensitive_topics_note": null,
@@ -354,7 +354,7 @@
    "experiential": {
     "review_time_months": "1.5-3 months (6-12 weeks) per LetPub aggregate Chinese-author reports ('较慢,6-12周'); one 小木虫 (muchong) forum post described an initial editorial decision at approximately 3 months, though that thread's content read as biomedical/informatics-flavored and may not cleanly match this journal's typical experience (lower confidence, flagged). SciRev shows zero submitted reviews for this journal (all fields n/a), so no independent Western-source corroboration exists.",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub aggregate rating (97 evaluations, overall 6.7/10; reputation 7.2, influence 5.9, speed 7.3) tags acceptance difficulty as '容易' (easy), but this is a crowd-aggregated single-word label, not a first-hand percentage. A 小木虫 forum post (uncertain topical match) described a rejection citing the journal prioritizing 'novel data and outcomes of high scientific importance' over confirmatory/incremental findings, suggesting rising selectivity amid submission growth — could not confirm this thread is specifically about IJHCI given topic mismatch.",
+    "acceptance_note": "LetPub aggregate rating (97 evaluations) tags acceptance difficulty as '容易' (easy), but this is a crowd-aggregated single-word label, not a first-hand percentage. A 小木虫 forum post (uncertain topical match) described a rejection citing the journal prioritizing 'novel data and outcomes of high scientific importance' over confirmatory/incremental findings, suggesting rising selectivity amid submission growth — could not confirm this thread is specifically about IJHCI given topic mismatch.",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -387,7 +387,7 @@
    ],
    "cross_language_checked": [
     "小木虫 (muchong.com) journal detail page: found one forum thread with review-time (~3 months) and a rejection rationale quote, but the thread content had a biomedical-informatics flavor that raises doubt about clean topical match to this HCI journal — flagged as lower-confidence rather than discarded",
-    "LetPub (letpub.com.cn, Chinese aggregator treated as SciRev-equivalent cross-language source): review cycle '6-12周' (slow), acceptance labeled '容易' (easy), 97 aggregated ratings, avg 6.7/10",
+    "LetPub (letpub.com.cn, Chinese aggregator treated as SciRev-equivalent cross-language source): review cycle '6-12周' (slow), acceptance labeled '容易' (easy), 97 aggregated ratings",
     "知乎 (zhihu.com): search snippets suggest China-friendly submission mix; a candidate article specifically about IJHCI (zhuanlan.zhihu.com/p/1896312573927854489) returned HTTP 403 on direct fetch, so content could not be verified beyond the search snippet",
     "fabiaoji: no results returned by search for this journal",
     "Reddit r/AskAcademia: 0 results — both a targeted site:reddit.com search and a general AskAcademia search returned no discussion threads about this journal",
@@ -591,7 +591,7 @@
     "sources": [
      "https://scirev.org/journal/international-journal-of-design/ (SciRev：0 reviews，各項數據皆 n/a)",
      "https://letpub.com.cn/index.php?journalid=8555&page=journalapp&view=detail (LetPub：審稿週期 >12週或約稿；錄取難度「容易」；僅1條投稿經驗分享，內文未能取得)",
-     "WebSearch 摘要 of https://zhuanlan.zhihu.com/p/103687413 及 https://www.zhihu.com/question/325329988 （原頁 403 無法直接核實，僅搜尋引擎二手摘要：稱審稿認真、速度快，IF約1.1-1.9、JCR Q3）"
+     "WebSearch 摘要 of https://zhuanlan.zhihu.com/p/103687413 及 https://www.zhihu.com/question/325329988 （原頁 403 無法直接核實，僅搜尋引擎二手摘要：稱審稿認真、速度快）"
     ]
    },
    "peer_review": {
@@ -1073,7 +1073,7 @@
    },
    "cross_language_checked": [
     "小木虫 muchong.com — search surfaced only the generic submission subforum (muchong.com/f-125-1), no BJEP-specific thread found in this pass",
-    "刊鹿/deeredit.com (中文期刊經驗聚合平台) — pages for 審稿速度/接受難度/投稿經驗 exist but all quantitative fields are explicitly blank/'非官方無數據'; only confirmed facts were IF=3.6, ~67 articles/year, self-citation 2.8%, WOS Q1 / 中科院2-3區",
+    "刊鹿/deeredit.com (中文期刊經驗聚合平台) — pages for 審稿速度/接受難度/投稿經驗 exist but all quantitative fields are explicitly blank/'非官方無數據'; only confirmed facts were ~67 articles/year, self-citation 2.8%, 中科院2-3區",
     "知乎 zhihu.com — no BJEP-specific question/answer thread found; search returned only unrelated journal threads (Educational Research Review)",
     "Reddit r/AskAcademia (site:reddit.com) — 0 results for this exact journal name"
    ],

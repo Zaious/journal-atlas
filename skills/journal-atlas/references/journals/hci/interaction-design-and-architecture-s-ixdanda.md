@@ -116,7 +116,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Limits are given in pages: 8 to 20 in the open calls read, with author information, abstract, tables, figures and references ([call 1](https://ixdea.org/from-education-to-societal-wellbeing-for-all-governing-the-disruptive-and-transformative-power-of-ai/); [call 2](https://ixdea.org/teaching-design-after-generative-ai-rethinking-knowledge-skills-and-pedagogy/), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -272,3 +272,4 @@
 | 2026-12-22 | Submission language added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; "no APC" corrected in the positioning text. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 4 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-25 | Length limit filled from two of the open calls. | @Zaious (AI-assisted) |

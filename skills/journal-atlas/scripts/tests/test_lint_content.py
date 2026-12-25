@@ -519,3 +519,37 @@ ALLOWED_LINES = [
 @pytest.mark.parametrize("line", ALLOWED_LINES)
 def test_allowed_metric_text_passes(line):
     assert not lint_content.check_no_impact_factor_figures(line + "\n")
+
+
+# --- local drive paths, in every tracked file ---------------------------------
+
+# Put together here, so that this file does not hold one itself.
+DRIVE = "D" + ":"
+
+
+@pytest.mark.parametrize("text", [
+    DRIVE + "/work/atlas/notes.md",
+    "see `" + DRIVE + "\\work\\atlas`",
+    '"path": "' + DRIVE + "\\\\work\\\\atlas" + '"',
+])
+def test_a_local_drive_path_is_flagged_by_line_and_not_repeated(text):
+    problems = lint_content.check_no_local_paths("first line\n" + text)
+    assert len(problems) == 1 and problems[0].startswith("line 2:")
+    assert "work" not in problems[0]
+
+
+@pytest.mark.parametrize("text", [
+    "https://example.org/a/b and HTTP://EXAMPLE.ORG/a/b",
+    r"(?-i:\b(?:I|We|we)\b) and (?-i:\bAI\b)|\bChatGPT\b",
+    "C" + ":/Windows/Fonts/arial.ttf",
+    "C" + ":/Program Files (x86)/Google/Chrome/Application/chrome.exe",
+    "DOI:10.1000/182/x, ratio A:/b, skills/journal-atlas/references/journals/hci/x.md",
+])
+def test_urls_patterns_and_system_folders_are_not_local_paths(text):
+    assert lint_content.check_no_local_paths(text) == []
+
+
+def test_no_tracked_file_holds_more_local_paths_than_the_baseline():
+    baseline = lint_content._load_baseline(lint_content.DEFAULT_BASELINE_PATH)
+    found = lint_content.lint_local_paths()
+    assert {k: v for k, v in found.items() if len(v) > baseline.get(k, 0)} == {}

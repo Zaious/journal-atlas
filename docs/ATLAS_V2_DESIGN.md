@@ -237,11 +237,9 @@ Verdicts from 2026-07-13 verification workflows. 🟢 bake-in + license-compatib
   via `in_curated_kb`; SKILL.md's Query Mode routes breadth questions there.
 - **Phase 5 — Governance & release** (partly done, 2026-07-27). Dispute/rebuttal
   mechanism adopted and implemented → [GOVERNANCE.md](GOVERNANCE.md) +
-  `fit_score.detect_disputes()` + the demo's Disputed badge. Internal codenames
-  removed from published source. License commit pushed. **Still open**: making
-  the GitHub repo public, and merging `v2-coverage-first` into `main` (which is
-  still 14+ commits behind at the pre-v2 166-entry state, so publishing without
-  merging would show the wrong version).
+  `fit_score.detect_disputes()` + the demo's Disputed badge. License commit
+  pushed. `v2-coverage-first` is merged into `main`, and the repository has been
+  public since 2026-07-31.
 
 ---
 
@@ -253,21 +251,17 @@ Verdicts from 2026-07-13 verification workflows. 🟢 bake-in + license-compatib
    and resolution outcomes. Maintainer set the three open policy questions:
    2-week acknowledgment (best-effort resolution), evidence judged regardless of
    who files, no reopening a resolved claim absent new evidence.
-2. **OPSEC** — *partly resolved 2026-07-27.* Internal codenames removed from
-   published source. The recurring worked example was replaced on 2026-12-22 by
-   an invented paper (a 7,000-word interview study of how nurses use a
-   scheduling app).
-3. ~~**License consistency.**~~ — **resolved 2026-07-27**, the CC BY-SA 4.0 commit
+2. ~~**License consistency.**~~ — **resolved 2026-07-27**, the CC BY-SA 4.0 commit
    is pushed.
-4. **Evidence thinness on Tier 2 high scores** — 312 rows score 4-5/"High" on a
+3. **Evidence thinness on Tier 2 high scores** — 312 rows score 4-5/"High" on a
    contentless justification. Verifiable subsets have been cited with real
    OpenAlex counts (see `scripts/spine/cite_uncited_high_scores.py`); the
    remainder sit in categories keyword counting provably undercounts, conference
    entries with no ISSN, or bespoke rows. Frozen in `scripts/lint_baseline.json`
    so CI blocks new ones without demanding the backlog be cleared first.
-5. **OpenAlex credit budget.** Full spine via S3 snapshot (no key); reserve the
+4. **OpenAlex credit budget.** Full spine via S3 snapshot (no key); reserve the
    keyed API for incremental single-ISSN refresh.
-6. **Retraction Watch join is name-based** (no ISSN column) — accept fuzzy
+5. **Retraction Watch join is name-based** (no ISSN column) — accept fuzzy
    matching and flag low-confidence matches rather than asserting.
-7. **Spine ≠ recommendation engine.** The spine holds facts; ranking weights
+6. **Spine ≠ recommendation engine.** The spine holds facts; ranking weights
    stay user-controlled per the original scope boundary.

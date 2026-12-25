@@ -2,7 +2,7 @@
 
 # Frontiers in Computer Science — Human-Media Interaction
 
-> **Last verified**: 2026-12-18
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -84,8 +84,8 @@
 | **Has journal-specific AI policy?** | Follows Frontiers publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Publisher-wide (Frontiers): AI may support research and manuscript preparation without replacing human judgement. Authors must disclose any use of AI in their research or manuscript preparation on submission, with the tool, its version, its purpose and how the output was checked; the disclosure is published with the article. Uses that affect methods, analysis or interpretation go in the methods section. AI cannot be an author and must not fabricate data or images ([source](https://www.frontiersin.org/guidelines/policies-and-publication-ethics), read 2026-12-24) |
-| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics |
+| **Summary** | Publisher-wide (Frontiers): AI may support research and manuscript preparation without replacing human judgement. Authors must disclose any use of AI in their research or manuscript preparation on submission, with the tool, its version, its purpose and how the output was checked; the disclosure is published with the article. Uses that affect methods, analysis or interpretation go in the methods section. AI cannot be an author and must not fabricate data or images; prompts and outputs are to be kept, since they may be asked for ([source](https://www.frontiersin.org/guidelines/policies-and-publication-ethics), read 2026-12-25). The publisher's text in the journal's author guidelines also wants AI use named in the acknowledgements, and in the methods if applicable, and encourages uploading prompts and outputs as supplementary files ([source](https://www.frontiersin.org/journals/computer-science/for-authors/author-guidelines), read 2026-12-25). Neither page bans figures made with AI; they must match the data |
+| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics ; https://www.frontiersin.org/journals/computer-science/for-authors/author-guidelines |
 
 ### Preprint Policy
 
@@ -287,3 +287,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the publisher's policy page: use must be disclosed. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the author guidelines, read again, also want AI use named in the acknowledgements. | @Zaious (AI-assisted) |

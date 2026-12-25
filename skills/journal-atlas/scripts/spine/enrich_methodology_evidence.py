@@ -40,6 +40,7 @@ for _s in (sys.stdout, sys.stderr):
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from topic_trend_scan import resolve_source, fetch_works_in_window, check_keywords  # noqa: E402
+from report_io import load_report, save_report  # noqa: E402
 # Set the OPENALEX_EMAIL env var before running for polite-pool access (higher rate
 # limit) — see topic_trend_scan.py's own handling of this same env var.
 
@@ -363,9 +364,7 @@ def main():
     if args.write:
         if not os.path.exists(REPORT_PATH):
             ap.error(f"no report found at {REPORT_PATH} — run --dry-run first")
-        with open(REPORT_PATH, encoding="utf-8") as f:
-            results = json.load(f)
-        apply_results(results)
+        apply_results(load_report(REPORT_PATH))
         return
 
     files = collect_target_files()
@@ -388,8 +387,7 @@ def main():
     skipped = len([r for r in results if "skip_reason" in r])
     print(f"\n=== Summary: {len(files)} files | {fills} fills | {corrections} corrections | {skipped} skipped ===", file=sys.stderr)
 
-    with open(REPORT_PATH, "w", encoding="utf-8") as f:
-        json.dump(results, f, indent=2, ensure_ascii=False)
+    save_report(REPORT_PATH, results)
     print(f"Report written to {REPORT_PATH}", file=sys.stderr)
 
 

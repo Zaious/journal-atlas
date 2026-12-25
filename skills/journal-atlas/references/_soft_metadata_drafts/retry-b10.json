@@ -40,7 +40,7 @@
    "experiential": {
     "review_time_months": "約 1-2 個月（4-8 週，中國作者社群回報「偏慢」但實際數字屬中等速度）",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 平台（62 筆中國作者評價匯總）標示接受難度「較易 (relatively easy)」，Speed 評分 8.3/10，Reputation 評分 7.6/10，Impact 評分 5.7/10，總分 6.7/10。SciRev 目前無任何審稿人提交評論（0 reviews, n/a）。",
+    "acceptance_note": "LetPub 平台（62 筆中國作者評價匯總）標示接受難度「較易 (relatively easy)」。SciRev 目前無任何審稿人提交評論（0 reviews, n/a）。",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -208,7 +208,7 @@
     "signal_quality": 2,
     "sources": [
      "https://scirev.org/journal/journal-of-anxiety-disorders/ (僅 3 筆回報:首輪 2.0 個月、總處理 2.7 個月、審稿報告品質 4.3/5、整體處理評分 4.3/5、審稿意見難度 3.0/5、平均 1.7 輪;無接受率/退稿率數字)",
-     "https://www.letpub.com.cn/index.php?journalid=11453&page=journalapp&view=detail (LetPub 綜合評分 7.6/10,50 人評分;IF 4.84,Q1;中國作者發文量可觀,但審稿週期/退稿率欄位無具體數值填寫)"
+     "https://www.letpub.com.cn/index.php?journalid=11453&page=journalapp&view=detail (LetPub 50 人評分;中國作者發文量可觀,但審稿週期/退稿率欄位無具體數值填寫)"
     ]
    },
    "blanks": [
@@ -230,7 +230,7 @@
     "知乎 zhihu — 搜尋 \"知乎 Journal of Anxiety Disorders 投稿\" 僅回傳期刊介紹類文章(SSCI 期刊清單、影響因子變化),未見針對本刊審稿經驗的知乎專欄或問答帖。",
     "fabiaoji — 未執行到有效搜尋(工具搜尋未回傳 fabiaoji.net 專屬結果,列為 0 results)。",
     "Reddit r/AskAcademia — 搜尋 \"reddit AskAcademia Journal of Anxiety Disorders review\" 僅回傳 Wikipedia 與臨床研究論文連結,0 筆 Reddit 討論結果。",
-    "LetPub — 有效取得:綜合評分 7.6/10(50人評分)、IF 4.84 Q1、中國作者發文量顯著,但審稿速度/錄用比例欄位本身未填具體數字(視為部分信號)。",
+    "LetPub — 有效取得:綜合評分(50人評分)、中國作者發文量顯著,但審稿速度/錄用比例欄位本身未填具體數字(視為部分信號)。",
     "SciRev — 有效取得:n=3 篇審稿人回報,首輪 2.0 個月、總處理 2.7 個月、品質評分 4.3/5,含 1 則質化留言。"
    ],
    "sensitive_topics_note": "本刊主題(焦慮症、創傷後壓力症、強迫症等）屬臨床/心理衛生領域,審稿與發表過程本身不涉及需要「嚴肅語氣」處理的政治或災難敏感內容,故本報告未特別調整敘事語氣;唯提醒使用者:期刊內容涉及精神健康臨床族群,若後續產出面向作者/讀者的文案,應留意避免污名化用語。",
@@ -997,7 +997,7 @@
     "muchong.com (小木蟲): search surfaced only the general '论文投稿' board listing page, no BJPS-specific thread found - 0 first-hand results",
     "zhihu.com (知乎): search surfaced only generic 'how to submit to philosophy journals' articles and journal-directory list posts; one hit contained a mismatched/incorrect ISSN and submission URL for what appears to be a different journal and was discarded - 0 usable first-hand results",
     "reddit.com r/AskAcademia: search returned no journal-specific threads - 0 results",
-    "letpub.com.cn (Chinese SCI-journal aggregator, cross-checked as closest Chinese first-hand-experience proxy beyond the mandated list): returned quantitative review-speed (>12 weeks) and a rating (7.1/10) but explicitly disclosed 0 shared author submission experiences underlying its qualitative 'easy acceptance' label",
+    "letpub.com.cn (Chinese SCI-journal aggregator, cross-checked as closest Chinese first-hand-experience proxy beyond the mandated list): returned quantitative review-speed (>12 weeks) and a rating but explicitly disclosed 0 shared author submission experiences underlying its qualitative 'easy acceptance' label",
     "SciRev: yielded quantitative first-round (~3.1 mo) and total (~4.7 mo) review times and avg. 2.5 review reports, though two separate extractions of the same page gave slightly inconsistent first-round figures (3.1 mo vs. ~4.1 mo/18 weeks)"
    ],
    "overall_signal_quality": 2,

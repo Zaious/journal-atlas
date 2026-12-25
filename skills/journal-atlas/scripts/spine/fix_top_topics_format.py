@@ -43,6 +43,7 @@ for _s in (sys.stdout, sys.stderr):
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import fit_score  # noqa: E402 - reuse its exact Top Topics detector, don't reimplement
 from enrich_methodology_evidence import extract_issn, _retry  # noqa: E402 - reuse, don't reimplement
+from report_io import load_report, save_report  # noqa: E402
 
 try:
     from pyalex import Sources, config
@@ -225,9 +226,7 @@ def main():
     if args.write:
         if not os.path.exists(REPORT_PATH):
             ap.error(f"no report found at {REPORT_PATH} — run --dry-run first")
-        with open(REPORT_PATH, encoding="utf-8") as f:
-            results = json.load(f)
-        apply_results(results)
+        apply_results(load_report(REPORT_PATH))
         return
 
     files = collect_affected_files()
@@ -247,8 +246,7 @@ def main():
     skipped = len([r for r in results if "skip_reason" in r])
     print(f"\n=== {len(files)} files | {fixable} fixable | {skipped} skipped ===", file=sys.stderr)
 
-    with open(REPORT_PATH, "w", encoding="utf-8") as f:
-        json.dump(results, f, indent=2, ensure_ascii=False)
+    save_report(REPORT_PATH, results)
     print(f"Report written to {REPORT_PATH}", file=sys.stderr)
 
 
