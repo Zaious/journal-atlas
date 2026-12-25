@@ -207,9 +207,8 @@ def fee_line(call: dict) -> str:
     elif call["no_fee"] and call["submission_fee_status"] is None:
         parts.append("whether there is a submission fee is not recorded")
     if call["page_charge"]:
-        parts.append(f"page or other charge {call['page_charge']}")
-    if call["over_length_charge"]:
-        parts.append(f"each page over the limit {call['over_length_charge']}")
+        parts.append(f"page or publication charge {call['page_charge']}")
+    parts += [f"in some cases also: {text}" for text in call.get("extra_charges") or ()]
     if call["apc"] and call["apc"] != "0":
         parts.append(f"open access {call['apc']}" + (" (optional)" if call["oa_model"] in ("hybrid", "subscription") else ""))
     elif call["oa_model"] == "hybrid" and call["apc"] is None:

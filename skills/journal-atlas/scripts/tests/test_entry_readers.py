@@ -164,7 +164,8 @@ def test_no_budget_rules_out_a_fee_in_any_currency():
 def test_a_fee_an_agreement_may_cover_is_a_warning():
     venue = {"oa_model": "full_oa", "apc_usd_oa": 1000}
     cover = "your institution has an ACM Open agreement"
-    assert _cost(**venue, fee_cover=cover) == (None, f"fee USD 1,000 unless {cover}; your budget is $0")
+    assert _cost(**venue, fee_cover=cover) == (
+        None, f"fee USD 1,000 unless {cover}; your budget is $0, so it is listed after the venues you can afford without that")
     assert _cost(**venue, budget=1000, fee_cover=cover) == (None, None)
     assert _cost(**venue)[0]
 

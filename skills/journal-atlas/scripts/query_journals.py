@@ -98,6 +98,8 @@ class JournalRecord:
     oa_model: Optional[str] = None  # subscription / hybrid / full_oa / unknown
     apc_usd: Optional[int] = None  # price of open access; 0 = none is charged
     apc_other: Optional[str] = None  # the same in another currency, not converted
+    charges: tuple[Any, ...] = ()  # fit_score.Charge: submission fees, page charges and the like
+    submission_fee_status: Optional[str] = None  # "charged" / "none" / None: not recorded
     has_subscription_path: bool = False
     has_ai_permission_gate: Optional[bool] = None  # None = unknown
     ai_text_rule: Optional[str] = None  # "banned" / "editing_only" / "limited" / None
@@ -115,6 +117,25 @@ class JournalRecord:
     def language_class(self) -> str:
         return fit_score.language_class(self.submission_languages)
 
+    @property
+    def other_fees(self) -> Optional[str]:
+        """What an ordinary paper owes beside the open access fee, in one cell."""
+        return "; ".join(c.describe() for c in self.charges
+                         if c.applies != fit_score.CHARGE_CONDITIONAL) or None
+
+    @property
+    def fees_usd(self) -> Optional[int]:
+        """The open access fee and what every author pays beside it, in US
+        dollars at the lowest rate; None when a part of it is not known."""
+        fixed = [c for c in self.charges if c.applies in (fit_score.CHARGE_ALWAYS, fit_score.CHARGE_UNREAD)]
+        if any(c.kind == "publication fee" for c in fixed) and self.oa_model == fit_score.OA_UNKNOWN:
+            base: Optional[int] = 0  # the publication fee is the whole price
+        else:
+            base = self.apc_usd
+        if base is None or any(c.currency != "USD" or c.per_page for c in fixed):
+            return None
+        return base + sum(c.low for c in fixed)
+
     def as_dict(self) -> dict:
         return {
             "name": self.name,
@@ -128,6 +149,8 @@ class JournalRecord:
             "oa_model": self.oa_model,
             "apc_usd": self.apc_usd,
             "apc_other": self.apc_other,
+            "charges": [c.as_dict() for c in self.charges],
+            "submission_fee_status": self.submission_fee_status,
             "has_subscription_path": self.has_subscription_path,
             "has_ai_permission_gate": self.has_ai_permission_gate,
             "ai_text_rule": self.ai_text_rule,
@@ -177,6 +200,7 @@ def parse_journal_file(path: Path, journals_root: Optional[Path] = None) -> Jour
     rec.oa_model = access.model
     rec.apc_usd = access.apc_usd
     rec.apc_other = access.apc_other
+    rec.charges, rec.submission_fee_status = fit_score.read_charges(content, access.model)
 
     # Policies ("conditional" or pending = unknown)
     rec.has_ai_permission_gate = fit_score._detect_ai_permission_gate(content)
@@ -273,7 +297,8 @@ def active_filters(args: argparse.Namespace) -> list[Filter]:
     add(args.min_word_limit, "word limit", lambda r: r.word_limit, lambda v: v >= args.min_word_limit)
     add(args.min_character_limit, "character limit", lambda r: r.character_limit,
         lambda v: v >= args.min_character_limit)
-    add(args.max_apc, "fee in US dollars", lambda r: r.apc_usd, lambda v: v <= args.max_apc)
+    # What every author pays beside the open access fee counts: a budget does not care.
+    add(args.max_apc, "fee in US dollars", lambda r: r.fees_usd, lambda v: v <= args.max_apc)
     add(args.min_apc, "fee in US dollars", lambda r: r.apc_usd, lambda v: v >= args.min_apc)
     add(args.zero_embargo, "embargo on the accepted version", lambda r: r.has_zero_embargo, bool)
     add(args.max_review_months, "time to acceptance", lambda r: r.review_time_months,
@@ -313,7 +338,8 @@ def unknown_messages(records: list[JournalRecord], args: argparse.Namespace) -> 
         missing = [r for r in scope if value(r) is None]
         if missing:
             line = f"{label}: {len(missing)} of {len(scope)} entries have no value and are left out"
-            other = sum(bool(r.apc_other) for r in missing) if label == "fee in US dollars" else 0
+            other = sum(bool(r.apc_other) or any(c.currency not in (None, "USD") for c in r.charges if c.due)
+                        for r in missing) if label == "fee in US dollars" else 0
             lines.append(line + (f" ({other} of them give a fee in another currency)" if other else ""))
     unknown = sum(not all(_passes(r, f) for f in filters)
                   and all(f.value(r) is None or f.test(f.value(r)) for f in filters) for r in scope)
@@ -340,6 +366,8 @@ def default_columns(records: list[JournalRecord], args: argparse.Namespace) -> l
     columns = list(DEFAULT_COLUMNS)
     if any(r.character_limit for r in records):
         columns.append("character_limit")
+    if any(r.other_fees for r in records):
+        columns.insert(columns.index("apc_usd") + 1, "other_fees")
     labelled = {fit_score.LANG_ENGLISH_AND_OTHER, fit_score.LANG_NON_ENGLISH}
     if args.language_class or args.submission_language or any(
             r.language_class in labelled for r in records):
@@ -356,7 +384,7 @@ def _pad(text: str, width: int) -> str:
     return text + " " * (width - _width(text))
 
 
-MAX_CELL = 40
+MAX_CELL = 34
 
 
 def _cut(text: str) -> str:
@@ -379,7 +407,7 @@ def render_table(records: list[JournalRecord], columns: list[str]) -> str:
     lines.append("  ".join(_pad(h, w) for h, w in zip(headers, widths)))
     lines.append(sep)
     for row in rows:
-        lines.append("  ".join(_pad(cell, w) for cell, w in zip(row, widths)))
+        lines.append("  ".join(_pad(cell, w) for cell, w in zip(row, widths)).rstrip())
     return "\n".join(lines)
 
 
@@ -490,7 +518,8 @@ def parse_args() -> argparse.Namespace:
                         help="Min ceiling in Chinese characters (字), for venues that state one")
 
     # OA / APC
-    parser.add_argument("--max-apc", type=int, help="Max OA APC (USD)")
+    parser.add_argument("--max-apc", type=int,
+                        help="Max open access fee (USD), with the submission fee and any other charge every author pays")
     parser.add_argument("--min-apc", type=int)
     parser.add_argument("--zero-embargo", action="store_true",
                         help="Only journals with zero-embargo Green OA")

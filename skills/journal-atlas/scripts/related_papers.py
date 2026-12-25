@@ -47,6 +47,7 @@ from typing import Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import atlas_common as common  # noqa: E402
+import fit_score  # noqa: E402
 
 # UTF-8 stdout on Windows
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
@@ -118,20 +119,22 @@ def score_paper(
 
     All weighted to keep score in [0, 1] roughly.
     """
-    title = (work.get("title") or "").lower()
-    abstract = reconstruct_abstract(work.get("abstract_inverted_index")) or ""
-    text_blob = (title + " " + abstract.lower()).strip()
+    # Whole words in one form, as fit_score.py compares topics: until 2026-12-25
+    # "AI" was found in "chain", and a typographic dash hid a match.
+    title = fit_score._words(work.get("title") or "")
+    abstract = fit_score._words(reconstruct_abstract(work.get("abstract_inverted_index")) or "")
 
-    matched = []
-    for kw in keywords:
-        if kw.lower() in text_blob:
-            matched.append(kw)
+    def found_in(keyword: str, *texts: list[str]) -> bool:
+        wanted = fit_score._words(keyword)
+        return bool(wanted) and any(fit_score.phrase_in(wanted, text) for text in texts)
+
+    matched = [kw for kw in keywords if found_in(kw, title, abstract)]
 
     keyword_score = 0.0
     if keywords:
         keyword_score = min(1.0, len(matched) / max(1, len(keywords) * 0.5)) * 0.60
         # Bonus for title hits
-        title_hits = sum(1 for kw in keywords if kw.lower() in title)
+        title_hits = sum(1 for kw in keywords if found_in(kw, title))
         if title_hits:
             keyword_score = min(0.60, keyword_score + 0.10 * title_hits)
 
