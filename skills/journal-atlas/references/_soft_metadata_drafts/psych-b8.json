@@ -34,12 +34,12 @@
    "experiential": {
     "review_time_months": "SciRev(n=3 reviews): 首輪審查平均 2.4 個月（10.3 週），總處理時間（含接受）平均 3.8 個月，即拒約 2 天，平均 2.0 輪審查。知乎文章泛稱『審稿週期約 4-5 個月』(無法追溯到具體個人投稿經驗貼，屬概括性描述非首手證言)。",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 顯示 50 位使用者評分 8.8/10，但『網友分享經驗』的審稿速度與接受率欄位為空白，無具體文字內容可摘錄。",
+    "acceptance_note": "LetPub 顯示 50 位使用者評分，但『網友分享經驗』的審稿速度與接受率欄位為空白，無具體文字內容可摘錄。",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
      "https://scirev.org/journal/clinical-psychology-review/ (SciRev, n=3 reviews)",
-     "http://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11340 (LetPub, score 8.8/10 from 50 raters, no free-text experience)",
+     "http://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11340 (LetPub, score from 50 raters, no free-text experience)",
      "https://zhuanlan.zhihu.com/p/2045498522552856909 (知乎 general listicle mentioning ~4-5 month cycle, not a first-hand submission account)"
     ]
    },
@@ -66,7 +66,7 @@
     "fabiaoji — 僅在搜尋結果中出現 fabiao.com 期刊資料頁連結，未含使用者投稿經驗文字，视为 0 first-hand results",
     "知乎 zhihu — 找到 1 篇泛用聽刊列表文章籠統提及『審稿週期約4-5個月』，非個人投稿第一手貼文，弱信號",
     "Reddit r/AskAcademia — site:reddit.com 搜尋 0 相關結果",
-    "LetPub — 找到期刊評分頁 (8.8/10, 50人評分) 但『網友分享經驗』審稿速度/接受率欄位為空，0 條具體文字經驗"
+    "LetPub — 找到期刊評分頁 (50人評分) 但『網友分享經驗』審稿速度/接受率欄位為空，0 條具體文字經驗"
    ],
    "issn": "0272-7358",
    "name": "Clinical Psychology Review",

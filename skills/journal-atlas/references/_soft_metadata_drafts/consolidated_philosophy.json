@@ -1021,7 +1021,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com — 搜尋「Business Ethics Quarterly 小木虫 投稿」僅返回SCI分區資訊網站(deeredit.com等)及一則不相關的2013年財經類期刊諮詢帖，未見BEQ專屬投稿討論串，實質0結果",
     "知乎 zhihu.com — 搜尋「Business Ethics Quarterly 审稿 知乎」未返回任何知乎專欄或問答直接討論BEQ審稿經驗，僅一則討論Journal of Business Ethics(不同期刊)的知乎專欄，BEQ本身0結果",
-    "fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字(2024:3.4, 2025:3.1, 2026:4.3)及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容",
+    "fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容",
     "LetPub letpub.com.cn — 期刊詳情頁明確顯示「同領域作者分享投稿經驗：共0條」，屬誠實0結果",
     "Reddit r/AskAcademia — 搜尋未找到任何具名討論BEQ審稿或投稿經驗的貼文，搜尋引擎僅返回維基百科及Cambridge官方頁面，0結果"
    ],
@@ -1614,7 +1614,7 @@
     "review_time_months": "官方審稿政策：無外審逕拒約 2 週內；送外審者編輯需於 6 週內做出建議（決審流程本身約 1.5 個月）。但 DOAJ 統計「投稿到刊出」平均為 26 週（約 6 個月），且 Daily Nous 留言（2021 前後）有作者反映「已接受一年多仍未刊出」的出版排隊延遲。兩者不矛盾：審稿快，但接受後排版/出刊有 backlog。",
     "desk_reject_pct": "約 2/3（期刊自述：約三分之二投稿在學門編輯內部審查階段即遭拒，未送外審）",
     "acceptance_note": "第三方指標網站 PJIP 標示 acceptance rate 9.06%、review speed 11 天，但方法論不透明、非期刊一手揭露，未直接採信為硬事實（見 blanks）。期刊一手資料僅揭露「送外審比例約 1/3」，未給出最終接受率數字。",
-    "reviewer_culture": "Daily Nous「Notably Good Experiences with Philosophy Journals」貼文留言區多位哲學學者稱 Ergo 為「the model journal」，讚賞其分散式學門編輯制度（審稿人具備該領域專業）、狀態全透明儀表板、投稿流程精簡；亦有人指出 3 天內收到逕拒決定的實例。同一討論串亦有人抱怨接受後出刊排隊過久。LetPub（中文學術社群）評分 3.7/5（50 人評分），但『同領域作者分享投稿經驗』欄位為 0 條，顯示中文圈缺乏第一手投稿敘事。",
+    "reviewer_culture": "Daily Nous「Notably Good Experiences with Philosophy Journals」貼文留言區多位哲學學者稱 Ergo 為「the model journal」，讚賞其分散式學門編輯制度（審稿人具備該領域專業）、狀態全透明儀表板、投稿流程精簡；亦有人指出 3 天內收到逕拒決定的實例。同一討論串亦有人抱怨接受後出刊排隊過久。LetPub（中文學術社群）有 50 人評分，但『同領域作者分享投稿經驗』欄位為 0 條，顯示中文圈缺乏第一手投稿敘事。",
     "signal_quality": 4,
     "sources": [
      "https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/",
@@ -1647,7 +1647,7 @@
    ],
    "cross_language_checked": [
     "muchong.com（小木虫）— 以「Ergo 哲学期刊 投稿 经验」檢索，僅得論壇分類頁與無關投稿經驗帖，0 筆 Ergo 專屬結果",
-    "letpub.com.cn（中文學術社群聚合站，補充小木虫類數據）— 有期刊條目（評分 3.7/5，50 人評分；審稿週期 26 週），但『同領域作者分享投稿經驗』欄位 0 條",
+    "letpub.com.cn（中文學術社群聚合站，補充小木虫類數據）— 有期刊條目（50 人評分；審稿週期 26 週），但『同領域作者分享投稿經驗』欄位 0 條",
     "zhihu.com（知乎）— 以「知乎 Ergo 哲学期刊 投稿」檢索，僅得哲學期刊總覽/清單類文章提及 Ergo 為 OA 期刊，無第一手投稿經驗回答",
     "reddit.com r/AskAcademia — 以 site:reddit.com 及一般關鍵字搜尋 Ergo 期刊投稿/審稿經驗，0 筆結果",
     "dailynous.com（英文哲學學界部落格，非題目原列但屬同類第一手英文論壇證據）— 找到多則第一手投稿經驗留言，補足英文圈證據"
@@ -4958,7 +4958,7 @@
     "reviewer_culture": null,
     "signal_quality": 0,
     "sources": [
-     "https://scirev.org/journal/philosophical-investigations/ — CHECKED BUT MISMATCHED: this SciRev page title reads 'Philosophical Investigations' but its 'About' text describes a different journal (Journal of Philosophical Investigations, University of Tabriz, Iran, est. 2007) — NOT the Wiley/British Wittgenstein Society journal (ISSN 0190-0536). Its numeric stats (88% accepted, 77% immediately rejected, IF 77.00) belong to that other journal and are discarded as not applicable. It also explicitly states 'No reviews have yet been submitted for this journal.'"
+     "https://scirev.org/journal/philosophical-investigations/ — CHECKED BUT MISMATCHED: this SciRev page title reads 'Philosophical Investigations' but its 'About' text describes a different journal (Journal of Philosophical Investigations, University of Tabriz, Iran, est. 2007) — NOT the Wiley/British Wittgenstein Society journal (ISSN 0190-0536). Its numeric stats (88% accepted, 77% immediately rejected) belong to that other journal and are discarded as not applicable. It also explicitly states 'No reviews have yet been submitted for this journal.'"
     ]
    },
    "cross_language_checked": [
@@ -5052,7 +5052,7 @@
     },
     {
      "field": "experiential.review_time_months",
-     "why": "SciRev 頁面存在但 0 則評論提交，所有指標顯示 'n/a'；Reddit r/AskAcademia 搜尋 0 筆相關結果；小木虫 muchong.com 搜尋無期刊專屬討論；知乎搜尋僅得中文核心期刊（《哲学研究》《哲学进展》）的通用投稿建議，與本刊無關；fabiaoji/fabiao.com.cn 找到一篇本 ISSN 專屬頁面，但內容評估為高度模板化 SEO 文章（選題、文獻回顧、寫作要求等通用建議），且不同片段對 impact factor 的數字互相矛盾（0.5 vs 3.6），無具體審稿時長數據，判定不可信。"
+     "why": "SciRev 頁面存在但 0 則評論提交，所有指標顯示 'n/a'；Reddit r/AskAcademia 搜尋 0 筆相關結果；小木虫 muchong.com 搜尋無期刊專屬討論；知乎搜尋僅得中文核心期刊（《哲学研究》《哲学进展》）的通用投稿建議，與本刊無關；fabiaoji/fabiao.com.cn 找到一篇本 ISSN 專屬頁面，但內容評估為高度模板化 SEO 文章（選題、文獻回顧、寫作要求等通用建議），且不同片段對 impact factor 的數字互相矛盾，無具體審稿時長數據，判定不可信。"
     },
     {
      "field": "experiential.desk_reject_pct",
@@ -5070,7 +5070,7 @@
    "cross_language_checked": [
     "SciRev (scirev.org/journal/philosophical-papers/) — 0 則評論提交；所有量化欄位（首輪審稿時長、總處理時間、立即拒絕決定時間、接受率、平均審稿報告數）皆為 'n/a'；平台註明編輯尚未填寫期刊 aims/scope 資訊",
     "小木虫 muchong.com — WebSearch 查詢『\"Philosophical Papers\" 期刊 投稿 審稿 小木虫』回傳 0 筆與本刊相關結果（僅出現英文/中文其他哲學期刊投稿指南，未涉及 muchong.com 實際內容）",
-    "fabiaoji/fabiao.com.cn — 找到一篇專屬本 ISSN 的頁面 (fabiao.com.cn/sci/05568641/48.html)；評估為高度模板化 SEO 投稿建議文（選題、文獻回顧、寫作要求等），impact factor 數字自相矛盾（0.5 對 3.6），無具體審稿時長/接受率/退稿率數據，判定對 experiential 事實不可信",
+    "fabiaoji/fabiao.com.cn — 找到一篇專屬本 ISSN 的頁面 (fabiao.com.cn/sci/05568641/48.html)；評估為高度模板化 SEO 投稿建議文（選題、文獻回顧、寫作要求等），impact factor 數字自相矛盾，無具體審稿時長/接受率/退稿率數據，判定對 experiential 事實不可信",
     "知乎 zhihu.com — WebSearch 查詢『期刊名 + 知乎 + 投稿』僅回傳中文核心期刊（《哲学研究》《哲学进展》）通用討論與期刊列表整理文，未見任何針對本刊（T&F Philosophical Papers）的第一手貼文",
     "Reddit r/AskAcademia — WebSearch 查詢『期刊名 + reddit + AskAcademia + review time/acceptance』回傳 0 筆結果"
    ],
@@ -6892,7 +6892,7 @@
     "muchong.com (小木蟲): search surfaced only the general '论文投稿' board listing page, no BJPS-specific thread found - 0 first-hand results",
     "zhihu.com (知乎): search surfaced only generic 'how to submit to philosophy journals' articles and journal-directory list posts; one hit contained a mismatched/incorrect ISSN and submission URL for what appears to be a different journal and was discarded - 0 usable first-hand results",
     "reddit.com r/AskAcademia: search returned no journal-specific threads - 0 results",
-    "letpub.com.cn (Chinese SCI-journal aggregator, cross-checked as closest Chinese first-hand-experience proxy beyond the mandated list): returned quantitative review-speed (>12 weeks) and a rating (7.1/10) but explicitly disclosed 0 shared author submission experiences underlying its qualitative 'easy acceptance' label",
+    "letpub.com.cn (Chinese SCI-journal aggregator, cross-checked as closest Chinese first-hand-experience proxy beyond the mandated list): returned quantitative review-speed (>12 weeks) and a rating but explicitly disclosed 0 shared author submission experiences underlying its qualitative 'easy acceptance' label",
     "SciRev: yielded quantitative first-round (~3.1 mo) and total (~4.7 mo) review times and avg. 2.5 review reports, though two separate extractions of the same page gave slightly inconsistent first-round figures (3.1 mo vs. ~4.1 mo/18 weeks)"
    ],
    "overall_signal_quality": 2,
@@ -7216,7 +7216,7 @@
     },
     {
      "field": "experiential.review_time_months, desk_reject_pct, acceptance_note, reviewer_culture",
-     "why": "SciRev 查無此刊條目（0 reviews）；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 跨語言搜尋均無任何第一手投稿經驗討論——此為小眾人文哲學季刊（IF 0.21, SJR 0.149, 每年僅出四期少量文章），投稿人基數小，論壇討論量近乎不存在，非查證疏漏。"
+     "why": "SciRev 查無此刊條目（0 reviews）；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 跨語言搜尋均無任何第一手投稿經驗討論——此為小眾人文哲學季刊（SJR 0.149, 每年僅出四期少量文章），投稿人基數小，論壇討論量近乎不存在，非查證疏漏。"
     }
    ],
    "overall_signal_quality": 1,
@@ -8022,7 +8022,7 @@
     "sources": [
      "https://apasurvey.philx.org/journals/1031 (APA Journal Survey Project, crowdsourced first-hand submission data, n=99)",
      "https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/ (first-hand author comments, English-language academic community)",
-     "https://onlinelibrary.wiley.com/journal/20416962 (publisher-reported official metrics: 12% acceptance rate, 69-day median first decision, CiteScore 1.4, Journal Impact Factor 0.6)"
+     "https://onlinelibrary.wiley.com/journal/20416962 (publisher-reported official metrics: 12% acceptance rate, 69-day median first decision, CiteScore 1.4)"
     ]
    },
    "blanks": [

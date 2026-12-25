@@ -180,7 +180,7 @@
    "experiential": {
     "review_time_months": "SciRev aggregate (based on only 3 submitted reviews total, small sample): average total handling time ~1.7-1.9 months; average review time (first round) ~1.7-1.9 months (the two SciRev-derived pulls in this session gave slightly inconsistent 1.7/1.9 labeling for handling vs review time, both from the same page — treat as approximate, not precise); average first review round ~10.9 weeks per one query; average 1.7 review rounds; average ~2.0 reports per round.",
     "desk_reject_pct": null,
-    "acceptance_note": "No acceptance-rate or desk-reject figures found on SciRev, 科研通(ablesci), or ifabiao — those fields showed blank/\"--\" placeholders where user-submitted data would go. One Chinese aggregator note (via search snippet, unverified original source) mentioned the journal has slipped from JCR Tier 1 to Tier 2 in recent years and that editors reportedly give constructive feedback even on rejected manuscripts, but this could not be traced to a specific first-hand post to quote/verify.",
+    "acceptance_note": "No acceptance-rate or desk-reject figures found on SciRev, 科研通(ablesci), or ifabiao — those fields showed blank/\"--\" placeholders where user-submitted data would go. One Chinese aggregator note (via search snippet, unverified original source) mentioned the journal has slipped a JCR tier in recent years and that editors reportedly give constructive feedback even on rejected manuscripts, but this could not be traced to a specific first-hand post to quote/verify.",
     "reviewer_culture": null,
     "sources": [
      "https://scirev.org/journal/consciousness-and-cognition/",
@@ -192,7 +192,7 @@
    },
    "cross_language_checked": [
     "小木虫 muchong.com: no dedicated thread located for this journal in this pass (search surfaced only the general submission subforum, not journal-specific posts) — 0 usable results",
-    "知乎 zhihu.com: found one relevant question thread (zhihu.com/question/50893581) asking about journal tier/quartile, but WebFetch returned HTTP 403 and content could not be retrieved directly; a search-snippet paraphrase suggested the journal moved from JCR Tier 1 to Tier 2 and that editors give feedback even on rejections, but this is unverified/second-hand and not quoted as fact",
+    "知乎 zhihu.com: found one relevant question thread (zhihu.com/question/50893581) asking about journal tier/quartile, but WebFetch returned HTTP 403 and content could not be retrieved directly; a search-snippet paraphrase suggested the journal moved down a JCR tier and that editors give feedback even on rejections, but this is unverified/second-hand and not quoted as fact",
     "科研通 ablesci.com: journal page exists but the user-experience fields for review time and acceptance rate were explicitly blank (no submitted data) — 0 results",
     "ifabiao.com (Chinese SCI aggregator, used in place of/alongside fabiaoji): journal page exists but '平均审稿速度' (avg review speed) field showed '--' i.e. no data — 0 results",
     "Reddit r/AskAcademia: search did not surface any thread specifically discussing this journal — 0 results"
@@ -531,7 +531,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com — 未直接搜到小木虫論壇原生討論串(搜尋結果導向科研通/LetPub/知乎等其他中文平台,視為同層級中文社群來源替代)",
     "科研通 ablesci.com — 有結果:審稿速度『較慢,6-12週』、『多是約稿』",
-    "LetPub — 有結果:速度評分7.0/10,綜合評分9.3/10,審稿週期6-12週,聲譽10.0",
+    "LetPub — 有結果:有評分,審稿週期6-12週",
     "知乎 zhihu — 有結果(zhuanlan.zhihu.com/p/572652434):期刊介紹+審稿速度6-12週+多為邀稿,無具體審稿人風格描述",
     "Reddit r/AskAcademia — 0 results,未找到任何相關討論串"
    ],
