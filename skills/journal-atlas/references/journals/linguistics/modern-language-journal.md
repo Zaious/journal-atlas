@@ -52,7 +52,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | 13 days (median, 2025); the page does not say whether rejections without review are included ([source](https://onlinelibrary.wiley.com/journal/15404781/journal-metrics), read 2026-12-22) | |
 | **Time to first review** | Usually three to four months for papers that go to review ([source](https://onlinelibrary.wiley.com/page/journal/15404781/homepage/forauthors.html), read 2026-12-22) | |
-| **Time to acceptance (total)** | The page prints 3 days from submission to acceptance (median, 2025), which does not fit the journal's own estimate of three to four months for a decision ([source 1](https://onlinelibrary.wiley.com/journal/15404781/journal-metrics); [source 2](https://onlinelibrary.wiley.com/page/journal/15404781/homepage/forauthors.html), read 2026-12-22) | |
+| **Time to acceptance (total)** | Not usable: the page prints 3 days from submission to acceptance (median, 2025), which does not fit the journal's own estimate of three to four months for a decision ([source 1](https://onlinelibrary.wiley.com/journal/15404781/journal-metrics); [source 2](https://onlinelibrary.wiley.com/page/journal/15404781/homepage/forauthors.html), read 2026-12-22) | |
 | **Time to publication (after acceptance)** | 58 days (median, 2025) ([source](https://onlinelibrary.wiley.com/journal/15404781/journal-metrics), read 2026-12-22) | |
 
 ### Publication Frequency

@@ -55,7 +55,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | 8 days (median, "submission to first decision"), publisher-reported on https://link.springer.com/journal/42438, retrieved 2026-11-23 | The page does not state the period or whether desk rejections are included |
 | **Time to first review** | Blank. No separate figure on the pages read | |
-| **Time to acceptance (total)** | SciRev, n = 1 review (one accepted manuscript): first review round 2.0 weeks, total handling time 3.6 weeks, 1 review report, outcome accepted (https://scirev.org/reviews/postdigital-science-and-education/, retrieved 2026-11-23). One report is not a distribution | Single first-hand report |
+| **Time to acceptance (total)** | Not estimated, because only one report exists. SciRev, n = 1 review (one accepted manuscript): first review round 2.0 weeks, total handling time 3.6 weeks, 1 review report, outcome accepted (https://scirev.org/reviews/postdigital-science-and-education/, retrieved 2026-11-23). One report is not a distribution | Single first-hand report |
 | **Time to publication (after acceptance)** | Blank. No source read | |
 
 ### Publication Frequency
