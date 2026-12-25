@@ -106,7 +106,7 @@
 |--------|--------|
 | **Model** | Full OA for research articles ([source](https://www.cambridge.org/core/journals/utilitas/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax ([source](https://www.cambridge.org/core/journals/utilitas/information/author-instructions/fees-and-pricing), read 2026-12-22) |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Agreements between Cambridge and the corresponding author's institution cover the full fee in most cases; Cambridge's Open Equity Initiative pays for corresponding authors from over 100 low- and middle-income countries; any other corresponding author of a research article can request a discount or a full waiver after acceptance ([source](https://www.cambridge.org/core/journals/utilitas/information/journal-policies/open-access-options), read 2026-12-25) |
 
 ---
 
@@ -250,3 +250,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule corrected from the journal's instructions: no titled statement is asked for, and the publisher's AI section is on the journal's page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Agreements and fee waivers added from the publisher's page. | @Zaious (AI-assisted) |
