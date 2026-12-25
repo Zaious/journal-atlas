@@ -157,6 +157,10 @@ class Paper:
     # "Embodied and Extended Cognition"). Set by expand_topics(), which the
     # command line and the website call before they score.
     topic_aliases: dict[str, list[str]] = field(default_factory=dict)
+    # Those of topic_aliases that were found by keyword although the author's own
+    # word stands in some topic names: related, but not the subject itself, so
+    # they count LOOSE_MATCH of a full match. Set by expand_topics().
+    loose_aliases: dict[str, list[str]] = field(default_factory=dict)
     # What to do with venues that take English and other languages. Only the
     # user's own statement may change it from "include".
     multilingual_venues: str = "include"  # include / last / exclude
@@ -1315,12 +1319,48 @@ def _extract_irb_strictness(content: str) -> Optional[str]:
 CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uac00-\ud7af]")
 
 
+# Forms that no ending rule gives, and British spellings of words in the topic
+# names. "nursing" is here because OpenAlex names the field by the work and
+# authors name it by the people; -ing is not cut in general ("learning",
+# "meaning" and "housing" are not "learn", "mean" and "house").
+_WORD_FORMS = {
+    "children": "child", "women": "woman", "men": "man", "people": "person", "lives": "life", "selves": "self",
+    "wives": "wife", "mice": "mouse", "analyses": "analysis", "crises": "crisis", "theses": "thesis",
+    "hypotheses": "hypothesis", "diagnoses": "diagnosis", "psychoses": "psychosis", "syntheses": "synthesis",
+    "criteria": "criterion", "phenomena": "phenomenon", "curricula": "curriculum", "indices": "index",
+    "matrices": "matrix", "viruses": "virus", "statuses": "status", "campuses": "campus", "biases": "bias",
+    "movies": "movie", "cookies": "cookie", "calories": "calorie", "selfies": "selfie", "headaches": "headache",
+    "series": "series", "species": "species", "news": "news", "lens": "lens",
+    "behaviour": "behavior", "behavioural": "behavioral", "colour": "color", "labour": "labor",
+    "neighbourhood": "neighborhood", "tumour": "tumor", "humour": "humor", "ageing": "aging",
+    "modelling": "modeling", "counselling": "counseling", "programme": "program", "centre": "center",
+    "defence": "defense", "paediatric": "pediatric", "paediatrics": "pediatric", "judgement": "judgment",
+    "nursing": "nurse", "banking": "bank", "parenting": "parent", "engineer": "engineering",
+    "adolescence": "adolescent",
+}
+
+
+def _word(w: str) -> str:
+    """One lower-case word without its plural ending or its other spelling."""
+    if w in _WORD_FORMS:
+        return _WORD_FORMS[w]
+    if len(w) > 4 and w.endswith("ies"):
+        w = w[:-3] + "y"
+    elif len(w) > 4 and w.endswith(("sses", "ches", "shes", "xes")):
+        w = w[:-2]
+    elif len(w) > 3 and w.endswith("s") and not w.endswith(("ss", "us", "is")):
+        w = w[:-1]
+    if w.endswith("isation"):
+        w = w[:-7] + "ization"
+    return _WORD_FORMS.get(w, w)
+
+
 def _words(text: str) -> list[str]:
-    """Lower-case words, plural -s removed: "Older Adults" -> [older, adult].
-    Every Chinese, Japanese or Korean character is a word of its own, because
-    those scripts put no space between words."""
-    return [w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith(("ss", "us", "is")) else w
-            for w in re.findall(rf"{CJK.pattern}|(?:(?!{CJK.pattern})[^\W_])+", text.lower())]
+    """Lower-case words in one form: "Older Adults" -> [older, adult], and
+    "families" is "family" (until 2026-12-25 it was a word of its own, which no
+    venue had). Every Chinese, Japanese or Korean character is a word of its
+    own, because those scripts put no space between words."""
+    return [_word(w) for w in re.findall(rf"{CJK.pattern}|(?:(?!{CJK.pattern})[^\W_])+", text.lower())]
 
 
 def phrase_in(needle: list[str], haystack: list[str]) -> bool:
@@ -2210,11 +2250,16 @@ def score_topic_density(paper: Paper, journal: dict[str, Any]) -> Optional[float
 
     listed_words = [(_words(topic), score) for topic, score in rows]
 
-    def best(paper_topic: str) -> float:
-        """The best row for the topic as written, or for a name it stands for."""
-        wanted = [_words(name) for name in (paper_topic, *paper.topic_aliases.get(paper_topic, ()))]
+    def best_of(names: list[str]) -> float:
+        wanted = [_words(name) for name in names]
         return max((score for topic, score in listed_words
                     if any(phrase_in(w, topic) or phrase_in(topic, w) for w in wanted)), default=0.0)
+
+    def best(paper_topic: str) -> float:
+        """The best row for the topic as written, or for a name it stands for."""
+        loose = paper.loose_aliases.get(paper_topic, [])
+        close = [name for name in paper.topic_aliases.get(paper_topic, ()) if name not in loose]
+        return max(best_of([paper_topic, *close]), LOOSE_MATCH * best_of(loose))
 
     # A paper topic that matches none of the listed topics scores 0; that is
     # evidence the venue's main topics do not include it.
@@ -2561,6 +2606,16 @@ TOPIC_WORDS_PATH = Path(__file__).resolve().parents[1] / "references" / "topic_w
 _JOINING_WORDS = frozenset("a an and at by for from in of on or the to with".split())
 
 
+# A topic name that fewer venues than this list may be an accident of wording, so
+# the keywords are searched too.
+FEW_VENUES = 10
+# With fewer venues than this, the topic names that hold the word are no guide at all.
+ACCIDENTAL_VENUES = 5
+LOOSE_MATCH = 0.5
+# So many of a topic's 25 keywords or so hold the author's word when the topic is about it.
+KEYWORDS_AROUND = 3
+
+
 def load_topic_words() -> dict[str, Any]:
     """{"synonyms": {phrase: [names]}, "topics": {topic name: "keyword; ..."}},
     empty when the file is not there: matching by name still works then."""
@@ -2584,15 +2639,20 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
     """Find what the paper's own words are called in the entries.
 
     Sets paper.topic_aliases and returns, for every topic of the paper,
-    {"read_as": topic names used as well, "nearest": suggestions}. A word that
-    stands in a topic name needs nothing. Otherwise the topics that have it as
-    an OpenAlex keyword are used: those with exactly that keyword, else those
-    with a longer one around it. Topic names that hold all the words in another
-    order are used too: "philosophy of education" stands for "Pragmatism in
-    Philosophy and Education". "nearest" is filled only when no venue matches.
+    {"read_as": topic names used as well, "nearest": suggestions, "venues": how
+    many venues list it}. A word that stands in the topic names of FEW_VENUES
+    venues needs nothing. Otherwise the topics that have it as an OpenAlex
+    keyword are used as well: those with exactly that keyword, else those with a
+    longer one around it. Until 2026-12-25 a single direct match switched this
+    off, and "women" stood for two venues. When ACCIDENTAL_VENUES or more list the
+    word itself, the topics found by keyword are kept below them
+    (paper.loose_aliases): "nursing" also finds medical ethics. Topic names that hold all the words in
+    another order are used too: "philosophy of education" stands for "Pragmatism
+    in Philosophy and Education". "nearest" is filled only when no venue matches.
     """
     words = load_topic_words() if words is None else words
-    names = {name: _words(name) for journal in journals for name in topic_rows(journal)}
+    listings = [set(topic_rows(journal)) for journal in journals]
+    names = {name: _words(name) for listing in listings for name in listing}
     synonyms = {" ".join(_words(key)): value for key, value in words["synonyms"].items()}
     keywords = {name: [_words(k) for k in words["topics"].get(name, "").split(";")] for name in names}
 
@@ -2600,21 +2660,37 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
         wanted = _words(phrase)
         return [name for name, listed in names.items() if phrase_in(wanted, listed) or phrase_in(listed, wanted)]
 
+    def venues(found: list[str]) -> int:
+        return sum(not listing.isdisjoint(found) for listing in listings)
+
     report = {}
     for topic in paper.topics:
         wanted = _words(topic)
         direct = named(topic)
         read_as = [name for phrase in synonyms.get(" ".join(wanted), []) for name in named(phrase)]
-        if not direct and not read_as:
-            read_as = [name for name in names if wanted in keywords[name]]
-        if not direct and not read_as and len(wanted) > 1:
-            read_as = [name for name in names if any(phrase_in(wanted, k) for k in keywords[name])]
+        # One venue is asked about at a time by query_calls.py: there "few" is none.
+        few = min(FEW_VENUES, len(journals))
+        established = venues(direct + read_as) >= ACCIDENTAL_VENUES
+        by_keyword: list[str] = []
+        if venues(direct + read_as) < few:
+            by_keyword = [name for name in names if wanted in keywords[name]]
+        if venues(direct + read_as + by_keyword) < few and wanted:
+            # A longer keyword around one word says little; several do.
+            needed = 1 if len(wanted) > 1 and not direct else KEYWORDS_AROUND
+            by_keyword += [name for name in names
+                           if sum(phrase_in(wanted, k) for k in keywords[name]) >= needed]
+        loose = sorted(set(by_keyword) - set(direct) - set(read_as)) if established else []
+        read_as += by_keyword
         subject = set(wanted) - _JOINING_WORDS
         if not direct and len(subject) > 1:
             read_as += [name for name, listed in names.items() if subject <= set(listed)]
+            if not read_as:
+                read_as = [name for name in names if any(subject <= set(k) for k in keywords[name])]
         read_as = sorted(set(read_as) - set(direct))
         if read_as:
             paper.topic_aliases[topic] = read_as
+        if loose:
+            paper.loose_aliases[topic] = loose
         nearest: list[str] = []
         if not direct and not read_as:
             def closeness(name: str) -> tuple[int, float]:
@@ -2622,14 +2698,20 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
                 return (len(set(wanted) & about),
                         difflib.SequenceMatcher(None, topic.lower(), name.lower()).ratio())
             nearest = sorted(names, key=closeness, reverse=True)[:3]
-        report[topic] = {"read_as": read_as, "nearest": nearest, "matches": bool(direct or read_as)}
+        report[topic] = {"read_as": read_as, "loose": loose, "nearest": nearest, "matches": bool(direct or read_as),
+                         "venues": venues(direct + read_as)}
     return report
 
 
 def topic_messages(report: dict[str, dict[str, Any]]) -> list[str]:
     """expand_topics()'s report in sentences."""
-    lines = [f'"{topic}" read as: {"; ".join(found["read_as"])}'
-             for topic, found in report.items() if found["read_as"]]
+    lines = []
+    for topic, found in report.items():
+        close = [name for name in found["read_as"] if name not in found.get("loose", ())]
+        if close:
+            lines.append(f'"{topic}" read as: {"; ".join(close)}')
+        if found.get("loose"):
+            lines.append(f'"{topic}" also looked for, at half the marks, in: {"; ".join(found["loose"])}')
     unmatched = [topic for topic, found in report.items() if not found["matches"]]
     if unmatched:
         lines.append(f"WARNING: no venue lists {len(unmatched)} of the {len(report)} topics, so every venue "

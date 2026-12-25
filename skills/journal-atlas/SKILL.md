@@ -150,7 +150,9 @@ read each word.
    one is far down with no topic match, the words missed its topics: take topic
    names from its Subject Density table, run again, and tell the user you did.
 2. Read the "read as" lines. A topic without a line stands in the topic names as
-   it is. If a reading misses the paper's meaning, pass a better topic name
+   it is; singular, plural and British spellings count as one word. "also looked
+   for, at half the marks" names topics that only have the word among their
+   keywords. If a reading misses the paper's meaning, pass a better topic name
    instead.
 3. If the script warns that a topic matches no venue, use one of the suggested
    names or a name from `references/topic_words.json` (search that file, do not
