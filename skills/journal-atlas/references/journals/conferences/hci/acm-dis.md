@@ -2,7 +2,7 @@
 
 # ACM DIS (Designing Interactive Systems)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-18–2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -21,7 +21,7 @@
 | **Series ID** | ISBN (electronic) 979-8-4007-2563-0 (DIS '26 proceedings) — third-party (university research portal) ([source](https://research.tue.nl/p/en/publications/my-reality-or-yours-the-role-of-chatbots-in-reflecting-on-reality), read 2026-12-18) |
 | **Founded** | 1995 |
 | **URL** | https://dis.acm.org/ |
-| **Author / Submission Guidelines** | https://dis.acm.org/2026/calls/papers/ |
+| **Author / Submission Guidelines** | https://dis.acm.org/2027/call-for-papers/ |
 | **Society / Association** | ACM SIGCHI |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -66,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind: external reviewers do not know the authors and authors do not know the external reviewers; each paper gets 3 detailed reviews (two external reviewers and the 2AC), a 1AC meta-review and a program-committee decision (DIS 2026) ([source](https://dis.acm.org/2026/papers/), read 2026-12-18) |
+| **Type** | Double-blind: external reviewers do not know the authors; each paper gets three detailed reviews, from the secondary Associate Chair and two external reviewers (DIS 2027) ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
 | **Typical R+R rounds** | Single decision |
@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
-| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide rate, read on the UMAP 2027 page; this conference's own page gives no 2027 figure yet |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 rate); none when the corresponding author is at an ACM Open institution ([source 1](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25; [source 2](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
 ---
@@ -109,7 +109,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | No page limit; typical submissions about 7,000–8,000 words; above 12,000 or below 4,000 words are considered for desk rejection (DIS 2026) ([source](https://dis.acm.org/2026/papers/), read 2026-12-18) |
+| **Word limit** | No page limit; typical submissions about 7,000–8,000 words; above 12,000 or below 4,000 words are considered for desk rejection (DIS 2027) ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25) |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
@@ -204,9 +204,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | DIS 2026: abstract 9 January 2026; papers and pictorials 19 January 2026 (mid-January, repeated for DIS 2027) ([source](https://dis.acm.org/2026/papers/), read 2026-12-18) |
+| **Submission deadline pattern** | DIS 2027: title and abstract 11 January 2027; papers and pictorials 18 January 2027 (AoE) ([source 1](https://dis.acm.org/2027/call-for-papers/); [source 2](https://dis.acm.org/2027/pictorials/), read 2026-12-25) |
 | **Acceptance rate (recent year)** | 21% (248 of 1,154, DIS 2026) — third-party (university news page) ([source](https://www.vis.uni-stuttgart.de/en/news/news/DIS-2026-Honorable-Mention-Award-00001/), read 2026-12-18) |
-| **Notification timeline** | ~12 weeks |
+| **Notification timeline** | 19 March 2027, two months after the paper deadline (DIS 2027) ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25) |
 | **Camera-ready deadline** | ~5 weeks |
 | **Rebuttal allowed?** | *(pending)* |
 
@@ -216,14 +216,14 @@
 |--------|--------|
 | **PC Structure** | PC chairs + ACs + reviewers |
 | **Track / Subcommittee structure** | Design-research focused; no formal subcommittees |
-| **Reviewer count per paper** | 3 detailed reviews: two external reviewers and the 2AC, plus a 1AC meta-review (DIS 2026) ([source](https://dis.acm.org/2026/papers/), read 2026-12-18) |
+| **Reviewer count per paper** | Three detailed reviews: the secondary Associate Chair and two external reviewers (DIS 2027) ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25) |
 | **Meta-review process** | AC writes recommendation |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | *(stated in words: see Format > Word limit)* |
+| **Page limit (submission)** | *(stated in words: see Format > Word limit)*; pictorials up to 12 pages, references excluded (DIS 2027) ([source](https://dis.acm.org/2027/pictorials/), read 2026-12-25) |
 | **Page limit (camera-ready)** | Same |
 | **Format requirements** | ACM single-column |
 | **Supplementary material** | Allowed |
@@ -234,7 +234,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind (DIS 2026) ([source](https://dis.acm.org/2026/papers/), read 2026-12-18) |
+| **Anonymization** | Double-blind (DIS 2027) ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25) |
 | **Author response (rebuttal)** | 5000-character |
 | **Discussion phase** | Yes |
 | **Re-submission policy** | New submission to next DIS cycle |
@@ -245,7 +245,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | Abstract 9 January 2026; papers and pictorials 19 January 2026 ([source](https://dis.acm.org/2026/papers/), read 2026-12-18) |  | 13–17 June 2026 ([source](https://dis.acm.org/2026/), read 2026-12-18) | Singapore ([source](https://dis.acm.org/2026/), read 2026-12-18) |
-| 2027 |  |  | 28 June – 2 July 2027 ([source](https://dis.acm.org/2027/), read 2026-12-18) | Stockholm, Sweden ([source](https://dis.acm.org/2027/), read 2026-12-18) |
+| 2027 | Title and abstract 11 January 2027; papers and pictorials 18 January 2027 ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25) | 19 March 2027 ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25) | 28 June – 2 July 2027 ([source](https://dis.acm.org/2027/), read 2026-12-18) | Stockholm, Sweden ([source](https://dis.acm.org/2027/), read 2026-12-18) |
 
 ---
 
@@ -286,3 +286,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 898 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the DIS 2027 calls for papers and pictorials: deadlines, link to the call, length, reviews, notification, open access price. | @Zaious (AI-assisted) |

@@ -24,7 +24,7 @@ psychiatry, nursing and digital health, and physics has
 <!--n:entries_physics-->3<!--/n-->. A handful of entries cannot say what a field's mid-tier looks like, and a
 recommendation drawn from them is a lead to check, not a ranking.
 
-Still at **zero**: **chemistry, mathematics and the earth sciences**, law
+Still at **zero**: **chemistry, the earth sciences, and mathematics beyond mathematics education**, law
 (apart from two journals on law and technology), and engineering outside robotics
 and industrial engineering. **Software engineering is at zero too**: no journal and
 no conference of that field has an entry. A few entries list it as a side topic, such
@@ -58,7 +58,7 @@ Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.p
 
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->749<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->770<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See

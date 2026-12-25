@@ -51,6 +51,10 @@ Checks:
  10. **No long quotations.** A quotation of 200 characters or more fails.
      Summarise the source in your own words, link it, and quote only the
      few words that have to be exact.
+ 11. **No local drive path.** A path on somebody's own drive names a folder
+     that no reader has. Checked in every text file git tracks, not only in
+     entries, and only when no paths are given. Folders that every Windows
+     machine has (Windows, Program Files) pass.
 
 Usage:
     python lint_content.py [--json] [paths...]
@@ -63,6 +67,7 @@ import glob
 import json
 import os
 import re
+import subprocess
 import sys
 
 for _s in (sys.stdout, sys.stderr):
@@ -576,6 +581,42 @@ CHECKS = [check_uncited_high_scores, check_tier1_placeholders,
           check_no_impact_factor_figures, check_no_long_quotations]
 
 
+# --- Check 11: no local drive paths, in any tracked file
+
+REPO_ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
+# A capital drive letter and at least two names, with either slash, single or
+# doubled as in JSON. A single name is left alone: a letter, a colon and a
+# slash also turn up in regular expressions and shorthand.
+_DRIVE_PATH = re.compile(
+    r"(?<![A-Za-z0-9])[A-Z]:(?:\\{1,2}|/)(?!Windows\b|Program Files)"
+    r"[A-Za-z0-9_.][^\s`\"'<>|*?:\\/]*(?:\\{1,2}|/)[A-Za-z0-9_.]")
+
+
+def check_no_local_paths(content: str) -> list[str]:
+    """No path on somebody's own drive. The message gives the line, not the path."""
+    return [f"line {n}: local drive path — write it relative to the repository"
+            for n, line in enumerate(content.splitlines(), 1) if _DRIVE_PATH.search(line)]
+
+
+def lint_local_paths(root: str = REPO_ROOT) -> dict[str, list[str]]:
+    """The check above over every text file git tracks; {path from root: problems}.
+    Empty outside a git checkout."""
+    try:
+        listed = subprocess.run(["git", "ls-files", "-z"], cwd=root, capture_output=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+    results = {}
+    for rel in filter(None, listed.decode("utf-8").split("\0")):
+        try:
+            with open(os.path.join(root, rel), encoding="utf-8") as f:
+                problems = check_no_local_paths(f.read())
+        except (OSError, UnicodeDecodeError):
+            continue  # deleted in the working copy, or not text
+        if problems:
+            results[rel] = problems
+    return results
+
+
 def lint_file(path: str) -> list[str]:
     content = open(path, encoding="utf-8").read()
     violations = []
@@ -626,6 +667,8 @@ def main() -> int:
         violations = lint_file(path)
         if violations:
             results[relkey(path)] = violations
+    if not args.paths:
+        results.update(lint_local_paths())  # keys start at the repository's root, so none collide
 
     if args.update_baseline:
         baseline = {key: len(v) for key, v in results.items()}

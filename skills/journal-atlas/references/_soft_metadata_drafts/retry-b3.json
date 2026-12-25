@@ -138,7 +138,7 @@
    },
    "cross_language_checked": [
     "小木虫 muchong.com: 有多筆相關討論串(t-3357264, t-5654182, 期刊點評頁jid=6040),涵蓋審稿速度分歧、桌拒個案、編輯溝通延遲、'不建議忙碌者投稿'評語",
-    "知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區/JCR Q3/影響因子2.1+),及LaTeX模板討論串,未見詳細審稿經驗長文",
+    "知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區),及LaTeX模板討論串,未見詳細審稿經驗長文",
     "fabiaoji: 未執行獨立查詢(WebSearch未返回該站專屬結果,受限於搜尋引擎覆蓋),此來源留白",
     "Reddit r/AskAcademia: site:reddit.com 搜尋 0 筆相關結果,確認無可用討論"
    ],
@@ -465,7 +465,7 @@
     },
     {
      "field": "reviewer_culture",
-     "why": "No first-hand forum post (小木虫/知乎/Reddit r/AskAcademia) describing actual reviewer tone, comment style, or revision-round count was found. Zhihu surfaced two article titles that looked possibly relevant ('Springer旗下綜合類期刊！國人友好...1個月可錄', '影響因子為4+，中科院3區，國人發文佔比較高') but WebFetch was blocked with HTTP 403 both times and journal identity could not be confirmed from title alone, so these were excluded rather than guessed at. 小木虫 (muchong.com) targeted search returned no on-site thread, only third-party mirrors of LetPub/gwyoo data. Reddit r/AskAcademia search returned zero relevant threads."
+     "why": "No first-hand forum post (小木虫/知乎/Reddit r/AskAcademia) describing actual reviewer tone, comment style, or revision-round count was found. Zhihu surfaced two article titles that looked possibly relevant ('Springer旗下綜合類期刊！國人友好...1個月可錄', '中科院3區，國人發文佔比較高') but WebFetch was blocked with HTTP 403 both times and journal identity could not be confirmed from title alone, so these were excluded rather than guessed at. 小木虫 (muchong.com) targeted search returned no on-site thread, only third-party mirrors of LetPub/gwyoo data. Reddit r/AskAcademia search returned zero relevant threads."
     },
     {
      "field": "ai_policy journal-specific override",
@@ -763,7 +763,7 @@
     "review_time_months": "官方審稿政策：無外審逕拒約 2 週內；送外審者編輯需於 6 週內做出建議（決審流程本身約 1.5 個月）。但 DOAJ 統計「投稿到刊出」平均為 26 週（約 6 個月），且 Daily Nous 留言（2021 前後）有作者反映「已接受一年多仍未刊出」的出版排隊延遲。兩者不矛盾：審稿快，但接受後排版/出刊有 backlog。",
     "desk_reject_pct": "約 2/3（期刊自述：約三分之二投稿在學門編輯內部審查階段即遭拒，未送外審）",
     "acceptance_note": "第三方指標網站 PJIP 標示 acceptance rate 9.06%、review speed 11 天，但方法論不透明、非期刊一手揭露，未直接採信為硬事實（見 blanks）。期刊一手資料僅揭露「送外審比例約 1/3」，未給出最終接受率數字。",
-    "reviewer_culture": "Daily Nous「Notably Good Experiences with Philosophy Journals」貼文留言區多位哲學學者稱 Ergo 為「the model journal」，讚賞其分散式學門編輯制度（審稿人具備該領域專業）、狀態全透明儀表板、投稿流程精簡；亦有人指出 3 天內收到逕拒決定的實例。同一討論串亦有人抱怨接受後出刊排隊過久。LetPub（中文學術社群）評分 3.7/5（50 人評分），但『同領域作者分享投稿經驗』欄位為 0 條，顯示中文圈缺乏第一手投稿敘事。",
+    "reviewer_culture": "Daily Nous「Notably Good Experiences with Philosophy Journals」貼文留言區多位哲學學者稱 Ergo 為「the model journal」，讚賞其分散式學門編輯制度（審稿人具備該領域專業）、狀態全透明儀表板、投稿流程精簡；亦有人指出 3 天內收到逕拒決定的實例。同一討論串亦有人抱怨接受後出刊排隊過久。LetPub（中文學術社群）有 50 人評分，但『同領域作者分享投稿經驗』欄位為 0 條，顯示中文圈缺乏第一手投稿敘事。",
     "signal_quality": 4,
     "sources": [
      "https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/",
@@ -796,7 +796,7 @@
    ],
    "cross_language_checked": [
     "muchong.com（小木虫）— 以「Ergo 哲学期刊 投稿 经验」檢索，僅得論壇分類頁與無關投稿經驗帖，0 筆 Ergo 專屬結果",
-    "letpub.com.cn（中文學術社群聚合站，補充小木虫類數據）— 有期刊條目（評分 3.7/5，50 人評分；審稿週期 26 週），但『同領域作者分享投稿經驗』欄位 0 條",
+    "letpub.com.cn（中文學術社群聚合站，補充小木虫類數據）— 有期刊條目（50 人評分；審稿週期 26 週），但『同領域作者分享投稿經驗』欄位 0 條",
     "zhihu.com（知乎）— 以「知乎 Ergo 哲学期刊 投稿」檢索，僅得哲學期刊總覽/清單類文章提及 Ergo 為 OA 期刊，無第一手投稿經驗回答",
     "reddit.com r/AskAcademia — 以 site:reddit.com 及一般關鍵字搜尋 Ergo 期刊投稿/審稿經驗，0 筆結果",
     "dailynous.com（英文哲學學界部落格，非題目原列但屬同類第一手英文論壇證據）— 找到多則第一手投稿經驗留言，補足英文圈證據"

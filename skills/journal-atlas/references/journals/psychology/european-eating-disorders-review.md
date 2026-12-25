@@ -40,7 +40,7 @@
 | **h-index** | 128 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.48 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The only 1 SciRev record has the outcome Rejected (a 2023 case) and cannot represent the overall acceptance rate; LetPub's Chinese-author experience-sharing section has 0 entries, so there is no first-hand Chinese community data | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | No rate found | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [137/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -83,8 +83,8 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 4 |
-| **Summary** | No AI policy page specific to European Eating Disorders Review was found (Wiley's forauthors.html for the journal returned 402, the original PDF also 402/403 and the full text could not be read directly, so it can only be reconstructed from secondhand search summaries). What was found is a secondhand summary of the Wiley publisher-level (not journal-specific) 2023 Generative AI Policy: authors may use generative AI to assist writing but must disclose it (in Methods/acknowledgments etc.), with only spelling and grammar editing tools exempt from disclosure; AI may not be listed as an author; using AI to generate or alter original research data/figures is prohibited. Because it could not be confirmed whether EEDR has added or exception rules, and the full original text was not obtained, confidence is on the low side and it is judged conditional (disclosure required) rather than fully open. Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
+| **Leniency (1-5)** | 3 |
+| **Summary** | No AI policy page specific to European Eating Disorders Review was found (Wiley's forauthors.html for the journal returned 402, the original PDF also 402/403 and the full text could not be read directly, so it can only be reconstructed from secondhand search summaries). What was found is a secondhand summary of the Wiley publisher-level (not journal-specific) 2023 Generative AI Policy: authors may use generative AI to assist writing but must disclose it (in Methods/acknowledgments etc.), with only spelling and grammar editing tools exempt from disclosure; AI may not be listed as an author; using AI to generate or alter original research data or evidential images is prohibited ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25). Because it could not be confirmed whether EEDR has added or exception rules, and the full original text was not obtained, confidence is on the low side and it is judged conditional (disclosure required) rather than fully open. Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,550 / GBP 3,040 / EUR 3,790 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 4,330 / GBP 2,890 / EUR 3,610 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,550 / GBP 3,040 / EUR 3,790 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,330 / GBP 2,890 / EUR 3,610 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -216,7 +216,7 @@
 - https://scirev.org/journal/european-eating-disorders-review/ (n=1 review, first round 5.7 weeks, quality of reports 4.0/5, overall handling 5.0/5, outcome: rejected)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: The Wiley journal-specific pages (forauthors.html, productinformation.html) both returned HTTP 402 Payment Required, so the original text could not be read directly to confirm single-blind/double-blind; it can only be presumed from the practice of journals in the same field from the same publisher
+- **experiential.acceptance_note**: The only 1 SciRev record has the outcome Rejected (a 2023 case) and cannot represent the overall acceptance rate; LetPub's Chinese-author experience-sharing section has 0 entries, so there is no first-hand Chinese community data
 - **ai_policy (journal-specific version)**: EEDR's forauthors page could not be read (402), and what was found is an AI researcher survey report of the International Journal of Eating Disorders (sister journal) rather than EEDR's own policy; the original Wiley publisher-level PDF also returned 402/403 so details could not be confirmed, only second-hand summaries
 - **experiential.desk_reject_pct**: SciRev has only 1 record and the field is marked n/a; LetPub's Chinese sharing section has 0 entries; no specific thread on this journal was found on Reddit r/AskAcademia, 小木虫 (Muchong), 知乎 (Zhihu) or fabiaoji
 - **experiential.reviewer_culture**: Zero first-hand material: the 小木虫 (Muchong) search had no direct match, the 知乎 (Zhihu) search matched only journal information compilation posts rather than review experience sharing, fabiaoji had no results, the reddit site search had no results, so no subjective statement can be supported
@@ -268,3 +268,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,330 to USD 4,550; open access model filled; peer review type corrected; abstract limit filled; preprint rule filled; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; AI leniency score brought in line with entries under the same rule; notes that said a page could not be read removed where that page has since been read; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |

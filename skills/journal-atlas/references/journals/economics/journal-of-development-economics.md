@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | About 156 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S101209419,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
-| **Special issues?** | 1 open call: a special issue in honor of a development economist (31 December 2026); another listed call closed on 15 December 2026 ([source](https://www.sciencedirect.com/journal/journal-of-development-economics/about/call-for-papers), read 2026-12-22) |
+| **Special issues?** | On 2026-12-22 the page listed 1 open call: a special issue in honor of a development economist (31 December 2026); another listed call closed on 15 December 2026 ([source](https://www.sciencedirect.com/journal/journal-of-development-economics/about/call-for-papers), read 2026-12-22) |
 
 ---
 
@@ -235,3 +235,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Year-end deadline worded with the date the page was read. | @Zaious (AI-assisted) |

@@ -1,6 +1,6 @@
 {
  "name": "Journal of Experimental Psychology: Human Perception and Performance",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-experimental-psychology-human-perception-and-performance.md",
+ "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-experimental-psychology-human-perception-and-performance.md",
  "conflicts": [
   {
    "field": "Metrics > Review Cycle Time(四列:first decision / first review / acceptance total / publication)",

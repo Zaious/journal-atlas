@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | No separate rule: the guide carries the publisher's text ([source](https://www.sciencedirect.com/journal/journal-of-pragmatics/publish/guide-for-authors), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The guide carries the publisher's text: AI tools may support the work under human control; their use in preparing the manuscript must be declared at first submission in a section before the reference list; AI tools cannot be authors; AI may not create or alter primary research images. Basic grammar, spelling and reference tools need no statement ([source 1](https://www.sciencedirect.com/journal/journal-of-pragmatics/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Summary** | The guide carries the publisher's text: AI tools may support the work under human control; their use in preparing the manuscript must be declared at first submission in a section before the reference list; AI tools cannot be authors; AI may not create or alter primary research images. Basic grammar, spelling and reference tools need no statement ([source 1](https://www.sciencedirect.com/journal/journal-of-pragmatics/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.sciencedirect.com/journal/journal-of-pragmatics/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -241,3 +241,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

@@ -1,6 +1,6 @@
 {
  "name": "International Journal of Social Robotics",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-social-robotics.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/international-journal-of-social-robotics.md",
  "conflicts": [
   {
    "field": "Policies > Peer Review > Type",

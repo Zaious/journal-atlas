@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal follows Wiley-wide generative AI policy (no journal-specific override found): GenAI/LLM tools (e.g. ChatGPT) cannot be listed as author/co-author; substantive use in manuscript preparation must be disclosed (tool name, version/access date, how used); authors retain full responsibility for accuracy of AI-assisted content; GenAI may not create or alter original research data; AI-made or edited visuals are allowed when the figure caption says so ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18). No explicit statement found on AI use in peer review specifically for this journal. |
+| **Summary** | Journal follows Wiley-wide generative AI policy (no journal-specific override found): GenAI/LLM tools (e.g. ChatGPT) cannot be listed as author/co-author; substantive use in manuscript preparation must be disclosed (tool name, version/access date, how used); authors retain full responsibility for accuracy of AI-assisted content; GenAI may not create or alter original research data; figures and illustrations made with AI are allowed when the caption says so, but AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25). No explicit statement found on AI use in peer review specifically for this journal. |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15206807/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,590 / GBP 2,380 / EUR 2,970 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15206807/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,420 / GBP 2,270 / EUR 2,830 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,590 / GBP 2,380 / EUR 2,970 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15206807/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,420 / GBP 2,270 / EUR 2,830 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -270,3 +270,4 @@ Very thin evidence. Fabiaoji contributor described reviewer feedback as mixed qu
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,040 to USD 3,590; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; AI image rule corrected; acceptance rate added; a line on what the journal takes now added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected. | @Zaious (AI-assisted) |

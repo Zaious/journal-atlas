@@ -106,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA: gold open access: every one of the 387 OpenAlex records dated 2023-01-01 to 2026-11-23 has OpenAlex open-access status "gold" (OpenAlex works API, retrieved 2026-11-23); the DOAJ record lists the journal with open access since 2023 (https://doaj.org/api/search/journals/issn:2949-8821) |
-| **APC (if OA chosen)** | USD 1,620 / GBP 1,300 / EUR 1,480 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22). Discounted to USD 810 for articles submitted by 2026-12-31 (journal page, read 2026-11-23); DOAJ lists a waiver policy |
+| **APC (if OA chosen)** | USD 1,620 / GBP 1,300 / EUR 1,480 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22). A discount to USD 810 covers only articles submitted by 2026-12-31 (journal page, read 2026-11-23); DOAJ lists a waiver policy |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -244,7 +244,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The archived guide says the journal "encourages and enables" sharing of supporting data where appropriate, with data linking and citation in the reference list; sharing is encouraged, not required |
 | **OPSEC compatibility** | Double anonymized review (archived guide; DOAJ), so author identity is withheld from reviewers; preprints are allowed anywhere at any time (archived guide), and a public preprint may reveal identity |
 | **AI use** | Disclosure statement before the reference list; AI may not be an author (archived guide, 2024-06-03) |
-| **Open access and cost** | Gold open access; discounted APC USD 810 for articles submitted by 2026-12-31, full APC USD 1,620 (journal home copy, 2025-08-25); DOAJ records a waiver policy (https://doaj.org/api/search/journals/issn:2949-8821) |
+| **Open access and cost** | Gold open access; full APC USD 1,620, with a discount to USD 810 only for articles submitted by 2026-12-31 (journal home copy, 2025-08-25); DOAJ records a waiver policy (https://doaj.org/api/search/journals/issn:2949-8821) |
 | **Originality screening** | Submissions may be checked with Crossref Similarity Check (archived guide) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -381,3 +381,4 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 342 artic
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Fee discount worded so that its last day, 31 December 2026, is plain. | @Zaious (AI-assisted) |

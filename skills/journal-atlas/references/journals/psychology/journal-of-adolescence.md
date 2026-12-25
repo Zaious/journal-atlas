@@ -40,7 +40,7 @@
 | **h-index** | 239 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.29 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Neither SciRev nor LetPub publishes a specific acceptance rate figure (SciRev page '% accepted last year' and '% immediately rejected last year' are both marked n/a; LetPub's '平均录用比例' (average acceptance ratio) field only shows '网友分享经验' (experience shared by internet users) with no actual figure). The only qualitative feedback on SciRev mentions that the editor gave specific reasons and constructive criticism on rejection, and the review process was marked 'Excellent process'. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | No rate found | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [133/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/open-access), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,480 / GBP 2,670 / EUR 2,960 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/open-access), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,310 / GBP 2,540 / EUR 2,820 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,480 / GBP 2,670 / EUR 2,960 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/open-access), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,310 / GBP 2,540 / EUR 2,820 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -216,6 +216,7 @@
 - https://www.scimagojr.com/journalsearch.php?q=25655&tip=sid
 
 **Fields deliberately left blank, and why:**
+- **experiential.acceptance_note**: Neither SciRev nor LetPub publishes a specific acceptance rate figure (SciRev page '% accepted last year' and '% immediately rejected last year' are both marked n/a; LetPub's '平均录用比例' (average acceptance ratio) field only shows '网友分享经验' (experience shared by internet users) with no actual figure). The only qualitative feedback on SciRev mentions that the editor gave specific reasons and constructive criticism on rejection, and the review process was marked 'Excellent process'.
 - **ai_policy (journal-specific)**: No AI policy page of Journal of Adolescence or Wiley specific to this publication was found; only Wiley's publisher-wide generative AI policy (PDF, September 2023 version) can be cited, so it is marked as a publisher-level inference rather than first-hand journal material.
 - **experiential.desk_reject_pct**: The field on the SciRev page shows n/a; the LetPub page provides no specific percentage, only a qualitative 'Speed 9.4' score, which cannot be converted into a rejection rate figure.
 - **experiential.reviewer_culture**: Cross-language checks (小木虫 (Muchong) muchong, fabiaoji, 知乎 (Zhihu), Reddit r/AskAcademia) found no specific first-hand thread on reviewer culture/style at this journal; there is only one brief qualitative comment on SciRev that 'the editor gave constructive reasons for rejection', not enough to support a generalized description, so left blank rather than invented.
@@ -268,3 +269,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,000 to USD 3,480; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |

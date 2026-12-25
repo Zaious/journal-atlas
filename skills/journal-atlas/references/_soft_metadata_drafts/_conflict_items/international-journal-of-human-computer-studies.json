@@ -1,6 +1,6 @@
 {
  "name": "International Journal of Human-Computer Studies",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-human-computer-studies.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/international-journal-of-human-computer-studies.md",
  "conflicts": [
   {
    "field": "Review Cycle Time > Time to first decision / Time to first review（目前皆為 *(pending)*）",

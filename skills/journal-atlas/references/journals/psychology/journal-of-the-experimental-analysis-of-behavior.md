@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,480 / GBP 2,320 / EUR 2,920 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,310 / GBP 2,210 / EUR 2,780 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,480 / GBP 2,320 / EUR 2,920 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,310 / GBP 2,210 / EUR 2,780 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -219,7 +219,6 @@
 - **experiential.desk_reject_pct**: no data on SciRev (0 reviews); no first-hand post mentioning this journal's desk-reject ratio was found on Chinese or English forums
 - **experiential.acceptance_note**: no first-hand submission experience sharing was found (a Muchong search for "JEAB submission review" returned only unrelated generic forum board links, a Zhihu search returned only unrelated journal introduction articles, and a Reddit search had zero results)
 - **experiential.reviewer_culture**: no specific source supports any description of reviewer style/culture; under this atlas's sourcing rule a generic narrative must not be invented from nothing
-- **ai_policy (journal-specific page)**: JEAB's official forauthors.html returned 402 Payment Required to a direct page read, so the verbatim terms could not be read directly to confirm whether there are journal-level supplementary rules (only Wiley's publisher-wide policy PDF could be cited as a proxy fact; direct page read of that PDF also returned 402, so it could only be relayed from a web search summary)
 - **positioning.accepts_now (2026 CFP)**: the full table of contents of the journal's latest issue or a current Call for Papers/special issue announcement page could not be obtained (Wiley pages consistently return 402 to a direct page read), so the positioning judgment relies mainly on a 2025 self-review paper by the journal rather than direct browsing of recent tables of contents
 
 **Cross-language checks performed (mandatory per methodology):**
@@ -266,3 +265,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,940 to USD 3,480; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |
