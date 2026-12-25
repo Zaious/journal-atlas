@@ -156,6 +156,7 @@ POSIX shell; on Windows use Git Bash.
 python skills/journal-atlas/scripts/validate_boards.py
 python skills/journal-atlas/scripts/validate_societies.py
 python skills/journal-atlas/scripts/validate_calls.py
+python skills/journal-atlas/scripts/compare_entries.py   # what your changes to entries change for an author
 python -m pytest skills/journal-atlas/scripts/tests/
 python skills/journal-atlas/scripts/check_inbox.py
 python skills/journal-atlas/scripts/lint_content.py

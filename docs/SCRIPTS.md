@@ -15,7 +15,7 @@ These need nothing but Python. Only `related_papers.py` and
 | `query_journals.py` | Filter by publisher, open-access model, fee, h-index, quartile, AI permission gate, embargo, accepted methods, submission language, word limit or limit in Chinese characters | `--field psychology --publisher Sage --min-word-limit 10000` |
 | `fit_score.py` | Rank venues for one paper: hard constraints first, then a weighted score. A topic gets full marks at a tenth of the venue's articles, and 90 of 100 at 500 articles; small tables stay near neutral. Venues that match at least one topic are listed first ([how it was set](status/TOPIC_SHARE_2026-12.md)) | `--topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000` |
 | `similar_journals.py` | Venues similar to one venue, over eight dimensions | `--target behaviour-and-information-technology --top-n 5` |
-| `query_calls.py` | Open calls for papers by topic and deadline: first the special issues and conference deadlines that the entries record, one per line with fee, length limit and AI rule, then the calls that aggregators list, with the source of each and what shows who is behind it | `--words "generative AI,human-AI" --within-days 90` |
+| `query_calls.py` | Open calls for papers by topic and deadline: first the special issues and conference deadlines that the entries record, one per line with fee (usually free, an amount or unknown), length limit and AI rule, then the calls that aggregators list, with the source of each and what shows who is behind it | `--words "generative AI,human-AI" --within-days 90` |
 | `related_papers.py` | Papers in one venue that match your keywords, from OpenAlex | `--journal JMIR --keywords "nurses,scheduling"` |
 | `topic_trend_scan.py` | How many papers a venue published per OpenAlex topic; do given keywords occur? | `--issn 0144-929X --keywords "nurses"` |
 
@@ -36,7 +36,8 @@ python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords 
   covered but your own limits ruled out the venues on it, and which limits did.
 - **Order**: venues on the subject come first; among them, those known to take the
   paper's language, then those that fit the budget. With several
-  topics, a venue that matches little of them comes after those that match more:
+  topics, a venue that matches little of them comes after those that match more.
+  The strengths of the matches are added up, not counted:
   one strong match, or two weak ones, count for less than two good ones.
 - **AI use**: `--ai-usage` takes `none` (the default), `editing` (AI only polished
   the author's own wording) or `drafting` (AI wrote some of the text).
@@ -77,6 +78,7 @@ Free plan use `--max-files 5` with `bundle_for_upload.py`.
 | `import_openalex.py` | Draft a new entry from OpenAlex. Needs `pyalex` and the network | `--issn 0144-929X --field hci --dry-run` |
 | `update_metrics.py` | Refresh h-index, 2-year citedness, i10-index and works count from OpenAlex; shows the changes unless told to write them. Dates the refresh in "Metrics refreshed" and never changes "Last verified". Needs `pyalex` and the network | `--field psychology --apply` |
 | `validate_structure.py` | Check that entries follow the template; fails when there is nothing to check. Runs in CI | (none: checks everything) |
+| `compare_entries.py` | Show what your changes to entries change for an author: whether a paper can be recommended there, publication status, languages, fees, AI rule, length limit and deadlines, before and after. It does not say which version is right. Fails when a result changed and the entry's Changelog has no new row. Compares with the point where your branch left `origin/main`, uncommitted edits included. Runs in CI | `--base HEAD` |
 | `lint_content.py` | Checks beyond structure: high scores without a citation, placeholders in Sourced entries, missing `signal_quality`, text that the rendered page hides; and, in every tracked file, paths on somebody's own drive. Runs in CI against a known list | (none) |
 | `sync_counts.py` | Write the current numbers of entries into the documents | `--check` |
 | `check_docs.py` | Check the documentation: links, headings, counts, and that the English and Chinese versions match. `--expired-calls` lists calls for papers whose deadline has passed; `--monthly-report` adds old entries and dead links. Runs in CI | (none) |

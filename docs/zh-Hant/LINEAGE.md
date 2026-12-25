@@ -3,7 +3,7 @@
 > 2026-12-18 自 [README](../../README.zh-Hant.md) 移來。
 
 
-Journal Atlas 立基於 20 年期刊推薦器的傳統。我們承認前人工作，將自己定位在這個譜系**之內**，而非之外。
+Journal Atlas 立基於 20 年期刊推薦器的傳統。我們是接著前人做，不是要跟他們對立。
 
 | 年份 | 系統 | 方法 | 狀態 |
 |------|------|------|------|
@@ -18,7 +18,7 @@ Journal Atlas 立基於 20 年期刊推薦器的傳統。我們承認前人工�
 
 本專案特別感謝 **Mark E. Eaton 的 Open Journal Matcher**（2020-2022）。2022 年 7 月，Eaton 把 OJM 下線，寫道：
 
-> *「我希望有人能接手我未完成的工作，做出類似的東西，或基於 OJM 的程式碼擴充。學術期刊推薦這塊不該完全留給大型出版商。」*
+> *「我希望有人從我停下的地方接手，做出類似的東西，或改寫 OJM 的程式碼來用。像 OJM 這樣的工具有它的位置，我們不該把這塊完全留給大型期刊出版商。」*（本專案中譯）
 > —— Eaton (2022), [The last days of the Open Journal Matcher](https://kingsboroughlibtech.commons.gc.cuny.edu/2022/07/29/the-last-days-of-the-open-journal-matcher/)
 
 **Journal Atlas 是對這份邀請的一個回應。**
@@ -44,26 +44,26 @@ Open Journal Matcher 是圖書館員做的，而這個專案的兩半，圖書�
 語料庫是看得見的那部分，但它不是貢獻本身。這三件裡有兩件是**方法**，而方法可以
 移轉到這個專案永遠不會涵蓋的領域。
 
-**1. 一套判斷適配性的方法** —— [`fit_score.py`](../../skills/journal-atlas/scripts/fit_score.py)
+**1. 一套判斷適不適合的方法** —— [`fit_score.py`](../../skills/journal-atlas/scripts/fit_score.py)
 加上 [CONSUMPTION_CONTRACT.md](../../skills/journal-atlas/CONSUMPTION_CONTRACT.md)。硬性
 條件負責淘汰，六個加權維度負責排序活下來的。真正讓它能用的紀律在於它怎麼處理無知：
-沒有證據的維度回傳**未知**而不是中位數，剩下的權重重新正規化，然後結果依「已知的
+沒有證據的維度回傳**未知**，而不是中間值，剩下的權重重新正規化，然後結果依「已知的
 有多少」按比例往中性收縮。所以分數出來時帶著證據覆蓋率，而 `62.5/100 · 45%
-evidence` 讀起來就是一個比 `73.0/100 · 75% evidence` 更弱的主張。這一整套跟期刊
-沒有任何關係，換個領域照樣成立。
+evidence` 讀起來就是一個比 `73.0/100 · 75% evidence` 更弱的主張。這套做法
+不限於期刊，換個領域也能用。
 
 **2. 一套用 AI 建語料庫而不編造的方法** ——
-[WO2_SOFT_METADATA_BATCH.md](../workorders/WO2_SOFT_METADATA_BATCH.md)。每個場域
-跑三層（政策、定位、經驗），跨語言來源是強制不是選配，而決定一切的只有一條規則：
+[WO2_SOFT_METADATA_BATCH.md](../workorders/WO2_SOFT_METADATA_BATCH.md)。每本期刊
+查三層（政策、定位、經驗），跨語言來源是強制不是選配，而決定一切的只有一條規則：
 **有來源 URL 的事實，或是一個記下了理由的空白。** `review_time：SciRev 回傳 0 篇
 評論` 是一個正確的輸出。這條 pipeline 就是一天之內把語料庫從 163 帶到 399 的東西，
 也是貢獻者可以指向自己領域的東西。
 
 **3. 標準是可以 fork 的，不必吵。** 兩種歧見走兩種機制。如果某個**宣稱**錯了，
 [爭議流程](../GOVERNANCE.md)就地更正。如果你覺得**標準**錯了 —— Estimated 太寬鬆、
-AI-Researched 根本不該出貨、權重校準有問題 —— 你 fork、改規則、跑你自己的版本。
-這件事在這裡特別便宜，正是因為沒有服務需要複製：clone 一個 repo、改 Markdown，
-完成。兩個標準不同的語料庫可以對不同的讀者都是對的，而那是一個只有單一託管答案的
+AI-Researched 根本不該放進來、權重校準有問題 —— 你 fork、改規則、跑你自己的版本。
+這件事在這裡特別便宜，因為不必架網站：clone 之後改 Markdown，
+就能用。兩個標準不同的語料庫可以對不同的讀者都是對的，而那是一個只有單一託管答案的
 工具做不到的事。
 
 我們跟 B!SON 互補，不競爭。用 B!SON 發現候選 OA 期刊，再讀 Journal Atlas 該期刊頁面，了解投稿*實際上*會碰到什麼。完整資料來源與參考資料見 [INSPIRATION.md](../../INSPIRATION.md)。

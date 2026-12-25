@@ -24,9 +24,12 @@ psychiatry, nursing and digital health, and physics has
 <!--n:entries_physics-->3<!--/n-->. A handful of entries cannot say what a field's mid-tier looks like, and a
 recommendation drawn from them is a lead to check, not a ranking.
 
-Still at **zero**: **chemistry, mathematics and the earth sciences**, law
-(apart from one journal on law and technology), and engineering outside robotics
-and industrial engineering.
+Still at **zero**: **chemistry, the earth sciences, and mathematics beyond mathematics education**, law
+(apart from two journals on law and technology), and engineering outside robotics
+and industrial engineering. **Software engineering is at zero too**: no journal and
+no conference of that field has an entry. A few entries list it as a side topic, such
+as *ACM Transactions on Computing Education*, so the topic gives results, but they
+are not a ranking of the field.
 
 **If your field is at zero, this tool has nothing to offer you yet, and it
 will say so.** It is built to answer "I don't have data on this" rather than to
@@ -39,7 +42,7 @@ journal you know and it becomes the first entry in a new field.
 It is not a principled sampling frame. It reflects where the project started —
 one researcher's own submission problem in qualitative psychology and philosophy
 of mind — and then grew outward along the paths that mattered to its
-contributors. The corpus is honest about being a convenience sample. The fields
+maintainer. The corpus is honest about being a convenience sample. The fields
 above are the highest-value places to grow it — see
 [Contributing](../README.md#contributing--the-two-things-that-actually-move-this) for the
 two paths that do that.
@@ -76,7 +79,16 @@ yours is listed before every venue without a match, whatever their scores, and a
 topic counts for more the larger its share of what the venue publishes
 ([the rules and how they were tested](status/TOPIC_SHARE_2026-12.md)).
 
-**Philosophy is the sharpest case: <!--n:philosophy-->145<!--/n--> entries, none human-verified.** It is the
-second-largest field in the corpus and, with <!--n:philosophy_ai-->121<!--/n--> AI-Researched entries still, the
-least substantiated. Treat those
-recommendations as leads to check, not as findings.
+Since 2026-12-25 three more rules decide the order among the venues that match, again
+whatever their scores, and in this order. For a paper that is not in English, venues
+known to take its language come before those whose languages nobody has checked. A
+venue that fits the budget only with an agreement or a waiver comes after those that
+fit it anyway. With several topics, a venue that matches little of the subject comes
+after those that match more of it. The strengths of its matches are added up, not
+counted: one strong match, or two weak ones, weigh less than two good ones
+([the test](status/TOPIC_SHARE_2026-12.md#papers-with-several-topics-2026-12-25)). And when few venues publish much on a topic, the script prints a
+warning before the list: the first places are then leads, not recommendations.
+
+**Philosophy as an example: <!--n:philosophy-->145<!--/n--> entries, none human-verified.** It is the
+second-largest field in the corpus, and <!--n:philosophy_ai-->121<!--/n--> of its entries are still AI-Researched.
+Treat the recommendations as leads to check, not as findings.

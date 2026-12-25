@@ -10,11 +10,11 @@ These aren't abstract feature lists. They are end-to-end demonstrations of what 
 
 The skill's `SKILL.md` specifies *how* the AI should reason. Each use case here shows *what that reasoning looks like in practice* — including:
 
-- The full back-and-forth between author and AI
+- What the author asks and what the skill answers from, step by step
 - How constraint changes (e.g. "now I need immediate OA") cascade through the recommendation logic
 - How the rejection-fallback chain gets walked
 - How comparison mode produces head-to-head verdicts
-- How the AI handles out-of-coverage fields honestly
+- How the AI handles fields with little or no coverage honestly
 
 For first-time contributors, these are also the clearest way to see what a "good" Journal Atlas session feels like.
 
@@ -22,7 +22,7 @@ For first-time contributors, these are also the clearest way to see what a "good
 
 | Case | Field | Methodology | Paper attributes | Highlights |
 |------|-------|-------------|------------------|------------|
-| [An Interview Study of a Scheduling App](nurses-scheduling-app-interviews.md) | HCI | Qualitative interviews | 7,000 words, $0 APC, ethics approval | What a zero budget removes, immediate open access, a rejection without a recorded fallback chain, a field that is not covered |
+| [An Interview Study of a Scheduling App](nurses-scheduling-app-interviews.md) | HCI | Qualitative interviews | 7,000 words, $0 APC, ethics approval | What a zero budget removes, immediate open access, a rejection without a recorded fallback chain, a field with only three journals |
 
 *(more cases as the community contributes)*
 
@@ -41,9 +41,3 @@ Strong use cases share three traits:
 - **Strategically illustrative**: the reasoning generalizes beyond the specific paper
 
 Single-question demos (e.g. "give me one journal recommendation") are less useful. We prefer cases that walk the skill through its full workflow.
-
-## How these relate to the test suite
-
-`E2E_TEST_GUIDE.md` (kept in the maintainer's workspace, not committed, so this is deliberately not a link) defines the six scenarios that every release should pass. Each case study here is anchored to one or more of those scenarios so reviewers can verify the skill's behavior hasn't regressed.
-
-The first use case covers five of the six; it does not show how the skill starts on its own.

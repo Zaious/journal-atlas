@@ -8,34 +8,52 @@
 [![Status](https://img.shields.io/badge/Status-Pre--release%20(seeding)-orange.svg)](#tier-system)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22272330.svg)](https://doi.org/10.5281/zenodo.22272330)
 
+**An open knowledge base of what decides whether a submission survives — the part no journal index records — with an agent skill that recommends venues from it across publishers and reports how much evidence each score rests on. No publisher runs it, and anyone can fork it.**
+
+For example: whether a length limit is enforced, what an author has to pay, whether text drafted with AI is allowed, how reviewers treat your method. We call this **soft metadata**. An AI collects it under one rule: a fact with a source URL, or a blank with a recorded reason.
+
 ### ▶ [Try it now — journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com)
 
-Paste an abstract, get a cited recommendation. No account, no install. Runs the
-same knowledge base and the same scoring code as the skill below.
+Paste an abstract and get a ranked list with sources. No account, no install.
 
 <img src="docs/media/readme-hero.png" width="720" alt="A two-sentence description of a paper, and under it three ranked journals, each with a fit score and the share of that score that had data behind it.">
 
-*A real screening run on an example paper (corpus `jcdl2026-59-gcd10978`, 2026-11-25). The bar shows how much of the score had actual data behind it.*
+*A real screening run on an example paper (corpus `jcdl2026-563-g6f6730bd`, 2026-12-25). The bar shows how much of the score had actual data behind it.*
 
-**An open knowledge base of what decides whether a submission survives — the part no journal index records — with an agent skill that recommends venues from it across publishers and reports how much evidence each score rests on. No publisher runs it, and anyone can fork it.**
+## How It Works
 
-Word limits that are actually enforced, fees an author cannot pay, an ethics approval nobody mentions, how a reviewer pool treats your method: the **soft metadata** of academic journals. Topic-matching recommenders cannot see it, and a language model fills the gap with fluent guesses. Here an AI does the first pass under one rule — a fact with a source URL, or a blank with a recorded reason — each entry carries a tier saying how far its evidence has been checked, and people who have submitted or reviewed can confirm, correct or add what only they know (`/journal-atlas:ja-validate`). It ships as a plugin for Claude Code, a skill for claude.ai and a set of files for ChatGPT.
+```mermaid
+flowchart LR
+    A["Your paper,<br>in your own words"] --> B["AI reads it:<br>topics, method,<br>length, budget"]
+    B --> C["Python code removes<br>what does not fit<br>and ranks the rest"]
+    C --> D["AI explains<br>the result"]
+    E[("One Markdown file<br>per venue, in Git")] --> C
+    E --> D
+```
 
-*A worked example of generative information access, with the model kept out of the ranking:* AI gathers the evidence into the corpus; plain code applies the hard constraints, scores what survives and reports how much evidence each score rests on; AI then explains the survivors — and compares venues on request. [Paper](https://doi.org/10.1145/3805696.3846515) · [live demonstration](https://journal-atlas.chroniclecore.com)
+The model does not set the order. Every score comes with the share of it that rests on evidence, and a missing fact is shown as missing. ([Paper](https://doi.org/10.1145/3805696.3846515), JCDL 2026: a worked example of generative information access, with the model kept out of the ranking.)
 
-> **Status (2026-12): Pre-release.** <!--n:total-->893<!--/n--> entries — <!--n:journals-->838<!--/n--> journals across <!--n:journal_fields-->20<!--/n--> field
-> directories + <!--n:conferences-->55<!--/n--> conferences across 4 sub-domains
-> (HCI / ML / NLP / Data Mining). Quality breakdown: **<!--n:sourced-->114<!--/n--> Sourced** (AI-researched, each claim cites a source) ·
-> **<!--n:ai-->770<!--/n--> AI-Researched** (per-journal AI research with cited `signal_quality` and honest blanks) ·
-> **<!--n:estimated-->0<!--/n--> Estimated** (family-level estimate, not sourced per journal) · **<!--n:skeleton-->9<!--/n--> Skeleton** (structure only). None of the
-> tiers means a person verified the entry; **first-hand reports: <!--n:first_hand-->11<!--/n--> of <!--n:total-->893<!--/n-->** (see [Tier System](#tier-system)). The JCDL 2026
-> paper describes the 399-entry state at tag `jcdl2026`.
->
-> Until 2026-11-24 these were called Tier 1 and Tier 2; the JCDL 2026 paper (tag `jcdl2026`) uses the old names. The names do not mean a person verified anything.
-> Schema **v1.3** — adds `Venue type` field + `Conference Specifics` section.
-> Plus 8 Society Registry entries (`references/societies/`, schema `society-v1`)
-> covering ACM SIGCHI / SIGACCESS / ACL / APS / APA / Cell Press / Nature Portfolio / PLOS.
-> See [Tier System](#tier-system) and [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md).
+**What it holds:** <!--n:total-->893<!--/n--> entries, <!--n:journals-->838<!--/n--> journals and <!--n:conferences-->55<!--/n--> conferences, with the most in psychology, philosophy and human-computer interaction. An AI wrote them from public sources under the maintainer's direction; no person has checked them one by one, and <!--n:first_hand-->11<!--/n--> carry a first-hand report. They include 66 journals on Taiwan's core lists (TSSCI or THCI), 63 of which take manuscripts in Chinese (counted from the entries on 2026-12-25).
+
+**What it does not hold:** software engineering, chemistry, the earth sciences, and mathematics apart from mathematics education have no journal here, and law, physics, nursing and game studies have a few each. [The numbers](#thin-and-missing-fields).
+
+## Use It or Run It
+
+- **On the website:** [journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com), with nothing to set up.
+- **In your own AI tool:** a plugin for Claude Code, a skill for claude.ai, or a set of files for ChatGPT. See [Installation](#installation).
+- **On your computer:** the scoring needs Python 3.10 or newer, no API key and no other package.
+
+```bash
+git clone https://github.com/Zaious/journal-atlas.git
+cd journal-atlas
+python skills/journal-atlas/scripts/fit_score.py --topics "Usability and User Interface Design" --methodology qualitative --word-count 7000 --apc-budget 0
+```
+
+To run the website yourself, see [demo/README.md](demo/README.md) (Python 3.11+, Node 18+ and a model API key).
+
+**Found a mistake, or know a venue from experience?** Use the [form](https://journal-atlas.chroniclecore.com/contribute/), which needs no account, or open an issue. [Other ways to contribute](#contributing--the-two-things-that-actually-move-this).
+
+> **Status (2026-12): Pre-release.** **<!--n:sourced-->114<!--/n--> Sourced** (each claim cites a source) · **<!--n:ai-->770<!--/n--> AI-Researched** (cited where a source was found, blank where not) · **<!--n:estimated-->0<!--/n--> Estimated** (from similar journals) · **<!--n:skeleton-->9<!--/n--> Skeleton** (structure only). None of these means that a person verified the entry; see [Tier System](#tier-system). The JCDL 2026 paper describes the 399-entry state at tag `jcdl2026`.
 
 ---
 
@@ -73,19 +91,21 @@ citation using it stops matching the numbers it was meant to support.
 
 ## Quick Start
 
-```bash
-# 1. Install (Claude Code main session)
+Type these in Claude Code, not in a terminal. First install the plugin:
+
+```text
 /plugin marketplace add Zaious/journal-atlas
 /plugin install journal-atlas@journal-atlas
-# Restart Claude Code
-
-# 2. Ask anything
-/journal-atlas:ja-recommend
-> "I have a 7,000-word interview study of how nurses use a scheduling app.
->  Ethics approval, no budget for fees. Which journals fit?"
 ```
 
-You'll get a ranked recommendation with evidence citations from the knowledge base, hard-constraint elimination, rejection-fallback chains, and strategic notes. Venues with a recorded topic that matches your paper are listed first; venues without a match, or without topic data, come after them ([the rules and how they were tested](docs/status/TOPIC_SHARE_2026-12.md)).
+Restart Claude Code, then ask:
+
+```text
+/journal-atlas:ja-recommend I have a 7,000-word interview study of how nurses
+use a scheduling app. Ethics approval, no budget for fees. Which journals fit?
+```
+
+You'll get a ranked recommendation with evidence citations from the knowledge base, hard-constraint elimination, and strategic notes. Where an entry records fallback venues after a rejection, you get those too; most entries do not record any yet. Venues with a recorded topic that matches your paper are listed first; venues without a match, or without topic data, come after them ([the rules and how they were tested](docs/status/TOPIC_SHARE_2026-12.md)). Among the matches, a venue whose fee is above your budget unless an agreement or a waiver covers it comes after those you can afford. When the entries hardly cover your subject, the result says so first.
 
 ### Try It Without Installing: **[journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com)** — live, no account, no install
 
@@ -262,12 +282,32 @@ cited per-claim research, not a person's verification; see
 **First-hand reports: <!--n:first_hand-->11<!--/n--> of <!--n:total-->893<!--/n--> entries**, <!--n:first_hand_public_log-->11<!--/n--> of them with a report quoted from an author's own public submission log. The last column counts entries carrying a first-hand account of a submission or review: a line under `### First-hand reports`, marked `via: contributor` when the reporter wrote it here or `via: public log <URL>` when it is quoted from a log the author keeps in public, or one of the older markers `personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`. Nobody here has checked either kind; `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
 
 Four adjacent fields — psychology, philosophy, HCI, cognitive science — are
-**<!--n:core_pct-->50<!--/n-->% of the corpus (<!--n:core-->447<!--/n--> of <!--n:total-->893<!--/n-->)**. After them, organization
-and management (<!--n:entries_management-->49<!--/n-->), education (<!--n:entries_education-->59<!--/n-->), library and information science (<!--n:entries_library_science-->35<!--/n-->),
+**<!--n:core_pct-->50<!--/n-->% of the corpus (<!--n:core-->447<!--/n--> of <!--n:total-->893<!--/n-->)**. After them, education (<!--n:entries_education-->59<!--/n-->),
+organization and management (<!--n:entries_management-->49<!--/n-->), library and information science (<!--n:entries_library_science-->35<!--/n-->),
 linguistics (<!--n:entries_linguistics-->35<!--/n-->) and economics (<!--n:entries_economics-->34<!--/n-->) have the most journals. Everything else is a thin, deliberately chosen sample of the
 venues an author in those fields might reach toward: general-science and general-medicine
 journals, a few journals per social science, the major ML/NLP conferences. They are
 landmarks, not coverage.
+
+### Thin and missing fields
+
+Counted from the entries by script; the plain numbers on 2026-12-25.
+
+| Field | Entries |
+|---|---|
+| Software engineering | None. A few entries list it as a side topic, so a search on it gives results, but they are not a ranking of the field |
+| Chemistry, earth sciences | None |
+| Mathematics | None, apart from one journal on mathematics education and one on the philosophy of mathematics |
+| Law | 2 journals, both on law and technology |
+| Nursing | 3 journals, one of them on mental health nursing |
+| Physics | <!--n:entries_physics-->3<!--/n--> |
+| Natural-language-processing conferences | <!--n:entries_conferences_nlp-->5<!--/n--> |
+| Game studies | <!--n:entries_game_studies-->6<!--/n--> |
+| Data-mining conferences | <!--n:entries_conferences_data_mining-->7<!--/n--> |
+| Qualitative methods | <!--n:entries_qualitative_methods-->11<!--/n--> |
+| Biology | <!--n:entries_biology-->15<!--/n--> |
+
+If your field is in this table, take a result as a lead to check, not as a ranking.
 
 What is thin or absent, why the distribution looks like this, and how complete an individual entry is: [docs/COVERAGE.md](docs/COVERAGE.md).
 
@@ -275,24 +315,21 @@ What is thin or absent, why the distribution looks like this, and how complete a
 
 ## Tier System
 
-Each entry has two orthogonal axes:
+Two things are recorded separately for each entry:
 
-**Evidence Quality** (`Sourced` ↔ `Estimated`) — how are the Soft Metadata claims backed? (Not: has a person checked them. None has.)
+**Evidence Quality** (`Estimated`, `AI-Researched`, `Sourced`) — how are the Soft Metadata claims backed? (Not: has a person checked them. None has.)
 
 **Completeness** (`Skeleton` ↔ filled) — has Soft Metadata been written at all?
 
 Lifecycle:
 
 ```
-Skeleton ──[Soft Metadata written from family-level norms]──► Estimated
-   (no tier yet, > [!NOTE] banner)                            (> [!WARNING] banner)
-                                                                     │
-                                              [evidence accumulates: article counts,
-                                               source URLs, first-hand experience]
-                                                                     ▼
-                                                                 Sourced
-                                                              (no banner)
+Skeleton ──[per-journal research in public sources]──► AI-Researched ──[gate and spot-check]──► Sourced
+(structure only)                                            ▲
+   └──[family-level estimate]──► Estimated ──[per-journal research]
 ```
+
+New entries take the upper row. Estimated is the older way; the last of those entries became AI-Researched on 2026-12-19.
 
 Current distribution: **<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->770<!--/n--> AI-Researched · <!--n:skeleton-->9<!--/n--> Skeleton = <!--n:total-->893<!--/n--> total** (<!--n:journals-->838<!--/n--> journals + <!--n:conferences-->55<!--/n--> conferences). On 2026-11-23 and 2026-11-24, 103 entries moved to Sourced after meeting the gate in `scripts/tier1_gate.py` (at least 6 of 7 Soft Metadata subsections with two or more cited lines each) and an independent spot-check of their claim–source pairs; the check found no pair contradicted by its source, but a handful of pairs were only partly supported, and those were corrected.
 
@@ -304,6 +341,10 @@ Current distribution: **<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-
 - Scoring does not read the tier. It reads evidence *coverage*, so an Estimated entry counts as a filled field. See [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md#what-the-tier-names-do-and-do-not-mean).
 
 Separately from tier, an entry can carry a **publication-status banner**. Recommending a venue that cannot accept submissions wastes the one thing an author cannot get back, so since 2026-12-22 a venue that no longer publishes, or is closed to submissions, is left out of the results; the reason is given, with the successor's name where there is one, so a rejected manuscript has somewhere to go. A dormant venue, where nobody could confirm a recent issue but no closure notice exists either, stays in the results with a warning. AI-Researched is a third evidence basis introduced by the v2 coverage-first pivot — see [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md#a-third-evidence-basis-ai-researched-2026-07) for what it means.
+
+Until 2026-11-24, Sourced was called Tier 1 and Estimated was called Tier 2; the JCDL 2026 paper (tag `jcdl2026`) uses the old names.
+
+Entries follow schema **v1.3** ([TEMPLATE.md](skills/journal-atlas/TEMPLATE.md)). Eight more entries describe societies and publishers (`references/societies/`, schema `society-v1`): ACM SIGCHI, SIGACCESS, ACL, APS, APA, Cell Press, Nature Portfolio and PLOS.
 
 Full methodology + upgrade workflow in [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md).
 
@@ -379,7 +420,7 @@ Full policy — scope, resolution outcomes, response-time commitment — in
 
 A worked example of the skill from first question to rejection:
 
-- **[An Interview Study of a Scheduling App](use-cases/nurses-scheduling-app-interviews.md)** *(EN)* / **[繁體中文](use-cases/zh-Hant/nurses-scheduling-app-interviews.md)** — an invented paper followed through recommendation, a new open access requirement, a rejection, a comparison and a field that is not covered
+- **[An Interview Study of a Scheduling App](use-cases/nurses-scheduling-app-interviews.md)** *(EN)* / **[繁體中文](use-cases/zh-Hant/nurses-scheduling-app-interviews.md)** — an invented paper followed through recommendation, a new open access requirement, a rejection, a comparison and a field with only three journals
 
 See [`use-cases/`](use-cases/) for the contribution template and how to submit your own case study.
 
@@ -390,7 +431,7 @@ See [`use-cases/`](use-cases/) for the contribution template and how to submit y
 - **Not a paper writer or a topic generator.** It does not choose what you study, write your manuscript or submit it. It starts from an idea you already have, and tells you which communities it could speak to and what each venue requires, including its rules on AI use where they are recorded.
 - **Not a journal ranking.** We provide metadata; you decide what matters.
 - **Not a predatory journal blacklist.** Use [Cabells](https://www2.cabells.com/) for that.
-- **Not a replacement for Scimago/JCR.** We aggregate their quantitative metrics as a convenience. Our value is the soft metadata they don't have.
+- **Not a replacement for Scimago/JCR.** We record open metrics such as OpenAlex's h-index, and no JCR Impact Factor. Our value is the soft metadata they don't have.
 - **Not a paper-discovery tool.** For finding papers across the web related to your research, use [Connected Papers](https://www.connectedpapers.com/), [Research Rabbit](https://www.researchrabbit.ai/), [Litmaps](https://www.litmaps.com/), or [Semantic Scholar](https://www.semanticscholar.org/). Journal Atlas does help you find papers **within a specific journal** via `/journal-atlas:ja-related` — useful for cover-letter prep.
 
 ---

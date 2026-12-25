@@ -9,10 +9,10 @@ Scripts 在 `skills/journal-atlas/scripts/`，需要 Python 3.10 以上，MIT �
 
 | Script | 用途 | 參數範例 |
 |--------|------|---------|
-| `query_journals.py` | 依條件篩選：出版商、OA 模式、費用、h-index、分區、AI 預先許可、禁售期、接受的方法、投稿語言、字數上限或中文字數上限 | `--field psychology --publisher Sage --min-word-limit 10000` |
-| `fit_score.py` | 替一篇論文排序刊物：先套硬性條件，再加權計分。主題占該刊文章的十分之一，或達到 500 篇，就得滿分；文章數少的表格，分數會接近中間值。至少有一個主題相符的刊物排在前面（[設定方式](../status/TOPIC_SHARE_2026-12.md)） | `--topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000` |
+| `query_journals.py` | 依條件篩選：出版商、OA 模式、費用、h-index、分區、AI 預先許可、禁止公開期、接受的方法、投稿語言、字數上限或中文字數上限 | `--field psychology --publisher Sage --min-word-limit 10000` |
+| `fit_score.py` | 替一篇論文排序刊物：先套硬性條件，再加權計分。主題占該刊文章的十分之一就得滿分；沒到十分之一但有 500 篇，得 90 分。文章數少的表格，分數會接近中間值。至少有一個主題相符的刊物排在前面（[設定方式](../status/TOPIC_SHARE_2026-12.md)） | `--topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000` |
 | `similar_journals.py` | 依八個維度找與某刊相似的刊物 | `--target behaviour-and-information-technology --top-n 5` |
-| `query_calls.py` | 依主題與截止日查詢開放中的徵稿：先列條目記錄的特刊與研討會截止日，一筆一則，附收費、字數上限與 AI 規則，再列彙整站的徵稿；並列出每筆的來源，以及憑什麼知道背後是誰 | `--words "generative AI,human-AI" --within-days 90` |
+| `query_calls.py` | 依主題與截止日查詢開放中的徵稿：先列條目記錄的特刊與研討會截止日，一筆一則，附收費（通常免費、金額或不明）、字數上限與 AI 規則，再列彙整站的徵稿；並列出每筆的來源，以及憑什麼知道背後是誰 | `--words "generative AI,human-AI" --within-days 90` |
 | `related_papers.py` | 某刊中符合關鍵字的論文，取自 OpenAlex | `--journal JMIR --keywords "nurses,scheduling"` |
 | `topic_trend_scan.py` | 某刊在各 OpenAlex 主題下發表了多少篇；指定的關鍵字有沒有出現 | `--issn 0144-929X --keywords "nurses"` |
 
@@ -29,7 +29,7 @@ python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords 
   刊物或範圍太廣，以及沒有人查證過某刊是否收論文所用的語言。這時前幾名只是線索，不是推薦。
   如果題目有涵蓋、但相關刊物被你自己設的條件排除，會另有一行說明是哪些條件。
 - **順序**：符合題目的刊物排最前面；其中先列已知收論文所用語言的，再列符合預算的。給了幾個
-  主題時，對上得少的刊物排在對上得多的之後：只有一個主題很相符，或兩個主題都只沾到一點，
+  主題時，對上得少的刊物排在對上得多的之後。算的是各主題相符強度的總和，不是符合幾個：只有一個主題很相符，或兩個主題都只沾到一點，
   都不如兩個主題都相符。
 - **AI 使用**：`--ai-usage` 可填 `none`（預設）、`editing`（AI 只潤飾作者自己的文字）或
   `drafting`（AI 寫了部分文字）。
@@ -64,6 +64,7 @@ ChatGPT 一個專案能放幾個檔案，視方案而定。Free 方案請在 `bu
 | `import_openalex.py` | 從 OpenAlex 產生新條目的草稿。需要 `pyalex` 與網路 | `--issn 0144-929X --field hci --dry-run` |
 | `update_metrics.py` | 從 OpenAlex 更新 h-index、兩年平均被引、i10-index 與作品數；沒有要求寫入時只顯示變更。更新日期記在「Metrics refreshed」，絕不改「Last verified」。需要 `pyalex` 與網路 | `--field psychology --apply` |
 | `validate_structure.py` | 檢查條目是否符合模板；沒有東西可檢查時會失敗。CI 會跑 | （無：檢查全部） |
+| `compare_entries.py` | 列出你改了條目之後，對作者來說有什麼不同：還能不能推薦、是否停刊、語言、費用、AI 規定、字數上限與截止日，改前改後並列。它不判斷哪一版正確。結果變了，條目的 Changelog 卻沒有新增一列，就會失敗。比較的起點是你的分支離開 `origin/main` 的地方，還沒提交的修改也算在內。CI 會跑 | `--base HEAD` |
 | `lint_content.py` | 結構以外的檢查：高分卻沒有引用、Sourced 條目裡的佔位符、缺 `signal_quality`、網頁上看不到的隱藏文字；並檢查 git 追蹤的所有檔案裡有沒有個人電腦上的磁碟路徑。CI 會跑，與已知清單比對 | （無） |
 | `sync_counts.py` | 把目前的條目數寫進各文件 | `--check` |
 | `check_docs.py` | 檢查文件：連結、標題、條目數，以及中英文版是否一致。`--expired-calls` 列出已過截止日的徵稿；`--monthly-report` 再加上過舊的條目與失效連結。CI 會跑 | （無） |

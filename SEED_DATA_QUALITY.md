@@ -171,7 +171,7 @@ Each journal entry under `skills/journal-atlas/references/journals/` was authore
 
 ### Sourced (<!--n:sourced-->114<!--/n--> entries)
 
-**Backing**: Deep evidence harvesting via author submission research + targeted OpenAlex topic queries + reading of recent publications + publisher policy primary sources.
+**Backing**: Per-journal research in public sources, directed by the maintainer and carried out by an AI: targeted OpenAlex topic queries, recent publications, and the publisher's own policy pages. It is not first-hand experience of submitting to or reviewing for the journal.
 
 **The first 11 entries (2026-05)**; the others were promoted from 2026-11-23 on:
 
