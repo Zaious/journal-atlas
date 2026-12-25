@@ -45,6 +45,28 @@ _NONE = re.compile(r"\W*(?:none\b|no\b|(?:US)?\$\s?0\b|USD 0\b|0\b|zero\b|free\b
 _REFERENCES = re.compile(r"\bfee for references above the limit\b", re.IGNORECASE)
 _WORDS_OVER = re.compile(r"\bper ([\d,]+) words over ([\d,]+) words\b", re.IGNORECASE)
 
+# Who pays less or nothing, or pays more: "USD 500 for members, USD 750 for non-members", "none for invited articles".
+_WHO_PAYS_WHAT = re.compile(
+    r"\b(?:non-)?members?\b|\bstudents?\b|\bsubscribers\b|\b(?:un)?funded\b|\ba funder\b|\bsponsored by\b|\bfrom abroad\b|"
+    r"\b(?:none|free|nothing|no fee|waived)\b (?:for|if|when)\b|\bare free\b|\d% off\b|\bdiscounted rate\b", re.IGNORECASE)
+# A figure that the entry sets aside, or that comes from another source, is no condition.
+_ANOTHER_SOURCE = re.compile(
+    r"\bpublisher's 2\d{3} list\b|\bsupersed|\bout of date\b|\bstale\b|\bearlier\b|\bOpenAlex\b|\bDOAJ\b|\bSCImago\b|\bscaffold\b", re.IGNORECASE)
+_ANOTHER_DAY = re.compile(r"\buntil\b|\bfrom \d|\bbefore\)|\bupdated \d", re.IGNORECASE)
+_NO_CONDITION = re.compile(r"\bno student discount\b|\bresubmissions?\b|\bdoes not pay it again\b", re.IGNORECASE)
+_ADDED = re.compile(r",? plus [^,;.]*", re.IGNORECASE)
+
+
+def _has_conditions(cells: list[str]) -> bool:
+    """Whether the cells give more than one price for a paper, or say who does not pay the one they give."""
+    clauses = [c for cell in cells for c in re.split(r"[.;]\s", cell)
+               if not (_ANOTHER_SOURCE.search(c) or _NO_CONDITION.search(c) or fit_score._NOT_THE_PRICE.search(c))]
+    if any(_WHO_PAYS_WHAT.search(c) for c in clauses):
+        return True
+    # "NT$3,000, plus NT$600 for each page beyond 18" is one price and an extra.
+    prices = fit_score._amounts("; ".join(_ADDED.sub("", c) for c in clauses if not _ANOTHER_DAY.search(c)))
+    return any(len(set(values)) > 1 for values in prices.values())
+
 
 def _rows(section: str) -> dict[str, list[str]]:
     """The cells that state fees, by kind, without their source notes."""
@@ -102,6 +124,7 @@ def read(content: str, journal: dict) -> dict:
         abroad          what authors abroad pay instead of a price in New Taiwan dollars
         page            charge per page, for every paper; page_unpriced: due, no amount stated
         donation        a donation of no fixed amount is compulsory
+        conditions      an amount above differs by author or by kind of paper in a way that nothing else here tells
         some            which of "submission", "publication", "page" the entry does not ask of every author
         extra           [{kind: "page", amount, over} | {kind: "colour", amount, print} | {kind: "references"}
                         | {kind: "words", amount, each, over} | {kind: "editing", amount}]
@@ -125,6 +148,9 @@ def read(content: str, journal: dict) -> dict:
     status = journal["submission_fee_status"]
     if status == "none" and any(_NOT_FOUND.search(re.split(r"[;:,.]", c)[0]) for c in rows["submission"]):
         status = None
+    shown = [[c.text] for c in due.values() if c and c.applies == fit_score.CHARGE_ALWAYS and c.low is not None]
+    if route == "open" and not due["publication"] and listed:
+        shown.append(rows["apc"])
     return {
         "answer": "charged" if charged else "free" if fit_score.effective_apc(journal, False) == 0 else "unknown",
         "pay": "yes" if charged else "no" if says_nothing_is_due else None,
@@ -137,6 +163,7 @@ def read(content: str, journal: dict) -> dict:
         "page": due["page"] and _price(due["page"]),
         "page_unpriced": bool(due["page"]) and due["page"].low is None,
         "donation": "donation" in owed,
+        "conditions": any(_has_conditions(cells) for cells in shown),
         "some": [kind for kind, charge in due.items() if charge and charge.applies == fit_score.CHARGE_UNLESS],
         "extra": [item for c in charges if c.applies == fit_score.CHARGE_CONDITIONAL for item in _extra(c)],
     }

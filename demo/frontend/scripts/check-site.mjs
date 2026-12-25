@@ -555,6 +555,7 @@ async function checkEntries({ LANGS }, generated) {
     return notice ? { card: text[0].toUpperCase() + text.slice(1), call: notice && ai_notice.kind === "disclose" ? short[lang].disclose : ["silent", "unknown"].includes(ai_notice.kind) || (ai_notice.kind === "writing" && !onWriting.includes(ai_notice.by)) ? short[lang].unknown : notices[lang].lead + text } : { card: lead + text, call: ai_text ? lead + text : short[lang].unknown };
   };
   const seen = {}, costs = {};
+  let conditions = 0;
   for (const slug of slugs) {
     for (const lang of LANGS) {
       const at = `${JOURNALS[lang]}${slug}/`;
@@ -570,12 +571,16 @@ async function checkEntries({ LANGS }, generated) {
         costs[fee.answer] = (costs[fee.answer] ?? 0) + 1;
         if (!feeSays(lang, "card", fee, cost[1]) || !cost[2].trim()) fail(at, `the card says "${cost[1]}" about what an author pays; venue_terms.py says "${fee.answer}"`);
       }
+      const varies = /Some authors or papers pay another amount or nothing|有些作者或文章付的金額不同，或不用付/.test(card);
+      if (cost && varies !== fee.conditions) fail(at, `the card ${varies ? "says" : "does not say"} that the fee has conditions; author_fees.py says ${fee.conditions}`);
+      if (varies) conditions++;
       const asks = card.match(/<dt>(?:Submission fee|投稿費)<\/dt><dd>(?:<span lang="en">)?([^<]*)/)?.[1] ?? null;
       if (asks !== fee.submission) fail(at, `the card says "${asks}" about a fee to submit; the calls page goes by "${fee.submission}"`);
     }
   }
   if (Object.values(metricsSeen).includes(0)) fail("/journals/", `the check of the metrics tables proves little: ${JSON.stringify(metricsSeen)}`);
   if (Object.keys(seen).length !== 38) fail("/journals/", `the cards show ${Object.keys(seen).length} of 38 answers on AI; the check above proves little`);
+  if (!conditions) fail("/journals/", "no card says that its fee has conditions; the check above proves nothing");
   if (Object.keys(costs).length !== 3) fail("/journals/", `the cards show ${Object.keys(costs).length} of the 3 answers on fees`);
   for (const lang of LANGS) {
     const html = await read(join(DIST, CALLS_PAGE[lang], "index.html"));
