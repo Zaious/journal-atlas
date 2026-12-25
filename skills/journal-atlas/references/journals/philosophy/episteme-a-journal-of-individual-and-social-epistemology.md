@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | No: the publisher's policy, printed in the journal's instructions |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No Episteme-specific AI policy page found; journal inherits Cambridge University Press's institution-wide generative AI policy. CUP: AI/LLM tools may not be listed as an author (accountability requirement); any AI use in manuscript preparation must be declared and clearly explained (as with other tools/software); authors remain fully accountable for accuracy, integrity and originality; AI use must not breach CUP's plagiarism policy (no presenting others' ideas/data/words without citation). This is a general publisher-wide rule, not confirmed as customized for Episteme. |
-| **Source URL** | https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals |
+| **Summary** | Publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/preparing-your-materials), read 2026-12-25) |
+| **Source URL** | https://www.cambridge.org/core/journals/episteme/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
@@ -106,7 +106,7 @@
 |--------|--------|
 | **Model** | Full OA ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/fees-and-pricing), read 2026-12-22) |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Agreements between Cambridge and the corresponding author's institution cover the full fee in most cases; Cambridge's Open Equity Initiative pays for corresponding authors from over 100 low- and middle-income countries; any other corresponding author of a research article can request a discount or a full waiver after acceptance ([source](https://www.cambridge.org/core/journals/episteme/information/journal-policies/open-access-options), read 2026-12-25) |
 
 ---
 
@@ -209,7 +209,7 @@
 - **experiential.desk_reject_pct**: Same as above — no first-hand source found on SciRev or any forum.
 - **experiential.acceptance_note**: No first-hand submitter accounts located in English or Chinese sources searched.
 - **experiential.reviewer_culture**: No concrete first-hand source; refusing to invent a subjective claim per hard rule.
-- **ai_policy.leniency_1_5 (journal-specific)**: Could not locate an Episteme-specific AI/LLM policy page distinct from Cambridge's general publisher-wide policy; leniency score of 3 is inferred from the general CUP policy (permitted-with-declaration, no authorship) rather than a journal-tailored statement.
+- **ai_policy — rule of the journal's own**: none found; the AI section of the journal's instructions is Cambridge's text ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/preparing-your-materials), read 2026-12-25)
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com — searched "muchong.com Episteme 期刊": no journal-specific threads found, only generic descriptions of the muchong platform itself (0 results)
@@ -257,3 +257,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule corrected: the journal prints the publisher's section, and basic checks need no declaration; agreements and fee waivers added. | @Zaious (AI-assisted) |

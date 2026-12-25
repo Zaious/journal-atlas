@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | One addition to the publisher's policy: a set statement when no generative AI was used |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is Cambridge University Press's general AI policy applied to this journal (not a journal-specific clause). Core: AI/LLM tools may not be listed as authors (they do not meet accountability requirements); if AI is used to generate text/images, or to analyse/extract data insights, it must be disclosed (in acknowledgments, methods or figure captions), stating the tool name, version, date of use, means of access and scope of use. This is "conditionally allowed" (gate=conditional): usable but must be disclosed; use itself is not prohibited. leniency is given 3 (neutral): not a total ban, but strict disclosure is required, and it may not be used to generate core content that could affect judgments of originality. |
+| **Summary** | Publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials), read 2026-12-25). The journal adds: any use of generative AI in preparing the manuscript is disclosed in the acknowledgements, and when none was used a set statement says so (same page) |
 | **Source URL** | https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
@@ -104,7 +104,7 @@
 |--------|--------|
 | **Model** | Full OA (gold): a wholly open access journal, all articles under a Creative Commons licence ([source](https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/fees-and-pricing), read 2026-12-18) |
 | **APC (if OA chosen)** | $3,655 / £2,610 ([source](https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/fees-and-pricing), read 2026-12-18) |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Agreements between Cambridge and the corresponding author's institution cover the full fee in most cases; Cambridge's Open Equity Initiative pays for corresponding authors from over 100 low- and middle-income countries; any other corresponding author of a research article can request a discount or a full waiver after acceptance ([source](https://www.cambridge.org/core/journals/journal-of-child-language/information/journal-policies/open-access-options), read 2026-12-25) |
 
 ---
 
@@ -113,10 +113,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | General Articles up to 10,000 words; Brief Research Reports up to 4,000 words; both exclude abstract and references ([source](http://assets.cambridge.org/JCL/JCL_ifc.pdf), read 2026-12-18) |
-| **Word limit negotiability** | *(pending)* |
+| **Word limit** | Research Articles at most 10,000 words; Review Articles 10,000; Brief Research Reports 4,000; abstract and references not counted ([source](https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials), read 2026-12-25) |
+| **Word limit negotiability** | Editors may waive the limits in special circumstances ([source](https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Abstract limit** | 150 words (General Articles); 100 words (Brief Research Reports) ([source](http://assets.cambridge.org/JCL/JCL_ifc.pdf), read 2026-12-18) |
-| **Reference limit** | *(pending)* |
+| **Reference limit** | At most 60 references for Research Articles ([source](https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 
@@ -265,3 +265,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule completed: a set statement is needed when no generative AI was used; reference limit, article type name, agreements and fee waivers added. | @Zaious (AI-assisted) |

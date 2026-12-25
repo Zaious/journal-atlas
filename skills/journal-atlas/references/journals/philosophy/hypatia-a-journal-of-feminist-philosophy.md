@@ -62,7 +62,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | Yes, one open call: "Gender and Nation" (issue 43.3, Summer 2028), submissions due 9 April 2027 ([source](https://hypatiaphilosophy.org/uncategorized/call-for-papers-special-issue-gender-and-nation/), read 2026-12-25). The call on feminist philosophy of mind closed on 9 February 2026 ([source](https://hypatiaphilosophy.org/uncategorized/call-for-papers-hypatia-special-issue-on-feminist-philosophy-of-mind/), read 2026-12-25) |
 
 ---
 
@@ -84,10 +84,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | No: the publisher's policy, printed in the journal's instructions |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is a Cambridge University Press platform page (the publisher's general AI policy applied at journal level, not a Hypatia-specific clause). Core facts: AI-generated text/images/data analysis (generative use) must be disclosed (tool name, version, date of use, description of how it was used); AI tools may not be listed as authors; AI use must comply with plagiarism policy and citation norms; responsibility for the text rests with the author. Minor uses (spell checking, formatting, light wording polish) need no disclosure. On the submission-guidelines or review-policy-practice pages of hypatiaphilosophy.org (the journal's own website), no separate rule from the Hypatia editorial board that is stricter or looser than CUP's general policy was seen; that is, this is publisher-level policy, not tailored to the journal. Overall it amounts to limited permission plus mandatory disclosure, so it is rated 3/5 (neutral tolerance, neither fully open nor banned). |
+| **Summary** | Publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Source URL** | https://www.cambridge.org/core/journals/hypatia/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
@@ -117,9 +117,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
-| **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Word limit** | Original articles at most 10,000 words for the body, with up to 2,000 words of footnotes besides; abstract and bibliography not counted; musings 4,000 words, footnotes included; review essays 3,500 words; book reviews 1,500 words ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/preparing-your-materials), read 2026-12-25) |
+| **Word limit negotiability** | None: the page calls all its limits strict ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/preparing-your-materials), read 2026-12-25) |
+| **Abstract limit** | 200 words ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -155,7 +155,7 @@
 
 **Current positioning (what the journal accepts now):** Topics actually published in the Spring 2026 issue (Vol 41, Issue 2) cover: feminist methodology and epistemology, gender theory and questions of exclusion, medical ethics (informed consent, regret), embodied experience and hermeneutics, masculinity studies and online misogynist culture (incel), the ethics of resistance to oppression, feminist rereadings of philosophical traditions such as Heidegger/Levinas, and the epistemic exclusion of Dalit feminism. Overall the orientation is across traditions, values lived experience and attends to marginalised voices.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** traditional philosophical argument and textual interpretation (Articles, main text up to 10,000 words), Musings — shorter, more personal reflective pieces focused on current issues (up to 4,000 words, with less requirement to be grounded in specific literature), Review Essays (up to 2,500 words), Book Reviews (up to 1,500 words), Interviews (up to 10,000 words), Feminism in Translation, i.e. translations of foreign-language feminist works (up to 10,000 words), empirically oriented cross-disciplinary research in philosophy and psychology (see the 2026 special issue call for papers, which welcomes empirically informed philosophers and psychologists with a feminist orientation)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** traditional philosophical argument and textual interpretation (Articles, main text up to 10,000 words), Musings — shorter, more personal reflective pieces focused on current issues (up to 4,000 words, with less requirement to be grounded in specific literature), Review Essays (up to 3,500 words), Book Reviews (up to 1,500 words), Interviews (up to 10,000 words), Feminism in Translation, i.e. translations of foreign-language feminist works (up to 10,000 words), empirically oriented cross-disciplinary research in philosophy and psychology (see the special issue call on philosophy of mind, closed on 9 February 2026, which welcomed empirically informed philosophers and psychologists with a feminist orientation)
 
 ---
 
@@ -171,7 +171,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** Submissions must follow the double-anonymous review format (author information must be fully concealed); the special issue call explicitly requires a writing style accessible across relevant disciplines that aims at understanding specific social and political phenomena, and does not welcome purely technical philosophy of psychology papers unconnected to social and political reality.
+- **Framing requirement noted by AI research:** Submissions must follow the double-anonymous review format (author information must be fully concealed); the special issue call on philosophy of mind (closed on 9 February 2026) required a writing style accessible across relevant disciplines that aims at understanding specific social and political phenomena, and did not welcome purely technical philosophy of psychology papers unconnected to social and political reality.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -255,3 +255,5 @@
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; publication status added: closed to submissions until 2027-01-18. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open special issue with its deadline added; the closed call marked as closed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limits added; AI rule corrected: polishing of wording is not among the exempt uses on the page. | @Zaious (AI-assisted) |

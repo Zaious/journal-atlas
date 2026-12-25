@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 1 |
-| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content or citations of manuscripts submitted to Philosophy Today ([source](https://www.pdcnet.org/philtoday/Submission-Guidelines), read 2026-12-18) |
+| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content or citations of manuscripts submitted to Philosophy Today; any other use of AI tools must be disclosed to the editors at submission ([source](https://www.pdcnet.org/philtoday/Submission-Guidelines), read 2026-12-25) |
 | **Source URL** | https://www.pdcnet.org/philtoday/Submission-Guidelines |
 
 ### Preprint Policy
@@ -248,3 +248,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule completed: other uses of AI tools must be disclosed. | @Zaious (AI-assisted) |

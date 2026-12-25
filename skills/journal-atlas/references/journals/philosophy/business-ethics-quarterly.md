@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | Yes, by calls that stay open for a month or two; proposals for later issues, from teams of two to five guest editors, are due each year by 30 November ([source](https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 
 ---
 
@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | First submissions at most 12,000 words, footnotes included; abstract, tables, figures and references not counted ([source](https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions/preparing-your-materials), read 2026-12-22) |
+| **Word limit** | First submissions at most 12,000 words, footnotes included, with abstract, tables, figures and references not counted; the whole file, with everything in it, may not be longer than 50 pages ([source](https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 150 words ([source](https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -201,7 +201,7 @@ A single recent SciRev review reflects a negative experience: one reviewer's rep
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific version)**: Neither BEQ's official Author Instructions nor its Publishing Ethics page mentions any specific rule on AI/generative AI/ChatGPT; only Cambridge University Press's 2023 publisher-wide policy can be cited, not one tailored to BEQ, so it is marked as a weak signal rather than left blank, with this note on the difference in source level.
+- **ai_policy — rule of the journal's own**: none found; the AI section of the journal's instructions is Cambridge's text ([source](https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions/preparing-your-materials), read 2026-12-25)
 - **desk_reject_pct**: Searches of SciRev, LetPub, fabiaoji, 小木虫 (Muchong), and 知乎 (Zhihu) showed no specific rejection rate or desk rejection proportion; no first-hand source provides this figure.
 - **acceptance_note**: No mention was found on any Chinese or English forum (LetPub 0 shared submission experiences, fabiaoji no experience data, Reddit r/AskAcademia no thread) of specific BEQ acceptance/decision details or a first-hand author account, so it is left blank.
 - **reviewer_culture (Chinese sources)**: A 小木虫 (Muchong) search returned only generic SCI ranking-tier / impact factor pages, with no forum thread; LetPub's 'submission experience shared by authors in the same field' field clearly shows '0 entries', and the fabiaoji page likewise has no account of submission experience; a 知乎 (Zhihu) search also showed no BEQ-specific review discussion (only content related to Journal of Business Ethics, a different journal). The cross-language check confirms that the Chinese community discusses this journal very little.
@@ -251,3 +251,4 @@ A single recent SciRev review reflects a negative experience: one reviewer's rep
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the journal's instructions, which print the publisher's text: AI-generated text must be declared. | @Zaious (AI-assisted) |
+| 2026-12-25 | Page limit for the whole file and special issue rules added. | @Zaious (AI-assisted) |
