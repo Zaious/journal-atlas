@@ -165,8 +165,11 @@ read each word.
    leave the topic out and tell the user that the ranking does not rest on it.
 4. Give topics in English, whatever language the paper is in.
 5. Read the line "Venues found by topic" and every line that starts with
-   WARNING. When it says that the entries do not cover the subject well, say so
-   first, call the venues leads, and name no top pick. A topic that finds two
+   WARNING or "Note:". When it says that the entries do not cover the subject well,
+   say so first, call the venues leads, and name no top pick. When it says that the
+   paper's limits ruled out the venues on the subject, name the limit and ask
+   whether it can change. When the first place matches few of the topics, name the
+   venues that match more of them beside it. A topic that finds two
    venues, or half of all, needs another word.
 6. Tell the user which topic names were used.
 
@@ -204,7 +207,8 @@ For each venue that stays, **read the lines the script prints under it**:
   AI policy. Pass them on to the user.
 - When a fee note names an agreement or a waiver, the listed fee is above the
   budget and somebody else may pay it. Tell the user to check that they are
-  covered before they submit, and do not call the venue free.
+  covered before they submit, and do not call the venue free. Such venues come
+  after those that fit the budget (`needs_waiver` in `--json`); keep that order.
 - The **Cost** line gives the open access fee and, after "plus", what is owed on
   any route: a submission fee, a page charge, a publication fee. Repeat all of it.
   "may charge" means that the entry records a charge and the script could not tell

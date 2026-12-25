@@ -32,13 +32,14 @@ python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords 
 - **Lines that start with WARNING come first.** They say when the entries do not
   cover the subject well, when a topic finds nothing or too much, and when nobody
   has checked whether a venue takes the paper's language. The first places are
-  then leads and not recommendations.
+  then leads and not recommendations. A separate line says when the subject is
+  covered but your own limits ruled out the venues on it, and which limits did.
 - **AI use**: `--ai-usage` takes `none` (the default), `editing` (AI only polished
   the author's own wording) or `drafting` (AI wrote some of the text).
 - **Read what `fit_score.py` prints under each venue.** Hard blockers are not
   scored. A fee note that names an agreement or a waiver means: check that you
-  are covered. The cost line includes submission fees and page charges that the
-  entry records. A length note says when references do not count.
+  are covered. Such venues come after those that fit your budget. The cost line
+  includes submission fees and page charges that the entry records. A length note says when references do not count.
 - **Venues that are no longer published or not open to submissions** are
   eliminated by `fit_score.py` and left out by the other two. To see them, add
   `--include-ceased` to `query_journals.py`. A venue that is paused until a date,

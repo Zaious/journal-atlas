@@ -253,6 +253,7 @@ class JournalScore:
     apc_other: Optional[str] = None  # a price in another currency, "CHF 1,795"
     charges: tuple["Charge", ...] = ()  # owed beside the open access fee
     submission_fee_status: Optional[str] = None  # "charged" / "none" / None: not recorded
+    needs_waiver: bool = False  # above the budget unless somebody else pays, see needs_waiver()
     # Languages the venue accepts manuscripts in; None = not verified.
     submission_languages: Optional[list[str]] = None
     # Why it was left out for language ("language" / "preference"), else None.
@@ -286,6 +287,7 @@ class JournalScore:
         self.apc_other = journal.get("apc_other")
         self.charges = tuple(journal.get("charges") or ())
         self.submission_fee_status = journal.get("submission_fee_status")
+        self.needs_waiver = needs_waiver(paper, journal)
         self.warnings.extend(constraint_notes(paper, journal))
 
     def cost_note(self) -> str:
@@ -335,6 +337,7 @@ class JournalScore:
             "charges": [c.as_dict() for c in self.charges],
             "submission_fee_status": self.submission_fee_status,
             "cost_note": self.cost_note(),
+            "needs_waiver": self.needs_waiver,
             "language_class": self.language_class,
             "submission_languages": self.submission_languages,
             "publication_status": self.publication_status,
@@ -432,6 +435,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "submission_fee_status": submission_fee_status,  # "charged" / "none" / None: not recorded
         "no_oa_route": access.no_oa_route,
         "fee_cover": access.fee_cover,  # full open access only
+        "fee_cover_open": access.fee_cover_open,
         "has_subscription_path": access.subscription_path,
         "has_ai_permission_gate": _detect_ai_permission_gate(content),
         "ai_text_rule": _extract_ai_text_rule(content),
@@ -941,6 +945,7 @@ class OpenAccess:
     apc_other: Optional[str] = None  # the same in another currency, "CHF 1,795"; never converted
     no_oa_route: bool = False        # the entry says that no article can be made open access
     fee_cover: Optional[str] = None  # who may pay it instead: "your institution has an ACM Open agreement"
+    fee_cover_open: bool = False     # the entry records that every author who cannot pay is let off
 
     @property
     def subscription_path(self) -> bool:
@@ -958,6 +963,20 @@ _AGREEMENT = re.compile(
     r"covered in (?:full|most cases)|institutional partnerships", re.IGNORECASE)
 _WAIVER = re.compile(r"\bwaive[rds]*\b", re.IGNORECASE)
 _NO_WAIVER = re.compile(r"\b(?:no|not|without)\b[^.;]{0,25}\bwaive\w*", re.IGNORECASE)
+
+
+# A waiver that every author without money gets, not one that has to be granted
+# or that is kept for some countries. "Can request a full waiver" is not enough.
+_OPEN_WAIVER = re.compile(
+    r"\bno author will face a financial barrier\b|"
+    r"\b(?:charges?|fees?|APCs?) (?:will be|(?:is|are) (?:always|automatically)) waived\b|"
+    r"\bwaived (?:automatically )?for (?:all|every|any) authors?\b", re.IGNORECASE)
+_FOR_SOME_COUNTRIES = re.compile(r"\bcountr(?:y|ies)\b|\beconom(?:y|ies)\b|\bincome\b|Research4Life", re.IGNORECASE)
+
+
+def _waiver_is_open(section: str) -> bool:
+    return any(_OPEN_WAIVER.search(clause) and not _FOR_SOME_COUNTRIES.search(clause)
+               for clause in re.split(r"[.;|]\s", section))
 
 
 def _read_fee_cover(content: str, section: str) -> Optional[str]:
@@ -1000,7 +1019,8 @@ def read_open_access(content: str) -> OpenAccess:
         usd = 0
     return OpenAccess(model, usd, other,
                       model == OA_SUBSCRIPTION and bool(_NO_OA_ROUTE.search(section)),
-                      _read_fee_cover(content, section) if model == OA_FULL else None)
+                      _read_fee_cover(content, section) if model == OA_FULL else None,
+                      model == OA_FULL and _waiver_is_open(section))
 
 
 # ---------- Charges beside the open access fee ----------
@@ -1255,6 +1275,39 @@ def effective_apc(journal: dict, oa_required: bool) -> Optional[int]:
     return listed if oa_required else None
 
 
+LISTED_LATER = "so it is listed after the venues you can afford without that"
+# IJCAI's fee falls on nobody who submits one paper.
+_EXEMPT_BY_DEFAULT = re.compile(r"except when none of its authors appears on another", re.IGNORECASE)
+
+
+def _fee_needs_cover(paper: "Paper", journal: dict[str, Any]) -> bool:
+    """The open access fee is above the budget, and the venue is kept only
+    because an agreement or a waiver may pay it."""
+    budget, other = paper.apc_budget, journal.get("apc_other")
+    if (budget is None or journal.get("oa_model") != OA_FULL or not journal.get("fee_cover")
+            or journal.get("fee_cover_open")):
+        return False
+    cost = effective_apc(journal, paper.oa_required)
+    if cost is None:
+        return budget == 0 and bool(re.search(r"[1-9]", other or ""))
+    return cost > budget and not (other and budget)
+
+
+def _charge_needs_exemption(paper: "Paper", charge: "Charge") -> bool:
+    """The same for a submission fee or page charge that some authors do not pay."""
+    if charge.applies != CHARGE_UNLESS or paper.apc_budget is None or _EXEMPT_BY_DEFAULT.search(charge.text):
+        return False
+    return paper.apc_budget == 0 or (charge.currency == "USD" and not charge.per_page and charge.low > paper.apc_budget)
+
+
+def needs_waiver(paper: "Paper", journal: dict[str, Any]) -> bool:
+    """Whether the budget is enough only when somebody else pays or lets the
+    author off. Such a venue is kept, and ranking_key() puts it after those
+    that fit the budget: until 2026-12-25 it was ranked as if it were free."""
+    return _fee_needs_cover(paper, journal) or any(
+        _charge_needs_exemption(paper, charge) for charge in journal.get("charges") or ())
+
+
 def check_cost(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], Optional[str]]:
     """(elimination reason, note) for the budget and the open-access wish, each
     None when there is nothing to say. A price that is not known never
@@ -1272,8 +1325,8 @@ def check_cost(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], 
         return None, f"fee {other}, or USD {cost:,} for some authors; only the second can be compared with your budget"
     if paper.apc_budget is not None and cost is not None and cost > paper.apc_budget:
         if model == OA_FULL and journal.get("fee_cover"):
-            return None, (f"fee USD {cost:,} unless {journal['fee_cover']}; "
-                          f"your budget is ${paper.apc_budget:,}")
+            return None, (f"fee USD {cost:,} unless {journal['fee_cover']}; your budget is ${paper.apc_budget:,}"
+                          + _after_fee_cover(journal))
         reason = f"APC {other or f'${cost:,}'} exceeds budget ${paper.apc_budget:,}"
         if paper.oa_required and model == OA_HYBRID:
             reason += " (hybrid OA path required — subscription path unavailable per user preference)"
@@ -1293,13 +1346,18 @@ def check_cost(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], 
         # No exchange rate is needed to see that a fee is more than nothing.
         if paper.apc_budget == 0 and re.search(r"[1-9]", other):
             if model == OA_FULL and journal.get("fee_cover"):
-                return None, f"fee {other} unless {journal['fee_cover']}; your budget is $0"
+                return None, f"fee {other} unless {journal['fee_cover']}; your budget is $0" + _after_fee_cover(journal)
             return f"APC {other} exceeds budget $0", None
         return None, f"open access fee in {other.split()[0]} ({other}), not compared with a budget in US dollars"
     if model == OA_FULL:
         return None, "open access; fee not read, check it"
     return None, "open access fee not known, check it" + (
         "" if model == OA_HYBRID else "; the entry does not say whether open access is offered")
+
+
+def _after_fee_cover(journal: dict[str, Any]) -> str:
+    return ("; the entry records that authors who cannot pay do not have to" if journal.get("fee_cover_open")
+            else f", {LISTED_LATER}")
 
 
 def check_charges(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], list[str]]:
@@ -1326,6 +1384,9 @@ def check_charges(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str
             if charge.currency != "USD" or charge.per_page or charge.high > budget:
                 notes.append(f"{charge.kind} {charge.amount}, but not for every author; "
                              f"check whether you must pay it: {charge.text}")
+                if _charge_needs_exemption(paper, charge):
+                    notes.append(f"your budget is ${budget:,} and the {charge.kind} is {charge.amount} unless you are "
+                                 f"exempt, {LISTED_LATER}")
         elif budget == 0:
             return f"APC aside, the {charge.kind} of {charge.amount} exceeds budget $0", []
         elif charge.currency != "USD" or charge.per_page:
@@ -2232,7 +2293,7 @@ def language_unconfirmed(paper: "Paper", js: "JournalScore") -> bool:
             and "English" not in {base_language(name) for name in paper.manuscript_languages})
 
 
-def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, bool, float, bool]:
+def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, bool, bool, float, bool]:
     """Sort key for passing venues: score, with these exceptions.
 
     multilingual_venues "last" moves venues taking English and other languages
@@ -2245,11 +2306,14 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, b
     of these groups a venue that may be dormant comes after the active ones.
     Before all of that, a venue of language_unconfirmed() comes after those known
     to take the paper: a subject that fits is no use in a language it refuses.
+    Among the venues that match, and among those that do not, one that fits the
+    budget only with a waiver, an agreement or an exemption comes last.
     Scores are not changed.
     """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
             language_unconfirmed(paper, js),
             topic_basis(paper, js) != TOPIC_MATCH,
+            js.needs_waiver,
             js.publication_status == DORMANT,
             -js.score,
             not dimensions_with_data(js.dimension_scores))

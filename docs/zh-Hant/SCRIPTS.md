@@ -27,10 +27,11 @@ python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords 
   `skills/journal-atlas/references/topic_words.json` 裡的名稱。
 - **先看以 WARNING 開頭的行。** 它們會說明：條目對這個題目涵蓋不足、某個主題對不上任何
   刊物或範圍太廣，以及沒有人查證過某刊是否收論文所用的語言。這時前幾名只是線索，不是推薦。
+  如果題目有涵蓋、但相關刊物被你自己設的條件排除，會另有一行說明是哪些條件。
 - **AI 使用**：`--ai-usage` 可填 `none`（預設）、`editing`（AI 只潤飾作者自己的文字）或
   `drafting`（AI 寫了部分文字）。
 - **請讀 `fit_score.py` 在每本刊物下面印出的內容。** Hard blockers 不計分。費用附註提到
-  協議或減免時，請先確認你適用。費用那一行包含條目記載的投稿費與頁面費。篇幅附註會說明
+  協議或減免時，請先確認你適用；這些刊物排在符合預算的刊物之後。費用那一行包含條目記載的投稿費與頁面費。篇幅附註會說明
   參考文獻是否不計入字數。
 - **已停刊或不開放投稿的刊物**：`fit_score.py` 會淘汰，另外兩支會略去。要看它們，在
   `query_journals.py` 加 `--include-ceased`。暫停收稿至某日或可能停擺的刊物會保留，並附警告。
