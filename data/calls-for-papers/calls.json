@@ -316,59 +316,6 @@
       ]
     },
     {
-      "id": "ccfddl-cg-icme-2027",
-      "title": "ICME 2027",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": null,
-      "series": "The IEEE International Conference on Multimedia & Expo",
-      "deadline": "2026-12-30",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "dates": [
-        {
-          "date": "2026-12-30",
-          "for": "paper",
-          "track": "regular",
-          "timezone": "AoE"
-        }
-      ],
-      "area": "computing",
-      "topics": [
-        "Computer Graphics and Multimedia"
-      ],
-      "event": {
-        "start": "2027-07-13",
-        "end": "2027-07-17",
-        "city": "Xiamen",
-        "country": "China"
-      },
-      "official_url": "https://2027.ieeeicme.org/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "curated-list",
-            "site": "ccfddl"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "ccfddl",
-          "role": "aggregator",
-          "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml#2027",
-          "listing": "event",
-          "deadline": "2026-12-30",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
-    },
-    {
       "id": "linguistlist-37-3995",
       "title": "8th Annual Sociolinguistics Symposium",
       "kind": "conference",
@@ -1777,54 +1724,6 @@
           "deadline": "2027-01-01",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "ccfddl-ai-acl-2027",
-      "title": "ACL 2027",
-      "kind": "conference",
-      "class": "entry-call",
-      "venue": "acl",
-      "venue_rule": "series",
-      "venue_name": "ACL (Annual Meeting of the Association for Computational Linguistics)",
-      "organizer": null,
-      "series": "Annual Meeting of the Association for Computational Linguistics",
-      "deadline": "2027-01-04",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "dates": [
-        {
-          "date": "2027-01-04",
-          "for": "paper",
-          "track": "regular",
-          "timezone": "UTC-12"
-        }
-      ],
-      "area": "computing",
-      "topics": [
-        "Artificial Intelligence"
-      ],
-      "event": {
-        "start": "2027-08-20",
-        "end": "2027-08-22",
-        "city": "Kyoto",
-        "country": "Japan"
-      },
-      "official_url": "https://2027.aclweb.org/",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "ccfddl",
-          "role": "aggregator",
-          "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml#2027",
-          "listing": "event",
-          "deadline": "2027-01-04",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
         }
       ]
     },
@@ -3664,6 +3563,59 @@
       ]
     },
     {
+      "id": "ccfddl-cg-icme-2027",
+      "title": "ICME 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": "The IEEE International Conference on Multimedia & Expo",
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "paper",
+          "track": "regular",
+          "timezone": "AoE"
+        }
+      ],
+      "area": "computing",
+      "topics": [
+        "Computer Graphics and Multimedia"
+      ],
+      "event": {
+        "start": "2027-07-13",
+        "end": "2027-07-17",
+        "city": "Xiamen",
+        "country": "China"
+      },
+      "official_url": "https://2027.ieeeicme.org/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "curated-list",
+            "site": "ccfddl"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "ccfddl",
+          "role": "aggregator",
+          "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml#2027",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "ccfddl-db-sigmod-2028",
       "title": "SIGMOD 2028",
       "kind": "conference",
@@ -5238,73 +5190,6 @@
       ]
     },
     {
-      "id": "hci-deadlines-conferences-dis-2027",
-      "title": "DIS 2027",
-      "kind": "conference",
-      "class": "entry-call",
-      "venue": "acm-dis",
-      "venue_rule": "series",
-      "venue_name": "ACM DIS (Designing Interactive Systems)",
-      "organizer": null,
-      "series": "DIS",
-      "deadline": "2027-01-11",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "dates": [
-        {
-          "date": "2027-01-11",
-          "for": "abstract",
-          "track": "regular",
-          "timezone": "UTC-12",
-          "page": "https://dis.acm.org/2027/"
-        },
-        {
-          "date": "2027-01-18",
-          "for": "paper",
-          "track": "regular",
-          "timezone": "UTC-12",
-          "page": "https://dis.acm.org/2027/"
-        }
-      ],
-      "area": "computing",
-      "topics": [
-        "Human-Computer Interaction",
-        "Human-Computer Interaction and Ubiquitous Computing"
-      ],
-      "event": {
-        "start": "2027-06-28",
-        "end": "2027-07-02",
-        "city": "Stockholm",
-        "country": "Sweden"
-      },
-      "official_url": "https://dis.acm.org/2027/",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "hci-deadlines",
-          "role": "aggregator",
-          "url": "https://github.com/hci-deadlines/conf-database/blob/main/conferences/dis.yml#2027",
-          "listing": "event",
-          "deadline": "2027-01-11",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        },
-        {
-          "site": "ccfddl",
-          "role": "aggregator",
-          "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml#2027",
-          "listing": "event",
-          "deadline": "2027-01-11",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ],
-      "note": "The list marks these dates as provisional."
-    },
-    {
       "id": "hci-deadlines-conferences-ijcai-aiarts-2027",
       "title": "IJCAI-AIArts 2027",
       "kind": "conference",
@@ -6191,60 +6076,6 @@
           "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/social/apsa.yml#2027",
           "listing": "event",
           "deadline": "2027-01-13",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "ccfddl-ai-icml-2027",
-      "title": "ICML 2027",
-      "kind": "conference",
-      "class": "entry-call",
-      "venue": "icml",
-      "venue_rule": "series",
-      "venue_name": "ICML (International Conference on Machine Learning)",
-      "organizer": null,
-      "series": "International Conference on Machine Learning",
-      "deadline": "2027-01-14",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "dates": [
-        {
-          "date": "2027-01-14",
-          "for": "abstract",
-          "track": "regular",
-          "timezone": "AoE"
-        },
-        {
-          "date": "2027-01-22",
-          "for": "paper",
-          "track": "regular",
-          "timezone": "AoE"
-        }
-      ],
-      "area": "computing",
-      "topics": [
-        "Artificial Intelligence"
-      ],
-      "event": {
-        "start": "2027-08-02",
-        "end": "2027-08-04",
-        "city": "Rio de Janeiro",
-        "country": "Brazil"
-      },
-      "official_url": "https://icml.cc/Conferences/2027",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "ccfddl",
-          "role": "aggregator",
-          "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml#2027",
-          "listing": "event",
-          "deadline": "2027-01-14",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -15947,9 +15778,10 @@
       "id": "hci-deadlines-conferences-imwut-2027",
       "title": "IMWUT (Ubicomp/ISWC) 2027",
       "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
+      "class": "entry-call",
+      "venue": "acm-ubicomp",
+      "venue_rule": "override",
+      "venue_name": "ACM UbiComp/ISWC (International Joint Conference on Pervasive and Ubiquitous Computing / International Symposium on Wearable Computers)",
       "organizer": null,
       "series": "IMWUT (Ubicomp/ISWC)",
       "deadline": "2027-02-01",
@@ -15991,13 +15823,7 @@
       },
       "official_url": "https://dl.acm.org/journal/imwut/how-to-submit",
       "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "curated-list",
-            "site": "hci-deadlines"
-          }
-        ]
+        "status": "entry"
       },
       "sources": [
         {
