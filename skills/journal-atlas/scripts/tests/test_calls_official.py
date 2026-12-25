@@ -126,6 +126,12 @@ def test_no_rule_is_never_printed_as_a_permission(root):
     assert query_calls.fee_line(calls["blank"]) == "not known"
 
 
+def test_a_page_charge_is_printed():
+    line = query_calls.fee_line({"no_fee": False, "fee_cover": None, "submission_fee": None, "submission_fee_status": None,
+                                 "page_charge": "USD 75", "apc": None, "oa_model": "hybrid"})
+    assert "USD 75" in line
+
+
 def test_the_entries_of_the_repository():
     calls, whole = official.open_calls(dt.date(2026, 12, 23))
     assert len(calls) > 100 and len({c["id"] for c in calls}) == len(calls)

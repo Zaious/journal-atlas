@@ -539,6 +539,17 @@ def test_word_limit_exceeded_eliminates():
     assert "word_limit" in reason
 
 
+def test_a_paper_exactly_at_the_limit_passes():
+    limit = {"word_limit": 8000}
+    assert fit_score.check_length(fit_score.Paper(word_count=8000), limit) == (None, None)
+    assert fit_score.check_length(fit_score.Paper(word_count=8001), limit)[0]
+
+
+def test_pounds_are_not_dollars():
+    """A fee in pounds read as dollars would be compared with a budget in dollars."""
+    assert fit_score.parse_fee("£2,390") == (None, "GBP 2,390")
+
+
 def test_irb_hard_requirement_eliminates_paper_without_irb():
     paper = fit_score.Paper(irb=False)
     journal = {"irb_strictness": "hard"}
