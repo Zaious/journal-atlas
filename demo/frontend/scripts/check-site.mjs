@@ -370,14 +370,14 @@ const INDEX_FILTER = /<script src="\/assets\/journals-filter-([0-9a-f]{10})\.js"
 const CALLS_SCRIPT = /<script src="\/assets\/calls-([0-9a-f]{10})\.js" defer><\/script>/;
 const isCalls = (path) => path.replace("/zh-hant/", "/") === "/calls/";
 
-/** The Metrics table: no Impact Factor row that only says "pending", the reason under it, and the figures we have first. */
+/** The Metrics table: no row for the Impact Factor, CiteScore or quartile that only says "pending", the reason under it, and the figures we have first. */
 const metricsSeen = { notes: 0, links: 0, first: 0 };
 function metricsRows(html, lang, need) {
   const section = html.match(/<h2 id="metrics"[^>]*>[\s\S]*?(?=<h[23][\s>])/)?.[0];
   if (!section) return;
   const rows = [...section.matchAll(/<tr>\s*<td[^>]*>([\s\S]*?)<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => [m[1], m[2]].map((c) => decode(c.replace(/<[^>]+>/g, "")).trim()));
-  const empty = rows.find(([name, value]) => /^(Impact Factor|5-Year IF|影響係數|五年影響係數)/.test(name) && /^[(（]?($|pending|n\/a|not (stated|recorded)|待查|不適用|未載明)/i.test(value));
-  need(!empty, `the metrics table has a row for a figure that is never recorded: ${empty}`);
+  const empty = rows.find(([name, value]) => /^(Impact Factor|5-Year IF|影響係數|五年影響係數|CiteScore|Quartile|分區)/.test(name) && /^[(（]?($|pending|blank|n\/a|see (jcr|scopus|scimago)|not (stated|recorded|read|collected)|留白|待查|不適用|未載明)/i.test(value) && !/JUFO|Norwegian|CAS-zone|SJR value of/i.test(value));
+  need(!empty, `the metrics table has a row without a figure: ${empty}`);
   const figure = (name) => rows.findIndex(([n, v]) => name.test(n) && /^\d/.test(v));
   const h = figure(/h-index|h 指數/i);
   const cited = figure(/^2-(yr|Year) Mean|^兩年平均被引/);
