@@ -738,6 +738,46 @@ def test_a_deadline_that_passes_is_a_warning_not_a_failure(tmp_path, journals, m
     assert any(line.startswith("WARN") and "more than 35 days ago" in line for line in lines)
 
 
+def _event(calls):
+    return next(c for c in calls if c.get("event", {}).get("end") == "2027-05-08")
+
+
+def _due(call, day, **source):
+    call.update(deadline=day, status="open")
+    call["sources"][0].update(deadline=day, **source)
+
+
+@pytest.mark.parametrize("change, message", [
+    (lambda calls: calls[0].update(deadline="2027-01-30"), "is in none of the sources"),
+    (lambda calls: _due(_event(calls), "2027-05-09"), "is after the event, which ends 2027-05-08"),
+    (lambda calls: _due(calls[0], "2026-12-01"), "does not follow from deadline"),     # past on the day of the data
+])
+def test_a_deadline_that_cannot_be_right_is_refused(tmp_path, journals, monkeypatch, change, message):
+    data, _ = _valid(tmp_path, journals, monkeypatch)
+    _break(data, change)
+    failures, lines = validate_calls.validate(data, journals, TODAY)
+    assert failures == 1 and any(message in line for line in lines), lines
+
+
+def test_a_deadline_on_the_last_day_of_the_event_passes(tmp_path, journals, monkeypatch):
+    data, _ = _valid(tmp_path, journals, monkeypatch)
+    _break(data, lambda calls: _due(_event(calls), "2027-05-08"))
+    assert validate_calls.validate(data, journals, TODAY)[0] == 0
+
+
+def test_an_exception_holds_for_its_own_dates_only(tmp_path, journals, monkeypatch):
+    data, load = _valid(tmp_path, journals, monkeypatch)
+    name = _event(load("calls.json")["calls"])["id"]
+    monkeypatch.setattr(validate_calls, "DEADLINE_AFTER_EVENT", {name: ("2027-05-08", "2027-06-01", "read")})
+    failures, lines = validate_calls.validate(data, journals, TODAY)
+    assert failures == 0 and any("no longer needs its exception" in line for line in lines)
+    _break(data, lambda calls: _due(_event(calls), "2027-06-01"))
+    failures, lines = validate_calls.validate(data, journals, TODAY)
+    assert failures == 0 and not any("exception" in line for line in lines)
+    _break(data, lambda calls: _due(_event(calls), "2027-06-02"))
+    assert validate_calls.validate(data, journals, TODAY)[0] == 1
+
+
 def test_the_committed_data_is_valid():
     failures, lines = validate_calls.validate()
     assert failures == 0, [line for line in lines if line.startswith("FAIL")]

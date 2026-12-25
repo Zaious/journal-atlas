@@ -66,6 +66,17 @@ Checks:
  14. **Pointers that lead nowhere.** "(see note above)" with an empty note, one
      ISSN given as both print and online, and references to saved files that
      are not in this repository.
+ 15. **Impossible dates.** "31 June 2027" and "2027-02-29" are typing errors,
+     and the readers of deadlines skip them without a word.
+ 16. **An open call that was over when the page was read.** A "Special
+     issues?" row that announces open calls holds no call whose last date is
+     before the read date in the same row.
+ 17. **Publication status wording.** The banner opens with a phrase that
+     fit_score.publication_status() knows. Any other wording is read as
+     "dormant", so a closed journal would still be recommended.
+ 18. **Unit of the word limit.** Chinese is counted in characters (字), not
+     words, and an article limit of a few thousand "characters" is a limit in
+     words with the wrong unit.
 
 Usage:
     python lint_content.py [--json] [paths...]
@@ -74,6 +85,7 @@ Exit code 1 if any violation found (CI-friendly); 0 otherwise.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import glob
 import json
 import os
@@ -89,6 +101,7 @@ for _s in (sys.stdout, sys.stderr):
 
 sys.path.insert(0, os.path.dirname(__file__))
 import fit_score  # noqa: E402 - reuse its section/tier parsing, don't reimplement
+from cfp import official  # noqa: E402 - the one reader of the calls an entry records
 
 JOURNALS_ROOT = os.path.join(os.path.dirname(__file__), "..", "references", "journals")
 
@@ -691,12 +704,121 @@ def check_pointers_lead_somewhere(content: str) -> list[str]:
     return problems
 
 
+# --- Check 15: impossible dates
+
+_MONTH = "|".join(official.MONTHS)
+_FULL_DATE = re.compile(
+    rf"\b(?P<d>\d{{1,2}})(?:st|nd|rd|th)? (?P<m>{_MONTH}),? (?P<y>(?:19|20)\d\d)\b"
+    rf"|\b(?P<m2>{_MONTH}) (?P<d2>\d{{1,2}})(?:st|nd|rd|th)?,? (?P<y2>(?:19|20)\d\d)\b"
+    r"|(?<![\d-])(?P<y3>(?:19|20)\d\d)-(?P<m3>\d\d)-(?P<d3>\d\d)(?![\d-])", re.IGNORECASE)
+_ADDRESS = re.compile(r"\]\([^)\s]*\)|https?://\S+")
+
+
+def impossible_dates(text: str) -> list[str]:
+    """The complete dates in a text that no calendar has. Addresses are not read."""
+    found = []
+    for m in _FULL_DATE.finditer(_ADDRESS.sub(" ", text)):
+        g = m.groupdict()
+        month = g["m"] or g["m2"]
+        try:
+            dt.date(int(g["y"] or g["y2"] or g["y3"]),
+                    official.MONTHS[month.capitalize()] if month else int(g["m3"]), int(g["d"] or g["d2"] or g["d3"]))
+        except ValueError:
+            found.append(m.group(0))
+    return found
+
+
+def check_dates_exist(content: str) -> list[str]:
+    return [f"'{found}' is not a date: read the source again and correct it" for found in impossible_dates(content)]
+
+
+# --- Check 16: an open call that was over when the page was read
+
+_READ_ON = re.compile(r"\b(?:read|retrieved)(?: in a real browser)?(?: on)? (\d{4}-\d\d-\d\d)")
+# "2 open calls: ...", "Open: ...", "Yes, one open call".
+_SAYS_OPEN = re.compile(r"^\W*open\b|\bopen (?:calls?|collections?|special issues?)\b", re.IGNORECASE)
+_SAYS_OVER = re.compile(r"\b(?:no|none|not|last|latest|past|passed|closed|expired|over)\b", re.IGNORECASE)
+
+
+def check_open_calls_open_when_read(content: str) -> list[str]:
+    """The comparison is with the row's own read date, never with today: a call
+    that has passed since is no error, and the monthly report lists it. With
+    several read dates the earliest counts, and a call counts by its last date,
+    so one whose abstract date has passed is left alone."""
+    problems = []
+    for row, cell in official._ROW.findall(content):
+        read = sorted(d for d in _READ_ON.findall(cell) if not impossible_dates(d))
+        text = official._plain(cell)
+        if row != "Special issues?" or not read or not _SAYS_OPEN.search(text):
+            continue
+        read_on = dt.date.fromisoformat(read[0])
+        calls, why_whole = official.read_row(cell)
+        if why_whole:  # the row could not be cut into calls, so only its last date can be compared
+            dates = official.dates_in(text)
+            last = [("the last date in it", max(dates))] if dates and not _SAYS_OVER.search(text) else []
+        else:
+            last = [(repr(c["title"][:60]), c["stages"][-1]["date"]) for c in calls
+                    if not c["closed"] and not _SAYS_OVER.search(c["title"])]
+        problems += [f"Special issues: the row announces an open call, but {what}, {day.isoformat()}, is before the day "
+                     f"the page was read ({read_on.isoformat()}). Correct the date, or say that the call is closed."
+                     for what, day in last if day < read_on]
+    return problems
+
+
+# --- Check 17: wording of the Publication status banner
+
+_STATUS_LINE = re.compile(r"^[ \t]*>?[ \t]*\**publication status\b.*$", re.IGNORECASE | re.MULTILINE)
+
+
+def check_publication_status_wording(content: str) -> list[str]:
+    """fit_score.publication_status() decides by the first words of the banner
+    whether a venue is recommended at all. It is asked here too, so a wording
+    it learns is accepted at once: what it does not know gets DORMANT_NOTE."""
+    problems = []
+    for line in _STATUS_LINE.findall(content):
+        banner = fit_score._PUBLICATION_STATUS.match(line)
+        if not banner:
+            problems.append(f"{line.strip()[:80]!r} is not read as a banner: write '> **Publication status:** ...'")
+        elif (fit_score.publication_status(line) == (fit_score.DORMANT, fit_score.DORMANT_NOTE)
+              and not banner.group(1).lower().startswith("dormant")):
+            problems.append(
+                f"Publication status opens with {banner.group(1)[:50]!r}, which fit_score.py does not know. Open with "
+                "'Not open to submissions', 'Ceased publication', 'Appears to have ceased', 'Paused — ...', "
+                "'Dormant or uncertain' or 'Uncertain — ...'. A venue that takes submissions has no banner.")
+    return problems
+
+
+# --- Check 18: unit of the word limit
+
+_WORDS_IN_CHINESE = re.compile(r"\d\s*(?:words? (?:in|of) Chinese\b|Chinese words?\b)", re.IGNORECASE)
+_FIRST_LIMIT = re.compile(r"([\d,]*\d)\s*\+?\s*(words?|pages?|char(?:acter)?s?)\b(.{0,60})", re.IGNORECASE)
+_KIND_OF_CHARACTER = re.compile(r"字|\bspaces?\b|\b(?:Chinese|Japanese|Korean)\b", re.IGNORECASE)
+MIN_LETTERS_OF_AN_ARTICLE = 20_000  # about 3,000 words
+
+
+def check_word_limit_unit(content: str) -> list[str]:
+    row = fit_score._WORD_LIMIT_ROW.search(content)
+    if not row:
+        return []
+    cell = fit_score._drop_source_notes(row.group(1))
+    if _WORDS_IN_CHINESE.search(cell):
+        return [f"Word limit: '{cell[:80]}' counts Chinese in words. Write 'characters (字)', the unit such journals use."]
+    first = _FIRST_LIMIT.search(cell)
+    if (first and first.group(2).lower().startswith("char") and not _KIND_OF_CHARACTER.search(first.group(3))
+            and int(first.group(1).replace(",", "")) < MIN_LETTERS_OF_AN_ARTICLE):
+        return [f"Word limit: '{cell[:80]}' is too short for an article if it counts letters. Write 'words' if the "
+                "source does; if it counts characters, say whether spaces are included, or write 'characters (字)'."]
+    return []
+
+
 CHECKS = [check_uncited_high_scores, check_tier1_placeholders,
           check_ai_researched_has_signal_quality, check_no_bare_contact_addresses,
           check_experiential_score_backed, check_no_value_cell_not_read,
           check_first_hand_items, check_editorial_statements_score,
           check_no_impact_factor_figures, check_no_long_quotations, check_no_hidden_text,
-          check_ai_rule_of_own_publisher, check_pointers_lead_somewhere]
+          check_ai_rule_of_own_publisher, check_pointers_lead_somewhere,
+          check_dates_exist, check_open_calls_open_when_read,
+          check_publication_status_wording, check_word_limit_unit]
 
 
 # --- Check 11: no local drive paths, in any tracked file

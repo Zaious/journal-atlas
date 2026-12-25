@@ -677,3 +677,71 @@ def test_pointers_that_lead_nowhere_fail(text):
 ])
 def test_pointers_that_lead_somewhere_pass(text):
     assert not lint_content.check_pointers_lead_somewhere(text)
+
+
+# ---------- checks 15 to 18: dates, open calls, status wording, unit of the limit ----------
+
+
+@pytest.mark.parametrize("text, wrong", [
+    ("1 open call: Maps (31 June 2027)", ["31 June 2027"]),
+    ("due February 29, 2027; read 2026-13-01", ["February 29, 2027", "2026-13-01"]),
+    ("29 February 2028, 31 December 2027, 2026-12-25 and June 2027", []),
+    ("[page](https://example.org/2026-31-12) and https://example.org/2026-02-30/x", []),
+])
+def test_a_date_that_does_not_exist(text, wrong):
+    assert lint_content.impossible_dates(text) == wrong
+    assert len(lint_content.check_dates_exist(text)) == len(wrong)
+
+
+def _special_issues(cell, read="2026-12-22"):
+    return f"| **Special issues?** | {cell} ([source](https://example.org/x), read {read}) |\n"
+
+
+@pytest.mark.parametrize("cell, count", [
+    ("1 open call: Maps (17 July 2026)", 1),
+    ("2 open calls: Maps (17 July 2027); Borders (1 May 2026)", 1),
+    ("3 open calls: Maps (17 July 2026); Borders (1 May 2026)", 1),                  # not divided into calls: its last date
+    ("1 open call: Maps (22 December 2026)", 0),                                     # the last day
+    ("1 open call: Maps (abstracts by 1 December 2026; papers by 1 June 2027)", 0),
+    ("No open call: the only one listed, Maps, closed on 13 October 2026", 0),
+    ("The last call, on maps, closed on 31 October 2026", 0),
+])
+def test_an_open_call_was_open_when_the_page_was_read(cell, count):
+    assert len(lint_content.check_open_calls_open_when_read(_special_issues(cell))) == count
+
+
+def test_a_call_that_passed_since_it_was_read_is_no_error():
+    """The day of the run plays no part: nobody changed the file."""
+    assert not lint_content.check_open_calls_open_when_read(_special_issues("1 open call: Maps (1 May 2020)", read="2020-04-01"))
+
+
+@pytest.mark.parametrize("line, passes", [
+    ("> **Publication status:** Not open to submissions — the page says so", True),
+    ("> **Publication status:** Appears to have ceased publication", True),
+    ("> **Publication status:** Ceased publication — the home page says so", True),
+    ("> **Publication status:** Paused until 2020-01-18 — the date has passed", True),
+    ("> **Publication status:** Paused — closed to new submissions until 2027-01-18", True),
+    ("> **Publication status:** Paused — new English manuscripts only", True),
+    ("> **Publication status:** Dormant or uncertain — no recent issue", True),
+    ("> **Publication status:** Uncertain — the last issue is from 2025", True),
+    ("> **Publication status:** Open to submissions", False),
+    ("> **Publication status:** Closed to submissions", False),
+    ("> **Publication status**: Not open to submissions", False),   # the colon outside: no reader finds the banner
+    ("Publication status: not open to submissions", False),
+])
+def test_the_status_banner_uses_a_known_wording(line, passes):
+    assert (lint_content.check_publication_status_wording(line + "\n") == []) is passes
+
+
+@pytest.mark.parametrize("cell, passes", [
+    ("13,000 words in total including abstract", True),
+    ("Up to 20,000 characters (字) in Chinese or 10,000 words in English", True),
+    ("About 15,000 characters (字)", True),
+    ("60,000 characters, spaces excluded", True),
+    ("12,000 characters including spaces", True),
+    ("13,000 characters in total including abstract", False),
+    ("Research articles up to 40,000 words in Chinese or 12,000 words in English", False),
+])
+def test_the_unit_of_the_word_limit(cell, passes):
+    row = f"| **Word limit** | {cell} |\n"
+    assert (lint_content.check_word_limit_unit(row) == []) is passes
