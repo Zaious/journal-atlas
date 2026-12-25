@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal offers gold and green open access, with the choice at acceptance between the standard copyright agreement and a Creative Commons licence (CC-BY, CC-BY-NC or CC-BY-NC-ND) (https://jrai.net/author-guidelines/, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | Hybrid open-access charge USD 4330 on Wiley's price list, which is headed "Updated: 12 October 2026" (https://authorservices.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx, read 2026-11-23; reached from the OnlineOpen page https://authorservices.wiley.com/author-resources/Journal-Authors/open-access/onlineopen.html by two redirects). This replaces the earlier OpenAlex figure of USD 4120 |
+| **APC (if OA chosen)** | USD 4,120 / GBP 2,730 / EUR 3,450 for the hybrid open-access route, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25); the file of 12 October 2026 had USD 4,330 (read 2026-11-23) |
 | **Read & Publish agreements** | Blank. Not read |
 
 ---
@@ -244,7 +244,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | None on the journal's pages (searched the saved text of the guidelines, submission, review and process pages for "data availability" and "data sharing": no hits). Wiley's policy says all research published in its journals must include a Data Availability Statement (https://authorservices.wiley.com/ethics-guidelines/index.html, retrieved 2026-11-23) |
 | **OPSEC compatibility** | Double-blind review requires a fully anonymised manuscript, an anonymised document title and an anonymised response-to-reviewers letter (https://jrai.net/author-guidelines/, retrieved 2026-11-23). The author statement requires the manuscript to be original, unpublished and not under review elsewhere, in whole or in part |
 | **AI use** | Allowed with disclosure under Wiley's policy; AI cannot be an author (https://authorservices.wiley.com/ethics-guidelines/index.html, retrieved 2026-11-23); see AI Policy |
-| **Open access and cost** | Gold and green options; APC USD 4330 per Wiley's price list (https://authorservices.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx, updated 12 October 2026, read 2026-11-23; options per https://jrai.net/author-guidelines/) |
+| **Open access and cost** | Gold and green options; APC USD 4,120 per Wiley's price file (https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx, updated 23 December 2026, read 2026-12-25; options per https://jrai.net/author-guidelines/) |
 | **Platform change** | Since 30 October 2025 articles are processed in Wiley's Research Exchange; earlier submissions stay in Editorial Manager (https://jrai.net/submit-an-article/, retrieved 2026-11-23). The journal says it cannot give feedback on manuscripts before submission but will give general guidance on fit through the Editorial Assistant (same page) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -308,7 +308,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - **Pre-review screening**: about 40% of submissions are rejected before review (Desk Rejection Rate; https://jrai.net/editorial-process/), so the title and abstract carry the first judgement; the title and abstract go to all board members for fit comments.
 - **Revision cycles**: acceptance straight after the first reviews is very rare, and resubmissions are usually reviewed again (Peer Review; https://jrai.net/editorial-process/); the publisher prints a 2025 median of 455 days from submission to acceptance (Review Cycle Time; real browser 2026-11-24).
-- **Open access cost**: APC USD 4330 per Wiley's price list of 12 October 2026 (Open Access).
+- **Open access cost**: APC USD 4,120 per Wiley's price file of 23 December 2026 (Open Access).
 - **House style**: accepted papers are reformatted to the JRAI style sheet, with UK -ize spelling and endnotes (Voice & Style).
 
 ### Best Suited For
@@ -347,3 +347,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (Wiley metrics page: acceptance rate, median decision, acceptance and publication times, CiteScore) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
+| 2026-12-25 | Open access fee changed from USD 4,330 to USD 4,120, from the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |

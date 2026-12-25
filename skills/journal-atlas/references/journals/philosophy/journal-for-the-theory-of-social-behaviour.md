@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,690 / GBP 2,500 / EUR 3,060 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,510 / GBP 2,380 / EUR 2,910 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,690 / GBP 2,500 / EUR 3,060 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,510 / GBP 2,380 / EUR 2,910 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -151,7 +151,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Mainly pure theoretical/conceptual papers, expressly rejecting manuscripts based mainly on empirical data; in recent years it has also included theoretical articles related to generative AI/social representations theory (e.g. Negura 2025, 'Simulated Sense-Making or Social Knowledge? Artificial Intelligence and the Boundaries of Representation'). There is an active call for papers in 2025-2026: the 'Norm Circles in Social Research' special issue, full topic, deadline 2026-01-11, welcoming interdisciplinary manuscripts with any methodological approach.
+**Current positioning (what the journal accepts now):** Mainly pure theoretical/conceptual papers, expressly rejecting manuscripts based mainly on empirical data; in recent years it has also included theoretical articles related to generative AI/social representations theory (e.g. Negura 2025, 'Simulated Sense-Making or Social Knowledge? Artificial Intelligence and the Boundaries of Representation'). The call for the special issue 'Norm Circles in Social Research' closed on 2026-01-11; it welcomed interdisciplinary manuscripts with any methodological approach.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** theoretical/conceptual analysis, interdisciplinary approaches across psychology/sociology/philosophy/communication/management/anthropology, the special issue (norm circles) welcomes empirical application cases of any methodological approach as tests of the theoretical concept, but the journal as a whole still prefers manuscripts that are not purely empirical
 
@@ -169,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** Manuscripts must be theoretical/conceptual contributions (not purely empirical research), must have interdisciplinary appeal, and must clearly connect to a substantive contribution to theories of social behaviour; manuscripts that are purely technical or ignore situated human agency are not accepted. Special issue manuscripts must connect to the concept of norm circles and a framework of normativity.
+- **Framing requirement noted by AI research:** Manuscripts must be theoretical/conceptual contributions (not purely empirical research), must have interdisciplinary appeal, and must clearly connect to a substantive contribution to theories of social behaviour; manuscripts that are purely technical or ignore situated human agency are not accepted. The special issue whose call closed on 2026-01-11 asked for a link to the concept of norm circles and a framework of normativity.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -254,3 +254,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked. | @Zaious (AI-assisted) |

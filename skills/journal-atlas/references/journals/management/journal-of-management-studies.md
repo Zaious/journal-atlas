@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: OpenAlex open-access status of the 855 works dated 2021-2026: hybrid 492, closed 204, bronze 118, green 41 (https://api.openalex.org/works?filter=primary_location.source.issn:0022-2380,publication_year:2021-2026&group_by=open_access.oa_status, retrieved 2026-11-23). The Wiley guidelines copy (2023-12-09) says the author may publish under the standard copyright agreement or open access under a Creative Commons licence, and that the journal uses CC-BY, CC-BY-NC or CC-BY-NC-ND |
-| **APC (if OA chosen)** | USD 4,580 / GBP 3,070 / EUR 3,830 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14676486/homepage/fundedaccess.html), read 2026-12-22). Payable when signing the licence after acceptance (guidelines, 2023 copy); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 4,360 / GBP 2,920 / EUR 3,650 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,580 / GBP 3,070 / EUR 3,830 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14676486/homepage/fundedaccess.html), read 2026-12-22). Payable when signing the licence after acceptance (guidelines, 2023 copy); the publisher's price file of 23 December 2026 has USD 4,360 / GBP 2,920 / EUR 3,650 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -425,3 +425,4 @@ Africa* :: \bafrica\w*
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
