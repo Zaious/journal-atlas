@@ -258,3 +258,7 @@ def test_free_submission_stated_in_the_open_access_rows(said, status):
     rows = f"### Open Access\n\n| **Model** | Hybrid |\n| **Subscription submission cost** | {said} |\n"
     assert fit_score.read_charges(rows) == ((), status)
     assert fit_score.read_charges(rows + "| **Submission fee** | USD 25 |\n")[1] == "charged"
+
+
+def test_an_entry_without_open_access_rows_is_read():
+    assert fit_score.read_charges("# A venue\n\nNo tables yet.\n") == ((), None)

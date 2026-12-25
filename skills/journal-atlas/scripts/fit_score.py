@@ -1268,7 +1268,7 @@ def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, .
                 r"\b(?:pages?|words|editing|translation)\b", sentence, re.IGNORECASE) and not re.search(
                 r"\bpublication fee\b|article types?", sentence, re.IGNORECASE):
             charges.append(_charge("other charge", sentence, CHARGE_CONDITIONAL))
-    if status is None and _states_free_submission(_extract_subsection(content, "Open Access")):
+    if status is None and _states_free_submission(_extract_subsection(content, "Open Access") or ""):
         status = "none"
     return tuple(charges), status
 
