@@ -15,7 +15,8 @@ BANNERS = [p for p in sorted(JOURNALS.rglob("*.md"))
 
 
 def by_status(status):
-    return [p for p in BANNERS if fit_score.publication_status(p.read_text(encoding="utf-8"))[0] == status]
+    # A day before every pause in the entries ends: a pause that is over has no status.
+    return [p for p in BANNERS if fit_score.publication_status(p.read_text(encoding="utf-8"), date(2026, 1, 1))[0] == status]
 
 
 def test_every_banner_is_read():
@@ -38,6 +39,13 @@ def test_a_dormant_venue_stays_with_a_warning(path):
     js = fit_score.JournalScore(path=path, name=journal["name"])
     js.set_publication_status(journal)
     assert (journal["publication_status_note"] or fit_score.DORMANT_NOTE) in js.warnings
+
+
+@pytest.mark.parametrize("opening", ["Ceased publication", "Appears to have ceased publication"])
+def test_a_closure_the_venue_states_counts_like_one_that_was_inferred(opening):
+    banner = (f"> **Publication status:** {opening} — ended with the May 2026 issue. It **should not be recommended "
+              "as a live submission target**. Last issue May 2026; no successor is named.")
+    assert fit_score.publication_status(banner) == (fit_score.CEASED, "Last issue May 2026; no successor is named.")
 
 
 def test_a_venue_closed_to_submissions_is_eliminated_with_the_reason():

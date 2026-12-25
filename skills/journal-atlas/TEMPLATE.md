@@ -11,7 +11,8 @@
 > `update_metrics.py` adds one more line under it, `> **Metrics refreshed**:
 > YYYY-MM-DD`, when it updates the OpenAlex figures; do not write that by hand.
 > If the venue takes no submissions, put a banner here:
-> `> **Publication status:** Appears to have ceased publication — ...`,
+> `> **Publication status:** Appears to have ceased publication — ...` (without
+> "Appears to have" when the venue itself says so),
 > `> **Publication status:** Not open to submissions — ...`,
 > `> **Publication status:** Paused until YYYY-MM-DD — ...` or, when nobody
 > could confirm either way, `> **Publication status:** Dormant or uncertain — ...`.

@@ -325,7 +325,7 @@ def publication_status(content: str, today: Optional[date] = None) -> tuple[Opti
     uncertain = re.match(r"uncertain\W+(.+)", text, re.I)
     if uncertain:
         return DORMANT, "its future is uncertain: " + re.sub(r"\s*\(\[[^\]]+\]\([^)]+\)[^)]*\)|\*", "", uncertain.group(1)).strip()
-    if not re.match(r"appears to have ceased", text, re.I):
+    if not re.match(r"(?:appears to have )?ceased", text, re.I):
         return DORMANT, DORMANT_NOTE
     after = re.search(r"live submission target\*\*\.\s*(.*?)\s*(?:If this is an OpenAlex|$)", text)
     return CEASED, (after.group(1).replace("*", "") if after else None) or None
