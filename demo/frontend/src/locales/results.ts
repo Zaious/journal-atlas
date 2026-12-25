@@ -181,6 +181,9 @@ const WARNINGS_ZH: Record<string, string> = {
   fee_unread: "開放近用期刊，但這個條目沒有可比對的刊登費金額。請到期刊網站確認。",
   fee_other_currency: "刊登費以其他幣別標示，沒有和你的預算比對。請到期刊網站確認。",
   fee_agreement: "開放近用費超出你的預算，但如果學校和出版社有協議，或你符合減免資格，可能不用付。請先問圖書館。",
+  fee_highest: "最高的收費超出你的預算，請確認你適用哪一種。",
+  fee_not_compared: "它的收費沒辦法和你的預算比對。",
+  length: "請先核對篇幅上限：你的稿件可能超過，或單位不同，無法比對。",
   ethics: "這本期刊對倫理審查要求嚴格，請先確認你的研究符合規定。",
   ai_disclosure: "這本期刊對使用 AI 有揭露或限制規定，請先看過。",
   preprint: "這本期刊對預印本有限制，請先看過。",
@@ -191,6 +194,35 @@ export function warningText(w: { code: string; text: string }, lang: Lang): stri
   const until = w.code === "paused" && w.text.match(/[0-9]{4}-[0-9]{2}-[0-9]{2}/);
   return until ? `目前暫停收稿，${until[0]} 重新開放。` : (WARNINGS_ZH[w.code] ?? w.text);
 }
+
+/** What to know before trusting the order of a list (demo/backend/explain.py). */
+export interface RankingNote {
+  code: string;
+  text: string;
+  topics?: string[];
+  venues?: string[];
+  languages?: string[];
+  count?: number;
+  of?: number;
+}
+
+export function rankingNote(note: RankingNote, lang: Lang): string {
+  if (lang === "en") return note.text;
+  const { count, of } = note;
+  const topics = (note.topics ?? []).map((t) => `「${t}」`).join("、");
+  switch (note.code) {
+    case "no_topic": return "描述裡看不出研究主題，所以這個順序和合不合適無關。請補上主題再搜尋。";
+    case "unmatched": return `這裡沒有期刊或研討會列出${topics}，所以沒有計入。請換個說法。`;
+    case "not_covered": return `這裡常刊${topics}的期刊和研討會很少。以下當作線索，也請到別處找。`;
+    case "limits": return `常刊這個主題的 ${of} 個期刊和研討會，有 ${count} 個被你的條件排除。放寬條件就會出現。`;
+    case "narrow": return `第一名只符合你 ${of} 個主題中的 ${count} 個。符合較多的有：${(note.venues ?? []).join("、")}。`;
+    case "few_on_topic": return `這裡很少有期刊或研討會常刊${topics}，所以順序主要看其他主題。`;
+    case "general": return `${topics}太廣，分不出差別。請把主題寫得更具體。`;
+    case "language": return `其中 ${count} 個還沒有人確認收不收${(note.languages ?? []).map((name) => LANGUAGES_ZH[name] ?? name).join("或")}稿件，請先看官網。`;
+    default: return note.text;
+  }
+}
+const LANGUAGES_ZH: Record<string, string> = { Chinese: "中文", "Traditional Chinese": "繁體中文", "Simplified Chinese": "簡體中文", Japanese: "日文", Korean: "韓文", French: "法文", German: "德文", Spanish: "西班牙文", Portuguese: "葡萄牙文", Italian: "義大利文", Russian: "俄文" };
 
 const FAILURES: Record<Lang, Record<string, string>> = {
   en: {
@@ -299,8 +331,8 @@ export const RESULTS: Record<Lang, ResultsText> = {
     limits: {
       heading: "你的條件",
       notApplied: (names) => `還不知道${names.join("、")}，所以沒有因此排除任何期刊。知道的可以補上。`,
-      names: { budget: "出版費預算", word_count: "篇幅", irb: "倫理審查" },
-      budget: "出版費最多付多少（美元；付不出就填 0）",
+      names: { budget: "刊登費預算", word_count: "篇幅", irb: "倫理審查" },
+      budget: "刊登費最多付多少（美元；付不出就填 0）",
       length: "篇幅",
       unit: "篇幅的單位",
       words: "英文字數",

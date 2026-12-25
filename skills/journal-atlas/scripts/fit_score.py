@@ -193,8 +193,11 @@ class Paper:
     # word stands in some topic names: related, but not the subject itself, so
     # they count LOOSE_MATCH of a full match. Set by expand_topics().
     loose_aliases: dict[str, list[str]] = field(default_factory=dict)
-    # How rare each listed topic is among the venues searched, set by expand_topics().
-    topic_rarity: dict[str, float] = field(default_factory=dict)
+    # Set by expand_topics() for narrow_match(): the listed topics, one of each group
+    # that reads as the same topic names, and those too broad or too thinly covered
+    # to carry a venue alone.
+    distinct_topics: list[str] = field(default_factory=list)
+    minor_topics: list[str] = field(default_factory=list)
     # What to do with venues that take English and other languages. Only the
     # user's own statement may change it from "include".
     multilingual_venues: str = "include"  # include / last / exclude
@@ -1069,7 +1072,7 @@ OVER_LENGTH = "over-length page charge"
 @dataclass(frozen=True)
 class Charge:
     """Money an author may owe beside the open access fee."""
-    kind: str  # "submission fee", "publication fee", "page charge", "colour charge", "other charge", OVER_LENGTH
+    kind: str  # "submission fee", "publication fee", "page charge", "colour charge", "other charge", "donation", OVER_LENGTH
     applies: str
     text: str  # what the entry says, shortened
     currency: Optional[str] = None  # ISO code; None when no amount was read
@@ -1110,8 +1113,10 @@ class Charge:
 
 def _amounts(text: str, today: Optional[date] = None) -> dict[str, list[int]]:
     """{currency: [amounts]} that a charge cell gives for a new paper today."""
+    # "USD 200 for each page over 10, imposed if the voluntary charge is not paid" does state a price.
     clauses = [re.sub(r"\([^()]*\bbefore\)", "", c)
-               for c in re.split(r"[.;]\s", text) if not _NOT_THE_PRICE.search(c)]
+               for c in re.split(r"[.;]\s", text)
+               if not _NOT_THE_PRICE.search(re.sub("voluntary", "", c) if _PAGES_BEYOND.search(c) else c)]
 
     def started(clause: str) -> bool:
         m = _STARTS_ON.search(clause)
@@ -1180,9 +1185,30 @@ _EVERY_PAPER = re.compile(r"every accepted (?:manuscript|paper|article)", re.IGN
 _AT_SUBMISSION = re.compile(r"submission fee|(?:processing|handling|review) fee\b", re.IGNORECASE)
 _PUBLICATION_FEE = re.compile(
     r"publication fee|(?:after|on|at) acceptance|\ban article\b|when the paper goes to", re.IGNORECASE)
+# PNAS: a paper on the subscription route owes a fee of its own.
+_DELAYED_ACCESS = re.compile(r"^\W*delayed open access\b", re.IGNORECASE)
+_NOT_WITH_OPEN_ACCESS = re.compile(r"not for articles that pay the open access charge|^delayed open access", re.IGNORECASE)
+_MUST_DONATE = re.compile(r"\bdonation is compulsory\b", re.IGNORECASE)
+_PLUS_PER_PAGE = re.compile(r"\bplus (?=\S+ ?[\d,]+ for each (?:[\w-]+ )?page (?:over|beyond) \d)", re.IGNORECASE)
 _NOT_THIS_ROWS_CHARGE = re.compile(
     r"\bno (?:submission|review)\b[^.;]*\bfees?\b|print colou?r|colou?r (?:figures|print\w*|in print)|"
     r"fees? (?:of [^.;]{1,12})?is separate\b", re.IGNORECASE)
+
+
+# "Neither Submission Charges nor Article Processing Charges are required": said
+# in the rows on open access. "No submission charge is stated" is no such statement.
+_FREE_TO_SUBMIT = re.compile(
+    r"\b(?:no|neither|without)\b[^.;|]{0,60}\b(?:submission|submit)\b|"
+    r"\b(?:does not|do not|doesn't) charge\b[^.;|]{0,40}\bsubmission\b", re.IGNORECASE)
+_ABOUT_MONEY = re.compile(r"\b(?:fees?|charges?|cost|payment)\b", re.IGNORECASE)
+_NOT_FOUND_ONLY = re.compile(
+    r"\b(?:is|was|are|were) (?:stated|mentioned|found|named|read|recorded)\b|\bdoes not (?:name|mention|say|state)\b|"
+    r"\blists no\b|\bnone stated\b|\bstatement was\b", re.IGNORECASE)
+
+
+def _states_free_submission(section: str) -> bool:
+    return any(_FREE_TO_SUBMIT.search(clause) and _ABOUT_MONEY.search(clause) and not _NOT_FOUND_ONLY.search(clause)
+               for clause in re.split(r"[.;|]", section))
 
 
 def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, ...], Optional[str]]:
@@ -1221,10 +1247,15 @@ def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, .
     has_page = any(c.kind == "page charge" for c in charges)
     apc = re.sub(r"\ba voluntary\b[^,;.]*,\s*and\b", "", apc.replace("*", ""))
     for sentence in re.split(r"[.;]\s", apc):
+        if _MUST_DONATE.search(sentence):
+            charges.append(_charge("donation", sentence))
         if (not _MONEY.search(sentence) or _NOT_THE_PRICE.search(sentence)
                 or _NOT_THIS_ROWS_CHARGE.search(sentence)):
             continue
-        if _EVERY_PAPER.search(sentence):
+        if len(parts := _PLUS_PER_PAGE.split(sentence)) == 2:  # "NT$3,000 on acceptance, plus NT$600 for each page beyond 18"
+            sentence = parts[0].rstrip(" ,")
+            charges.append(_charge("page charge", parts[1], CHARGE_CONDITIONAL, per_page=True))
+        if _EVERY_PAPER.search(sentence) or _DELAYED_ACCESS.search(sentence):
             charges.append(_charge("publication fee", sentence))
         elif re.search(r"\bpage charge of\b", sentence, re.IGNORECASE):
             if not has_page:
@@ -1249,6 +1280,8 @@ def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, .
                 r"\b(?:pages?|words|editing|translation)\b", sentence, re.IGNORECASE) and not re.search(
                 r"\bpublication fee\b|article types?", sentence, re.IGNORECASE):
             charges.append(_charge("other charge", sentence, CHARGE_CONDITIONAL))
+    if status is None and _states_free_submission(_extract_subsection(content, "Open Access") or ""):
+        status = "none"
     return tuple(charges), status
 
 
@@ -1379,7 +1412,7 @@ def check_charges(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str
     notes: list[str] = []
     fixed: list[Charge] = []  # what every author pays, in US dollars
     for charge in journal.get("charges") or ():
-        if paper.oa_required and "not for articles that pay the open access charge" in charge.text:
+        if paper.oa_required and _NOT_WITH_OPEN_ACCESS.search(charge.text):
             continue
         if not charge.due:
             notes.append(charge.describe())
@@ -2317,29 +2350,53 @@ def language_unconfirmed(paper: "Paper", js: "JournalScore") -> bool:
 
 # A topic listed by fewer venues than this counts as if so many listed it.
 RAREST_COUNTED = 5
-# One matched topic below this share of the paper's topics, weighted by rarity, is
+# Among three topics or more, one below this share of them, weighted by rarity, is
 # a broad word beside narrow ones: "women" beside "maternal health" and "midwifery".
 BROAD_SHARE = 0.2
+# Of two topics, one that this share of all venues lists is broad when the other is not.
+BROAD_VENUES = 0.1
+
+
+def _minor_topics(paper: "Paper", journals: list[dict[str, Any]], listed_by: dict[str, int]) -> list[str]:
+    """The topics that say little about a venue which matches no other one."""
+    topics = list(listed_by)
+    if len(topics) > 2:
+        rarity = {t: math.log(len(journals) / max(n, RAREST_COUNTED)) for t, n in listed_by.items()}
+        return [t for t in topics if rarity[t] < BROAD_SHARE * sum(rarity.values())]
+    if len(topics) < 2:
+        return []
+    active = [j for j in journals if j.get("publication_status") not in NOT_A_TARGET | {DORMANT}]
+    thin = {t for t in topics if sum((score_topic_density(replace(paper, topics=[t]), j) or 0) >= COVERED
+                                     for j in active) < COVERING_VENUES}
+    broad = {t for t in topics if listed_by[t] >= BROAD_VENUES * len(journals)}
+    return [t for t in topics if any(t in group and len(group) == 1 for group in (thin, broad))]
 
 
 def narrow_match(paper: "Paper", journal: dict[str, Any]) -> int:
-    """0, or for a paper with three listed topics or more 1 when the venue matches
-    one of them, and 2 when that one is a broad word (BROAD_SHARE).
+    """How much later than the others of its group a venue comes because it
+    matches little of the subject: 0 not, 1 later, 2 last.
 
-    The topic score is a mean and a quarter of the total, so journals about
-    education and organizations led for maternal health through "women" alone.
-    Tested on 2026-12-25 with 25 queries of several topics and 24 more written
-    before the rule was tried on them, each with the fields that answer it: the
-    share of the first five in those fields rose from 75% to 81% and from 64% to
-    71%. Weighting the mean by rarity instead gave 75% on the first 25."""
-    if len(paper.topic_rarity) < 3:
+    Two topics: 1 when the venue matches only the one that is broad or thinly
+    covered. "Trust" has three venues, and one on social networks led for
+    human-robot interaction and trust. Three or more: 1 when the strengths of its
+    matches add up to no more than one topic can give, and 2 when it matches one
+    broad topic only. The matches are added up and not counted, because two weak
+    ones would beat a strong one: 4% of its articles on each of two topics put a
+    journal on teaching first for older adults and voice assistants.
+
+    The topic score is a mean and a quarter of the total, so without this a venue
+    leads on one topic of three. How it was tested: docs/status/TOPIC_SHARE_2026-12.md.
+    """
+    if len(paper.distinct_topics) < 2:
         return 0
-    matched = [topic for topic, strength in topic_strengths(paper, journal).items()
-               if strength > 0 and topic in paper.topic_rarity]
-    if len(matched) != 1:
+    strengths = topic_strengths(paper, journal)
+    matched = {t: strengths[t] for t in paper.distinct_topics if strengths.get(t)}
+    only_minor = len(matched) == 1 and set(matched) <= set(paper.minor_topics)
+    if len(paper.distinct_topics) == 2:
+        return int(only_minor)
+    if not matched or sum(matched.values()) > 100.0:
         return 0
-    whole = sum(paper.topic_rarity.values())
-    return 2 if paper.topic_rarity[matched[0]] < BROAD_SHARE * whole else 1
+    return 2 if only_minor else 1
 
 
 def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, bool, bool, int, float, bool]:
@@ -2358,7 +2415,8 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, b
     fits the budget only with a waiver, an agreement or an exemption after those
     that fit it. For part of 2026-12-25 the language came before the subject, and
     a paper in Chinese on human-computer interaction was sent to a sports journal.
-    Within all of these, a narrow_match() comes after a venue that matches more.
+    Within all of these, a narrow_match() comes after a venue that matches more
+    of the subject.
     Scores are not changed.
     """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
@@ -3124,6 +3182,8 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
         return sum(not listing.isdisjoint(found) for listing in listings)
 
     report = {}
+    same: set[tuple[frozenset, frozenset]] = set()
+    paper.distinct_topics, paper.minor_topics = [], []
     given, paper.topics = paper.topics, [t for t in paper.topics if set(_words(t)) - _JOINING_WORDS]
     for topic in given:
         wanted = _words(topic)
@@ -3164,10 +3224,12 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
                         difflib.SequenceMatcher(None, topic.lower(), name.lower()).ratio())
             nearest = sorted(names, key=closeness, reverse=True)[:3]
         listed_by = venues(direct + read_as)
-        if listed_by:
-            paper.topic_rarity[topic] = math.log(len(journals) / max(listed_by, RAREST_COUNTED))
+        if listed_by and (frozenset(direct + read_as), frozenset(loose)) not in same:
+            same.add((frozenset(direct + read_as), frozenset(loose)))
+            paper.distinct_topics.append(topic)
         report[topic] = {"read_as": read_as, "loose": loose, "nearest": nearest, "matches": bool(direct or read_as),
                          "venues": listed_by}
+    paper.minor_topics = _minor_topics(paper, journals, {t: report[t]["venues"] for t in paper.distinct_topics})
     return report
 
 
@@ -3297,7 +3359,7 @@ FLAG_ATTRIBUTES = {
     "fields": "fields", "manuscript_languages": "manuscript_languages",
     "multilingual_venues": "multilingual_venues",
 }
-_SET_BY_THE_SCORER = {"topic_aliases", "loose_aliases", "topic_rarity"}
+_SET_BY_THE_SCORER = {"topic_aliases", "loose_aliases", "distinct_topics", "minor_topics"}
 
 
 def build_paper(args: argparse.Namespace) -> Paper:

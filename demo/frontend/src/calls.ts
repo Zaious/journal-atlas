@@ -27,11 +27,39 @@ export type Basis =
   /** `how`: the call's own page is on the host's site, or a listing merely names the host. */
   | { type: "host"; name: string; how: "address" | "page" | "listed"; page?: string };
 
+/** What an entry says about fees (author_fees.py, which says what each field means). null: not stated. */
+export interface Fee {
+  /** The one answer of lists, filters and counts. "free": usually free, by the entry's words or because a paper can appear by subscription with no charge on record. */
+  answer: "free" | "charged" | "unknown";
+  /** "no": the entry says that authors pay nothing on some route. */
+  pay: "yes" | "no" | null;
+  route: "open" | "subscription" | null;
+  open_access: string | null;
+  submission: string | null;
+  asks_to_submit: boolean | null;
+  publication: string | null;
+  /** What authors abroad pay instead of a price in New Taiwan dollars. */
+  abroad: string | null;
+  page: string | null;
+  page_unpriced: boolean;
+  donation: boolean;
+  /** The amounts that not every author owes. */
+  some: ("submission" | "publication" | "page")[];
+  /** Charges that depend on the paper, said beside the answer. `over` null: over the limit. */
+  extra: (
+    | { kind: "page"; amount: string; over: number | null }
+    | { kind: "colour"; amount: string; print: boolean }
+    | { kind: "words"; amount: string; each: string; over: string }
+    | { kind: "editing"; amount: string }
+    | { kind: "references" }
+  )[];
+}
+
 /** What an entry says about sending something to its venue (venue_terms.py). null: not stated. */
 export interface Terms {
   field: string;
   publisher: string | null;
-  fee: { pay: "yes" | "no" | null; route: "open" | "subscription" | null; open_access: string | null; submission: string | null; page: string | null; asks_to_submit: boolean | null };
+  fee: Fee;
   words: number | null;
   characters: number | null;
   ai_text: "banned" | "editing_only" | "limited" | null;
@@ -40,6 +68,8 @@ export interface Terms {
     | { kind: "writing"; by: "no_disclosure" | "allowed" | "polishing" | "research" | "authorship" | "authorship_research" | "short_type" }
     | { kind: "unknown"; by: "refused" | "unread" | "unpublished" | "two_rules" } | null;
   /** What the entry says about AI; null when it records no rule. */
+  /** Where the entry gives no word count: what it does say about length, in its own words. */
+  length_note: string | null;
   ai_policy: string | null;
 }
 
@@ -123,7 +153,11 @@ export interface Call {
   /** What is due on the deadline, and the day the paper follows an abstract. */
   due: Due | null;
   paperDue: string | null;
-  /** The list marks its dates as provisional. */
+  /** Where the deadline is for one part of the program only: "poster", "talk". */
+  part: string | null;
+  /** A date before the main deadline, for one part or some submissions. */
+  earlier: { date: string; part: string | null } | null;
+  /** The source marks its dates as provisional. */
   provisional: boolean;
   terms: Terms | null;
 }
@@ -180,12 +214,15 @@ const LIST_NAMES: Record<string, string> = {
 /** "1. multi-agent systems" is numbered in its listing only. */
 const subject = (topic: string) => topic.replace(/^\d+[.)]\s*/, "").trim();
 
-/** An abstract that comes before a paper, told apart from a paper's own date. */
-function dueOn(raw: any): { due: Due | null; paperDue: string | null } {
-  const dates: any[] = raw.dates ?? [];
-  const due = dates.find((d) => d.date === raw.deadline)?.for;
+/** An abstract that comes before a paper, told apart from a paper's own date, and what is due before the main deadline. */
+function dueOn(raw: any, asOf: string): Pick<Call, "due" | "paperDue" | "part" | "earlier"> {
+  const dates: any[] = (raw.dates ?? []).filter((d: any) => d.track !== "invited");
+  const onDeadline = dates.filter((d) => d.date === raw.deadline);
+  const main = onDeadline.find((d) => d.track === "regular") ?? onDeadline[0];
+  const due = main?.for;
+  const first = dates.filter((d) => d.date >= asOf && d.date < raw.deadline).sort((a, b) => a.date.localeCompare(b.date))[0];
   const paper = due === "abstract" && raw.submit === "paper" ? dates.find((d) => d.for === "paper" && d.date >= raw.deadline) : null;
-  return { due: due === "abstract" ? "abstract" : due === "paper" ? "manuscript" : null, paperDue: paper?.date ?? null };
+  return { due: due === "abstract" ? "abstract" : due === "paper" ? "manuscript" : null, paperDue: paper?.date ?? null, part: main?.part ?? null, earlier: first ? { date: first.date, part: first.part ?? null } : null };
 }
 
 function basisOf(raw: any): Basis {
@@ -252,8 +289,8 @@ export function publicCalls(file: any, terms: Record<string, Terms>): CallsData 
           area: onHciList(c) ? "hci" : areaOf(terms[c.venue]) ?? c.area ?? null,
           submit: c.submit ?? null,
           series: c.dates && c.series && !c.title.includes(c.series) ? c.series : null,
-          ...dueOn(c),
-          provisional: Boolean(c.note),
+          ...dueOn(c, file.as_of),
+          provisional: /\bprovisional\b/i.test(c.note ?? ""),
           terms: terms[c.venue] ?? null,
           sources: c.sources.map((s: any) => ({ site: s.site, url: s.url, read: s.read, deadline: s.deadline ?? null })),
         }))

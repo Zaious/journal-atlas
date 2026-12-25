@@ -158,3 +158,37 @@ have one topic each, because the snapshot gives only the main one.
 
 **Still open:** where no specialised venue lists a topic, the large conference
 stays first (privacy-preserving methods, bandit algorithms: NeurIPS at 3%).
+
+## Papers with several topics (2026-12-25)
+
+The topic score is a mean over the topics and a quarter of the total, so a venue
+could lead on one topic of three. The scores stay; the order of venues that match
+changed:
+
+- **Three topics or more:** a venue comes later when the strengths of its matches
+  add up to no more than one topic can give, and last when its only match is a broad
+  word. Topics that read as the same topic names count once.
+- **Two topics:** a venue comes later when it matches only the one that is broad (a
+  tenth of all venues list it) or thinly covered (fewer than three venues publish
+  much on it), and the other topic is neither.
+
+84 queries with several topics, each with the fields that answer it, written down
+before the rules were run on them. Share of the first five and first ten places
+held by venues of those fields, over three methods and two budgets:
+
+| Queries | Without these rules | Counting the matches | Adding their strengths |
+|---|---|---|---|
+| 25 used to choose | 74.7%, 72.3% | 81.5%, 76.1% | **82.4%, 77.1%** |
+| 24 held out | 63.9%, 63.3% | 70.7%, 69.2% | **75.4%, 70.1%** |
+| 15 with two topics | 72.2%, 71.3% | 72.2%, 71.3% | **77.1%, 77.0%** |
+| 20 on technology used by a group | 62.8%, 61.7% | 64.2%, 60.3% | **63.8%, 60.9%** |
+
+Counting is what was used for part of that day. It put a journal on teaching first
+for "older adults, voice assistants, smart home, technology adoption", with 4% and 5%
+of its articles on two of the topics. The held-out queries had been looked at once
+for the counting rule, so they are no fresh test of the second one. A field is a
+coarse measure: it does not say whether a venue in it suits the paper.
+
+**Still open:** some queries lose. "Older adults, companion robots, loneliness" falls
+from 93% to 70% of the first five, "gender, leadership, organizations" from 40% to
+20% of the first ten.

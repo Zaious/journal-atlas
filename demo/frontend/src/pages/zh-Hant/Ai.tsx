@@ -7,7 +7,7 @@ import { SITE } from "../../site";
 
 const S = sections([
   ["first-hand", "第一手報告"],
-  ["written-by", "什麼是由什麼寫的"],
+  ["written-by", "哪些部分由誰寫"],
   ["how-recommendation", "一次推薦是怎麼產生的"],
   ["will-not", "本專案不會做的事"],
   ["studying", "研究它"],
@@ -42,8 +42,8 @@ export default function Ai() {
             : "正在從 API 載入目前的紀錄。"}
         </p>
         <p>
-          條目的 tier 說的是<em>它是怎麼寫成的</em>
-          。它不是「某位熟悉該期刊的人已經檢查過」的判定，本站任何地方都不應被如此解讀。若有人投稿過或審查過某個場地，那就是缺少的那一層，補上的方式是貢獻（見
+          條目的標籤說的是<em>它是怎麼寫成的</em>
+          。它不是「某位熟悉該期刊的人已經檢查過」的判定，本站任何地方都不應被如此解讀。若有人投過稿，或替某本期刊或研討會審過稿，那就是缺少的那一層，補上的方式是貢獻（見
           <a href="/zh-hant/about/#contact">關於</a>）。
         </p>
       </section>
@@ -64,7 +64,7 @@ export default function Ai() {
               <th scope="row">網站程式碼與版面</th>
               <td>由 Claude 模型在維護者的指示下撰寫。</td>
               <td>
-                提交紀錄是公開的。每個 commit 都附有 <code>Co-Authored-By</code> trailer，標明確切的模型。
+                提交紀錄是公開的。大部分 commit 附有 <code>Co-Authored-By</code> trailer，標明所用的模型。
               </td>
             </tr>
             <tr>
@@ -73,7 +73,7 @@ export default function Ai() {
                 {coverage ? `（${coverage.tiers.ai}）` : ""}
               </th>
               <td>
-                AI 模型針對公開來源（出版社政策頁、近期出版品、審稿時間彙整站）逐一研究每本期刊。沒有公開來源的欄位就留白。自 2026-12-16 起，各場地的事實與第一手紀錄帳由 Meta（<a href="https://muse.ai/" target="_blank" rel="noreferrer">Muse</a> 上的 AI 研究代理）蒐集；Claude 在寫入條目前逐列對照其來源頁面檢查，由維護者決定合併哪些。
+                AI 模型針對公開來源（出版社政策頁、近期出版品、審稿時間彙整站）逐一研究每本期刊。沒有公開來源的欄位就留白。自 2026-12-16 起，各期刊與研討會的資料與第一手紀錄帳由 Meta 的 AI 代理 <a href="https://muse.ai/" target="_blank" rel="noreferrer">Muse</a> 蒐集；Claude 在寫入條目前逐列對照其來源頁面檢查，由維護者決定合併哪些。
               </td>
               <td>
                 一則註記橫幅、每個欄位 0 到 5 的 <code>signal_quality</code> 分數，以及查證了哪些來源的清單。未記錄任何人工複核。
@@ -84,12 +84,12 @@ export default function Ai() {
                 估計值（Estimated）條目
                 {coverage ? `（${coverage.tiers.tier2}）` : ""}
               </th>
-              <td>家族層級的估計：把同一個主張調整後套用到一群相似的期刊。不是逐刊的證據。</td>
+              <td>依同類期刊推估：把同一個主張調整後套用到一群相似的期刊。不是逐刊的證據。</td>
               <td>Soft Metadata 區段上的警告橫幅。</td>
             </tr>
             <tr>
               <th scope="row">
-                有附來源（Sourced）條目
+                附來源（Sourced）條目
                 {coverage ? `（${coverage.tiers.tier1}）` : ""}
               </th>
               <td>每項主張都引用來源：具體文章篇數、來源網址與日期。由 AI 研究，沒有人核對過。</td>
@@ -111,8 +111,8 @@ export default function Ai() {
         </table>
         <FieldMap placement="inline" />
         <p className="footnote">
-          各 tier 的條目來源記錄在儲存庫的 <code>SEED_DATA_QUALITY.md</code>
-          。除了該檔案所說的之外，本頁不對單一 Sourced 或 Estimated 條目是誰打字的做任何主張。
+          各種標籤的條目來源記錄在儲存庫的 <code>SEED_DATA_QUALITY.md</code>
+          。除了該檔案所說的之外，本頁不說明個別的附來源或估計值條目由誰寫成。
         </p>
       </section>
 
@@ -128,11 +128,11 @@ export default function Ai() {
             ) : (
               <>語言模型把它轉成結構化屬性：主題、方法、字數、費用預算，以及你已說明和未說明的限制條件。</>
             )}{" "}
-            你沒有說明的限制條件會列回給你，而不是被猜測。
+            你沒提到的條件，我們會列出來提醒你，不會自己猜。
           </li>
           <li>
             <strong>篩選。</strong>{" "}
-            一支確定性的腳本依六個加權維度為每個條目評分。它不看條目的 tier 標章；它看六個維度中有幾個有資料支撐，把未知的維度排除而不是捏造中間值，在所知甚少時把分數拉向中性的 50，並把這個涵蓋率顯示在分數旁。
+            一支確定性的腳本依六個加權維度為每個條目評分。它不看條目的標籤；它看六個維度中有幾個有資料支撐，把未知的維度排除而不是捏造中間值，資料不足時讓分數往中間值 50 靠，並把這個涵蓋率顯示在分數旁。
           </li>
           <li>
             <strong>撰寫。</strong>{" "}
@@ -143,7 +143,7 @@ export default function Ai() {
             ) : (
               <>語言模型讀取前幾名候選的條目並撰寫推薦。</>
             )}{" "}
-            它會拿到專案的使用契約（consumption contract），要求它在條目不是 Sourced 時註明該條目的 tier、在條目沒有說明時寫「條目未載明」而不是猜測，並且只引用它看過的條目。
+            它會拿到專案的使用契約（consumption contract），要求它在條目不是「附來源」時註明該條目的標籤、在條目沒有說明時寫「條目未載明」而不是猜測，並且只引用它看過的條目。
           </li>
         </ol>
         <p className="footnote">模型可能在程式碼不變的情況下更換；上面的名稱是在你開啟本頁時從 API 讀取的。</p>
@@ -152,10 +152,10 @@ export default function Ai() {
       <section id="will-not">
         <h2>{S.h("will-not")}</h2>
         <ul>
-          <li>把 AI 研究或 Estimated 條目呈現為已驗證，或讓 tier 標章取代「有人檢查過」。</li>
+          <li>把 AI 研究或估計值條目呈現為已驗證，或讓標籤取代「有人檢查過」。</li>
           <li>用看似合理的值填補未知欄位。空白就維持空白，並顯示為空白。</li>
           <li>編造沒有任何來源提供的接受率、審稿時間或審稿人行為。</li>
-          <li>隱藏爭議。被人正式提出異議的主張，無論在哪個 tier，都會帶有 Disputed 標記。</li>
+          <li>隱藏爭議。被人正式提出異議的主張，無論條目是哪種標籤，都會標上「有爭議」。</li>
           <li>假裝撰寫出來的推薦是模型輸出以外的東西。它是最難檢查的部分，這就是為什麼它所依據的卡片放在它的上方。</li>
         </ul>
       </section>
@@ -163,7 +163,7 @@ export default function Ai() {
       <section id="studying">
         <h2>{S.h("studying")}</h2>
         <p>
-          知識庫、評分腳本與各 tier 涵蓋率的量測，依 {SITE.license.content} 與 {SITE.license.code}{" "}
+          知識庫、評分腳本與各種標籤的涵蓋率的量測，依 {SITE.license.content} 與 {SITE.license.code}{" "}
           公開，因此本頁的每一項陳述都能對照儲存庫檢查。
         </p>
         <VersionLine version={coverage?.version} />

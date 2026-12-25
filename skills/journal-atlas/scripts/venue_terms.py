@@ -4,9 +4,10 @@ venue_terms.py - The calls that the entries record, as the site shows them.
 
 Beside each call stand three answers from its venue's entry: whether an author
 has to pay, how long a manuscript may be, and whether text drafted by AI is
-accepted. An answer the entry does not give is null, "not stated". The calls and
-the conditions come from cfp/official.py, which the skill's query_calls.py
-reads too; this module adds the field and the publisher to filter by.
+accepted. An answer the entry does not give is null, "not stated". The fees come
+from author_fees.py, the calls and the other conditions from cfp/official.py;
+the skill's query_calls.py reads both too. This module adds the field and the
+publisher to filter by.
 
     python scripts/venue_terms.py --json
     python scripts/venue_terms.py --calls 2027-01-15
@@ -26,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ai_notice  # noqa: E402
+import author_fees  # noqa: E402
 import fit_score  # noqa: E402
 import query_calls  # noqa: E402
 from cfp import official  # noqa: E402
@@ -59,20 +61,24 @@ def _plain(cell: str) -> str:
     return re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", cell).replace("**", "").strip()
 
 
-def fee_terms(conditions: dict, journal: dict) -> dict:
-    """`pay` is "yes", "no" or None (not stated). "no" with route "subscription"
-    means that publishing is free unless the author chooses open access, whose
-    price is then `open_access`. `asks_to_submit` is None when the entry does
-    not say whether there is a submission fee."""
-    route = "open" if journal["oa_model"] == fit_score.OA_FULL else "subscription" if journal["has_subscription_path"] else None
-    return {
-        "pay": {True: "no", False: "yes", None: None}[conditions["no_fee"]],
-        "route": route,
-        "open_access": conditions["apc"] if conditions["apc"] != "0" else None,
-        "submission": (conditions["submission_fee"] or "").rstrip(",;") or None,
-        "page": conditions["page_charge"],
-        "asks_to_submit": {"charged": True, "none": False, None: None}[conditions["submission_fee_status"]],
-    }
+_NO_LENGTH = re.compile(r"\b(?:not|none|nothing|no\b[^.;]{0,60})\s(?:is |was |be |were )?(?:stated|found|given|seen|published|listed|recorded|confirmed|specified)\b|\b(?:pending|blank)\b", re.I)
+_PAGES = re.compile(r"\b\d+\s(?:[\w-]+\s){0,3}pages\b", re.I)
+
+
+def length_note(content: str) -> str | None:
+    """What an entry without a word count says about length: "No overall limit", a limit in pages. None: nothing on record."""
+    cell = ai_notice.plain(fit_score.table_cell(content, r"Word limit\b") or "", None)
+    if not cell or (_NO_LENGTH.search(cell[:90]) and not _PAGES.search(cell)):
+        cell = ai_notice.plain(fit_score.table_cell(content, r"Page limit\b") or "", None)
+    if not cell or (_NO_LENGTH.search(cell[:90]) and not _PAGES.search(cell)):
+        return None
+    if len(cell) <= 160:
+        return cell.rstrip(".")
+    ends = [m.start() for m in re.finditer(r"[.;](?=\s)", cell[:160]) if cell[:m.start()].count("(") == cell[:m.start()].count(")")]
+    kept = cell[:ends[-1]] if ends else ""
+    if not kept or (_NO_LENGTH.search(kept) and not _PAGES.search(kept)):  # "No word limit stated": the limit in pages comes after it
+        kept = cell[:160].rsplit(" ", 1)[0]
+    return kept + " …"
 
 
 def terms_of(path: Path) -> dict:
@@ -83,12 +89,13 @@ def terms_of(path: Path) -> dict:
         "name": journal["name"],
         "field": path.parent.name,
         "publisher": house_of(_plain(fit_score.table_cell(content, r"Publisher\b") or "")),
-        "fee": fee_terms(conditions, journal),
+        "fee": author_fees.read(content, journal),
         "words": conditions["word_limit"],
         "characters": conditions["character_limit"],
+        "length_note": None if conditions["word_limit"] or conditions["character_limit"] else length_note(content),
         "ai_text": conditions["ai_text_rule"],  # "banned", "editing_only", "limited" or None: not stated
         "ai_notice": ai_notice.notice(content),  # where ai_text is None: what else it says about AI, for display only
-        "ai_policy": conditions["ai_policy"],  # what the entry says about AI; None: no rule on record
+        "ai_policy": conditions["ai_policy"] and ai_notice.supporting_words(content),  # what the entry says about AI; None: no rule on record
     }
 
 

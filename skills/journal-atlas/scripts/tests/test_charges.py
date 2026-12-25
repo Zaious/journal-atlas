@@ -13,10 +13,10 @@ import pytest
 SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
 
+import author_fees  # noqa: E402
 import fit_score  # noqa: E402
 import query_calls  # noqa: E402
 import query_journals  # noqa: E402
-from cfp import official  # noqa: E402
 
 ROOT = fit_score.JOURNALS_ROOT
 
@@ -172,7 +172,7 @@ def test_the_entries_that_charge_are_never_free_in_silence():
     for path in fit_score.entry_files(ROOT):
         journal = fit_score.parse_journal_file(path)
         owed = [c for c in journal["charges"] if c.applies != fit_score.CHARGE_CONDITIONAL]
-        assert (official.conditions(journal, path.read_text(encoding="utf-8"))["no_fee"] is False) or not owed, path.stem
+        assert (author_fees.as_conditions(path.read_text(encoding="utf-8"), journal)["no_fee"] is False) or not owed, path.stem
         if owed:
             seen += 1
             reason = fit_score.check_hard_constraints(paper, journal)
@@ -182,7 +182,7 @@ def test_the_entries_that_charge_are_never_free_in_silence():
 
 def test_the_calls_name_a_charge_that_only_some_papers_pay(tmp_path):
     venue = entry(tmp_path, ("Submission fee", "None"), ("Other charges", "USD 750 for color figures"))
-    terms = official.conditions(venue, (tmp_path / "venue.md").read_text(encoding="utf-8"))
+    terms = author_fees.as_conditions((tmp_path / "venue.md").read_text(encoding="utf-8"), venue)
     assert terms["no_fee"] is True and terms["page_charge"] is None
     assert "in some cases also: USD 750 for color figures" in query_calls.fee_line(terms)
 
@@ -243,3 +243,22 @@ def test_the_row_over_length_page_charge_is_a_note(cell, note):
 def test_a_voluntary_charge_is_not_owed():
     assert fit_score.read_charges("### Open Access\n\n| **Page charge** | USD 110 per printed page, voluntary |\n")[0] == ()
     assert fit_score.read_charges("### Open Access\n\n| **Optional page charge** | USD 830 for a Letter |\n")[0] == ()
+
+
+@pytest.mark.parametrize("said,status", [
+    ('$0 USD: "Neither Submission Charges nor Article Processing Charges (APCs) are required from authors"', "none"),
+    ("The instructions state no submission fees, publication fees or page charges", "none"),
+    ("No fee is payable to submit or publish otherwise", "none"),
+    ("The journal does not charge authors for submission or publication", "none"),
+    ("No submission charge is stated on the guidelines page", None),
+    ("The page read does not name a submission fee", None),
+    ("The submission portal page lists no submission fee", None),
+    ("Authors who cannot afford the fee can ask for a full waiver during submission", None)])
+def test_free_submission_stated_in_the_open_access_rows(said, status):
+    rows = f"### Open Access\n\n| **Model** | Hybrid |\n| **Subscription submission cost** | {said} |\n"
+    assert fit_score.read_charges(rows) == ((), status)
+    assert fit_score.read_charges(rows + "| **Submission fee** | USD 25 |\n")[1] == "charged"
+
+
+def test_an_entry_without_open_access_rows_is_read():
+    assert fit_score.read_charges("# A venue\n\nNo tables yet.\n") == ((), None)

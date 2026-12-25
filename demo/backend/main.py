@@ -59,6 +59,7 @@ load_dotenv(Path(__file__).resolve().parent / ".env")
 # Reuse fit_score.py directly — no reimplementation of the scoring logic.
 SKILL_SCRIPTS = Path(__file__).resolve().parents[2] / "skills" / "journal-atlas" / "scripts"
 sys.path.insert(0, str(SKILL_SCRIPTS))
+import author_fees  # noqa: E402
 import fit_score  # noqa: E402
 
 # Local modules, imported after sys.path is set.
@@ -585,6 +586,7 @@ class Screening:
     left_out_for_language: dict
     left_out: list[dict]              # [{"reason", "count"}], explain.LEFT_OUT_REASONS
     fallbacks: list[tuple]            # explain.fallback_venues()
+    notes: list[dict]                 # explain.ranking_notes()
 
 
 # How many of the TOP_N_SCREEN places conferences may take when someone has only
@@ -621,7 +623,7 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None,
     """
     # "Philosophy of mind" is not the name of a topic in the entries: the words
     # that are not are looked up in their keywords, as the skill's command does.
-    fit_score.expand_topics(paper, [e.data for e in the_corpus().entries if e.parsed], TOPIC_WORDS)
+    report = fit_score.expand_topics(paper, [e.data for e in the_corpus().entries if e.parsed], TOPIC_WORDS)
     results = _score_all(replace(paper, fields=[]), venue_type)
     left_out = fit_score.language_left_out(results)
     for group in left_out["groups"]:
@@ -633,8 +635,10 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None,
         passing = [js for js in passing if fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH]
     both = start == "direction" and venue_type != "conferences"
     top = _both_kinds(paper, passing) if both else passing[:TOP_N_SCREEN]
+    notes = explain.ranking_notes(paper, results, top, report, {js.path: _entry_at(js.path).data for js in results},
+                                  start == "direction") if top else []
     return Screening(top, left_out, explain.count_left_out(results),
-                     explain.fallback_venues(the_corpus(), top, passing))
+                     explain.fallback_venues(the_corpus(), top, passing), notes)
 
 
 def language_items(languages: list[str] | None) -> list[dict]:
@@ -680,6 +684,10 @@ def candidate_card(paper: fit_score.Paper, js: fit_score.JournalScore, tied_with
         "tied_with": tied_with,
         "topic_basis": fit_score.topic_basis(paper, js),
         **build_evidence_card(js.path),
+        "fee": author_fees.read(_entry_at(js.path).content, _entry_at(js.path).data),
+        # On the subscription route the paper is free and not open access.
+        "wants_open_access": paper.oa_required,
+        "needs_waiver": js.needs_waiver,
         "warnings": explain.reader_warnings(paper, _entry_at(js.path), js),
     }
 
@@ -719,7 +727,12 @@ def _warning_lines(warnings: list[dict]) -> str:
 
 def _cost_line(js: fit_score.JournalScore) -> str:
     cost = js.cost_note()
-    return "" if cost == "unknown" or "?" in cost else f"\nCost as the scorer read it: {cost}"
+    said = [] if cost == "unknown" or "?" in cost else [cost]
+    said += [c.describe() for c in js.charges if not c.due]
+    if js.needs_waiver:
+        said.append("fits the author's budget only with a waiver, an agreement or an exemption, "
+                    "so it is listed after the venues the author can afford without one")
+    return f"\nCost as the scorer read it: {'; '.join(said)}" if said else ""
 
 
 def _shown_attributes(paper: fit_score.Paper, reading: Reading | None) -> str:
@@ -757,7 +770,8 @@ ENTRY_TAGS = len(providers.quoted("entry", ""))
 
 def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore],
                            reading: Reading | None = None, fallbacks: list[tuple] = (),
-                           language: str | None = None, start: StartingPoint = "paper") -> str:
+                           language: str | None = None, start: StartingPoint = "paper",
+                           notes: list[dict] = ()) -> str:
     direction = start == "direction"
     heads = []
     tied = tie_sizes(candidates)
@@ -813,6 +827,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
     after = (
         fallback_block + "\n\n---\n\n" + explain.SHOWN_RULE +
         "When you name a venue that has a WARNING line, tell the reader what it warns of.\n\n"
+        + ("The page already says this above the list; do not contradict it: "
+           + " ".join(note["text"] for note in notes) + "\n\n" if notes else "")
         + (DIRECTION_NOTE if direction else "")
         + (NO_TOPIC_NOTE if no_topic else
         "Write: (1) your top pick, which is the first candidate in the order above or one marked as TIED "
@@ -1001,7 +1017,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> 
         ties = tie_sizes(found.candidates)
         cards = [candidate_card(paper, c, ties.get(c.name, 1) - 1) for c in found.candidates]
         prompt = (build_synthesis_prompt(with_conditions(freeform_text, req.conditions), paper, found.candidates,
-                                         reading, found.fallbacks, req.language, req.start)
+                                         reading, found.fallbacks, req.language, req.start, found.notes)
                   if found.candidates else "")
         return found, cards, prompt
 
@@ -1013,7 +1029,8 @@ async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> 
     yield _event("stage", {"stage": "screening", "status": "done", "candidates": cards,
                            "calls": related, "entry_calls": entry_calls,
                            "left_out_for_language": found.left_out_for_language,
-                           "left_out": found.left_out})
+                           "left_out": found.left_out,
+                           "ranking_notes": found.notes})
 
     if not found.candidates:
         state["outcome"] = "no_candidates"

@@ -1,0 +1,150 @@
+"""What a card says about money, and what stands above the list."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import author_fees  # noqa: E402
+import explain  # noqa: E402
+import fit_score  # noqa: E402
+import main  # noqa: E402
+import venue_terms  # noqa: E402
+from test_events import COMPLETE, Fake, cards, fresh, recommend, stage, write  # noqa: E402,F401
+
+Paper = fit_score.Paper
+
+
+def entry_of(slug):
+    return next(e for e in main.the_corpus().entries if e.slug == slug)
+
+
+def card(slug, **paper):
+    asked = Paper(**paper)
+    js = next(js for js in main._score_all(asked) if js.path == entry_of(slug).path)
+    return main.candidate_card(asked, js, 0)
+
+
+@pytest.mark.parametrize("slug, answer", [
+    ("american-journal-of-public-health", "free"), ("journal-of-financial-economics", "charged"), ("collabra-psychology", "charged")])
+def test_a_card_gives_the_fee_of_the_calls_page(slug, answer):
+    fee = card(slug, apc_budget=9000)["fee"]
+    assert fee["answer"] == answer and fee == venue_terms.terms(slug)["fee"]
+
+
+def test_every_entry_has_a_fee_for_its_card():
+    for e in main.the_corpus().entries:
+        if e.parsed:
+            assert author_fees.read(e.content, e.data) == venue_terms.terms(e.slug)["fee"], e.slug
+
+
+def test_a_venue_that_needs_an_exemption_says_so_once_and_in_few_words():
+    paper = {"apc_budget": 0, "topics": ["biology education"]}
+    exempt = card("the-american-biology-teacher", **paper)
+    assert exempt["needs_waiver"] is True and exempt["fee"]["page"] == "USD 100"
+    assert not [w for w in exempt["warnings"] if w["code"] == "other"]
+    assert card("american-journal-of-public-health", **paper)["needs_waiver"] is False
+
+
+def test_charges_are_not_repeated_as_warnings_but_reach_the_model(monkeypatch, write):
+    write("dear", model="Hybrid", apc="$3,000", practical="| Aspect | Detail |\n|---|---|\n| **Submission fee** | USD 100 for members, USD 6,000 for others |\n"
+          "| **Page charge** | USD 220 for each page over 10 |")
+    provider = Fake(COMPLETE)
+    (got,) = cards(monkeypatch, provider).values()
+    assert got["fee"]["submission"] == "USD 100 to 6,000"
+    assert [w["code"] for w in got["warnings"]] == ["fee_highest"]
+    assert "submission fee USD 100 to 6,000" in provider.prompt and "USD 220 for each page beyond" in provider.prompt
+
+
+def test_who_wants_open_access_is_told_its_price(monkeypatch, write):
+    write("hybrid", model="Hybrid", apc="$3,000")
+    (got,) = cards(monkeypatch, Fake(COMPLETE)).values()
+    assert (got["wants_open_access"], got["fee"]["answer"], got["fee"]["open_access"]) == (False, "free", "USD 3,000")
+
+
+def test_open_access_that_is_wanted_reaches_the_card():
+    assert card("american-journal-of-public-health", oa_required=True)["wants_open_access"] is True
+
+
+# ---------- Above the list ----------
+
+def venue(name, strengths, score=50.0, languages=("English",), ruled_out=None):
+    js = fit_score.JournalScore(path=Path(name), name=name, score=score, submission_languages=list(languages) if languages else None,
+                                dimension_scores={"topic_density": max(strengths.values())})
+    if ruled_out:
+        js.eliminated, js.elimination_reason = True, ruled_out
+    return js, strengths
+
+
+def notes(monkeypatch, paper, *venues, report=None, direction=False):
+    table = {js.path: strengths for js, strengths in venues}
+    monkeypatch.setattr(fit_score, "topic_strengths", lambda _paper, path: table[path])
+    results = [js for js, _ in venues]
+    return explain.ranking_notes(paper, results, [js for js in results if not js.eliminated], report or {},
+                                 {path: path for path in table}, direction)
+
+
+def test_a_subject_the_entries_do_not_cover(monkeypatch):
+    (note,) = notes(monkeypatch, Paper(topics=["oncology"]), venue("a", {"oncology": 60.0}))
+    assert (note["code"], note["topics"]) == ("not_covered", ["oncology"]) and "look beyond this list" in note["text"]
+
+
+def test_limits_that_removed_the_subject(monkeypatch):
+    gone = [venue(f"g{i}", {"finance": 90.0}, ruled_out="APC $3,000 exceeds budget $0") for i in range(5)]
+    left = [venue(f"l{i}", {"finance": 70.0}) for i in range(3)]
+    for kept in (left[:1], left):
+        (note,) = notes(monkeypatch, Paper(topics=["finance"]), *gone, *kept)
+        assert (note["code"], note["count"], note["of"]) == ("limits", 5, 5 + len(kept))
+
+
+def test_a_first_place_on_one_topic_and_a_thin_topic(monkeypatch):
+    paper = Paper(topics=["a", "b", "c"])
+    every = [venue(f"v{i}", {"a": 60.0, "b": 60.0, "c": 60.0}, 30) for i in range(3)]
+    narrow = venue("narrow", {"a": 99.0, "b": 0.0, "c": 0.0}, 90)
+    (note,) = notes(monkeypatch, paper, narrow, *every)
+    assert (note["code"], note["count"], note["of"], note["venues"]) == ("narrow", 1, 3, ["v0", "v1", "v2"])
+    assert notes(monkeypatch, paper, narrow, *every, direction=True) == []
+    thin = [(js, {**s, "c": 0.0}) for js, s in every[1:]]
+    codes = [n["code"] for n in notes(monkeypatch, paper, every[0], *thin, venue("w", {"a": 60.0, "b": 60.0, "c": 0.0}))]
+    assert codes == ["few_on_topic"]
+
+
+def test_what_the_words_of_the_topics_do(monkeypatch):
+    report = {"x": {"matches": False, "venues": 0}, "social": {"matches": True, "venues": 80}, "and": {"matches": False, "venues": 0, "ignored": True}}
+    many = [venue(f"v{i}", {"social": 60.0}) for i in range(120)]
+    assert [(n["code"], n["topics"]) for n in notes(monkeypatch, Paper(topics=["social"]), *many, report=report)] == [
+        ("unmatched", ["x"]), ("general", ["social"])]
+    # The page has its own sentence for a list where nothing matches.
+    assert notes(monkeypatch, Paper(topics=["x"]), *many, report={"x": {"matches": False, "venues": 0}}) == []
+    assert [n["code"] for n in notes(monkeypatch, Paper(), *many)] == ["no_topic"]
+
+
+def test_a_language_nobody_confirmed_counts_the_venues_shown(monkeypatch):
+    paper = Paper(topics=["education"], manuscript_languages=["Chinese"])
+    venues = [venue(f"v{i}", {"education": 60.0}, languages=None if i < 2 else ("Chinese",)) for i in range(5)]
+    (note,) = notes(monkeypatch, paper, *venues)
+    assert (note["code"], note["count"], note["languages"]) == ("language", 2, ["Chinese"])
+
+
+@pytest.mark.parametrize("topics", [["women", "maternal health", "midwifery"], ["asset pricing"], ["oncology"], ["archaeology", "chemistry"], []])
+@pytest.mark.parametrize("languages", [["English"], ["Chinese"]])
+def test_every_warning_of_the_scorer_is_understood(topics, languages):
+    """A sentence that fit_score.py words anew would vanish from the page."""
+    paper = Paper(topics=list(topics), apc_budget=0, manuscript_languages=languages)
+    data = {e.path: e.data for e in main.the_corpus().entries if e.parsed}
+    fit_score.expand_topics(paper, list(data.values()), main.TOPIC_WORDS)
+    results = main._score_all(paper)
+    lines = fit_score.ranking_warnings(paper, results, {js.path: fit_score.topic_strengths(paper, data[js.path]) for js in results})
+    assert [line for line in lines if explain.ranking_note(line) is None] == []
+
+
+def test_the_page_and_the_model_get_the_same_notes(monkeypatch):
+    provider = Fake({**COMPLETE, "topics": ["archaeology", "chemistry"]})
+    sent = stage(recommend(monkeypatch, provider, skip_clarify=True), "screening")["ranking_notes"]
+    assert [n["code"] for n in sent] == ["few_on_topic"]
+    assert sent[0]["text"] in provider.prompt

@@ -103,15 +103,10 @@ OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind
             "host_page": False, "read": False, "deadline": False, "deadline_was": False, "gives": False, "submit": False, "paper": False,
             "extended": False}
 
-# id: (the event's last day, the deadline, why it stands for now). The three
-# pages were read on 2026-12-25: each gives one year in its deadline field and
-# the year before in its text. calls.json is generated, so the correction
-# belongs in overrides.json; delete the line here when it is made.
-DEADLINE_AFTER_EVENT = {
-    "philevents-139894": ("2026-06-26", "2027-02-01", "the field says 2027, the text of the page 1 February 2026"),
-    "philevents-144522": ("2026-12-11", "2027-04-01", "the field says 2027, the text of the page 1 April 2026"),
-    "philevents-146681": ("2027-01-30", "2027-06-01", "the field says 2027, the text of the page 1 June 2026"),
-}
+# id: (the event's last day, the deadline, why it stands for now), for a call whose
+# page gives a deadline after the event and that overrides.json does not correct yet.
+# calls.json is generated; delete the line here when the correction is made.
+DEADLINE_AFTER_EVENT: dict[str, tuple[str, str, str]] = {}
 
 
 # An e-mail address, or a handle ("@name" at the start of a word). An "@" that

@@ -82,12 +82,12 @@ export const STATUS: Record<Lang, StatusText> = {
   },
   "zh-Hant": {
     title: "狀態",
-    lede: "本頁在你開啟時向 API 詢問。如果得不到回應，它會直接說明；它絕不會預設示範一切正常。",
+    lede: "本頁在你開啟時向 API 詢問。如果得不到回應，會直接說明，不會假設網站一切正常。",
     rightNow: "目前",
     api: "API",
     checking: "檢查中…",
     reachable: "可連線",
-    unreachable: "你的瀏覽器連不上。示範已停擺，或是你與它之間有什麼出了問題。",
+    unreachable: "你的瀏覽器連不上。可能是網站停擺，也可能是你的網路有問題。",
     modelAccess: "模型存取",
     modelReady: (provider) => `就緒（${provider}）`,
     modelNotReady: "尚未就緒：示範目前無法呼叫模型",
@@ -114,10 +114,10 @@ export const STATUS: Record<Lang, StatusText> = {
       failed: "失敗",
       refused: "被拒絕",
     },
-    ifDownHeading: "如果它掛了",
+    ifDownHeading: "如果網站停擺",
     ifDown: (
       <>
-        我們不承諾上線時間：這是跑在一個人的金鑰和一台小伺服器上的研究示範。知識庫是儲存庫裡的純文字檔，skill 也不依賴本站運作，所以示範掛掉不會把資料帶走。如果你看到這裡沒有列出的故障，請{" "}
+        我們不承諾上線時間：這是跑在一個人的金鑰和一台小伺服器上的研究示範。知識庫是儲存庫裡的純文字檔，skill 也不依賴本站運作，所以網站停擺，資料也還在。如果你看到這裡沒有列出的故障，請{" "}
         <a href={ISSUES_URL} target="_blank" rel="noreferrer">
           開一則 issue
         </a>

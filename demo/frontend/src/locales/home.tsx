@@ -359,7 +359,7 @@ export const HOME: Record<Lang, HomeText> = {
             <summary>Where does the data come from?</summary>
             <p>
               {coverage
-                ? `The knowledge base holds ${coverage.total} entries: ${coverage.tiers.tier1} Sourced${coverage.tiers.tier2 ? `, ${coverage.tiers.tier2} Estimated` : ""} and ${coverage.tiers.ai} AI-researched. `
+                ? `The knowledge base holds ${coverage.total} entries: ${coverage.tiers.tier1} Sourced${coverage.tiers.tier2 ? `, ${coverage.tiers.tier2} Estimated` : ""} and ${coverage.tiers.ai} AI-researched, counting the few that are still mostly blank (labelled Skeleton). `
                 : ""}
               Sourced entries cite a source for each claim; AI-researched entries were researched journal by journal from public sources. {humanEvidence}{" "}
               <a href="/ai/">How it&apos;s made</a>.
@@ -508,8 +508,8 @@ export const HOME: Record<Lang, HomeText> = {
   },
 
   "zh-Hant": {
-    kicker: "免費找投稿去處 · 開源",
-    heroTitle: "找到投稿的地方，也看得到我們有多確定。",
+    kicker: "免費找投稿的地方 · 開源",
+    heroTitle: "幫論文找投稿的地方，也標明每個建議有多少依據。",
     heroSub:
       "有稿子就貼摘要，還沒有題目就寫想做的方向。Journal Atlas 從一份開放知識庫列出期刊與研討會，並標明每一個有多少依據。免註冊、免安裝。",
     installCta: "安裝 skill",
@@ -522,12 +522,12 @@ export const HOME: Record<Lang, HomeText> = {
         （展示論文）· <a href="/zh-hant/about/#paper">引用方式</a>
       </>
     ),
-    shotAria: "一次真實的篩選結果：三本候選期刊，每本都附上證據層級、分數，以及分數中有多少有資料支撐。",
+    shotAria: "一次真實的篩選結果：三本候選期刊，每本都附上標籤、分數，以及分數中有多少有資料支撐。",
     shotQueryLabel: "範例論文",
     shotCaption: (f) => (
       <>
         這是一次真實的篩選，不是示意圖：評分腳本為這個範例回傳的 {f.returned} 個候選中的前 {f.shown} 名，語料版本 <code>{f.corpus}</code>，{f.date}
-        。論文屬性是手動輸入的；排名、tier、涵蓋率與文章篇數都是腳本的輸出。
+        。論文屬性是手動輸入的；排名、標籤、涵蓋率與文章篇數都是腳本的輸出。
       </>
     ),
     coverageSummary: (c) => (
@@ -540,8 +540,8 @@ export const HOME: Record<Lang, HomeText> = {
     colField: "領域",
     colEntries: "條目",
     tierTitles: {
-      t1: "有附來源：每項主張都引用來源網址或計數；AI 研究，沒有人核對過",
-      t2: "估計值：家族層級，非逐刊來源；沒有人核對過",
+      t1: "附來源：每項主張都引用來源網址或計數；AI 研究，沒有人核對過",
+      t2: "估計值：依同類期刊推估，沒有逐刊查證；沒有人核對過",
       ai: "AI 研究：逐刊來源、誠實留白，未記錄任何人工複核",
     },
     coverageAbsent: (c) => (
@@ -555,7 +555,7 @@ export const HOME: Record<Lang, HomeText> = {
       <>
         條目還有一個差異：<strong>每一筆填了多少</strong>。無法評分的維度會回傳「未知」而不是中間值，所以每個候選都附有證據涵蓋率。{c.tiers.ai} 筆 AI 研究條目缺少需要實際投稿經驗才有的部分，因此涵蓋率通常遠低於其他條目。{" "}
         {philosophy && <strong>哲學是最極端的例子：它的 {philosophy.total} 筆條目全部是 AI 研究。</strong>}{" "}
-        證據薄弱的分數已被拉向中性的 50，但仍請把它們當作待查證的線索。
+        資料不足的分數已經往中間值 50 靠，但仍請當作待查證的線索。
       </>
     ),
     coverageSee: (humanEvidence) => (
@@ -572,10 +572,10 @@ export const HOME: Record<Lang, HomeText> = {
       copiedSr: "已複製到剪貼簿",
       selectSr: "文字已選取；請按 Ctrl+C",
     },
-    legendTitle: "標章代表什麼",
+    legendTitle: "標籤代表什麼",
     legend: {
       t1: "每項主張背後都有具體來源、文章篇數與日期。",
-      t2: "家族層級的估計：同一個主張調整後套用到相似的期刊。",
+      t2: "依同類期刊推估：同一個主張調整後套用到相似的期刊。",
       ai: "由 AI 模型依公開來源逐刊研究；找不到的就留白。",
     },
     legendScoreLabel: "取自上方那次篩選",
@@ -583,14 +583,14 @@ export const HOME: Record<Lang, HomeText> = {
     unknownLoading: "正在從 API 載入沒有任何條目的領域清單…",
     unknownNone: "0 筆",
     unstatedTitle: "沒有說明，所以沒有套用",
-    unstatedCaption: "工具對上方範例論文的原文輸出（英文）。",
+    unstatedCaption: "工具對上方範例論文列出的提醒。",
     sections: ({ coverage, limits, install, evidenceVisual, unknownVisual, humanEvidence }) => (
       <>
         <section className="feature" aria-labelledby="f-evidence">
           <div className="feature-copy">
             <h2 id="f-evidence">每個答案都標出證據。</h2>
             <p>
-              每個條目都帶有一個 tier，說明它是怎麼寫成的；每個分數都附上其中有多少有資料支撐。所知甚少的分數會被拉向中性的 50，而不是看起來很有把握。
+              每個條目都有標籤，說明它是怎麼寫成的；每個分數都附上其中有多少有資料支撐。資料不足時，分數會往中間值 50 靠，避免看起來很有把握。
             </p>
             <p>
               <a href="/zh-hant/ai/">條目是怎麼製作的</a>
@@ -603,7 +603,7 @@ export const HOME: Record<Lang, HomeText> = {
           <div className="feature-copy">
             <h2 id="f-unknown">不知道，就說不知道。</h2>
             <p>
-              許多領域完全沒有涵蓋，工具會直接告訴你，而不是把手上最接近的期刊排給你。你沒有說明的限制條件會列回給你，而不是被猜測。
+              許多領域完全沒有涵蓋，工具會直接告訴你，而不是把手上最接近的期刊排給你。你沒提到的條件，我們會列出來提醒你，不會自己猜。
             </p>
           </div>
           <div className="feature-visual">{unknownVisual}</div>
@@ -613,7 +613,7 @@ export const HOME: Record<Lang, HomeText> = {
           <div className="feature-copy">
             <h2 id="f-install">裝進你自己的 AI，沒有上限。</h2>
             <p>
-              示範跑在一個人的金鑰上，所以設有上限。skill 跑在你自己的 Claude 工作階段裡、用你自己的金鑰、讀同一份知識庫，還能讀你真正的稿件，而不只是貼上的摘要。在 Claude Code 的<strong>主工作階段</strong>中：
+              這個網站的 AI 費用由一個人負擔，所以有次數上限。skill 跑在你自己的 Claude 工作階段裡、用你自己的金鑰、讀同一份知識庫，還能讀你真正的稿件，而不只是貼上的摘要。在 Claude Code 的<strong>主工作階段</strong>中：
             </p>
           </div>
           <div className="feature-visual">
@@ -629,10 +629,10 @@ export const HOME: Record<Lang, HomeText> = {
         </section>
 
         <section className="cta-band" aria-labelledby="f-maintain">
-          <h2 id="f-maintain">它需要不只一位維護者。</h2>
+          <h2 id="f-maintain">這個專案不能只靠一個人維護。</h2>
           <p>
-            學術工具常在背後那一個人離開時跟著死去。授權（知識庫 {SITE.license.content}、程式碼 {SITE.license.code}
-            ）確保沒有人會被擋在 fork 之外。它最需要的，是願意更正自己熟悉期刊條目的人。
+            很多學術工具，維護的人一離開就停了。依授權（知識庫 {SITE.license.content}、程式碼 {SITE.license.code}
+            ），任何人都可以複製一份，自己接著做。它最需要的，是願意更正自己熟悉期刊條目的人。
           </p>
           <div className="cta-actions">
             <a className="button-link primary" href="/zh-hant/contribute/">
@@ -668,9 +668,9 @@ export const HOME: Record<Lang, HomeText> = {
             <summary>資料從哪裡來？</summary>
             <p>
               {coverage
-                ? `知識庫共有 ${coverage.total} 筆條目：有附來源 ${coverage.tiers.tier1} 筆、${coverage.tiers.tier2 ? `估計值 ${coverage.tiers.tier2} 筆、` : ""}AI 研究 ${coverage.tiers.ai} 筆。`
+                ? `知識庫共有 ${coverage.total} 筆條目：附來源 ${coverage.tiers.tier1} 筆、${coverage.tiers.tier2 ? `估計值 ${coverage.tiers.tier2} 筆、` : ""}AI 研究 ${coverage.tiers.ai} 筆，其中少數還幾乎空白，列表上標為「骨架」。`
                 : ""}
-              「有附來源」條目為每項主張引用來源，AI 研究條目則依公開來源逐刊研究。{humanEvidence}
+              「附來源」條目的每項主張都引用來源，AI 研究條目則依公開來源逐刊研究。{humanEvidence}
               <a href="/zh-hant/ai/">如何製作</a>。
             </p>
           </details>
@@ -698,7 +698,7 @@ export const HOME: Record<Lang, HomeText> = {
               >
                 已經公開
               </a>
-              ，你可以把它指向你的領域。或者，如果你投稿過或審查過某本期刊，請補上再多研究也摸不到的部分。
+              ，你可以把它指向你的領域。如果你投過稿或審過稿，也請補上只有投過、審過的人才知道的事。
             </p>
           </details>
           </div>

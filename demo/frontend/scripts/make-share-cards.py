@@ -107,6 +107,7 @@ html, body { margin: 0; background: var(--bg); }
 .landscape .brand span { font-size: 15px; }
 .landscape .kicker { font-size: 16px; }
 .landscape h1 { font-size: 44px; }
+.landscape:lang(zh-Hant) h1 { font-size: 42px; }
 .landscape .sub { font-size: 19px; }
 .landscape .reach { margin-top: auto; gap: 20px; }
 .landscape .qr { padding: 8px; border-radius: 10px; }
@@ -128,7 +129,7 @@ html, body { margin: 0; background: var(--bg); }
 .preview .brand img { width: 76px; height: 76px; }
 .preview .brand b { font-size: 58px; line-height: 1; }
 .preview .kicker { font-size: 24px; }
-.preview h1 { font-size: 48px; margin-top: auto; white-space: nowrap; }
+.preview h1 { font-size: 43px; margin-top: auto; white-space: nowrap; }
 .preview .badge { align-self: flex-start; margin-bottom: auto; font-size: 20px; font-weight: 600; color: var(--accent-text);
                   border: 1px solid var(--accent-line); border-radius: 999px; padding: 6px 18px; }
 .preview .shotwrap { flex: 1; min-width: 0; align-self: center; }
@@ -140,9 +141,9 @@ html, body { margin: 0; background: var(--bg); }
 .preview :is(.shot-query-label, .shot-rank, .shot-of, .shot-coverage, .tier-badge) { font-size: 20px; }
 .preview .shot-name { font-size: 22px; line-height: 1.3; }
 .preview .shot-score { font-size: 24px; margin-left: auto; }
-.preview .shot-card { padding: 12px 0; }
+.preview .shot-card { padding: 10px 0; }
 .preview .shot-meta { margin: 8px 0 0 24px; }
-.preview .shot-meter { width: 110px; height: 9px; }
+.preview .shot-meter { width: 76px; height: 9px; }
 """
 
 

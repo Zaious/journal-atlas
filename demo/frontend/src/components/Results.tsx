@@ -11,12 +11,14 @@ import ReactMarkdown from "react-markdown";
 import { localePath, useLang } from "../i18n";
 import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
 import { HOME, type StartingPoint } from "../locales/home";
-import type { EntryCall } from "../calls";
+import type { EntryCall, Fee } from "../calls";
+import { CALLS, feeLine } from "../locales/calls";
 import { METER } from "../locales/meter";
 import {
   RESULTS,
   appliedLine,
   failureText,
+  rankingNote,
   ruledOutLine,
   unstatedText,
   warningText,
@@ -24,7 +26,9 @@ import {
   type Budget,
   type Conditions,
   type Failure,
+  type RankingNote,
 } from "../locales/results";
+import { tierName } from "../locales/tiers";
 import { JOURNALS_PATH } from "../site";
 
 const RelatedCalls = lazy(() => import("./CallsResults").then((m) => ({ default: m.RelatedCalls })));
@@ -71,6 +75,12 @@ export interface Candidate {
   // Absent from a server older than 2026-12-23.
   slug?: string;
   publication_status?: "dormant" | "paused" | null;
+  // The fee as the calls page and the venue's own page give it. This and the
+  // next two are absent from a server older than 2026-12-25.
+  fee?: Fee;
+  wants_open_access?: boolean;
+  /** The budget is enough only with a waiver, an agreement or an exemption. */
+  needs_waiver?: boolean;
   warnings?: { code: string; text: string }[];
 }
 
@@ -88,6 +98,8 @@ export interface SearchState {
   candidates: Candidate[] | null;
   leftOutForLanguage: LeftOut | null;
   leftOut: { reason: string; count: number }[];
+  /** What to know before trusting the order; empty from an older server. */
+  notes: RankingNote[];
   /** Ids of a few open calls on the subject; null from a server that sends none. */
   calls: string[] | null;
   /** What the entries of the recommended venues record. */
@@ -321,17 +333,14 @@ function CandidateCard({ c }: { c: Candidate }) {
     <li className="candidate-card">
       <button type="button" className="candidate-header" onClick={() => setOpen(!isOpen)} aria-expanded={isOpen}>
         <span className="candidate-name">
-          <span className={`tier-badge ${tierClass(c.tier)}`}>{c.tier}</span>
+          <span className={`tier-badge ${tierClass(c.tier)}`}>{tierName(c.tier, lang)}</span>
           {c.disputes?.length > 0 && <span className="tier-badge tier-disputed">{m.disputedTag}</span>}
           {c.publication_status && <span className="tier-badge tier-disputed">{r[c.publication_status]}</span>}
-          {reason ? (
-            <span>
-              {c.name}
-              <span className="entry-tier topic-reason">{m.topicReason[reason]}</span>
-            </span>
-          ) : (
-            c.name
-          )}
+          <span>
+            {c.name}
+            {reason && <span className="entry-tier topic-reason">{m.topicReason[reason]}</span>}
+            {c.fee && <span className="entry-tier candidate-fee">{feeLine(c.fee, !!c.wants_open_access, !!c.needs_waiver, lang)}</span>}
+          </span>
           {c.language_class && languageLabel(c.language_class, lang) && (
             <span className="entry-tier">
               {" "}
@@ -372,6 +381,8 @@ function CandidateCard({ c }: { c: Candidate }) {
               ))}
             </ul>
           )}
+          {/* Where no fee is on record the warning above says so, with the entry's words. */}
+          {c.fee && !c.warnings?.some((w) => w.code === "fee_unread") && <p className="candidate-identity">{CALLS[lang].feeDetail(c.fee)}</p>}
           {(c.publisher || c.issn || c.url) && (
             <p className="candidate-identity">
               {c.publisher}
@@ -425,6 +436,11 @@ function CandidatesPanel({ search }: { search: SearchState }) {
     <div className="panel">
       <h2>{nothingMatches ? m.nothingMatchesHeading : m.candidatesHeading(candidates.length)}</h2>
       {nothingMatches && <p className="topic-none">{m.nothingMatchesNote}</p>}
+      {search.notes.map((note) => (
+        <p key={note.code} className="topic-none">
+          {rankingNote(note, lang)}
+        </p>
+      ))}
       {ruledOut && <p className="no-evidence">{ruledOut}</p>}
       {!!search.leftOutForLanguage?.count && <p className="no-evidence">{leftOutLine(search.leftOutForLanguage, lang)}</p>}
       {search.start === "direction" ? (

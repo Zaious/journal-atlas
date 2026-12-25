@@ -28,6 +28,7 @@ License: MIT
 from __future__ import annotations
 
 import collections
+import functools
 import re
 import sys
 from pathlib import Path
@@ -180,6 +181,156 @@ def notice(content: str, evidence: Optional[list] = None) -> Optional[dict]:
             evidence.append(("silent", _SILENT.search(said).group()))
         return {"kind": "silent"}
     return writing_row(section)
+
+
+# "([source](URL), read 2026-12-22)": the note that says where a value is from.
+SOURCE_NOTE = re.compile(
+    r"\s*\((?:sources?:?\s*)?((?:\[[^\]]+\]\([^)\s]+\)[\s,;]*(?:and\s+)?)+)(?:,?\s*(?:both\s+)?read\s+(\d{4}-\d{2}-\d{2}))?\)", re.I)
+# How a page was opened: a note for maintainers, not a fact about the venue.
+_READ_HOW = re.compile(r"(?<=read) in (?:a|the) real browser(?: session)?", re.I)
+
+
+def plain(value: str, limit: int | None = 300) -> str:
+    """Markdown cell -> short plain text: source notes, URLs and emphasis
+    dropped (source_links() has them), other link text kept. A long value is
+    cut where a sentence or clause ends, so that no half statement is shown."""
+    v = SOURCE_NOTE.sub("", _READ_HOW.sub("", value))
+    v = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", v)
+    v = re.sub(r"<br\s*/?>", " ", v)
+    v = re.sub(r"https?://[^\s()]+(?:\([^\s()]*\)[^\s()]*)*", "", v)  # not the ")" after it
+    v = re.sub(r"[*_`]", "", v)
+    v = re.sub(r"\(\s*(?:sources?\s*)?[,;:]?\s*(?:read\s+\d{4}-\d{2}-\d{2})?\s*\)", "", v)
+    # What an address leaves behind: "(, read 2026-11-23)", "2026-11-23:)".
+    v = re.sub(r"\(\s*[,;:]\s*", "(", re.sub(r"[\s,;:]+\)", ")", v))
+    v = re.sub(r";(?:\s*,)+", ",", re.sub(r"(?<!\.)\.\.(?!\.)", ".", v))
+    v = re.sub(r"\(\s+", "(", re.sub(r"\s+([).,;])", r"\1", v))
+    v = re.sub(r"\s+", " ", v).strip(" ;,—-")
+    if limit and len(v) > limit:
+        ends = [m.end() for m in re.finditer(r"[.;](?=\s)", v[:limit]) if m.end() >= 60
+                and v[:m.end()].count("(") == v[:m.end()].count(")")]
+        v = (v[: ends[-1]].rstrip(";") if ends else v[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:(")) + " …"
+    return v
+
+
+# ---------- the words that carry the answer ----------
+
+# A ban in words that fit_score.py does not read, in an entry whose Leniency row says 1. Only to find the sentence.
+_BAN_WIDER = re.compile(
+    r"\b(?:does|do|will) not (?:consider|accept|publish)\b[^.;]*\b(?:AI|artificial intelligence)\b|\bcannot consider\b[^;]*\bartificial intelligence\b"
+    r"|\b(?:prohibits?|forbids?|bans?) (?:AI|generative|the use of)|\bAI tools are prohibited for authorship\b"
+    r"|\bnot (?:been )?(?:produced|generated)\b[^.;]*\b(?:AI|artificial)|\bnot permitted in preparing submissions\b"
+    r"|\bAI must not be used to write\b|\bNot allowed: AI writing\b", re.I)
+# What an entry says about itself: how it was rated, or what it said before.
+_ABOUT_THE_ENTRY = re.compile(r"\bprevious version\b|\bleniency\b", re.I)
+
+_CITED = re.compile(r"\((?=[^()]*(?:https?://|\]\())(?:[^()]|\((?:[^()]|\([^()]*\))*\))*\)")
+_SENTENCE_END = re.compile(r"(?<=\.)(?<!e\.g\.)(?<!i\.e\.)(?<!incl\.)(?<!etc\.)(?<!vs\.)\s+(?=[^a-z])")
+_CLAUSE_END = re.compile(r"(?<=[.;])(?<!e\.g\.)(?<!i\.e\.)(?<!incl\.)\s+")
+
+
+def _raw_cell(section: str, label: str) -> str:
+    """The first filled cell of a row as it stands in the entry, with its links."""
+    for m in re.finditer(rf"^\|\s*\**\s*(?:{label})[^|\n]*\|([^|\n]*)\|", section, re.IGNORECASE | re.MULTILINE):
+        if not fit_score._TEMPLATE_CELL.fullmatch(m.group(1)) and fit_score._drop_source_notes(m.group(1)):
+            return m.group(1).strip()
+    return ""
+
+
+def _limit_in(text: str, rule: str) -> bool:
+    """Whether these words alone give the limit that fit_score.py read in the entry."""
+    kept = " ".join(c for c in re.split(r"(?<=[.;])\s", text) if not fit_score._NOT_ABOUT_THE_AUTHORS_TEXT.search(c))
+    return bool({"banned": fit_score._AI_TEXT_BANNED, "editing_only": fit_score._AI_EDITING_ONLY, "limited": fit_score._AI_TEXT_LIMITED}[rule].search(kept))
+
+
+def _carries(rule: Optional[str], said: Optional[dict]):
+    """The test for a stretch of text: does it hold the rule that the answer rests on?"""
+    if rule:
+        return lambda text: _limit_in(text, rule) or (rule == "banned" and bool(_BAN_WIDER.search(text)))
+    if said and said["kind"] == "disclose":
+        whose = {"journal": "venue", "conference": "venue", "publisher": "publisher"}.get(said["by"])
+        return lambda text: any(whose in (None, w) or w == "cited" for w, _ in disclosure(text))
+    if said and said["kind"] == "silent":
+        return lambda text: bool(_SILENT.search(text))
+    return None
+
+
+@functools.lru_cache(maxsize=None)
+def supporting_text(content: str, limit: int = 300) -> Optional[dict]:
+    """The part of the entry that the answer on AI rests on, in the entry's own words and with its links.
+
+    {"text", "before", "after"}: the last two say whether something was left out
+    in front or behind. A summary that fits is given whole. In a longer one the
+    sentence with the rule is given, whole where it fits, and what stands around
+    it as far as there is room. Words are left out only between sentences and clauses."""
+    section = fit_score._extract_subsection(content, "AI Policy") or ""
+    summary = _raw_cell(section, r"Summary\b")
+    rule = fit_score._extract_ai_text_rule(content)
+    test = _carries(rule, notice(content))
+    cells = [re.split(r"\s*\bOlder copy\b", summary)[0]]
+    if test:
+        cells += [cell for label in (r"Explicit permission gate\b", r"Leniency\b", r"Has journal-specific AI policy") if (cell := _raw_cell(section, label))]
+    cited: list[str] = []
+
+    def mask(m: re.Match) -> str:
+        cited.append(m.group())
+        return f"({len(cited) - 1}\x00)"
+
+    def restore(text: str) -> str:
+        return re.sub(r"\((\d+)\x00\)", lambda m: cited[int(m.group(1))], text)
+
+    def size(text: str) -> int:
+        return len(fit_score._drop_source_notes(restore(text)))
+
+    def bare(text: str) -> str:
+        return fit_score._drop_source_notes(restore(text))
+
+    cells = [_CITED.sub(mask, cell) for cell in cells]
+    for number, cell in enumerate(cells):
+        if not cell or (test and not test(bare(cell))):
+            continue
+        if size(cell) <= limit and not (test and _ABOUT_THE_ENTRY.search(bare(cell))):
+            return {"text": restore(cell), "before": False, "after": number == 0 and cells[0] != _CITED.sub(mask, summary) and "Older copy" in summary}
+        # (start, end) of every clause, and the number of its sentence.
+        clauses, at = [], 0
+        for n, sentence in enumerate(_split_at(_SENTENCE_END, cell)):
+            for clause in _split_at(_CLAUSE_END, sentence):
+                clauses.append((at, at + len(clause), n))
+                at += len(clause)
+        text = lambda a, b: cell[clauses[a][0]:clauses[b][1]].strip()  # noqa: E731
+        a = b = 0
+        if test:
+            # The shortest run of clauses that holds the rule by itself; the first of them when there are several.
+            runs = ((i, i + width) for width in range(len(clauses)) for i in range(len(clauses) - width))
+            holding = [run for run in runs if test(bare(text(*run)))]
+            a, b = next((run for run in holding if not _ABOUT_THE_ENTRY.search(bare(text(*run)))), holding[0])
+        # The rest of the sentence, from its start: "Publisher-wide (Wiley):" says whose rule it is.
+        first = min(i for i, c in enumerate(clauses) if c[2] == clauses[a][2])
+        for i in range(first, a):
+            if size(text(i, b)) <= limit:
+                a = i
+                break
+        grown = True
+        while grown:
+            grown = False
+            for x, y in ((a, b + 1), (a - 1, b)):
+                if x >= first and y < len(clauses) and size(text(x, y)) <= limit and not _ABOUT_THE_ENTRY.search(bare(text(x, y))):
+                    a, b, grown = x, y, True
+                    break
+        return {"text": restore(text(a, b)), "before": a > 0, "after": b < len(clauses) - 1 or (number == 0 and "Older copy" in summary)}
+    return None
+
+
+def supporting_words(content: str) -> Optional[str]:
+    """supporting_text() as plain text, with "…" where something was left out."""
+    found = supporting_text(content)
+    words = plain(found["text"], None) if found else ""
+    return f"{'… ' if found['before'] else ''}{words}{' …' if found['after'] else ''}" if words else None
+
+
+def _split_at(pattern: re.Pattern, text: str) -> list[str]:
+    """`text` cut after each match; joined again the parts are `text`."""
+    ends = [m.end() for m in pattern.finditer(text)]
+    return [text[a:b] for a, b in zip([0, *ends], [*ends, len(text)]) if text[a:b]]
 
 
 def main() -> int:

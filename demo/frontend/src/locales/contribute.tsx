@@ -101,7 +101,7 @@ export const CONTRIBUTE: Record<Lang, ContributeText> = {
     venueHint: "它的名稱，或它在本站頁面的網址。",
     message: "你想告訴我們的事",
     messageHint: {
-      experience: "例如：第一次決定花了多久、審稿人要求了什麼、編輯如何處理。",
+      experience: "例如：第一次審查結果等了多久、審稿人要求了什麼、編輯如何處理。",
       correction: "條目現在怎麼寫，正確的應該是什麼。",
       new_venue: "它的名稱、領域，以及為什麼該收錄。",
       other: "任何關於知識庫或本站的事。",

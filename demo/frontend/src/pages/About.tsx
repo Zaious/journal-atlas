@@ -163,7 +163,8 @@ export default function About() {
         <p>
           Corrections and contributions go through GitHub issues, in public, so a
           correction helps the next reader too.
-          {SITE.contact.email && " If you do not use GitHub, write to the project mailbox below."}
+          Without an account, use the <a href="/contribute/">contribution form</a>.
+          {SITE.contact.email && " You can also write to the project mailbox below."}
         </p>
         <ul>
           <li>
