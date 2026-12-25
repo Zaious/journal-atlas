@@ -238,7 +238,9 @@ def _fallbacks(path: Path, content: str) -> list[Fallback]:
 
 
 def read_entry(path: Path) -> Entry:
-    content = path.read_text(encoding="utf-8")
+    # As the rendered page shows it: this text goes into prompts, and a reviewer
+    # of an entry reads the page.
+    content = fit_score.visible_text(path.read_text(encoding="utf-8"))
     try:
         data, parsed = fit_score.parse_journal_file(path), True
     except Exception:

@@ -9,6 +9,7 @@ somewhere nobody looks; and /api/health shows a count, never content.
 
 from __future__ import annotations
 
+import asyncio
 import json
 import re
 import sys
@@ -23,6 +24,7 @@ import contribute  # noqa: E402
 import main  # noqa: E402
 import review_contributions  # noqa: E402
 
+GUIDE = Path(__file__).resolve().parents[2] / "DEPLOY_SERVER.md"
 UA = "Mozilla/5.0 UNIQUE-AGENT-7731"
 ADDR = "203.0.113.77"
 
@@ -44,6 +46,7 @@ def contrib(tmp_path, monkeypatch):
     monkeypatch.setenv("TRUST_PROXY", "1")
     monkeypatch.setattr(main, "CONTRIB_LIMITER", contribute.ClientLimiter(per_hour=5, per_day=20))
     monkeypatch.setattr(main, "CONTRIB_STORE", contribute.Store(global_per_day=300, max_bytes=50 * 1024 * 1024))
+    monkeypatch.setattr(main, "CONTRIB_NUMBERS", contribute.QueueNumbers())
     monkeypatch.setattr(main, "PROVIDER", None)
     client = TestClient(main.app)
     return client, root
@@ -140,9 +143,73 @@ def test_health_says_how_long_the_oldest_has_waited(contrib):
     (root / "suspect").mkdir()
     old = {"id": "c-old", "received": "2020-01-01T00:00:00Z", "message": "x"}
     (root / "suspect" / "2020-01-01.jsonl").write_text(json.dumps(old) + "\n", encoding="utf-8")
+    main.CONTRIB_NUMBERS.forget()  # written past the API, as the review script does
     assert client.get("/api/health").json()["contributions_oldest_days"] > 2000
     assert review_contributions.main(["--dir", str(root), "verdict", "c-old", "reject"]) == 0
+    main.CONTRIB_NUMBERS.forget()
     assert client.get("/api/health").json()["contributions_oldest_days"] == 0
+
+
+def count_readings(monkeypatch) -> list:
+    readings, real = [], contribute.pending
+    monkeypatch.setattr(contribute, "pending", lambda *a: readings.append(1) or real(*a))
+    return readings
+
+
+def test_health_reads_the_queue_once_a_minute(contrib, monkeypatch):
+    client, root = contrib
+    post(client, VALID)
+    readings = count_readings(monkeypatch)
+    first = client.get("/api/health").json()
+    once = len(readings)
+    assert once and first["contributions_pending"] == 1
+    for _ in range(5):
+        assert client.get("/api/health").json()["contributions_pending"] == 1
+    assert len(readings) == once
+    # A new submission shows at once; what the review script changes, a minute later.
+    post(client, {**VALID, "message": "second"})
+    assert client.get("/api/health").json()["contributions_pending"] == 2
+    for path in root.glob("*.jsonl"):
+        path.unlink()
+    assert client.get("/api/health").json()["contributions_pending"] == 2
+    monkeypatch.setattr(contribute.QueueNumbers, "KEEP_SECONDS", 0)
+    assert client.get("/api/health").json()["contributions_pending"] == 0
+
+
+def test_those_who_ask_together_share_one_reading(contrib, monkeypatch):
+    client, root = contrib
+    post(client, VALID)
+    readings = count_readings(monkeypatch)
+
+    async def ask():
+        return await asyncio.gather(*(main.health() for _ in range(20)))
+    answers = asyncio.run(ask())
+    assert {a["contributions_pending"] for a in answers} == {1}
+    assert len(readings) == 3  # the count, and the oldest in both folders
+
+
+@pytest.mark.parametrize("kind", ["text/plain", "text/plain; charset=utf-8", "application/x-www-form-urlencoded",
+                                  "multipart/form-data; boundary=x", "text/plain; note=application/json", None])
+def test_only_json_is_accepted(contrib, kind):
+    client, root = contrib
+    r = client.post("/api/contribute", content=json.dumps(VALID).encode(), headers={"content-type": kind} if kind else {})
+    assert r.status_code == 415 and "application/json" in r.json()["message"]
+    assert stored(root) == []
+    # Nothing is counted against the sender either.
+    assert not main.CONTRIB_LIMITER._clients
+
+
+@pytest.mark.parametrize("kind", ["application/json", "application/json; charset=utf-8", "Application/JSON"])
+def test_json_is_accepted_however_it_is_written(contrib, kind):
+    client, root = contrib
+    r = client.post("/api/contribute", content=json.dumps(VALID).encode(), headers={"content-type": kind})
+    assert r.status_code == 202 and len(stored(root)) == 1
+
+
+def test_the_form_on_the_site_sends_json():
+    form = Path(__file__).resolve().parents[2] / "frontend" / "src" / "components" / "ContributeForm.tsx"
+    call = form.read_text(encoding="utf-8").split("/api/contribute`, {")[1].split("body:")[0]
+    assert '"Content-Type": "application/json"' in call
 
 
 def test_no_user_agent_is_needed(contrib):
@@ -301,8 +368,14 @@ def test_a_daily_purge_keeps_the_ninety_day_promise(tmp_path, monkeypatch):
 
 
 def test_the_deployment_guide_runs_the_purge_every_day():
-    guide = (Path(__file__).resolve().parents[2] / "DEPLOY_OUTPOST.md").read_text(encoding="utf-8")
-    assert re.search(r"^\d+ \d+ \* \* \* \S+ .*review_contributions\.py .*purge", guide, re.M)
+    assert re.search(r"^\d+ \d+ \* \* \* \S+ .*review_contributions\.py .*purge", GUIDE.read_text(encoding="utf-8"), re.M)
+
+
+def test_the_deployment_guide_names_only_example_machines():
+    text = GUIDE.read_text(encoding="utf-8")
+    assert set(re.findall(r"\b\d{1,3}(?:\.\d{1,3}){3}\b", text)) == {"127.0.0.1"}
+    assert set(re.findall(r"https?://([^/\s`)]+)", text)) == {"api.example.org", "www.example.org"}
+    assert not re.search(r"\b[A-Z]:[\\/]", text)
 
 
 def test_research_use_is_separate_optional_and_only_for_an_experience(contrib):

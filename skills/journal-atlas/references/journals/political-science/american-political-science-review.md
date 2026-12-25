@@ -252,6 +252,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **OPSEC compatibility** | Double-anonymized with an anonymous manuscript file; acknowledgments, author-identifying links and redacted self-citations are not allowed (third-person self-citation required) (https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/submitting-your-materials, retrieved 2026-11-23). Preprints may be posted at any time (open-access-options page), which can reveal an author's identity |
 | **AI use** | Declaration required for generative use that produces text or images or analyses data; AI cannot be an author (preparing-your-materials page, retrieved 2026-11-23) |
 | **Open access and cost** | Hybrid; Gold OA APC GBP 2,610 or USD 3,655; many institutional agreements cover it (fees-and-pricing and open-access-options pages, retrieved 2026-11-23). Non-OA route: no submission fee was found on the pages read |
+| **Submission cap** | From January 2027 each author may make three new submissions per calendar year, coauthored ones included; further ones that year are desk-rejected and cannot be resubmitted ([source](https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Reviewing obligation** | Authors are expected to review for the journal in turn; authors who repeatedly fail to provide invited reviews may be desk-rejected, and the incoming editors say they may refuse submissions from authors who decline two reviews when clearly qualified (review-process page; Notes from the Editors) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -329,6 +330,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Data and code**: quantitative reproduction materials must be deposited in the APSR Dataverse after conditional acceptance, with an explanation if data cannot be shared (Data transparency requirement; research-transparency page).
 - **Reference accuracy**: a reference that corresponds to no published work leads to desk rejection without resubmission (preparing-your-materials page, "References").
 - **Prior rejection**: a previously rejected paper is not reviewed again unless resubmission was invited or the empirics or theory are entirely new (preparing-your-materials page).
+- **Submission cap**: from January 2027, three new submissions per author per calendar year, coauthored papers included; anything above that is desk-rejected without a chance to resubmit (Practical Concerns).
 - **AI use**: undeclared generative use for text, images or data analysis breaches the journal's AI section (AI Policy).
 
 ### Soft Tax
@@ -376,3 +378,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | CiteScore and SJR value added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Submission cap from January 2027 added from the journal's instructions. | @Zaious (AI-assisted) |

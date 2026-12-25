@@ -107,7 +107,7 @@
 |--------|--------|
 | **Model** | Full OA ([source](https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax ([source](https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/information/author-instructions/fees-and-pricing), read 2026-12-22) |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Agreements between Cambridge and the corresponding author's institution cover the full fee in most cases; Cambridge's Open Equity Initiative pays for corresponding authors from over 100 low- and middle-income countries; any other corresponding author of a research article can request a discount or a full waiver after acceptance ([source](https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/information/journal-policies/open-access-options), read 2026-12-25) |
 
 ---
 
@@ -116,8 +116,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
-| **Word limit negotiability** | *(pending)* |
+| **Word limit** | Articles normally under 10,000 words, including footnotes and references; discussion notes 3,000 words ([source](https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/information/author-instructions/preparing-your-materials), read 2026-12-25) |
+| **Word limit negotiability** | Longer papers may be considered if they evidently need the length ([source](https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
@@ -250,3 +250,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit, agreements and fee waivers added. | @Zaious (AI-assisted) |

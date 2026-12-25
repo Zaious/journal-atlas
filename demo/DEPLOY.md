@@ -29,7 +29,8 @@ Caddy or nginx, Fly.io, Render, Railway. It needs roughly 512 MB. The corpus
 ships in the repo. A persistent directory is optional and worth having: set
 `USAGE_FILE` to a path in it, and the daily totals, the global request count and
 the model's last success and failure survive a restart; contributions are only
-accepted with it (see [DEPLOY_OUTPOST.md](DEPLOY_OUTPOST.md#contributions-queue-apicontribute)).
+accepted with it (see [DEPLOY_SERVER.md](DEPLOY_SERVER.md#contributions-queue-apicontribute)). That guide has
+the steps for a server of your own.
 
 ```sh
 python -m venv .venv && .venv/bin/pip install -r demo/backend/requirements.txt

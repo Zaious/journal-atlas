@@ -221,3 +221,25 @@ def test_a_charge_on_every_page_with_a_dearer_rate_beyond_is_owed():
     (charge,), _ = fit_score.read_charges(
         "### Open Access\n\n| **Page charge** | USD 15 a page; USD 100 for each page beyond 40 |\n")
     assert charge.due and fit_score.check_charges(fit_score.Paper(apc_budget=0), {"charges": (charge,)})[0]
+
+
+@pytest.mark.parametrize("cell,note", [
+    ("USD 200 for each page over 12 formatted pages of a regular paper; mandatory, with or without open access",
+     "no page charge up to 12 pages, then USD 200 for each page beyond"),
+    ("USD 220 for each page over 10 (regular paper), 5 (technical correspondence) or 15 (survey paper). A separate "
+     "USD 110 per printed page is requested after acceptance and is voluntary",
+     "no page charge within the page limit; above it: USD 220 for each page over 10 (regular paper), 5 (technical "
+     "correspondence) or 15 (survey paper)."),
+    ("USD 200 for each page over 10 (full papers), 15 (survey), imposed if the voluntary page charge is not paid; that "
+     "voluntary charge is USD 110 per printed page",
+     "no page charge within the page limit; above it: USD 200 for each page over 10 (full papers), 15 (survey), imposed "
+     "if the voluntary page charge is not paid")])
+def test_the_row_over_length_page_charge_is_a_note(cell, note):
+    charges, status = fit_score.read_charges(f"### Open Access\n\n| **Over-length page charge** | {cell} |\n")
+    assert status is None and not any(c.due for c in charges)
+    assert fit_score.check_charges(fit_score.Paper(apc_budget=0), {"charges": charges}) == (None, [note])
+
+
+def test_a_voluntary_charge_is_not_owed():
+    assert fit_score.read_charges("### Open Access\n\n| **Page charge** | USD 110 per printed page, voluntary |\n")[0] == ()
+    assert fit_score.read_charges("### Open Access\n\n| **Optional page charge** | USD 830 for a Letter |\n")[0] == ()

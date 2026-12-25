@@ -63,7 +63,7 @@
 |--------|--------|
 | **Schedule** | Quarterly: March, June, September, December (https://www.harvardeducationalreview.org/page/about). Online-only from Spring 2026, volume 96 issue 1 (https://www.harvardeducationalreview.org/page/subscriber-FAQ). Retrieved 2026-11-23 |
 | **Articles per year (approx.)** | OpenAlex records dated 2021-11-23 to 2026-11-23, by publication year: 2022 = 40, 2023 = 38, 2024 = 43, 2025 = 39, 2026 = 26 (partial), 2021 = 8 (partial). Crossref lists 185 journal-article DOIs for the same window (https://api.crossref.org/works?filter=issn:1943-5045,from-pub-date:2021-11-23) with 2022 = 40, 2023 = 38, 2024 = 43, 2025 = 39, 2026 = 25, agreeing with OpenAlex for 2022-2025. Work types in OpenAlex for the window (194 records): 148 articles, 41 book reviews, 4 editorials, 1 erratum. The scaffold's "416 articles per year" divided all-time works by five and is not used. Retrieved 2026-11-23 |
-| **Special issues?** | Yes, at least one open: a call for abstracts (250 words, due 2027-01-01) and manuscripts (due 2027-02-15) for a special issue on disability and special education (https://www.harvardeducationalreview.org/content/call-abstracts-and-manuscripts), retrieved 2026-11-23 |
+| **Special issues?** | 1 open call: Disability and special education (abstracts of 250 words by 1 January 2027; manuscripts by 15 February 2027) ([source](https://www.harvardeducationalreview.org/content/call-abstracts-and-manuscripts), read 2026-12-25) |
 
 ---
 
@@ -179,7 +179,7 @@
 - **Mandatory framing?** Three stated expectations in the guidelines (https://www.harvardeducationalreview.org/page/guidelines-for-authors, retrieved 2026-11-23): the questions must be relevant to education and carry implications for broader educational problems; the manuscript must state its theoretical or practical contribution and who benefits; and the writing must suit a generalist readership, in clear language without technical jargon.
 - **What kind of engagement?** Authors are encouraged across all submissions to discuss how their identity and positionality may have shaped the agenda, methods, data analysis and findings (guidelines page). The publication criteria add that a manuscript should push theory in a new direction, fill a gap or bring a new perspective.
 - **Article types and their expected shape**: Research Articles should contain background or framework, literature review, methods, findings and analysis, and discussion; Essays need an argument that advances or synthesises rather than summarises; Voices pieces rest on the author's voice and grounding in practice (guidelines page). Up to 9,000 words with a 250-word abstract (guidelines page).
-- **Current call**: special issue on disability and special education, seeking historical, critical and disability-led work; abstracts of 250 words due 2027-01-01 and manuscripts due 2027-02-15 (https://www.harvardeducationalreview.org/content/call-abstracts-and-manuscripts).
+- **Special-issue call for early 2027**: disability and special education, seeking historical, critical and disability-led work; abstracts of 250 words due 2027-01-01 and manuscripts due 2027-02-15 (https://www.harvardeducationalreview.org/content/call-abstracts-and-manuscripts).
 - **Consequences of ignoring it**: the guidelines state that over-length manuscripts may be returned and that manuscripts with non-APA references are returned (guidelines page). No source states what happens to out-of-scope submissions, and no desk-rejection data exists (SciRev 0 reviews: https://scirev.org/reviews/harvard-educational-review/).
 
 ### Methodological Preferences
@@ -248,7 +248,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **OPSEC compatibility** | Manuscripts must be anonymised in text and file name, with no title page; the AI-use disclosure is uploaded as a separate anonymised document; authors must remove the manuscript from public websites before submission, so a public preprint conflicts with the stated rule (guidelines page) |
 | **AI use** | Disclosure required for all uses; text production and data or image creation prohibited; details in the AI Policy table (https://www.harvardeducationalreview.org/page/guidelines-for-authors) |
 | **Open access and cost** | Subscription and online-only; no submission fee listed on the portal page read; open-access route and any fee not found (https://www.harvardeducationalreview.org/page/subscribe) |
-| **Submission windows** | Open calls for research, essays and Voices re-opened on 2025-11-01 (https://www.harvardeducationalreview.org/page/announcements). The invitation process is paused from 2026-06-04 and resumes on 2027-01-11, the date on the announcements page (read 2026-12-22); the guidelines page still gives 2026-10-05, now past. Open-call submissions continue during the pause |
+| **Submission windows** | Open calls for research, essays and Voices re-opened on 2025-11-01 (https://www.harvardeducationalreview.org/page/announcements). The invitation process is paused from 2026-06-04 to 2027-01-11, the date on the announcements page (read 2026-12-22); the guidelines page still gives 2026-10-05, now past. The pause does not touch open-call submissions |
 | **Simultaneous submission** | Manuscripts must not be under consideration elsewhere or already published (guidelines page) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -309,7 +309,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Time**: the journal's own pages give 12 to 16 weeks for stage one and as much again for stage two, or 6 to 10 plus about 12 weeks with a stated volume delay, or currently up to 14 weeks plus 12 on the FAQ page (Review Cycle Time). The stated figures differ, and no total is given; the FAQ also says publication typically follows acceptance by about 6 months.
 - **Feedback**: stage-one rejections receive no detailed comments (Peer Review), so a rejection may carry no usable guidance.
 - **Generalist register**: the guidelines require jargon-free writing for a generalist audience and encourage positionality statements (Framing Requirements; Voice & Style); work written for a specialist subfield needs rewriting for this register.
-- **Open submission windows**: invitations are paused until 2027-01-11 (Practical Concerns); open-call submission continues.
+- **Open submission windows**: invitations are paused from 2026-06-04 to 2027-01-11 (Practical Concerns); open-call submission is not affected.
 - **Access to the published version**: subscription, online-only; public posting of the full text is not allowed (Open Access; Preprint Policy).
 
 ### Best Suited For
@@ -351,3 +351,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-22 | Data audit: submission status corrected. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special-issue call read again and written with both its dates; the pause for invitations given with its start and end. | @Zaious (AI-assisted) |

@@ -72,7 +72,7 @@ Free plan use `--max-files 5` with `bundle_for_upload.py`.
 | `import_openalex.py` | Draft a new entry from OpenAlex. Needs `pyalex` and the network | `--issn 0144-929X --field hci --dry-run` |
 | `update_metrics.py` | Refresh h-index, 2-year citedness, i10-index and works count from OpenAlex; shows the changes unless told to write them. Dates the refresh in "Metrics refreshed" and never changes "Last verified". Needs `pyalex` and the network | `--field psychology --apply` |
 | `validate_structure.py` | Check that entries follow the template; fails when there is nothing to check. Runs in CI | (none: checks everything) |
-| `lint_content.py` | Checks beyond structure: high scores without a citation, placeholders in Sourced entries, missing `signal_quality`; and, in every tracked file, paths on somebody's own drive. Runs in CI against a known list | (none) |
+| `lint_content.py` | Checks beyond structure: high scores without a citation, placeholders in Sourced entries, missing `signal_quality`, text that the rendered page hides; and, in every tracked file, paths on somebody's own drive. Runs in CI against a known list | (none) |
 | `sync_counts.py` | Write the current numbers of entries into the documents | `--check` |
 | `check_docs.py` | Check the documentation: links, headings, counts, and that the English and Chinese versions match. `--expired-calls` lists calls for papers whose deadline has passed; `--monthly-report` adds old entries and dead links. Runs in CI | (none) |
 | `build_topic_words.py` | Rebuild `references/topic_words.json`, which turns ordinary words into topic names. Run it after adding entries. Needs the network, or a saved list of topics as its argument | (none) |

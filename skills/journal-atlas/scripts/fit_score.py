@@ -382,10 +382,21 @@ def publication_status(content: str, today: Optional[date] = None) -> tuple[Opti
     uncertain = re.match(r"uncertain\W+(.+)", text, re.I)
     if uncertain:
         return DORMANT, "its future is uncertain: " + re.sub(r"\s*\(\[[^\]]+\]\([^)]+\)[^)]*\)|\*", "", uncertain.group(1)).strip()
-    if not re.match(r"appears to have ceased", text, re.I):
+    if not re.match(r"(?:appears to have )?ceased", text, re.I):
         return DORMANT, DORMANT_NOTE
     after = re.search(r"live submission target\*\*\.\s*(.*?)\s*(?:If this is an OpenAlex|$)", text)
     return CEASED, (after.group(1).replace("*", "") if after else None) or None
+
+
+# Text that a rendered page does not show. A comment that is never closed hides
+# everything after it. Joiners (U+200C, U+200D) stay: some scripts need them.
+HTML_COMMENT = re.compile(r"<!--(.*?)(?:-->|\Z)", re.S)
+INVISIBLE = re.compile("[\u00ad\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f\ufeff\U000e0000-\U000e007f]")
+
+
+def visible_text(content: str) -> str:
+    """An entry as a reader of the rendered page sees it."""
+    return INVISIBLE.sub("", HTML_COMMENT.sub("", content))
 
 
 def parse_journal_file(path: Path) -> dict[str, Any]:
@@ -398,7 +409,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
     TODO: This parser is regex-based and brittle. Once seed data lands,
     replace with a proper structured markdown parser.
     """
-    content = path.read_text(encoding="utf-8")
+    content = visible_text(path.read_text(encoding="utf-8"))
 
     name = _extract_h1(content) or path.stem
 
@@ -1027,10 +1038,13 @@ _ONLY_SOMETIMES = re.compile(
     r"romanis\w+|editing|translation|proof)\b", re.IGNORECASE)
 
 
+OVER_LENGTH = "over-length page charge"
+
+
 @dataclass(frozen=True)
 class Charge:
     """Money an author may owe beside the open access fee."""
-    kind: str  # "submission fee", "publication fee", "page charge", "colour charge", "other charge"
+    kind: str  # "submission fee", "publication fee", "page charge", "colour charge", "other charge", OVER_LENGTH
     applies: str
     text: str  # what the entry says, shortened
     currency: Optional[str] = None  # ISO code; None when no amount was read
@@ -1057,6 +1071,8 @@ class Charge:
             if self.free_pages and self.low is not None:
                 return (f"no page charge up to {self.free_pages} pages, then {self.currency} {self.low:,} "
                         "for each page beyond")
+            if self.kind == OVER_LENGTH:
+                return f"no page charge within the page limit; above it: {self.text}"
             return f"may charge in some cases: {self.text}"
         if self.applies == CHARGE_UNREAD:
             return f"may charge a {self.kind}: {self.text}"
@@ -1102,7 +1118,10 @@ def _charge(kind: str, cell: str, applies: Optional[str] = None, per_page: bool 
         applies = CHARGE_UNREAD
     values = amounts.get(code or "", [])
     beyond = _PAGES_BEYOND.findall(cell)
-    free_pages = int(beyond[0]) if applies == CHARGE_CONDITIONAL and len(beyond) == len(values) == 1 else None
+    # "over 10 (full papers), 15 (survey)": more than one limit, so the entry's words are shown.
+    one_limit = len(beyond) == len(values) == 1 and not re.search(
+        r"\bover \d+\b.*(?:\bover\b|,|\bor\b) \d+ (?:\(|for a )", cell, re.IGNORECASE)
+    free_pages = int(beyond[0]) if applies == CHARGE_CONDITIONAL and one_limit else None
     return Charge(kind, applies, shorten(cell, 200), code, min(values, default=None),
                   max(values, default=None), per_page, free_pages)
 
@@ -1122,6 +1141,16 @@ def _only_beyond_a_length(cell: str) -> bool:
     return bool(priced) and all(_PAGES_BEYOND.search(c) for c in priced)
 
 
+def _without_voluntary(cell: str) -> str:
+    """The cell without the clauses that price a charge nobody has to pay. "USD 200
+    for each page over 10, imposed if the voluntary charge is not paid" stays:
+    its price is the compulsory one."""
+    clauses = [c for c in re.split(r"(?<=[.;])\s", cell)
+               if not (_MONEY.search(c) and re.search(r"\b(?:voluntary|optional)\b", c, re.IGNORECASE)
+                       and not _PAGES_BEYOND.search(c))]
+    return " ".join(clauses).rstrip(" ;")
+
+
 _EVERY_PAPER = re.compile(r"every accepted (?:manuscript|paper|article)", re.IGNORECASE)
 _AT_SUBMISSION = re.compile(r"submission fee|(?:processing|handling|review) fee\b", re.IGNORECASE)
 _PUBLICATION_FEE = re.compile(
@@ -1135,8 +1164,8 @@ def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, .
     """(charges, submission fee status). The status is "charged", "none", or
     None when the entry does not record whether a submission fee is asked for.
 
-    Read from the rows "Submission fee", "Page charge", "Other charges" and
-    "Colour in print", and from the sentences of the APC row that name a charge
+    Read from the rows "Submission fee", "Page charge", "Over-length page
+    charge", "Other charges" and "Colour in print", and from the sentences of the APC row that name a charge
     which is not the price of open access.
     """
     charges: list[Charge] = []
@@ -1149,15 +1178,19 @@ def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, .
         if status == "charged":
             charges.append(_charge("submission fee", cell))
 
-    for label, kind in ((r"Page charges?\b", "page charge"), (r"Other charges?\b", "other charge"),
-                        (r"Colou?r(?: in print)?\s*\*", "colour charge")):
+    for label, kind in ((r"Page charges?\b", "page charge"), (r"Over-?length (?:page )?charges?\b", OVER_LENGTH),
+                        (r"Other charges?\b", "other charge"), (r"Colou?r(?: in print)?\s*\*", "colour charge")):
         cell = table_cell(content, label)
         if not cell or _NO_VALUE_CELL.match(cell) or _NOBODY_PAYS.match(cell):
             continue
-        sometimes = (kind == "colour charge" or _ONLY_SOMETIMES.search(re.split(r"[;,]", cell)[0])
+        required = _without_voluntary(cell)
+        if _MONEY.search(cell) and not _MONEY.search(required):
+            continue  # every price in the cell is voluntary
+        cell = required
+        sometimes = (kind in ("colour charge", OVER_LENGTH) or _ONLY_SOMETIMES.search(re.split(r"[;,]", cell)[0])
                      or kind == "page charge" and _only_beyond_a_length(cell))
         charges.append(_charge(kind, "colour in print, " + cell if kind == "colour charge" else cell,
-                               CHARGE_CONDITIONAL if sometimes else None, kind == "page charge"))
+                               CHARGE_CONDITIONAL if sometimes else None, kind in ("page charge", OVER_LENGTH)))
 
     apc = table_cell(_extract_subsection(content, "Open Access"), r"(?:Standard )?APC\b") or ""
     has_page = any(c.kind == "page charge" for c in charges)
@@ -1384,7 +1417,7 @@ _AI_TEXT_LIMITED = re.compile(
     r"(?:without|not) (?:rigorous|proper) revision|without rigorous|unrevised AI|raw AI output|"
     r"may not be used to draft papers[^.;]{0,80}from a prompt|substantial portions of (?:the )?text|substitutive AI writing|write entire manuscripts|writing a first draft|"
     r"generating (?:primary manuscript text|manuscript sections)|AI-generated text[^.;]{0,60}not allowed unless|"
-    r"substantially written by generative AI|text is mostly made by AI|"
+    r"substantially written by generative AI|uses AI too extensively|text is mostly made by AI|"
     r"text, figures or images made by AI tools cannot be used without|"
     r"In the writing, AI may only improve|may not write the whole paper|"
     r"entirely (?:developed or )?written by (?:AI|generative AI)|"

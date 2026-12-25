@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | No: the publisher's policy, printed in the journal's instructions |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | An explicit journal-level policy (not merely a publisher general page): AI may not be listed as an author, as it does not meet accountability requirements. If generative AI is used to produce text/images, or to analyse/extract data insights, it must be disclosed (tool name, version, date of use, means of access, description of how it was used). "Minimal and non-generative" uses (such as basic spelling/language checks, inserting single words or phrases, minor formatting adjustments) need no disclosure. Authors are fully responsible for the full text, including the consequences of AI use. This is the journal-level implementation of Cambridge University Press's site-wide AI Ethics Policy (first issued March 2023; from 2024 it also prohibits reviewers from using AIGC tools to generate or help write review comments). |
+| **Summary** | Publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/development-and-psychopathology/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Source URL** | https://www.cambridge.org/core/journals/development-and-psychopathology/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
@@ -104,7 +104,7 @@
 |--------|--------|
 | **Model** | Full OA (gold): a wholly open access journal, all articles under a Creative Commons licence ([source](https://www.cambridge.org/core/journals/development-and-psychopathology/information/author-instructions/fees-and-pricing), read 2026-12-18) |
 | **APC (if OA chosen)** | $3,655 / £2,610 / €3,170 ([source](https://www.cambridge.org/core/journals/development-and-psychopathology/information/author-instructions/fees-and-pricing), read 2026-12-18) |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Agreements between Cambridge and the corresponding author's institution cover the full fee in most cases; Cambridge's Open Equity Initiative pays for corresponding authors from over 100 low- and middle-income countries; any other corresponding author of a research article can request a discount or a full waiver after acceptance ([source](https://www.cambridge.org/core/journals/development-and-psychopathology/information/journal-policies/open-access-options), read 2026-12-25) |
 
 ---
 
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Regular articles about 11,000 words, including abstract, tables, references and figures; quantitative meta-analyses and syntheses of participant data about 15,000 words; Views about 10 double-spaced pages ([source](https://www.cambridge.org/core/journals/development-and-psychopathology/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 200 words maximum (Instructions for Contributors, 2018) ([source](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/6C3EBE99190E788B52DCF39F30EA4DAB/S0954579418001001a.pdf/dpp-volume-30-issue-3-cover-and-back-matter.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -261,3 +261,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (abstract limit, open access model, APC), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule described as the publisher's; word limit, agreements and fee waivers added. | @Zaious (AI-assisted) |

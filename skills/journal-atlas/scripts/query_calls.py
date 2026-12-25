@@ -20,7 +20,8 @@ aggregators list.
 
 --no-fee keeps the calls of venues whose entry shows that a paper can appear
 there without a payment: no compulsory publication fee, and no submission or
-page charge recorded. A venue whose cost is not known is left out and counted.
+page charge recorded. A charge for pages over the limit alone is printed with the
+call and does not leave it out. A venue whose cost is not known is left out and counted.
 --ai-drafting is for a paper with text written by AI: it leaves out the venues
 that do not accept such text. A venue whose entry records no ban and no limit is
 kept and says so, with the entry's words on the policy: most ask for

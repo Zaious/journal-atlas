@@ -126,6 +126,14 @@ def test_no_rule_is_never_printed_as_a_permission(root):
     assert query_calls.fee_line(calls["blank"]) == "not known"
 
 
+def test_a_charge_for_pages_over_the_limit_is_shown_and_is_not_a_fee(root):
+    entry(root, "long", "1 open call: Atlases (1 May 2027)", OPEN_ACCESS.format("Hybrid", "USD 3,000", "None") +
+          "\n| **Over-length page charge** | USD 220 for each page over 10; USD 110 per page is voluntary |\n")
+    call = query_calls.search_official(TODAY, ["atlases"], no_fee=True)[0][0]
+    assert (call["no_fee"], call["page_charge"], call["extra_charges"]) == (True, None, ["USD 220 for each page over 10"])
+    assert query_calls.fee_line(call).startswith("none to publish; in some cases also: USD 220 for each page over 10")
+
+
 def test_the_entries_of_the_repository():
     calls, whole = official.open_calls(dt.date(2026, 12, 23))
     assert len(calls) > 100 and len({c["id"] for c in calls}) == len(calls)
