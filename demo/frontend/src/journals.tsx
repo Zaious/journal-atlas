@@ -40,6 +40,7 @@ import { LANGS, LangContext, localePath, type Lang } from "./i18n";
 import type { Terms } from "./calls";
 import { aiAnswer, CALLS } from "./locales/calls";
 import { FACT_LABELS, languageZh, localizeEntry, newReport, valueZh } from "./locales/entry";
+import { metricsTable } from "./metricsTable";
 import { fieldLabel } from "./locales/home";
 import { TIER_NAME, type Tier } from "./locales/tiers";
 import { INDEX_SCRIPT, ISSUES_URL, JOURNALS_PATH, SITE, type PageMeta } from "./site";
@@ -305,7 +306,7 @@ export function entryHtml(e: ManifestEntry, markdown: string, slugs: Set<string>
     .replace(/<!--[\s\S]*?-->[ \t]*\r?\n?/g, "")
     .replace(/^(\s*>\s*)\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\][ \t]*\r?\n(?:\s*>[ \t]*\r?\n)?/gm, "");
   return renderToStaticMarkup(
-    <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={lang === "en" ? [] : [localizeEntry(zhReport)]} components={components}>
+    <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[metricsTable(lang), ...(lang === "en" ? [] : [localizeEntry(zhReport)])]} components={components}>
       {lang === "en" ? visible : visible.replaceAll("中科院分区", "中科院分區")}
     </ReactMarkdown>,
   );
