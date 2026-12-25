@@ -594,6 +594,8 @@ def test_a_call_that_passed_since_it_was_read_is_no_error():
 @pytest.mark.parametrize("line, passes", [
     ("> **Publication status:** Not open to submissions — the page says so", True),
     ("> **Publication status:** Appears to have ceased publication", True),
+    ("> **Publication status:** Ceased publication — the home page says so", True),
+    ("> **Publication status:** Paused until 2020-01-18 — the date has passed", True),
     ("> **Publication status:** Paused — closed to new submissions until 2027-01-18", True),
     ("> **Publication status:** Paused — new English manuscripts only", True),
     ("> **Publication status:** Dormant or uncertain — no recent issue", True),

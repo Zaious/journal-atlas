@@ -62,7 +62,7 @@
 | **Schedule** | Research articles appear all year on a rolling basis and fall into quarterly issues ([source](https://policyreview.info/authors), read 2026-12-22) |
 | **Articles per year (approx.)** | About 41 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4210177192,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | 1 open call: Monetisation governance in the creator economy. Abstracts of 400 words by 15 February 2027 (the call's header still says 1 February 2027); full papers by 1 July 2027 ([source](https://policyreview.info/events/call-papers-monetisation-governance-creator-economy), read 2026-12-22) |
-| **Submission pauses** | Op-eds only: no new proposals until the end of 2026 (notice of 5 November 2026) ([source](https://policyreview.info/authors), read 2026-12-22) |
+| **Submission pauses** | Op-eds only: a notice of 5 November 2026 stops new proposals up to the end of 2026; it does not cover other submissions ([source](https://policyreview.info/authors), read 2026-12-25) |
 
 ---
 
@@ -237,3 +237,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | The pause for op-eds is given with both its dates. | @Zaious (AI-assisted) |

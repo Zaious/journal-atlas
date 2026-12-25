@@ -651,24 +651,23 @@ def check_open_calls_open_when_read(content: str) -> list[str]:
 # --- Check 14: wording of the Publication status banner
 
 _STATUS_LINE = re.compile(r"^[ \t]*>?[ \t]*\**publication status\b.*$", re.IGNORECASE | re.MULTILINE)
-_STATUS_WORDING = re.compile(
-    r"(?:not open to submissions|appears to have ceased|dormant or uncertain)\b|uncertain\W+\w|"
-    r"paused\b(?=.*?\buntil \d{4}-\d\d-\d\d)|paused\s*[—:-]+\s*\S", re.IGNORECASE)
 
 
 def check_publication_status_wording(content: str) -> list[str]:
     """fit_score.publication_status() decides by the first words of the banner
-    whether a venue is recommended at all."""
+    whether a venue is recommended at all. It is asked here too, so a wording
+    it learns is accepted at once: what it does not know gets DORMANT_NOTE."""
     problems = []
     for line in _STATUS_LINE.findall(content):
         banner = fit_score._PUBLICATION_STATUS.match(line)
         if not banner:
             problems.append(f"{line.strip()[:80]!r} is not read as a banner: write '> **Publication status:** ...'")
-        elif not _STATUS_WORDING.match(banner.group(1)):
+        elif (fit_score.publication_status(line) == (fit_score.DORMANT, fit_score.DORMANT_NOTE)
+              and not banner.group(1).lower().startswith("dormant")):
             problems.append(
                 f"Publication status opens with {banner.group(1)[:50]!r}, which fit_score.py does not know. Open with "
-                "'Not open to submissions', 'Appears to have ceased', 'Paused — ...', 'Dormant or uncertain' or "
-                "'Uncertain — ...'. A venue that takes submissions has no banner.")
+                "'Not open to submissions', 'Ceased publication', 'Appears to have ceased', 'Paused — ...', "
+                "'Dormant or uncertain' or 'Uncertain — ...'. A venue that takes submissions has no banner.")
     return problems
 
 

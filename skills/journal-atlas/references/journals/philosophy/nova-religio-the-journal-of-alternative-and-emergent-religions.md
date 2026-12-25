@@ -115,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No hard limit stated: 8,000 to 10,000 words preferred for articles, endnotes included; Field Notes, Update and Perspective essays 3,000 to 5,000 words, endnotes included ([source](https://novareligio.scholasticahq.com/for-authors), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -252,3 +252,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher and home page corrected to the University of Pennsylvania Press. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit added from the journal's page for authors. | @Zaious (AI-assisted) |
