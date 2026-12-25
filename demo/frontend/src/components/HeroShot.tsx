@@ -9,10 +9,10 @@ import sample from "../sample/screening-sample.json";
  * recorded game instead of invented scores.
  *
  * The data is demo/frontend/src/sample/screening-sample.json, written by
- * demo/backend/make_hero_sample.py from the corpus on disk (no language model
- * involved). The caption says which corpus and which day, and that the paper's
- * attributes were typed by hand. It is a dated snapshot, so it carries its date
- * instead of pretending to be live.
+ * demo/backend/make_hero_sample.py from the corpus on disk and a recorded
+ * reading of the example by the language model. The caption says which corpus and
+ * which day, and that a new search can give another order. It is a dated
+ * snapshot, so it carries its date instead of pretending to be live.
  */
 
 export interface SampleCandidate {
@@ -93,6 +93,7 @@ export function HeroShot() {
           returned: sample.returned,
           corpus: sample.corpus ?? "",
           date: sample.generated,
+          read: sample.example.read,
         })}
       </figcaption>
     </figure>

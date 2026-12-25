@@ -260,7 +260,9 @@ Chinese interface), **decision 12** as item 4 (IndexNow). Decisions 1, 3, 13 and
    screening run (`demo/frontend/src/sample/screening-sample.json`), captioned
    with its corpus version and date. After the corpus changes, re-run
    `python demo/backend/make_hero_sample.py` and rebuild, so the picture
-   matches the corpus the site serves.
+   matches the corpus the site serves. The model's reading of the example is
+   recorded in `demo/backend/hero_reading.json` (the most frequent of ten);
+   record it again when the text, the extraction prompt or the model changes.
 
 ### Home page as a product page (decision 13, 2026-11-23)
 

@@ -90,6 +90,8 @@ export interface ShotFacts {
   returned: number;
   corpus: string;
   date: string;
+  /** The day the example was read. */
+  read: string;
 }
 
 /** What the visitor starts from: the API's `start`, or a search for open calls (/api/calls). */
@@ -200,8 +202,9 @@ export const HOME: Record<Lang, HomeText> = {
     shotCaption: (f) => (
       <>
         A real screening run, not a mock-up: the top {f.shown} of the {f.returned} candidates the scoring script
-        returned for this example, from corpus <code>{f.corpus}</code> on {f.date}. The paper&apos;s attributes were
-        entered by hand; the ranking, tiers, coverage and article counts are the script&apos;s output.
+        returned for this example, from corpus <code>{f.corpus}</code> on {f.date}. An AI read the
+        example on {f.read}, and that reading is kept here. A new search reads the text again and can give a somewhat
+        different order.
       </>
     ),
     coverageSummary: (c) => (
@@ -527,7 +530,7 @@ export const HOME: Record<Lang, HomeText> = {
     shotCaption: (f) => (
       <>
         這是一次真實的篩選，不是示意圖：評分腳本為這個範例回傳的 {f.returned} 個候選中的前 {f.shown} 名，語料版本 <code>{f.corpus}</code>，{f.date}
-        。論文屬性是手動輸入的；排名、標籤、涵蓋率與文章篇數都是腳本的輸出。
+        。範例是 AI 在 {f.read} 讀的，這裡保留當時的讀法。重新搜尋時會再讀一次，順序可能略有不同。
       </>
     ),
     coverageSummary: (c) => (

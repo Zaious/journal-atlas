@@ -1,26 +1,25 @@
 {
   "generated": "2026-12-25",
-  "corpus": "jcdl2026-563-g6f6730bd",
+  "corpus": "jcdl2026-581-g1617e3d4",
   "returned": 10,
   "example": {
     "description": "A mixed-methods study of how older adults use voice assistants at home: diaries and interviews with 24 households. About 8,000 words, no budget for open-access fees.",
     "description_zh": "一項關於高齡者如何在家使用語音助理的混合方法研究：24 個家戶的日記與訪談。約 8,000 字，沒有開放近用費用的預算。",
     "paper": {
       "topics": [
-        "older adults",
-        "voice assistants",
-        "smart home",
-        "technology adoption"
+        "Technology Use by Older Adults",
+        "Technology Adoption and User Behaviour"
       ],
-      "methodology": "mixed-methods",
+      "methodology": "mixed methods",
       "word_count": 8000,
       "apc_budget": 0
-    }
+    },
+    "read": "2026-12-25"
   },
   "candidates": [
     {
       "name": "International Journal of Mobile Human Computer Interaction (IJMHCI)",
-      "score": 51.1,
+      "score": 56.6,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "AI-Researched",
@@ -41,46 +40,46 @@
       ]
     },
     {
-      "name": "International Journal of Human-Computer Interaction",
-      "score": 49.5,
-      "coverage": 0.25,
+      "name": "Technology in Society",
+      "score": 52.6,
+      "coverage": 0.6,
       "tied_with": 0,
-      "tier": "AI-Researched",
+      "tier": "Sourced",
       "disputes": [],
       "top_topics": [
         {
           "name": "Technology Adoption and User Behaviour",
-          "count": 637
+          "count": 264
         },
         {
-          "name": "Human-Automation Interaction and Safety",
-          "count": 566
+          "name": "Innovation and Knowledge Management",
+          "count": 250
         },
         {
-          "name": "Virtual Reality Applications and Impacts",
-          "count": 508
+          "name": "Digital Marketing and Social Media",
+          "count": 217
         }
       ]
     },
     {
-      "name": "Universal Access in the Information Society",
-      "score": 49.4,
-      "coverage": 0.25,
+      "name": "International Journal of Educational Technology in Higher Education",
+      "score": 52.1,
+      "coverage": 0.6,
       "tied_with": 0,
-      "tier": "AI-Researched",
+      "tier": "Sourced",
       "disputes": [],
       "top_topics": [
         {
-          "name": "Digital Accessibility for Disabilities",
-          "count": 119
+          "name": "Online Learning and Analytics",
+          "count": 195
         },
         {
-          "name": "Technology Use by Older Adults",
-          "count": 42
+          "name": "Online and Blended Learning",
+          "count": 172
         },
         {
-          "name": "Assistive Technology in Communication and Mobility",
-          "count": 27
+          "name": "Innovative Teaching and Learning Methods",
+          "count": 103
         }
       ]
     }

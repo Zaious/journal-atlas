@@ -1,0 +1,85 @@
+{
+  "_about": "What the language model read from the home page's example paper. make_hero_sample.py ranks this reading. The text was read ten times, five in each language, with the live search's prompt and schema; readings differ, so the one kept is the most frequent, whatever ranking it leads to.",
+  "date": "2026-12-25",
+  "model": "claude-haiku-5-5",
+  "description": "A mixed-methods study of how older adults use voice assistants at home: diaries and interviews with 24 households. About 8,000 words, no budget for open-access fees.",
+  "description_zh": "一項關於高齡者如何在家使用語音助理的混合方法研究：24 個家戶的日記與訪談。約 8,000 字，沒有開放近用費用的預算。",
+  "readings": [
+    {
+      "topics": [
+        "Technology Use by Older Adults",
+        "Technology Adoption and User Behaviour"
+      ],
+      "times": 4
+    },
+    {
+      "topics": [
+        "Technology Use by Older Adults"
+      ],
+      "times": 2
+    },
+    {
+      "topics": [
+        "Technology Use by Older Adults",
+        "Technology Adoption and User Behaviour",
+        "Aging and Gerontology Research"
+      ],
+      "times": 1
+    },
+    {
+      "topics": [
+        "Technology Use by Older Adults",
+        "Speech and dialogue systems"
+      ],
+      "times": 1
+    },
+    {
+      "topics": [
+        "Technology Use by Older Adults",
+        "Technology Adoption and User Behaviour",
+        "Innovative Human-Technology Interaction"
+      ],
+      "times": 1
+    },
+    {
+      "topics": [
+        "Technology Use by Older Adults",
+        "Speech and dialogue systems",
+        "Aging and Gerontology Research"
+      ],
+      "times": 1
+    }
+  ],
+  "answer": {
+    "word_count": 8000,
+    "character_count": null,
+    "budget_amount": 0,
+    "budget_currency": null,
+    "irb": null,
+    "venue_type": null,
+    "methodology_as_written": "mixed-methods study (diaries and interviews with 24 households)",
+    "topics": [
+      "Technology Use by Older Adults",
+      "Technology Adoption and User Behaviour"
+    ],
+    "subject_names": [
+      "voice assistants",
+      "older adults"
+    ],
+    "methodology": "mixed methods",
+    "sensitive_content": [],
+    "fields": [
+      "hci",
+      "conferences/hci"
+    ],
+    "timeline_priority": "normal",
+    "oa_required": false,
+    "ai_usage": "unstated",
+    "preprint_intent": false,
+    "call_topics": [
+      "human-computer interaction"
+    ],
+    "manuscript_languages": null,
+    "multilingual_venues": null
+  }
+}
