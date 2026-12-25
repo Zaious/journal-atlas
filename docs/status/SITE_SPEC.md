@@ -400,9 +400,7 @@ wrote it.*
   command).
 - One contribution band with two buttons, five folded questions that hold what
   used to be four long paragraphs, and a one-line close.
-- The example paper is neutral (older adults and voice assistants), not
-  related to any manuscript of the maintainer; the old placeholder
-  (autoethnography, embodied cognition) was replaced for the same reason.
+- The example paper is invented (older adults and voice assistants).
 - The recorded run is shown as the scorer returns it; the example was not
   chosen to make the picture look better. The first recording (399 entries) had
   three Estimated entries at 65 %; the current one (493 entries, fixed scorer)
