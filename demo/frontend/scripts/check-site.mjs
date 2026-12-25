@@ -370,6 +370,26 @@ const INDEX_FILTER = /<script src="\/assets\/journals-filter-([0-9a-f]{10})\.js"
 const CALLS_SCRIPT = /<script src="\/assets\/calls-([0-9a-f]{10})\.js" defer><\/script>/;
 const isCalls = (path) => path.replace("/zh-hant/", "/") === "/calls/";
 
+/** The Metrics table: no row for the Impact Factor, CiteScore or quartile that only says "pending", the reason under it, and the figures we have first. */
+const metricsSeen = { notes: 0, links: 0, first: 0 };
+function metricsRows(html, lang, need) {
+  const section = html.match(/<h2 id="metrics"[^>]*>[\s\S]*?(?=<h[23][\s>])/)?.[0];
+  if (!section) return;
+  const rows = [...section.matchAll(/<tr>\s*<td[^>]*>([\s\S]*?)<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => [m[1], m[2]].map((c) => decode(c.replace(/<[^>]+>/g, "")).trim()));
+  const empty = rows.find(([name, value]) => /^(Impact Factor|5-Year IF|影響係數|五年影響係數|CiteScore|Quartile|分區)/.test(name) && /^[(（]?($|pending|blank|n\/a|see (jcr|scopus|scimago)|not (stated|recorded|read|collected)|留白|待查|不適用|未載明)/i.test(value) && !/JUFO|Norwegian|CAS-zone|SJR value of/i.test(value));
+  need(!empty, `the metrics table has a row without a figure: ${empty}`);
+  const figure = (name) => rows.findIndex(([n, v]) => name.test(n) && /^\d/.test(v));
+  const h = figure(/h-index|h 指數/i);
+  const cited = figure(/^2-(yr|Year) Mean|^兩年平均被引/);
+  need(h <= 0 && (cited < 0 || cited === (h < 0 ? 0 : 1)), `the h-index and the mean citedness are not first (rows ${h}, ${cited})`);
+  if (cited >= 0) metricsSeen.first++;
+  const note = section.match(/<p[^>]*>(?:Impact Factor is not recorded|本站不收錄影響係數)[\s\S]*?<\/p>/)?.[0];
+  if (!note) return;
+  need(/OpenAlex/.test(note) === cited >= 0, "the note on the Impact Factor names a figure that the table does not have, or leaves it out");
+  metricsSeen.notes++;
+  if (note.includes("<a ")) metricsSeen.links++;
+}
+
 async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LANG }, generated) {
   const titles = new Map(PAGES.map((p) => [p.title, p.path]));
   for (const path of Object.values(JOURNALS)) if (!generated.some((p) => p.path === path)) fail(path, "the entry index was not generated");
@@ -391,6 +411,7 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
     need(!scripts, "ships a script; entry pages run nothing in the browser");
     need(!/<style[\s>]/.test(html) && !/\sstyle="/.test(html), "inline style (the CSP blocks it)");
     const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "");
+    metricsRows(html, lang, need);
     need(title === page.title && title.length > 0 && title.length <= 70, `title "${title}" (1-70, as listed)`);
     if (titles.has(title)) fail(where, `title duplicates ${titles.get(title)}`);
     titles.set(title, where);
@@ -553,6 +574,7 @@ async function checkEntries({ LANGS }, generated) {
       if (asks !== fee.submission) fail(at, `the card says "${asks}" about a fee to submit; the calls page goes by "${fee.submission}"`);
     }
   }
+  if (Object.values(metricsSeen).includes(0)) fail("/journals/", `the check of the metrics tables proves little: ${JSON.stringify(metricsSeen)}`);
   if (Object.keys(seen).length !== 38) fail("/journals/", `the cards show ${Object.keys(seen).length} of 38 answers on AI; the check above proves little`);
   if (Object.keys(costs).length !== 3) fail("/journals/", `the cards show ${Object.keys(costs).length} of the 3 answers on fees`);
   for (const lang of LANGS) {
