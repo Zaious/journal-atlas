@@ -1696,8 +1696,16 @@ _DURATION = re.compile(r"(\d+(?:\.\d+)?)\+?\s*(months?|mo\b|weeks?|wks?\b|days?)
 _WHOLE_REVIEW = re.compile(r"\btotal\b|accepted|\bmedian\b|\bto(?: the)? acceptance|submission[- ]to[- ]acceptance|acceptances", re.IGNORECASE)
 _NOT_WHOLE_REVIEW = re.compile(
     r"first[- ](?:review|round|decision|editorial|response)|first \w+ (?:round|decision)|rounds? (?:of review )?~?$|desk|immediate|"
-    r"initial|response|reject|publication|after acceptance|from (?:final )?acceptance|acceptance to\b|"
+    r"initial|response|reject|publication|screening|\btarget\b|\bvolume\b|after acceptance|from (?:final )?acceptance|acceptance to\b|"
     r"to (?:first )?review\b|review phase|interquartile|\bIQR\b|\brange\b|withdraw|reviewer reports?$|r&r", re.IGNORECASE)
+
+
+# "154 days, median for the previous 12 months": the window, not the review.
+_TIME_WINDOW = re.compile(r"\b(?:previous|last|past|preceding|prior|over(?: the)?)\s*$", re.IGNORECASE)
+# What the entry itself says about a figure it does not trust.
+_DOUBTED_FIGURE = re.compile(
+    r"\b(?:do(?:es)?|did) not fit\b|not the journal's own|without a traceable|forum commentary|"
+    r"\b(?:implausib|unreliab)\w*", re.IGNORECASE)
 
 
 def review_time_from_cell(cell: str) -> Optional[float]:
@@ -1714,9 +1722,12 @@ def review_time_from_cell(cell: str) -> Optional[float]:
     text = _drop_source_notes(cell)
     if re.match(r"\W*(?:blank|pending|none\b|no\b|n/a|not |unknown)", text, re.IGNORECASE) or "no longer relied on" in text:
         return None
+    text = " ".join(s for s in re.split(r"(?<=\.)\s+(?=[A-Z])", text) if not _DOUBTED_FIGURE.search(s))
     text = re.sub(r"\((?![^)]*\d\s*(?:month|mo\b|week|wk|day))[^()]*\)", " ", text)
     neutral, end, kind = None, 0, None
     for m in _DURATION.finditer(text):
+        if _TIME_WINDOW.search(text[:m.start()]):
+            continue
         gap, start = text[end:m.start()], end
         end = m.end()
         months = float(m.group(1)) / {"w": 4.345, "d": 30.44}.get(m.group(2)[0].lower(), 1.0)
