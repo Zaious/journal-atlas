@@ -2255,35 +2255,78 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, b
             not dimensions_with_data(js.dimension_scores))
 
 
-# The best venue has to reach this on the topics together, which is what a topic
-# without a count scores, before the list is presented as covering the subject.
+# A venue publishes much on a topic when topic_match_score() gives it this much,
+# and a topic is covered when so many active venues do. Measured on 113 queries,
+# labelled by docs/COVERAGE.md before their scores were seen. Of those with a topic
+# that some entry lists, the warning is given for 1 of 64 on covered subjects and
+# for 15 of 21 on subjects not covered. The first rule, a mean of 50 over the
+# topics at the best venue, gave it for 4 and 8.
 COVERED = 50.0
+COVERING_VENUES = 3
 
 
-def ranking_warnings(paper: "Paper", passing: list["JournalScore"], topic_found: bool = True) -> list[str]:
+def topic_strengths(paper: "Paper", journal: dict[str, Any]) -> dict[str, float]:
+    """score_topic_density() for each of the paper's topics alone."""
+    return {topic: score_topic_density(replace(paper, topics=[topic]), journal) or 0.0 for topic in paper.topics}
+
+
+def ranking_warnings(paper: "Paper", results: list["JournalScore"], strengths: dict[Path, dict[str, float]],
+                     topic_found: bool = True) -> list[str]:
     """What the reader must know before trusting the first places: that the
-    subject is not covered well here, and that a language was not confirmed.
+    subject is not covered here, that the paper's own limits removed the venues
+    that cover it, and that a language was not confirmed. `results` holds the
+    eliminated venues too, and `strengths` topic_strengths() by path.
     `topic_found` False: topic_messages() has said that no topic matched."""
     lines = []
-    if paper.topics and not topic_found:
-        pass
-    elif not paper.topics:
-        lines.append("WARNING: no topic was given, so this ranking says nothing about subject fit.")
-    else:
-        matching = [js for js in passing
-                    if topic_basis(paper, js) == TOPIC_MATCH and not language_unconfirmed(paper, js)]
-        active = [js.dimension_scores["topic_density"] or 0.0 for js in matching if js.publication_status != DORMANT]
-        if not matching:
-            lines.append("WARNING: no venue that passed the limits "
-                         + ("and is known to take the paper's language "
-                            if any(language_unconfirmed(paper, js) for js in passing) else "")
-                         + "matches the subject, so the first place is no recommendation.")
-        elif not active or max(active) < COVERED:
-            lines.append("WARNING: these entries do not cover the subject well. No venue that passed the limits "
-                         f"reaches {COVERED:.0f} of 100 on "
-                         + ("the topics together" if len(paper.topics) > 1 else "the topic")
-                         + f" (best: {int(max(active, default=0.0))}), so treat the first places as leads and not as "
-                         "recommendations.")
+    passing = [js for js in results if not js.eliminated]
+    if not paper.topics:
+        if topic_found:
+            lines.append("WARNING: no topic was given, so this ranking says nothing about subject fit.")
+    elif topic_found:
+        active = [js for js in results if js.publication_status not in NOT_A_TARGET | {DORMANT}]
+        left = [js for js in active if not js.eliminated and not language_unconfirmed(paper, js)]
+
+        # A topic that no entry lists has its own warning, in topic_messages().
+        listed = [t for t in paper.topics if any(strengths[js.path][t] > 0 for js in results)]
+
+        def covering(topic: str, venues: list["JournalScore"]) -> int:
+            return sum(strengths[js.path][topic] >= COVERED for js in venues)
+
+        def covers(venues: list["JournalScore"]) -> bool:
+            """At least half of the topics."""
+            return 2 * sum(covering(t, venues) >= COVERING_VENUES for t in listed) >= len(listed)
+
+        thin = [t for t in listed if covering(t, active) < COVERING_VENUES]
+        named = ", ".join(f'"{t}" ({covering(t, active)})' for t in thin)
+        strong = [js for js in active if max(strengths[js.path].values()) >= COVERED]
+        lost = [js for js in strong if js not in left]
+        kinds = Counter(elimination_kind(js.elimination_reason or "") if js.eliminated else "language not checked"
+                        for js in lost)
+        why = f"{len(lost)} of the {len(strong)} venues that publish much on it (" + "; ".join(
+            f"{kind}: {n}" for kind, n in kinds.most_common()) + ")"
+        if not covers(active):
+            lines.append("WARNING: the entries searched do not cover the subject well. Venues that publish much on "
+                         f"each topic: {named}. Treat the first places as leads and not as recommendations.")
+        elif not covers(left):
+            lines.append(f"WARNING: the entries cover the subject, but the paper's limits ruled out {why}. Changing "
+                         "a limit brings them back; the first places are what is left.")
+        else:
+            if thin:
+                lines.append(f"Note: few venues here publish much on {named}, so the ranking rests on the other topics.")
+            if 2 * len(lost) > len(strong):
+                lines.append(f"Note: the paper's limits ruled out {why}.")
+
+        # The mean over the topics lets a venue lead on one of three. Reordering by
+        # the number of topics made some covered subjects worse, so it is said.
+        def matched(js: "JournalScore") -> int:
+            return sum(strengths[js.path][t] > 0 for t in listed)
+
+        ranked = sorted((js for js in left if matched(js)), key=lambda js: ranking_key(paper, js))
+        if ranked and 2 * matched(ranked[0]) < len(listed):
+            broader = [js.name for js in ranked if 2 * matched(js) >= len(listed)][:3]
+            if broader:
+                lines.append(f"Note: the first place matches {matched(ranked[0])} of the {len(listed)} topics. "
+                             f"Venues that match more of them: {'; '.join(broader)}.")
     unconfirmed = [js for js in passing if language_unconfirmed(paper, js)]
     if unconfirmed:
         on_subject = [js.name for js in unconfirmed if topic_basis(paper, js) == TOPIC_MATCH]
@@ -3218,14 +3261,19 @@ def main() -> int:
     )
     eliminated = [r for r in results if r.eliminated]
     left_out = language_left_out(results)
+    strengths = {path: topic_strengths(paper, journal) for path, journal in parsed.items()}
+    warnings = [*ranking_warnings(paper, passing + eliminated, strengths,
+                                  not topic_report or any(f["matches"] for f in topic_report.values())),
+                *method_warning(paper, parsed.values())]
 
     if args.json:
         print(json.dumps({
             "paper": paper.__dict__,
             "weights": DEFAULT_WEIGHTS,
             "topic_reading": topic_report,
-            "ranking_warnings": [*ranking_warnings(paper, passing), *method_warning(paper, parsed.values())],
+            "ranking_warnings": warnings,
             "passing": [{**r.as_dict(), "topic_basis": topic_basis(paper, r),
+                         "topics_matched": [topic for topic, s in strengths[r.path].items() if s > 0],
                          "hard_blockers": parsed[r.path]["hard_blockers"]}
                         for r in passing[:args.top_n]],
             "eliminated": [{"name": r.name, "path": str(r.path), "eliminated": True,
@@ -3234,9 +3282,7 @@ def main() -> int:
             "left_out_for_language": left_out,
         }, indent=2))
     else:
-        for line in (*topic_messages(topic_report), *topic_counts(topic_report, len(parsed)),
-                     *ranking_warnings(paper, passing, any(f["matches"] for f in topic_report.values())),
-                     *method_warning(paper, parsed.values())):
+        for line in (*topic_messages(topic_report), *topic_counts(topic_report, len(parsed)), *warnings):
             print(line)
         oa_note = " [OA REQUIRED]" if paper.oa_required else ""
         print(
@@ -3248,7 +3294,10 @@ def main() -> int:
             shown = f"({r.score:.1f}/100)" if scored else "(not scored: the entry has no data to score)"
             print(f"\n{i}. {r.name}  {shown}" + ("  [MAY BE DORMANT]" if r.publication_status == DORMANT else ""))
             if topic_basis(paper, r):
-                print(f"     Topic match: {TOPIC_BASIS_NOTES[topic_basis(paper, r)]}")
+                matched = [topic for topic, s in strengths[r.path].items() if s > 0]
+                print(f"     Topic match: {TOPIC_BASIS_NOTES[topic_basis(paper, r)]}"
+                      + (f" on {len(matched)} of {len(paper.topics)} topics ({', '.join(matched)})"
+                         if matched and len(paper.topics) > 1 else ""))
             print(f"     Cost: {r.cost_note()}"
                   + ("" if r.submission_fee_status else " (whether there is a submission fee is not recorded)"))
             share = parsed[r.path].get("english_share") if not r.submission_languages else None

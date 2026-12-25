@@ -22,6 +22,19 @@ def order(paper, *venues):
     return [js.name for js in sorted(venues, key=lambda js: fit_score.ranking_key(paper, js))]
 
 
+def warned(paper, *venues, strengths=None):
+    """ranking_warnings() with each venue's topic_density as its strength on every
+    topic, or the strengths given by name."""
+    table = {js.path: (strengths or {}).get(js.name) or {t: js.dimension_scores["topic_density"] or 0.0 for t in paper.topics}
+             for js in venues}
+    return fit_score.ranking_warnings(paper, list(venues), table)
+
+
+def ruled_out(js, reason="APC $3,000 exceeds budget $0"):
+    js.eliminated, js.elimination_reason = True, reason
+    return js
+
+
 CHINESE = fit_score.Paper(topics=["education"], manuscript_languages=["Chinese"])
 
 
@@ -38,43 +51,70 @@ def test_for_an_english_paper_nothing_moves(languages):
     paper = fit_score.Paper(topics=["education"], manuscript_languages=languages)
     unchecked, known = scored("unchecked", 90, 80, None), scored("known", 60, 55)
     assert order(paper, unchecked, known) == ["unchecked", "known"]
-    assert fit_score.ranking_warnings(paper, [unchecked, known]) == []
+    assert warned(paper, unchecked, known, *(scored(f"v{i}", 90) for i in range(3))) == []
 
 
 def test_unchecked_languages_are_counted_in_a_warning():
-    (line,) = fit_score.ranking_warnings(CHINESE, [scored("known", 60, 55, ("Chinese",)), scored("u", 90, 80, None)])
-    assert line.startswith("WARNING: nobody has checked whether 1 of the 2 venues take manuscripts in Chinese")
+    known = [scored(f"known{i}", 60, 55, ("Chinese",)) for i in range(3)]
+    (line,) = warned(CHINESE, *known, scored("u", 90, 80, None))
+    assert line.startswith("WARNING: nobody has checked whether 1 of the 4 venues take manuscripts in Chinese")
     assert line.endswith("1 of them match the subject, the best being u.")
 
 
-def test_only_venues_known_to_take_the_language_count_as_coverage():
-    first, second = fit_score.ranking_warnings(CHINESE, [scored("x", 0, 50, ("Chinese",)), scored("u", 90, 80, None)])
-    assert "known to take the paper's language matches the subject" in first and "nobody has checked" in second
+def test_only_venues_known_to_take_the_language_count_as_left():
+    first, second = warned(CHINESE, scored("x", 0, 50, ("Chinese",)), *(scored(f"u{i}", 90, 80, None) for i in range(3)))
+    assert "ruled out 3 of the 3 venues that publish much on it (language not checked: 3)" in first
+    assert "nobody has checked" in second
 
 
-def test_a_dormant_venue_is_not_first():
+def test_a_dormant_venue_is_not_first_and_covers_nothing():
     paper = fit_score.Paper(topics=["software"])
-    dormant = scored("dormant", 75, 60, status=fit_score.DORMANT)
-    assert order(paper, dormant, scored("active", 60, 40), scored("off topic", 0, 90)) == ["active", "dormant", "off topic"]
-    # Its match is no coverage either.
-    (line,) = fit_score.ranking_warnings(paper, [dormant])
-    assert "do not cover the subject well" in line
+    dormant = [scored(f"dormant{i}", 75, 60, status=fit_score.DORMANT) for i in range(3)]
+    active = scored("active", 60, 40)
+    assert order(paper, dormant[0], active, scored("off topic", 0, 90)) == ["active", "dormant0", "off topic"]
+    (line,) = warned(paper, *dormant, active)
+    assert "do not cover the subject well" in line and '"software" (1)' in line
 
 
-def test_a_weak_best_match_is_called_that():
-    paper = fit_score.Paper(topics=["code review", "software"])
-    (line,) = fit_score.ranking_warnings(paper, [scored("a", 31), scored("b", 0)])
-    assert "do not cover the subject well" in line and "(best: 31)" in line
-    assert fit_score.ranking_warnings(paper, [scored("a", 72)]) == []
+def test_a_subject_with_strong_venues_is_covered_whatever_the_mean():
+    """Three topics that no venue holds together: until later on 2026-12-25 the
+    best mean of 33 was called a subject not covered."""
+    paper = fit_score.Paper(topics=["mind", "trust", "age"])
+    venues = {f"{t}{i}": {s: 99.0 if s == t else 0.0 for s in paper.topics} for t in paper.topics for i in range(3)}
+    lines = warned(paper, *(scored(name, 33) for name in venues), strengths=venues)
+    assert lines == []
 
 
-def test_every_match_ruled_out_is_said():
-    (line,) = fit_score.ranking_warnings(fit_score.Paper(topics=["x"]), [scored("b", 0)])
-    assert "no venue that passed the limits matches the subject" in line
+def test_a_thin_topic_beside_covered_ones_is_a_note():
+    paper = fit_score.Paper(topics=["women", "midwifery"])
+    venues = {f"v{i}": {"women": 90.0, "midwifery": 60.0 if i == 0 else 0.0} for i in range(4)}
+    (line,) = warned(paper, *(scored(name, 45) for name in venues), strengths=venues)
+    assert line.startswith('Note: few venues here publish much on "midwifery" (1)')
+
+
+def test_limits_that_removed_the_subject_are_told_from_a_subject_not_covered():
+    paper = fit_score.Paper(topics=["finance"])
+    gone = [ruled_out(scored(f"g{i}", 90)) for i in range(4)] + [ruled_out(scored("w", 90), "word_limit too low (1 < paper 2)")]
+    (line,) = warned(paper, *gone, scored("left", 70))
+    assert line.startswith("WARNING: the entries cover the subject, but the paper's limits ruled out 5 of the 6 venues")
+    assert "(over the budget: 4; word_limit too low: 1)" in line and "do not cover" not in line
+    # Enough are left: only a note.
+    (line,) = warned(paper, *gone, *(scored(f"left{i}", 70) for i in range(3)))
+    assert line.startswith("Note: the paper's limits ruled out 5 of the 8 venues")
+    assert warned(paper, *gone[:2], *(scored(f"left{i}", 70) for i in range(3))) == []
+
+
+def test_a_first_place_on_one_of_three_topics_is_said():
+    paper = fit_score.Paper(topics=["a", "b", "c"])
+    venues = {"narrow": {"a": 99.0, "b": 0.0, "c": 0.0}, "broad": {"a": 60.0, "b": 60.0, "c": 0.0},
+              **{f"v{i}": {"a": 60.0, "b": 60.0, "c": 60.0} for i in range(3)}}
+    scores = {"narrow": 90, "broad": 60}
+    lines = warned(paper, *(scored(n, 40, scores.get(n, 30)) for n in venues), strengths=venues)
+    assert lines == ["Note: the first place matches 1 of the 3 topics. Venues that match more of them: broad; v0; v1."]
 
 
 def test_no_topic_is_said():
-    (line,) = fit_score.ranking_warnings(fit_score.Paper(), [scored("a", None)])
+    (line,) = warned(fit_score.Paper(), scored("a", None))
     assert "no topic was given" in line
 
 
