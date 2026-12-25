@@ -18,7 +18,7 @@
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Wiley |
-| **ISSN (Print)** | 1751-9004 |
+| **ISSN (Print)** | Blank. The journal page gives one ISSN, the online one below |
 | **ISSN (Online)** | 1751-9004 ([source](https://compass.onlinelibrary.wiley.com/journal/17519004), read 2026-12-18) |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/17519004 |

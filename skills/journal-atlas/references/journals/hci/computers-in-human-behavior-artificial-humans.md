@@ -19,7 +19,7 @@
 | **Abbreviation** | CHBAH (used by the journal's own aims text, Wayback copy of the journal home dated 2025-08-25: https://web.archive.org/web/20250825002333/https://www.sciencedirect.com/journal/computers-in-human-behavior-artificial-humans) |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier. Crossref publisher string "Elsevier" (https://api.crossref.org/journals/2949-8821; retrieved 2026-11-23) |
-| **ISSN (Print)** | 2949-8821 (Crossref labels this ISSN as print; the journal home copy and DOAJ list 2949-8821 as the online ISSN) |
+| **ISSN (Print)** | Blank. The journal has one ISSN: its home copy and DOAJ list it as online, while Crossref labels it print |
 | **ISSN (Online)** | 2949-8821 (the only ISSN in the OpenAlex source record, https://openalex.org/S4387287529, and in DOAJ, https://doaj.org/api/search/journals/issn:2949-8821) |
 | **Founded** | 2023: the earliest Crossref record in date order is DOI 10.1016/j.chbah.2023.100001, dated 2023-01 (https://api.crossref.org/works?filter=issn:2949-8821&sort=published&order=asc&rows=2; retrieved 2026-11-23); OpenAlex gives first publication year 2023 |
 | **URL** | https://www.sciencedirect.com/journal/computers-in-human-behavior-artificial-humans (live page read 2026-11-23, HTTP 200 after one captcha 403; older Wayback copy dated 2025-08-25 also read) |
