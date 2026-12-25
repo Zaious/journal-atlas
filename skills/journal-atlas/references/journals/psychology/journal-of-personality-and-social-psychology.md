@@ -73,8 +73,8 @@
 |--------|--------|
 | **Type** | Masked review for all submissions ([source](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), archived copy of 16 September 2026) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
-| **Reviewer reports published?** | No (per APA default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 

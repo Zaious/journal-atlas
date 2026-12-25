@@ -74,7 +74,7 @@
 | **Type** | Reviewers see who the authors are for most papers (unmasked review); masked review on request ([archived copy of 2025-12-15](https://web.archive.org/web/20251215175154/https://www.apa.org/pubs/journals/xhp), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | *(pending)* |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 

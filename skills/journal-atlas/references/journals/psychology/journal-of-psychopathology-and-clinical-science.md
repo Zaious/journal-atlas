@@ -74,8 +74,8 @@
 |--------|--------|
 | **Type** | Single-anonymized by default; masked (double-anonymous) review is optional and must be explicitly requested by the author in the cover letter (confirmed via JPCS official submission guidelines, apa.org/pubs/journals/abn/submit) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
-| **Reviewer reports published?** | No (per APA default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 

@@ -73,8 +73,8 @@
 |--------|--------|
 | **Type** | Masked review: author names and affiliations appear in the cover letter but not on the manuscript ([source](https://web.archive.org/web/20261014104001/https://www.apa.org/pubs/journals/pag/submit), archived copy of 14 October 2026) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
-| **Reviewer reports published?** | No (per APA default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 

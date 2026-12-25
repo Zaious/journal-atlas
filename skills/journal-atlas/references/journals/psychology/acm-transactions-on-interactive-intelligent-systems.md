@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Double-anonymous: submissions must be prepared for double-anonymous review, except conference extension papers ([source](https://dl.acm.org/journal/tiis/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per ACM default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
-| **Reviewer recommendations** | *(pending — typically allowed)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |

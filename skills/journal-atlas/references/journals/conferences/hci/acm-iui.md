@@ -68,7 +68,7 @@
 |--------|--------|
 | **Type** | Double-blind; reviewer count not stated (IUI 2027 call) ([source](https://iui.acm.org/2027/call-for-papers/), read 2026-12-18) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
-| **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Single decision |
 | **Reviewer recommendations** | *(varies; some conferences allow author-suggested reviewers)* |
 
@@ -87,8 +87,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (typical) | arXiv preprints common in ML/NLP/CV |
-| Under review | Varies | Conferences typically permit; some require anonymization of preprint identity |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Camera-ready posted to ACM DL / ACL Anthology / PMLR / arXiv |
 | Version of Record | Open access via proceedings | |
 
@@ -98,7 +98,7 @@
 |--------|--------|
 | **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide rate, read on the UMAP 2027 page; the IUI 2027 call still prints the 2026 rate of USD 250 / 350 |
-| **Read & Publish agreements** | ACM TAP agreements with universities |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,7 +111,7 @@
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
 | **Word limit** | Variable length: authors are encouraged to stay within 8,000 words; papers over 10,000 words should add a note at the end of the manuscript (IUI 2027 call) ([source](https://iui.acm.org/2027/call-for-papers/), read 2026-12-18) |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
-| **Abstract limit** | *(per conference; typically 150-300 words)* |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
 | **Supplementary material** | Allowed |
 | **Figure/Table limits** | *(no formal limit, count toward page budget)* |

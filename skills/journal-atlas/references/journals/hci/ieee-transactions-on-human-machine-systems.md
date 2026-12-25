@@ -74,7 +74,7 @@
 |--------|--------|
 | **Type** | Single-anonymous, at least two independent reviewers ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per IEEE default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Allowed |
 ### AI Policy
@@ -91,7 +91,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes (IEEE permits arXiv/TechRxiv) | |
-| Under review | No updates (per IEEE default) | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 (varies by journal) months |
 | Version of Record | Restricted unless IEEE Open paid | |
 ### Open Access

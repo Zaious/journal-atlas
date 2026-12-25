@@ -73,7 +73,7 @@
 |--------|--------|
 | **Type** | Double-anonymized ([source](https://designissues.scholasticahq.com/for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per MIT Press default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per MIT Press default) (Permitted on subject-specific servers) | |
+| Pre-submission | *(pending)* | |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 (varies by journal) months |
 | Version of Record | Restricted unless OA APC paid | |

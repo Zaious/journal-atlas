@@ -73,8 +73,8 @@
 |--------|--------|
 | **Type** | Masked review for all submissions: the identities of both authors and reviewers are masked ([archived copy of 2025-12-09](https://web.archive.org/web/20251209083729/https://www.apa.org/pubs/journals/edu), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
-| **Reviewer reports published?** | No (per APA default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 

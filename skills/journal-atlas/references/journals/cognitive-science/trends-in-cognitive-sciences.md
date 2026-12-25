@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Single-anonymous (Cell Press standard across all journals) ([source](https://www.cell.com/information-for-authors/after-you-submit), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
-| **Reviewer reports published?** | No (per Elsevier default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Elsevier default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |

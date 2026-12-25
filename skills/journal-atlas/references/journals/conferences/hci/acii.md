@@ -86,7 +86,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (typical) | arXiv preprints permitted |
+| Pre-submission | *(pending)* | |
 | Under review | Varies | Anonymization of preprint identity required if double-blind |
 | Post-acceptance (AAM) | Yes | Camera-ready posted to ACM DL / IEEE Xplore / etc. |
 | Version of Record | Open access via proceedings | |
@@ -108,7 +108,7 @@
 | **Article types accepted** | Full papers, short papers, workshop papers, doctoral consortium |
 | **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (page limits strictly enforced) |
-| **Abstract limit** | *(per conference; typically 150-300 words)* |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
 | **Supplementary material** | Allowed |
 | **Figure/Table limits** | *(no formal limit; count toward page budget)* |

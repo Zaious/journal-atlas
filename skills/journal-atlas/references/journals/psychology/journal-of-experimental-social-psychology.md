@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Double-blind: the manuscript contains no information that can identify the authors ([source](https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
-| **Reviewer reports published?** | No (per Elsevier default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Elsevier default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |

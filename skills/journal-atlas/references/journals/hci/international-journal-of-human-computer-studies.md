@@ -69,9 +69,9 @@
 |--------|--------|
 | **Type** | Single anonymized ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Elsevier operates cross-journal transfer)* |
-| **Reviewer reports published?** | No (per Elsevier default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
-| **Reviewer recommendations** | Allowed (per Elsevier default) |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -117,7 +117,7 @@
 | **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted via ScienceDirect |
-| **Figure/Table limits** | *(per Elsevier default)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 

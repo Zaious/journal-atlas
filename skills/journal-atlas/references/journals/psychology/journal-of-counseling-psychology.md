@@ -73,8 +73,8 @@
 |--------|--------|
 | **Type** | Double anonymized (masked review), also stated on the journal's reviewer guidelines page (https://www.apa.org/pubs/journals/cou/reviewer-guidelines) ([archived copy of 2025-11-24](https://web.archive.org/web/20251124162057/https://www.apa.org/pubs/journals/cou), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
-| **Reviewer reports published?** | No (per APA default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 

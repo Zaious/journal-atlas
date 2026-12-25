@@ -73,7 +73,7 @@
 |--------|--------|
 | **Type** | Double anonymized ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per MIT Press default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy

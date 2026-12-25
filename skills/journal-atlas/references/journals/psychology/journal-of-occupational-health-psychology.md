@@ -73,8 +73,8 @@
 |--------|--------|
 | **Type** | Double anonymized (APA calls it "masked review"): author names and affiliations appear only on a separate title page ([archived copy of 2025-11-29](https://web.archive.org/web/20251129144512/https://www.apa.org/pubs/journals/ocp), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
-| **Reviewer reports published?** | No (per APA default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 

@@ -39,7 +39,7 @@
 | **h-index** | 112 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | Not stated on the journal's pages; the 2017 UbiComp call for papers gave 20–25% over the preceding few years for the conference — third-party, conference-era figure, not a current journal rate ([source](https://ubicomp.org/ubicomp2017/calls.html), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -49,7 +49,7 @@
 | **Time to first decision** | Approximately 8 weeks (the initial review process, as the reviewer guidelines state it) ([source](https://dl.acm.org/journal/imwut/reviewers), read 2026-12-18) | |
 | **Time to first review** | ~2.0 months (8.7 weeks) average first-review-round | AI-research pass, 2026-07-13; based on a single SciRev self-report (n=1), signal_quality 2/5 — indicative only |
 | **Time to acceptance (total)** | ~3.9 months average total handling time to decision for accepted manuscripts | AI-research pass, 2026-07-13; based on a single SciRev self-report (n=1), signal_quality 2/5 — indicative only |
-| **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -68,10 +68,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind ([source](https://dl.acm.org/journal/imwut/author-guidelines), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
-| **Reviewer recommendations** | Optional (most journals accept author suggestions) |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -88,9 +88,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar preprint servers permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit preprint update; verify journal-specific policy |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -142,7 +142,7 @@
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical with theoretical sections welcomed |
 | **Quantitative vs. Qualitative** | Primarily quantitative |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

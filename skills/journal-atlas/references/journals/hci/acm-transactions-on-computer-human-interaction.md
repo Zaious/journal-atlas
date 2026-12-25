@@ -69,9 +69,9 @@
 |--------|--------|
 | **Type** | Double-anonymous review (effective 1 January 2026) ([source](https://dl.acm.org/journal/tochi/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — ACM has cross-publication transfer in some workflows)* |
-| **Reviewer reports published?** | No (per ACM default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds for TOCHI)* |
-| **Reviewer recommendations** | *(pending — typically allowed for ACM journals)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 

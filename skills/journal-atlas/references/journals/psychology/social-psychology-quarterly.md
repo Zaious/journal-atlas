@@ -73,7 +73,7 @@
 |--------|--------|
 | **Type** | Anonymous peer reviewers; authors should keep the manuscript text anonymous ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-social-psychology-quarterly_-sage-journals.pdf), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — SAGE has cascade for some title families)* |
-| **Reviewer reports published?** | No (per SAGE default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy

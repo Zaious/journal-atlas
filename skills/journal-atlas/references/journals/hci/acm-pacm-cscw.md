@@ -49,9 +49,9 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Roughly 2 months from initial submission to a decision, returned with the reviews ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) | |
-| **Time to first review** | *(community estimate)* | |
-| **Time to acceptance (total)** | *(community estimate)* | |
-| **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -70,10 +70,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22). Anonymous reviewing: submissions must have authors' names and affiliations removed ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
-| **Reviewer recommendations** | Optional (most journals accept author suggestions) |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -89,9 +89,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar preprint servers permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit preprint update; verify journal-specific policy |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -143,7 +143,7 @@
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical with theoretical sections welcomed |
 | **Quantitative vs. Qualitative** | Primarily quantitative |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

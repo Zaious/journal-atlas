@@ -91,7 +91,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes (*(verify per journal)*) | |
 | Under review | No updates | |
-| Post-acceptance (AAM) | Yes | Embargo: *(pending — typically 12)* months |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | Restricted unless OA APC paid | |
 ### Open Access
 

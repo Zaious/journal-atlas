@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Single anonymized; submissions typically go to a minimum of two reviewers ([source](https://www.sciencedirect.com/journal/cognitive-psychology/publish/guide-for-authors), read 2026-12-19) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
-| **Reviewer reports published?** | No (per Elsevier default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Elsevier default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |

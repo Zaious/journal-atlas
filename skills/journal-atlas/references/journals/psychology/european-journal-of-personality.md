@@ -73,7 +73,7 @@
 |--------|--------|
 | **Type** | Anonymized: the reviewers' and authors' names are withheld from each other; the page's key-information box says "All identities visible" (conflict on the page) ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18). Authors may choose transparent review: reviews, responses and decision letters are published with the article ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — SAGE has cascade for some title families)* |
-| **Reviewer reports published?** | No (per SAGE default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy

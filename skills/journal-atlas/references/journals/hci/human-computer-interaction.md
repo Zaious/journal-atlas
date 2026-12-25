@@ -69,9 +69,9 @@
 |--------|--------|
 | **Type** | Single-anonymous peer review by one independent anonymous expert ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hhci20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per T&F default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds for HCI journals)* |
-| **Reviewer recommendations** | *(pending — T&F typically allows author suggestions)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -87,8 +87,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per T&F default) | |
-| Under review | No updates (per T&F default) | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted unless OA APC paid | |
 
@@ -115,7 +115,7 @@
 | **Abstract limit** | Unstructured abstract of 200 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hhci20), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted via T&F online portal |
-| **Figure/Table limits** | *(per T&F default)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 

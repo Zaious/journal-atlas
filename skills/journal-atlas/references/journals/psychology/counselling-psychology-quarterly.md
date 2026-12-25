@@ -37,7 +37,7 @@
 | **h-index** | 84 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 21% (journal page; for the last full calendar year) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=ccpq20&show=instructions), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -46,7 +46,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | 4 days (average, submission to first decision) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=ccpq20&show=instructions), read 2026-12-18) | |
 | **Time to first review** | ~125 days (T&F official) | Avg. submission-to-first-post-review-decision per publisher's journal metrics page; publisher's own label, may not map 1:1 onto 'first review' if R&R rounds are involved |
-| **Time to acceptance (total)** | *(community estimate)* | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~8 days (T&F official) | Avg. acceptance-to-online-publication (Version of Record) per publisher's journal metrics page; measures online posting, not print issue assignment |
 
 ### Publication Frequency
@@ -55,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | The journal's pages disagree: its instructions say single anonymous, by one independent reviewer ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ccpq20), read 2026-12-22); its home page says double anonymized ([source](https://www.tandfonline.com/journals/ccpq20), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -85,9 +85,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -106,9 +106,9 @@
 |--------|--------|
 | **Article types accepted** | Original Research, Case Reports, Reviews, Perspectives |
 | **Word limit** | Not more than 10,000 words, inclusive of the abstract — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/counselling-psychology-quarterly), read 2026-12-18) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | No more than 275 words — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/counselling-psychology-quarterly), read 2026-12-18) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -138,8 +138,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

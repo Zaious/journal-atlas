@@ -68,7 +68,7 @@
 |--------|--------|
 | **Type** | Peer reviewed; the review model is not stated on the journal's pages ([source](https://www.benjamins.com/catalog/is), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per Benjamins default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -86,7 +86,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending — typically yes for academic journals)* | |
+| Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | Restricted unless OA APC paid | |

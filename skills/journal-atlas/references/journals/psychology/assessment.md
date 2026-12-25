@@ -47,7 +47,7 @@
 | **Time to first decision** | 7 days (median, submission to first decision, previous 12 months) ([source](https://journals.sagepub.com/metrics/asm), read 2026-12-18) | |
 | **Time to first review** | ~3.2 months (~14 weeks) (SciRev sample n=4, low confidence) | |
 | **Time to acceptance (total)** | ~8.3 months (~36 weeks) (SciRev sample n=4, low confidence) | |
-| **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -55,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymized ([source](https://journals.sagepub.com/author-instructions/ASM), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -85,7 +85,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes, with conditions | Preprint DOI must be provided at submission; author must NOT post an updated manuscript version to the preprint server while under peer review. Verified via journal's own author-instructions page, 2026-07-20. |
 | Post-acceptance (AAM) | Yes | If a preprint was posted, author must add a link on the preprint page to the final published version once accepted (verified via journal author-instructions, 2026-07-20); specific AAM self-archiving embargo period not stated on this page — general SAGE default (0-12 months, publisher-level) still applies pending further verification. |
 | Version of Record | OA model determines | |
@@ -106,9 +106,9 @@
 |--------|--------|
 | **Article types accepted** | Original Research, Brief Reports |
 | **Word limit** | Regular articles in general not more than 30 pages of text, excluding title page, abstract, tables, figures, footnotes and references (limit stated in pages) ([source](https://journals.sagepub.com/author-instructions/ASM), read 2026-12-18) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Unstructured, 150 words ([source](https://journals.sagepub.com/author-instructions/ASM), read 2026-12-18) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -138,8 +138,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

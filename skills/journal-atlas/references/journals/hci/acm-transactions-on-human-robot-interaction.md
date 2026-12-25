@@ -37,7 +37,7 @@
 | **h-index** | 63 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 67% (2023 table on an HRI community publishing-guide page) — third-party; the journal itself reports no rate ([source](https://www.human-robot-interaction.org/2023/09/22/the-hri-journal-publishing-guide/), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -45,9 +45,9 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | No first-decision figure stated; the journal aims to complete the process from submission to decision in 3 months (stated target) ([source](https://dl.acm.org/journal/thri/author-guidelines), read 2026-12-18) | |
-| **Time to first review** | *(community estimate)* | |
-| **Time to acceptance (total)** | *(community estimate)* | Not a direct total-time measure, but author guidelines set revision turnaround windows: minor revisions expected back within 2 months, major revisions within 3 months of decision. Corroborated via independent search 2026-07-20 (source: dl.acm.org/journal/thri/author-guidelines). |
-| **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | Not a direct total-time measure, but author guidelines set revision turnaround windows: minor revisions expected back within 2 months, major revisions within 3 months of decision. Corroborated via independent search 2026-07-20 (source: dl.acm.org/journal/thri/author-guidelines). |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -66,10 +66,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind, except for conference extension papers ([source](https://dl.acm.org/journal/thri/author-guidelines), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
-| **Reviewer recommendations** | Optional (most journals accept author suggestions) |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -86,7 +86,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar preprint servers permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit preprint update; verify journal-specific policy |
 | Post-acceptance (AAM) | Yes | No embargo — per ACM's Publication Rights & Licensing Policy, authors retain unrestricted right to post pre-submission, submitted, and accepted-manuscript versions to arXiv/other non-commercial repositories at any stage; ACM asks authors to also post the DOI of the Version of Record. Verified 2026-07-20 (acm.org/publications/policies/publication-rights-and-licensing-policy). |
 | Version of Record | OA model determines | |
@@ -140,7 +140,7 @@
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical with theoretical sections welcomed |
 | **Quantitative vs. Qualitative** | Primarily quantitative |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
