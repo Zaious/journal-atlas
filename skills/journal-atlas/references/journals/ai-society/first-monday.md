@@ -2,11 +2,11 @@
 
 # First Monday
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
-> **Note**: Partial entry. The journal's own site did not answer on 2026-12-22 (connections to firstmonday.org timed out), so nothing here comes from it: the closure is reported by third parties and the figures come from OpenAlex and Crossref.
+> **Note**: Partial entry, kept for reference. The closure is stated on the journal's own home page, read on 2026-12-25; the figures come from OpenAlex and Crossref.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
-> **Publication status:** Appears to have ceased publication — third parties report that the May 2026 issue was the last, after 30 years: Wikipedia, citing the journal's announcement of 6 January 2026 ([source](https://en.wikipedia.org/wiki/First_Monday_%28journal%29), read 2026-12-22), and a message of 6 February 2026 on the Association of Internet Researchers' list ([source](https://lists.aoir.org/archives/list/air-l@lists.aoir.org/thread/HWPXAO74YLD2QUEIV4GZNOD2S2ZFYBHH/), read 2026-12-22). Crossref records no article dated after 28 May 2026 ([source](https://api.crossref.org/works?filter=issn:1396-0466,from-pub-date:2026-01-01&rows=100&sort=published&order=desc&select=DOI,volume,issue,published), read 2026-12-22). The journal's own notice could not be read on 2026-12-22. This entry is retained for historical reference and **should not be recommended as a live submission target**. Last issue May 2026, as third parties report; the sources read name no successor.
+> **Publication status:** Ceased publication — the journal's home page says that it ended after three decades with the May 2026 issue ([source](https://firstmonday.org/), read 2026-12-25); it had announced this on 6 January 2026, as Wikipedia reports ([source](https://en.wikipedia.org/wiki/First_Monday_%28journal%29), read 2026-12-22). Its articles stay archived at the Library of Congress, the University of Illinois at Chicago and elsewhere (same home page). This entry is retained for historical reference and **should not be recommended as a live submission target**. Last issue May 2026; the pages read name no successor.
 
 ---
 
@@ -58,7 +58,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | Ended with the May 2026 issue, as third parties report; see the banner |
+| **Schedule** | Ended with the May 2026 issue ([source](https://firstmonday.org/), read 2026-12-25) |
 | **Articles per year (approx.)** | None after May 2026; see the banner |
 | **Special issues?** | *(pending)* |
 
@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Not applicable: the journal appears to have ceased publication and takes no manuscripts (see Publication status) |
+| **Has journal-specific AI policy?** | Not applicable: the journal has ceased publication and takes no manuscripts (see Publication status) |
 | **Explicit permission gate?** | N/A |
 | **Leniency (1-5)** | N/A |
-| **Summary** | Not applicable: the journal appears to have ceased publication and takes no manuscripts (see Publication status) |
+| **Summary** | Not applicable: the journal has ceased publication and takes no manuscripts (see Publication status) |
 | **Source URL** | N/A |
 
 ### Preprint Policy
@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **Skeleton** — structural and policy rows only. No Soft Metadata exists for this journal yet; the journal appears to have ceased publication, so do not recommend it.
+> **Skeleton** — structural and policy rows only. No Soft Metadata exists for this journal yet; the journal has ceased publication, so do not recommend it.
 
 ### Epistemological & Political Leanings
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods). Skeleton: the journal's own site timed out and third parties report that it closed with the May 2026 issue; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |
+| 2026-12-25 | Closure confirmed: the journal's own home page says that it ceased publication with the May 2026 issue; before, the entry rested on third parties. | @Zaious (AI-assisted) |

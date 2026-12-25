@@ -73,7 +73,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Conflicting on the journal's own pages. The home page and guidelines say that from 2025-01-01 reviewing "will adopt a double-anonymous format" and papers submitted from that date must be fully anonymised, with papers submitted earlier treated as single-anonymous (https://transactions.games/submit/submission-guidelines, read 2026-11-23); the same page later says "The journal operates a double-blind review process"; the reviewer-resources page says each published article was reviewed by at least two reviewers under a single-blind process (https://transactions.games/submit/reviewer-resources). The IEEE Xplore about page, read in a real browser 2026-11-23 (https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=7782673), says each article gets at least two independent reviewers under a "single and/or double anonymous" process and is screened for plagiarism before acceptance; it does not settle which applies now. Current model therefore still unverified; confirm on the submission site |
+| **Type** | Double-anonymous for every paper submitted since 1 January 2025: manuscripts must be fully anonymised ([source](https://transactions.games/submit/submission-guidelines), read 2026-12-25). Each article gets at least two independent reviewers (https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=7782673, read in a real browser 2026-11-23). An older page for reviewers still describes a single-blind process (https://transactions.games/submit/reviewer-resources) |
 | **Transferable / Cascade?** | Blank. No source read |
 | **Reviewer reports published?** | Blank. The pages read say nothing about publishing reports |
 | **Typical R+R rounds** | Number of rounds blank. For a revise-and-resubmit, "If a revised version is sent within 6 months, it will most probably be handled by the same Action Editor" (https://transactions.games/submit/submission-guidelines, re-read 2026-11-24); for minor revisions "there will not be any additional round of review". The guidelines list the decisions Accept, Accept with minor revisions and further outcomes; the Associate Editor "will ordinarily make a recommendation after receiving three reviews (two for letters)" (guidelines, review-process section) |
@@ -105,8 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid in effect: the open access page describes a CC BY route and a standard IEEE copyright-form route (https://transactions.games/submit/open-access) |
-| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22). Page charges are separate: a voluntary USD 110 per printed page, and a mandatory USD 200 for each page over 10 (full papers), 15 (survey), 6 (short) or 4 (letters) ([source](https://transactions.games/submit/submission-guidelines), read 2026-12-22) |
-| **Gold OA offered?** | Yes, through the CC BY route, for USD 2,800 |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
+| **Over-length page charge** | USD 200 for each page over 10 (full papers), 15 (survey), 6 (short) or 4 (letters), imposed if the voluntary page charge is not paid; that voluntary charge is USD 110 per printed page and is requested after acceptance ([source](https://transactions.games/submit/submission-guidelines), read 2026-12-25) |
+| **Gold OA offered?** | Yes, through the CC BY route, for the price above |
 | **Read & Publish agreements** | Blank. No source read |
 
 ---
@@ -117,7 +118,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Full papers (10 to 14 pages, fees apply over 10), letters (4 pages), survey papers (15 to 20 pages, fees over 15), short papers (6 to 8 pages, fees over 6) and immersive papers (6 to 14 pages plus an interactive part as a zip file); the guidelines also name dataset and benchmark papers, instrumentation and infrastructure papers, replication papers, and negative and null-result papers as welcome (guidelines) |
+| **Article types accepted** | Full papers (10 to 14 pages, fees apply over 10), letters (4 pages), survey papers (15 to 20 pages, fees over 15), short papers (6 to 8 pages, fees over 6) and immersive papers (6 to 14 pages, fees over 10, plus an interactive part as a zip file); the guidelines also name dataset and benchmark papers, instrumentation and infrastructure papers, replication papers, and negative and null-result papers as welcome (guidelines) |
 | **Word limit** | None in words: limits are in pages of the IEEE two-column format, including references and optional author biographies but excluding supplementary material (guidelines); the same page also says papers over 12 pages are considered only if the author justifies the length in the cover letter |
 | **Word limit negotiability** | The 12-page justification rule above is the only exception found |
 | **Abstract limit** | 150 to 200 words, one paragraph, self-contained; 2 to 5 keywords (guidelines) |
@@ -176,7 +177,7 @@
 
 - **Mandatory framing?** Scope rule: the journal welcomes work on "all scientific, technical, and engineering aspects of games" and its guidelines ask for "mature work that is original" (https://transactions.games/ and https://transactions.games/submit/submission-guidelines, read 2026-11-23).
 - **What kind of engagement?** Technical contributions to game technologies, design and evaluation; the Editor-in-Chief's editorial (undated on the page) aims to make the journal "the central hub for this interdisciplinary field" (https://transactions.games/about/editorial). 113 of 424 titles (26.7%) carry AI, machine-learning or procedural-generation wording.
-- **Article type and length**: five types measured in pages: full 10 to 14, short 6 to 8, survey 15 to 20, letter 4, immersive 6 to 14 (see Format).
+- **Article type and length**: five types measured in pages: full 10 (up to 14 with charges), short 6 (up to 8), survey 15 (up to 20), letter 4, immersive 6 to 14 with charges over 10 (see Format).
 - **Special-issue framing seen**: five special-issue pages are linked from the home page (https://transactions.games/ ), including Large Language Models and Games and Open Game Data for Games for Impact.
 - **Consequences of ignoring it**: over-length papers incur a $200 per page charge above the limit only if the voluntary page charge is not honoured; conference papers and book chapters already published are not acceptable unless significantly enhanced (guidelines, read 2026-11-23).
 
@@ -200,7 +201,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **First-person voice acceptance (0-5)** | Not scored. Crossref holds 0 abstracts for this journal (0 of 497 records), so first-person use cannot be sampled from the abstracts, and article openings were not read. The guidelines do not mention first person (https://transactions.games/submit/submission-guidelines) |
-| **Expected density** | Page limits, not words: 10 to 14 pages for full papers including references; letters 4 pages (guidelines) |
+| **Expected density** | Page limits, not words: 10 pages for full papers including references, up to 14 with over-length charges; letters 4 pages (guidelines) |
 | **Abstract and keywords** | 150 to 200 words in one paragraph, 2 to 5 keywords; the page also says an abstract should include "three or four different keywords or phrases" (guidelines) |
 | **Writing style notes** | IEEE Transactions format and IEEE reference style; abstracts without abbreviations, footnotes or references; detailed derivations may go in appendices (guidelines) |
 | **Authorship pattern** | Crossref author-list counts for the 424 records that have one: 1 author 19, 2 authors 75, 3 authors 113, 4 or more 217 (retrieved 2026-11-23) |
@@ -213,7 +214,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 |--------|--------|----------|
 | **Dominant tradition** | Board page: 1 Editor-in-Chief, 6 Strategic Advisors (one of them an industry associate editor), an Associate Editors section (entry count not taken), 4 administrative roles. Each associate editor lists research topics; entries seen in the part of that section read mention game AI, reinforcement learning, procedural content generation, game analytics, serious games, HCI and VR/AR/XR | https://www.transactions.games/about/editors |
 | **Reviewer list size** | Blank. No public reviewer list found; the become-a-reviewer page (https://transactions.games/become-a-reviewer, read in a real browser 2026-11-23) says the journal is looking to expand its reviewer board and asks volunteers to fill in a form | https://transactions.games/submit/reviewer-resources |
-| **Review model** | Conflicting statements: double-anonymous from 2025-01-01 (home page and guidelines), "double-blind" (guidelines), single-blind with at least two reviewers (reviewer-resources page), "single and/or double anonymous" (Xplore about page, read 2026-11-23); unverified | https://transactions.games/submit/submission-guidelines ; https://transactions.games/submit/reviewer-resources |
+| **Review model** | Double-anonymous for papers submitted since 2025-01-01 (guidelines, read 2026-12-25); the older reviewer-resources page says single-blind with at least two reviewers, and the Xplore about page says "single and/or double anonymous" (read 2026-11-23) | https://transactions.games/submit/submission-guidelines ; https://transactions.games/submit/reviewer-resources |
 | **Reviewer competence variance** | Blank. SciRev has 0 reviews for this journal | https://scirev.org/journal/ieee-transactions-on-games/ |
 | **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 2 of 424 titles, so qualitative work is rare here, which is a publication fact, not a reviewer fact | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | The Editor-in-Chief's editorial (undated on the page) plans collaboration with the conferences IEEE CoG, CHI PLAY, AIIDE, Serious Play, the International Joint Conference on Serious Games and Foundations of Digital Games | https://transactions.games/about/editorial |
@@ -241,13 +242,13 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Dataset papers are welcomed and authors are told to host data on Zenodo, GitHub or Figshare; the submission system has a data-repository question (GitHub, Dryad or Other) (guidelines, read 2026-11-23); no mandatory data-sharing rule found |
 | **OPSEC compatibility** | Double-anonymous for submissions from 2025-01-01: no author names, affiliations, biographies or funding acknowledgments in the manuscript; anonymised repositories through https://anonymous.4open.science/ (https://transactions.games/submit/submission-guidelines); preprints allowed (see Preprint Policy) |
 | **AI use** | No journal-level AI-use text read (see AI Policy) |
-| **Open access and cost** | CC BY route at USD 2,800; optional page charge $110 per page and an over-length charge of $200 per page imposed if the voluntary charge is not honoured (see Open Access) |
+| **Open access and cost** | CC BY route at USD 2,800 in 2026 and USD 2,995 in 2027; optional page charge $110 per page and an over-length charge of $200 per page imposed if the voluntary charge is not honoured (see Open Access) |
 | **Funding and permissions** | Copyright transfer to IEEE with a signed form after acceptance, or the CC BY route (guidelines and open access page) |
 | **Prior and parallel publication** | Previously published conference papers and book chapters are not acceptable unless significantly enhanced; the cover letter must state the work is not under review elsewhere (guidelines) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**signal_quality (0-5)**: overall 2. Per layer: Crossref counts (titles only) 2 (0 abstracts; no country data); journal-specific policies and guidelines 3 (read live, but the review-model statements conflict); editorial board 2 (roles counted, entries not); experiential layer 0 (SciRev has a page but no reviews).
+**signal_quality (0-5)**: overall 2. Per layer: Crossref counts (titles only) 2 (0 abstracts; no country data); journal-specific policies and guidelines 3 (read live); editorial board 2 (roles counted, entries not); experiential layer 0 (SciRev has a page but no reviews).
 
 **Sources cited across this entry:**
 - https://transactions.games/ , /submit/submission-guidelines , /submit/open-access , /submit/reviewer-resources , /about/editorial , https://www.transactions.games/about/editors (all HTTP 200, read live 2026-11-23)
@@ -272,7 +273,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, review times, R+R rounds, transfer and cascade, reviewer reports published, reviewer list, issues per year: no source on the pages read.
-- Review model: the journal's own pages conflict (see Peer Review).
 - Reviewer culture, competence variance, quantitative mindset bias: SciRev has no reviews.
 - Author countries and exact board counts by country: not printed.
 - First-person voice: Crossref has no abstracts.
@@ -297,7 +297,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### Soft Tax
 
-- **Unclear review model**: the journal's own pages state double-anonymous, double-blind and single-blind in different places, so what reviewers see is unverified (Peer Review).
+- **Anonymisation work**: the review is double-anonymous, so names, biographies and funding acknowledgments come out of the manuscript; an older reviewer page still says single-blind (Peer Review).
 - **Timing**: the guidelines state only a goal of a decision within 3 months; no measured time and no SciRev entries exist (Review Cycle Time).
 - **Cost**: page charges of $110 per page are requested after acceptance (optional) and over-length charges apply only if the voluntary charge is not honoured (Open Access).
 
@@ -336,3 +336,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; call of the special issue on ethics in game AI read in an archived copy; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
+| 2026-12-25 | Review type settled as double-anonymous from the journal's current guidelines; the over-length charge has a row of its own, with its condition; page limits told apart from the longest length allowed with charges. | @Zaious (AI-assisted) |

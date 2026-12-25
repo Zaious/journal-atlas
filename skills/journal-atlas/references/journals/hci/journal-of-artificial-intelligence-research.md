@@ -118,7 +118,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Full-length research articles, research notes (very brief papers extending or evaluating previous work), survey articles and special-track articles. The about page says survey submissions are paused from 2026-12-01, with reopening planned for January 2027. OpenAlex type counts, 2021-11-23 to 2026-11-23: 587 articles, 5 reviews (retrieved 2026-11-23) |
+| **Article types accepted** | Full-length research articles, research notes (very brief papers extending or evaluating previous work), survey articles and special-track articles. The about page says that surveys are paused from 1 December 2026 while new criteria are written, and that it plans to take them again in January 2027; check it before sending a survey ([source](https://jair.org/index.php/jair/about), read 2026-12-25). OpenAlex type counts, 2021-11-23 to 2026-11-23: 587 articles, 5 reviews (retrieved 2026-11-23) |
 | **Word limit** | No word or page limit found on the pages read. The editorial charter says short, high-quality articles are welcome and authors are urged to be concise (https://jair.org/index.php/jair/about) |
 | **Word limit negotiability** | Not applicable: no limit found |
 | **Abstract limit** | No word count found. Structured abstracts (Background and further labelled parts) are encouraged but not mandatory, through the journal's LaTeX template (submissions page). 41 of the 592 OpenAlex abstracts begin with "Background" (pattern `structured_abstract` in AI-Research Notes): 31 dated 2026, 9 dated 2025, 1 dated 2024 |
@@ -180,7 +180,7 @@
 - **What kind of engagement?** Papers should report what was learned rather than what was done, acknowledge predecessors, and say why current terminology is insufficient if new terms are introduced; theory papers should also discuss practical utility; reported experiments should be reproducible (editorial charter).
 - **Required submission answers**: the submission form requires three answers, namely why the work matters to other AI researchers (150 words or fewer), 1 to 3 closest JAIR papers and how the work differs (150 words or fewer), and any prior or parallel publication; articles with little similarity to published JAIR articles have a high chance of rejection without review (https://jair.org/index.php/jair/about/submissions).
 - **Categories the journal says usually face summary rejection**: papers rejected elsewhere without extensive improvement; incremental or narrow-audience results; surveys that only summarise literature; papers that apply known AI techniques without methodological insight; papers insufficiently grounded in the state of the art (submissions page).
-- **Article types**: research articles, research notes, surveys (paused from 2026-12-01, reopening planned January 2027) and special tracks (about page).
+- **Article types**: research articles, research notes, surveys (paused in December 2026, planned to be taken again in January 2027) and special tracks (about page).
 - **Consequences of ignoring it**: the journal states that a significant fraction of first-time submissions are summarily rejected, often for lacking results of importance to the global AI community or methodological insight (https://jair.org/index.php/jair/transparent-publishing); no desk-reject percentage is stated.
 
 ### Methodological Preferences
@@ -329,7 +329,7 @@ structured_abstract       ^\s*Background[:.]   (case-sensitive; abstract only; `
 - **Format**: a submission not in the JAIR PDF format, for example a conference format, is rejected without review (Format).
 - **Parallel submission**: a manuscript under review or published elsewhere is rejected with a six-month submission ban (Practical Concerns, Duplicate submission).
 - **Required answers**: submissions whose three required answers are not clearly given will not be considered (Framing Requirements).
-- **Surveys**: survey submissions are paused from 2026-12-01, with reopening planned for January 2027 (Format).
+- **Surveys**: paused from 2026-12-01; the journal planned to take them again in January 2027, so check its about page first (Format).
 - No other hard blocker is supported by a fact I could read; ethics-approval rules and the open-access agreement text are unknown (Practical Concerns blanks).
 
 ### Soft Tax
@@ -376,3 +376,4 @@ structured_abstract       ^\s*Background[:.]   (case-sensitive; abstract only; `
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Pause for survey articles read again and worded so that it stays true after January 2027. | @Zaious (AI-assisted) |

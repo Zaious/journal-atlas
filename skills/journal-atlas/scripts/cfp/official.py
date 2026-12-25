@@ -283,6 +283,8 @@ def conditions(journal: dict, content: str) -> dict:
         cell = fit_score.table_cell(content, label)
         amount = _AMOUNT.search(cell) if cell else None
         charges[key] = amount.group() if amount else None
+    # Charged only above the page limit, so it does not make publishing cost money: it is shown, not counted.
+    over = _AMOUNT.search(fit_score.table_cell(content, r"Over-length page charge\b") or "")
     apc = journal.get("apc_usd_oa")
     to_publish = fit_score.effective_apc(journal, False)
     free = None if to_publish is None and not journal.get("apc_other") else to_publish == 0
@@ -290,6 +292,7 @@ def conditions(journal: dict, content: str) -> dict:
         "oa_model": journal.get("oa_model"),
         "apc": f"USD {apc:,}" if apc else ("0" if apc == 0 else journal.get("apc_other")),
         **charges,
+        "over_length_charge": over.group() if over else None,
         # True: a paper can appear here without a payment. None: the entry does not say.
         "no_fee": False if any(charges.values()) else free,
         # "none", "charged", or None: the entry does not record whether one is asked for.

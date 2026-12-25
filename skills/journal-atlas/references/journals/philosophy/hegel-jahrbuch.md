@@ -17,11 +17,11 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | De Gruyter |
+| **Publisher** | Duncker & Humblot ([source](https://ojs.duncker-humblot.de/ojs/index.php/hgjb/about/submissions), read 2026-12-25); De Gruyter published it before |
 | **ISSN (Print)** | 0073-1579 |
 | **ISSN (Online)** | 2192-5550 |
 | **Founded** | *(pending)* |
-| **URL** | https://www.degruyterbrill.com/journal/key/hgjb/html |
+| **URL** | https://ojs.duncker-humblot.de/ojs/index.php/hgjb/index |
 | **Author / Submission Guidelines** | https://hegel-gesellschaft.org/english/yearbooks/ ; https://ojs.duncker-humblot.de/ojs/index.php/hgjb/about/submissions |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | German, English, French ([source](https://hegel-gesellschaft.org/onewebmedia/Author%20Guidelines%20HJB_2026ff._english.pdf), read 2026-12-22) |
@@ -252,3 +252,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-25 | Publisher and home page: Duncker & Humblot, whose rules the entry already gives, in place of De Gruyter. | @Zaious (AI-assisted) |
