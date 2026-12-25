@@ -159,7 +159,12 @@ read each word.
    read it whole), and run again. The suggestions go by shared words
    and spelling, not meaning: take one only if it fits the paper. If none fits,
    leave the topic out and tell the user that the ranking does not rest on it.
-4. Tell the user which topic names were used.
+4. Give topics in English, whatever language the paper is in.
+5. Read the line "Venues found by topic" and every line that starts with
+   WARNING. When it says that the entries do not cover the subject well, say so
+   first, call the venues leads, and name no top pick. A topic that finds two
+   venues, or half of all, needs another word.
+6. Tell the user which topic names were used.
 
 ```bash
 python "${CLAUDE_SKILL_DIR}/scripts/fit_score.py" --topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000 --apc-budget 0 --ai-usage none --top-n 15
@@ -219,7 +224,10 @@ Eliminate journals that fail any hard constraint:
     could confirm that it takes manuscripts. Do not put such a venue first, and
     tell the user to write to it before preparing anything.
 - Venue accepts manuscripts in none of the user's languages (never eliminate one
-  whose submission languages are not verified; say that they are not)
+  whose submission languages are not verified; say that they are not). For a
+  manuscript that is not in English the script puts these after the venues known
+  to take it and prints a warning. Keep that order, and tell the user to check the
+  journal's page, because many of them publish in English only
 - Word limit too low for the paper. When the limit leaves out references or notes,
   or the entry says that longer papers are considered, the script keeps the venue
   and prints a note: pass on what to check. If the user's count has no references

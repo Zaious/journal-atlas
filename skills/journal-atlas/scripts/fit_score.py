@@ -75,7 +75,7 @@ from collections import Counter
 from dataclasses import dataclass, field, replace
 from datetime import date
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any, Iterable, Optional
 
 # Titles may be in any script; a cp950 or cp1252 console cannot print them all.
 if __name__ == "__main__" and (sys.stdout.encoding or "").lower() != "utf-8":
@@ -438,6 +438,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "not_recommended_for": _extract_strategic_text(content, "Not Recommended For"),
         "best_suited_for": _extract_strategic_text(content, "Best Suited For"),
         "submission_languages": submission_languages(content),
+        "english_share": english_share(content),
         "publication_status": status,
         "publication_status_note": status_note,
     }
@@ -863,7 +864,7 @@ def parse_fee(cell: Optional[str]) -> tuple[Optional[int], Optional[str]]:
         return None, None
     if _NO_FEE.match(text):
         return 0, None
-    opens_blank = bool(_NO_VALUE_CELL.match(text) or re.match(r"\W*[\w-]+ amount not\b", text, re.IGNORECASE))
+    opens_blank = bool(_NO_VALUE_CELL.match(text) or re.match(r"\W*(?:[\w-]+ )?amount not\b", text, re.IGNORECASE))
     other = None
     for segment in re.split(r"[.;]\s", text):
         if opens_blank and not re.search(r"third-party", segment, re.IGNORECASE):
@@ -1330,7 +1331,8 @@ def _detect_ai_permission_gate(content: str) -> Optional[bool]:
     )
     if match:
         value = match.group(1).strip().lower()
-        if value.startswith("yes"):
+        if value.startswith("yes") or re.match(
+                r"conditional\b[^.]*\bnot allowed unless\b[^.]*\bpermission\b[^.]*\bgranted", value):
             return True
         if value.startswith("no"):
             return False
@@ -1363,6 +1365,7 @@ _AI_EDITING_ONLY = re.compile(
     r"AI use (?:is allowed )?only for copy ?editing or proofing|restricted to copyediting/readability only|"
     r"use AI only for correcting language|used solely to improve readability and language of the text|"
     r"used only to polish the language|used only for copyediting and readability|"
+    r"\bonly to polish (?:the )?language\b[^.;]{0,40}\bnot to generate\b|"
     r"allowed only for organising literature, wording and English polishing|"
     r"not prohibited but only to improve the language|In the writing, AI may only improve|"
     r"permitted for light editing only|restricts AI to checking completeness/readability", re.IGNORECASE)
@@ -2188,8 +2191,16 @@ def topic_basis(paper: "Paper", js: "JournalScore") -> Optional[str]:
     return TOPIC_MATCH if density > 0 else TOPIC_NONE
 
 
-def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float, bool]:
-    """Sort key for passing venues: score, with two exceptions.
+def language_unconfirmed(paper: "Paper", js: "JournalScore") -> bool:
+    """The paper is in none but languages other than English, and nobody checked
+    which languages the venue takes. It is never left out for that, but it comes
+    after the venues known to take the paper."""
+    return (js.language_class == LANG_UNVERIFIED
+            and "English" not in {base_language(name) for name in paper.manuscript_languages})
+
+
+def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, bool, float, bool]:
+    """Sort key for passing venues: score, with these exceptions.
 
     multilingual_venues "last" moves venues taking English and other languages
     behind the rest. And a venue whose topic table matches at least one of the
@@ -2197,13 +2208,53 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float, 
     lets the latter reach 50 on its other dimensions, and a weak match can end
     below that (docs/status/TOPIC_SHARE_2026-12.md). Venues with no topic table
     stay among those without a match, by score. A venue about which nothing is
-    known has the neutral 50 and comes after the others that have it. Scores are
+    known has the neutral 50 and comes after the others that have it. Within each
+    of these groups a venue that may be dormant comes after the active ones, and
+    one of language_unconfirmed() after those known to take the paper. Scores are
     not changed.
     """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
             topic_basis(paper, js) != TOPIC_MATCH,
+            js.publication_status == DORMANT,
+            language_unconfirmed(paper, js),
             -js.score,
             not dimensions_with_data(js.dimension_scores))
+
+
+# The best venue has to reach this on the topics together, which is what a topic
+# without a count scores, before the list is presented as covering the subject.
+COVERED = 50.0
+
+
+def ranking_warnings(paper: "Paper", passing: list["JournalScore"], shown: int,
+                     topic_found: bool = True) -> list[str]:
+    """What the reader must know before trusting the first places: that the
+    subject is not covered well here, and that a language was not confirmed.
+    `topic_found` False: topic_messages() has said that no topic matched."""
+    lines = []
+    if paper.topics and not topic_found:
+        pass
+    elif not paper.topics:
+        lines.append("WARNING: no topic was given, so this ranking says nothing about subject fit.")
+    else:
+        matching = [js for js in passing if topic_basis(paper, js) == TOPIC_MATCH]
+        active = [js.dimension_scores["topic_density"] or 0.0 for js in matching if js.publication_status != DORMANT]
+        if not matching:
+            lines.append("WARNING: no venue that passed the limits matches the subject, so the first place is "
+                         "no recommendation.")
+        elif not active or max(active) < COVERED:
+            lines.append("WARNING: these entries do not cover the subject well. No venue that passed the limits "
+                         f"reaches {COVERED:.0f} of 100 on "
+                         + ("the topics together" if len(paper.topics) > 1 else "the topic")
+                         + f" (best: {max(active, default=0.0):.0f}), so treat the first places as leads and not as "
+                         "recommendations.")
+    unconfirmed = sum(language_unconfirmed(paper, js) for js in passing[:shown])
+    if unconfirmed:
+        lines.append(f"WARNING: for {unconfirmed} of the {min(shown, len(passing))} venues shown nobody has checked "
+                     f"whether they take manuscripts in {' or '.join(paper.manuscript_languages)}. Many such venues "
+                     "publish in English only. They come after the venues known to take the paper; check the "
+                     "journal's own page first.")
+    return lines
 
 
 def language_left_out(results: list["JournalScore"]) -> dict[str, Any]:
@@ -2310,7 +2361,7 @@ def constraint_notes(paper: Paper, journal: dict[str, Any]) -> list[str]:
         notes.append("asks for ethics approval for work with human participants; the paper has none, "
                      "so check whether an exemption applies")
     rule = journal.get("ai_text_rule")
-    if paper.ai_use == AI_EDITING and rule == "banned":
+    if paper.ai_use == AI_EDITING and rule == "banned" and not journal.get("ai_editing_banned"):
         notes.append("AI policy does not accept text written with AI; check that it allows language editing")
     elif paper.ai_use != AI_NONE and rule == "limited":
         notes.append("AI policy limits text written with AI; read it before you submit")
@@ -2455,20 +2506,48 @@ def score_methodology(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     return None if score is None else (score / 5.0) * 100
 
 
+# Names authors use -> names the entries use for the same method.
+METHOD_NAMES = {
+    "phenomenology": ("phenomenological",), "phenomenological": ("phenomenology",),
+    "rct": ("randomized controlled trial", "quantitative experimental", "experiment"),
+    "randomised controlled trial": ("quantitative experimental", "experiment"),
+    "randomized controlled trial": ("quantitative experimental", "experiment"),
+    "clinical trial": ("quantitative experimental", "experiment"),
+    "philosophical": ("philosophical argument", "conceptual"), "interview": ("qualitative interviews",),
+    "questionnaire": ("survey",), "scoping review": ("systematic review", "literature review"),
+}
+
+
 def methodology_level(scores: dict[str, int], method: str) -> Optional[int]:
     """The 0-5 rating of the row for `method`: the row with exactly that name,
-    else one with it as a whole word, else one with a word that begins with it.
-    The first row merely containing the letters used to win, so an ethnography
-    was scored by the row for autoethnography."""
-    wanted = _words(method)
+    else one with it as a whole word, else one with a word that begins with it,
+    else the same for its other names in METHOD_NAMES. The first row merely
+    containing the letters used to win, so an ethnography was scored by the row
+    for autoethnography."""
     rows = [(_words(label), score) for label, score in scores.items()]
-    for fits in (lambda label: label == wanted,
-                 lambda label: phrase_in(wanted, label),
-                 lambda label: len(wanted) == 1 and any(w.startswith(wanted[0]) for w in label)):
-        for label, score in rows:
-            if wanted and fits(label):
-                return score
+    others = next((names for name, names in METHOD_NAMES.items() if _words(name) == _words(method)), ())
+    for name in (method, *others):
+        wanted = _words(name)
+        for fits in (lambda label: label == wanted,
+                     lambda label: phrase_in(wanted, label),
+                     lambda label: len(wanted) == 1 and any(w.startswith(wanted[0]) for w in label)):
+            for label, score in rows:
+                if wanted and fits(label):
+                    return score
     return None
+
+
+def method_warning(paper: Paper, journals: Iterable[dict[str, Any]]) -> list[str]:
+    """A sentence when no entry rates the paper's method under that name, so
+    that "no data" at every venue is not taken for a gap in the entries."""
+    if not paper.methodology:
+        return []
+    rated = [j["methodology_scores"] for j in journals if j.get("methodology_scores")]
+    if not rated or any(methodology_level(scores, paper.methodology) is not None for scores in rated):
+        return []
+    return [f'WARNING: no entry rates the method "{paper.methodology}" by that name, so the method counts for '
+            "nothing here. Names in use: qualitative interviews, case study, ethnography, mixed methods, survey, "
+            "quantitative experimental, meta-analysis, theoretical."]
 
 
 def score_sensitive_topics(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
@@ -2504,6 +2583,9 @@ def score_voice(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
 def _mentions_any(text: Optional[str], needles: list[str]) -> bool:
     if not text or not needles:
         return False
+    # A search pattern the entry quotes (`well-being|burnout|emotion`) is how
+    # something was counted, not whom the venue suits.
+    text = re.sub(r"`[^`\n]*`", " ", text)
     words = _words(text)
     # Whole words, so that "theoretical" is not found in "atheoretical". Chinese,
     # Japanese and Korean have no spaces between words, so there the letters are
@@ -2843,8 +2925,13 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
         return sum(not listing.isdisjoint(found) for listing in listings)
 
     report = {}
-    for topic in paper.topics:
+    given, paper.topics = paper.topics, [t for t in paper.topics if set(_words(t)) - _JOINING_WORDS]
+    for topic in given:
         wanted = _words(topic)
+        if topic not in paper.topics:  # "and" stood in 300 topic names
+            report[topic] = {"read_as": [], "loose": [], "nearest": [], "matches": False, "venues": 0,
+                             "ignored": True}
+            continue
         direct = named(topic)
         read_as = [name for phrase in synonyms.get(" ".join(wanted), []) for name in named(phrase)]
         # One venue is asked about at a time by query_calls.py: there "few" is none.
@@ -2891,14 +2978,37 @@ def topic_messages(report: dict[str, dict[str, Any]]) -> list[str]:
             lines.append(f'"{topic}" read as: {"; ".join(close)}')
         if found.get("loose"):
             lines.append(f'"{topic}" also looked for, at half the marks, in: {"; ".join(found["loose"])}')
+    ignored = [topic for topic, found in report.items() if found.get("ignored")]
+    if ignored:
+        lines.append(f"WARNING: left out, because it names no subject: {', '.join(map(repr, ignored))}")
+        report = {topic: found for topic, found in report.items() if topic not in ignored}
     unmatched = [topic for topic, found in report.items() if not found["matches"]]
     if unmatched:
         lines.append(f"WARNING: no venue lists {len(unmatched)} of the {len(report)} topics, so every venue "
                      "scores 0 for them. Use a topic name of the entries instead:")
         lines += [f'  "{topic}": nearest names: {"; ".join(report[topic]["nearest"]) or "none"}'
                   for topic in unmatched]
+        if any(CJK.search(topic) for topic in unmatched):
+            lines.append("  Most entries list their topics in English; give the topics in English, "
+                         "whatever language the paper is in.")
         if len(unmatched) == len(report):
             lines.append("WARNING: no topic matched, so this ranking says nothing about subject fit.")
+    return lines
+
+
+TOO_GENERAL = 1 / 3
+
+
+def topic_counts(report: dict[str, dict[str, Any]], total: int) -> list[str]:
+    """How many venues each topic finds, so that a word that finds two, or half
+    of all, is noticed."""
+    if not report:
+        return []
+    lines = [f"Venues found by topic, of {total}: "
+             + "; ".join(f'"{topic}" {found["venues"]}' for topic, found in report.items())]
+    general = [topic for topic, found in report.items() if found["venues"] > TOO_GENERAL * total]
+    if general and total >= 100:
+        lines.append(f"WARNING: too general to tell venues apart: {', '.join(general)}. Name the subject more closely.")
     return lines
 
 
@@ -3076,6 +3186,7 @@ def main() -> int:
             "paper": paper.__dict__,
             "weights": DEFAULT_WEIGHTS,
             "topic_reading": topic_report,
+            "ranking_warnings": [*ranking_warnings(paper, passing, args.top_n), *method_warning(paper, parsed.values())],
             "passing": [{**r.as_dict(), "topic_basis": topic_basis(paper, r),
                          "hard_blockers": parsed[r.path]["hard_blockers"]}
                         for r in passing[:args.top_n]],
@@ -3085,7 +3196,9 @@ def main() -> int:
             "left_out_for_language": left_out,
         }, indent=2))
     else:
-        for line in topic_messages(topic_report):
+        for line in (*topic_messages(topic_report), *topic_counts(topic_report, len(parsed)),
+                     *ranking_warnings(paper, passing, args.top_n, any(f["matches"] for f in topic_report.values())),
+                     *method_warning(paper, parsed.values())):
             print(line)
         oa_note = " [OA REQUIRED]" if paper.oa_required else ""
         print(
@@ -3095,12 +3208,14 @@ def main() -> int:
         for i, r in enumerate(passing[:args.top_n], 1):
             scored = any(score is not None for score in r.dimension_scores.values())
             shown = f"({r.score:.1f}/100)" if scored else "(not scored: the entry has no data to score)"
-            print(f"\n{i}. {r.name}  {shown}")
+            print(f"\n{i}. {r.name}  {shown}" + ("  [MAY BE DORMANT]" if r.publication_status == DORMANT else ""))
             if topic_basis(paper, r):
                 print(f"     Topic match: {TOPIC_BASIS_NOTES[topic_basis(paper, r)]}")
             print(f"     Cost: {r.cost_note()}"
                   + ("" if r.submission_fee_status else " (whether there is a submission fee is not recorded)"))
-            print(f"     Submission languages: {describe_languages(r.submission_languages)}")
+            share = parsed[r.path].get("english_share") if not r.submission_languages else None
+            print(f"     Submission languages: {describe_languages(r.submission_languages)}"
+                  + (f" (research articles in English: {share})" if share else ""))
             limit = describe_length_limit(parsed[r.path])
             if limit:
                 print(f"     Length limit: {limit}")

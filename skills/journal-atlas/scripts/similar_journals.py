@@ -300,6 +300,10 @@ def find_target(profiles: list[JournalProfile], query: str) -> JournalProfile:
     for p in profiles:
         if p.slug.lower() == q:
             return p
+    # "journal-of-philosophy" for the-journal-of-philosophy
+    without_the = [p for p in profiles if p.slug.lower().removeprefix("the-") == q.removeprefix("the-")]
+    if len(without_the) == 1:
+        return without_the[0]
     # Slug substring
     slug_matches = [p for p in profiles if q in p.slug.lower()]
     if len(slug_matches) == 1:
