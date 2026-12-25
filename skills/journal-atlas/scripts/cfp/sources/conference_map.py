@@ -38,7 +38,7 @@ def tracks_of(edition: dict) -> list[conf.Track]:
             continue
         optional = paper and comment.lower().startswith("optional")
         step = conf.Step(day, "optional-paper" if optional else "paper" if paper else "abstract", zone,
-                         row.get("source") or edition.get("source"))
+                         row.get("source") or edition.get("source"), conf.part(comment))
         kind = conf.category(comment)
         follows = main and day > main.first.day and kind != "invited" and (
             paper or (main_initial and re.match(r"extended abstracts", comment, re.I)))

@@ -3755,7 +3755,7 @@
         {
           "call": "conference-map-life-evolution-2027",
           "title": "Evolution Meeting 2027",
-          "deadline": "2027-04-01",
+          "deadline": "2027-05-01",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/life/evolution.yml#2027"
           ]
@@ -3846,7 +3846,7 @@
         {
           "call": "conference-map-earth-gsa-2027",
           "title": "GSA Connects 2027",
-          "deadline": "2027-05-18",
+          "deadline": "2027-08-05",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/gsa.yml#2027"
           ]
@@ -4054,7 +4054,7 @@
         {
           "call": "conference-map-engineering-cdc-2027",
           "title": "CDC 2027",
-          "deadline": "2027-03-17",
+          "deadline": "2027-03-31",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/cdc.yml#2027"
           ]
@@ -4405,7 +4405,7 @@
         {
           "call": "conference-map-econ-msom-2027",
           "title": "MSOM Conference 2027",
-          "deadline": "2027-01-04",
+          "deadline": "2027-01-18",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/msom.yml#2027"
           ]

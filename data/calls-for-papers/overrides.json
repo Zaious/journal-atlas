@@ -562,8 +562,8 @@
       "url": "https://philevents.org/event/show/157441",
       "deadline": "2027-01-08",
       "deadline_was": "2027-05-14",
-      "submit": "abstract",
-      "why": "Read on 2026-12-25: the text asks for a full paper or an extended abstract by 8 January 2027, 5pm Mountain Time; the deadline field has the first day of the event. Full papers follow by 16 April."
+      "why": "Read on 2026-12-25: the text asks for a full paper or an extended abstract by 8 January 2027, 5pm Mountain Time; the deadline field has the first day of the event. Full papers follow by 16 April.",
+      "paper": "2027-04-16"
     },
     {
       "url": "https://philevents.org/event/show/157597",
@@ -577,7 +577,8 @@
       "url": "https://call-for-papers.sas.upenn.edu/node/109887",
       "deadline": "2026-12-30",
       "deadline_was": "2027-06-01",
-      "why": "Read on 2026-12-25: the post asks for abstracts by 30 December 2026; 1 June 2027 is for first drafts."
+      "why": "Read on 2026-12-25: the post asks for abstracts by 30 December 2026; 1 June 2027 is for first drafts.",
+      "paper": "2027-06-01"
     },
     {
       "url": "https://philevents.org/event/show/155725",

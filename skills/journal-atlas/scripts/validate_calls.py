@@ -89,12 +89,12 @@ SOURCE = {"site": True, "role": True, "url": True, "listing": True, "deadline": 
 EVENT = {"start": False, "end": False, "city": False, "country": False, "mode": False}
 PREVIOUS = {"deadline": True, "replaced": True}
 CANDIDATE_CALL = {"call": True, "title": True, "deadline": True, "urls": True}
-CALL_DATE = {"date": True, "for": True, "track": True, "timezone": False, "page": False}
+CALL_DATE = {"date": True, "for": True, "track": True, "timezone": False, "page": False, "part": False}
 LICENCE = {"name": True, "url": True}
 SITE = {"name": False, "licence": False, "site": True, "role": True, "home": True, "read": True, "status": True, "reason": False,
         "listings": False, "lists": False}
 OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind": False, "remove": False,
-            "host_page": False, "read": False, "deadline": False, "deadline_was": False, "gives": False, "submit": False,
+            "host_page": False, "read": False, "deadline": False, "deadline_was": False, "gives": False, "submit": False, "paper": False,
             "extended": False}
 
 
@@ -317,6 +317,8 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
             _date(item.get("date"), f"{at}.date", errors)
             if item.get("for") not in (None, *conferences.STEPS) or item.get("track") not in conferences.TRACKS:
                 errors.append(f"{at}: 'for' is one of {list(conferences.STEPS)} or null, 'track' one of {list(conferences.TRACKS)}")
+            if "part" in item and item["part"] not in conferences.PARTS:
+                errors.append(f"{at}: 'part' is one of {list(conferences.PARTS)} or absent")
             _name(item.get("timezone"), f"{at}.timezone", errors, 40)
             _url(item.get("page"), f"{at}.page", errors, optional=True)
         if "dates" in call and deadline and call["deadline"] not in {d.get("date") for d in call["dates"] if isinstance(d, dict)}:
@@ -466,11 +468,13 @@ def validate_overrides(data, slugs: set[str]) -> list[str]:
         if "deadline" in item or "deadline_was" in item:  # both: the one read, and the one it replaces
             _date(item.get("deadline"), f"{where}.deadline", errors)
             _date(item.get("deadline_was"), f"{where}.deadline_was", errors)
-        for field in ("gives", "submit", "extended"):  # they say more about a date that was read
+        for field in ("gives", "submit", "paper", "extended"):  # they say more about a date that was read
             if field in item and "deadline" not in item:
                 errors.append(f"{where}: {field} goes with a deadline")
         if "gives" in item:
             _date(item["gives"], f"{where}.gives", errors)
+        if "paper" in item:
+            _date(item["paper"], f"{where}.paper", errors)
         if "submit" in item and item["submit"] not in conferences.SUBMITS:
             errors.append(f"{where}: submit '{item['submit']}' is not one of {list(conferences.SUBMITS)}")
         if "extended" in item and item["extended"] is not True:

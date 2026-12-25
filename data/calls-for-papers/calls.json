@@ -130,6 +130,13 @@
       "extended": false,
       "status": "expired",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-06-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -192,6 +199,13 @@
       "extended": false,
       "status": "expired",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-09-30",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -298,6 +312,13 @@
       "extended": false,
       "status": "expired",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-10-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "african-american",
@@ -355,6 +376,13 @@
       "extended": false,
       "status": "expired",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Normative Ethics",
@@ -408,6 +436,13 @@
       "extended": false,
       "status": "expired",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Asian Philosophy"
@@ -1199,7 +1234,19 @@
       "deadline": "2026-12-30",
       "extended": false,
       "status": "open",
-      "submit": "abstract",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-06-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "interdisciplinary",
@@ -2482,67 +2529,6 @@
       ]
     },
     {
-      "id": "conference-map-econ-msom-2027",
-      "title": "MSOM Conference 2027",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "INFORMS Manufacturing and Service Operations Management Society",
-      "series": "INFORMS Manufacturing and Service Operations Management (MSOM) Annual Conference",
-      "deadline": "2027-01-04",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "dates": [
-        {
-          "date": "2027-01-04",
-          "for": "paper",
-          "track": "regular",
-          "timezone": "Etc/GMT+6",
-          "page": "https://haskayne.ucalgary.ca/msom"
-        },
-        {
-          "date": "2027-01-18",
-          "for": "abstract",
-          "track": "regular",
-          "timezone": "Etc/GMT+6",
-          "page": "https://haskayne.ucalgary.ca/msom"
-        }
-      ],
-      "area": "business-economics",
-      "topics": [
-        "Operations & Management Science"
-      ],
-      "event": {
-        "start": "2027-06-20",
-        "end": "2027-06-22",
-        "city": "Banff",
-        "country": "Canada"
-      },
-      "official_url": "https://haskayne.ucalgary.ca/msom",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "curated-list",
-            "site": "conference-map"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "conference-map",
-          "role": "aggregator",
-          "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/msom.yml#2027",
-          "listing": "event",
-          "deadline": "2027-01-04",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
-    },
-    {
       "id": "linguistlist-37-4216",
       "title": "New Ways of Analyzing Ancient Greek 3",
       "kind": "conference",
@@ -2614,6 +2600,13 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -2844,6 +2837,13 @@
       "extended": true,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Language"
@@ -3463,7 +3463,8 @@
           "for": "abstract",
           "track": "side-format",
           "timezone": "unstated",
-          "page": "https://event.asme.org/Turbo-Expo"
+          "page": "https://event.asme.org/Turbo-Expo",
+          "part": "poster"
         }
       ],
       "area": "engineering",
@@ -3827,21 +3828,24 @@
           "for": "abstract",
           "track": "regular",
           "timezone": "unstated",
-          "page": "https://plantbiology.aspb.org/submit-a-proposal-or-abstract/"
+          "page": "https://plantbiology.aspb.org/submit-a-proposal-or-abstract/",
+          "part": "talk"
         },
         {
           "date": "2027-06-30",
           "for": "abstract",
           "track": "side-format",
           "timezone": "unstated",
-          "page": "https://plantbiology.aspb.org/submit-a-proposal-or-abstract/"
+          "page": "https://plantbiology.aspb.org/submit-a-proposal-or-abstract/",
+          "part": "poster"
         },
         {
           "date": "2027-07-20",
           "for": "abstract",
           "track": "side-format",
           "timezone": "unstated",
-          "page": "https://plantbiology.aspb.org/submit-a-proposal-or-abstract/"
+          "page": "https://plantbiology.aspb.org/submit-a-proposal-or-abstract/",
+          "part": "poster"
         }
       ],
       "area": "biomed",
@@ -4298,7 +4302,19 @@
       "deadline": "2027-01-08",
       "extended": false,
       "status": "open",
-      "submit": "abstract",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-04-16",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -5229,6 +5245,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -5680,6 +5703,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -6467,6 +6497,13 @@
       "extended": true,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-11",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -6524,6 +6561,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-11",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Philosophy of Science",
@@ -7933,7 +7977,8 @@
           "for": "abstract",
           "track": "side-format",
           "timezone": "unstated",
-          "page": "https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/general-info.html"
+          "page": "https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/general-info.html",
+          "part": "poster"
         }
       ],
       "area": "engineering",
@@ -9732,6 +9777,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Value Theory"
@@ -10756,6 +10808,67 @@
       ]
     },
     {
+      "id": "conference-map-econ-msom-2027",
+      "title": "MSOM Conference 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "INFORMS Manufacturing and Service Operations Management Society",
+      "series": "INFORMS Manufacturing and Service Operations Management (MSOM) Annual Conference",
+      "deadline": "2027-01-18",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "for": "paper",
+          "track": "side-format",
+          "timezone": "Etc/GMT+6",
+          "page": "https://haskayne.ucalgary.ca/msom"
+        },
+        {
+          "date": "2027-01-18",
+          "for": "abstract",
+          "track": "regular",
+          "timezone": "Etc/GMT+6",
+          "page": "https://haskayne.ucalgary.ca/msom"
+        }
+      ],
+      "area": "business-economics",
+      "topics": [
+        "Operations & Management Science"
+      ],
+      "event": {
+        "start": "2027-06-20",
+        "end": "2027-06-22",
+        "city": "Banff",
+        "country": "Canada"
+      },
+      "official_url": "https://haskayne.ucalgary.ca/msom",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "curated-list",
+            "site": "conference-map"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "conference-map",
+          "role": "aggregator",
+          "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/msom.yml#2027",
+          "listing": "event",
+          "deadline": "2027-01-18",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "conference-map-econ-res-2027",
       "title": "RES Annual Conference 2027",
       "kind": "conference",
@@ -11193,7 +11306,8 @@
           "for": "abstract",
           "track": "side-format",
           "timezone": "AoE",
-          "page": "https://www.cogneurosociety.org/submit-a-poster/"
+          "page": "https://www.cogneurosociety.org/submit-a-poster/",
+          "part": "poster"
         },
         {
           "date": "2027-01-19",
@@ -12709,14 +12823,16 @@
           "for": "abstract",
           "track": "regular",
           "timezone": "unstated",
-          "page": "https://hplc2027.com/key-dates/"
+          "page": "https://hplc2027.com/key-dates/",
+          "part": "talk"
         },
         {
           "date": "2027-04-23",
           "for": "abstract",
           "track": "side-format",
           "timezone": "unstated",
-          "page": "https://hplc2027.com/key-dates/"
+          "page": "https://hplc2027.com/key-dates/",
+          "part": "poster"
         }
       ],
       "area": "engineering",
@@ -13345,7 +13461,8 @@
           "for": "abstract",
           "track": "side-format",
           "timezone": "unstated",
-          "page": "https://efce.info/efce_media/Downloads/Events/ECCE%2BECAB%2B2027%2BCall%2Bfor%2BPapers%2BOfficial.pdf"
+          "page": "https://efce.info/efce_media/Downloads/Events/ECCE%2BECAB%2B2027%2BCall%2Bfor%2BPapers%2BOfficial.pdf",
+          "part": "poster"
         }
       ],
       "area": "engineering",
@@ -13847,7 +13964,7 @@
         {
           "date": "2026-10-30",
           "for": "abstract",
-          "track": "regular",
+          "track": "side-format",
           "timezone": "unstated",
           "page": "https://www.asbmb.org/getmedia/75e7e3f4-fc1e-4cf1-b56a-2699c58117ad/ASBMBToday-2026-Fall.pdf#page=44"
         },
@@ -14335,6 +14452,13 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -14386,6 +14510,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-30",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -15100,6 +15231,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Linguistics",
@@ -16386,6 +16524,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics",
@@ -17604,7 +17749,7 @@
         {
           "date": "2026-11-30",
           "for": "abstract",
-          "track": "regular",
+          "track": "side-format",
           "timezone": "unstated",
           "page": "https://ecp2027.eu/"
         },
@@ -18320,6 +18465,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -22342,6 +22494,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-19",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "journals and collections of essays"
@@ -23646,6 +23805,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-28",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -24879,6 +25045,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -25661,14 +25834,16 @@
           "for": "abstract",
           "track": "regular",
           "timezone": "unstated",
-          "page": "https://uwmadison-37th-international-conference-on-arabidopsis-research.eventsairsite.com/"
+          "page": "https://uwmadison-37th-international-conference-on-arabidopsis-research.eventsairsite.com/",
+          "part": "talk"
         },
         {
           "date": "2027-06-18",
           "for": "abstract",
           "track": "side-format",
           "timezone": "unstated",
-          "page": "https://uwmadison-37th-international-conference-on-arabidopsis-research.eventsairsite.com/"
+          "page": "https://uwmadison-37th-international-conference-on-arabidopsis-research.eventsairsite.com/",
+          "part": "poster"
         }
       ],
       "area": "biomed",
@@ -26381,67 +26556,6 @@
         }
       ],
       "note": "The list marks these dates as provisional."
-    },
-    {
-      "id": "conference-map-engineering-cdc-2027",
-      "title": "CDC 2027",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "IEEE Control Systems Society",
-      "series": "IEEE Conference on Decision and Control",
-      "deadline": "2027-03-17",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "dates": [
-        {
-          "date": "2027-03-17",
-          "for": "paper",
-          "track": "regular",
-          "timezone": "America/Los_Angeles",
-          "page": "https://ieeecss.org/publication/ieee-control-systems-letters/author-information"
-        },
-        {
-          "date": "2027-03-31",
-          "for": "paper",
-          "track": "regular",
-          "timezone": "unstated",
-          "page": "https://cdc2027.ieeecss.org/"
-        }
-      ],
-      "area": "engineering",
-      "topics": [
-        "Control"
-      ],
-      "event": {
-        "start": "2027-12-14",
-        "end": "2027-12-17",
-        "city": "Lisbon",
-        "country": "Portugal"
-      },
-      "official_url": "https://ieeecss.org/publication/ieee-control-systems-letters/author-information",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "curated-list",
-            "site": "conference-map"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "conference-map",
-          "role": "aggregator",
-          "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/cdc.yml#2027",
-          "listing": "event",
-          "deadline": "2027-03-17",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
     },
     {
       "id": "conference-map-physics-icpeac-2027",
@@ -27271,6 +27385,67 @@
       ]
     },
     {
+      "id": "conference-map-engineering-cdc-2027",
+      "title": "CDC 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "IEEE Control Systems Society",
+      "series": "IEEE Conference on Decision and Control",
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-03-17",
+          "for": "paper",
+          "track": "side-format",
+          "timezone": "America/Los_Angeles",
+          "page": "https://ieeecss.org/publication/ieee-control-systems-letters/author-information"
+        },
+        {
+          "date": "2027-03-31",
+          "for": "paper",
+          "track": "regular",
+          "timezone": "unstated",
+          "page": "https://cdc2027.ieeecss.org/"
+        }
+      ],
+      "area": "engineering",
+      "topics": [
+        "Control"
+      ],
+      "event": {
+        "start": "2027-12-14",
+        "end": "2027-12-17",
+        "city": "Lisbon",
+        "country": "Portugal"
+      },
+      "official_url": "https://cdc2027.ieeecss.org/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "curated-list",
+            "site": "conference-map"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "conference-map",
+          "role": "aggregator",
+          "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/cdc.yml#2027",
+          "listing": "event",
+          "deadline": "2027-03-31",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "conference-map-engineering-eumw-2027",
       "title": "EuMW 2027",
       "kind": "conference",
@@ -27494,6 +27669,13 @@
       "extended": false,
       "status": "open",
       "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -27538,74 +27720,6 @@
           "first_seen": "2026-12-22",
           "read": "2026-12-25",
           "read_as": "2027-03-31"
-        }
-      ]
-    },
-    {
-      "id": "conference-map-life-evolution-2027",
-      "title": "Evolution Meeting 2027",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Society for the Study of Evolution; American Society of Naturalists; Society of Systematic Biologists",
-      "series": "Evolution, the joint annual meeting of the Society for the Study of Evolution, the American Society of Naturalists and the Society of Systematic Biologists",
-      "deadline": "2027-04-01",
-      "extended": false,
-      "status": "open",
-      "submit": "abstract",
-      "dates": [
-        {
-          "date": "2027-04-01",
-          "for": "abstract",
-          "track": "regular",
-          "timezone": "unstated",
-          "page": "https://www.evolutionmeetings.org/"
-        },
-        {
-          "date": "2027-05-01",
-          "for": "abstract",
-          "track": "regular",
-          "timezone": "unstated",
-          "page": "https://www.evolutionmeetings.org/"
-        },
-        {
-          "date": "2027-06-01",
-          "for": "abstract",
-          "track": "side-format",
-          "timezone": "unstated",
-          "page": "https://www.evolutionmeetings.org/"
-        }
-      ],
-      "area": "biomed",
-      "topics": [
-        "Evolution, Ecology & Zoology"
-      ],
-      "event": {
-        "start": "2027-06-25",
-        "end": "2027-06-29",
-        "city": "San Juan",
-        "country": "United States"
-      },
-      "official_url": "https://www.evolutionmeetings.org/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "curated-list",
-            "site": "conference-map"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "conference-map",
-          "role": "aggregator",
-          "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/life/evolution.yml#2027",
-          "listing": "event",
-          "deadline": "2027-04-01",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
         }
       ]
     },
@@ -28876,6 +28990,13 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-16",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "film and television",
@@ -29643,6 +29764,77 @@
       ]
     },
     {
+      "id": "conference-map-life-evolution-2027",
+      "title": "Evolution Meeting 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Society for the Study of Evolution; American Society of Naturalists; Society of Systematic Biologists",
+      "series": "Evolution, the joint annual meeting of the Society for the Study of Evolution, the American Society of Naturalists and the Society of Systematic Biologists",
+      "deadline": "2027-05-01",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-04-01",
+          "for": "abstract",
+          "track": "side-format",
+          "timezone": "unstated",
+          "page": "https://www.evolutionmeetings.org/",
+          "part": "talk"
+        },
+        {
+          "date": "2027-05-01",
+          "for": "abstract",
+          "track": "regular",
+          "timezone": "unstated",
+          "page": "https://www.evolutionmeetings.org/",
+          "part": "talk"
+        },
+        {
+          "date": "2027-06-01",
+          "for": "abstract",
+          "track": "side-format",
+          "timezone": "unstated",
+          "page": "https://www.evolutionmeetings.org/",
+          "part": "poster"
+        }
+      ],
+      "area": "biomed",
+      "topics": [
+        "Evolution, Ecology & Zoology"
+      ],
+      "event": {
+        "start": "2027-06-25",
+        "end": "2027-06-29",
+        "city": "San Juan",
+        "country": "United States"
+      },
+      "official_url": "https://www.evolutionmeetings.org/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "curated-list",
+            "site": "conference-map"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "conference-map",
+          "role": "aggregator",
+          "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/life/evolution.yml#2027",
+          "listing": "event",
+          "deadline": "2027-05-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "philevents-156473",
       "title": "Akademeia",
       "kind": "journal-call",
@@ -29906,67 +30098,6 @@
           "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/esmo.yml#2027",
           "listing": "event",
           "deadline": "2027-05-11",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "conference-map-earth-gsa-2027",
-      "title": "GSA Connects 2027",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Geological Society of America",
-      "series": "Geological Society of America Annual Meeting (GSA Connects)",
-      "deadline": "2027-05-18",
-      "extended": false,
-      "status": "open",
-      "submit": "abstract",
-      "dates": [
-        {
-          "date": "2027-05-18",
-          "for": "abstract",
-          "track": "regular",
-          "timezone": "unstated",
-          "page": "https://connects.geosociety.org/"
-        },
-        {
-          "date": "2027-08-05",
-          "for": "abstract",
-          "track": "regular",
-          "timezone": "unstated",
-          "page": "https://connects.geosociety.org/"
-        }
-      ],
-      "area": "engineering",
-      "topics": [
-        "Geology, Geochemistry & Geophysics"
-      ],
-      "event": {
-        "start": "2027-10-17",
-        "end": "2027-10-20",
-        "city": "Montréal",
-        "country": "Canada"
-      },
-      "official_url": "https://connects.geosociety.org/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "curated-list",
-            "site": "conference-map"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "conference-map",
-          "role": "aggregator",
-          "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/gsa.yml#2027",
-          "listing": "event",
-          "deadline": "2027-05-18",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
         }
@@ -30983,6 +31114,67 @@
       ]
     },
     {
+      "id": "conference-map-earth-gsa-2027",
+      "title": "GSA Connects 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Geological Society of America",
+      "series": "Geological Society of America Annual Meeting (GSA Connects)",
+      "deadline": "2027-08-05",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-05-18",
+          "for": "abstract",
+          "track": "side-format",
+          "timezone": "unstated",
+          "page": "https://connects.geosociety.org/"
+        },
+        {
+          "date": "2027-08-05",
+          "for": "abstract",
+          "track": "regular",
+          "timezone": "unstated",
+          "page": "https://connects.geosociety.org/"
+        }
+      ],
+      "area": "engineering",
+      "topics": [
+        "Geology, Geochemistry & Geophysics"
+      ],
+      "event": {
+        "start": "2027-10-17",
+        "end": "2027-10-20",
+        "city": "Montréal",
+        "country": "Canada"
+      },
+      "official_url": "https://connects.geosociety.org/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "curated-list",
+            "site": "conference-map"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "conference-map",
+          "role": "aggregator",
+          "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/gsa.yml#2027",
+          "listing": "event",
+          "deadline": "2027-08-05",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "conference-map-chemistry-icc-2028",
       "title": "ICC 2028",
       "kind": "conference",
@@ -31607,14 +31799,16 @@
           "for": "abstract",
           "track": "regular",
           "timezone": "unstated",
-          "page": "https://hplc-symposium.org/2028"
+          "page": "https://hplc-symposium.org/2028",
+          "part": "talk"
         },
         {
           "date": "2028-04-03",
           "for": "abstract",
           "track": "side-format",
           "timezone": "unstated",
-          "page": "https://hplc-symposium.org/2028"
+          "page": "https://hplc-symposium.org/2028",
+          "part": "poster"
         }
       ],
       "area": "engineering",
@@ -31896,7 +32090,8 @@
           "for": "abstract",
           "track": "regular",
           "timezone": "unstated",
-          "page": "https://www.macro2028.org/en/home/14"
+          "page": "https://www.macro2028.org/en/home/14",
+          "part": "talk"
         }
       ],
       "area": "engineering",

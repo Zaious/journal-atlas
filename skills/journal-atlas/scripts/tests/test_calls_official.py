@@ -110,6 +110,19 @@ def test_a_call_is_open_until_its_first_date_and_a_row_can_stay_whole(root):
     assert calls[0]["urls"] == ["https://example.org/x"] and calls[0]["read"] == "2026-12-22"
 
 
+def test_numbered_sources_belong_to_the_calls_in_their_order(root):
+    row = ("2 open calls: Maps (1 May 2027); Lakes (2 May 2027) ([{}](https://example.org/maps), [{}](https://example.org/lakes), read 2026-12-22)")
+    urls = {}
+    for name, labels in (("numbered", ("source 1", "source 2")), ("unsure", ("source", "source"))):
+        (root / "field" / f"{name}.md").write_text(
+            f"<!-- schema: v1.3 -->\n# {name.title()}\n\n## Format\n\n| Field | Value |\n|---|---|\n| **Special issues?** | {row.format(*labels)} |\n", encoding="utf-8")
+    official._read_all.cache_clear()
+    for call in official.open_calls(TODAY, root)[0]:
+        urls.setdefault(call["entry"], []).append(call["urls"])
+    assert urls["numbered"] == [["https://example.org/maps"], ["https://example.org/lakes"]]
+    assert urls["unsure"] == [["https://example.org/maps", "https://example.org/lakes"]] * 2
+
+
 def test_the_filters_count_what_they_leave_out(root):
     calls, _, left_out = query_calls.search_official(TODAY, ["maps"], no_fee=True)
     assert names(calls) == ["free", "banned"] and (left_out["fee"], left_out["fee_unknown"]) == (2, 2)

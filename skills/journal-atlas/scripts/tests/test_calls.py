@@ -368,6 +368,17 @@ def test_a_reviewed_date_applies_to_the_file_and_to_every_later_read(more, gives
     assert again.records[0]["deadline"] == "2027-06-01" and "read_as" not in again.records[0]["sources"][0]
 
 
+@pytest.mark.parametrize("more, submit, dates", [
+    ({"submit": "abstract"}, "abstract", [("2027-01-04", "abstract")]),
+    ({"paper": "2027-03-01"}, "paper", [("2027-01-04", "abstract"), ("2027-03-01", "paper")]),
+])
+def test_a_reviewed_date_says_what_is_due_on_it(more, submit, dates):
+    ds = model.Dataset([], corrections=[{**FIX, **more}])
+    ds.add(L(deadline=dt.date(2027, 5, 21)), TODAY)
+    ds.correct(TODAY)
+    assert ds.records[0]["submit"] == submit and [(d["date"], d["for"]) for d in ds.records[0]["dates"]] == dates
+
+
 def test_a_reviewed_extension_says_so():
     ds = model.Dataset([], corrections=[{**FIX, "deadline": "2027-05-25", "extended": True}])
     assert ds.add(L(deadline=dt.date(2027, 5, 21)), TODAY)["extended"] is True

@@ -377,8 +377,10 @@ class Dataset:
                         record[name] = value
                     else:
                         record.pop(name, None)
-        elif listing.submit and not record.get("submit"):
+        elif listing.submit and record.get("submit") in (None, listing.submit):
             record["submit"] = listing.submit
+            if not record.get("dates") and listing.dates and listing.dates[0]["date"] == record["deadline"]:
+                record["dates"] = listing.dates
         if correction and top is source:
             self._reviewed(record, correction)
         if listing.area and not record.get("area"):
@@ -447,6 +449,12 @@ class Dataset:
             record["dates"] = sorted(dates, key=lambda d: d["date"])
             if new not in {d["date"] for d in dates}:
                 del record["dates"]     # they belonged to the date that was wrong
+        due, paper = correction.get("submit"), correction.get("paper")
+        if paper or (due in ("abstract", "paper") and not record.get("dates")):
+            record["submit"] = "paper" if paper else due
+            record["dates"] = [{"date": new, "for": "abstract" if paper else due, "track": "regular"}]
+            if paper:
+                record["dates"].append({"date": paper, "for": "paper", "track": "regular"})
 
     def _settle(self, record: dict, today: dt.date, dates: list[dict] = (), moved: bool = True) -> dict | None:
         """Set the record's deadline from its sources and return the one it comes

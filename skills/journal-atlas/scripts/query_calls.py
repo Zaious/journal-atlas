@@ -294,15 +294,16 @@ def official_as_text(calls: list[dict], whole: list[dict], left_out: dict, limit
     return "\n".join(lines)
 
 
-SUBMIT = {"abstract": "an abstract; the list names no paper after it", "paper": "a paper", None: "abstract or paper: the list does not say",
+SUBMIT = {"abstract": "an abstract; the source names no paper after it", "paper": "a paper", None: "abstract or paper: the source does not say",
           "late": "late-breaking or side formats only; the main deadline has passed"}
 STEP = {"abstract": "abstract", "paper": "paper", "optional-paper": "optional paper", None: "date"}
 
 
 def dates_after(call: dict) -> str:
-    """What is due on the deadline and on the dates after it, in brackets."""
-    ahead = [d for d in call["dates"] if d["date"] >= call["deadline"] and d["track"] != "invited"]
-    shown = [f"{STEP[d['for']]}{'' if d['track'] == 'regular' else ' (' + d['track'] + ')'} {d['date']}" for d in ahead[:4]]
+    """What is due on the deadline and on every other date still to come, in brackets. A date for one part can be before the deadline."""
+    today = (dt.date.fromisoformat(call["deadline"]) - dt.timedelta(days=call["days_left"])).isoformat()
+    ahead = [d for d in call["dates"] if d["date"] >= today and d["track"] != "invited"]
+    shown = [f"{STEP[d['for']]}{' for a ' + d['part'] if d.get('part') else ''}{'' if d['track'] == 'regular' else ' (' + d['track'] + ')'} {d['date']}" for d in ahead[:4]]
     return f" ({', '.join(shown)}{', ...' if len(ahead) > 4 else ''})"
 
 
