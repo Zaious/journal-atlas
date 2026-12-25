@@ -1,6 +1,6 @@
 {
  "name": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-pacm-imwut.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/acm-pacm-imwut.md",
  "conflicts": [
   {
    "field": "Policies > Peer Review > Type",

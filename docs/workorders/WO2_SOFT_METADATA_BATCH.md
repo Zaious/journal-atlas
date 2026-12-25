@@ -1,7 +1,6 @@
 # WO2 — Soft-Metadata Batch (AI-bootstrapped, facts-only)
 
-> **Type**: model-intensive AI research — **this is where surplus usage should go.**
-> Parallelizable per journal. Follows [ATLAS_V2_DESIGN.md](../ATLAS_V2_DESIGN.md)
+> **Type**: AI research, one journal at a time. Follows [ATLAS_V2_DESIGN.md](../ATLAS_V2_DESIGN.md)
 > §2 (layers) + §3 (facts-not-verbatim rule).
 > **Input**: a batch of journals (name + ISSN). Start with the psychology +
 > adjacent core; scale outward by OpenAlex citation rank (demand-tiered).

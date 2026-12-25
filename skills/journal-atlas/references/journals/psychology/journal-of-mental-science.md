@@ -87,7 +87,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | AI and LLM tools may not be listed as an author on any work published by Cambridge; authors are accountable for any use of AI, which must not replace human critical thinking, judgement and oversight (rules of the successor, The British Journal of Psychiatry) ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/journal-policies/publishing-ethics), read 2026-12-22) |
+| **Summary** | AI and LLM tools may not be listed as an author on any work published by Cambridge; authors are accountable for any use of AI, which must not replace human critical thinking, judgement and oversight (rules of the successor, The British Journal of Psychiatry) ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/journal-policies/publishing-ethics), read 2026-12-22). The successor also asks for help from AI tools to be noted in the acknowledgements, and for a set statement when none was used ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Source URL** | https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/journal-policies/publishing-ethics |
 
 ### Preprint Policy
@@ -244,3 +244,4 @@
 | 2026-12-18 | Status (renamed 1963) recorded from Cambridge Core pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 5,070; open access model filled; abstract limit filled; peer review type filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-25 | The successor's rule on acknowledging AI use added. | @Zaious (AI-assisted) |

@@ -86,10 +86,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes, a section "Use of Artificial Intelligence (AI) Tools" on the journal's own preparing-materials page, written in line with the Cambridge ethics guidelines (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/preparing-your-materials), retrieved 2026-11-23 |
-| **Explicit permission gate?** | No gate. Use is allowed with a declaration; minimal non-generative uses (basic spelling or language checking, single words, minor formatting) need no declaration |
-| **Leniency (1-5)** | 3 (allowed with mandatory disclosure for generative uses; same rubric as the Mind entry) |
-| **Summary** | AI tools cannot be listed as authors. Authors must declare and describe AI use to generate text or images (including translation of sources or of their own work) or to analyse data, naming the tool and version, dates of use, how it was used and any third-party material it reproduced; declarations go in acknowledgments or a footnote (text), methods (analysis) or figure captions (images). Reviewers must not put manuscripts or reviews into AI tools, and only minimal non-generative assistance is allowed in reviews (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/peer-review-information/instructions-for-peer-reviewers) |
+| **Has journal-specific AI policy?** | Yes, rules of the journal's own that go further than the Cambridge policy, in the section "Use of Artificial Intelligence (AI) Tools" on its preparing-materials page ([source](https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/preparing-your-materials), read 2026-12-25) |
+| **Explicit permission gate?** | No gate. AI-generated text is accepted with a note at the end of each paragraph that holds it; minimal non-generative uses (basic spelling or language checking, single words, minor formatting) need no declaration |
+| **Leniency (1-5)** | 2 (stricter than a plain duty to declare: no submissions from AI agents, a note for each paragraph, and frequent AI-generated content counts against the paper) |
+| **Summary** | Journal's own: no submissions from AI agents. Text produced by AI may not stand in the manuscript unless a note at the end of each such paragraph cites the tool, its version, the dates and purpose of use, and the prompt; the same goes for arguments and ideas that AI generated or helped to generate. AI-made examples are cited where they first appear, and images in their captions. AI editing of style, translation and reference lists go in a final note at the end of the manuscript. Basic spelling or language checks, single words or brief phrases, minor formatting and AI searches for articles need no declaration. A manuscript that often cites AI-generated content may fall short on other grounds, such as originality. AI cannot be an author ([source](https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/preparing-your-materials), read 2026-12-25). Editors and referees may not put submissions into AI tools or write reports with them (same page) |
 | **Source URL** | https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/preparing-your-materials ; publisher level: https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals |
 
 ### Preprint Policy
@@ -247,7 +247,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Independent scholar friendliness** | Affiliation rule: affiliations should be the institutions where the research was conducted, supported or approved (preparing-materials page and https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/journal-policies/publishing-ethics); no independent-scholar rule is stated. APA membership is not required to submit or publish |
 | **Data transparency requirement** | The journal encourages, but does not require, transparency about sources and selection, and recommends data availability statements and dedicated repositories where evidence exists (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/journal-policies/research-transparency) |
 | **OPSEC compatibility** | Review is triple anonymous, and manuscripts must be prepared for anonymous review with acknowledgements, competing-interest statements and identifying material on a title page (review-process and preparing-materials pages). A public preprint is allowed by the journal and may reveal the author |
-| **AI use** | Generative uses must be declared in a defined place and form (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/preparing-your-materials), retrieved 2026-11-23 |
+| **AI use** | No submissions from AI agents; AI-generated text needs a note at the end of each paragraph, with the prompt ([source](https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Open access and cost** | Fully open access; APC GBP 2610 or USD 3655 unless covered by an agreement, funding route or waiver, with waivers requestable after acceptance (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/fees-and-pricing) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -304,7 +304,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **One paper at a time**: no more than one paper from any author, as author or co-author, until a final decision on it (Format; Practical Concerns).
 - **Language and file format**: English only; Word files, not PDF (LaTeX accepted) (Format).
 - **Anonymity**: triple-anonymous review requires a manuscript prepared for anonymous review, with identifying material on a title page (Peer Review; Practical Concerns).
-- **AI use**: generative uses must be declared as described; undisclosed use breaches the journal's own AI section (AI Policy).
+- **AI use**: the journal takes no submissions from AI agents; AI-generated text, arguments and ideas must be cited in a note at the end of each paragraph where they appear, with the prompt (AI Policy).
 - No other hard blocker is supported by a fact I could read; whether a public preprint prevents anonymity is a risk, not a rule (Preprint Policy).
 
 ### Soft Tax
@@ -350,3 +350,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule corrected from the journal's instructions: no submissions from AI agents, and a note after each paragraph with AI-generated text. | @Zaious (AI-assisted) |

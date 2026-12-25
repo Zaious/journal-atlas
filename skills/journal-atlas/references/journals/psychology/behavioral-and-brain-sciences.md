@@ -81,10 +81,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes |
-| **Explicit permission gate?** | No: disclosure, with some uses barred |
-| **Leniency (1-5)** | 2 |
-| **Summary** | Journal's own: AI may not generate the arguments, the ideas or substantial portions of the text; some help, such as language editing, translation and literature searches, is acceptable but must be described on submission; the journal may screen submissions with AI-detection tools, and authors who submit unacknowledged AI-generated work may be barred from future submissions ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials), read 2026-12-22). This adds to the policy of Cambridge University Press, under which AI cannot be an author |
+| **Has journal-specific AI policy?** | Yes, for commentaries and commentary proposals only; target articles follow the publisher's rule |
+| **Explicit permission gate?** | No: disclosure; some uses are barred in commentaries and commentary proposals |
+| **Leniency (1-5)** | 3 (target articles: allowed with a declaration; commentaries and commentary proposals have a stricter rule) |
+| **Summary** | Target articles: publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials), read 2026-12-25). Commentaries and commentary proposals have a stricter rule of the journal's own: AI may not supply their arguments, their ideas or large parts of their wording; help such as language editing, translation and literature searches is acceptable and must be described on submission. The journal may screen submissions with AI-detection tools, and authors who submit AI-made work without saying so may be barred from future submissions (same page) |
 | **Source URL** | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Target articles at most 14,000 words, main text about 12,000, usually much shorter (the page does not say whether references count); commentaries 1,000 words, references excluded, by invitation after a commentary proposal; author responses 6,000–9,000 words ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to none; the journal's own AI rule added; peer review type checked and sourced. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule corrected: the ban on AI-generated arguments and text covers commentaries and commentary proposals, not target articles; word limits added. | @Zaious (AI-assisted) |

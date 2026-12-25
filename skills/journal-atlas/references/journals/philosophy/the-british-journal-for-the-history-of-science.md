@@ -82,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | No: the page carries the publisher's text ([source](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of Cambridge University Press, scored the same in every entry that rests on it) |
 | **Summary** | Publisher's text on the journal page: use of AI to generate text or images (translation included) or to analyse data must be declared; minimal uses are exempt. An AI tool cannot be an author and must not replace the author's own thinking ([source](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Source URL** | https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/information/author-instructions/preparing-your-materials |
 
@@ -232,3 +232,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P6: philosophy and history of science): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

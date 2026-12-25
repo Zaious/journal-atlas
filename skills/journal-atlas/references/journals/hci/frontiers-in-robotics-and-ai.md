@@ -4,7 +4,7 @@
 
 # Frontiers in Robotics and AI
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-25
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | This is Frontiers' uniform publisher policy (applies to all 200+ journals, not specific to this journal): listing generative AI (LLMs such as ChatGPT, image generators such as DALL-E/Midjourney/Stable Diffusion) as an author is prohibited; if manuscript text or images are generated/edited by AI, the AI's name, version and source must be disclosed in Acknowledgements (and Methods, if applicable); uploading prompts and outputs as supplementary material is encouraged (not mandatory); authors bear full responsibility for the factual correctness, plagiarism checking and figure accuracy of AI-generated content; AI-generated images/illustrations/visualisations may not be used in the main text. It is conditional permission (usable with disclosure), neither prohibited nor fully open, hence rated 3/5. |
-| **Source URL** | https://www.frontiersin.org/journals/robotics-and-ai/for-authors/author-guidelines |
+| **Has journal-specific AI policy?** | Follows Frontiers publisher AI policy |
+| **Explicit permission gate?** | No — disclosure-based |
+| **Leniency (1-5)** | 4 |
+| **Summary** | Publisher-wide (Frontiers): AI may support research and manuscript preparation without replacing human judgement. Authors must disclose any use of AI in their research or manuscript preparation on submission, with the tool, its version, its purpose and how the output was checked; the disclosure is published with the article. Uses that affect methods, analysis or interpretation go in the methods section. AI cannot be an author and must not fabricate data or images; prompts and outputs are to be kept, since they may be asked for ([source](https://www.frontiersin.org/guidelines/policies-and-publication-ethics), read 2026-12-25). The publisher's text in the journal's author guidelines also wants AI use named in the acknowledgements, and in the methods if applicable, and encourages uploading prompts and outputs as supplementary files ([source](https://www.frontiersin.org/journals/robotics-and-ai/for-authors/author-guidelines), read 2026-12-25). Neither page bans figures made with AI; they must match the data |
+| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics ; https://www.frontiersin.org/journals/robotics-and-ai/for-authors/author-guidelines |
 
 ### Preprint Policy
 
@@ -266,3 +266,4 @@ Only a single personal experience on 知乎 and a single SciRev review are avail
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |

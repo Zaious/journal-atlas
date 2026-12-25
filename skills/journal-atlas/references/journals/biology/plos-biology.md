@@ -100,8 +100,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA, CC BY licence ([source](https://journals.plos.org/plosbiology/s/journal-information), read 2026-12-19) |
-| **APC (if OA chosen)** | USD 5,500 (research article) ([source](https://plos.org/publish/fees/), read 2026-12-19) |
+| **Model** | Full OA, CC BY licence, paid for by member institutions (Community Action Publishing) ([source 1](https://journals.plos.org/plosbiology/s/journal-information), read 2026-12-19; [source 2](https://journals.plos.org/plosbiology/s/submission-guidelines), read 2026-12-25) |
+| **APC (if OA chosen)** | USD 5,500 for a research article if the corresponding author's institution is not a member ([source](https://plos.org/publish/fees/), read 2026-12-19); nothing if it is, since the institution's membership covers the fee, and 25% off the non-member fee if coauthors' institutions are members ([source](https://journals.plos.org/plosbiology/s/submission-guidelines), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -247,3 +247,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee: nothing to pay when the corresponding author's institution is a member; discount for members among the coauthors. | @Zaious (AI-assisted) |

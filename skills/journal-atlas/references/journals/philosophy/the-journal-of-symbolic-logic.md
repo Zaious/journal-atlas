@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes, on the page of the Association for Symbolic Logic |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's own (Association for Symbolic Logic): AI tools cannot be listed as authors; any use of AI tools in research or preparation must be fully acknowledged in the text ([source](https://aslonline.org/journals/jsl/), read 2026-12-18) |
+| **Summary** | Journal's own (Association for Symbolic Logic): AI tools cannot be listed as authors; any use of AI tools in research or preparation, help with translation, writing and editing included, must be fully acknowledged in the text where relevant, and generally in the acknowledgements. Standard word processing and translation programs are exempt ([source](https://aslonline.org/journals/jsl/), read 2026-12-25) |
 | **Source URL** | https://aslonline.org/journals/jsl/ |
 
 ### Preprint Policy
@@ -199,7 +199,7 @@
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate/leniency JSL-specific evidence**: No AI use statement page published by JSL or ASL themselves, independent of the CUP group policy, was found; leniency 3 and gate=conditional are inferred from the CUP group policy (applying to about 400 journals), not from a first-hand JSL document
+- **ai_policy.gate**: the society's page asks for acknowledgement and names no permission step ([source](https://aslonline.org/journals/jsl/), read 2026-12-25)
 - **experiential.review_time_months**: The SciRev page for this journal has 0 reviews; the 小木蟲 (Muchong) entry for the journal has only 1 old 2012 post with no review timing information; no discussion was found on Reddit/Zhihu
 - **experiential.desk_reject_pct**: As above, neither SciRev nor any Chinese or English forum has data
 - **experiential.acceptance_note**: There is no first-hand submitter experience sharing source
@@ -250,3 +250,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Word limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule completed with its exemption for word processing and translation programs. | @Zaious (AI-assisted) |

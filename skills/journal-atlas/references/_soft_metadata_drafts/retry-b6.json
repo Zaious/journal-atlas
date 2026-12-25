@@ -583,7 +583,7 @@
     ]
    },
    "experiential": {
-    "review_time_months": "SciRev(僅3筆評論，樣本極小): 第一輪審稿平均 6.9 週(約1.6個月)，總處理時間(含接受案例) 2.1個月，平均審稿輪數 1.0輪，平均2.0份審稿報告。LetPub(中國作者社群評分)：速度評分 7.0/10（50人評分），未附具體週數。兩來源方向一致（偏快），但樣本量都很小。",
+    "review_time_months": "SciRev(僅3筆評論，樣本極小): 第一輪審稿平均 6.9 週(約1.6個月)，總處理時間(含接受案例) 2.1個月，平均審稿輪數 1.0輪，平均2.0份審稿報告。LetPub(中國作者社群評分)：速度評分（50人評分），未附具體週數。兩來源方向一致（偏快），但樣本量都很小。",
     "desk_reject_pct": null,
     "acceptance_note": "SciRev 樣本(3筆)中至少1筆最終被拒（「審稿意見具攻擊性但編輯優秀」的評論）；未找到可靠的整體接受率或退稿率數字。曾見網路二手來源聲稱「4%接受率」，但無法在原始頁面(Editage/manusights)驗證出處，故不採用、視為不可信。",
     "reviewer_culture": "SciRev 單一評論提及：Associate Editor 表現優異，但審稿人意見「aggressive without constructive suggestions」（積極/嚴厲但缺乏建設性）——樣本僅1筆，不足以代表整體文化。小木虫、知乎、Reddit r/AskAcademia 均未搜到針對本刊的專門討論串。",
@@ -620,7 +620,7 @@
     "小木虫 muchong.com：搜尋未命中本刊專屬討論串，僅命中通用「論文投稿」板塊入口，0筆針對Personnel Psychology的第一手心得",
     "fabiaoji.com：出現 Journal of Personnel Psychology（易與本刊 Personnel Psychology 混淆的姊妹/相似名稱期刊，Hogrefe出版）頁面，非本刊，未採用",
     "知乎 zhihu.com：搜尋未命中針對本刊的專屬投稿經驗文章，僅有心理學期刊總論文章提及列表",
-    "LetPub (中國學術社群，功能類似小木虫)：命中本刊專屬頁面，取得 7.2/10 總評分(50人)、聲譽8.7、速度7.0，以及近期中國學者發表清單，視為有效中文社群信號",
+    "LetPub (中國學術社群，功能類似小木虫)：命中本刊專屬頁面，取得50人的評分，以及近期中國學者發表清單，視為有效中文社群信號",
     "Reddit r/AskAcademia：搜尋未命中任何討論本刊的貼文，0 results"
    ],
    "overall_signal_quality": 2
@@ -827,7 +827,7 @@
    "experiential": {
     "review_time_months": "約 13 週（約 3 個月），來源：Frontiers 官方頁面聲稱值，經 LetPub 頁面（中國作者投稿數據彙整站，52 位評分者）交叉印證同為「13 Weeks」。SciRev 上本刊 0 筆評論，無法交叉驗證獨立第一手數字，故此數字仍以出版社/彙整站自報為主，非純第一手審稿人爆料。",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 評分 4.1/5（52 位評分者）、速度評分 7.1/10；頁面提及「同領域作者分享投稿經驗共2條」但實際文字內容未顯示，故無法引用具體個人經驗敘述。SciRev 上「% accepted last year」「% immediately rejected last year」均顯示 n/a，無數據。",
+    "acceptance_note": "LetPub 有 52 位評分者；頁面提及「同領域作者分享投稿經驗共2條」但實際文字內容未顯示，故無法引用具體個人經驗敘述。SciRev 上「% accepted last year」「% immediately rejected last year」均顯示 n/a，無數據。",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -857,7 +857,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com：搜尋『Frontiers in Computer Science 审稿 期刊』，結果混入《Frontiers of Computer Science》(Higher Education Press/Springer, 不同刊物, ISSN 1673-7350) 之投稿經驗文章，與本刊（ISSN 2624-9898, Frontiers Media）無關，予以排除，未採用其內容。",
     "知乎 zhihu.com：搜尋『Frontiers in Computer Science frontiersin 期刊 审稿 经验』，主要命中 LetPub、科研通(ablesci)、iikx 等期刊資料彙整站而非知乎討論串本身；未找到知乎用戶第一手審稿經驗貼文，0 筆可用第一手內容。",
-    "LetPub（中文投稿經驗彙整站，非純論壇但含中國作者眾包評分）：確認為本刊（journalid=32287, Frontiers in Computer Science）專屬頁面，提供審稿週期13週、評分4.1/5(52人)、速度7.1/10，但頁面聲稱『2條』投稿經驗留言未實際顯示文字內容。",
+    "LetPub（中文投稿經驗彙整站，非純論壇但含中國作者眾包評分）：確認為本刊（journalid=32287, Frontiers in Computer Science）專屬頁面，提供審稿週期13週、52人評分，但頁面聲稱『2條』投稿經驗留言未實際顯示文字內容。",
     "Reddit r/AskAcademia：搜尋未返回任何本刊專屬討論串，0 results。",
     "fabiaoji：未查得任何本刊專屬中文討論內容，0 results（搜尋結果被 LetPub/xueshu 等資料站取代，非論壇原生帖）。"
    ],
@@ -1068,7 +1068,7 @@
    "experiential": {
     "review_time_months": "來源不一致，區間約 1–6 個月（拒稿常較快，接受耗時較長）：LetPub 彙整平均 6.0 個月；小木虫(muchong.com)一則個案顯示初審2個月、經reject&resubmit流程後投稿到接受總計約11個月；fabiaoji.com 兩則個案：2024年案例初審近2個月後拒稿，2021年案例2天分配審稿人、1個月內拒稿。",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 聚合評分將接受難度標示為「容易」(5.1/10分)，但無具體百分比數據；fabiaoji.com 使用者評語稱其「是個好期刊」但因方向不符仍遭拒。",
+    "acceptance_note": "LetPub 聚合評分將接受難度標示為「容易」，但無具體百分比數據；fabiaoji.com 使用者評語稱其「是個好期刊」但因方向不符仍遭拒。",
     "reviewer_culture": "小木虫(muchong.com)單一投稿者描述編輯在reject & resubmit後提供具體回饋與個人化指導（\"Maybe I can help\"），並在多輪修改中密切配合直到接受——屬單一個案(n=1)，不足以代表整體審稿文化。",
     "signal_quality": 3,
     "sources": [

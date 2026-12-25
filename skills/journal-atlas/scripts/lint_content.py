@@ -51,15 +51,19 @@ Checks:
  10. **No long quotations.** A quotation of 200 characters or more fails.
      Summarise the source in your own words, link it, and quote only the
      few words that have to be exact.
- 11. **Impossible dates.** "31 June 2027" and "2027-02-29" are typing errors,
+ 11. **No local drive path.** A path on somebody's own drive names a folder
+     that no reader has. Checked in every text file git tracks, not only in
+     entries, and only when no paths are given. Folders that every Windows
+     machine has (Windows, Program Files) pass.
+ 12. **Impossible dates.** "31 June 2027" and "2027-02-29" are typing errors,
      and the readers of deadlines skip them without a word.
- 12. **An open call that was over when the page was read.** A "Special
+ 13. **An open call that was over when the page was read.** A "Special
      issues?" row that announces open calls holds no call whose last date is
      before the read date in the same row.
- 13. **Publication status wording.** The banner opens with a phrase that
+ 14. **Publication status wording.** The banner opens with a phrase that
      fit_score.publication_status() knows. Any other wording is read as
      "dormant", so a closed journal would still be recommended.
- 14. **Unit of the word limit.** Chinese is counted in characters (字), not
+ 15. **Unit of the word limit.** Chinese is counted in characters (字), not
      words, and an article limit of a few thousand "characters" is a limit in
      words with the wrong unit.
 
@@ -75,6 +79,7 @@ import glob
 import json
 import os
 import re
+import subprocess
 import sys
 
 for _s in (sys.stdout, sys.stderr):
@@ -582,7 +587,7 @@ def check_no_long_quotations(content: str) -> list[str]:
     return problems
 
 
-# --- Check 11: impossible dates
+# --- Check 12: impossible dates
 
 _MONTH = "|".join(official.MONTHS)
 _FULL_DATE = re.compile(
@@ -610,7 +615,7 @@ def check_dates_exist(content: str) -> list[str]:
     return [f"'{found}' is not a date: read the source again and correct it" for found in impossible_dates(content)]
 
 
-# --- Check 12: an open call that was over when the page was read
+# --- Check 13: an open call that was over when the page was read
 
 _READ_ON = re.compile(r"\b(?:read|retrieved)(?: in a real browser)?(?: on)? (\d{4}-\d\d-\d\d)")
 # "2 open calls: ...", "Open: ...", "Yes, one open call".
@@ -643,7 +648,7 @@ def check_open_calls_open_when_read(content: str) -> list[str]:
     return problems
 
 
-# --- Check 13: wording of the Publication status banner
+# --- Check 14: wording of the Publication status banner
 
 _STATUS_LINE = re.compile(r"^[ \t]*>?[ \t]*\**publication status\b.*$", re.IGNORECASE | re.MULTILINE)
 _STATUS_WORDING = re.compile(
@@ -667,7 +672,7 @@ def check_publication_status_wording(content: str) -> list[str]:
     return problems
 
 
-# --- Check 14: unit of the word limit
+# --- Check 15: unit of the word limit
 
 _WORDS_IN_CHINESE = re.compile(r"\d\s*(?:words? (?:in|of) Chinese\b|Chinese words?\b)", re.IGNORECASE)
 _FIRST_LIMIT = re.compile(r"([\d,]*\d)\s*\+?\s*(words?|pages?|char(?:acter)?s?)\b(.{0,60})", re.IGNORECASE)
@@ -697,6 +702,42 @@ CHECKS = [check_uncited_high_scores, check_tier1_placeholders,
           check_no_impact_factor_figures, check_no_long_quotations,
           check_dates_exist, check_open_calls_open_when_read,
           check_publication_status_wording, check_word_limit_unit]
+
+
+# --- Check 11: no local drive paths, in any tracked file
+
+REPO_ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
+# A capital drive letter and at least two names, with either slash, single or
+# doubled as in JSON. A single name is left alone: a letter, a colon and a
+# slash also turn up in regular expressions and shorthand.
+_DRIVE_PATH = re.compile(
+    r"(?<![A-Za-z0-9])[A-Z]:(?:\\{1,2}|/)(?!Windows\b|Program Files)"
+    r"[A-Za-z0-9_.][^\s`\"'<>|*?:\\/]*(?:\\{1,2}|/)[A-Za-z0-9_.]")
+
+
+def check_no_local_paths(content: str) -> list[str]:
+    """No path on somebody's own drive. The message gives the line, not the path."""
+    return [f"line {n}: local drive path — write it relative to the repository"
+            for n, line in enumerate(content.splitlines(), 1) if _DRIVE_PATH.search(line)]
+
+
+def lint_local_paths(root: str = REPO_ROOT) -> dict[str, list[str]]:
+    """The check above over every text file git tracks; {path from root: problems}.
+    Empty outside a git checkout."""
+    try:
+        listed = subprocess.run(["git", "ls-files", "-z"], cwd=root, capture_output=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+    results = {}
+    for rel in filter(None, listed.decode("utf-8").split("\0")):
+        try:
+            with open(os.path.join(root, rel), encoding="utf-8") as f:
+                problems = check_no_local_paths(f.read())
+        except (OSError, UnicodeDecodeError):
+            continue  # deleted in the working copy, or not text
+        if problems:
+            results[rel] = problems
+    return results
 
 
 def lint_file(path: str) -> list[str]:
@@ -749,6 +790,8 @@ def main() -> int:
         violations = lint_file(path)
         if violations:
             results[relkey(path)] = violations
+    if not args.paths:
+        results.update(lint_local_paths())  # keys start at the repository's root, so none collide
 
     if args.update_baseline:
         baseline = {key: len(v) for key, v in results.items()}

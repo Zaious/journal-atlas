@@ -19,7 +19,7 @@
     "source_url": "https://journals.sagepub.com/doi/10.1177/25152459211019948"
    },
    "positioning": {
-    "accepts_now": "季刊(每年3月起四期),APA Division 29(心理治療促進學會)官方期刊。近期徵稿方向為:理論紮根且與臨床實務相關的投稿、以實證資料支持的實務相關文章、涵蓋多元方法論的實徵研究、新興/創新概念、具爭議性或臨床相關議題的討論,強調須與既有研究對話並支持證據本位論述。開放各種理論與臨床取向(不限單一學派)。Impact factor 3.3(五年期3.9),Clinical Psychology類排名38/184。",
+    "accepts_now": "季刊(每年3月起四期),APA Division 29(心理治療促進學會)官方期刊。近期徵稿方向為:理論紮根且與臨床實務相關的投稿、以實證資料支持的實務相關文章、涵蓋多元方法論的實徵研究、新興/創新概念、具爭議性或臨床相關議題的討論,強調須與既有研究對話並支持證據本位論述。開放各種理論與臨床取向(不限單一學派)。",
     "framing_required": "投稿須以實證證據支撐(empirical evidence),即使是理論性投稿也須與現有研究文獻對話,而非純意見/未經檢驗的臨床主張。",
     "methods_welcome": [
      "理論紮根之實務導向論述(theoretically grounded-practice oriented contributions)",
@@ -274,7 +274,7 @@
     "小木虫 muchong.com (BIOLOGICAL PSYCHIATRY 期刊點評頁 jid=1149)：僅含期刊基本資料與 2007-2009 年舊留言『審稿速度快』,無近期(2024-2026)具體經驗分享",
     "LetPub letpub.com.cn 期刊頁：提供『平均 1.0 個月』審稿速度、『28.1 週』線上發表時間、接受難度『較難』等中國作者投稿經驗彙整數據",
     "Editage 中文站 editage.cn：提供 60% 編輯部快速拒稿(5天內)、90% 總拒稿率、3位審稿人、4-5個月發表時程等具體數字",
-    "知乎 zhihu.com/p/666699992：頁面回傳 403 Forbidden,無法讀取內容,僅由搜尋結果標題得知『官方期刊,IF 10.6,1區,不要版面費』等概略資訊,未納入正式數據",
+    "知乎 zhihu.com/p/666699992：頁面回傳 403 Forbidden,無法讀取內容,僅由搜尋結果標題得知『官方期刊,…,1區,不要版面費』等概略資訊,未納入正式數據",
     "Reddit r/AskAcademia（含 site:reddit.com 搜尋）：0 筆與 Biological Psychiatry 審稿/拒稿經驗相關結果",
     "SciRev scirev.org：19 筆使用者提交的量化評論(審稿時長、輪數、報告數、滿意度評分)"
    ],
@@ -347,7 +347,7 @@
     "SciRev (scirev.org/journal/american-journal-of-psychology/) — 0 reviews submitted, all metrics n/a",
     "小木虫 muchong.com — 搜尋『\"American Journal of Psychology\" 小木虫』未命中任何該論壇專文討論",
     "知乎 zhihu.com — 搜尋『\"American Journal of Psychology\" 知乎 投稿』僅命中該刊出現於SSCI期刊彙總清單、中科院分區問答頁，無具體投稿經驗分享文章",
-    "fabiaoji.com / hfabiao.com / fabiao.com.cn（中文期刊資訊鏡像站）— 僅提供影響因子、分區(中科院4區/JCR Q4)等制式資料，無審稿週期、拒稿率或投稿心得內容",
+    "fabiaoji.com / hfabiao.com / fabiao.com.cn（中文期刊資訊鏡像站）— 僅提供影響因子、分區(中科院4區)等制式資料，無審稿週期、拒稿率或投稿心得內容",
     "Reddit r/AskAcademia — 搜尋『\"American Journal of Psychology\" reddit r/AskAcademia review』無任何結果"
    ],
    "overall_signal_quality": 1,
@@ -991,7 +991,7 @@
     ]
    },
    "experiential": {
-    "review_time_months": "SciRev(僅 4 筆評論,樣本極小)：第一輪審稿約 1.9 個月；獲接受稿件之總處理時間約 2.8 個月；即拒(desk reject)決定約 6 天。LetPub(56 位使用者評分)：『Speed』細項評分 9.4/10(相對偏快),但未提供具體週數/月數數字。",
+    "review_time_months": "SciRev(僅 4 筆評論,樣本極小)：第一輪審稿約 1.9 個月；獲接受稿件之總處理時間約 2.8 個月；即拒(desk reject)決定約 6 天。LetPub(56 位使用者評分)：『Speed』細項評分相對偏快,但未提供具體週數/月數數字。",
     "desk_reject_pct": null,
     "acceptance_note": "SciRev 與 LetPub 均未公開具體接受率數字(SciRev 頁面『% accepted last year』與『% immediately rejected last year』皆標示 n/a；LetPub『平均錄用比例』欄位僅顯示『網友分享經驗』但無實際數字)。SciRev 唯一質化回饋提到:編輯在拒稿時有說明具體原因與建設性批評,審稿流程被標記為『Excellent process』。",
     "reviewer_culture": null,
@@ -1008,7 +1008,7 @@
     },
     {
      "field": "experiential.desk_reject_pct",
-     "why": "SciRev 頁面該欄位顯示 n/a；LetPub 頁面未提供具體百分比,僅有質化的『Speed 9.4』評分,無法轉換為拒稿率數字。"
+     "why": "SciRev 頁面該欄位顯示 n/a；LetPub 頁面未提供具體百分比,僅有質化的『Speed』評分,無法轉換為拒稿率數字。"
     },
     {
      "field": "experiential.reviewer_culture",

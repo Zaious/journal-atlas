@@ -1,6 +1,6 @@
 {
  "name": "Proceedings of the ACM on Human-Computer Interaction — CSCW (PACM CSCW)",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-pacm-cscw.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/acm-pacm-cscw.md",
  "conflicts": [
   {
    "field": "Policies > Peer Review > Type",

@@ -5,6 +5,9 @@ in the current file content (byte-for-byte). If it appears 0 or >1 times,
 skip and log for manual review rather than guessing.
 """
 import json
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[4]  # md_path is relative to the repository's root
 
 proposals = json.load(open("_merge_patch_proposals.json", encoding="utf-8"))
 
@@ -16,7 +19,7 @@ for r in proposals:
     if not changes:
         continue
     try:
-        content = open(path, encoding="utf-8").read()
+        content = open(REPO / path, encoding="utf-8").read()
     except FileNotFoundError:
         skipped_notfound.append((path, "FILE NOT FOUND", r.get("name")))
         continue
@@ -38,7 +41,7 @@ for r in proposals:
             content = content.replace(old, new, 1)
             applied.append((path, field, r.get("name"), ch.get("source", ""), ch.get("confidence", "")))
 
-    with open(path, "w", encoding="utf-8") as fh:
+    with open(REPO / path, "w", encoding="utf-8") as fh:
         fh.write(content)
 
 print(f"applied: {len(applied)}")

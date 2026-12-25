@@ -1,6 +1,6 @@
 {
  "name": "The American Journal of Psychology",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\american-journal-of-psychology.md",
+ "md_path": "skills/journal-atlas/references/journals/psychology/american-journal-of-psychology.md",
  "conflicts": [
   {
    "field": "Policies > AI Policy (Has journal-specific AI policy? / Explicit permission gate? / Leniency / Summary)",

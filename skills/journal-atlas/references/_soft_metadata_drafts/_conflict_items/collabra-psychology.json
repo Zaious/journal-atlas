@@ -1,6 +1,6 @@
 {
  "name": "Collabra: Psychology",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\collabra-psychology.md",
+ "md_path": "skills/journal-atlas/references/journals/psychology/collabra-psychology.md",
  "conflicts": [
   {
    "field": "Metrics > Review Cycle Time (全四列:first decision / first review / acceptance total / publication)",

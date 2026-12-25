@@ -953,7 +953,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com — 找到 1 則使用者投稿經驗（2015年案例：投稿→大修→接受約4個月，含具體時間軸與審稿風格描述，見 https://muchong.com/bbs/journal.php?view=detail&jid=1026）",
-    "知乎 zhihu — 找到條目提及 ISSN、中科院三區、JCR Q2、影響因子約3、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)",
+    "知乎 zhihu — 找到條目提及 ISSN、中科院三區、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)",
     "LetPub letpub.com.cn — 找到使用者標籤化統計：審稿週期「較慢，6-12週」，接受難度「較易」(https://www.letpub.com.cn/index.php?journalid=1015&page=journalapp&view=detail)",
     "fabiaoji — 搜尋主要命中的是 Robotics and Autonomous Systems（Elsevier姊妹刊，非本刊），未找到 Autonomous Robots 本刊的 fabiaoji 專頁內容，0 直接結果",
     "Reddit r/AskAcademia — site:reddit.com 搜尋 0 相關結果，未發現任何討論串"
@@ -1039,7 +1039,7 @@
    "experiential": {
     "review_time_months": "來源不一致，區間約 1–6 個月（拒稿常較快，接受耗時較長）：LetPub 彙整平均 6.0 個月；小木虫(muchong.com)一則個案顯示初審2個月、經reject&resubmit流程後投稿到接受總計約11個月；fabiaoji.com 兩則個案：2024年案例初審近2個月後拒稿，2021年案例2天分配審稿人、1個月內拒稿。",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 聚合評分將接受難度標示為「容易」(5.1/10分)，但無具體百分比數據；fabiaoji.com 使用者評語稱其「是個好期刊」但因方向不符仍遭拒。",
+    "acceptance_note": "LetPub 聚合評分將接受難度標示為「容易」，但無具體百分比數據；fabiaoji.com 使用者評語稱其「是個好期刊」但因方向不符仍遭拒。",
     "reviewer_culture": "小木虫(muchong.com)單一投稿者描述編輯在reject & resubmit後提供具體回饋與個人化指導（\"Maybe I can help\"），並在多輪修改中密切配合直到接受——屬單一個案(n=1)，不足以代表整體審稿文化。",
     "signal_quality": 3,
     "sources": [
@@ -1933,7 +1933,7 @@
    "experiential": {
     "review_time_months": "約 13 週（約 3 個月），來源：Frontiers 官方頁面聲稱值，經 LetPub 頁面（中國作者投稿數據彙整站，52 位評分者）交叉印證同為「13 Weeks」。SciRev 上本刊 0 筆評論，無法交叉驗證獨立第一手數字，故此數字仍以出版社/彙整站自報為主，非純第一手審稿人爆料。",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 評分 4.1/5（52 位評分者）、速度評分 7.1/10；頁面提及「同領域作者分享投稿經驗共2條」但實際文字內容未顯示，故無法引用具體個人經驗敘述。SciRev 上「% accepted last year」「% immediately rejected last year」均顯示 n/a，無數據。",
+    "acceptance_note": "LetPub 有 52 位評分者；頁面提及「同領域作者分享投稿經驗共2條」但實際文字內容未顯示，故無法引用具體個人經驗敘述。SciRev 上「% accepted last year」「% immediately rejected last year」均顯示 n/a，無數據。",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -1963,7 +1963,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com：搜尋『Frontiers in Computer Science 审稿 期刊』，結果混入《Frontiers of Computer Science》(Higher Education Press/Springer, 不同刊物, ISSN 1673-7350) 之投稿經驗文章，與本刊（ISSN 2624-9898, Frontiers Media）無關，予以排除，未採用其內容。",
     "知乎 zhihu.com：搜尋『Frontiers in Computer Science frontiersin 期刊 审稿 经验』，主要命中 LetPub、科研通(ablesci)、iikx 等期刊資料彙整站而非知乎討論串本身；未找到知乎用戶第一手審稿經驗貼文，0 筆可用第一手內容。",
-    "LetPub（中文投稿經驗彙整站，非純論壇但含中國作者眾包評分）：確認為本刊（journalid=32287, Frontiers in Computer Science）專屬頁面，提供審稿週期13週、評分4.1/5(52人)、速度7.1/10，但頁面聲稱『2條』投稿經驗留言未實際顯示文字內容。",
+    "LetPub（中文投稿經驗彙整站，非純論壇但含中國作者眾包評分）：確認為本刊（journalid=32287, Frontiers in Computer Science）專屬頁面，提供審稿週期13週、52人評分，但頁面聲稱『2條』投稿經驗留言未實際顯示文字內容。",
     "Reddit r/AskAcademia：搜尋未返回任何本刊專屬討論串，0 results。",
     "fabiaoji：未查得任何本刊專屬中文討論內容，0 results（搜尋結果被 LetPub/xueshu 等資料站取代，非論壇原生帖）。"
    ],
@@ -3289,7 +3289,7 @@
     "sources": [
      "https://scirev.org/journal/international-journal-of-design/ (SciRev：0 reviews，各項數據皆 n/a)",
      "https://letpub.com.cn/index.php?journalid=8555&page=journalapp&view=detail (LetPub：審稿週期 >12週或約稿；錄取難度「容易」；僅1條投稿經驗分享，內文未能取得)",
-     "WebSearch 摘要 of https://zhuanlan.zhihu.com/p/103687413 及 https://www.zhihu.com/question/325329988 （原頁 403 無法直接核實，僅搜尋引擎二手摘要：稱審稿認真、速度快，IF約1.1-1.9、JCR Q3）"
+     "WebSearch 摘要 of https://zhuanlan.zhihu.com/p/103687413 及 https://www.zhihu.com/question/325329988 （原頁 403 無法直接核實，僅搜尋引擎二手摘要：稱審稿認真、速度快）"
     ]
    },
    "peer_review": {
@@ -3369,7 +3369,7 @@
    "experiential": {
     "review_time_months": "1.5-3 months (6-12 weeks) per LetPub aggregate Chinese-author reports ('较慢,6-12周'); one 小木虫 (muchong) forum post described an initial editorial decision at approximately 3 months, though that thread's content read as biomedical/informatics-flavored and may not cleanly match this journal's typical experience (lower confidence, flagged). SciRev shows zero submitted reviews for this journal (all fields n/a), so no independent Western-source corroboration exists.",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub aggregate rating (97 evaluations, overall 6.7/10; reputation 7.2, influence 5.9, speed 7.3) tags acceptance difficulty as '容易' (easy), but this is a crowd-aggregated single-word label, not a first-hand percentage. A 小木虫 forum post (uncertain topical match) described a rejection citing the journal prioritizing 'novel data and outcomes of high scientific importance' over confirmatory/incremental findings, suggesting rising selectivity amid submission growth — could not confirm this thread is specifically about IJHCI given topic mismatch.",
+    "acceptance_note": "LetPub aggregate rating (97 evaluations) tags acceptance difficulty as '容易' (easy), but this is a crowd-aggregated single-word label, not a first-hand percentage. A 小木虫 forum post (uncertain topical match) described a rejection citing the journal prioritizing 'novel data and outcomes of high scientific importance' over confirmatory/incremental findings, suggesting rising selectivity amid submission growth — could not confirm this thread is specifically about IJHCI given topic mismatch.",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -3402,7 +3402,7 @@
    ],
    "cross_language_checked": [
     "小木虫 (muchong.com) journal detail page: found one forum thread with review-time (~3 months) and a rejection rationale quote, but the thread content had a biomedical-informatics flavor that raises doubt about clean topical match to this HCI journal — flagged as lower-confidence rather than discarded",
-    "LetPub (letpub.com.cn, Chinese aggregator treated as SciRev-equivalent cross-language source): review cycle '6-12周' (slow), acceptance labeled '容易' (easy), 97 aggregated ratings, avg 6.7/10",
+    "LetPub (letpub.com.cn, Chinese aggregator treated as SciRev-equivalent cross-language source): review cycle '6-12周' (slow), acceptance labeled '容易' (easy), 97 aggregated ratings",
     "知乎 (zhihu.com): search snippets suggest China-friendly submission mix; a candidate article specifically about IJHCI (zhuanlan.zhihu.com/p/1896312573927854489) returned HTTP 403 on direct fetch, so content could not be verified beyond the search snippet",
     "fabiaoji: no results returned by search for this journal",
     "Reddit r/AskAcademia: 0 results — both a targeted site:reddit.com search and a general AskAcademia search returned no discussion threads about this journal",
@@ -4218,7 +4218,7 @@
    },
    "cross_language_checked": [
     "小木虫 muchong.com: 有多筆相關討論串(t-3357264, t-5654182, 期刊點評頁jid=6040),涵蓋審稿速度分歧、桌拒個案、編輯溝通延遲、'不建議忙碌者投稿'評語",
-    "知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區/JCR Q3/影響因子2.1+),及LaTeX模板討論串,未見詳細審稿經驗長文",
+    "知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區),及LaTeX模板討論串,未見詳細審稿經驗長文",
     "fabiaoji: 未執行獨立查詢(WebSearch未返回該站專屬結果,受限於搜尋引擎覆蓋),此來源留白",
     "Reddit r/AskAcademia: site:reddit.com 搜尋 0 筆相關結果,確認無可用討論"
    ],
@@ -5037,7 +5037,7 @@
     },
     {
      "field": "reviewer_culture",
-     "why": "No first-hand forum post (小木虫/知乎/Reddit r/AskAcademia) describing actual reviewer tone, comment style, or revision-round count was found. Zhihu surfaced two article titles that looked possibly relevant ('Springer旗下綜合類期刊！國人友好...1個月可錄', '影響因子為4+，中科院3區，國人發文佔比較高') but WebFetch was blocked with HTTP 403 both times and journal identity could not be confirmed from title alone, so these were excluded rather than guessed at. 小木虫 (muchong.com) targeted search returned no on-site thread, only third-party mirrors of LetPub/gwyoo data. Reddit r/AskAcademia search returned zero relevant threads."
+     "why": "No first-hand forum post (小木虫/知乎/Reddit r/AskAcademia) describing actual reviewer tone, comment style, or revision-round count was found. Zhihu surfaced two article titles that looked possibly relevant ('Springer旗下綜合類期刊！國人友好...1個月可錄', '中科院3區，國人發文佔比較高') but WebFetch was blocked with HTTP 403 both times and journal identity could not be confirmed from title alone, so these were excluded rather than guessed at. 小木虫 (muchong.com) targeted search returned no on-site thread, only third-party mirrors of LetPub/gwyoo data. Reddit r/AskAcademia search returned zero relevant threads."
     },
     {
      "field": "ai_policy journal-specific override",
