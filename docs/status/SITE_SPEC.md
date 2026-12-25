@@ -304,8 +304,9 @@ wrote it.*
   read differently from one search to the next. The present text was read ten
   times in each language, and all twenty readings put the same three venues
   first. Those readings were made with the model thinking before it answers,
-  which the search's own call does not do: of six searches checked on
-  2026-12-25, three put these venues first.
+  which the search's own call does not do: of twenty readings made with that
+  call on 2026-12-25, twelve put these venues first (nine of ten in English,
+  three of ten in Chinese).
 - The recorded run is shown as the scorer returns it; the example was not
   chosen to make the picture look better. The recording of 2026-11-25 (493
   entries) has two Estimated entries and one Sourced. Re-record with
