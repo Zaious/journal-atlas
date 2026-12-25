@@ -101,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, or open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481387/about/open-access), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,140 ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481387/about/open-access), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,570 / GBP 2,380 / EUR 2,990 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,140 ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481387/about/open-access), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,570 / GBP 2,380 / EUR 2,990 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the submission guidelines ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481387/about/author-guidelines), read 2026-12-22) |
 
@@ -240,3 +240,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |

@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: optional open access under a Creative Commons licence ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,760 / GBP 3,190 / EUR 3,950 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,530 / GBP 3,040 / EUR 3,760 if open access is chosen, in the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25). The file of 12 October 2026 had USD 4,760 / GBP 3,190 / EUR 3,950 (read 2026-12-18); the journal's own price page could not be read |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -290,3 +290,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission language added; word limit: two live author pages disagree, both now given. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

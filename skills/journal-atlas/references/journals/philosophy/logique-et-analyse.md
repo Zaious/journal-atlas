@@ -104,7 +104,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Delayed open access: versions of record free after a 5-year embargo; accepted versions may be deposited with no embargo; immediate open access if an APC is paid ([source](https://www.logiqueetanalyse.be/publications.html), read 2026-12-18) |
+| **Model** | Delayed open access: the journal frees versions of record after a 5-year embargo, and authors may make theirs public after 3 years; accepted versions may be deposited with no embargo; immediate open access if an APC is paid ([source](https://www.logiqueetanalyse.be/publications.html), read 2026-12-25) |
 | **APC (if OA chosen)** | Amount not stated; immediate open access if an APC is paid to the publisher ([source](https://www.logiqueetanalyse.be/publications.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -255,3 +255,4 @@
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access: authors may free the published version after 3 years. | @Zaious (AI-assisted) |
