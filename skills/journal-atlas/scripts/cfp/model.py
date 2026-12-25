@@ -18,6 +18,15 @@ Which site is believed. Every source has a role: the organizer's own page, the
 publisher's page, or an aggregator. A record's deadline and names come from
 the most authoritative source that states them; an aggregator is a lead, and
 its listing is overruled as soon as the organizer's or publisher's page is read.
+Where two sources of one rank disagree, the record has the earliest date that is
+still to come: an author who meets it is in time by either. The other source
+keeps its own date beside it.
+
+The date a source gives and the date used. `deadline` of a source is what its
+field shows. Where that is not the date to go by, `read_as` says which is: the
+date in the text of the call, or the one a reviewer read (overrides.json). It is
+null while the call is on hold: the field cannot be right, and nobody has
+looked yet. A call with no other source is then undated and not shown.
 
 Never stored: the text of an announcement, and people (contacts, organizers,
 editors). `clean_title` cuts "edited by ..." from a title for that reason.
@@ -172,6 +181,11 @@ class Listing:
     submit: str | None = None        # one of conferences.SUBMITS
     note: str | None = None          # one line of ours, never the site's text
     dates: list[dict] = field(default_factory=list)  # every date of the edition (conferences.py)
+    gives: dt.date | None = None     # what the site's field shows, where `deadline` is another date
+    held: str | None = None          # why the field is not to be used; `deadline` is then None
+    stated: list[dt.date] = field(default_factory=list)  # the dates that the text of a held call names
+    read: dt.date | None = None      # the day the page was read, where that is not the day of the run
+    checked: bool = True             # False: the call's own page was not read this time, so the field was not compared with the text
 
 
 # ---------- records ----------
@@ -189,6 +203,11 @@ def status_of(record: dict, as_of: dt.date) -> str:
     if not record.get("deadline"):
         return "undated"
     return "open" if dt.date.fromisoformat(record["deadline"]) >= as_of else "expired"
+
+
+def date_used(source: dict) -> str | None:
+    """The date to go by from this source; None while it is on hold or gives none."""
+    return source["read_as"] if "read_as" in source else source["deadline"]
 
 
 def stated_venue(record: dict) -> str | None:
@@ -254,11 +273,14 @@ def same_call(record: dict, listing: Listing) -> bool:
 class Dataset:
     """The records, and how a listing joins them."""
 
-    def __init__(self, records: list[dict] | None = None, same: list[list[str]] | None = None):
+    def __init__(self, records: list[dict] | None = None, same: list[list[str]] | None = None,
+                 corrections: list[dict] | None = None):
         self.records = list(records or [])
         self._by_url = {s["url"]: r for r in self.records for s in r["sources"]}
         # Addresses a reviewer declared to be one call (overrides.json).
         self._group = {url: tuple(group) for group in (same or []) for url in group}
+        # Dates that a reviewer read on the call's own page (overrides.json).
+        self.corrections = {c["url"]: c for c in corrections or [] if c.get("deadline")}
         self.stats = {"listings": 0, "new": 0, "seen_again": 0, "joined": 0, "deadline_changed": 0}
         for group in same or []:
             self._join_declared(group)
@@ -315,40 +337,52 @@ class Dataset:
         return record
 
     def _apply(self, record: dict, listing: Listing, today: dt.date) -> None:
-        day = today.isoformat()
+        day = (listing.read or today).isoformat()
         source = next((s for s in record["sources"] if s["url"] == listing.url), None)
         if source is None:
             source = {"site": listing.site, "role": listing.role, "url": listing.url, "listing": listing.listing,
                       "deadline": None, "first_seen": day, "read": day}
             record["sources"].append(source)
-        source["read"] = day
-        if listing.deadline:
-            source["deadline"] = _iso(listing.deadline)
+        source["read"] = max(day, source["first_seen"])
+        before = source["deadline"]
+        seen_before = not listing.checked and before and before == _iso(listing.deadline)     # nothing new: what was read then stands
+        if (listing.deadline or listing.held) and not seen_before:
+            source["deadline"] = _iso(listing.gives or listing.deadline)
+            source.pop("read_as", None)
+            if listing.held:
+                # The date used so far stands while the text still names it.
+                source["read_as"] = record["deadline"] if record["deadline"] in [_iso(d) for d in listing.stated] else None
+            elif source["deadline"] != _iso(listing.deadline):
+                source["read_as"] = _iso(listing.deadline)
+        fixed = self.corrections.get(source["url"], {})
+        moved = source["deadline"] != before and (source["deadline"], before) != (fixed.get("deadline_was"), fixed.get("gives"))
+        correction = self._correct(source)
 
         best = min(_rank(s["role"]) for s in record["sources"])
         leads = _rank(listing.role) <= best  # this listing is as authoritative as any the record has
 
-        # The deadline of the most authoritative source; among equals, the one read last.
-        dated = [s for s in record["sources"] if s["deadline"]]
-        if dated:
-            top = min(dated, key=lambda s: (_rank(s["role"]), _place(s["site"]), -dt.date.fromisoformat(s["read"]).toordinal(),
-                                            -dt.date.fromisoformat(s["deadline"]).toordinal()))
-            old, new = record["deadline"], top["deadline"]
-            if old and new != old and any(d["date"] == old for d in listing.dates):
-                pass  # the next round of the same edition, not a later date for the same round
-            elif old and new != old:
-                record.setdefault("previous_deadlines", []).append({"deadline": old, "replaced": day})
-                self.stats["deadline_changed"] += 1
-                if new > old:
-                    record["extended"] = True
-            record["deadline"] = new
-            if top is source and listing.dates:
-                record.pop("note", None)
-                if listing.note:
-                    record["note"] = listing.note
+        top = self._settle(record, today, listing.dates, moved=moved)
+        on_hold = top is None and listing.held
+        if (top is source or on_hold) and not seen_before:
+            record.pop("note", None)
+            if on_hold or listing.note:
+                record["note"] = listing.held if on_hold else listing.note
+            if listing.dates and listing.site in CURATED:
                 record.update(area=listing.area, submit=listing.submit, dates=listing.dates)
                 if listing.official_url:
                     record["official_url"] = clean_url(listing.official_url)  # the page that states this date
+            elif listing.deadline or listing.held:
+                for name, value in (("submit", listing.submit), ("dates", listing.dates)):
+                    if value:
+                        record[name] = value
+                    else:
+                        record.pop(name, None)
+        elif listing.submit and record.get("submit") in (None, listing.submit):
+            record["submit"] = listing.submit
+            if not record.get("dates") and listing.dates and listing.dates[0]["date"] == record["deadline"]:
+                record["dates"] = listing.dates
+        if correction and top is source:
+            self._reviewed(record, correction)
         if listing.area and not record.get("area"):
             record["area"] = listing.area
         if says_extended(listing.title):
@@ -390,10 +424,81 @@ class Dataset:
         if event:
             record["event"] = {k: event[k] for k in ("start", "end", "city", "country", "mode") if k in event}
 
+    def _correct(self, source: dict) -> dict | None:
+        """Use the date a reviewer read, for as long as the source gives the one
+        it replaces: a correction ends by itself when the source changes its date."""
+        correction = self.corrections.get(source["url"])
+        if not correction or not source["deadline"] or source["deadline"] not in (correction["deadline_was"], correction.get("gives")):
+            return None
+        source["deadline"] = correction.get("gives", source["deadline"])
+        source.pop("read_as", None)
+        if source["deadline"] != correction["deadline"]:
+            source["read_as"] = correction["deadline"]
+        return correction
+
+    @staticmethod
+    def _reviewed(record: dict, correction: dict) -> None:
+        """What else the reviewer read; and the new date in the list of dates."""
+        if correction.get("extended"):
+            record["extended"] = True
+        if correction.get("submit"):
+            record["submit"] = correction["submit"]
+        dates, new = record.get("dates"), correction["deadline"]
+        if dates and new not in {d["date"] for d in dates}:
+            dates = [{**d, "date": new} if d["date"] == correction["deadline_was"] else d for d in dates]
+            record["dates"] = sorted(dates, key=lambda d: d["date"])
+            if new not in {d["date"] for d in dates}:
+                del record["dates"]     # they belonged to the date that was wrong
+        due, paper = correction.get("submit"), correction.get("paper")
+        if paper or (due in ("abstract", "paper") and not record.get("dates")):
+            record["submit"] = "paper" if paper else due
+            record["dates"] = [{"date": new, "for": "abstract" if paper else due, "track": "regular"}]
+            if paper:
+                record["dates"].append({"date": paper, "for": "paper", "track": "regular"})
+
+    def _settle(self, record: dict, today: dt.date, dates: list[dict] = (), moved: bool = True) -> dict | None:
+        """Set the record's deadline from its sources and return the one it comes
+        from: the most authoritative, and among equals the earliest still to
+        come. `moved` says that a source changed its date; without it, another
+        date is a better reading of the same source and not an extension."""
+        dated = [s for s in record["sources"] if date_used(s)]
+        if not dated:
+            if any("read_as" in s for s in record["sources"]):
+                record["deadline"] = None
+            return None
+        now = today.isoformat()
+        rank = min((_rank(s["role"]), _place(s["site"])) for s in dated)
+        equal = [s for s in dated if (_rank(s["role"]), _place(s["site"])) == rank]
+        ahead = [s for s in equal if date_used(s) >= now]
+        top = min(ahead, key=date_used) if ahead else max(equal, key=date_used)
+        old, new = record["deadline"], date_used(top)
+        next_round = any(d["date"] == old for d in dates)   # of the same edition: not a later date for the same round
+        if old and new != old and moved and not next_round:
+            record.setdefault("previous_deadlines", []).append({"deadline": old, "replaced": now})
+            self.stats["deadline_changed"] += 1
+            if new > old:
+                record["extended"] = True
+        record["deadline"] = new
+        return top
+
+    def correct(self, today: dt.date) -> None:
+        """Apply the reviewers' dates to the records in the file, without a read."""
+        for url in self.corrections:
+            record = self._by_url.get(url)
+            source = next((s for s in record["sources"] if s["url"] == url), None) if record else None
+            if source and (correction := self._correct(source)):
+                on_hold = not record["deadline"]
+                if self._settle(record, today, moved=False) is source:
+                    if on_hold:
+                        record.pop("note", None)
+                    self._reviewed(record, correction)
+
     def finish(self, as_of: dt.date) -> list[dict]:
         """Set every record's status for `as_of` and return them in file order."""
         for record in self.records:
             record["status"] = status_of(record, as_of)
+            if earlier := [p for p in record.pop("previous_deadlines", []) if p["deadline"] != record["deadline"]]:
+                record["previous_deadlines"] = earlier
         self.records.sort(key=lambda r: (r["deadline"] or "9999", r["id"]))
         return self.records
 

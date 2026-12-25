@@ -14,7 +14,8 @@ fields used here: title, dates, place, web site, linguistic fields, call
 deadline, and for a journal its name.
 
 A call without a "Call Deadline" is left out: a date that stands only in the
-text is not guessed at. Never kept: who sent the message, the contact person,
+text is not guessed at. The text is read for what is due, an abstract or a paper
+(cfp/wording.py). Never kept: who sent the message, the contact person,
 the e-mail address, the text.
 """
 from __future__ import annotations
@@ -24,6 +25,7 @@ import html
 import re
 from typing import Iterator
 
+from .. import wording
 from ..fetch import Fetcher, FetchError
 from ..model import Listing
 
@@ -98,6 +100,12 @@ def parse_issue(page: str) -> dict:
     return out
 
 
+def call_text(page: str) -> str:
+    """The announcement. Read for what is due, never kept."""
+    m = re.search(r"Call Deadline:[^<]*(?:<br\s*/?>|</p>)(.*?)(?:Page Updated|$)", page, re.S)
+    return wording.plain(m.group(1)) if m else ""
+
+
 def _keys(fetcher: Fetcher) -> tuple[list[str], list[str]]:
     """The issues that carry the active calls: of events, of journals."""
     events: dict[str, None] = {}
@@ -119,7 +127,8 @@ def read(fetcher: Fetcher, today: dt.date, details: bool = True,
         report[name] = {"listed": len(keys), "read": 0, "pages_not_read": 0, "set_aside": 0}
         for key in keys if details else []:
             try:
-                call = parse_issue(fetcher.get(issue_url(key), max_age_days=None))
+                page = fetcher.get(issue_url(key), max_age_days=None)
+                call = parse_issue(page)
             except FetchError:
                 report[name]["pages_not_read"] += 1
                 continue
@@ -133,8 +142,10 @@ def read(fetcher: Fetcher, today: dt.date, details: bool = True,
                 continue
             report[name]["read"] += 1
             city, country, mode = _place(call.get("where"))
-            yield Listing(site=NAME, role=ROLE, key=key, url=issue_url(key), title=call["title"], listing=call["listing"],
+            one = Listing(site=NAME, role=ROLE, key=key, url=issue_url(key), title=call["title"], listing=call["listing"],
                           deadline=call["deadline"], topics=call["topics"], venue_name=call.get("venue_name"),
                           kind=call.get("kind"), official_url=call.get("official_url"),
                           event_start=call.get("event_start"), event_end=call.get("event_end"),
                           city=city, country=country, mode=mode)
+            wording.apply(one, call_text(page), check=False)
+            yield one

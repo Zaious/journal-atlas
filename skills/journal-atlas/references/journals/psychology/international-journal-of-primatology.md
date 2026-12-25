@@ -40,7 +40,7 @@
 | **h-index** | 153 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.56 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | A 刊鹿论文编译 page marks acceptance difficulty as "较易" (relatively easy), but the site explicitly states that the data are "非官方,来自网友分享经验" (unofficial, from experiences shared by internet users); credibility is medium to low. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [354/1091] (Biology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -94,7 +94,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -202,6 +202,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** A 刊鹿论文编译 page marks acceptance difficulty as "较易" (relatively easy), but the site explicitly states that the data are "非官方,来自网友分享经验" (unofficial, from experiences shared by internet users); credibility is medium to low.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

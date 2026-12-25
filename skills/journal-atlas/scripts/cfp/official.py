@@ -283,6 +283,8 @@ def conditions(journal: dict, content: str) -> dict:
         cell = fit_score.table_cell(content, label)
         amount = _AMOUNT.search(cell) if cell else None
         charges[key] = amount.group() if amount else None
+    # Charged only above the page limit, so it does not make publishing cost money: it is shown, not counted.
+    over = _AMOUNT.search(fit_score.table_cell(content, r"Over-length page charge\b") or "")
     apc = journal.get("apc_usd_oa")
     to_publish = fit_score.effective_apc(journal, False)
     free = None if to_publish is None and not journal.get("apc_other") else to_publish == 0
@@ -290,6 +292,7 @@ def conditions(journal: dict, content: str) -> dict:
         "oa_model": journal.get("oa_model"),
         "apc": f"USD {apc:,}" if apc else ("0" if apc == 0 else journal.get("apc_other")),
         **charges,
+        "over_length_charge": over.group() if over else None,
         # True: a paper can appear here without a payment. None: the entry does not say.
         "no_fee": False if any(charges.values()) else free,
         # "none", "charged", or None: the entry does not record whether one is asked for.
@@ -334,8 +337,10 @@ def _read_all(root: Path) -> tuple[list[dict], list[dict]]:
                     whole.append({**facts, "kind": "conference" if is_event else "special-issue", "text": text, "urls": urls,
                                   "why": why, "dates": dates_in(text), "conditions": conditions(journal, content)})
                     continue
-                # A link that carries a label of its own belongs to one call; "source 1" and the like do not say which.
-                own = len(links) == len(calls) > 1 and not any(re.match(r"source\b", label, re.I) for label, _ in links)
+                # A link that carries a label of its own belongs to one call, and so does "source 2" where there is one number for each call.
+                labels = [label.strip().lower() for label, _ in links]
+                own = len(links) == len(calls) > 1 and (labels == [f"source {n}" for n in range(1, len(calls) + 1)]
+                                                        or not any(re.match(r"source\b", label) for label in labels))
                 for n, call in enumerate(calls):
                     items.append({**facts, "kind": "conference" if is_event else "special-issue", "title": call["title"],
                                   "stages": call["stages"], "closed": call["closed"], "urls": [links[n][1]] if own else urls,

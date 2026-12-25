@@ -68,7 +68,7 @@
 |--------|--------|
 | **Type** | Double-blind, in two stages: an area chair first decides whether a paper goes on to full review; papers that do normally get three reviews, though the number may vary (ICML 2027) ([source 1](https://icml.cc/Conferences/2027/CallForPapers); [source 2](https://icml.cc/Conferences/2027/AuthorInstructions), read 2026-12-25) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
-| **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Single decision |
 | **Reviewer recommendations** | *(varies; some conferences allow author-suggested reviewers)* |
 
@@ -86,8 +86,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (typical) | arXiv preprints common in ML/NLP/CV |
-| Under review | Varies | Conferences typically permit; some require anonymization of preprint identity |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Camera-ready posted to ACM DL / ACL Anthology / PMLR / arXiv |
 | Version of Record | Open access via proceedings | |
 
@@ -98,7 +98,7 @@
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | No per-paper open access charge stated on the pages read ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-19) |
 | **Submission fee** | USD 20 for each submitted paper, by 28 January 2027 (AoE), or the paper is desk rejected; not refunded, also after a desk rejection. None when all authors are from institutions in low-income economies; reduced when all are in low- or lower-middle-income economies (ICML 2027) ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
-| **Read & Publish agreements** | ACM TAP agreements with universities |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,7 +111,7 @@
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
 | **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
-| **Abstract limit** | *(per conference; typically 150-300 words)* |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
 | **Supplementary material** | Allowed |
 | **Figure/Table limits** | *(no formal limit, count toward page budget)* |

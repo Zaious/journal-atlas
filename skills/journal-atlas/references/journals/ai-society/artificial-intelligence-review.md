@@ -227,7 +227,7 @@ Double-anonymous peer review (via JournalCompass citing the publisher website, r
 
 ### First-hand reports
 
-- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/index.html | public: yes | submissions: 1 | verified: no | notes: Paper 26, "Linguistic Evaluability: Preserving Independent Judgment in Artificial Intelligence-Mediated Communication"; index-only, no individual paper page found, no submission ID or dates on the log; paper became the foundation for Paper 31
+- year: 2026 | role: author | outcome: desk rejection | reporter: an author's public submission log | via: public log https://frankgahl.com/research_portfolio/index.html | public: yes | submissions: 1 | verified: no | notes: a row in the log's index only; no dates and no reason given
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -237,10 +237,10 @@ Double-anonymous peer review (via JournalCompass citing the publisher website, r
 - https://journalcompass.com/en/journals/artificial-intelligence-review-02692821.html (second-hand: publisher-reported first-decision time, Crossref-derived medians, LetPub figures, IF/CiteScore, board snapshot)
 - https://www.peeref.com/journals/894/artificial-intelligence-review/comments (anecdotal author reports, n = 5 threads, unverified)
 - https://www.crushsci.com/en/journal/1576 (Crossref-derived, n = 7)
-- https://frankgahl.com/research_portfolio/index.html (updated 2026-12-12; Paper 26 row only)
+- https://frankgahl.com/research_portfolio/index.html (updated 2026-12-12; one row only)
 
 **Blanks and what was checked:**
-- Gahl Paper 26: no individual frankgahl.com paper page was found — only the portfolio-index row ("Desk Rejected - Became foundation for paper 31"). No submission ID, submission date, desk-rejection date or reason is on the log. The Zenodo pre-print (record 21879671) could not be opened directly (HTTP 403, 2026-12-16).
+- First-hand report: it rests on one row in the index of the author's log. No submission date, desk-rejection date or reason is on the log (read 2026-12-16).
 - Desk-reject rate and median desk-reject time: no figure found from any source (journal, SciRev, LetPub, Peeref, or Crossref-derived data, which by construction covers accepted papers only).
 - SciRev journal-specific review durations: not located; only the SciRev popularity score (85.8, January 2026) was found. The SciRev journal page URL itself was not returned by search.
 - APA Journal Survey figures: no listing or review-time data found; could not confirm whether this journal is in the APA Journal Survey at all.
@@ -289,7 +289,7 @@ Double-anonymous peer review (via JournalCompass citing the publisher website, r
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log (Frank C. Gahl, 1 submission, index-only). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log (1 submission, index row only). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

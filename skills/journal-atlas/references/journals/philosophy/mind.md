@@ -40,7 +40,7 @@
 | **h-index** | 172 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.33 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Editorial page confirms most papers are rejected without comment at the desk-reject stage before reaching external review; only a minority go to the typical two specialist reviewers. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | No numeric percentage found from any first-hand source. Mind's own instructions page states 'most submissions will be desk-rejected' out of roughly 900/year, but gives no percentage. SciRev shows 'n/a' for immediate-rejection rate (insufficient sample). One SEO/aggregator site (editage-style, not first-hand) claims a 13.2% acceptance rate and '42 days' review speed, but this figure could not be traced to any disclosed methodology or first-hand reviewer report, so it is flagged as low-confidence and NOT used as the primary figure. | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [10/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -188,6 +188,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** Editorial page confirms most papers are rejected without comment at the desk-reject stage before reaching external review; only a minority go to the typical two specialist reviewers.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

@@ -69,9 +69,9 @@
 |--------|--------|
 | **Type** | Single-anonymous peer review by one independent anonymous expert ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hhci20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per T&F default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds for HCI journals)* |
-| **Reviewer recommendations** | *(pending — T&F typically allows author suggestions)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -87,8 +87,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per T&F default) | |
-| Under review | No updates (per T&F default) | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted unless OA APC paid | |
 
@@ -115,7 +115,7 @@
 | **Abstract limit** | Unstructured abstract of 200 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hhci20), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted via T&F online portal |
-| **Figure/Table limits** | *(per T&F default)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -220,7 +220,6 @@
 - https://www.tandfonline.com/toc/hhci20/current (title-level via search snippet only, direct fetch 403)
 
 **Fields no evidence was found for:**
-- **peer_review.type (blind protocol)**: Journal's own about-page and instructions-for-authors PDF both returned HTTP 403 on fetch; only generic T&F/sister-journal boilerplate language surfaced via search, not a hhci20-specific statement of single- vs double-anonymous review.
 - **preprint.allowed**: Sherpa/Romeo lookup (v2.sherpa.ac.uk) returned HTTP 403; no alternate first-hand source for hhci20's preprint/self-archiving policy was found in the time available.
 - **experiential.review_time_months**: SciRev shows 0 submitted reviews for this journal (confirmed absence, not a search failure). The only numeric figure found ('>12 weeks') comes from a Chinese SCI-directory aggregator site (fabiao.com) that does not show individual first-hand submitter posts, so it does not meet the bar for a genuine experiential data point and was left out of the numeric field.
 - **experiential.desk_reject_pct**: No source (SciRev, muchong, zhihu, Reddit) had any figure; SciRev page explicitly shows 'n/a' for this metric with zero submitted reviews.

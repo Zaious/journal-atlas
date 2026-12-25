@@ -62,7 +62,7 @@ def default_path() -> Path | None:
     """Where the totals live on the server.
 
     ``USAGE_FILE`` if set; otherwise ``usage.json`` beside the service's
-    ``APP_DB`` (the Outpost data directory, which deploys never overwrite);
+    ``APP_DB`` (the service's data directory, which deploys never overwrite);
     otherwise None, meaning memory only.
     """
     explicit = os.environ.get("USAGE_FILE")

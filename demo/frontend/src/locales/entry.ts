@@ -140,6 +140,8 @@ const LABELS: Record<string, string> = {
   "Submission fee": "投稿費",
   "Subscription submission cost": "走訂閱路線的投稿費用",
   "Page charge": "版面費",
+  "Over-length page charge": "超頁費",
+  "Optional page charge": "自由繳付的版面費",
   "Colour in print": "紙本彩色印刷",
   "Waiver / Discount": "減免或折扣",
   "Waiver mechanism": "減免方式",

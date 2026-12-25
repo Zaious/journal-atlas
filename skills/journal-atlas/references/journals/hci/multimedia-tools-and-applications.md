@@ -40,7 +40,7 @@
 | **h-index** | 182 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 5.12 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev shows overall satisfaction 3.7/5.0, average 2.4 review rounds, average 4.3 review reports received per paper, review comment quality rating 3.3/5.0, review comment "difficulty" rating 3.7/5.0 (on the hard side); only a sample of 7 voluntary reports, statistically small. A 小木虫 user commented that this journal is "不建议忙碌者投稿" (submission not advised for busy people), implying that revision requests are time-consuming and the investment threshold is not low, but no specific rejection rate figure was seen. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -203,6 +203,8 @@ Only scattered, unsystematic descriptions: one case on the 小木虫 forum compl
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** SciRev shows overall satisfaction 3.7/5.0, average 2.4 review rounds, average 4.3 review reports received per paper, review comment quality rating 3.3/5.0, review comment "difficulty" rating 3.7/5.0 (on the hard side); only a sample of 7 voluntary reports, statistically small. A 小木虫 user commented that this journal is "不建议忙碌者投稿" (submission not advised for busy people), implying that revision requests are time-consuming and the investment threshold is not low, but no specific rejection rate figure was seen.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

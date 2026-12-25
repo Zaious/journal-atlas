@@ -114,7 +114,7 @@ What it can do: rank real venues against real constraints, cite article counts
 per topic, tell you the evidence behind each score, and say "I don't have data
 on this." What it cannot do: cover most of the academy, tell you anything
 trustworthy about reviewer culture at most of its <!--n:total-->893<!--/n--> entries (none carried a
-first-hand report then; <!--n:first_hand-->12<!--/n--> do now), or replace one
+first-hand report then; <!--n:first_hand-->11<!--/n--> do now), or replace one
 colleague who has published there. See
 [Coverage and Inclusion Status](../README.md#coverage-and-inclusion-status) for the numbers,
 and [PROJECT_COMPLETION.md](status/PROJECT_COMPLETION.md) for what finished would
@@ -167,7 +167,7 @@ them in new fields added on 11-23. The eight days after that changed it more:
 | 12-22 → 12-23 | A separate list of open calls for papers, each with its source; calls with nothing to show who is behind them are left out | 872 |
 | 12-24 | AI rules read again for 37 journals, and for the 50 entries that said nothing on AI | 872 |
 | 12-25 | The skill asks what a publication is for, and can keep a record of the choice | 872 |
-| 12-25 | 21 education journals; AI rules, fees, length limits, calls and deadlines read again, and 276 older entries corrected or brought up to date | 893 |
+| 12-25 | 21 education journals; AI rules, fees, length limits, calls and deadlines read again, and more than 400 older entries corrected or brought up to date | 893 |
 
 The new entries were written the same way as before: an AI reads the venue's own
 pages and cites them, and what it cannot find stays blank. No person has checked

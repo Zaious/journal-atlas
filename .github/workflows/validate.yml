@@ -85,6 +85,35 @@ jobs:
       - name: Content-semantics lint (fails only on violations beyond the known baseline)
         run: python skills/journal-atlas/scripts/lint_content.py
 
+  # Reads each changed entry before and after with the readers of the scorer and
+  # the site, and puts the results that differ in the run's summary. Fails only
+  # when a result differs and the entry's Changelog has no new row.
+  #
+  # Safe for a fork: `pull_request` gives it a read-only token and no secret, and
+  # the checkout keeps no credentials. Do not change the event to
+  # pull_request_target. The checkout is the merge commit, so its first parent is
+  # the base; two commits are enough.
+  entry-changes:
+    name: What changes for an author (changed entries)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+
+      - name: Compare what the readers return
+        shell: bash # with pipefail, so the exit code is not tee's
+        run: python skills/journal-atlas/scripts/compare_entries.py --base HEAD^1 | tee -a "$GITHUB_STEP_SUMMARY"
+
   docs:
     name: Documents (links, anchors, counts, language pairs)
     runs-on: ubuntu-latest

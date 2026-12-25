@@ -36,10 +36,15 @@ AREAS = ("biomed", "engineering", "computing", "humanities-social", "business-ec
 SUBMITS = ("abstract", "paper", "late")
 TRACKS = ("regular", "late-breaking", "side-format", "invited")
 STEPS = ("abstract", "paper", "optional-paper")
+PARTS = ("talk", "poster")
 
 _LATE = re.compile(r"late\b|post-?deadline|developing topics", re.I)
 _SIDE = re.compile(r"poster|industry|treo|interactive presentations|ongoing trials|clinical trials|p2s\b|medically challenging"
                    r"|presentation(?:-only| and poster)|virtual poster|in-person poster|auxiliary|one-page research posters", re.I)
+# A date for one part of the meeting beside its main call: a day before it, a joint route through
+# a journal, an earlier round for those who want an early answer, talks given online.
+_ASIDE = re.compile(r"full papers? for the .*\bmini-conferences?\b|joint \S+ and \S+ papers|early[- ](?:decision|review)\b|virtual and\b.*\btalks\b", re.I)
+_TALK = re.compile(r"(?:oral|in-person talks?|virtual)\b", re.I)
 _INVITED = re.compile(r"invited\b(?! papers)", re.I)
 # Not open to a new author: a second step for papers that were already reviewed elsewhere.
 NOT_NEW = re.compile(r"\bcommitment\b|resubmissions? only|\bfast track\b|reviewed papers only", re.I)
@@ -54,6 +59,7 @@ class Step:
     what: str                  # one of STEPS
     timezone: str | None = None
     page: str | None = None    # the conference's page that states this date
+    part: str | None = None    # one of PARTS, where the date is for talks only or for posters only
 
 
 @dataclass
@@ -103,7 +109,16 @@ def category(comment: str | None) -> str:
         return "invited"
     if _LATE.match(text):
         return "late-breaking"
-    return "side-format" if _SIDE.match(text) else "regular"
+    return "side-format" if _SIDE.match(text) or _ASIDE.match(text) else "regular"
+
+
+def part(comment: str | None) -> str | None:
+    """"Oral abstracts" is for talks, "Poster abstracts" for posters; most dates are for both."""
+    text = (comment or "").strip()
+    poster = re.search(r"\bposters?\b", text, re.I)
+    if _TALK.match(text):
+        return None if poster and not re.match(r"virtual poster", text, re.I) else "poster" if poster else "talk"
+    return "poster" if re.match(r"(?:in-person )?posters?\b", text, re.I) and not re.search(r"\btalks?\b|roundtables", text, re.I) else None
 
 
 # ---------- dates and places of the event ----------
@@ -176,7 +191,7 @@ def listing(edition: Edition, site: str, url: str, today: dt.date, unsure: bool 
     for t in edition.tracks:
         for step in t.steps:
             row = {"date": step.day.isoformat(), "for": None if unsure else step.what, "track": t.kind}
-            row |= {k: v for k, v in (("timezone", step.timezone), ("page", date_page(step.page))) if v}
+            row |= {k: v for k, v in (("timezone", step.timezone), ("page", date_page(step.page)), ("part", step.part)) if v}
             if row not in dates:
                 dates.append(row)
     dates.sort(key=lambda r: (r["date"], r["track"], r["for"] or ""))
@@ -190,15 +205,6 @@ def listing(edition: Edition, site: str, url: str, today: dt.date, unsure: bool 
         city=city, country=country, mode=mode, area=edition.area,
         note=TENTATIVE_NOTE if track.tentative else None,
         submit=None if unsure else submit_of(track, edition.tracks, today), dates=dates)
-
-
-def correct(one: Listing, correction: dict) -> None:
-    """A date that a reviewer read on the conference's own page, in place of the
-    one the list still gives. It ends by itself when the list changes its date."""
-    if one.deadline and one.deadline.isoformat() == correction["deadline_was"]:
-        one.deadline = dt.date.fromisoformat(correction["deadline"])
-        one.dates = sorted(({**d, "date": correction["deadline"]} if d["date"] == correction["deadline_was"] else d for d in one.dates),
-                           key=lambda d: d["date"])
 
 
 def date_page(url: str | None) -> str | None:

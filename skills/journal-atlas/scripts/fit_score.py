@@ -325,10 +325,21 @@ def publication_status(content: str, today: Optional[date] = None) -> tuple[Opti
     uncertain = re.match(r"uncertain\W+(.+)", text, re.I)
     if uncertain:
         return DORMANT, "its future is uncertain: " + re.sub(r"\s*\(\[[^\]]+\]\([^)]+\)[^)]*\)|\*", "", uncertain.group(1)).strip()
-    if not re.match(r"appears to have ceased", text, re.I):
+    if not re.match(r"(?:appears to have )?ceased", text, re.I):
         return DORMANT, DORMANT_NOTE
     after = re.search(r"live submission target\*\*\.\s*(.*?)\s*(?:If this is an OpenAlex|$)", text)
     return CEASED, (after.group(1).replace("*", "") if after else None) or None
+
+
+# Text that a rendered page does not show. A comment that is never closed hides
+# everything after it. Joiners (U+200C, U+200D) stay: some scripts need them.
+HTML_COMMENT = re.compile(r"<!--(.*?)(?:-->|\Z)", re.S)
+INVISIBLE = re.compile("[\u00ad\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f\ufeff\U000e0000-\U000e007f]")
+
+
+def visible_text(content: str) -> str:
+    """An entry as a reader of the rendered page sees it."""
+    return INVISIBLE.sub("", HTML_COMMENT.sub("", content))
 
 
 def parse_journal_file(path: Path) -> dict[str, Any]:
@@ -341,7 +352,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
     TODO: This parser is regex-based and brittle. Once seed data lands,
     replace with a proper structured markdown parser.
     """
-    content = path.read_text(encoding="utf-8")
+    content = visible_text(path.read_text(encoding="utf-8"))
 
     name = _extract_h1(content) or path.stem
 
@@ -941,7 +952,7 @@ _AI_TEXT_LIMITED = re.compile(
     r"(?:without|not) (?:rigorous|proper) revision|without rigorous|unrevised AI|raw AI output|"
     r"may not be used to draft papers[^.;]{0,80}from a prompt|substantial portions of (?:the )?text|substitutive AI writing|write entire manuscripts|writing a first draft|"
     r"generating (?:primary manuscript text|manuscript sections)|AI-generated text[^.;]{0,60}not allowed unless|"
-    r"substantially written by generative AI|text is mostly made by AI|"
+    r"substantially written by generative AI|uses AI too extensively|text is mostly made by AI|"
     r"text, figures or images made by AI tools cannot be used without|"
     r"In the writing, AI may only improve|may not write the whole paper|"
     r"entirely (?:developed or )?written by (?:AI|generative AI)|"
@@ -1401,6 +1412,23 @@ def reporter_key(value: str) -> str:
     return re.sub(r"\s+", " ", value.strip().lstrip("@").casefold())
 
 
+# What `reporter` says when the report comes from a public log. The person is
+# not named: their paper may be in anonymous review. The log's host tells two
+# such reporters apart.
+UNNAMED_REPORTER = "an author's public submission log"
+
+
+def reporter_of(fields: dict[str, str]) -> str:
+    """The reporter of one report line, as a key."""
+    key = reporter_key(fields.get("reporter", ""))
+    host = re.search(r"https?://([^/\s]+)", fields.get("via", ""))
+    return f"{key} ({host.group(1).casefold()})" if key == UNNAMED_REPORTER and host else key
+
+
+# An outcome that is not a decision yet.
+OPEN_OUTCOME = re.compile(r"\b(?:under (?:review|revision|consideration)|with (?:the )?editor)\b|^\s*submitted\b", re.IGNORECASE)
+
+
 def first_hand_items(content: str) -> list[dict[str, str]]:
     """The well-formed report lines, as field dicts with 'reporter' normalised."""
     items = []
@@ -1408,7 +1436,7 @@ def first_hand_items(content: str) -> list[dict[str, str]]:
         if FIRST_HAND_ITEM.match(line):
             fields = report_fields(line)
             if fields.get("reporter"):
-                fields["reporter"] = reporter_key(fields["reporter"])
+                fields["reporter"] = reporter_of(fields)
             items.append(fields)
     return items
 

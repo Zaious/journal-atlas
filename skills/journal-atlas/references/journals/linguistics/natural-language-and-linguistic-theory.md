@@ -219,7 +219,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Review model** | Double-blind, at least two referees for primary-research manuscripts (submission guidelines, "Editorial procedure") | https://link.springer.com/journal/11049/submission-guidelines |
 | **Reviewer competence variance** | SciRev, n = 5: difficulty of comments 3.0 of 5, report quality 3.5 of 5, 3.0 reports per manuscript; entries range from "very helpful and constructive" to one rejection where the author judged the reviewers not competent in the topic, and one accepted paper had a very short third report (self-reported) | https://scirev.org/journal/natural-language-and-linguistic-theory/ ; https://scirev.org/reviews/natural-language-and-linguistic-theory/ |
 | **Quantitative mindset bias on qualitative work?** | No source on reviewer attitudes; qualitative wording appears in 0 of 119 abstract-records, so the question is not testable here | Crossref counts, see Methodological Preferences |
-| **Discourse community signals (editorial board)** | USA 23 of 50; the aims name "the generative program" in several incarnations; one SciRev author states a belief that the editor was biased against a theoretical paper based on a theory they did not like (self-report, n = 1) | Board and aims pages, SciRev reviews page, URLs above |
+| **Discourse community signals (editorial board)** | USA 23 of 50; the aims name "the generative program" in several incarnations | Board and aims pages, URLs above |
 
 ### Sensitive Topics
 

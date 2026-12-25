@@ -52,6 +52,14 @@ def test_open_calls_with_a_deadline_in_its_field():
                       "journals": {"listed": 2, "read": 2, "pages_not_read": 0, "set_aside": 0}}
 
 
+def test_the_text_says_what_is_due_and_the_field_gives_the_date():
+    pages = {**PAGES, ll.issue_url("37-1"): event("Rivers in Speech", "15-Jan-2027").replace("The text of the call.", "Submit an abstract of 300 words.")}
+    fetcher = fetch.Fetcher(cache_dir=None, transport=lambda url: (200, pages[url]), sleep=lambda s: None)
+    one = next(r for r in ll.read(fetcher, TODAY) if r.key == "37-1")
+    assert (one.submit, one.deadline, one.held) == ("abstract", dt.date(2027, 1, 15), None)
+    assert one.dates == [{"date": "2027-01-15", "for": "abstract", "track": "regular"}]
+
+
 def test_what_a_record_holds():
     rows, _ = read()
     one = rows["37-1"]

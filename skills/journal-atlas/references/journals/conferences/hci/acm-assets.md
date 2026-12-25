@@ -87,7 +87,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (typical) | arXiv preprints permitted |
+| Pre-submission | *(pending)* | |
 | Under review | Varies | Anonymization of preprint identity required if double-blind |
 | Post-acceptance (AAM) | Yes | Camera-ready posted to ACM DL / IEEE Xplore / etc. |
 | Version of Record | Open access via proceedings | |
@@ -109,7 +109,7 @@
 | **Article types accepted** | Full papers, short papers, workshop papers, doctoral consortium |
 | **Word limit** | Most accepted technical papers are 7,500–10,000 words (short technical papers 4,000–5,000); references do not count ([source](https://assets26.sigaccess.org/technical_papers.html), read 2026-12-18) |
 | **Word limit negotiability** | Hard (page limits strictly enforced) |
-| **Abstract limit** | *(per conference; typically 150-300 words)* |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
 | **Supplementary material** | Allowed; videos / accessible documents required for accessibility validation |
 | **Figure/Table limits** | *(no formal limit; count toward page budget)* |

@@ -48,7 +48,7 @@
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | |
-| **Time to publication (after acceptance)** | *(typically 1-2 issues out)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -87,9 +87,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per ACM default) | |
+| Pre-submission | *(pending)* | |
 | Under review | Yes (per ACM publication-wide policy — submitted/under-review versions may be posted to arXiv or other non-commercial repositories, no embargo) | |
-| Post-acceptance (AAM) | Yes (per ACM default) | |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | Open Access (free to read), effective 2026-01-01 — ACM converted all publications, including magazines such as Interactions, to full Open Access; supersedes the prior hybrid "restricted unless ACM Open paid" model (see ACM's Transition to Full Open Access, 2026-01-01) | |
 
 ### Open Access
@@ -114,7 +114,7 @@
 | **Word limit negotiability** | Soft (editorial judgment; magazine format) |
 | **Abstract limit** | No abstract stated; features and forum articles include Insights, 2–3 bullet points of 50 words maximum ([source](https://interactions.acm.org/submissions), read 2026-12-18) |
 | **Reference limit** | Light reference style (not full academic) |
-| **Supplementary material** | *(per ACM default)* |
+| **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | Highly encouraged — magazine emphasizes visual design |
 
 ---

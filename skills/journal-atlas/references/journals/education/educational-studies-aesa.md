@@ -279,7 +279,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Method note:** OpenAlex was over its daily budget, so keyword counts come from Crossref titles (`filter=from-pub-date:2021-01`, cursor paging, no key, no e-mail parameter) plus abstracts from the Semantic Scholar Graph API batch endpoint (no key, no e-mail parameter), because Crossref holds no abstracts for this journal. Counts are lower bounds and depend on the third party's abstract text.
 
-**Browser pass of 2026-11-24**: the live Taylor & Francis about-this-journal and instructions-for-authors pages loaded in the maintainer's Chrome without a challenge; their text was read and saved for the independent verifier. Changes: acceptance rate 15%, 29 / 111 / 24 days, CiteScore 2.7, SNIP and SJR as printed; four article types with their own word, abstract and keyword limits; single anonymous review stated on the publisher page; generative-AI declaration item; ethics and consent rules; Basic Data Sharing Policy; Routledge Submission Portal; live board of 39 entries. Not read live: the interactive APC finder and any calls for papers.
+**Browser pass of 2026-11-24**: the live Taylor & Francis about-this-journal and instructions-for-authors pages loaded in the maintainer's Chrome without a challenge; their text was read. Changes: acceptance rate 15%, 29 / 111 / 24 days, CiteScore 2.7, SNIP and SJR as printed; four article types with their own word, abstract and keyword limits; single anonymous review stated on the publisher page; generative-AI declaration item; ethics and consent rules; Basic Data Sharing Policy; Routledge Submission Portal; live board of 39 entries. Not read live: the interactive APC finder and any calls for papers.
 
 ---
 

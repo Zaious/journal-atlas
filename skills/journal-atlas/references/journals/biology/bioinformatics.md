@@ -37,7 +37,7 @@
 | **h-index** | 588 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | About 30% of submitted manuscripts ([source](https://academic.oup.com/bioinformatics/pages/author-guidelines), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -45,9 +45,9 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 23 days (median, submission to first decision, 2025) ([source](https://academic.oup.com/bioinformatics/pages/about), read 2026-12-19) | |
-| **Time to first review** | *(community estimate)* | |
-| **Time to acceptance (total)** | *(community estimate)* | |
-| **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -66,10 +66,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized: the authors' identity is known to the editors and to the reviewers ([source](https://academic.oup.com/bioinformatics/pages/author-guidelines), read 2026-12-19) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
-| **Reviewer recommendations** | Optional (most journals accept author suggestions) |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -85,9 +85,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar preprint servers permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit preprint update; verify journal-specific policy |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -139,7 +139,7 @@
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical with theoretical sections welcomed |
 | **Quantitative vs. Qualitative** | Primarily quantitative |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

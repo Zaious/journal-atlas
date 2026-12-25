@@ -40,7 +40,7 @@
 | **h-index** | 123 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.35 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 小木蟲 cases: one submitter who submitted at the end of 2022 received a desk rejection within 7 days; in another case the submission entered review the next day and revision comments arrived 40 days later (4 reviewers, positive comments, the main problem being reference format). 知乎/LetPub pages mention that the journal is in 中科院 SSCI Zone 3, entered SSCI in 2019, and its output surged from under 200 articles a year to 500+ in 2022 (reflecting journal expansion/higher acceptance volume). The article processing charge (APC) is estimated on 小木蟲 at about RMB 10,000-20,000, but no official exact figure was seen to verify it. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [221/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** 小木蟲 cases: one submitter who submitted at the end of 2022 received a desk rejection within 7 days; in another case the submission entered review the next day and revision comments arrived 40 days later (4 reviewers, positive comments, the main problem being reference format). 知乎/LetPub pages mention that the journal is in 中科院 SSCI Zone 3, entered SSCI in 2019, and its output surged from under 200 articles a year to 500+ in 2022 (reflecting journal expansion/higher acceptance volume). The article processing charge (APC) is estimated on 小木蟲 at about RMB 10,000-20,000, but no official exact figure was seen to verify it.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

@@ -2,7 +2,7 @@
 
 # Taiwan Journal of Anthropology (臺灣人類學刊)
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -19,9 +19,9 @@
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | 2003 ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61e0001), read 2026-12-22) |
 | **URL** | https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61e0001 |
-| **Author Guidelines** | https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3 |
+| **Author Guidelines** | https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24 |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | Chinese (Traditional), English ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
+| **Submission Languages** | Chinese (Traditional), English ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
 | **English Share of Research Articles** | 6 of 44 (14%), 2021–2025, counted from the language label of each article on the journal's TOAJ contents pages; unlabelled forum and film pieces of 2022 left out; four of the six are memorial lectures ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61e0001), read 2026-12-22) |
 | **Regional Indexes** | TSSCI core journal, Tier 1 (2024 evaluation by the HSSRC, 國科會人文社會科學研究中心, valid 2025-01-01 to 2027-12-31) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2024%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE_11502.pdf), read 2026-12-22) |
 | **Other indexes** | Scopus, IBSS, EBSCOhost, Anthropological Literature (stated by the journal) ([source](https://www.ioe.sinica.edu.tw/Common/SinglePage?filter=E3479109-A3D3-4726-A723-69EF8D0626B2&SiteID=6d0e3b6b-4623-45b4-ba6e-395e3b79eae0), read 2026-12-22) |
@@ -56,7 +56,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | 2 issues a year (June, December) ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
+| **Schedule** | 2 issues a year (June, December) ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
 | **Articles per year (approx.)** | About 9 research articles a year (44 in 2021–2025, counted from the journal's TOAJ contents pages) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61e0001), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous (匿名) review; book and film reviews and forum pieces are decided by the editorial board ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
+| **Type** | Anonymous (匿名) review; book and film reviews and forum pieces are decided by the editorial board ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -78,11 +78,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes: a statement on the informed use of AI opens the guidelines ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
+| **Has journal-specific AI policy?** | Yes: a statement on the informed use of AI opens the guidelines ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | AI may help only with language; it may not generate data, draw inferences or create academic content; design, analysis, interpretation and argument must be the author's own; tool, way of use and purpose are stated on the title page and in the acknowledgements ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
-| **Source URL** | https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3 |
+| **Summary** | AI may help only with language; it may not generate data, draw inferences or create academic content; design, analysis, interpretation and argument must be the author's own; tool, way of use and purpose are stated on the title page and in the acknowledgements ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
+| **Source URL** | https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24 |
 
 ### Preprint Policy
 
@@ -90,7 +90,7 @@
 |-------|----------|-------|
 | Pre-submission | *(pending)* |  |
 | Under review | *(pending)* |  |
-| Post-acceptance (AAM) | *(pending)* | Authors sign a non-exclusive, unpaid licence and may reprint the article in a collection of their own ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
+| Post-acceptance (AAM) | *(pending)* | Authors sign a non-exclusive, unpaid licence and may reprint the article in a collection of their own ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
 | Version of Record | *(pending)* |  |
 
 ### Open Access
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA: published on Taiwan Open Access Journals (TOAJ, 臺灣學術期刊開放取用平台), the national open access platform; no licence seen on the pages read ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61e0001), read 2026-12-22) |
-| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://www.ioe.sinica.edu.tw/Utility/DownloadLink?filter=088A0819-BB20-43C3-95F7-EEBA3F71FD3F&SiteID=6d0e3b6b-4623-45b4-ba6e-395e3b79eae0), read 2026-12-23) |
+| **APC (if OA chosen)** | None: the journal's page on TOAJ states that no article processing charge is taken (不收取文章處理費用) ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b61e0001), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -108,15 +108,15 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Research articles, research notes, review articles, book reviews, film reviews, comments and replies, forum pieces ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
-| **Word limit** | Research articles up to 40,000 characters (字) in Chinese or 12,000 words in English; research notes 20,000 characters (字) or 10,000 words; review articles about 10,000 characters (字) or up to 6,000 words ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
+| **Article types accepted** | Research articles, research notes, review articles, book reviews, film reviews, comments and replies, forum pieces ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
+| **Word limit** | Research articles up to 40,000 characters (字) in Chinese or 12,000 words in English; research notes 20,000 characters (字) or 10,000 words; review articles about 10,000 characters (字) or up to 6,000 words ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | Chinese up to 600 characters (字), English 500–1,000 words; 5 keywords in each language ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
+| **Abstract limit** | Chinese up to 600 characters (字), English 500–1,000 words; 5 keywords in each language ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 | **Data and preregistration** | *(pending)* |
-| **Book and film reviews** | 1,500–3,000 characters (字) in Chinese (at most 5,000) or 1,000–1,500 words in English ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22) |
+| **Book and film reviews** | 1,500–3,000 characters (字) in Chinese (at most 5,000) or 1,000–1,500 words in English ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25) |
 
 ---
 
@@ -195,9 +195,9 @@
 
 ### Hard Blockers
 
-- No AI-generated data, inference or academic content ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22)
-- Work already published in any language, or a translation of it, is not accepted; a paper adapted from one in another language must be declared, and the board decides case by case ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22)
-- Papers in the wrong format are not accepted ([source](https://toaj.stpi.niar.org.tw/file/download/9553d3ef-4583-4c8f-a335-ff98ae6640d3), read 2026-12-22)
+- No AI-generated data, inference or academic content ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25)
+- Work already published in any language, or a translation of it, is not accepted; a paper adapted from one in another language must be declared, and the board decides case by case ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25)
+- Papers in the wrong format are not accepted ([source](https://toaj.stpi.niar.org.tw/api/public/journals/4b1141f97ce46933017ce469b61e0001/attachments/d10e9246-804a-4053-9ea7-590a9a5bcc24), read 2026-12-25)
 
 ### Soft Tax
 
@@ -223,3 +223,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-25 | Links to the author guidelines replaced: the old file no longer opened, and the current file (as amended on 4 December 2026), read on 2026-12-25, gives the same rules. The journal's page on TOAJ states that no article processing charge is taken. | @Zaious (AI-assisted) |

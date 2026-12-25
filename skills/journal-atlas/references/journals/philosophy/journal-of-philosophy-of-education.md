@@ -50,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | Not stated by the journal (checked 2026-11-23) | |
 | **Time to first review** | SciRev, n=1 review: 12.0 months (the single review reports 52.1 weeks) | https://scirev.org/reviews/journal-of-philosophy-of-education/ , retrieved 2026-11-23; n=1 is an anecdote, not an estimate |
-| **Time to acceptance (total)** | SciRev, n=1 review: total handling 28.0 months (121.5 weeks), 2 review reports (report quality 2.0/5.0), handling rated 0.0/5.0, outcome "Accepted", comment "Extremely slow process"; the review text mentions 6 of 10 months of complete silence | same URL, retrieved 2026-11-23; review date not shown on the page |
+| **Time to acceptance (total)** | Not estimated, because only one report exists. SciRev, n=1 review: total handling 28.0 months (121.5 weeks), 2 review reports (report quality 2.0/5.0), handling rated 0.0/5.0, outcome "Accepted", comment "Extremely slow process"; the review text mentions 6 of 10 months of complete silence | same URL, retrieved 2026-11-23; review date not shown on the page |
 | **Time to publication (after acceptance)** | Not stated by the journal (checked 2026-11-23) | |
 
 ### Publication Frequency

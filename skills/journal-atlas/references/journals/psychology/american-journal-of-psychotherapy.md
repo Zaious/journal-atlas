@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0002-9564 |
 | **ISSN (Online)** | 2575-6559 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.ajp.org/ |
+| **URL** | https://psychiatryonline.org/apt |
 | **Author / Submission Guidelines** | https://psychiatryonline.org/apt/psychotherapy_ifora |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | About 3,000 words for full original research articles (excluding abstract, references, tables/figures); reviews 4,000–6,000 words — third-party (probsee.com; the journal's own guidelines page returns 404) ([source](https://probsee.com/p/american_journal_of_psychotherapy), read 2026-12-18) |
+| **Word limit** | About 3,000 words for full original research articles (excluding abstract, references, tables/figures); reviews 4,000–6,000 words — third-party (probsee.com; not compared with the journal's own instructions, linked above) ([source](https://probsee.com/p/american_journal_of_psychotherapy), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Structured, 150–250 words — third-party (probsee.com) ([source](https://probsee.com/p/american_journal_of_psychotherapy), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (word limit and abstract limit (third-party), open access model, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Home page address replaced by the publisher's page for the journal, which the entry already cites; a note that the instructions do not open removed, because the entry links them. | @Zaious (AI-assisted) |

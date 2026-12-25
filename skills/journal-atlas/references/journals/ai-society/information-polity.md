@@ -232,7 +232,7 @@ Double-anonymised review; reviewers interact with the editor; no review informat
 
 ### First-hand reports
 
-- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/10_verification_in_ai_mediated_information_systems.html | public: yes | submissions: 1 | verified: no | notes: submitted 2026-03-22 (IPO-26-0032), desk rejected 2026-06-19 — 89 days; editorial note: limited contribution to the literature
+- year: 2026 | role: author | outcome: desk rejection | reporter: an author's public submission log | via: public log https://frankgahl.com/research_portfolio/10_verification_in_ai_mediated_information_systems.html | public: yes | submissions: 1 | verified: no | notes: desk rejected 89 days after submission; editorial note: limited contribution to the literature
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -243,7 +243,7 @@ Double-anonymised review; reviewers interact with the editor; no review informat
 - https://journalcompass.com/en/journals/information-polity-15701255.html (second-hand: IF, CiteScore, APC via OpenAlex, indexing; no review-time figures)
 - https://test.scirev.org/journals-rank/?order=rank&dir=up&page=240 (SciRev listing: Journal Popularity Score 41.5, January 2026; no review-time figures retrievable)
 - Editors' editorials via https://www.stir.ac.uk/research/hub/publication/1646072, https://www.stir.ac.uk/research/hub/publication/1974760, https://dspace.library.uu.nl/bitstream/handle/1874/435347/ip_2023_28-1_ip-28-1-ip239001_ip-28-ip239001.pdf?sequence=1, https://www.stir.ac.uk/research/hub/centre/2070627/publications?page=1
-- https://frankgahl.com/research_portfolio/10_verification_in_ai_mediated_information_systems.html (Paper 10 submission log)
+- https://frankgahl.com/research_portfolio/10_verification_in_ai_mediated_information_systems.html (submission log)
 
 **Blanks and what was checked:**
 - Time to first decision, time to acceptance (numeric): no figure from the journal's own pages, SciRev, LetPub or JournalCompass. JournalCompass's "Review time and acceptance" section lists only "Double anonymous peer review" and no numbers. The single first-hand data point (89 days to a desk decision) is recorded under First-hand reports, not as a typical time.
@@ -296,7 +296,7 @@ Double-anonymised review; reviewers interact with the editor; no review informat
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times honestly blank (no numeric figure published); first-hand report via public log (Frank C. Gahl, 1 submission, desk rejected in 89 days with editorial note). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times honestly blank (no numeric figure published); first-hand report via public log (1 submission, desk rejected in 89 days with editorial note). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: APC rewritten as $3,650 USD / GBP 2,676 so fit_score.py::_extract_listed_apc reads it (source note kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

@@ -70,7 +70,7 @@
 |--------|--------|
 | **Type** | Single anonymous peer review by two independent anonymous expert referees ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per T&F default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -88,8 +88,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per T&F default) | |
-| Under review | No updates (per T&F default) | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted unless OA APC paid | |
 
@@ -114,7 +114,7 @@
 | **Abstract limit** | Unstructured abstract of 150 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted |
-| **Figure/Table limits** | *(per T&F default)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -223,7 +223,6 @@
 - https://www.tandfonline.com/doi/full/10.1080/10447318.2025.2556233
 
 **Fields no evidence was found for:**
-- **peer_review.type**: tandfonline.com/journals/hihc20/about-this-journal returned HTTP 403 (blocked); no independent first-hand or forum source confirmed single- vs double-anonymous specifically for this journal, so left null rather than assuming a T&F default.
 - **experiential.desk_reject_pct**: SciRev shows 0 submitted reviews (all metrics n/a); no Chinese or English forum post gave a concrete desk-reject percentage.
 - **experiential.reviewer_culture**: No concrete first-hand account of reviewer tone/culture found on 小木虫, 知乎, fabiaoji, or Reddit r/AskAcademia; only a generic aggregated LetPub numeric rating exists, which is not a narrative source and was excluded per the no-generic-narrative rule.
 - **ai_policy (journal-specific override)**: hihc20 author instructions PDF (files.taylorandfrancis.com/hihcauth.pdf) and the tandfonline about-page both returned 403; the reported policy is the T&F group-wide default, not verified as unmodified for this specific journal.

@@ -37,7 +37,7 @@
 | **h-index** | 247 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 21% — third-party (CountryOfPapers; year not stated) ([source](https://countryofpapers.com/journal/journals-of-gerontology---series-b-psychological-sciences-and-social-sciences), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -47,7 +47,7 @@
 | **Time to first decision** | ~1.7 months (~7 weeks) | SciRev community-reported (n=10, self-reported); "first round" average. Source: https://scirev.org/journal/journals-of-gerontology-series-b/ |
 | **Time to first review** | ~1.7 months (~7 weeks) | SciRev does not track this separately from first decision; figure above used as proxy, not an independent measurement |
 | **Time to acceptance (total)** | ~3.7 months (~16 weeks) | SciRev "total handling time, accepted manuscripts" (n=10). Chinese aggregator sites (好期刊/學術之家/letpub) independently cite a rougher ~6-12 week range for review speed — same order of magnitude, not a contradiction |
-| **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -55,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind (Psychological Sciences section) ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -85,9 +85,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -106,9 +106,9 @@
 |--------|--------|
 | **Article types accepted** | Research, Brief Reports, Review |
 | **Word limit** | Research Article 5,000 words of text; Research Report 2,500 words of text ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-18) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Research Article: structured, 250 words ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-18) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -138,8 +138,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

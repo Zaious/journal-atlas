@@ -11,7 +11,8 @@
 > `update_metrics.py` adds one more line under it, `> **Metrics refreshed**:
 > YYYY-MM-DD`, when it updates the OpenAlex figures; do not write that by hand.
 > If the venue takes no submissions, put a banner here:
-> `> **Publication status:** Appears to have ceased publication — ...`,
+> `> **Publication status:** Appears to have ceased publication — ...` (without
+> "Appears to have" when the venue itself says so),
 > `> **Publication status:** Not open to submissions — ...`,
 > `> **Publication status:** Paused until YYYY-MM-DD — ...` or, when nobody
 > could confirm either way, `> **Publication status:** Dormant or uncertain — ...`.
@@ -271,7 +272,9 @@ raise the experiential score.
 > with the year. One reporter is one line: several submissions go in
 > `submissions: N`. `via` is `contributor` when the reporter writes it
 > here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. `outcome` is `reviewed` for a reviewer; a reporter who
+> author keeps in public; then `reporter` is `an author's public submission
+> log`, never the name, with no manuscript number and no paper still
+> under review. `outcome` is `reviewed` for a reviewer; a reporter who
 > gives no name is `anonymous` with the date. More detail goes in further `| key: value`
 > fields on the same line.
 

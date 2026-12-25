@@ -35,6 +35,7 @@ PAGES = {
     upenn.list_url("poetry", 1): article(3, "Rivers in Verse", "Monday, February 1, 2027", "x"),
     upenn.list_url("international-conferences"): article(1, "A Conference on Rivers", "Friday, January 15, 2027", "x")
     + article(5, "Lakes", "Monday, February 1, 2027", "x"),
+    upenn.HOME + "/node/3": "",
 }
 
 

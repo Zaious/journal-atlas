@@ -2,13 +2,13 @@
 
 # Museum & Society
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Note**: Partial entry. The journal's own site did not accept a connection on 2026-12-22; its submission page was read on 2026-12-24; rows marked third-party come from its DOAJ record (last full review 2024-11-09), Crossref, OpenAlex and a special-issue call of 2016, everything else is pending.
+> **Note**: Partial entry. The journal's submission page and its announcement of the pause were read on 2026-12-25; the rest of its site did not accept a connection on 2026-12-22. Rows marked third-party come from its DOAJ record (last full review 2024-11-09), Crossref, OpenAlex and a special-issue call of 2016, everything else is pending.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
 
-> **Publication status:** Paused — closed to submissions until 2027-02-01 (the journal pauses the processing of new submissions from 2026-12-01) ([source 1](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-24; [source 2](https://journals.le.ac.uk/index.php/mas/announcement/view/21), read 2026-12-25).
+> **Publication status:** Paused — closed to submissions until 2027-02-01 (the journal pauses the processing of new submissions from 2026-12-01) ([source 1](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-25; [source 2](https://journals.le.ac.uk/index.php/mas/announcement/view/21), read 2026-12-25).
 
 ---
 
@@ -72,7 +72,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1479-8360), read 2026-12-22) |
+| **Type** | Double-anonymous ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA, under CC BY-NC-ND; the author keeps the copyright — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1479-8360), read 2026-12-22) |
-| **APC (if OA chosen)** | None, and no other charges — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1479-8360), read 2026-12-22) |
+| **APC (if OA chosen)** | None: the journal charges no submission or processing fees ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -112,7 +112,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | Not found for regular articles; a 2016 call for a special issue asked for 5,000 to 8,000 words, following the journal's guidelines — third-party (University of Leeds) ([source](https://ahc.leeds.ac.uk/media/news/article/473/call-for-papers-for-a-special-issue-of-museum-amp-society), read 2026-12-22) |
+| **Word limit** | 5,000 to 8,000 words as a rule, endnotes, references and appendices included ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -231,3 +231,4 @@
 | 2026-12-24 | AI policy: the submission page was read and does not mention AI. Publication status added: new submissions paused until 2027-02-01. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publication status: the journal's announcement of the pause added as a second source; no fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit for regular articles added from the journal's submission page, where the entry had said none was found; fees and review type now cited from the same page instead of DOAJ. | @Zaious (AI-assisted) |

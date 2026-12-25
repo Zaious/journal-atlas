@@ -30,6 +30,10 @@ two lists, give different dates.
   list does not say).
 - `dates` has every date of the edition. `track` is `regular`, `late-breaking`,
   `side-format` or `invited`; `for` is `abstract`, `paper` or `optional-paper`.
+  A date for one part of the meeting (a day before it, a joint route through a
+  journal, an early decision, talks given online) is `side-format`: `deadline` is
+  then the date of the main call. `part` is there where a date is only for a
+  `talk` or only for a `poster`.
   The lists' own remarks are read for this and are not stored.
 - A date has no `page` where that address holds a document key, which a scan for
   secrets takes for a credential; `official_url` is still there.

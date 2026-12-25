@@ -7,6 +7,8 @@ import asyncio
 import calendar
 import json
 import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -58,12 +60,30 @@ def test_cost_is_the_reported_tokens_at_list_price():
     assert spend.cost("claude-sonnet-5-5", SimpleNamespace(input_tokens=None)) == 0
 
 
+def test_an_estimate_counts_other_scripts_higher():
+    def tokens(text, written=""):
+        used_ = spend.estimate(text, written)
+        return used_.input_tokens, used_.output_tokens
+    assert tokens("abc" * 1000, "ab" * 100) == (1000, 100)
+    assert tokens("\u7814" * 3000, "\u7814" * 100) == (3000, 150)
+    assert tokens("\U00010330" * 3000)[0] == 4000
+    assert tokens("\ud83d" * 3)[0] == 1  # half of an emoji does not raise
+
+
+def test_the_reserve_covers_the_longest_follow_up():
+    """With four bytes a character and a token for every byte and a half, more
+    than estimate() counts: nobody has measured the rarest scripts."""
+    pasted = 4 * (main.MAX_DESCRIPTION_CHARS + main.MAX_RECOMMENDATION_CHARS + main.MAX_ANSWER_CHARS)
+    tokens = int(pasted / 1.5) + main.trim.PROMPT_CHARS // 3
+    assert spend.cost("claude-sonnet-5-5", used(tokens, out=2048)) < spend.RESERVE
+
+
 def test_searches_stop_before_the_cap_and_come_back_the_next_month():
     ledger = spend.Ledger(10)
-    ledger.add(9.75, JAN_1 + 30 * DAY)
+    ledger.add(9.55, JAN_1 + 30 * DAY)
     assert ledger.refusal(JAN_1 + 30 * DAY) is None
-    token = ledger.hold(JAN_1 + 30 * DAY)
-    # One is running and may cost 0.20: another does not fit.
+    token = ledger.reserve_one(JAN_1 + 30 * DAY)
+    # One is running and may cost 0.40: another does not fit.
     refusal = ledger.refusal(JAN_1 + 30 * DAY)
     assert refusal.code == "budget_month" and refusal.as_json()["retry_after_minutes"] == 1441
     ledger.release(token)
@@ -99,8 +119,8 @@ def test_december_resets_in_january():
 
 
 def test_a_search_that_never_ended_gives_its_place_back():
-    ledger = spend.Ledger(0.2)
-    ledger.hold(JAN_1)
+    ledger = spend.Ledger(spend.RESERVE)
+    ledger.reserve_one(JAN_1)
     assert ledger.refusal(JAN_1).code == "budget_month"
     assert ledger.refusal(JAN_1 + spend.HOLD_SECONDS + 1) is None
 
@@ -114,7 +134,7 @@ def test_no_cap():
 def test_the_ledger_survives_a_restart_and_holds_only_amounts(tmp_path):
     path = tmp_path / "spend.json"
     spend.Ledger(10, path).add(1.5, JAN_1)
-    assert set(json.loads(path.read_text())) == {"month", "usd", "day", "day_usd", "per_search", "least_left", "cap"}
+    assert set(json.loads(path.read_text())) == {"month", "usd", "day", "day_usd", "per_search", "least_left", "cap", "held"}
     assert spend.Ledger(10, path).snapshot(JAN_1)["left_share"] == 0.85
 
 
@@ -153,12 +173,12 @@ def test_the_number_left_does_fall_as_money_is_spent():
 
 
 def test_searches_still_running_do_not_leave_the_number_at_zero():
-    ledger = spend.Ledger(1)
-    holds = [ledger.hold(JAN_1) for _ in range(5)]
-    assert ledger.snapshot(JAN_1)["left"] == 0
+    ledger, last_day = spend.Ledger(2), JAN_1 + 30 * DAY
+    holds = [ledger.reserve_one(last_day) for _ in range(5)]
+    assert ledger.snapshot(last_day)["left"] == 0
     for token in holds:
         ledger.release(token)
-    assert ledger.snapshot(JAN_1)["left"] == int(1 / spend.FIRST_GUESS)
+    assert ledger.snapshot(last_day)["left"] == int(2 / spend.FIRST_GUESS)
 
 
 def test_a_ledger_from_before_keeps_its_amounts_and_drops_its_average(tmp_path):
@@ -177,6 +197,109 @@ def test_a_budget_that_is_not_a_number_keeps_the_default(monkeypatch):
     assert spend.budget_env("MONTHLY_BUDGET_USD", 100) == 100
     monkeypatch.setenv("MONTHLY_BUDGET_USD", "40")
     assert spend.budget_env("MONTHLY_BUDGET_USD", 100) == 40
+
+
+# ---------- Check and reserve are one step ----------
+
+def test_searches_that_arrive_together_do_not_share_the_last_place():
+    ledger = spend.Ledger(100)
+    ledger.refusal()  # sets the month
+    ledger._state["usd"] = 100 - ledger.reserve * 1.5  # room for one
+    start = threading.Barrier(16)
+
+    def ask(_):
+        start.wait()
+        return ledger.reserve_one()
+
+    with ThreadPoolExecutor(16) as pool:
+        answers = list(pool.map(ask, range(16)))
+    assert sum(isinstance(a, int) for a in answers) == 1
+    assert {a.code for a in answers if not isinstance(a, int)} == {"budget_month"}
+
+
+def test_a_search_cut_off_by_a_crash_is_counted_after_the_restart(tmp_path):
+    path = tmp_path / "spend.json"
+    before = spend.Ledger(10, path)
+    before.add(0.5, JAN_1)
+    tab = spend.Tab(Metered(), before, before.reserve_one(JAN_1))
+    after = spend.Ledger(10, path)
+    assert after._state["usd"] == after._state["day_usd"] == pytest.approx(0.5 + before.reserve)
+    # Reading the file again does not count it twice, and an ordinary end leaves nothing.
+    assert spend.Ledger(10, path)._state["usd"] == pytest.approx(0.5 + before.reserve)
+    tab.close()
+    assert spend.Ledger(10, path)._state["usd"] == 0.5
+
+
+def test_a_reservation_that_was_given_back_at_once_is_not_written(tmp_path):
+    path = tmp_path / "spend.json"
+    ledger = spend.Ledger(10, path)
+    ledger.release(ledger.reserve_one(JAN_1))
+    assert not path.exists()
+
+
+class Asking:
+    """As much of a request as the endpoints read."""
+    def __init__(self, host="203.0.113.1"):
+        self.headers, self.client = {}, SimpleNamespace(host=host)
+
+
+async def leave(response, first_events: int):
+    """Serve `response` to a visitor who leaves after that many body parts."""
+    sent, gone = [], asyncio.Event()
+
+    async def send(message):
+        if message["type"] == "http.response.body":
+            sent.append(message)
+        if len(sent) >= first_events:
+            gone.set()
+            await asyncio.sleep(60)
+
+    async def receive():
+        await gone.wait()
+        return {"type": "http.disconnect"}
+
+    await asyncio.wait_for(response({"type": "http", "asgi": {"spec_version": "2.0"}}, receive, send), 30)
+
+
+ENDPOINTS = [(main.recommend, main.RecommendRequest(paper_description="x", skip_clarify=True)),
+             (main.followup, main.FollowupRequest(**FOLLOWUP))]
+
+
+@pytest.mark.parametrize("endpoint,body", ENDPOINTS, ids=["recommend", "followup"])
+def test_requests_admitted_before_any_has_started_stay_within_the_cap(monkeypatch, endpoint, body):
+    monkeypatch.setattr(main, "PROVIDER", Metered())
+    main.LEDGER.refusal()
+    main.LEDGER._state["usd"] = 100 - main.LEDGER.reserve * 1.5
+
+    async def burst():
+        return [await endpoint(body, Asking(f"203.0.113.{n}")) for n in range(20)]
+    answers = asyncio.run(burst())
+    assert [r.status_code for r in answers] == [200] + [429] * 19
+
+
+@pytest.mark.parametrize("endpoint,body", ENDPOINTS, ids=["recommend", "followup"])
+@pytest.mark.parametrize("first_events", [0, 1])
+def test_a_visitor_who_leaves_gives_the_reservation_back(monkeypatch, endpoint, body, first_events):
+    monkeypatch.setattr(main, "PROVIDER", Metered())
+
+    async def run():
+        response = await endpoint(body, Asking())
+        assert len(main.LEDGER._holds) == 1
+        await leave(response, first_events)
+    asyncio.run(run())
+    assert not main.LEDGER._holds
+
+
+def test_a_visitor_over_their_own_limit_gives_the_reservation_back(monkeypatch):
+    monkeypatch.setattr(main, "PROVIDER", Metered())
+    monkeypatch.setattr(main, "CALLS_PROVIDER", None)
+    monkeypatch.setattr(main, "LIMITER", main.ratelimit.RateLimiter(per_hour=1, per_day=1, global_per_day=100))
+    client = TestClient(main.app)
+    assert client.post("/api/followup", json=FOLLOWUP).status_code == 200
+    for path, body in (("/api/recommend", {"paper_description": "x"}), ("/api/followup", FOLLOWUP),
+                       ("/api/calls", {"query": "x"})):
+        assert client.post(path, json=body).json()["code"] == "rate_day"
+        assert not main.LEDGER._holds
 
 
 # ---------- Wired into the API ----------

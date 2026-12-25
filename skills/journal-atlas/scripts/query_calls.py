@@ -20,7 +20,8 @@ aggregators list.
 
 --no-fee keeps the calls of venues whose entry shows that a paper can appear
 there without a payment: no compulsory publication fee, and no submission or
-page charge recorded. A venue whose cost is not known is left out and counted.
+page charge recorded. A charge for pages over the limit alone is printed with the
+call and does not leave it out. A venue whose cost is not known is left out and counted.
 --ai-drafting is for a paper with text written by AI: it leaves out the venues
 that do not accept such text. A venue whose entry records no ban and no limit is
 kept and says so, with the entry's words on the policy: most ask for
@@ -207,6 +208,8 @@ def fee_line(call: dict) -> str:
         parts.append("whether there is a submission fee is not recorded")
     if call["page_charge"]:
         parts.append(f"page or other charge {call['page_charge']}")
+    if call["over_length_charge"]:
+        parts.append(f"each page over the limit {call['over_length_charge']}")
     if call["apc"] and call["apc"] != "0":
         parts.append(f"open access {call['apc']}" + (" (optional)" if call["oa_model"] in ("hybrid", "subscription") else ""))
     elif call["oa_model"] == "hybrid" and call["apc"] is None:
@@ -294,15 +297,16 @@ def official_as_text(calls: list[dict], whole: list[dict], left_out: dict, limit
     return "\n".join(lines)
 
 
-SUBMIT = {"abstract": "an abstract; the list names no paper after it", "paper": "a paper", None: "abstract or paper: the list does not say",
+SUBMIT = {"abstract": "an abstract; the source names no paper after it", "paper": "a paper", None: "abstract or paper: the source does not say",
           "late": "late-breaking or side formats only; the main deadline has passed"}
 STEP = {"abstract": "abstract", "paper": "paper", "optional-paper": "optional paper", None: "date"}
 
 
 def dates_after(call: dict) -> str:
-    """What is due on the deadline and on the dates after it, in brackets."""
-    ahead = [d for d in call["dates"] if d["date"] >= call["deadline"] and d["track"] != "invited"]
-    shown = [f"{STEP[d['for']]}{'' if d['track'] == 'regular' else ' (' + d['track'] + ')'} {d['date']}" for d in ahead[:4]]
+    """What is due on the deadline and on every other date still to come, in brackets. A date for one part can be before the deadline."""
+    today = (dt.date.fromisoformat(call["deadline"]) - dt.timedelta(days=call["days_left"])).isoformat()
+    ahead = [d for d in call["dates"] if d["date"] >= today and d["track"] != "invited"]
+    shown = [f"{STEP[d['for']]}{' for a ' + d['part'] if d.get('part') else ''}{'' if d['track'] == 'regular' else ' (' + d['track'] + ')'} {d['date']}" for d in ahead[:4]]
     return f" ({', '.join(shown)}{', ...' if len(ahead) > 4 else ''})"
 
 

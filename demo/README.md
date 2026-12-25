@@ -16,7 +16,7 @@ in memory. The one other thing kept is what people choose to send through
 one JSON line per submission in `CONTRIB_DIR`, held for review and never
 published automatically; no address or user agent is stored with it (see
 [`backend/contribute.py`](backend/contribute.py) and
-[`DEPLOY_OUTPOST.md`](DEPLOY_OUTPOST.md#contributions-queue-apicontribute)).
+[`DEPLOY_SERVER.md`](DEPLOY_SERVER.md#contributions-queue-apicontribute)).
 
 ## Architecture
 

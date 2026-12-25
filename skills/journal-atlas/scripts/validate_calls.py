@@ -23,12 +23,18 @@ against a closed schema and refuses what the dataset does not record:
     institution or a society, a host that PhilEvents names and the Research
     Organization Registry holds, or a list of conferences kept by hand); an "unverified" record is refused;
   - no record comes from a site that is not used;
-  - status is what the deadline gives on the file's own "as_of" date.
+  - status is what the deadline gives on the file's own "as_of" date, so a call
+    already past on that date is not marked open;
+  - the deadline is one that a source of the call gives: the date its page
+    shows, or the date a reviewer read in its place (read_as);
+  - no deadline is after the last day of the event. A record that breaks this
+    and cannot be corrected here is listed in DEADLINE_AFTER_EVENT with what
+    was read; the exception holds for those two dates only.
 
 Reported as warnings, never as failures, because they come about without
 anybody changing a file: calls marked open whose deadline has passed since
-"as_of", a file not refreshed for more than 35 days, and candidates that have
-an entry by now.
+"as_of", a file not refreshed for more than 35 days, candidates that have
+an entry by now, and an exception that no record needs any more.
 
     python skills/journal-atlas/scripts/validate_calls.py
 """
@@ -85,16 +91,27 @@ _ROR_ID = re.compile(r"0[a-z0-9]{6}[0-9]{2}")
 _HOST = re.compile(r"(?!www\.)(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}")
 VENUE_ISSN = {"name": True, "issn": True, "why": True}
 SOURCE = {"site": True, "role": True, "url": True, "listing": True, "deadline": True, "first_seen": True,
-          "read": True, "venue_name": False}
+          "read": True, "venue_name": False, "read_as": False}
 EVENT = {"start": False, "end": False, "city": False, "country": False, "mode": False}
 PREVIOUS = {"deadline": True, "replaced": True}
 CANDIDATE_CALL = {"call": True, "title": True, "deadline": True, "urls": True}
-CALL_DATE = {"date": True, "for": True, "track": True, "timezone": False, "page": False}
+CALL_DATE = {"date": True, "for": True, "track": True, "timezone": False, "page": False, "part": False}
 LICENCE = {"name": True, "url": True}
 SITE = {"name": False, "licence": False, "site": True, "role": True, "home": True, "read": True, "status": True, "reason": False,
         "listings": False, "lists": False}
 OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind": False, "remove": False,
-            "host_page": False, "read": False, "deadline": False, "deadline_was": False}
+            "host_page": False, "read": False, "deadline": False, "deadline_was": False, "gives": False, "submit": False, "paper": False,
+            "extended": False}
+
+# id: (the event's last day, the deadline, why it stands for now). The three
+# pages were read on 2026-12-25: each gives one year in its deadline field and
+# the year before in its text. calls.json is generated, so the correction
+# belongs in overrides.json; delete the line here when it is made.
+DEADLINE_AFTER_EVENT = {
+    "philevents-139894": ("2026-06-26", "2027-02-01", "the field says 2027, the text of the page 1 February 2026"),
+    "philevents-144522": ("2026-12-11", "2027-04-01", "the field says 2027, the text of the page 1 April 2026"),
+    "philevents-146681": ("2027-01-30", "2027-06-01", "the field says 2027, the text of the page 1 June 2026"),
+}
 
 
 # An e-mail address, or a handle ("@name" at the start of a word). An "@" that
@@ -258,6 +275,7 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
     ids: set[str] = set()
     urls: dict[str, str] = {}
     passed = 0
+    excepted: set[str] = set()
     for n, call in enumerate(calls):
         where = f"$.calls[{n}]"
         if not _fields(call, CALL, where, errors):
@@ -316,6 +334,8 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
             _date(item.get("date"), f"{at}.date", errors)
             if item.get("for") not in (None, *conferences.STEPS) or item.get("track") not in conferences.TRACKS:
                 errors.append(f"{at}: 'for' is one of {list(conferences.STEPS)} or null, 'track' one of {list(conferences.TRACKS)}")
+            if "part" in item and item["part"] not in conferences.PARTS:
+                errors.append(f"{at}: 'part' is one of {list(conferences.PARTS)} or absent")
             _name(item.get("timezone"), f"{at}.timezone", errors, 40)
             _url(item.get("page"), f"{at}.page", errors, optional=True)
         if "dates" in call and deadline and call["deadline"] not in {d.get("date") for d in call["dates"] if isinstance(d, dict)}:
@@ -330,6 +350,13 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
                 _name(event.get(field), f"{where}.event.{field}", errors, 80)
             if "mode" in event and event["mode"] not in model.MODES:
                 errors.append(f"{where}.event.mode '{event['mode']}' is not one of {list(model.MODES)}")
+            last_day = event.get("end") or event.get("start")
+            if deadline and isinstance(last_day, str) and last_day < call["deadline"]:
+                if DEADLINE_AFTER_EVENT.get(call.get("id"), ())[:2] == (last_day, call["deadline"]):
+                    excepted.add(call["id"])
+                else:
+                    errors.append(f"{where}: deadline {call['deadline']} is after the event, which ends {last_day}: "
+                                  "read the call's own page, and correct the date in overrides.json")
 
         if isinstance(call.get("sources"), list) and not publish.written(call):
             errors.append(f"{where}: nothing it rests on is enough, or its site is not used (see cfp/publish.py): not part of the dataset")
@@ -338,6 +365,8 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
         if not isinstance(sources, list) or not sources:
             errors.append(f"{where}: a call has at least one source")
             continue
+        if deadline and call["deadline"] not in {s.get("read_as", s.get("deadline")) for s in sources if isinstance(s, dict)}:
+            errors.append(f"{where}: deadline {call['deadline']} is in none of the sources")
         for k, source in enumerate(sources):
             at = f"{where}.sources[{k}]"
             if not _fields(source, SOURCE, at, errors):
@@ -350,6 +379,10 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
                 errors.append(f"{at}: listing '{source.get('listing')}' is not one of {list(model.LISTINGS)}")
             _url(source.get("url"), f"{at}.url", errors, https=True)
             _date(source.get("deadline"), f"{at}.deadline", errors, optional=True)
+            if "read_as" in source:  # the date used, where it is not the one the site's field shows
+                _date(source["read_as"], f"{at}.read_as", errors, optional=True)
+                if source["read_as"] == source.get("deadline"):
+                    errors.append(f"{at}: read_as is another date than deadline, or null while the call is on hold")
             first, read = (_date(source.get(f), f"{at}.{f}", errors) for f in ("first_seen", "read"))
             if first and read and first > read:
                 errors.append(f"{at}: first_seen is after read")
@@ -360,6 +393,9 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
                 if source["url"] in urls and urls[source["url"]] != call.get("id"):
                     errors.append(f"{at}: {source['url']} is also a source of {urls[source['url']]}: one call, one record")
                 urls[source["url"]] = call.get("id")
+    corrected = sorted(ids & set(DEADLINE_AFTER_EVENT) - excepted)
+    if corrected:
+        warnings.append(f"{', '.join(corrected)}: no longer needs its exception; delete it from DEADLINE_AFTER_EVENT")
     if passed:
         warnings.append(f"{passed} calls are marked open and their deadline has passed since {as_of}: run collect_calls.py --no-read")
     return errors, warnings
@@ -461,6 +497,17 @@ def validate_overrides(data, slugs: set[str]) -> list[str]:
         if "deadline" in item or "deadline_was" in item:  # both: the one read, and the one it replaces
             _date(item.get("deadline"), f"{where}.deadline", errors)
             _date(item.get("deadline_was"), f"{where}.deadline_was", errors)
+        for field in ("gives", "submit", "paper", "extended"):  # they say more about a date that was read
+            if field in item and "deadline" not in item:
+                errors.append(f"{where}: {field} goes with a deadline")
+        if "gives" in item:
+            _date(item["gives"], f"{where}.gives", errors)
+        if "paper" in item:
+            _date(item["paper"], f"{where}.paper", errors)
+        if "submit" in item and item["submit"] not in conferences.SUBMITS:
+            errors.append(f"{where}: submit '{item['submit']}' is not one of {list(conferences.SUBMITS)}")
+        if "extended" in item and item["extended"] is not True:
+            errors.append(f"{where}: extended is true or absent")
         if "remove" in item and item["remove"] is not True:
             errors.append(f"{where}: remove is true or absent")
         if "host_page" in item or "read" in item:

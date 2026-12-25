@@ -37,7 +37,7 @@
 | **h-index** | 262 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 40% acceptance rate (2022) ([source](https://www.psychonomic.org/page/MC), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -46,8 +46,8 @@
 |-------|-------------|-------|
 | **Time to first decision** | 58 days (average, submission to first decision, 2022) ([source](https://www.psychonomic.org/page/MC), read 2026-12-18) | |
 | **Time to first review** | ~3.0 months (12.1 weeks) | First-round average per SciRev; based on a very small sample (3 submitted reviews total) — low statistical confidence |
-| **Time to acceptance (total)** | *(community estimate)* | |
-| **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -55,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Unconfirmed — leans double-blind per secondary sources (journal-comparison sites; Springer's own search-indexed submission-guidelines snippet references blinding data-authorship "when submitting to Memory & Cognition"), but the primary page (springer.com/journal/13421/submission-guidelines) redirects to a Springer IdP institutional-login gate and could not be fetched directly — The prior AI-research pass and an independent re-check (2026-07-20) both hit this same blocker. Do not treat as confirmed; verify with institutional access before submission. |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -85,9 +85,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -106,9 +106,9 @@
 |--------|--------|
 | **Article types accepted** | Original Research, Brief Reports, Theoretical/Review Articles, Replication Studies |
 | **Word limit** | ~10,000 (Research); ~5,000 (Brief Report) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | No more than 250 words ([source](https://link.springer.com/journal/13421/submission-guidelines), read 2026-12-18) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -138,8 +138,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

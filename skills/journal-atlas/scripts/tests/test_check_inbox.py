@@ -46,6 +46,19 @@ def test_matching_counts_pass(tmp_path):
     assert check_inbox.check(inbox, journals) == ([], [])
 
 
+def test_a_report_without_a_name_is_matched_by_the_host_of_its_log(tmp_path):
+    unnamed = check_inbox.fit_score.UNNAMED_REPORTER
+    inbox, journals = setup(tmp_path, {"field/j-one": entry(unnamed, 1)}, [row(), row()])
+    errors, _ = check_inbox.check(inbox, journals)
+    assert any("submissions: 1, ledger lists 2" in e for e in errors)
+
+
+def test_a_row_without_a_decision_is_not_counted(tmp_path):
+    waiting = row().replace("desk rejection", "Under review")
+    inbox, journals = setup(tmp_path, {"field/j-one": entry("Ann Lee", 1)}, [row(), waiting])
+    assert check_inbox.check(inbox, journals) == ([], [])
+
+
 def test_entry_undercounts_the_ledger(tmp_path):
     inbox, journals = setup(tmp_path, {"field/j-one": entry("Ann Lee", 1)}, [row(), row()])
     errors, _ = check_inbox.check(inbox, journals)
@@ -94,7 +107,7 @@ def test_malformed_rows_fail(tmp_path):
 
 
 def paper_row(paper, sid="", notes="", reporter="Ann Lee", entry_path="field/j-one", journal="J One"):
-    return f'{reporter},{LOG},{paper},{journal},{entry_path},{sid},,under review,,"{notes}"'
+    return f'{reporter},{LOG},{paper},{journal},{entry_path},{sid},,desk rejected,,"{notes}"'
 
 
 SAME_24 = "same submission as Paper 06: title extends Paper 06's; no page or ID of its own"

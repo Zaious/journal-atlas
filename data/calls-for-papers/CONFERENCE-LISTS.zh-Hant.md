@@ -21,6 +21,8 @@
   `late`（主要一輪已過，只剩最新成果補投、海報或其他附屬形式）、`null`（清單沒寫）。
 - `dates` 列出該屆所有日期。`track` 是 `regular`、`late-breaking`、`side-format` 或 `invited`；
   `for` 是 `abstract`、`paper` 或 `optional-paper`。這兩項由清單的備註判讀，備註原文不存。
+  只適用於會議某一部分的日期（會前活動、與期刊合辦的投稿管道、提早審查、線上報告）算 `side-format`，
+  `deadline` 取主要徵稿的日期。某個日期只收口頭報告或只收海報時，以 `part`（`talk` 或 `poster`）註明。
 - 某個日期的網址若帶有文件金鑰參數，會被金鑰掃描誤判，該日期就不存 `page`；`official_url` 仍保留。
 - 清單標為 `unstated` 的時區照樣寫 `unstated`。
 - 截止時間寫 00:00 的，存成前一天。寫 11:59 UTC 的，等於地球上最晚時區（AoE）前一天結束，存成那一天。

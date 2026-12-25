@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-The sample is tiny (only 1 SciRev record); that author describes the referee comments as terrible, unsympathetic in the extreme, rude in tone, full of nitpicking without justification, and gives the overall process the lowest score (1/5, 'Bad process'). With a sample of only 1, this cannot represent the overall referee culture; for reference only and not to be taken as settled.
+Only 1 SciRev record: that author gives the overall process the lowest score (1/5) and was dissatisfied with the referee comments. One record cannot show the referee culture.
 
 ### Sensitive Topics
 

@@ -110,6 +110,19 @@ def test_a_call_is_open_until_its_first_date_and_a_row_can_stay_whole(root):
     assert calls[0]["urls"] == ["https://example.org/x"] and calls[0]["read"] == "2026-12-22"
 
 
+def test_numbered_sources_belong_to_the_calls_in_their_order(root):
+    row = ("2 open calls: Maps (1 May 2027); Lakes (2 May 2027) ([{}](https://example.org/maps), [{}](https://example.org/lakes), read 2026-12-22)")
+    urls = {}
+    for name, labels in (("numbered", ("source 1", "source 2")), ("unsure", ("source", "source"))):
+        (root / "field" / f"{name}.md").write_text(
+            f"<!-- schema: v1.3 -->\n# {name.title()}\n\n## Format\n\n| Field | Value |\n|---|---|\n| **Special issues?** | {row.format(*labels)} |\n", encoding="utf-8")
+    official._read_all.cache_clear()
+    for call in official.open_calls(TODAY, root)[0]:
+        urls.setdefault(call["entry"], []).append(call["urls"])
+    assert urls["numbered"] == [["https://example.org/maps"], ["https://example.org/lakes"]]
+    assert urls["unsure"] == [["https://example.org/maps", "https://example.org/lakes"]] * 2
+
+
 def test_the_filters_count_what_they_leave_out(root):
     calls, _, left_out = query_calls.search_official(TODAY, ["maps"], no_fee=True)
     assert names(calls) == ["free", "banned"] and (left_out["fee"], left_out["fee_unknown"]) == (2, 2)
@@ -124,6 +137,21 @@ def test_no_rule_is_never_printed_as_a_permission(root):
     assert "not accepted" in query_calls.ai_line(calls["banned"])
     assert query_calls.fee_line(calls["asks"]).startswith("charged; submission fee USD 850")
     assert query_calls.fee_line(calls["blank"]) == "not known"
+
+
+def test_a_page_charge_is_printed(root):
+    entry(root, "pages", "1 open call: Globes (1 May 2027)", OPEN_ACCESS.format("Hybrid", "USD 3,000", "None") +
+          "\n| **Page charge** | USD 75 for every page |\n")
+    call = query_calls.search_official(TODAY, ["globes"])[0][0]
+    assert call["no_fee"] is False and "USD 75" in query_calls.fee_line(call)
+
+
+def test_a_charge_for_pages_over_the_limit_is_shown_and_is_not_a_fee(root):
+    entry(root, "long", "1 open call: Atlases (1 May 2027)", OPEN_ACCESS.format("Hybrid", "USD 3,000", "None") +
+          "\n| **Over-length page charge** | USD 220 for each page over 10; USD 110 per page is voluntary |\n")
+    call = query_calls.search_official(TODAY, ["atlases"], no_fee=True)[0][0]
+    assert (call["no_fee"], call["page_charge"], call["over_length_charge"]) == (True, None, "USD 220")
+    assert query_calls.fee_line(call).startswith("none to publish; each page over the limit USD 220")
 
 
 def test_the_entries_of_the_repository():

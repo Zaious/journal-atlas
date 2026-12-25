@@ -74,7 +74,7 @@
 |--------|--------|
 | **Type** | Single-anonymous, at least two independent reviewers ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per IEEE default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Allowed |
 ### AI Policy
@@ -91,7 +91,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes (IEEE permits arXiv/TechRxiv) | |
-| Under review | No updates (per IEEE default) | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 (varies by journal) months |
 | Version of Record | Restricted unless IEEE Open paid | |
 ### Open Access
@@ -99,7 +99,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: supported by subscriptions and applicable article processing charges ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 2,800 if open access is chosen ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 (IEEE's price for its hybrid journals) ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-25). The journal's author page gives another figure, USD 2,195 ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-25); ask which one applies |
+| **Over-length page charge** | USD 220 for each page over 10 (regular paper), 5 (technical correspondence) or 15 (survey paper); it is mandatory, with or without open access. A separate USD 110 per printed page is requested after acceptance and is voluntary ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -109,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | No word limit stated; regular papers 10 Transactions pages, technical correspondences 5 Transactions pages (limits stated in pages) ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-18) |
+| **Word limit** | No word limit stated; regular papers 10 Transactions pages, technical correspondences 5, survey papers 15 (limits stated in pages); a longer paper needs the editor's approval before submission ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 100 to 250 words ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -270,3 +271,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission language added; review type corrected. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 2 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-25 | Mandatory charge for over-length pages and the voluntary page charge added; open access price for 2026 and 2027, with the different figure on the journal's own page; survey papers added to the page limits. | @Zaious (AI-assisted) |

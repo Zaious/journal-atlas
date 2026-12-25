@@ -114,6 +114,12 @@ def test_an_entry_is_found_by_file_name_abbreviation_or_title(query, slug):
     assert common.find_entry(query).stem == slug
 
 
+def test_a_print_only_journal_has_an_issn(tmp_path):
+    entry = tmp_path / "x.md"
+    entry.write_text("| **ISSN (Print)** | 0026-4423 |\n", encoding="utf-8")
+    assert common.entry_issn(entry) == "0026-4423"
+
+
 def test_an_unclear_or_unknown_name_is_refused():
     with pytest.raises(common.LookupFailed, match="several"):
         common.find_entry("psychology")

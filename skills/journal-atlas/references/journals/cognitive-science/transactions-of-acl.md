@@ -37,7 +37,7 @@
 | **h-index** | 162 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 12.6% (computed from 93 of 739 submissions in 2024 accepted so far, ACL 2025 Q1 TACL report) ([source](https://www.aclweb.org/adminwiki/index.php/2025Q1_Reports:_TACL_Journal), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -47,7 +47,7 @@
 | **Time to first decision** | Not stated; the procedure targets 7 days to assign an action editor, 7 days to choose reviewers, a 3-week review deadline, then 7 days to decide ([source](https://transacl.org/index.php/tacl/about), read 2026-12-19) | |
 | **Time to first review** | ~24.4 days (avg) | Per official quarterly reports (cited by Ehud Reiter, 2023): reviews average ~24.4 days to complete, against the 21-day formal deadline. Source: https://ehudreiter.com/2023/06/06/acl-vs-tacl-reviewing/ |
 | **Time to acceptance (total)** | Highly variable; can run to ~1 year if R&R required | Ehud Reiter (2023): if a submission is rejected with encouragement to revise-and-resubmit (R&R), total time from initial submission to eventual publication can reach ~1 year. No quantitative overall acceptance rate was found. Source: https://ehudreiter.com/2023/06/06/acl-vs-tacl-reviewing/ |
-| **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -66,10 +66,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double blind: reviewers do not know the authors' identity and authors do not know the reviewers' ([source](https://transacl.org/index.php/tacl/about), read 2026-12-19) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
-| **Reviewer recommendations** | Optional (most journals accept author suggestions) |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -87,7 +87,7 @@
 |-------|----------|-------|
 | Pre-submission | Conditional | Preprints (broadly defined, incl. arXiv) allowed only if posted more than 1 month before TACL submission; if one already exists, authors must disclose its venue, title, URL, and date in the Comments to the Editor. Verified via https://direct.mit.edu/tacl/pages/submission-guidelines |
 | Under review | No — anonymity window | No non-anonymous preprint/workshop version may be posted from 1 month before submission until the paper is no longer under consideration at TACL; the TACL submission itself must stay anonymous (no self-citing the preprint). Verified via https://direct.mit.edu/tacl/pages/submission-guidelines |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -139,7 +139,7 @@
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical with theoretical sections welcomed |
 | **Quantitative vs. Qualitative** | Primarily quantitative |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

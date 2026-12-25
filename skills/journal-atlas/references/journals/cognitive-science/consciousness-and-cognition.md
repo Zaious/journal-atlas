@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Single anonymized ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors), read 2026-12-19) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
-| **Reviewer reports published?** | No (per Elsevier default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Elsevier default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |
@@ -219,7 +219,6 @@
 - https://www.sciencedirect.com/journal/consciousness-and-cognition
 
 **Fields no evidence was found for:**
-- **peer_review.type**: ScienceDirect Guide for Authors page returned HTTP 403 Forbidden when fetched directly in this session; no other primary source located confirming single- vs double-anonymized review for this specific journal.
 - **experiential.desk_reject_pct**: SciRev, ablesci (科研通), and ifabiao all show this field as blank/unavailable — no first-hand submitter data exists for this journal on any checked platform.
 - **experiential.acceptance_note (quantitative rate)**: No acceptance-rate figure found on SciRev or Chinese aggregators; only a secondhand, unverifiable search-snippet claim about JCR tier decline and editor feedback style, which was not traced to an original quotable post so it is reported only as a caveat, not as fact.
 - **experiential.reviewer_culture**: No first-hand forum post (小木虫, zhihu, ablesci, or Reddit) describing reviewer tone/culture could be retrieved/verified in this session; the SciRev sample is only 3 reviews and contains no reviewer-culture commentary beyond one comment about slow final editorial decisions.

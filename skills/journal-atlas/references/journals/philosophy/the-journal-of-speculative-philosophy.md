@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | 4,000–6,500 words, exclusive of the works cited and the abstract ([source](https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf), read 2026-12-18) |
+| **Word limit** | 4,000–6,500 words, exclusive of the works cited and the abstract. Invited papers for an issue from the SPEP conference: up to 4,000 words, endnotes and works cited included ([source](https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 200 words maximum, with at most 5 keywords ([source](https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -250,3 +250,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the publisher's policy page: substantive use must be disclosed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Limit for papers in a conference (SPEP) issue added. | @Zaious (AI-assisted) |

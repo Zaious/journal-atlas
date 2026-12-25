@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | No open call found. The call for the 2026 issue on Foucault and feminist philosophy is closed: abstracts were due 18 December 2024 and full papers 8 October 2025 ([the call, reposted](https://biopoliticalphilosophy.com/2024/09/11/cfa-foucault-and-feminist-philosophy-other-perspectives-and-approaches-a-special-issue-of-feminist-philosophy-quarterly/), read 2026-12-25) |
 
 ---
 
@@ -94,7 +94,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | *(pending: the figure given further down in this entry was not confirmed; the submissions page did not answer on 2026-12-25)* |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -150,7 +150,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Articles published recently in 2024-2026 cover: anti-trans legislation and scapegoating (Edell), the epistemology of microaggressions (Kelly), gaslighting from the perspective of relational vulnerability (Mok), the emotional enforcement of heteronormativity (Hedges), early modern feminists on gendered epistemic harm in courtship (Forbes), patriarchal restrictions on gender-affirming care (Cosker-Rowland), a book symposium on Katharine Jenkins's Ontology and Oppression (Bettcher/Khalidi/Russell), the generative power of collective hope (Fife), epistemic injustice in endometriosis (Hallström), the epistemology of perspectives and inquiry (Yumuşak), Beauvoir and Wollstonecraft on the gendering of virtue (Joseph), the epistemic harm of adoptionism (Merritt), and political and anti-political anger (Vargas González). There is also a 2026 special issue call for papers: 'Foucault and Feminist Philosophy: Other Perspectives and Approaches' (marking the centenary of Foucault's birth; abstracts up to 750 words, full papers up to 9000 words, guest editor Shelley Lynn Tremain).
+**Current positioning (what the journal accepts now):** Articles published recently in 2024-2026 cover: anti-trans legislation and scapegoating (Edell), the epistemology of microaggressions (Kelly), gaslighting from the perspective of relational vulnerability (Mok), the emotional enforcement of heteronormativity (Hedges), early modern feminists on gendered epistemic harm in courtship (Forbes), patriarchal restrictions on gender-affirming care (Cosker-Rowland), a book symposium on Katharine Jenkins's Ontology and Oppression (Bettcher/Khalidi/Russell), the generative power of collective hope (Fife), epistemic injustice in endometriosis (Hallström), the epistemology of perspectives and inquiry (Yumuşak), Beauvoir and Wollstonecraft on the gendering of virtue (Joseph), the epistemic harm of adoptionism (Merritt), and political and anti-political anger (Vargas González). A special issue on Foucault and feminist philosophy is announced for 2026; its call is closed (see Publication Frequency).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic feminist philosophy, continental/poststructuralist approaches (continental, incl. Foucauldian), trans philosophy and queer theory, epistemology / research on epistemic injustice, feminist analysis intersecting with research on the body, health and disability, rereadings of historical texts (e.g. Beauvoir, Wollstonecraft), book review / book symposium formats
 
@@ -168,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** Submissions must clearly fall within the framework of the feminist philosophy tradition and its issues; special issue submissions must fit the thematic framework set by the guest editor (e.g. Foucault and feminist philosophy in the current round). Regular submissions have a limit of 9,000 words for the full text (including notes, excluding references), must be submitted in Word/RTF, Times New Roman 12pt, double-spaced, in anonymised format (no title page/abstract/page numbers for review); Chicago Author-Date format is used after acceptance.
+- **Framing requirement noted by AI research:** Submissions must clearly fall within the framework of the feminist philosophy tradition and its issues; special issue submissions must fit the thematic framework set by the guest editor (for example Foucault and feminist philosophy, a call that closed in 2025). Regular submissions have a limit of 9,000 words for the full text (including notes, excluding references), must be submitted in Word/RTF, Times New Roman 12pt, double-spaced, in anonymised format (no title page/abstract/page numbers for review); Chicago Author-Date format is used after acceptance.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -249,3 +249,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule added: it is on the policies page, which the earlier pass had not opened. | @Zaious (AI-assisted) |
+| 2026-12-25 | The call for the Foucault special issue is closed; its dates added. | @Zaious (AI-assisted) |

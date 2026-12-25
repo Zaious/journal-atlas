@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | Goal: first decisions within eight weeks ([source](https://ijvr.eu/faq), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | ~2 months (8 weeks) per journal's own stated goal for first decision; LetPub aggregator shows a single crowd data point of "8 weeks" average (0 formal submitter reviews logged on LetPub's tracker — 0 people reported submitting/published through their system despite the 8-week figure appearing). Researcher.Life/Editage metrics page separately lists publication time as "8" with ambiguous units (possibly months), which conflicts with the journal's own 8-week claim — treat as unverified. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not stated: the journal gives only a goal for the first decision, eight weeks. LetPub aggregator shows a single crowd data point of "8 weeks" average (0 formal submitter reviews logged on LetPub's tracker — 0 people reported submitting/published through their system despite the 8-week figure appearing). Researcher.Life/Editage metrics page separately lists publication time as "8" with ambiguous units (possibly months), which conflicts with the journal's own 8-week claim — treat as unverified. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
