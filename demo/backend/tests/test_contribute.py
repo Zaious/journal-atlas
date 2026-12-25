@@ -9,6 +9,7 @@ somewhere nobody looks; and /api/health shows a count, never content.
 
 from __future__ import annotations
 
+import asyncio
 import json
 import re
 import sys
@@ -44,6 +45,7 @@ def contrib(tmp_path, monkeypatch):
     monkeypatch.setenv("TRUST_PROXY", "1")
     monkeypatch.setattr(main, "CONTRIB_LIMITER", contribute.ClientLimiter(per_hour=5, per_day=20))
     monkeypatch.setattr(main, "CONTRIB_STORE", contribute.Store(global_per_day=300, max_bytes=50 * 1024 * 1024))
+    monkeypatch.setattr(main, "CONTRIB_NUMBERS", contribute.QueueNumbers())
     monkeypatch.setattr(main, "PROVIDER", None)
     client = TestClient(main.app)
     return client, root
@@ -140,9 +142,49 @@ def test_health_says_how_long_the_oldest_has_waited(contrib):
     (root / "suspect").mkdir()
     old = {"id": "c-old", "received": "2020-01-01T00:00:00Z", "message": "x"}
     (root / "suspect" / "2020-01-01.jsonl").write_text(json.dumps(old) + "\n", encoding="utf-8")
+    main.CONTRIB_NUMBERS.forget()  # written past the API, as the review script does
     assert client.get("/api/health").json()["contributions_oldest_days"] > 2000
     assert review_contributions.main(["--dir", str(root), "verdict", "c-old", "reject"]) == 0
+    main.CONTRIB_NUMBERS.forget()
     assert client.get("/api/health").json()["contributions_oldest_days"] == 0
+
+
+def count_readings(monkeypatch) -> list:
+    readings, real = [], contribute.pending
+    monkeypatch.setattr(contribute, "pending", lambda *a: readings.append(1) or real(*a))
+    return readings
+
+
+def test_health_reads_the_queue_once_a_minute(contrib, monkeypatch):
+    client, root = contrib
+    post(client, VALID)
+    readings = count_readings(monkeypatch)
+    first = client.get("/api/health").json()
+    once = len(readings)
+    assert once and first["contributions_pending"] == 1
+    for _ in range(5):
+        assert client.get("/api/health").json()["contributions_pending"] == 1
+    assert len(readings) == once
+    # A new submission shows at once; what the review script changes, a minute later.
+    post(client, {**VALID, "message": "second"})
+    assert client.get("/api/health").json()["contributions_pending"] == 2
+    for path in root.glob("*.jsonl"):
+        path.unlink()
+    assert client.get("/api/health").json()["contributions_pending"] == 2
+    monkeypatch.setattr(contribute.QueueNumbers, "KEEP_SECONDS", 0)
+    assert client.get("/api/health").json()["contributions_pending"] == 0
+
+
+def test_those_who_ask_together_share_one_reading(contrib, monkeypatch):
+    client, root = contrib
+    post(client, VALID)
+    readings = count_readings(monkeypatch)
+
+    async def ask():
+        return await asyncio.gather(*(main.health() for _ in range(20)))
+    answers = asyncio.run(ask())
+    assert {a["contributions_pending"] for a in answers} == {1}
+    assert len(readings) == 3  # the count, and the oldest in both folders
 
 
 @pytest.mark.parametrize("kind", ["text/plain", "text/plain; charset=utf-8", "application/x-www-form-urlencoded",

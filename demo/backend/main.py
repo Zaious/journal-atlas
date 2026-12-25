@@ -171,6 +171,7 @@ USAGE = usage.UsageCounter(usage.default_path())
 # limit, separate from the LLM budget above, and a daily and size cap on disk.
 CONTRIB_LIMITER = contribute.ClientLimiter()
 CONTRIB_STORE = contribute.Store()
+CONTRIB_NUMBERS = contribute.QueueNumbers()
 # When the models last worked and failed; see model_status.py.
 MODEL_STATUS = model_status.ModelStatus(model_status.default_path())
 if PROVIDER is None:
@@ -1350,7 +1351,10 @@ async def usage_totals():
 @app.post("/api/contribute")
 async def contribute_endpoint(request: Request):
     """Queue a contribution for review (contribute.py). Publishes nothing."""
-    return await contribute.handle(request, CONTRIB_LIMITER, CONTRIB_STORE, ratelimit.client_key(request))
+    answer = await contribute.handle(request, CONTRIB_LIMITER, CONTRIB_STORE, ratelimit.client_key(request))
+    if answer.status_code == 202:
+        CONTRIB_NUMBERS.forget()
+    return answer
 
 
 @app.get("/healthz")
@@ -1378,11 +1382,10 @@ async def health():
         # Free searches left this month, for the page's meter; null without a cap.
         "budget": {kind: ledger.snapshot() if getattr(provider, "metered", False) else None
                    for kind, (provider, ledger) in (("search", _paid_by("paper")), ("calls", _paid_by("calls")))},
-        # How many contributions wait for review: a number, never content.
-        "contributions_pending": contribute.pending_count(),
-        # And how long the oldest has waited, in whole days, flagged ones
-        # included: nobody should have to remember to look.
-        "contributions_oldest_days": contribute.oldest_pending_days(),
+        # How many contributions wait for review: a number, never content. And
+        # how long the oldest has waited, in whole days, flagged ones included:
+        # nobody should have to remember to look. Up to a minute old.
+        **await CONTRIB_NUMBERS.get(),
         "model": MODEL_STATUS.snapshot(),
         "version": VERSION,
     }
