@@ -3,6 +3,497 @@
   "as_of": "2026-12-25",
   "calls": [
     {
+      "id": "philevents-139894",
+      "title": "2nd Dortmund Disputes on Economic Justice",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Department of Philosophy and Political Science, TU Dortmund University",
+      "series": "Dortmund Disputes on Economic Justice",
+      "deadline": "2026-02-01",
+      "extended": false,
+      "status": "expired",
+      "area": "humanities-social",
+      "topics": [
+        "Philosophy of Law",
+        "Social and Political Philosophy"
+      ],
+      "event": {
+        "start": "2026-06-25",
+        "end": "2026-06-26",
+        "city": "Dortmund",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "01k97gp34",
+            "name": "TU Dortmund University",
+            "domain": "tu-dortmund.de",
+            "page": "https://ipp.ht.tu-dortmund.de/veranstaltungsdetail/2nd-dortmund-disputes-on-economic-justice-2-1-60970/",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01k97gp34",
+            "name": "TU Dortmund University",
+            "listed_as": "TU Dortmund University",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/139894",
+          "listing": "event",
+          "deadline": "2027-02-01",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22",
+          "read_as": "2026-02-01"
+        }
+      ]
+    },
+    {
+      "id": "philevents-144522",
+      "title": "2nd Annual PPEL in the Global South Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "University of Los Andes",
+      "series": null,
+      "deadline": "2026-04-01",
+      "extended": false,
+      "status": "expired",
+      "area": "humanities-social",
+      "topics": [
+        "Applied Ethics",
+        "Normative Ethics",
+        "Social and Political Philosophy"
+      ],
+      "event": {
+        "start": "2026-12-09",
+        "end": "2026-12-11",
+        "city": "Bogotá",
+        "country": "Colombia",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.ppelintheglobalsouth.com/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02mhbdp94",
+            "name": "Universidad de Los Andes",
+            "listed_as": "University of Los Andes",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/144522",
+          "listing": "event",
+          "deadline": "2027-04-01",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22",
+          "read_as": "2026-04-01"
+        }
+      ]
+    },
+    {
+      "id": "philevents-146681",
+      "title": "Collective Agency in Classical and Continental Philosophy (Vilnius, 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Vilnius University",
+      "series": null,
+      "deadline": "2026-06-01",
+      "extended": false,
+      "status": "expired",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "Epistemology",
+        "Philosophy of Action",
+        "Philosophy of Mind"
+      ],
+      "event": {
+        "start": "2027-01-28",
+        "end": "2027-01-30",
+        "city": "Vilnius",
+        "country": "Lithuania",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.cola.flf.vu.lt/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03nadee84",
+            "name": "Vilnius University",
+            "domain": "vu.lt",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03nadee84",
+            "name": "Vilnius University",
+            "listed_as": "Vilnius University",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/146681",
+          "listing": "event",
+          "deadline": "2027-06-01",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22",
+          "read_as": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "id": "upenn-105766",
+      "title": "'Forms, Limits and Future Directions of Storytelling in Migration Research'",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "Crossings: Journal of Migration & Culture",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-09-30",
+      "extended": false,
+      "status": "expired",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "cultural studies and historical approaches",
+        "ethnicity and national identity",
+        "journals and collections of essays"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2040-4344",
+        "name": "Crossings Journal of Migration and Culture",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/105766",
+          "listing": "publication",
+          "deadline": "2027-02-28",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "venue_name": "Crossings: Journal of Migration & Culture",
+          "read_as": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "id": "philevents-153113",
+      "title": "Toronto Working Group in Philosophy of Religion Online Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Department of Philosophy, Toronto Metropolitan University",
+      "series": null,
+      "deadline": "2026-10-13",
+      "extended": false,
+      "status": "expired",
+      "area": "humanities-social",
+      "topics": [
+        "Philosophy of Religion"
+      ],
+      "event": {
+        "start": "2027-01-07",
+        "end": "2027-01-08",
+        "mode": "online"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05g13zd79",
+            "name": "Toronto Metropolitan University",
+            "listed_as": "Toronto Metropolitan University",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/153113",
+          "listing": "event",
+          "deadline": "2027-01-07",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22",
+          "read_as": "2026-10-13"
+        }
+      ]
+    },
+    {
+      "id": "upenn-107958",
+      "title": "'What Did Get Out Get Us?'",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "override",
+      "venue_name": "Horror Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-10-31",
+      "extended": false,
+      "status": "expired",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "african-american",
+        "fan studies and fandom",
+        "film and television",
+        "journals and collections of essays",
+        "popular culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2040-3275",
+        "name": "Horror Studies",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/107958",
+          "listing": "publication",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-23",
+          "read_as": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "id": "philevents-155201",
+      "title": "PLP Graduate Forum Seminar Series 2026–27",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Programme in Philosophy, Law and Politics, University of Oxford",
+      "series": "PLP Graduate Forum Seminars",
+      "deadline": "2026-11-20",
+      "extended": false,
+      "status": "expired",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "Normative Ethics",
+        "Philosophy of Law",
+        "Social and Political Philosophy"
+      ],
+      "event": {
+        "start": "2027-02-01",
+        "end": "2027-06-30",
+        "city": "Oxford",
+        "country": "United Kingdom",
+        "mode": "hybrid"
+      },
+      "official_url": "https://plpoxford.org/graduate-forum/seminars",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "052gg0110",
+            "name": "University of Oxford",
+            "listed_as": "University of Oxford",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/155201",
+          "listing": "event",
+          "deadline": "2027-02-01",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22",
+          "read_as": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "philevents-154097",
+      "title": "4th Annual Carolinas Conference on Chinese Thought (CCCT)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Converse College",
+      "series": null,
+      "deadline": "2026-12-01",
+      "extended": false,
+      "status": "expired",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "Asian Philosophy"
+      ],
+      "event": {
+        "start": "2027-04-02",
+        "end": "2027-04-03",
+        "city": "Spartanburg",
+        "country": "United States",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01g0q1j14",
+            "name": "Converse College",
+            "listed_as": "Converse College",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/154097",
+          "listing": "event",
+          "deadline": "2027-04-02",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22",
+          "read_as": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "philevents-154377",
+      "title": "University of Aberdeen Philosophy Postgraduate Conference 2027: Comparative Approaches to Chinese Philosophy",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "University of Aberdeen",
+      "series": null,
+      "deadline": "2026-12-18",
+      "extended": false,
+      "status": "expired",
+      "area": "humanities-social",
+      "topics": [
+        "Asian Philosophy"
+      ],
+      "event": {
+        "start": "2027-04-13",
+        "end": "2027-04-14",
+        "city": "Aberdeen",
+        "country": "United Kingdom",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "016476m91",
+            "name": "University of Aberdeen",
+            "listed_as": "University of Aberdeen",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/154377",
+          "listing": "event",
+          "deadline": "2027-04-13",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22",
+          "read_as": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "conference-map-engineering-ispsd-2027",
       "title": "ISPSD 2027",
       "kind": "conference",
@@ -2852,53 +3343,6 @@
           "deadline": "2027-01-07",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "philevents-153113",
-      "title": "Toronto Working Group in Philosophy of Religion Online Conference",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Department of Philosophy, Toronto Metropolitan University",
-      "series": null,
-      "deadline": "2027-01-07",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Philosophy of Religion"
-      ],
-      "event": {
-        "start": "2027-01-07",
-        "end": "2027-01-08",
-        "mode": "online"
-      },
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "05g13zd79",
-            "name": "Toronto Metropolitan University",
-            "listed_as": "Toronto Metropolitan University",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/153113",
-          "listing": "event",
-          "deadline": "2027-01-07",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
         }
       ]
     },
@@ -14075,65 +14519,6 @@
       ]
     },
     {
-      "id": "philevents-152113",
-      "title": "Attendee Registration: MindGrad 2027",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "University of Warwick",
-      "series": "MindGrad-Warwick Graduate Conference in the Philosophy of Mind",
-      "deadline": "2027-01-31",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "General"
-      ],
-      "event": {
-        "start": "2027-02-20",
-        "end": "2027-02-21",
-        "city": "Coventry",
-        "country": "United Kingdom",
-        "mode": "in-person"
-      },
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "host-page",
-            "id": "01a77tt86",
-            "name": "University of Warwick",
-            "domain": "warwick.ac.uk",
-            "page": "https://warwick.ac.uk/fac/soc/philosophy/research/researchcentres/wma/",
-            "read": "2026-12-23",
-            "as_of": "2026-12-14"
-          },
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "01a77tt86",
-            "name": "University of Warwick",
-            "listed_as": "University of Warwick",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/152113",
-          "listing": "event",
-          "deadline": "2027-01-31",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "philevents-153821",
       "title": "Workshop on “Moral Relations, Obligations, and Responsibility”",
       "kind": "workshop",
@@ -16118,66 +16503,6 @@
       ]
     },
     {
-      "id": "philevents-139894",
-      "title": "2nd Dortmund Disputes on Economic Justice",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Department of Philosophy and Political Science, TU Dortmund University",
-      "series": "Dortmund Disputes on Economic Justice",
-      "deadline": "2027-02-01",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Philosophy of Law",
-        "Social and Political Philosophy"
-      ],
-      "event": {
-        "start": "2026-06-25",
-        "end": "2026-06-26",
-        "city": "Dortmund",
-        "country": "Germany",
-        "mode": "in-person"
-      },
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "host-page",
-            "id": "01k97gp34",
-            "name": "TU Dortmund University",
-            "domain": "tu-dortmund.de",
-            "page": "https://ipp.ht.tu-dortmund.de/veranstaltungsdetail/2nd-dortmund-disputes-on-economic-justice-2-1-60970/",
-            "read": "2026-12-23",
-            "as_of": "2026-12-14"
-          },
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "01k97gp34",
-            "name": "TU Dortmund University",
-            "listed_as": "TU Dortmund University",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/139894",
-          "listing": "event",
-          "deadline": "2027-02-01",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "philevents-148941",
       "title": "United States Environmental Justice Policy: Issues and Directions (Special Issue: Ethics, Policy and Environment)",
       "kind": "special-issue",
@@ -16580,57 +16905,6 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/154601",
-          "listing": "event",
-          "deadline": "2027-02-01",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "philevents-155201",
-      "title": "PLP Graduate Forum Seminar Series 2026–27",
-      "kind": "workshop",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Programme in Philosophy, Law and Politics, University of Oxford",
-      "series": "PLP Graduate Forum Seminars",
-      "deadline": "2027-02-01",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Normative Ethics",
-        "Philosophy of Law",
-        "Social and Political Philosophy"
-      ],
-      "event": {
-        "start": "2027-02-01",
-        "end": "2027-06-30",
-        "city": "Oxford",
-        "country": "United Kingdom",
-        "mode": "hybrid"
-      },
-      "official_url": "https://plpoxford.org/graduate-forum/seminars",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "052gg0110",
-            "name": "University of Oxford",
-            "listed_as": "University of Oxford",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/155201",
           "listing": "event",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-22",
@@ -19544,62 +19818,6 @@
       ]
     },
     {
-      "id": "upenn-107958",
-      "title": "'What Did Get Out Get Us?'",
-      "kind": "journal-call",
-      "class": "standalone",
-      "venue": null,
-      "venue_rule": "override",
-      "venue_name": "Horror Studies",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-02-15",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "african-american",
-        "fan studies and fandom",
-        "film and television",
-        "journals and collections of essays",
-        "popular culture"
-      ],
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "matched_by": "name",
-        "issn_l": "2040-3275",
-        "name": "Horror Studies",
-        "publisher": "Intellect",
-        "signals": [
-          {
-            "source": "openalex",
-            "type": "journal"
-          },
-          {
-            "source": "norwegian-register",
-            "level": "1"
-          },
-          {
-            "source": "cas",
-            "zone": "3"
-          }
-        ],
-        "as_of": "2026-07-13"
-      },
-      "sources": [
-        {
-          "site": "upenn",
-          "role": "aggregator",
-          "url": "https://call-for-papers.sas.upenn.edu/node/107958",
-          "listing": "publication",
-          "deadline": "2027-02-15",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
-    },
-    {
       "id": "conference-map-earth-iugg-2027",
       "title": "IUGG General Assembly 2027",
       "kind": "conference",
@@ -21870,61 +22088,6 @@
           "deadline": "2027-02-28",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "upenn-105766",
-      "title": "'Forms, Limits and Future Directions of Storytelling in Migration Research'",
-      "kind": "journal-call",
-      "class": "standalone",
-      "venue": null,
-      "venue_rule": "field",
-      "venue_name": "Crossings: Journal of Migration & Culture",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-02-28",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "cultural studies and historical approaches",
-        "ethnicity and national identity",
-        "journals and collections of essays"
-      ],
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "matched_by": "name",
-        "issn_l": "2040-4344",
-        "name": "Crossings Journal of Migration and Culture",
-        "publisher": "Intellect",
-        "signals": [
-          {
-            "source": "openalex",
-            "type": "journal"
-          },
-          {
-            "source": "jufo",
-            "level": "1"
-          },
-          {
-            "source": "norwegian-register",
-            "level": "1"
-          }
-        ],
-        "as_of": "2026-07-13"
-      },
-      "sources": [
-        {
-          "site": "upenn",
-          "role": "aggregator",
-          "url": "https://call-for-papers.sas.upenn.edu/node/105766",
-          "listing": "publication",
-          "deadline": "2027-02-28",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23",
-          "venue_name": "Crossings: Journal of Migration & Culture"
         }
       ]
     },
@@ -25721,57 +25884,6 @@
       ]
     },
     {
-      "id": "philevents-144522",
-      "title": "2nd Annual PPEL in the Global South Conference",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "University of Los Andes",
-      "series": null,
-      "deadline": "2027-04-01",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Applied Ethics",
-        "Normative Ethics",
-        "Social and Political Philosophy"
-      ],
-      "event": {
-        "start": "2026-12-09",
-        "end": "2026-12-11",
-        "city": "Bogotá",
-        "country": "Colombia",
-        "mode": "in-person"
-      },
-      "official_url": "https://www.ppelintheglobalsouth.com/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "02mhbdp94",
-            "name": "Universidad de Los Andes",
-            "listed_as": "University of Los Andes",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/144522",
-          "listing": "event",
-          "deadline": "2027-04-01",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "philevents-156873",
       "title": "Synthese Topical Collection: Severity and Learning from Error",
       "kind": "special-issue",
@@ -26025,55 +26137,6 @@
           "deadline": "2027-04-02",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "philevents-154097",
-      "title": "4th Annual Carolinas Conference on Chinese Thought (CCCT)",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Converse College",
-      "series": null,
-      "deadline": "2027-04-02",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Asian Philosophy"
-      ],
-      "event": {
-        "start": "2027-04-02",
-        "end": "2027-04-03",
-        "city": "Spartanburg",
-        "country": "United States",
-        "mode": "in-person"
-      },
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "01g0q1j14",
-            "name": "Converse College",
-            "listed_as": "Converse College",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/154097",
-          "listing": "event",
-          "deadline": "2027-04-02",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
         }
       ]
     },
@@ -26839,55 +26902,6 @@
           "deadline": "2027-04-13",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "philevents-154377",
-      "title": "University of Aberdeen Philosophy Postgraduate Conference 2027: Comparative Approaches to Chinese Philosophy",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "University of Aberdeen",
-      "series": null,
-      "deadline": "2027-04-13",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Asian Philosophy"
-      ],
-      "event": {
-        "start": "2027-04-13",
-        "end": "2027-04-14",
-        "city": "Aberdeen",
-        "country": "United Kingdom",
-        "mode": "in-person"
-      },
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "016476m91",
-            "name": "University of Aberdeen",
-            "listed_as": "University of Aberdeen",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/154377",
-          "listing": "event",
-          "deadline": "2027-04-13",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
         }
       ]
     },
@@ -28678,65 +28692,6 @@
           "first_seen": "2026-12-23",
           "read": "2026-12-23",
           "venue_name": "International Journal of Community Music"
-        }
-      ]
-    },
-    {
-      "id": "philevents-146681",
-      "title": "Collective Agency in Classical and Continental Philosophy (Vilnius, 2027)",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Vilnius University",
-      "series": null,
-      "deadline": "2027-06-01",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Epistemology",
-        "Philosophy of Action",
-        "Philosophy of Mind"
-      ],
-      "event": {
-        "start": "2027-01-28",
-        "end": "2027-01-30",
-        "city": "Vilnius",
-        "country": "Lithuania",
-        "mode": "in-person"
-      },
-      "official_url": "https://www.cola.flf.vu.lt/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "address",
-            "id": "03nadee84",
-            "name": "Vilnius University",
-            "domain": "vu.lt",
-            "as_of": "2026-12-14"
-          },
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "03nadee84",
-            "name": "Vilnius University",
-            "listed_as": "Vilnius University",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/146681",
-          "listing": "event",
-          "deadline": "2027-06-01",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
         }
       ]
     },

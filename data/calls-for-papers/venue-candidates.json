@@ -393,7 +393,7 @@
         {
           "call": "upenn-105766",
           "title": "'Forms, Limits and Future Directions of Storytelling in Migration Research'",
-          "deadline": "2027-02-28",
+          "deadline": "2026-09-30",
           "urls": [
             "https://call-for-papers.sas.upenn.edu/node/105766"
           ]
@@ -712,7 +712,7 @@
         {
           "call": "upenn-107958",
           "title": "'What Did Get Out Get Us?'",
-          "deadline": "2027-02-15",
+          "deadline": "2026-10-31",
           "urls": [
             "https://call-for-papers.sas.upenn.edu/node/107958"
           ]
@@ -3008,19 +3008,19 @@
       "name": "Dortmund Disputes on Economic Justice",
       "calls": [
         {
+          "call": "philevents-139894",
+          "title": "2nd Dortmund Disputes on Economic Justice",
+          "deadline": "2026-02-01",
+          "urls": [
+            "https://philevents.org/event/show/139894"
+          ]
+        },
+        {
           "call": "philevents-153829",
           "title": "3rd Dortmund Disputes on Economic Justice",
           "deadline": "2027-01-15",
           "urls": [
             "https://philevents.org/event/show/153829"
-          ]
-        },
-        {
-          "call": "philevents-139894",
-          "title": "2nd Dortmund Disputes on Economic Justice",
-          "deadline": "2027-02-01",
-          "urls": [
-            "https://philevents.org/event/show/139894"
           ]
         }
       ]
@@ -5335,19 +5335,6 @@
       ]
     },
     {
-      "name": "MindGrad-Warwick Graduate Conference in the Philosophy of Mind",
-      "calls": [
-        {
-          "call": "philevents-152113",
-          "title": "Attendee Registration: MindGrad 2027",
-          "deadline": "2027-01-31",
-          "urls": [
-            "https://philevents.org/event/show/152113"
-          ]
-        }
-      ]
-    },
-    {
       "name": "National Communication Association Annual Convention",
       "calls": [
         {
@@ -5496,7 +5483,7 @@
         {
           "call": "philevents-155201",
           "title": "PLP Graduate Forum Seminar Series 2026–27",
-          "deadline": "2027-02-01",
+          "deadline": "2026-11-20",
           "urls": [
             "https://philevents.org/event/show/155201"
           ]

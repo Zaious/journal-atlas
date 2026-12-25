@@ -194,7 +194,8 @@
       "url": "https://philevents.org/event/show/152113",
       "host_page": "https://warwick.ac.uk/fac/soc/philosophy/research/researchcentres/wma/",
       "read": "2026-12-23",
-      "why": "The research centre's calendar lists the MindGrad conference for 20-21 February 2027."
+      "why": "The research centre's calendar lists the MindGrad conference for 20-21 February 2027. Read on 2026-12-25: the listing is a registration for people who attend; it asks for no contribution.",
+      "remove": true
     },
     {
       "url": "https://philevents.org/event/show/154333",
@@ -212,7 +213,9 @@
       "url": "https://philevents.org/event/show/139894",
       "host_page": "https://ipp.ht.tu-dortmund.de/veranstaltungsdetail/2nd-dortmund-disputes-on-economic-justice-2-1-60970/",
       "read": "2026-12-23",
-      "why": "The philosophy institute's event page announces the 2nd edition under this title for 25-26 June 2026 at TU Dortmund."
+      "why": "The philosophy institute's event page announces the 2nd edition under this title for 25-26 June 2026 at TU Dortmund. Read on 2026-12-25: the text gives 1 February 2026, and the event was in June 2026; the deadline field has the year wrong.",
+      "deadline": "2026-02-01",
+      "deadline_was": "2027-02-01"
     },
     {
       "url": "https://philevents.org/event/show/156561",
@@ -302,7 +305,10 @@
     {
       "url": "https://call-for-papers.sas.upenn.edu/node/107958",
       "venue_name": "Horror Studies",
-      "why": "The name field of the listing gives the journal."
+      "why": "The name field of the listing gives the journal. Read on 2026-12-25: the post asks for abstracts by 31 October 2026; 15 February 2027 is for the full articles.",
+      "deadline": "2026-10-31",
+      "deadline_was": "2027-02-15",
+      "submit": "abstract"
     },
     {
       "url": "https://call-for-papers.sas.upenn.edu/node/111045",
@@ -605,6 +611,52 @@
       "deadline_was": "2027-01-06",
       "submit": "late",
       "why": "Read on 2026-12-25: the list gives 8 December 2026 for the papers of two of the three meetings (RFSA, RFTT). 6 January 2027 is for the integrated-circuits symposium (RFIC) alone."
+    },
+    {
+      "url": "https://philevents.org/event/show/153113",
+      "deadline": "2026-10-13",
+      "deadline_was": "2027-01-07",
+      "why": "Read on 2026-12-25: the text gives 13 October 2026; the deadline field has a day of the event."
+    },
+    {
+      "url": "https://philevents.org/event/show/154097",
+      "deadline": "2026-12-01",
+      "deadline_was": "2027-04-02",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text asks for abstracts by 1 December 2026; the deadline field has the first day of the event."
+    },
+    {
+      "url": "https://philevents.org/event/show/154377",
+      "deadline": "2026-12-18",
+      "deadline_was": "2027-04-13",
+      "why": "Read on 2026-12-25: the text gives 18 December 2026; the deadline field has the first day of the event."
+    },
+    {
+      "url": "https://philevents.org/event/show/155201",
+      "deadline": "2026-11-20",
+      "deadline_was": "2027-02-01",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives 20 November 2026, and https://plpoxford.org/graduate-forum/seminars says that the call closed on that day."
+    },
+    {
+      "url": "https://philevents.org/event/show/146681",
+      "deadline": "2026-06-01",
+      "deadline_was": "2027-06-01",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives 1 June 2026, and the event is in January 2027; the deadline field has the year wrong."
+    },
+    {
+      "url": "https://philevents.org/event/show/144522",
+      "deadline": "2026-04-01",
+      "deadline_was": "2027-04-01",
+      "why": "Read on 2026-12-25: the text gives 1 April 2026, and the event was in December 2026; the deadline field has the year wrong."
+    },
+    {
+      "url": "https://call-for-papers.sas.upenn.edu/node/105766",
+      "deadline": "2026-09-30",
+      "deadline_was": "2027-02-28",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the post asks for abstracts by 30 September 2026; the due date of the post is another one."
     }
   ],
   "same_call": [
