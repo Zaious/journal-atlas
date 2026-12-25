@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | No: the publisher's policy, printed in the journal's instructions |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-level (Cambridge University Press) policy, not a Utilitas journal-specific page. Facts: AI/LLMs may not be listed as authors; use of generative AI requires a "Declaration of Generative AI and AI-assisted technologies in the writing process" statement at the end of the manuscript, before the references; use must not violate originality/plagiarism policy, and authors are responsible for the accuracy of the content. Neither Utilitas's own author-instructions page nor its peer-review-information page mentions an AI policy, so it is judged that CUP's general publisher rules apply, not journal-customised rules. |
-| **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **Summary** | Publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/utilitas/information/author-instructions/preparing-your-materials), read 2026-12-25). Generated text is declared in the acknowledgments or a footnote, data work in the methods section, images in their captions (same page) |
+| **Source URL** | https://www.cambridge.org/core/journals/utilitas/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
@@ -199,7 +199,7 @@
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **ai_policy — journal-specific page**: Neither Utilitas's author-instructions page nor its peer-review-information page mentions an AI/generative AI policy; only CUP's publisher generic policy can be cited, and it could not be confirmed whether there are additional journal-level restrictions or exemptions
+- **ai_policy — rule of the journal's own**: none found; the AI section of the journal's instructions is Cambridge's text ([source](https://www.cambridge.org/core/journals/utilitas/information/author-instructions/preparing-your-materials), read 2026-12-25)
 - **experiential.review_time_months**: The SciRev entry for this journal shows 0 reviewer-experience data reports ('No reviews have yet been submitted for this journal'); there is no thread on 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit r/AskAcademia (this is a little-known philosophy journal, not a common submission target in Chinese academic circles, and all searches gave 0 results)
 - **experiential.desk_reject_pct**: SciRev's '% immediately rejected last year' field has no data; no other public source provides a specific figure
 - **experiential.reviewer_culture**: There is no first-hand forum/community experience sharing to consult, and it must not be invented from industry stereotypes
@@ -249,3 +249,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule corrected from the journal's instructions: no titled statement is asked for, and the publisher's AI section is on the journal's page. | @Zaious (AI-assisted) |
