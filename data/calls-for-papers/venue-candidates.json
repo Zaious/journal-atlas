@@ -4184,7 +4184,7 @@
         {
           "call": "ccfddl-cg-icme-2027",
           "title": "ICME 2027",
-          "deadline": "2026-12-30",
+          "deadline": "2027-01-10",
           "urls": [
             "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml#2027"
           ]
@@ -4382,19 +4382,6 @@
           "deadline": "2027-01-11",
           "urls": [
             "https://github.com/hci-deadlines/conf-database/blob/main/conferences/ijcai-aiarts.yml#2027"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "IMWUT (Ubicomp/ISWC)",
-      "calls": [
-        {
-          "call": "hci-deadlines-conferences-imwut-2027",
-          "title": "IMWUT (Ubicomp/ISWC) 2027",
-          "deadline": "2027-02-01",
-          "urls": [
-            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/imwut.yml#2027"
           ]
         }
       ]
