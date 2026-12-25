@@ -114,11 +114,12 @@ the same field and put your own handle in. File names are lowercase
 kebab-case, full title, no leading article
 ([CONTRIBUTING.md](CONTRIBUTING.md#adding-a-new-journal)).
 
-When the entries are done, three things must be regenerated, or the checks
+When the entries are done, four things must be regenerated, or the checks
 below fail:
 
 ```bash
 python scripts/build_topic_words.py                      # reads OpenAlex, so it needs the network
+python ../../demo/backend/build_topic_vocabulary.py
 python ../../demo/backend/build_method_vocabulary.py
 python scripts/sync_counts.py                            # rewrites the marked counts in the documents
 ```

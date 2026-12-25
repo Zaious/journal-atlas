@@ -113,7 +113,7 @@ would be.
 What it can do: rank real venues against real constraints, cite article counts
 per topic, tell you the evidence behind each score, and say "I don't have data
 on this." What it cannot do: cover most of the academy, tell you anything
-trustworthy about reviewer culture at most of its <!--n:total-->893<!--/n--> entries (none carried a
+trustworthy about reviewer culture at most of its <!--n:total-->917<!--/n--> entries (none carried a
 first-hand report then; <!--n:first_hand-->11<!--/n--> do now), or replace one
 colleague who has published there. See
 [Coverage and Inclusion Status](../README.md#coverage-and-inclusion-status) for the numbers,
@@ -152,7 +152,7 @@ is written from that table by the reviewing agent, which checks each row against
 its source first. The first table ([#33](https://github.com/Zaious/journal-atlas/pull/33))
 became the entries for three new journals.
 
-## 2026-12-18 → 12-25: facts from the venues' own pages, 502 → 893 entries
+## 2026-12-18 → 12-25: facts from the venues' own pages, 502 → 917 entries
 
 Between 07-31 and 12-17 the knowledge base grew from 399 to 502 entries, most of
 them in new fields added on 11-23. The eight days after that changed it more:
@@ -169,6 +169,7 @@ them in new fields added on 11-23. The eight days after that changed it more:
 | 12-25 | The skill asks what a publication is for, and can keep a record of the choice | 872 |
 | 12-25 | 21 education journals; AI rules, fees, length limits, calls and deadlines read again, and more than 400 older entries corrected or brought up to date | 893 |
 | 12-25 | The ranking reads the forms of a word as one, counts submission fees and page charges, and among venues on the subject puts those that fit the budget first; it warns when the entries hardly cover a subject | 893 |
+| 12-25 | 24 medical journals. Which journals to add was taken from the journal profiles of [MedSci Skills](https://github.com/Aperivue/medsci-skills) (MIT); the facts come from the pages each entry cites | 917 |
 
 The new entries were written the same way as before: an AI reads the venue's own
 pages and cites them, and what it cannot find stays blank. No person has checked
