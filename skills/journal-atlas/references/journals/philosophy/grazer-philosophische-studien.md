@@ -42,7 +42,7 @@
 | **h-index** | 52 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.24 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev has only 1 review: the outcome of the most recent submission was rejected, the referee comments were of good quality but sharp in tone (critical but friendly), and the submitter was unhappy at waiting 6 months to receive only 1 referee report; overall manuscript handling score 2.0/5, review report quality 3.0/5. The sample is tiny (n=1) and cannot be taken as the general experience with the journal. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [373/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -190,6 +190,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** SciRev has only 1 review: the outcome of the most recent submission was rejected, the referee comments were of good quality but sharp in tone (critical but friendly), and the submitter was unhappy at waiting 6 months to receive only 1 referee report; overall manuscript handling score 2.0/5, review report quality 3.0/5. The sample is tiny (n=1) and cannot be taken as the general experience with the journal.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

@@ -40,7 +40,7 @@
 | **h-index** | 257 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 7.53 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev provides no acceptance rate figure (n/a). The LetPub Chinese page describes acceptance qualitatively as "较易" (fairly easy), but gives no data source or methodology, has low credibility, and contradicts the 小木虫 statement "录取难度高" (acceptance is difficult), so neither is taken as conclusive; both are only shown. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [32/758] (Computer Science); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@ SciRev shows a review report quality rating of 4.5/5.0, review comment difficult
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** SciRev provides no acceptance rate figure (n/a). The LetPub Chinese page describes acceptance qualitatively as "较易" (fairly easy), but gives no data source or methodology, has low credibility, and contradicts the 小木虫 statement "录取难度高" (acceptance is difficult), so neither is taken as conclusive; both are only shown.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

@@ -223,7 +223,6 @@
 - https://zhuanlan.zhihu.com/p/572652434
 
 **Fields no evidence was found for:**
-- **peer_review.type**: it cannot be confirmed whether it is single-blind or double-blind; direct page read on the cell.com/trends/cognitive-sciences/authors page returned 403, so the original statement of review type could not be read directly, and the web search summary only mentions the words 'stringent peer review' without stating the blinding type, which is not enough for a conclusion
 - **experiential.reviewer_culture**: none of the Chinese or English sources (Keyantong, LetPub, Zhihu, Reddit) provided a specific first-hand account of reviewer attitude/culture, only review time figures, so no description of review culture is made up
 - **experiential.desk_reject_pct**: SciRev has only 2 reviews and lists no desk rejection rate; none of the Chinese forum sources (Keyantong/LetPub/Zhihu) mentions a desk rejection percentage
 - **preprint.allowed (whether posting a preprint before submission is accepted)**: the original cell.com/trends/cognitive-sciences/authors page returned 403, so the full preprint policy clause could not be read directly; only the fragment 'preprints may be used as references' was obtained from a web search summary, and no explicit statement on 'whether posting a preprint before submission affects eligibility for review' was obtained

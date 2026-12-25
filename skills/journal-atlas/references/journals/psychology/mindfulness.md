@@ -40,7 +40,7 @@
 | **h-index** | 161 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.02 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The only visible SciRev record: two reviewers' attitude was "basically encouraging", and one reviewer's comments were described by the author as "rude/using derogatory language"; the editor was rated "very helpful and quick to respond" and exercised independent judgement rather than mechanically following reviewer advice. Overall manuscript handling rated 4.5/5.0, review report quality 3.5/5.0, difficulty of review comments 4.0/5.0 (on the hard side). | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [142/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** The only visible SciRev record: two reviewers' attitude was "basically encouraging"; the editor was rated "very helpful and quick to respond" and exercised independent judgement rather than mechanically following reviewer advice. Overall manuscript handling rated 4.5/5.0, review report quality 3.5/5.0, difficulty of review comments 4.0/5.0 (on the hard side).
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

@@ -223,7 +223,6 @@
 - https://www.tandfonline.com/doi/full/10.1080/10447318.2025.2556233
 
 **Fields no evidence was found for:**
-- **peer_review.type**: tandfonline.com/journals/hihc20/about-this-journal returned HTTP 403 (blocked); no independent first-hand or forum source confirmed single- vs double-anonymous specifically for this journal, so left null rather than assuming a T&F default.
 - **experiential.desk_reject_pct**: SciRev shows 0 submitted reviews (all metrics n/a); no Chinese or English forum post gave a concrete desk-reject percentage.
 - **experiential.reviewer_culture**: No concrete first-hand account of reviewer tone/culture found on 小木虫, 知乎, fabiaoji, or Reddit r/AskAcademia; only a generic aggregated LetPub numeric rating exists, which is not a narrative source and was excluded per the no-generic-narrative rule.
 - **ai_policy (journal-specific override)**: hihc20 author instructions PDF (files.taylorandfrancis.com/hihcauth.pdf) and the tandfonline about-page both returned 403; the reported policy is the T&F group-wide default, not verified as unmodified for this specific journal.

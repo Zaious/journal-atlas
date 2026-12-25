@@ -42,7 +42,7 @@
 | **h-index** | 59 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.45 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | De Gruyter Brill's general (non-journal-specific) author information states aspiration to inform authors of peer-review decisions within 3 months of submission, and to publish accepted articles online within 6 weeks of acceptance; this is a publisher-wide aspirational target found via web search, not a confirmed AGPh-specific first-hand data point, so it is not entered as a hard number. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [115/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -190,6 +190,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** Publisher-wide target of De Gruyter Brill, found through a web search: decisions within 3 months of submission, and online publication within 6 weeks of acceptance. It is not a figure for this journal.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

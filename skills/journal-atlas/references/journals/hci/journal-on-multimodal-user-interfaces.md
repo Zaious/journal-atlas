@@ -40,7 +40,7 @@
 | **h-index** | 53 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.63 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | LetPub (ratings of submission experience aggregated from the Chinese academic community) rates the difficulty of acceptance at this journal as "容易" (easy), but the page attaches no specific case or original comment text; it is an aggregated rating, not a traceable first-hand experience post. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [281/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** LetPub (ratings of submission experience aggregated from the Chinese academic community) rates the difficulty of acceptance at this journal as "容易" (easy), but the page attaches no specific case or original comment text; it is an aggregated rating, not a traceable first-hand experience post.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

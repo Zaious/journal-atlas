@@ -40,7 +40,7 @@
 | **h-index** | 84 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.40 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | A 科研通 (ablesci) user experience tag marks acceptance difficulty as "容易" (easy), but the sample size and time range are unknown, and no specific percentage or case detail was seen. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [419/1437] (Engineering & Technology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** A 科研通 (ablesci) user experience tag marks acceptance difficulty as "容易" (easy), but the sample size and time range are unknown, and no specific percentage or case detail was seen.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

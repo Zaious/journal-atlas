@@ -41,7 +41,7 @@
 | **h-index** | 105 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.31 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | fabiao.com.cn (a Chinese SCI-submission consulting/marketing site) describes the journal as maintaining "strict selection standards" (publication volume about 103 articles/year) and advises non-native English speakers to be cautious about language quality, but this is marketing-toned aggregator content, not a verified first-hand author account, so treated as low-confidence. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [231/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -189,6 +189,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** fabiao.com.cn (a Chinese SCI-submission consulting/marketing site) describes the journal as maintaining "strict selection standards" (publication volume about 103 articles/year) and advises non-native English speakers to be cautious about language quality, but this is marketing-toned aggregator content, not a verified first-hand author account, so treated as low-confidence.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

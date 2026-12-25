@@ -40,7 +40,7 @@
 | **h-index** | 114 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.93 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The only SciRev reviewer describes it as "Good process", with the interactive review system making revision approval quicker, but has concerns about the high APC (publication fee, about USD $2,125 at the time, per LetPub). One personal experience on 知乎 (an answer under a question on the positioning of robotics journals) describes: first draft completed within a month, six revisions with the supervisor, acceptance by the editor after two review rounds and three endorsements; reviewers were "嚴格但具建設性" (strict but constructive), technical discussion was detailed, and there was no unpleasant interaction outside the technical matters. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [361/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@ Only a single personal experience on 知乎 and a single SciRev review are avail
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** The only SciRev reviewer describes it as "Good process", with the interactive review system making revision approval quicker, and has concerns about the publication fee. One personal experience on 知乎 (an answer under a question on the positioning of robotics journals) describes: first draft completed within a month, six revisions with the supervisor, acceptance by the editor after two review rounds and three endorsements; reviewers were "嚴格但具建設性" (strict but constructive), technical discussion was detailed, and there was no unpleasant interaction outside the technical matters.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

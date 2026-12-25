@@ -41,7 +41,7 @@
 | **h-index** | 63 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.50 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Cannot be quantified. The only background signal: rejection rates at philosophy journals are generally very high (typically <10%, see Daily Nous "Insanely Low Acceptance Rates of Philosophy Journals"), but this is a general statement about the field, not a figure specific to Utilitas, and should not be applied as a concrete value for the journal. In addition, a 2026-06-30 Daily Nous report confirms that Utilitas submissions have risen in recent years, the review backlog is severe, and it is suspending intake; this is the only concrete, journal-specific first-hand time-sensitive signal, and it is recommended to write it into positioning rather than a made-up quantitative acceptance number. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [51/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -185,6 +185,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** A Daily Nous report of 2026-06-30 says that submissions to the journal have risen, that its review backlog is severe and that it is suspending intake.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

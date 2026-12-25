@@ -40,7 +40,7 @@
 | **h-index** | 172 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.44 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The SciRev acceptance rate field has no data (n/a). The collective impression of LetPub users is tagged "relatively easy", but this is an aggregate label, not a specific figure that can be checked item by item; for reference only and should not be treated as a precise acceptance rate. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [218/758] (Computer Science); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@ SciRev ratings: review report quality 4.0/5.0 (fairly high), overall handling ra
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** The SciRev acceptance rate field has no data (n/a). The collective impression of LetPub users is tagged "relatively easy", but this is an aggregate label, not a specific figure that can be checked item by item; for reference only and should not be treated as a precise acceptance rate.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

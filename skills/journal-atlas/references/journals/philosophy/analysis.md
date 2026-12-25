@@ -40,7 +40,7 @@
 | **h-index** | 114 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.79 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The Brains Blog (2009, an English-language philosophy blog) describes Analysis's editorial model as a a model for the field: the editor personally screens quickly, the great majority of manuscripts are rejected without external review (desk-reject), and only the few the editor thinks have a chance are sent to external reviewers; this model was later imitated by other philosophy journals (such as Mind & Language, Synthese). The journal has very little / almost no review data on the SciRev platform (a large majority of fields are n/a, showing only one case of "immediate rejection, 5 days"). | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | PJIP: 31% of submissions are desk-rejected (rejected directly by the editor, not sent for external review). | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [66/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -188,6 +188,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** The Brains Blog (2009, an English-language philosophy blog) describes Analysis's editorial model as a model for the field: the editor personally screens quickly, the great majority of manuscripts are rejected without external review (desk-reject), and only the few the editor thinks have a chance are sent to external reviewers; this model was later imitated by other philosophy journals (such as Mind & Language, Synthese). The journal has very little / almost no review data on the SciRev platform (a large majority of fields are n/a, showing only one case of "immediate rejection, 5 days").
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

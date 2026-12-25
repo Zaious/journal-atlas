@@ -40,7 +40,7 @@
 | **h-index** | 35 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.39 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Retraction Watch (2026-06-16; [source](https://retractionwatch.com/2026/06/16/technology-mind-behavior-apa-journal-investigation-cognitive-impact-generative-ai/), read 2026-12-25) reported that the journal was investigating one published paper over a missing ethics-approval statement, figure labels and a citation that could not be found; the editor-in-chief said the instructions to associate editors and the process had been changed. One case, and the outcome was not known at that date. No independent reviewer comment data for this journal was found on SciRev (no page for this journal found). | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@ Founding editor Danielle McNamara, in her outgoing editorial (Winter 2026 issue,
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** Retraction Watch (2026-06-16; [source](https://retractionwatch.com/2026/06/16/technology-mind-behavior-apa-journal-investigation-cognitive-impact-generative-ai/), read 2026-12-25) reported that the journal was investigating one published paper over a missing ethics-approval statement, figure labels and a citation that could not be found; the editor-in-chief said the instructions to associate editors and the process had been changed. One case, and the outcome was not known at that date. No independent reviewer comment data for this journal was found on SciRev (no page for this journal found).
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

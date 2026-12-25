@@ -40,7 +40,7 @@
 | **h-index** | 233 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.86 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The Chinese forum (LetPub) page has fields for "網友分享經驗:平均審稿速度" (user-shared experience: average review speed) and "錄用比例" (acceptance rate), but the fields are currently all empty, with no actual data. Another Chinese page of a marketing nature (klxksci.com) claims "審稿週期短" (short review cycle), but it is promotional copy with no checkable number of days, and the page returned 403 so the original could not be verified directly; it is therefore not taken as fact. The SciRev page clearly states "尚無人提交評論" (no one has submitted a review yet), and all indicators (first-round review duration, total handling time, rejection decision time, average number of review rounds, last year's acceptance rate/immediate rejection rate) are n/a. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [1716/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -203,6 +203,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** LetPub's fields for review speed and acceptance are empty, and SciRev has no review of the journal.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
