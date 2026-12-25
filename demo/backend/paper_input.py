@@ -291,6 +291,90 @@ def match_method(text: str | None) -> str | None:
     return text
 
 
+# ---------- A length the model left out ----------
+#
+# The small model sometimes returns no length for "about 9,500 words", and then
+# no venue is ruled out on it. The text settles it only when it states one
+# figure and says it of the manuscript: the figure is all that its clause says
+# ("About 9,500 words, no budget"), or it stands beside a word for the
+# manuscript ("a 9,500-word paper"). In doubt there is no length, and the page
+# says so.
+
+_ZI = r"(?:個)?(?:英文)?字(?![元彙型體母典義面數串頻形幕詞])"
+_LENGTH = re.compile(
+    r"(?<![A-Za-z\d.,])(?P<number>\d[\d,]*(?:\.\d+)?)\s*(?P<unit>k\b|thousand\b|[萬万千])?\s*[-\u2010\u2011]?\s*(?:多|餘)?"
+    rf"(?P<of>k?[- ]?words?\b(?!\s+per\b)|{_ZI})", re.I)
+# "8,000 to 9,500 words" is two figures, and only the second has the unit.
+_RANGE = re.compile(r"\d\s*(?:k|thousand|words?|[萬万千字])?\s*(?:[-\u2010-\u2015~～至到或]|to|and|or)\s*(?:about\s+|約\s*)?$", re.I)
+_CLAUSE_END = re.compile(r"[，。；;！？!?\n]|[,.](?!\d)")
+_SENTENCE_END = re.compile(r"[。；;！？!?\n]|\.(?!\d)")
+_ELSEWHERE = re.compile(
+    r"\b(?:abstract|summary|limits?|maximum|max|at most|up to|no more than|allows?|accepts?|cut|reduced|shortened|"
+    r"trimmed|originally|corpus|corpora|data ?sets?|transcripts?)\b"
+    r"|摘要|上限|限制|字限|以內|以下|不超過|最多|至多|刪|縮|減到|減至|原本|原稿|原來|語料|逐字稿|資料集", re.I)
+_OTHERS = re.compile(
+    r"\b(?:read|wrote|write|rated|given|each|every|per|their|his|her|students?|participants?|pupils?|readers?|children)\b"
+    r"|讀|每|平均|學生|受試|參與者|孩子|兒童", re.I)
+_NOUN = r"(?:paper|manuscript|article|essay|draft)"
+# Nothing else may come first in the clause: "a close reading of a 3,000-word
+# essay" gives the length of what the paper is about.
+_LEAD = (r"\s*(?:(?:this|it) is |i have |we have |i wrote |we wrote |i(?:'ve| have) written |we(?:'ve| have) written )?"
+         r"(?:(?:my|our|the|this|a|an|full|complete|finished|current)\s+)*")
+_ABOUT = r"(?:(?:about|around|approximately|roughly|some|~|ca\.?)\s*)?"
+_LEAD_ZH = r"\s*(?:我們?(?:的|有|寫了)?|這是|這篇|整篇|一篇)*"
+_ABOUT_ZH = r"(?:總共|共計|目前|大約|大概|約|共|有|為|是|[:：（(\s])*"
+_BEFORE = re.compile(rf"{_LEAD}{_NOUN}\s*(?:is|of|has|runs? to|comes? to|\(|:|at|with)?\s*(?:now\s+|currently\s+)?{_ABOUT}"
+                     rf"|{_LEAD_ZH}(?:論文|文章|全文|稿子|稿件|手稿|初稿|本文|篇幅|字數){_ABOUT_ZH}", re.I)
+_FIRST = re.compile(rf"{_LEAD}{_ABOUT}|{_LEAD_ZH}{_ABOUT_ZH}", re.I)
+_AFTER = re.compile(rf"\s*(?:(?!(?:from|of|in|to|for|on|about|with|and|or|by|per|the|a|an)\b)[\w-]+\s+){{0,2}}{_NOUN}\b"
+                    r"|\s*的?(?:英文|中文)?(?:論文|文章|稿)", re.I)
+# What may stand beside the figure in a clause that says nothing else.
+_ALONE = re.compile(
+    r"(?:\s|[~≈:：()（）\-]|\b(?:it|this|the|my|our|a|an|is|are|has|now|currently|about|around|approximately|approx|"
+    r"roughly|some|circa|ca|nearly|almost|just|total|in|length|long|word|count|full|complete|finished|text|draft|"
+    r"paper|manuscript|article|essay|and|with|including|excluding|references|notes|footnotes|written|English|Chinese)\b"
+    r"|全文|全篇|本文|論文|文章|稿子|稿件|手稿|初稿|這篇|這是|我的|一篇|篇幅|字數|長度|總共|共計|共|目前|現在|大約|大概|"
+    r"約略|約|將近|近|為|是|有|已|寫了|寫成|撰寫|寫|完成|長|左右|上下|的|不含|含|註腳|註釋|參考文獻|參考書目|以|用|英文|中文|投稿|稿)*", re.I)
+# No manuscript is this short; a list of test words may be.
+_SHORTEST = 500
+# A text that gives lengths this often is about lengths.
+_MOST_MENTIONS = 5
+
+
+def _around(text: str, start: int, end: int, boundary: re.Pattern) -> tuple[str, str]:
+    """What stands before and after text[start:end] up to the nearest boundary."""
+    before = text[:start]
+    marks = [m.end() for m in boundary.finditer(before)]
+    after = boundary.search(text, end)
+    return before[marks[-1] if marks else 0:], text[end:after.start() if after else len(text)]
+
+
+def stated_length(text: str) -> tuple[str, int] | None:
+    """("word_count" or "character_count", figure) when the text gives exactly
+    one length and gives it for the manuscript, else None."""
+    found = []
+    for m in _LENGTH.finditer(text):
+        number = read_length(m["number"] + (m["unit"] or ("k" if m["of"][0] in "kK" else "")))
+        found.append((m, number))
+        if len(found) > _MOST_MENTIONS:
+            return None
+    if len({number for _, number in found}) != 1 or not isinstance(found[0][1], int) or found[0][1] < _SHORTEST:
+        return None
+    of_manuscript = False
+    for m, _ in found:
+        before, after = _around(text, *m.span(), _CLAUSE_END)
+        if _RANGE.search(text[max(0, m.start() - 40):m.start()]) or _ELSEWHERE.search(" ".join(_around(text, *m.span(), _SENTENCE_END))):
+            return None
+        alone = _ALONE.fullmatch(before) and _ALONE.fullmatch(after)
+        beside = ((_BEFORE.fullmatch(before) or (_FIRST.fullmatch(before) and _AFTER.match(after)))
+                  and not _OTHERS.search(before + " " + after))
+        of_manuscript = of_manuscript or bool(alone or beside)
+    if not of_manuscript:
+        return None
+    in_words = any("word" in m["of"].lower() for m, _ in found)
+    return "word_count" if in_words else "character_count", found[0][1]
+
+
 # ---------- The whole answer ----------
 
 @dataclass
@@ -345,7 +429,8 @@ _IN_ENGLISH = re.compile(r"英文(?:來|所)?(?:撰寫|寫|稿|投稿|發表)|(?
 
 def read_answer(raw, text: str = "") -> Reading:
     """The model's answer to PAPER_SCHEMA as a Reading. The text itself settles
-    only the unit of a length, when the model names no language."""
+    the unit of a length, when the model names no language, and the length, when
+    the model gives none."""
     if not isinstance(raw, dict):
         raise providers.ModelError("empty", "extraction did not return an object")
     data = normalise(raw)
@@ -354,6 +439,9 @@ def read_answer(raw, text: str = "") -> Reading:
         old = read_number(unquote(raw["apc_budget"]))
         if old is not None and old is not UNREADABLE:
             data["budget_amount"], data["budget_currency"] = old, "USD"
+    if all(_nothing(unquote(raw.get(k))) for k in ("word_count", "character_count")) and (length := stated_length(text)):
+        data[length[0]] = length[1]
+        print("extraction: no length from the model, read from the text", file=sys.stderr)
     languages = data["manuscript_languages"] or (["English"] if _IN_ENGLISH.search(text) else None)
     if (languages and data["character_count"] and data["word_count"] is None
             and not any("chinese" in name.lower() for name in languages)):

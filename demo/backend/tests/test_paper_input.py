@@ -214,3 +214,78 @@ def test_applied_lists_only_what_the_text_said():
         "venue_type": "journals", "word_count": 8000, "character_count": 20000, "oa_required": True,
         "ai_usage": "editing", "irb": False, "preprint": True, "timeline": "fast", "languages": ["Chinese"],
         "multilingual_venues": "last"}
+
+
+# ---------- A length the model left out ----------
+
+def lengths(text, **answer):
+    paper = paper_input.read_answer({"topics": ["x"], "word_count": None, "character_count": None, **answer}, text).paper
+    return paper.word_count, paper.character_count
+
+
+@pytest.mark.parametrize("text,words", [
+    ("A philosophical argument about luck. About 9,500 words, no budget for open-access fees.", 9500),
+    ("A 9500-word paper on moral luck.", 9500), ("I have a 9,500 word manuscript about sleep.", 9500),
+    ("My article is about 8k words.", 8000), ("8k words, journals only", 8000), ("Moral luck; 9.5k words.", 9500),
+    ("The manuscript runs to roughly 12 thousand words and compares two schools.", 12000),
+    ("Interviews with 18 midwives in 3 hospitals in 2024. 7,000 words.", 7000),
+    ("I have written a 9,500-word philosophy paper on luck.", 9500), ("Our manuscript of 9,500 words asks why.", 9500),
+    ("Word count: 7200 words", 7200), ("My paper (9,500 words) asks whether luck matters.", 9500),
+    ("9,500 words. As I said, the paper is 9,500 words long.", 9500),
+])
+def test_a_length_the_model_left_out_is_read_from_the_text(text, words):
+    assert lengths(text) == (words, None)
+
+
+@pytest.mark.parametrize("text,words,characters", [
+    ("一篇哲學論證：運氣不會減弱道德責任。約 9,500 字，以英文投稿，沒有開放近用費用的預算。", 9500, None),
+    ("一篇哲學論證。約 9,500 字，沒有預算。", None, 9500), ("全文共 1.2 萬字。", None, 12000),
+    ("全文約１.２萬字，用英文撰寫", 12000, None), ("一篇 8000 字的論文，談睡眠", None, 8000),
+    ("訪談 18 位助產師，論文約 7 千字", None, 7000), ("字數：9500字左右", None, 9500), ("全文約9500字，以英文投稿", 9500, None),
+])
+def test_a_length_in_zi_keeps_its_rule(text, words, characters):
+    assert lengths(text) == (words, characters)
+
+
+@pytest.mark.parametrize("text", [
+    "", "No length here, 24 households.", "In 2024 we interviewed 9500 people.",
+    # two figures
+    "The paper is 9,500 words, the abstract 250 words.", "8,000 to 9,500 words", "8,000-9,500 words.", "約 8,000 至 9,500 字",
+    "8,000 words, or 9,500 words with notes", "論文 9,500 字，摘要 300 字", "Between 8k and 9k words.",
+    # another thing's
+    "Abstract: 1,500 words", "An extended abstract (1,000 words) on luck.", "摘要約 1,000 字", "延伸摘要，共 1,000 字",
+    "The journal's limit is 8,000 words.", "The journal allows 8,000 words", "Up to 8,000 words.", "期刊上限 8,000 字", "不超過 8,000 字",
+    "The limit, 8,000 words, is a problem.",
+    "We analysed a corpus of 9,500 words.", "語料共 9,500 字", "The corpus comes from news sites, 9,500 words.", "逐字稿約 9,500 字",
+    "Participants read a 1,500-word article.", "學生每人寫一篇 800 字的文章", "Students wrote 1,000 words.", "Lexical decision with 2,000 words.",
+    "A study of 40 words.", "40 words", "Speech at 1,500 words per hour",
+    "A close reading of a 3,000-word essay.", "A paper on a 9,500-word manuscript from 1602.", "論文分析一篇 3,000 字的文章",
+    "翻譯一篇 5,000 字的文章", "The paper compares an article of 9,500 words with its source.", "1,000 words from the paper",
+    "The paper must be 8,000 words", "Their paper has 9,500 words", "訪談稿約 9,500 字", "目標期刊要 8,000 字",
+    "Cut from 12,000 words.", "The paper was cut from 12,000 words", "從 12,000 字刪減", "原稿 12,000 字",
+    "9,500 字元", "收錄 9,500 字彙", "9,500 words. " * 1000,
+])
+def test_a_length_that_may_be_another_things_is_left_out(text):
+    assert lengths(text) == (None, None)
+
+
+def test_a_figure_of_the_model_stands():
+    text = "About 9,500 words."
+    assert lengths(text, word_count=8000) == (8000, None)
+    assert lengths(text, character_count=8000) == (None, 8000)
+    assert lengths(text, word_count="6,000 to 8,000") == (None, None)
+
+
+def test_a_length_from_the_text_is_shown_and_applied_as_the_models():
+    text = "About 9,500 words."
+    from_text = paper_input.read_answer({"topics": ["x"]}, text)
+    from_model = paper_input.read_answer({"topics": ["x"], "word_count": 9500}, text)
+    assert from_text.applied() == from_model.applied() == [{"key": "word_count", "value": 9500}]
+    assert from_text == from_model == paper_input.read_answer({"topics": ["x"], "word_count": '"null"'}, text)
+    assert "word_count" not in [key for key, _ in main.unstated_items(from_text.paper)]
+
+
+def test_the_log_does_not_repeat_the_text(capsys):
+    paper_input.read_answer({"topics": ["x"]}, "My secret paper. About 9,500 words.")
+    err = capsys.readouterr().err
+    assert "length" in err and "secret" not in err and "9" not in err
