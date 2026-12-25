@@ -10,8 +10,8 @@ date, so the page can caption exactly what the picture is.
 
 The model's reading of the paper is a recorded one, hero_reading.json, with its
 date and model. Readings of one text differ, so it holds the most frequent of
-ten, whatever ranking that leads to; topics chosen by hand gave visitors who
-tried the example another list. The ranking, scores, tiers, coverage and topic
+twenty, and the example is a text whose readings all led to the same first three
+venues: a visitor who tries it should get this list. The ranking, scores, tiers, coverage and topic
 counts are the script's real output. Re-run it whenever the corpus changes, and
 record the readings again when the text, the prompt or the model changes:
 

@@ -261,7 +261,7 @@ Chinese interface), **decision 12** as item 4 (IndexNow). Decisions 1, 3, 13 and
    with its corpus version and date. After the corpus changes, re-run
    `python demo/backend/make_hero_sample.py` and rebuild, so the picture
    matches the corpus the site serves. The model's reading of the example is
-   recorded in `demo/backend/hero_reading.json` (the most frequent of ten);
+   recorded in `demo/backend/hero_reading.json` (the most frequent of twenty);
    record it again when the text, the extraction prompt or the model changes.
 
 ### Home page as a product page (decision 13, 2026-11-23)
@@ -299,7 +299,11 @@ wrote it.*
   command).
 - One contribution band with two buttons, five folded questions that hold what
   used to be four long paragraphs, and a one-line close.
-- The example paper is invented (older adults and voice assistants).
+- The example paper is invented (luck and moral responsibility). Until
+  2026-12-25 it was one on older adults and voice assistants, which the model
+  read differently from one search to the next. The present text was read ten
+  times in each language, and all twenty readings put the same three venues
+  first.
 - The recorded run is shown as the scorer returns it; the example was not
   chosen to make the picture look better. The recording of 2026-11-25 (493
   entries) has two Estimated entries and one Sourced. Re-record with

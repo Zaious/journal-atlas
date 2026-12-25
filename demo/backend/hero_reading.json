@@ -1,83 +1,60 @@
 {
-  "_about": "What the language model read from the home page's example paper. make_hero_sample.py ranks this reading. The text was read ten times, five in each language, with the live search's prompt and schema; readings differ, so the one kept is the most frequent, whatever ranking it leads to.",
+  "_about": "What the language model read from the home page's example paper. make_hero_sample.py ranks this reading. The text was read twenty times, ten in each language, with the live search's prompt and schema; readings differ, so the one kept is the most frequent. All twenty put the same three venues first, which is why this text is the example.",
   "date": "2026-12-25",
   "model": "claude-haiku-5-5",
-  "description": "A mixed-methods study of how older adults use voice assistants at home: diaries and interviews with 24 households. About 8,000 words, no budget for open-access fees.",
-  "description_zh": "一項關於高齡者如何在家使用語音助理的混合方法研究：24 個家戶的日記與訪談。約 8,000 字，沒有開放近用費用的預算。",
+  "description": "A philosophical argument that luck does not weaken moral responsibility. About 9,500 words, no budget for open-access fees.",
+  "description_zh": "一篇哲學論證：運氣不會減弱道德責任。約 9,500 字，以英文投稿，沒有開放近用費用的預算。",
   "readings": [
     {
       "topics": [
-        "Technology Use by Older Adults",
-        "Technology Adoption and User Behaviour"
+        "Free Will and Agency",
+        "Philosophical Ethics and Theory"
       ],
-      "times": 4
+      "times": 17
     },
     {
       "topics": [
-        "Technology Use by Older Adults"
+        "Free Will and Agency",
+        "Philosophical Ethics and Theory",
+        "Philosophical and Theoretical Analysis"
       ],
       "times": 2
     },
     {
       "topics": [
-        "Technology Use by Older Adults",
-        "Technology Adoption and User Behaviour",
-        "Aging and Gerontology Research"
-      ],
-      "times": 1
-    },
-    {
-      "topics": [
-        "Technology Use by Older Adults",
-        "Speech and dialogue systems"
-      ],
-      "times": 1
-    },
-    {
-      "topics": [
-        "Technology Use by Older Adults",
-        "Technology Adoption and User Behaviour",
-        "Innovative Human-Technology Interaction"
-      ],
-      "times": 1
-    },
-    {
-      "topics": [
-        "Technology Use by Older Adults",
-        "Speech and dialogue systems",
-        "Aging and Gerontology Research"
+        "Philosophical Ethics and Theory",
+        "Free Will and Agency"
       ],
       "times": 1
     }
   ],
   "answer": {
-    "word_count": 8000,
+    "word_count": 9500,
     "character_count": null,
     "budget_amount": 0,
     "budget_currency": null,
     "irb": null,
     "venue_type": null,
-    "methodology_as_written": "mixed-methods study (diaries and interviews with 24 households)",
+    "methodology_as_written": "A philosophical argument",
     "topics": [
-      "Technology Use by Older Adults",
-      "Technology Adoption and User Behaviour"
+      "Free Will and Agency",
+      "Philosophical Ethics and Theory"
     ],
     "subject_names": [
-      "voice assistants",
-      "older adults"
+      "moral responsibility",
+      "moral luck"
     ],
-    "methodology": "mixed methods",
+    "methodology": "philosophical argument",
     "sensitive_content": [],
     "fields": [
-      "hci",
-      "conferences/hci"
+      "philosophy"
     ],
     "timeline_priority": "normal",
     "oa_required": false,
     "ai_usage": "unstated",
     "preprint_intent": false,
     "call_topics": [
-      "human-computer interaction"
+      "normative ethics"
     ],
     "manuscript_languages": null,
     "multilingual_venues": null
