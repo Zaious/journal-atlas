@@ -106,7 +106,7 @@
 |--------|--------|
 | **Article types accepted** | Research, Brief Reports, Case Reports, Reviews, Position Papers |
 | **Word limit** | No word limits for papers ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ntcn20), read 2026-12-19) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | Conflict, unresolved: the row above says papers have no word limit, while an earlier version of this row said "Soft (extensions possible)" without a source. The instructions refuse automated reading, so check them |
 | **Abstract limit** | Structured abstract of 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ntcn20), read 2026-12-19) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
@@ -266,3 +266,4 @@
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the reason for the leniency number is worded as in the other entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit: the two rows that disagreed now say so. | @Zaious (AI-assisted) |

@@ -176,7 +176,7 @@
 
 - **Mandatory framing?** One scope statement is published by the journal: the aims copy (2022-08-06) says the journal aims to publish outstanding articles in the philosophy of mind and action, with an emphasis on the interrelations between cognition and agency; related disciplines are welcome "in so far as these disciplines relate to the general theme of the journal" (instructions copy 2022-06-23, https://web.archive.org/web/20220623101300/https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rpex20).
 - **What kind of engagement?** Articles should be relevant for the philosophy of mind and action, have a systematic character and be accessible to readers with a general philosophical background; conceptual clarity and quality of argumentation are highly valued (same copy). In the 108 abstracts, argument verbs appear in 66 (61.1%) and action, agency or intention terms in 57 (52.8%).
-- **Article type and length**: Research Articles up to 10,000 words and Critical Notes and Discussions up to 3,000 words, both including abstract, references and endnotes; abstract 200 words and 3 to 6 keywords (same copy).
+- **Article type and length**: Research Articles up to 9,000 words and Critical Notes and Discussions up to 3,000 words, both including abstract, references and endnotes; abstract 200 words and 3 to 6 keywords (live instructions, read 2026-11-24; see Format). The 2022-06-23 copy gave 10,000 words for Research Articles.
 - **Open call seen**: none read; the special-issues page was not read (see Publication Frequency).
 - **Consequences of ignoring it**: Blank. No source states what happens to out-of-scope submissions.
 
@@ -357,3 +357,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit: the framing section now gives 9,000 words like the Format section; 10,000 was the 2022 copy. | @Zaious (AI-assisted) |

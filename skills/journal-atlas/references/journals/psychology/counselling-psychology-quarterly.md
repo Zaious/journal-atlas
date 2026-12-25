@@ -105,8 +105,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Original Research, Case Reports, Reviews, Perspectives |
-| **Word limit** | Not more than 10,000 words, inclusive of the abstract — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/counselling-psychology-quarterly), read 2026-12-18) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit** | Not more than 10,000 words, counting the abstract, references, tables, figure and table captions, footnotes and endnotes — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/counselling-psychology-quarterly), read 2026-12-25) |
+| **Word limit negotiability** | Not known. An earlier version of this row said "Soft (extensions possible)" without a source, while the limit above is worded as a maximum; the journal's own instructions refuse automated reading, so check them |
 | **Abstract limit** | No more than 275 words — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/counselling-psychology-quarterly), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
@@ -263,3 +263,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit: what the count includes completed from the cited source (references and notes count); the unsourced claim that the limit is soft withdrawn. | @Zaious (AI-assisted) |

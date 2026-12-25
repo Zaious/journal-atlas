@@ -290,7 +290,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Desk rejection rate (as a rate), total time to acceptance, reviewer culture, reviewer competence, quantitative bias: no first-hand source (SciRev 0 reviews, LetPub 0 reviews).
-- Abbreviation, transferability, R+R rounds, whether references count in the word limit, APC amount: not found on any page read.
+- Abbreviation, transferability, R+R rounds, APC amount: not found on any page read.
 - First-person voice in article openings: no abstract source (Crossref 0 of 440; publisher article pages 403).
 - Impact factor, quartile, CiteScore, SJR: paywalled or licensed; the publisher's page displays them but they are not restated.
 
@@ -371,3 +371,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-25 | Special issues: deadlines of two calls read on the journal's blog; both are closed to new authors. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit: a note that the treatment of references was not found removed; the Format section states it (excluded). | @Zaious (AI-assisted) |
