@@ -85,7 +85,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | Partly. The live instructions' checklist asks for a 'Declaration of generative AI use' statement saying whether and how generative AI was used, and, if not used, saying so (suggested wording given), and refers to the publisher's AI guidance for permitted scenarios (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). The permitted-use rules themselves are the Taylor & Francis publisher-wide policy; the 2022 archive copy predated any AI rule. |
 | **Explicit permission gate?** | conditional — disclosure is required for article submissions. |
-| **Leniency (1-5)** | 3 (this atlas's own scale: use is allowed for ideas, copyediting, translation, literature classification and coding help, with a mandatory disclosure statement; replacing core author responsibilities is not allowed) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | Taylor & Francis (policy page archive 2026-11-20) supports responsible use for idea exploration, copyediting, language improvement and translation, literature classification and coding assistance; authors must acknowledge any use with the tool's full name and version, how it was used and why, in a specific disclosure statement; AI tools must not be listed as authors; authors stay accountable for content and references. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20 (journal checklist item); https://web.archive.org/web/20261120051400/https://taylorandfrancis.com/our-policies/ai-policy/ (publisher policy) |
 
@@ -331,3 +331,4 @@
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |

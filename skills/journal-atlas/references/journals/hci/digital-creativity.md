@@ -83,7 +83,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ndcr20), read 2026-12-22). Publisher-level (Taylor & Francis Group) policy applies to Digital Creativity; no journal-specific AI page found. T&F: generative AI/LLM tools (e.g. ChatGPT) cannot be credited as author; permitted uses include idea generation/exploration, language/grammar polishing, LLM-enhanced literature search, and coding/script-writing assistance; prohibited for unverified content generation (e.g. abstracts, supplementary text) and for generating/manipulating research data, images, figures. Any AI use must be disclosed (tool name, version, purpose) in Methods/Acknowledgments. This is publisher-wide guidance (per Taylor & Francis Newsroom announcements), not confirmed as customized for this specific journal. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
@@ -273,3 +273,4 @@
 | 2026-12-22 | Word limit now cited from the journal's own page; abstract limit now cited from the journal's own page; submission language added; recorded that there is no submission fee; the journal's request for an AI statement added. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the reason for the leniency number is worded as in the other entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |

@@ -84,7 +84,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no (disclosure-based, not permission-gated, for journal articles; book authors must seek editor approval) |
-| **Leniency (1-5)** | 3 |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hmca20), read 2026-12-22). No journal-specific AI policy page was seen for this journal; Taylor & Francis's generic publisher policy applies (this journal is published by T&F/Routledge, hmca20). The policy allows Generative AI for language polishing, preliminary literature screening and classification, programming assistance, and LLM-enhanced search; prohibited: AI may not be listed as an author, may not be used for unverified content generation (such as abstracts or supplementary material), and may not be used to generate synthetic data (unless there is rigorous methodology). Authors are required to disclose the tool's full name, version, purpose and reason in the Methods or Acknowledgments section. Article submission is "disclosure-based" rather than "prior-approval-based"; book authors must first obtain editor consent at the proposal or writing stage (gate=conditional for books). No stricter or looser journal-specific clause at MCA level was found. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript; open access model. | @Zaious (AI-assisted) |
 | 2026-12-25 | Special issues: the calls in the research notes now carry the date they were seen. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |

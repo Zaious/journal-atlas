@@ -79,7 +79,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | No journal-specific paragraph in the instructions snapshot of 2023-06-27 (the page predates T&F's current policy, so later changes are unseen). Publisher policy: https://taylorandfrancis.com/our-policies/ai-policy/ (read via Wayback snapshot 2026-11-20: https://web.archive.org/web/20261120051400/https://taylorandfrancis.com/our-policies/ai-policy/ ). It notes that some journals may restrict AI use beyond language improvement and tells authors to check the journal's instructions. |
 | **Explicit permission gate?** | No editor pre-approval gate for articles; disclosure-based. Authors must include a statement naming the tool and version, how it was used and why; the policy bars generative AI in creating or manipulating research outputs and bars text or code generation "without rigorous revision" (Wayback 2026-11-20 URL above). |
-| **Leniency (1-5)** | 4 (my judgment from the rule above: use is allowed with disclosure and human oversight) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | AI tools cannot be listed as authors; editors and peer reviewers must not upload unpublished manuscripts to generative AI tools and reviewers should not use it to analyse or summarise submissions (Wayback 2026-11-20 URL above). The about page of 2025-01-04 (Wayback) listed a call for papers on "Interrogating Artificial Intelligence in Qualitative Research". Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ (read via the Wayback URL above) |
 
@@ -351,3 +351,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-25 | Special issues: a call whose page is gone is no longer described as current. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |

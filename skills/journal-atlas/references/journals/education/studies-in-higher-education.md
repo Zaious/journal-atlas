@@ -88,7 +88,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | Not found. The only author-instruction copy read is from 2022-12-20, before the publisher's AI policy; it has no AI item (page text searched for "artificial", "generative" and "AI"). The live instructions could not be read. The publisher-wide policy applies: https://taylorandfrancis.com/our-policies/ai-policy/ (read live 2026-11-23) |
 | **Explicit permission gate?** | No gate found at publisher level. The policy says some journals may not allow use beyond language improvement and tells authors to check the instructions for authors |
-| **Leniency (1-5)** | 3 (allowed with mandatory disclosure at publisher level; same rubric as the Mind entry; journal-specific limits unknown) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure; journal-specific limits unknown) |
 | **Summary** | Publisher policy, paraphrased: authors remain accountable for originality, validity and references; AI tools cannot be listed as authors; any use must be acknowledged in the article with the tool's name and version, how it was used and why, and article submissions need a specific disclosure statement; authors should not use AI to replace core researcher and author responsibilities. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
@@ -366,3 +366,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Word limit corrected from 7,000 to 8,000; year-end pause in decisions. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
