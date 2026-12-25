@@ -257,7 +257,7 @@
 
 ### First-hand reports
 
-- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 1 | verified: no
+- year: 2026 | role: author | outcome: desk rejection | reporter: an author's public submission log | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 1 | verified: no
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 

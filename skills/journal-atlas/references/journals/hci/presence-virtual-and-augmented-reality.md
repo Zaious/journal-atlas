@@ -40,7 +40,7 @@
 | **h-index** | 147 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.54 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Journal's own stated commitment (not third-party-verified): reviewers return comments within four months of submission; intends print appearance within one year of acceptance (no guarantee). Source: https://direct.mit.edu/pvar/pages/submission-guidelines. This is the publisher's stated target, not an experiential/first-hand data point, so left out of review_time_months per the honest-blank rule. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [757/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** Target stated by the journal: reviewers return comments within four months of submission, and it intends to appear in print within one year of acceptance, without a guarantee ([source](https://direct.mit.edu/pvar/pages/submission-guidelines)).
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

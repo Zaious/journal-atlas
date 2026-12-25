@@ -93,7 +93,7 @@
 |-------|----------|-------|
 | Pre-submission | N/A (Annual Reviews is invited-author commissioned review; preprint typically not relevant) | |
 | Under review | No updates | |
-| Post-acceptance (AAM) | *(pending — typically per invitation arrangement)* | Embargo: *(pending — varies by journal)* months |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending — varies by journal)* months |
 | Version of Record | Restricted; check Annual Reviews open-access agreements | |
 ### Open Access
 

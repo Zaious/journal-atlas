@@ -68,7 +68,7 @@
 |--------|--------|
 | **Type** | Double-blind ARR review: reviewers do not see authors, authors do not see reviewers, and reviews on ARR are not made public (EMNLP 2026) ([source](https://2026.emnlp.org/calls/main_conference_papers/), read 2026-12-19) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
-| **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Single decision per venue commitment; Findings track for near-acceptance papers |
 | **Reviewer recommendations** | *(varies; some conferences allow author-suggested reviewers)* |
 
@@ -86,8 +86,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (typical) | arXiv preprints common in ML/NLP/CV |
-| Under review | Varies | Conferences typically permit; some require anonymization of preprint identity |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Camera-ready posted to ACM DL / ACL Anthology / PMLR / arXiv |
 | Version of Record | Open access via proceedings | |
 
@@ -97,7 +97,7 @@
 |--------|--------|
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | No per-paper open access charge stated on the pages read ([source](https://2026.emnlp.org/calls/main_conference_papers/), read 2026-12-19) |
-| **Read & Publish agreements** | ACM TAP agreements with universities |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -110,7 +110,7 @@
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
 | **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
-| **Abstract limit** | *(per conference; typically 150-300 words)* |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
 | **Supplementary material** | Allowed |
 | **Figure/Table limits** | *(no formal limit, count toward page budget)* |

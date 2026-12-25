@@ -224,7 +224,6 @@
 - **experiential.acceptance_note**: No first-hand author account found describing what got accepted vs rejected.
 - **experiential.reviewer_culture**: No concrete forum post or first-hand account describing reviewer behavior/culture for this journal specifically was found in this search pass.
 - **preprint.allowed**: No TSC-specific preprint clause was located; only ACM's general author-rights policy is inferred, so this is a low-confidence placeholder rather than a verified journal-level fact.
-- **peer_review.type**: ACM's general Peer Review Policy page was found, but a TSC-specific statement of single- vs double-anonymous review was not directly confirmed (dl.acm.org/journal/tsc/review-guidelines returned only boilerplate reviewer timing, and the main journal page 403'd).
 - **positioning.accepts_now (article-level verification)**: dl.acm.org/journal/tsc returned HTTP 403 on direct fetch, so no individual 2024-2026 article titles could be pulled and checked one by one; positioning is based on aims/scope text and one special-issue CFP found via search snippets only.
 
 **Cross-language checks performed (mandatory per methodology):**

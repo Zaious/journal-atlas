@@ -47,8 +47,8 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 75–90 days (average, submission to first decision) ([source](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) | |
-| **Time to first review** | *(community estimate)* | |
-| **Time to acceptance (total)** | *(community estimate)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~3-6 months (up to 2 quarterly issues) | Journal is quarterly (~4 issues/yr); publisher states no current backlog — "accepted submissions typically published within the next two issues" (verified 2026-07-20, https://cccc.ncte.org/cccc/ccc/write) |
 
 ### Publication Frequency
@@ -68,8 +68,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Anonymous review: submissions must be anonymized (no name on the title page, in the text or in the works cited) ([source](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -87,9 +87,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -108,9 +108,9 @@
 |--------|--------|
 | **Article types accepted** | Research articles, Review essays, Position statements (CCCC), Disciplinary debates |
 | **Word limit** | Article submissions at most 8,000 words, MLA style ([source](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -140,8 +140,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

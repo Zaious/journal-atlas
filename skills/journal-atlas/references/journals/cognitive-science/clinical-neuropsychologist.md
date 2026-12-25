@@ -37,7 +37,7 @@
 | **h-index** | 140 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 30% ([source](https://www.tandfonline.com/journals/ntcn20/about-this-journal), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -46,8 +46,8 @@
 |-------|-------------|-------|
 | **Time to first decision** | 4 days (average, submission to first decision) ([source](https://www.tandfonline.com/journals/ntcn20/about-this-journal), read 2026-12-19) | |
 | **Time to first review** | ~47 days (to post-review first decision) | Publisher self-reported average; not independently verified |
-| **Time to acceptance (total)** | *(community estimate)* | |
-| **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single anonymized ([source](https://www.tandfonline.com/journals/ntcn20), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -85,7 +85,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
 | Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | OA model determines | |
@@ -108,7 +108,7 @@
 | **Word limit** | No word limits for papers ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ntcn20), read 2026-12-19) |
 | **Word limit negotiability** | Conflict, unresolved: the row above says papers have no word limit, while an earlier version of this row said "Soft (extensions possible)" without a source. The instructions refuse automated reading, so check them |
 | **Abstract limit** | Structured abstract of 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ntcn20), read 2026-12-19) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -138,8 +138,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

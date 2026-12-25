@@ -73,7 +73,7 @@
 |--------|--------|
 | **Type** | Single-anonymous unless the authors ask for double-anonymous; at least three independent reviewers (IEEE Computer Society page for all its journals) ([source](https://www.computer.org/publications/author-resources), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per IEEE default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Allowed |
 ### AI Policy
@@ -90,7 +90,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes (IEEE permits arXiv/TechRxiv) | |
-| Under review | No updates (per IEEE default) | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 (varies by journal) months |
 | Version of Record | Restricted unless IEEE Open paid | |
 ### Open Access

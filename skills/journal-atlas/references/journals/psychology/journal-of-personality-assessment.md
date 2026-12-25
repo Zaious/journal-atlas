@@ -74,9 +74,9 @@
 |--------|--------|
 | **Type** | Double anonymous, by two independent referees, after an editor has checked that the paper is suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per T&F default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | *(pending — T&F typically allows author suggestions)* |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |
@@ -91,7 +91,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes (T&F permits preprints on subject-specific servers) | |
-| Under review | No updates (per T&F default) | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted unless OA APC paid | |
 ### Open Access

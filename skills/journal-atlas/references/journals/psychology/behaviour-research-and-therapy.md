@@ -40,7 +40,7 @@
 | **h-index** | 343 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.55 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | One of the two SciRev reviews (rated 1/5 overall) reported the manuscript was rejected outright despite 'relatively positive reviews,' with the reviewer stating the editor 'claimed to have read the manuscript, but showed no signs of having knowledge of its content in the decision letter,' and flagging a possible conflict of interest (a reviewer from the author's own department) plus unresponsive editor communication. This is a single first-hand account, not a pattern. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [42/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -203,6 +203,8 @@
 
 ### Practical Concerns
 
+**Reported about the process (not an acceptance rate):** One of the two SciRev reviews (rated 1/5 overall) reports a rejection after relatively positive reviews and slow replies from the editorial office. One report, not a pattern.
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -214,7 +216,6 @@
 - https://www.journals.elsevier.com/behaviour-research-and-therapy/most-cited-articles
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: Journal-specific guide-for-authors page (sciencedirect.com/.../publish/guide-for-authors) returned HTTP 403 on direct fetch and search snippets did not state single- vs double-blind explicitly for this journal; left null rather than assuming the Elsevier default.
 - **positioning.accepts_now**: Could not fetch the ScienceDirect journal homepage (403 Forbidden) to pull actual 2024-2026 article titles or a confirmed current special-issue CFP list; only the general aims-and-scope description was recoverable via search snippets.
 - **positioning.framing_required**: No CFP or editorial framing guidance was found beyond the standard aims and scope; not enough to state a required framing without inventing one.
 - **experiential.desk_reject_pct**: SciRev page explicitly shows 'n/a' for immediate-rejection rate and % accepted last year (dataset too sparse, only 2 total reviews).

@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 24 pages, stated as non-negotiable; footnotes, appendices and figures count, the title, abstract and reference list do not. The limit is given in pages, not words ([source](https://www.thebsps.org/faq/faq-authors/), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 300 words ([source](https://www.journals.uchicago.edu/journals/bjps/instruct), read 2026-12-22) |
 | **Reference limit** | *(pending)* |

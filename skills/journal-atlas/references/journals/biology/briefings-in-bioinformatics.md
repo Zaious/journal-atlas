@@ -37,7 +37,7 @@
 | **h-index** | 221 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | Less than a quarter of submissions are published; more than 2,000 submissions a year ([source](https://academic.oup.com/bib/pages/author-guidelines), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -45,9 +45,9 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 8 days (median, submission to first decision, 2025) ([source](https://academic.oup.com/bib/pages/about), read 2026-12-19) | |
-| **Time to first review** | *(community estimate)* | |
-| **Time to acceptance (total)** | *(community estimate)* | |
-| **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized: the authors' identity is known to the editors and to the reviewers ([source](https://academic.oup.com/bib/pages/author-guidelines), read 2026-12-19) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -85,9 +85,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -106,9 +106,9 @@
 |--------|--------|
 | **Article types accepted** | Review papers (flagship), Software Reviews, Update Articles, Brief Communications, Editorials |
 | **Word limit** | Reviews 2,000–7,000 words; problem-solving protocols and case studies 2,000–5,000; opinion articles, letters and software/website reviews 500–1,000 ([source](https://academic.oup.com/bib/pages/author-guidelines), read 2026-12-19) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | No word limit stated: review articles and software/website reviews need a short abstract outlining aims and subject matter, with up to 5 key points ([source](https://academic.oup.com/bib/pages/author-guidelines), read 2026-12-19) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -138,8 +138,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

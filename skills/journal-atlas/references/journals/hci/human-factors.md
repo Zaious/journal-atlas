@@ -69,7 +69,7 @@
 |--------|--------|
 | **Type** | Single-anonymized; double-anonymized review on request, noted in the cover letter ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9); [author instructions](https://journals.sagepub.com/author-instructions/HFS), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per Sage default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -113,7 +113,7 @@
 | **Abstract limit** | Structured, not more than 250 words ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted |
-| **Figure/Table limits** | *(per Sage default)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 

@@ -1412,6 +1412,23 @@ def reporter_key(value: str) -> str:
     return re.sub(r"\s+", " ", value.strip().lstrip("@").casefold())
 
 
+# What `reporter` says when the report comes from a public log. The person is
+# not named: their paper may be in anonymous review. The log's host tells two
+# such reporters apart.
+UNNAMED_REPORTER = "an author's public submission log"
+
+
+def reporter_of(fields: dict[str, str]) -> str:
+    """The reporter of one report line, as a key."""
+    key = reporter_key(fields.get("reporter", ""))
+    host = re.search(r"https?://([^/\s]+)", fields.get("via", ""))
+    return f"{key} ({host.group(1).casefold()})" if key == UNNAMED_REPORTER and host else key
+
+
+# An outcome that is not a decision yet.
+OPEN_OUTCOME = re.compile(r"\b(?:under (?:review|revision|consideration)|with (?:the )?editor)\b|^\s*submitted\b", re.IGNORECASE)
+
+
 def first_hand_items(content: str) -> list[dict[str, str]]:
     """The well-formed report lines, as field dicts with 'reporter' normalised."""
     items = []
@@ -1419,7 +1436,7 @@ def first_hand_items(content: str) -> list[dict[str, str]]:
         if FIRST_HAND_ITEM.match(line):
             fields = report_fields(line)
             if fields.get("reporter"):
-                fields["reporter"] = reporter_key(fields["reporter"])
+                fields["reporter"] = reporter_of(fields)
             items.append(fields)
     return items
 

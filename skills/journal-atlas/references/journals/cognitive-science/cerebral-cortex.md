@@ -36,8 +36,8 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 374 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate)* | |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -47,7 +47,7 @@
 | **Time to first decision** | 15 days (median, submission to first decision, 2025) ([source](https://academic.oup.com/cercor/pages/about), read 2026-12-18) | |
 | **Time to first review** | ~1.8 months avg (SciRev, n=3; one recent report: 6.3 weeks) | Chinese forums (letpub.com.cn, muchong.com) independently cite ~3-6 weeks for first-round review. Sources: https://scirev.org/journal/cerebral-cortex/, http://letpub.com.cn/index.php?journalid=1616&page=journalapp&view=detail |
 | **Time to acceptance (total)** | ~3.5 months avg (SciRev, n=3; avg 2.3 review rounds) | One dated (2015) muchong.com first-hand case: submission-to-acceptance ~6.5 months, incl. slow author-side revision. Small-sample, self-reported data — treat as indicative, not definitive. Source: https://scirev.org/journal/cerebral-cortex/ |
-| **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single anonymized ([source](https://academic.oup.com/cercor/pages/author-guidelines), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -85,9 +85,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -106,9 +106,9 @@
 |--------|--------|
 | **Article types accepted** | Research, Letters, Reviews, Perspectives |
 | **Word limit** | Original Research articles 5,000 words; Review articles 8,000; Commentaries 3,000; Letters to the Editor and Replies 500 ([source](https://academic.oup.com/cercor/pages/author-guidelines), read 2026-12-18) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 200 words, unstructured ([source](https://academic.oup.com/cercor/pages/author-guidelines), read 2026-12-18) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -138,8 +138,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

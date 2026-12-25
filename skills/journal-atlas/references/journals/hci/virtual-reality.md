@@ -40,7 +40,7 @@
 | **h-index** | 119 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 5.16 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | LetPub's crowd-sourced Chinese-author panel rates average acceptance ratio as 'Easy' (易), with a note the journal has 'not been flagged as a warning/predatory list' in recent years. A separate Chinese aggregator (gwyoo.com) states the journal has 'very high requirements for innovation and academic rigor' — in some tension with LetPub's 'Easy' label. Reported as-is without reconciling, since neither is a primary first-hand account with a specific manuscript. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [125/758] (Computer Science); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -202,6 +202,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** LetPub's panel of Chinese authors rates acceptance as "easy" (易); another Chinese aggregator (gwyoo.com) says the journal has very high requirements for innovation and rigour. The two do not agree, and neither is a report about one manuscript.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

@@ -36,18 +36,18 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 44 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate)* | |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
-| **Time to first review** | *(community estimate)* | |
-| **Time to acceptance (total)** | *(community estimate)* | |
-| **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -55,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -85,9 +85,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -106,9 +106,9 @@
 |--------|--------|
 | **Article types accepted** | Research, Book Reviews, Exhibition Reviews |
 | **Word limit** | Original articles: maximum 8,000 words including references, and up to 8 figures ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | A 200-word summary ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -138,8 +138,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

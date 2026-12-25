@@ -50,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev aggregate (n=14 reviews): first review round averages ~2.8 months (12 weeks); total handling time to decision averages ~3.5 months; average 1.9 review rounds with 2.4 reviewer reports per round. Most recent single SciRev entry reported a faster 6-week first round. A Zhihu article surfaced in search (title '影響因子(figure not copied)，多学科，对国人友好，低预警' (impact factor, multidisciplinary, friendly to Chinese authors, low warning-list risk), zhuanlan.zhihu.com/p/678173092 -- page itself returned HTTP 403 on direct fetch, so this is relayed only via the search-engine snippet, not independently verified) similarly characterized the review cycle as roughly 3-6 months. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | SciRev aggregate (n=14 reviews): first review round averages ~2.8 months (12 weeks); total handling time to decision averages ~3.5 months; average 1.9 review rounds with 2.4 reviewer reports per round. Most recent single SciRev entry reported a faster 6-week first round. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -221,7 +221,7 @@ One SciRev reviewer comment (accepted manuscript, most recent entry) characteriz
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com -- site-restricted search for 'Child Abuse Neglect 投稿' returned 0 relevant threads; forum has no discernible thread about this journal
-- 知乎 zhihu.com -- site-restricted search returned general SSCI-journal-list articles mentioning the journal's impact factor/CAS ranking category, and one general 'friendly to Chinese authors, IF (figure not copied)' style listicle (zhuanlan.zhihu.com/p/678173092) that per the search snippet cites a ~3-6 month review cycle; direct fetch of that page returned HTTP 403 so content is unverified beyond the snippet
+- 知乎 zhihu.com -- site-restricted search returned general SSCI-journal-list articles mentioning the journal's impact factor/CAS ranking category; one further article returned HTTP 403 and was not read
 - fabiaoji -- no dedicated results surfaced organically in any of the queries run; treat as 0 results
 - Reddit r/AskAcademia -- search for 'reddit AskAcademia Child Abuse & Neglect journal review' returned 0 on-topic threads
 

@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Double-anonymized ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per Oxford UP default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Oxford UP default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |
@@ -91,7 +91,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-22) | The cover letter must disclose the preprint, with a copy |
 | Under review | No updates | |
-| Post-acceptance (AAM) | Yes | Embargo: 12 (varies by journal — Oxford typical) months |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | Restricted unless OA APC paid | |
 ### Open Access
 

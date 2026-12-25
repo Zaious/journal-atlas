@@ -188,7 +188,7 @@
 
 ### Reviewer Pool Characteristics
 
-A zhihu article ("Frontiers in Public Health：'灌水神刊'，审稿超快的公共卫生SCI" (Frontiers in Public Health: a 'mass-publishing journal', a public health SCI with super-fast review), zhuanlan.zhihu.com/p/1944419450876069010) explicitly frames the journal with the pejorative Chinese label '灌水神刊' (roughly 'mass dump-publishing journal') and touts fast review as a selling point for volume publication — this is a reputational/marketing claim from a paper-mill-adjacent SEO-style site, not a first-hand reviewer account (the article itself returned HTTP 403 on direct fetch, so this is search-snippet text only — low confidence). No first-hand Reddit r/AskAcademia thread was found discussing this journal's reviewer culture despite targeted search.
+No first-hand account of reviewer behaviour was found: one Zhihu article returned HTTP 403 and was not read, and a search of Reddit r/AskAcademia found no thread about this journal.
 
 ### Sensitive Topics
 
@@ -220,13 +220,13 @@ A zhihu article ("Frontiers in Public Health：'灌水神刊'，审稿超快的�
 **Fields deliberately left blank, and why:**
 - **ai_policy.leniency (journal-specific)**: Only the publisher-wide (all-Frontiers-journals) AI policy page was found; no Frontiers in Public Health-specific AI-use addendum exists separately, so this fact is a publisher-level inference, not journal-first-hand.
 - **experiential.desk_reject_pct**: SciRev field explicitly marked n/a by respondents; no Chinese or English forum post quantified a desk-reject rate for this journal.
-- **experiential.reviewer_culture (first-hand)**: No first-hand Reddit r/AskAcademia or 小木虫 muchong thread was located describing actual reviewer behavior/tone for this journal; only a low-credibility zhihu marketing-style label ('灌水神刊') surfaced, and it could not even be directly fetched (403), so it is reported as a low-confidence snippet, not a verified claim.
+- **experiential.reviewer_culture (first-hand)**: No first-hand Reddit r/AskAcademia or 小木虫 muchong thread was located describing actual reviewer behavior/tone for this journal.
 - **positioning.framing_required**: No current (2024-2026) special-issue CFP requiring a specific framing/angle was found in the searches performed.
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫/aggregator search: no direct muchong.com thread surfaced; returned fabiaoji.com, medsci.cn, klxksci.com, letpub.cn submission-experience aggregator pages instead — treated as secondary, not first-hand forum posts
 - fabiaoji.com: appeared in search results (fabiaoji.com/periodicalDetail...) but not directly fetched; listed as a source link only
-- 知乎 zhihu: 1 relevant article found (灌水神刊 framing, fast review speed, APC tiers by article type) — snippet-only due to 403 on direct fetch
+- 知乎 zhihu: 1 relevant article found but not read (HTTP 403)
 - Reddit r/AskAcademia: 0 results — no thread found discussing this journal's desk-reject or review culture despite targeted query
 
 ---

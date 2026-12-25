@@ -258,7 +258,7 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 
 ### First-hand reports
 
-- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | submitted: Paper 16 2026-05-18 (SYNT-D-26-01934, desk rejected 2026-05-20); Paper 15 2026-05-22 (SYNT-D-26-01992, desk rejected, no decision date given in the log)
+- year: 2026 | role: author | outcome: desk rejection | reporter: an author's public submission log | via: public log https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | notes: one desk rejected 2 days after submission; one desk rejected, no decision date given in the log
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -351,6 +351,6 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=326) and APA Blog 99%-with-comments figure accessed 2026-12-16; LetPub direct check 2026-12-16 (header 4 reviews, 1 visible report); experiential signal_quality 3/5 → 4/5 (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — APA n=326 plus SciRev n=6 plus multiple first-hand accounts; LetPub aggregates dropped in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |
-| 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 8 rows — undated journal-level AI note, 2016 editors' statement, guidelines exclusion list, aims-and-scope fit bar, 4 topical collections in progress with no deadline stated); updated ### AI Policy (journal-level AI note vs older guidelines text: conflict, unresolved; publisher rules written separately); added one Frank C. Gahl first-hand report line (2026, 2 submissions, both desk-rejected, public log, unverified) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 8 rows — undated journal-level AI note, 2016 editors' statement, guidelines exclusion list, aims-and-scope fit bar, 4 topical collections in progress with no deadline stated); updated ### AI Policy (journal-level AI note vs older guidelines text: conflict, unresolved; publisher rules written separately); added one first-hand report line (2026, 2 submissions, both desk-rejected, public log, unverified) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

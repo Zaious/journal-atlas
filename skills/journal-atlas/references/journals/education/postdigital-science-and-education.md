@@ -55,7 +55,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | 8 days (median, "submission to first decision"), publisher-reported on https://link.springer.com/journal/42438, retrieved 2026-11-23 | The page does not state the period or whether desk rejections are included |
 | **Time to first review** | Blank. No separate figure on the pages read | |
-| **Time to acceptance (total)** | SciRev, n = 1 review (one accepted manuscript): first review round 2.0 weeks, total handling time 3.6 weeks, 1 review report, outcome accepted (https://scirev.org/reviews/postdigital-science-and-education/, retrieved 2026-11-23). One report is not a distribution | Single first-hand report |
+| **Time to acceptance (total)** | Not estimated, because only one report exists. SciRev, n = 1 review (one accepted manuscript): first review round 2.0 weeks, total handling time 3.6 weeks, 1 review report, outcome accepted (https://scirev.org/reviews/postdigital-science-and-education/, retrieved 2026-11-23). One report is not a distribution | Single first-hand report |
 | **Time to publication (after acceptance)** | Blank. No source read | |
 
 ### Publication Frequency
@@ -320,7 +320,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
-| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, transferred in 2026-07-03, retired 2026-07-05) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added first-hand report via public log (1 submission) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Removed the First-hand reports line: it records a transfer in followed by the author retiring the paper two days later, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |

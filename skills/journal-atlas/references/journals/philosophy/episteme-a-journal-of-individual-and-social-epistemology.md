@@ -194,7 +194,7 @@
 
 ### First-hand reports
 
-- year: 2026 | role: author | outcome: reviewer rejected; under review | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/06_verification_as_an_epistemic_practice.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/14_uncertainty_limits_of_explanation.html | notes: Paper 06 under review since 2026-03-12 (EPI-2026-0076); Paper 14 reviewer rejected 2026-04-16 (EPI-2026-0092, not a desk rejection); Paper 24 not included — no individual paper page found, index-only, and its title ('Verification as an Epistemic Practice: Toward a Philosophical Account of Independent Knowledge Evaluation') extends Paper 06's ('Verification as an Epistemic Practice'), so it is probably the same manuscript
+- year: 2026 | role: author | outcome: rejected after review | reporter: an author's public submission log | via: public log https://frankgahl.com/research_portfolio/14_uncertainty_limits_of_explanation.html | public: yes | submissions: 1 | verified: no | notes: rejected by a reviewer 14 days after submission, not a desk rejection
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -251,8 +251,8 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
-| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 06 under review since 2026-03-12; Paper 14 reviewer rejected 2026-04-16; Paper 24 not included, index-only) | Muse (Meta), AI-assisted (maintainer-directed) |
-| 2026-12-17 | Revision per Claude review on PR #26: Paper 24 exclusion reason corrected — not 'index-only' (index-only rows are counted elsewhere), but its title extends Paper 06's, so it is probably the same manuscript | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added first-hand report via public log (1 decision: rejected after review) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: reason corrected for leaving one row of the log out | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

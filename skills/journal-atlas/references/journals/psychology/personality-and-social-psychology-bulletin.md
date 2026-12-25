@@ -73,7 +73,7 @@
 |--------|--------|
 | **Type** | Double-anonymized ([source](https://journals.sagepub.com/author-instructions/PSP), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — SAGE has cascade for some title families)* |
-| **Reviewer reports published?** | No (per SAGE default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy

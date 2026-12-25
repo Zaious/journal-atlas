@@ -188,7 +188,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev (n=7) ratings: review report quality 4.5/5, overall satisfaction with editorial handling only 2.7/5, difficulty of review comments 4.0/5 (on the hard side); one recent rejection scored it 0/5 "非常差" (very bad). On 知乎 an author describes a case with four rounds of review, 6 reviewers and encountering an "极不负责的审稿人" (extremely irresponsible reviewer). A Reddit r/AskAcademia search (site:reddit.com BMC Psychology) found no relevant discussion. No BMC Psychology-specific thread was found on 小木虫 muchong.com; the search returned only aggregate pages of other Chinese journal databases. The overall sample is too small (only 7 on SciRev) to draw a stable conclusion.
+SciRev (n=7) ratings: review report quality 4.5/5, overall satisfaction with editorial handling only 2.7/5, difficulty of review comments 4.0/5 (on the hard side); one recent rejection scored it 0/5. On 知乎 an author describes a case with four rounds of review and 6 reviewers (one report). A Reddit r/AskAcademia search (site:reddit.com BMC Psychology) found no relevant discussion. No BMC Psychology-specific thread was found on 小木虫 muchong.com; the search returned only aggregate pages of other Chinese journal databases. The overall sample is too small (only 7 on SciRev) to draw a stable conclusion.
 
 ### Sensitive Topics
 

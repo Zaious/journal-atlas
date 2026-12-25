@@ -41,7 +41,7 @@
 | **h-index** | 35 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.05 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Starting with issue No. 68 (2026), authors of accepted papers are asked to (a) make a mandatory donation with NO LOWER LIMIT, and (b) be available to review at least one paper in the following year -- a new post-acceptance obligation, not an acceptance-rate figure. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [686/840] (Education); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -95,7 +95,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -204,6 +204,8 @@
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** From issue 68 (2026), authors of accepted papers are asked to make a donation, with no lower limit, and to be available to review at least one paper in the following year.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

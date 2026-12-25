@@ -39,7 +39,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 7% (last full calendar year, 2025) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=tbit20), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
-| **Quartile (by field)** | *(pending — typically Q2 in HCI)* | |
+| **Quartile (by field)** | *(pending)* | |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 |--------|--------|
 | **Type** | Double-anonymous peer review ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per T&F default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -86,8 +86,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per T&F default) | |
-| Under review | No updates (per T&F default) | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | After 12 months | 12-month embargo for this title in repositories and networks; at once on a personal website ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23) |
 | Version of Record | Restricted unless OA APC paid | |
 
@@ -112,7 +112,7 @@
 | **Abstract limit** | Unstructured abstract of 200 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted |
-| **Figure/Table limits** | *(per T&F default)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 

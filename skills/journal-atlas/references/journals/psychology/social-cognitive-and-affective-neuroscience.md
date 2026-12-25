@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Single-anonymized ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per Oxford UP default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Oxford UP default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |

@@ -38,7 +38,9 @@ Checks:
      reporters, so one person's ten submissions are n=1, not n=10. `via` is
      `contributor` or `public log <URL>`. A report that cannot inform the
      choice of venue (a bare publication announcement, a withdrawal or
-     retirement by the author) is not written.
+     retirement by the author) is not written. The author of a public log is
+     not named, no manuscript number is given, and a paper that has no
+     decision yet is left out: its review may be anonymous.
   8. **Editorial statements score on its own 0-4 scale.** What an editor
      says is not what a journal does, so the score of `### Editorial
      Statements` stops at 4 and is written as N/4, never N/5.
@@ -59,6 +61,11 @@ Checks:
      where a reviewer reads it. HTML comments may stand only above the title
      and say how the file was made; no invisible characters, link titles,
      link definitions or HTML tags with attributes.
+ 13. **AI rule of another publisher.** The AI Policy section must not cite a
+     policy page of a large publisher that the Publisher row does not name.
+ 14. **Pointers that lead nowhere.** "(see note above)" with an empty note, one
+     ISSN given as both print and online, and references to saved files that
+     are not in this repository.
 
 Usage:
     python lint_content.py [--json] [paths...]
@@ -403,6 +410,10 @@ NO_VENUE_SIGNAL = re.compile(
     re.IGNORECASE)
 
 
+# "TECHIS-D-26-02486", "SYNT-26-1869": the number a submission system gives a paper.
+MANUSCRIPT_ID = re.compile(r"\b[A-Z]{2,8}-(?:D-)?(?:20)?\d\d-\d{4,6}\b")
+
+
 def check_first_hand_items(content: str) -> list[str]:
     """Each first-hand report is one line with the six fields, one per reporter.
 
@@ -435,17 +446,28 @@ def check_first_hand_items(content: str) -> list[str]:
                 "submission (a publication announcement, a withdrawal or retirement by the author). A report "
                 "goes in only if it can inform the choice of venue; leave it out and mark the ledger row "
                 "'not used: <reason>'.")
+        if (fit_score.via_kind(fields.get("via")) == "public_log" and
+                fit_score.reporter_key(fields.get("reporter", "")) not in ("", "anonymous", fit_score.UNNAMED_REPORTER)):
+            problems.append(
+                f"First-hand reports: do not name the author of a public log beside a submission. Write "
+                f"'reporter: {fit_score.UNNAMED_REPORTER}' and keep the link in `via`.")
+        if fit_score.OPEN_OUTCOME.search(fields.get("outcome", "")):
+            problems.append(
+                f"First-hand reports: outcome {fields['outcome'][:60]!r} includes a paper that has no decision "
+                "yet. Its review may be anonymous; report it once it is decided.")
         n = fields.get("submissions")
         if n is not None and not re.fullmatch(r"[1-9]\d*", n):
             problems.append(f"First-hand reports: submissions must be a whole number, got {n!r}.")
         if fields.get("reporter"):
-            key = fit_score.reporter_key(fields["reporter"])
+            key = fit_score.reporter_of(fields)
             seen[key] = seen.get(key, 0) + 1
     for key, count in seen.items():
         if count > 1:
             problems.append(
                 f"First-hand reports: reporter {key!r} has {count} items. One reporter is one item: put the "
                 "number of submissions in '| submissions: N' and the decisions in 'outcome'.")
+    for found in sorted(set(MANUSCRIPT_ID.findall(re.sub(r"https?://\S+", "", content)))):
+        problems.append(f"manuscript number {found!r}: it identifies one paper to its reviewers; leave it out.")
     return problems
 
 
@@ -610,11 +632,71 @@ def check_no_hidden_text(content: str) -> list[str]:
     return problems
 
 
+# --- Check 13: the AI rule belongs to the entry's own publisher
+
+# Hosts of publisher-wide policy pages, and the names an entry may use for
+# that publisher in its Publisher row.
+_POLICY_HOSTS = [
+    (r"elsevier\.com|sciencedirect\.com", r"Elsevier|Cell Press|Academic Press|KeAi"),
+    (r"wiley\.com", r"Wiley"),
+    (r"springer(?:nature)?\.com|(?<![\w-])nature\.com|biomedcentral\.com",
+     r"Springer|Nature|BioMed|BMC|Palgrave"),
+    (r"tandfonline\.com|taylorandfrancis\.com", r"Taylor|Routledge|T&F|Informa"),
+    (r"sagepub\.com", r"Sage"),
+    (r"mdpi\.com", r"MDPI|Multidisciplinary Digital"),
+    (r"frontiersin\.org", r"Frontiers"),
+]
+
+
+def check_ai_rule_of_own_publisher(content: str) -> list[str]:
+    """The AI Policy section cites no policy page of another large publisher.
+
+    Only the part of the Publisher row before its source and notes counts: a
+    note may name a publisher that the journal does not belong to.
+    """
+    row = re.search(r"^\|\s*\*\*Publisher\*\*\s*\|([^|\n]*)", content, re.MULTILINE)
+    section = fit_score._extract_subsection(content, "AI Policy")
+    if not row or not section:
+        return []
+    publisher = re.split(r"\.\s|\bSource\b|\bNote\b|\bCorrection\b", row.group(1))[0].strip()
+    if not publisher or publisher.startswith("*("):
+        return []
+    problems = []
+    for host, names in _POLICY_HOSTS:
+        link = re.search(rf"https?://[\w.-]*(?:{host})[^\s)|]*", section)
+        if link and not re.search(names, publisher, re.IGNORECASE):
+            problems.append(f"AI Policy cites {link.group(0)[:80]}, but the publisher is '{publisher[:60]}'")
+    return problems
+
+
+# --- Check 14: pointers that lead nowhere
+
+_EMPTY_NOTE = re.compile(r"^> AI-research note \(not broken down per-stage\): \*\(pending\)\*\s*$", re.MULTILINE)
+_NOTE_POINTER = re.compile(r"^\| Pre-submission \| \*\(see note above\)\*", re.MULTILINE)
+_FILES_ELSEWHERE = re.compile(r"\bscratch (?:folder|directory|file)s?\b|\bindependent verifier\b|\bassignment note\b",
+                              re.IGNORECASE)
+
+
+def check_pointers_lead_somewhere(content: str) -> list[str]:
+    """A reader can follow what an entry points to: the note, the ISSN, the source."""
+    problems = []
+    if _EMPTY_NOTE.search(content) and _NOTE_POINTER.search(content):
+        problems.append("Pre-submission says '(see note above)' and the note is empty: write *(pending)*")
+    issn = {kind: re.search(rf"^\|\s*\*\*ISSN \({kind}\)\*\*\s*\|\s*(\d{{4}}-\d{{3}}[\dXx])", content, re.MULTILINE)
+            for kind in ("Print", "Online")}
+    if all(issn.values()) and issn["Print"].group(1) == issn["Online"].group(1):
+        problems.append(f"print and online ISSN are both {issn['Print'].group(1)}: leave blank the one that does not exist")
+    for m in _FILES_ELSEWHERE.finditer(content):
+        problems.append(f"'{m.group(0)}' refers to files outside this repository: cite the page and the date instead")
+    return problems
+
+
 CHECKS = [check_uncited_high_scores, check_tier1_placeholders,
           check_ai_researched_has_signal_quality, check_no_bare_contact_addresses,
           check_experiential_score_backed, check_no_value_cell_not_read,
           check_first_hand_items, check_editorial_statements_score,
-          check_no_impact_factor_figures, check_no_long_quotations, check_no_hidden_text]
+          check_no_impact_factor_figures, check_no_long_quotations, check_no_hidden_text,
+          check_ai_rule_of_own_publisher, check_pointers_lead_somewhere]
 
 
 # --- Check 11: no local drive paths, in any tracked file

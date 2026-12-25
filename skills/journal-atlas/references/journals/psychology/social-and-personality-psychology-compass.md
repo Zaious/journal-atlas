@@ -18,7 +18,7 @@
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Wiley |
-| **ISSN (Print)** | 1751-9004 |
+| **ISSN (Print)** | Blank. The journal page gives one ISSN, the online one below |
 | **ISSN (Online)** | 1751-9004 ([source](https://compass.onlinelibrary.wiley.com/journal/17519004), read 2026-12-18) |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/17519004 |
@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Double-blind, except where otherwise stated ([author guidelines](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291751-9004/homepage/ForAuthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
-| **Reviewer reports published?** | No (per Wiley default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Wiley default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |
@@ -90,7 +90,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes (Wiley permits preprints on subject-specific servers) | |
-| Under review | No updates (per Wiley default) | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 months |
 | Version of Record | Restricted unless OA APC paid | |
 ### Open Access

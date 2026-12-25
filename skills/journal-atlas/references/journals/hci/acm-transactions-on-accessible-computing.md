@@ -36,18 +36,18 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 61 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate; varies by year)* | |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
-| **Time to first review** | *(community estimate)* | |
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | 337 days (median, submission to acceptance, 39 articles over the last 24 months, from Crossref dates) — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/acm-transactions-on-accessible-computing-19367228.html), read 2026-12-18) | |
-| **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -66,10 +66,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Peer reviewed: the Editor-in-Chief assigns each article to 3–4 reviewers; blinding is not stated ([source](https://dl.acm.org/journal/taccess/author-guidelines), read 2026-12-18) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
-| **Reviewer recommendations** | Optional (most journals accept author suggestions) |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -86,9 +86,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar preprint servers permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit preprint update; verify journal-specific policy |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -142,7 +142,7 @@
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical with theoretical sections welcomed |
 | **Quantitative vs. Qualitative** | Primarily quantitative |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

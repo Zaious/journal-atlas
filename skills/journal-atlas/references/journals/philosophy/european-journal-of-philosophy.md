@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-The only specific, attributable first-hand account comes from a reader letter on Daily Nous (2024): a submitter said they had received desk reject letters with exactly the same content three times in a row, and therefore suspected the editors had not actually read the manuscripts; in the same piece the submitter contrasts this with a positive experience at another journal (European Journal of Political Theory), where the editors took the manuscript seriously. This is only one letter's opinion, not a large sample, and should not be generalised into a conclusion about the journal's overall referee culture.
+The only first-hand account found is one comment on Daily Nous (2024; [source](https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/), read 2026-12-25), which reports three desk rejections with the same email text. One report cannot show the journal's review culture.
 
 ### Sensitive Topics
 

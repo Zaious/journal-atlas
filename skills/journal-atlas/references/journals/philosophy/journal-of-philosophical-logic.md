@@ -40,7 +40,7 @@
 | **h-index** | 110 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.22 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The comment in that SciRev review (outcome accepted) mentions that the feedback was detailed and helpful and handling was fast; overall score 5/5, difficulty of referee comments rated 5.0/5.0 (very strict), report quality 4.0/5.0. The sample size is 1, not enough to represent the journal as a whole. A Chinese academic intermediary site (愛發表 ifabiao.com) describes it as "TOP 期刊、過審難度很高" (a TOP journal that is very hard to get through review), but gives no specific review time or rejection rate figures. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [65/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -188,6 +188,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** The comment in that SciRev review (outcome accepted) mentions that the feedback was detailed and helpful and handling was fast; overall score 5/5, difficulty of referee comments rated 5.0/5.0 (very strict), report quality 4.0/5.0. The sample size is 1, not enough to represent the journal as a whole. A Chinese academic intermediary site (愛發表 ifabiao.com) describes it as "TOP 期刊、過審難度很高" (a TOP journal that is very hard to get through review), but gives no specific review time or rejection rate figures.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
