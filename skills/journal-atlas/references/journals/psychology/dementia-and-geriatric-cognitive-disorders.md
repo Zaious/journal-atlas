@@ -4,7 +4,7 @@
 
 # Dementia and Geriatric Cognitive Disorders
 
-> **Last verified**: 2026-12-18
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -17,12 +17,12 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | Karger Publishers |
+| **Publisher** | Karger Publishers; the journal's site is moving to Oxford Academic, which is to hold all content from February 2027 ([source](https://academic.oup.com/dem), read 2026-12-25) |
 | **ISSN (Print)** | 1420-8008 |
 | **ISSN (Online)** | 1421-9824 |
 | **Founded** | *(pending)* |
-| **URL** | https://www.karger.com/Journal/Home/224226 |
-| **Author Guidelines** | https://karger.com/dem/pages/guidelines |
+| **URL** | https://academic.oup.com/dem |
+| **Author Guidelines** | https://academic.oup.com/dem/pages/author-guidelines |
 | **Submission Languages** | English ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | CH |
@@ -72,7 +72,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized: the authors' identity is known to the editors and the reviewers ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
+| **Type** | Single-anonymized: the authors' identity is known to the editors and the reviewers ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No |
 | **Typical R+R rounds** | *(pending)* |
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No (follows Karger publisher default) |
+| **Has journal-specific AI policy?** | The author guidelines ask for disclosure and send authors to Oxford University Press's policy ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-25) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Journal's own: AI tools do not qualify as authors; AI use should be disclosed in the cover letter and in the Methods or Acknowledgements section ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
-| **Source URL** | https://www.karger.com/Journal/Guidelines/224226 |
+| **Summary** | Journal's own: AI tools do not qualify as authors; AI use should be disclosed in the cover letter and in the Methods or Acknowledgements section ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-25). Publisher-wide (OUP, updated 13 July 2026): correcting spelling and grammar or formatting references needs no disclosure; rewriting, translating, data work, code and explanatory images made with AI are typically permitted if disclosed in the cover letter and the Acknowledgements, at first submission; presenting AI content as original data and creating or altering primary images are not permitted ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-25) |
+| **Source URL** | https://academic.oup.com/dem/pages/author-guidelines ; https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -98,8 +98,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid: a standard (non-open-access) licence or an open access (Creative Commons) licence ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
-| **APC (if OA chosen)** | Publisher-wide (Karger hybrid journals): CHF 3,600 / USD 3,950 / EUR 3,750; no journal-specific amount on the journal's pages — third-party (OASPA member page) ([source](https://www.oaspa.org/membership/current-members/karger-publishers/), read 2026-12-18) |
+| **Model** | Hybrid: a standard (non-open-access) licence, which has no licence charge, or an open access (Creative Commons) licence ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-25) |
+| **APC (if OA chosen)** | Publisher-wide (Karger hybrid journals): CHF 3,600 / USD 3,950 / EUR 3,750; no journal-specific amount on the journal's pages — third-party (OASPA member page) ([source](https://www.oaspa.org/membership/current-members/karger-publishers/), read 2026-12-18). The author guidelines name no amount and send authors to a price tool ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-25) |
+| **Page charge** | USD 455 for each page beyond 5, before tax, on the standard licence; none up to 5 pages, and none on the open access route; a waiver can be requested ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -109,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | No hard limit stated: for guidance, a Research Article is typically 5,000 words with 4 to 8 tables and figures ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
+| **Word limit** | No hard limit stated: for guidance, a Research Article is typically 5,000 words with 4 to 8 tables and figures ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-25). Pages beyond 5 cost extra (see Page charge) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 250 words, in plain English ([archived copy of 2023-04-09](https://web.archive.org/web/20230409171551/https://www.karger.com/Journal/Guidelines/224226), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -276,3 +277,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; preprint rule sourced; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the journal's new author guidelines: page charge beyond 5 pages added; home and guideline addresses moved to Oxford Academic; AI rule now also sends authors to Oxford University Press's policy. | @Zaious (AI-assisted) |
