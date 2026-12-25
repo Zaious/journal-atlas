@@ -97,6 +97,8 @@ If you notice something wrong but don't have time to fix it, [open an issue](../
 2. **Maintainer review**: A field maintainer checks factual accuracy
 3. **Merge**: Once approved, your contribution is live
 
+**What the checks can and cannot catch.** They catch what an entry or a call shows by itself: a missing section, a date that does not exist, an open call that was over when its page was read, a status or a unit no reader understands, a deadline that none of the call's sources gives. For a changed entry, CI also lists in the run's summary what the tools now return in place of what they returned before (whether a paper can be recommended there, status, fees, AI rule, length limit, deadlines), and fails if such a result changed and the Changelog has no new row. No check opens the source page. A wrong value that is well-formed and consistent passes, such as a deadline one month late or a fee that the publisher has changed since the read date; so does a link that works but does not say what the entry claims. Only reading the page again shows these, so please do that for every value you change, and for every row of that table when you review.
+
 We aim to review PRs within 7 days. If yours is stale, ping in the PR comments.
 
 ## Maintainer Roles
