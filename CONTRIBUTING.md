@@ -123,7 +123,7 @@ This is an academic knowledge base. We expect:
 Journal Atlas uses a **dual libre/open-license** model:
 
 - **Content** (your journal entries, documentation contributions) — **CC BY-SA 4.0**. Attribution required; derivatives must share alike (same license). Use for any purpose, including commercial, is permitted under copyleft terms.
-- **Code** (`skills/journal-atlas/scripts/`) — **MIT License**.
+- **Code** (`skills/journal-atlas/scripts/` and `demo/`) — **MIT License**.
 
 By submitting a contribution, you agree to license it under these terms. You retain copyright to your contribution; the license grants Journal Atlas and downstream users the rights described above.
 

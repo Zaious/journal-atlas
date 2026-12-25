@@ -8,7 +8,7 @@
     "url": "https://zaious.dev/"
   },
   "homepage": "https://github.com/Zaious/journal-atlas",
-  "license": "CC-BY-SA-4.0 (content) + MIT (scripts)",
+  "license": "CC-BY-SA-4.0 (content) + MIT (code)",
   "keywords": [
     "academic-publishing",
     "journal-recommender",

@@ -38,11 +38,13 @@ Under the following terms:
     permits.
 
 ================================================================================
-CODE (everything under the scripts/ directory)
+CODE (skills/journal-atlas/scripts/ and demo/)
 ================================================================================
 
-The code in this repository (Python scripts, automation tools, etc.) is
-licensed under the MIT License. See LICENSE-CODE for full text.
+The code in this repository (the Python scripts, and the website and its back
+end) is licensed under the MIT License. The pictures and the data files in
+demo/ that hold knowledge base content remain under CC BY-SA 4.0. See
+LICENSE-CODE for the exact scope and the full text.
 
 ================================================================================
 WHY CC BY-SA 4.0 (NOT CC BY-NC-SA)
