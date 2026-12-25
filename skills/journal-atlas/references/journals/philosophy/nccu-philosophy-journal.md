@@ -58,7 +58,7 @@
 |--------|--------|
 | **Schedule** | 2 issues a year (January and July) ([source](https://thinker.nccu.edu.tw/PageDoc?fid=11813), read 2026-12-21) |
 | **Articles per year (approx.)** | About 7 research articles a year (37 in 2021–2025, counted from the journal's contents pages) ([source](https://thinker.nccu.edu.tw/PagePublication?fid=7555), read 2026-12-21) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | Two calls are listed, on the many sides of idealism (多面向的觀念論) and on civic philosophy (公民哲學); neither page shows a deadline or conditions as text ([first call](https://thinker.nccu.edu.tw/PageDoc?fid=12017); [second call](https://thinker.nccu.edu.tw/PageDoc?fid=12018), read 2026-12-25) |
 
 ---
 
@@ -221,3 +221,4 @@
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special-issue calls listed on the journal's site added; their pages show no deadline as text. | @Zaious (AI-assisted) |

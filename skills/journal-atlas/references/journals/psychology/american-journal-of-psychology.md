@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind: the manuscript file should be free of author information ([source](http://www.press.uillinois.edu/journals/ajp.html), read 2026-12-18) |
+| **Type** | Double-blind if the author wishes it: authors who want it upload a title page separate from the manuscript, and the system removes nothing from the file ([source](https://press-ajp.scholasticahq.com/for-authors), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No |
 | **Typical R+R rounds** | *(pending)* |
@@ -277,3 +277,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule filled. | @Zaious (AI-assisted) |
+| 2026-12-25 | Review type: double-blind review is the author's choice, says the page for authors. | @Zaious (AI-assisted) |

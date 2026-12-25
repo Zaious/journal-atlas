@@ -455,6 +455,7 @@ def _ai_rule(summary):
     ("The journal allows AI use only for copy editing or proofing; use must be declared", "editing_only"),
     ("AI may be used only to polish the language of text the authors wrote themselves", "editing_only"),
     ("Content created by generative AI is discouraged unless part of the methods", "limited"),
+    ("The editors reserve the right not to go on with a manuscript that uses AI too extensively", "limited"),
     ("AI use must be disclosed in the methods section", None),
     ("Authors may use AI tools to support them. Older copy (2024): AI should be used only to improve readability", None)])
 def test_what_a_policy_says_about_drafting(summary, rule):

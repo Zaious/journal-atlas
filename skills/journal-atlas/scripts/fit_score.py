@@ -941,7 +941,7 @@ _AI_TEXT_LIMITED = re.compile(
     r"(?:without|not) (?:rigorous|proper) revision|without rigorous|unrevised AI|raw AI output|"
     r"may not be used to draft papers[^.;]{0,80}from a prompt|substantial portions of (?:the )?text|substitutive AI writing|write entire manuscripts|writing a first draft|"
     r"generating (?:primary manuscript text|manuscript sections)|AI-generated text[^.;]{0,60}not allowed unless|"
-    r"substantially written by generative AI|text is mostly made by AI|"
+    r"substantially written by generative AI|uses AI too extensively|text is mostly made by AI|"
     r"text, figures or images made by AI tools cannot be used without|"
     r"In the writing, AI may only improve|may not write the whole paper|"
     r"entirely (?:developed or )?written by (?:AI|generative AI)|"

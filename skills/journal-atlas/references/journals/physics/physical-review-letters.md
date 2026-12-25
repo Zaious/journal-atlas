@@ -101,6 +101,8 @@
 |--------|--------|
 | **Model** | Hybrid: authors can pay an APC for immediate open access under CC BY 4.0 ([source](https://journals.aps.org/prl/about), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 4,140 (2026 APC, hybrid open access option) ([source](https://journals.aps.org/authors/apcs), read 2026-12-19) |
+| **Optional page charge** | USD 830 for a Letter, USD 310 for a Comment or Reply; voluntary, not required to publish under the subscription model ([source](https://journals.aps.org/prl/authors), read 2026-12-25) |
+| **Colour in print** | USD 1,090 for the first figure and USD 595 for each further one, only if the author asks for it; colour online is free ([source](https://journals.aps.org/prl/authors), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -252,3 +254,4 @@ PRL has a reputation for thorough review from expert referees — third-party (c
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-25 | Voluntary page charge and the price of colour in print added. | @Zaious (AI-assisted) |

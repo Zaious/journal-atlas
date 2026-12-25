@@ -7,7 +7,7 @@
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
-> **Publication status:** Uncertain — the last issue from its publisher, NCTE, is December 2026 (78.2), and no publisher after it is named; new authors are sent to an interest form ([source](https://cccc.ncte.org/cccc/ccc), read 2026-12-22).
+> **Publication status:** Uncertain — the last issue from its publisher, NCTE, is December 2026 (78.2), and no publisher after it is named; new authors are sent to an interest form, and authors of papers already submitted are asked to complete a form by 31 January 2027 ([source](https://cccc.ncte.org/cccc/ccc), read 2026-12-25). NCTE reports talks with presses that could take the journal over, and its transition team has recommended issues for February and June 2027 ([source](https://cccc.ncte.org/cccc/transition-team), read 2026-12-25).
 
 ---
 
@@ -260,3 +260,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publication status added: future after the December 2026 issue is uncertain. | @Zaious (AI-assisted) |
+| 2026-12-25 | Status: form for papers already submitted (31 January 2027), talks with presses and the recommended 2027 issues added. | @Zaious (AI-assisted) |
