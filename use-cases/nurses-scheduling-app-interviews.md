@@ -5,7 +5,7 @@
 > **Date**: 2026-12-25 (run again after the entries and the scoring changed; first written 2026-12-22)
 > **Field**: hci (next to health care)
 > **Status of the paper**: Invented for this page. Nobody wrote it or submitted it.
-> **Status of the results**: Taken from the scripts and the entries on that date, at commit `04790dc1`. This is a walkthrough, not a recorded conversation; later versions of the entries and of the scoring will give other results.
+> **Status of the results**: Taken from the scripts and the entries on that date, at commit `45cef169`. This is a walkthrough, not a recorded conversation; later versions of the entries and of the scoring will give other results.
 
 An author has a short qualitative paper and no money for publication fees. This page follows the choice through three changes: immediate open access becomes a requirement, a first journal says no, and the author asks about a field where the knowledge base holds only three journals.
 
@@ -42,23 +42,25 @@ python scripts/fit_score.py \
     --methodology qualitative --word-count 7000 --apc-budget 0
 ```
 
-739 of the 893 entries pass, and 43 of those have a matching topic. Before the list, the script prints a warning:
+738 of the 893 entries pass, and 43 of those have a matching topic. Before the list, the script prints a warning:
 
 > WARNING: the entries searched do not cover the subject well. Venues that publish much on each topic: "Mobile Health and mHealth Applications" (2), "Electronic Health Records Systems" (1), "Healthcare Technology and Patient Monitoring" (1). Treat the first places as leads and not as recommendations.
 
-So the knowledge base knows the technology half of this paper much better than the health half. No venue in the list matches more than two of the five topics. Among the venues that the budget covers, those that match two come before those that match one, even where their score is lower.
+So the knowledge base knows the technology half of this paper much better than the health half. No venue in the list matches more than two of the five topics. Among the venues that the budget covers, those that match little of the subject come later, even where their score is higher. The strengths of the matches are added up for this, so two weak matches do not beat a strong one.
 
 Three of the first ten are journals with a route without an open access fee and enough recorded facts to discuss, as leads:
 
 | | Human-Computer Interaction | Interacting with Computers | International Journal of Human-Computer Studies |
 |---|---|---|---|
-| Place in the list | 3 | 6 | 9 |
+| Place in the list | 3 | 5 | 8 |
 | Matching topics (articles) | Usability 228, Human-Technology Interaction 187 (all years) | Human-Technology Interaction 42, Usability 21 (of 235, 2021–2025) | Human-Technology Interaction 46, Usability 29 (of 625, 2021–2025) |
 | Length | No limit stated | 7,000–12,000 words recommended for a long paper | No limit stated |
-| Cost without open access | $0; submission fee not recorded | $0; submission fee not recorded | $0; submission fee not recorded |
+| Cost without open access | Usually free: the entry says so | Usually free: no charge is recorded | Usually free: the entry says so |
 | Fee for open access | USD 4,536 | GBP 3,142 | USD 3,000 |
 | Peer review | Single-anonymous | Double-anonymized | Single anonymized |
 | First answer | 12 days (average) | Three to five months for a reply | 25 days |
+
+For all three the script adds that nothing records whether there is a submission fee, so that is one thing to look up.
 
 What stands above them needs a check first. For the journal in first place, the *International Journal of Mobile Human Computer Interaction*, the entry lists an open access fee but not whether open access is optional, so the script prints "unknown" for the cost and says to check it. Two conference series in places 2 and 4 have no cost recorded at all.
 
@@ -100,7 +102,7 @@ None of the three entries has a fallback chain yet, and the honest answer says s
 
 The knowledge base has three nursing titles: *Journal of Advanced Nursing*, *International Journal of Nursing Studies*, and one on psychosocial and mental health nursing. It has none on nursing informatics.
 
-The first list did not bring them up, because the paper was described only with technology and health-record topics. With two more names, "Nursing Roles and Practices" and "Nursing education and management", the first two come in at places 4 and 5:
+The first list did not bring them up, because the paper was described only with technology and health-record topics. With two more names, "Nursing Roles and Practices" and "Nursing education and management", the first two come in at places 3 and 11:
 
 | | Journal of Advanced Nursing | International Journal of Nursing Studies |
 |---|---|---|
@@ -117,7 +119,7 @@ That is a lead, not a ranking of the field. Two general journals cannot show wha
 
 ## Key takeaways
 
-- **The budget decides early.** A budget of zero removed 80 venues, 36 of them for a charge that is owed without open access too, such as a submission fee. Two of the best-known names stay, but behind every venue on the subject that the budget covers.
+- **The budget decides early.** A budget of zero removed 81 venues, 37 of them for a charge that is owed without open access too, such as a submission fee. Two of the best-known names stay, but behind every venue on the subject that the budget covers.
 - **Read the warning before the list.** The first places can look like an answer when the entries hardly cover half of the subject.
 - **The topic words decide what is seen.** Two nursing topics brought in two journals that the first description had missed.
 - **Free to publish and open at once are two questions.** A subscription journal can satisfy the first and fail the second.

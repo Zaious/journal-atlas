@@ -83,8 +83,10 @@ Since 2026-12-25 three more rules decide the order among the venues that match, 
 whatever their scores, and in this order. For a paper that is not in English, venues
 known to take its language come before those whose languages nobody has checked. A
 venue that fits the budget only with an agreement or a waiver comes after those that
-fit it anyway. With three topics or more, a venue that matches only one comes after
-those that match more. And when few venues publish much on a topic, the script prints a
+fit it anyway. With several topics, a venue that matches little of the subject comes
+after those that match more of it. The strengths of its matches are added up, not
+counted: one strong match, or two weak ones, weigh less than two good ones
+([the test](status/TOPIC_SHARE_2026-12.md#papers-with-several-topics-2026-12-25)). And when few venues publish much on a topic, the script prints a
 warning before the list: the first places are then leads, not recommendations.
 
 **Philosophy as an example: <!--n:philosophy-->145<!--/n--> entries, none human-verified.** It is the
