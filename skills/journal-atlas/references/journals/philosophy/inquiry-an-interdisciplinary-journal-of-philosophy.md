@@ -84,7 +84,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | None found. The instructions snapshot of 2025-06-30 contains no wording on artificial intelligence or generative tools (searched; 0 matches), so no journal-level override is shown, though the snapshot may predate one; the Taylor & Francis publisher policy is used |
 | **Explicit permission gate?** | No prior-permission step; a disclosure statement is required |
-| **Leniency (1-5)** | 2 |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | Taylor & Francis publisher policy (https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/, read 2026-11-23 through a page summary): authors must state whether and how generative AI was used, naming tool and version, and confirm they checked originality and accuracy. Not allowed: AI writing a first draft of a manuscript or any section, AI creating or concluding the argument of an article, AI conducting a whole literature review or producing a whole reference list, and AI generating or manipulating research data or interview content. Allowed with disclosure: language editing (spelling, grammar, formatting, flow), suggesting references that the author verifies, idea generation, visualising data. Correction to the previous version: it rated leniency 3 and described AI as allowed for idea generation and language; the policy also forbids AI drafting and AI-built arguments, which weighs heavily for an argument-driven philosophy journal, so leniency is lowered to 2 |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/ |
 
@@ -317,3 +317,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the reason for the leniency number is worded as in the other entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |

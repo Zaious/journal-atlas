@@ -81,7 +81,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Publisher-wide (Wiley): authors must disclose the use of AI technologies when submitting to a Wiley journal ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or open access under a Creative Commons licence ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448309/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,990 / GBP 2,690 / EUR 3,320 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,990 / GBP 2,690 / EUR 3,320 if open access is chosen, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -202,7 +202,7 @@
 
 **AI-research finding (policy):** No AI policy page specific to BJSP could be found (the Wiley journal author-guidelines page returned a 402 paywall, unreadable to a direct page read), so Wiley's publisher-level general Generative AI Policy is used instead and marked as publisher-level rather than journal-specific. Wiley policy: AI/LLMs may not be listed as author or co-author; if generative AI is used to help write manuscript content, the tool and manner of use must be disclosed in Methods or Acknowledgements; pure grammar/spelling check tools fall outside disclosure; reviewers and editors are prohibited from uploading all or part of a manuscript to generative AI tools such as ChatGPT (confidentiality policy). Because conditional use is allowed but disclosure is required, and it is not completely banned, leniency is rated 3 (middle value); gate=conditional (disclosure required, no prior permission needed).
 
-**AI-research finding (positioning — what the journal accepts now):** Recent (2025) calls for papers show the themes the editorial office is currently actively soliciting include: (1) the special issue "Contact seeking, contact avoidance and the enduring challenge of segregation" (contact seeking/avoidance and ethnic segregation), abstracts due 2025-03-31, full papers due 2025-09-30; (2) the BPS cross-journal collection "Psychological Perspectives on Climate Adaptation and Resilience" (psychological perspectives on climate adaptation and resilience), abstracts due 2025-12-15, full papers due 2026-04-30; (3) the standing Open Science / Registered Reports call (including preregistration of qualitative research). The journal positions itself as international basic and applied social psychology research, covering themes such as social cognition, attitudes, group processes, social influence, intergroup relations, self and identity, nonverbal communication, affect/emotion, language and discourse, and accepts both quantitative and qualitative methods.
+**AI-research finding (positioning — what the journal accepts now):** Calls for papers of 2025, with the deadlines of the first two now passed, show themes the editorial office asked for: (1) the special issue "Contact seeking, contact avoidance and the enduring challenge of segregation" (contact seeking/avoidance and ethnic segregation), abstracts due 2025-03-31, full papers due 2025-09-30; (2) the BPS cross-journal collection "Psychological Perspectives on Climate Adaptation and Resilience" (psychological perspectives on climate adaptation and resilience), abstracts due 2025-12-15, full papers due 2026-04-30; (3) the standing Open Science / Registered Reports call (including preregistration of qualitative research). The journal positions itself as international basic and applied social psychology research, covering themes such as social cognition, attitudes, group processes, social influence, intergroup relations, self and identity, nonverbal communication, affect/emotion, language and discourse, and accepts both quantitative and qualitative methods.
 
 **AI-research finding (experiential):** The only case in the SciRev sample with a recorded outcome is "accepted after 11 weeks", with an overall manuscript handling satisfaction score of 4.0/5.0 (very good), but the sample is only 3 reviews, not enough to infer the acceptance rate of the population; the "submission experience shared by authors in the same field" field on the letpub page actually shows 0 entries, so the site has no real first-hand experience sharing for BJSP.
 
@@ -269,3 +269,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked; publisher's AI image rule corrected. | @Zaious (AI-assisted) |

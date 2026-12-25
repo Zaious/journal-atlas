@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | 1 open call for papers: The Right Hemisphere in Language (31 December 2026). A standing call invites proposals from guest editors until 31 December 2027 ([source](https://www.sciencedirect.com/journal/brain-and-language/about/call-for-papers), read 2026-12-22) |
+| **Special issues?** | On 2026-12-22 the page listed 1 open call for papers: The Right Hemisphere in Language (31 December 2026). A standing call invites proposals from guest editors until 31 December 2027 ([source](https://www.sciencedirect.com/journal/brain-and-language/about/call-for-papers), read 2026-12-22) |
 
 ---
 
@@ -82,7 +82,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The guide carries the publisher's text: AI tools may support the work under human control; their use in preparing the manuscript must be declared at first submission in a section before the reference list; AI tools cannot be authors; AI may not create or alter primary research images. Basic grammar, spelling and reference tools need no statement ([source 1](https://www.sciencedirect.com/journal/brain-and-language/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Summary** | The guide carries the publisher's text: AI tools may support the work under human control; their use in preparing the manuscript must be declared at first submission in a section before the reference list; AI tools cannot be authors; AI may not create or alter primary research images. Basic grammar, spelling and reference tools need no statement ([source 1](https://www.sciencedirect.com/journal/brain-and-language/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.sciencedirect.com/journal/brain-and-language/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -234,3 +234,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | Year-end deadline worded with the date the page was read; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

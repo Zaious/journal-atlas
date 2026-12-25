@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15566978/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,690 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15566978/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,050 / GBP 2,030 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,690 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15566978/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,050 / GBP 2,030 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,10 +114,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Manuscripts 20 to 25 double-spaced pages in all, with references, tables and appendices; brief reports 3,500 words (15 pages) with references, tables and figures, title page and abstract not counted ([source](https://acesonline.net/ces-guidelines-for-authors/), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words, by the association's update page ([source](https://acesonline.net/counselor-education-and-supervision-journal-update/), read 2026-12-25); its guidelines page still says 50 words ([source](https://acesonline.net/ces-guidelines-for-authors/), read 2026-12-25) |
+| **Reference limit** | Brief reports: at most 20 citations ([source](https://acesonline.net/ces-guidelines-for-authors/), read 2026-12-25) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 
@@ -168,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** Manuscripts must be fully anonymized (no author-identifying citations, metadata, or affiliations) for blind review; policy/practice and quantitative pieces ~20-25 pages, qualitative/mixed-methods ~25-30 (max 35) pages; Brief Reports capped at 3,500 words; APA Journal Article Reporting Standards (JARS) compliance expected per the 2026 submission-guidance update.
+- **Framing requirement noted by AI research:** Manuscripts must be fully anonymized (no author-identifying citations, metadata, or affiliations) for blind review; length limits are in the Format table; an earlier note also gave ~25-30 pages (at most 35) for qualitative and mixed-methods papers, which the association's two pages do not mention; APA Journal Article Reporting Standards (JARS) compliance expected per the 2026 submission-guidance update.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -268,3 +268,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,630 to USD 3,190; open access model filled; the journal's own AI rule added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; length limits filled from the association's pages. | @Zaious (AI-assisted) |

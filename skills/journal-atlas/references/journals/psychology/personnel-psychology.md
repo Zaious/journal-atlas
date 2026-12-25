@@ -81,9 +81,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's own: if AI has been used to substantially edit, develop or translate any part of the manuscript, its use must be described transparently and declared in accordance with Wiley's guidance ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
+| **Summary** | The publisher's text, printed on the journal's author page: if AI has been used to substantially edit, develop or translate any part of the manuscript, its use must be described transparently and declared in accordance with Wiley's guidance ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html |
 ### Preprint Policy
 
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: a subscription journal with an open access publication option ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,130 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,570 / GBP 2,380 / EUR 2,980 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,130 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,570 / GBP 2,380 / EUR 2,980 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -215,8 +215,6 @@
 - https://scirev.org/journal/personnel-psychology/
 
 **Fields no evidence was found for:**
-- **ai_policy.summary/gate**: the Wiley journal-specific page (onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html) returned HTTP 402, so it could not be directly verified whether this journal has special AI clauses; only Wiley's publisher-wide policy PDF could be cited, so signal_quality is lowered to 2.
-- **preprint.allowed**: same as above, forauthors.html returned 402 and could not be fetched; the original text of a preprint page specific to this journal was not found, there is only indirect inference from second-hand websites, with no official original text quoted directly, so it is left as an uncertain description rather than a clear yes/no.
 - **experiential.desk_reject_pct**: this field is marked n/a on SciRev (not filled in by the editors), LetPub provides no specific rejection rate figure, and no thread was matched on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit, so it is left blank.
 - **experiential.acceptance_note (overall acceptance rate)**: no credible official or community overall acceptance rate figure was found; the '4%' figure circulating online was checked (Editage, manusights pages) and does not actually appear there; it is judged to be an AI summary hallucination, so it is not adopted and is left blank.
 - **experiential.reviewer_culture**: only 1 SciRev review mentions reviewing style, and searches of 小木虫 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia matched no discussion dedicated to this journal; the sample is too small to draw a conclusion, so it is marked low reliability.
@@ -270,3 +268,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,750; preprint rule sourced. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; AI policy row brought in line with its summary; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |

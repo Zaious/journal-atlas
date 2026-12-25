@@ -241,3 +241,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

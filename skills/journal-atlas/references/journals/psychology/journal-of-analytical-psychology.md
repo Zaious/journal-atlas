@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([Sage](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22); Wiley's price file of 17 December 2026 still names this journal, with USD 3,300 / GBP 2,220 / EUR 2,760 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([Sage](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22); Wiley's price file of 23 December 2026 still names this journal, with USD 3,300 / GBP 2,220 / EUR 2,760 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -257,3 +257,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; online ISSN corrected (the old number fails its check digit). | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal moves from Wiley to Sage in January 2027: publisher, links, review type, AI and preprint rules and limits now follow its instructions at Sage; manuscripts posted as preprints are not accepted; open access fee corrected from USD 3,140 to USD 3,910; open access model filled. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

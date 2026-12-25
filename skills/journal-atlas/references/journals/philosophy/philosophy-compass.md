@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: standard copyright agreement or open access under a Creative Commons licence, at the author's choice ([source](https://compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 if the open access option is selected (journal page); the Wiley APC list (updated 12 October 2026) gives USD 3,040 / GBP 2,020 / EUR 2,520 ([journal](https://compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/fundedaccess.html); [Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 if open access is chosen ([source](https://compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/fundedaccess.html), read 2026-12-18); the publisher's price file of 23 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,520 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -249,3 +249,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

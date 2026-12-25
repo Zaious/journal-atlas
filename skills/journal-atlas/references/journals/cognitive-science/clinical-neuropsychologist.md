@@ -77,7 +77,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | No dedicated "AI Policy" section, but TCN's own Instructions for Authors (footer-dated "Updated 22nd June 2026") includes a journal-level submission-checklist item: "Declaration of generative AI use... a statement disclosing whether and how generative AI has been used." Substance follows the Taylor & Francis group-wide AI policy; this is a required journal-level touchpoint, not a separate expanded overlay (verified 2026-07-20 via direct primary-source fetch, bypassing the earlier 403 block). |
 | **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 2 (conditional/disclosure-gated — Generative AI use is permitted but T&F's group policy requires disclosure for *any* use, full tool name + version + reason, with no exemption for minor edits e.g. copyediting; AI cannot be listed as author) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | Publisher-wide (Taylor & Francis): a Declaration of generative AI use statement is required, disclosing whether and how generative AI was used in the research and manuscript preparation ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/ |
 
@@ -106,7 +106,7 @@
 |--------|--------|
 | **Article types accepted** | Research, Brief Reports, Case Reports, Reviews, Position Papers |
 | **Word limit** | No word limits for papers ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ntcn20), read 2026-12-19) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | Conflict, unresolved: the row above says papers have no word limit, while an earlier version of this row said "Soft (extensions possible)" without a source. The instructions refuse automated reading, so check them |
 | **Abstract limit** | Structured abstract of 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ntcn20), read 2026-12-19) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
@@ -265,3 +265,5 @@
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the reason for the leniency number is worded as in the other entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit: the two rows that disagreed now say so. | @Zaious (AI-assisted) |

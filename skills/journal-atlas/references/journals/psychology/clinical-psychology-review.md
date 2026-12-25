@@ -81,9 +81,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
-| **Explicit permission gate?** | No outright pre-approval gate — conditional/disclosure-based: text-generation AI use is permitted subject to mandatory author disclosure; AI-generated/altered images are prohibited outright |
+| **Explicit permission gate?** | No outright pre-approval gate — conditional/disclosure-based: text-generation AI use is permitted subject to mandatory author disclosure; images by type under the publisher's policy: explanatory images such as flow charts allowed, disclosed in the caption and the declaration; data visualizations only when derived from the underlying data by reproducible methods, described in Methods; primary research images not allowed; general-purpose image tools not for graphical abstracts; cover art only with prior permission ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Elsevier): declare AI use, naming the tool and the reason, in a declaration before the references ([source](https://researcheracademy.elsevier.com/uploads/2026-06/genai_factsheet_authors_v1_updated-1.pdf), read 2026-12-18) |
+| **Summary** | Publisher-wide (Elsevier): declare AI use, naming the tool and the reason, in a declaration before the references ([source](https://researcheracademy.elsevier.com/uploads/2026-06/genai_factsheet_authors_v1_updated-1.pdf), read 2026-12-18). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://researcheracademy.elsevier.com/uploads/2026-06/genai_factsheet_authors_v1_updated-1.pdf |
 ### Preprint Policy
 
@@ -211,7 +211,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** This is Elsevier's publisher-wide policy (not a journal-specific page): authors may use generative AI to help improve language/readability, with human oversight and review of the results; AI may not be listed as author/co-author. Reviewers and editors are currently prohibited from using generative AI tools (such as ChatGPT) in peer review and manuscript evaluation, to protect authors' rights and research confidentiality; Elsevier says it is evaluating compliant tools and may revise this in the future. No AI policy page specific to Clinical Psychology Review (differing from the publisher policy) was found; judged to follow Elsevier's general policy.
+**AI-research finding (policy):** This is Elsevier's publisher-wide policy (not a journal-specific page): authors may use generative AI to help improve language/readability, with human oversight and review of the results; AI may not be listed as author/co-author. Reviewers may not upload a manuscript into an AI tool; they may use private AI tools only in a supportive capacity and must disclose it in the review report (publisher's policy, read 2026-12-25). No AI policy page specific to Clinical Psychology Review (differing from the publisher policy) was found; judged to follow Elsevier's general policy.
 
 **AI-research finding (positioning — what the journal accepts now):** The journal accepts only review manuscripts (review-format only), focused on clinical psychological disorders, interventions, assessment or treatment outcomes; it does not accept original empirical research, case reports, commentaries, or health psychology/positive psychology/basic research manuscripts without clinical application. It requires the review question, clinical significance and systematic method to be clearly stated at the start of the article.
 
@@ -279,3 +279,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI image rule restated by image type from the publisher's current policy; reviewer AI rule updated from the same page; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

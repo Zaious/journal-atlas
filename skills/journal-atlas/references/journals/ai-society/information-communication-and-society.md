@@ -85,7 +85,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | Partly. The live instructions' checklist asks for a 'Declaration of generative AI use' statement saying whether and how generative AI was used, and, if not used, saying so (suggested wording given), and refers to the publisher's AI guidance for permitted scenarios (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). The permitted-use rules themselves are the Taylor & Francis publisher-wide policy; the 2022 archive copy predated any AI rule. |
 | **Explicit permission gate?** | conditional — disclosure is required for article submissions. |
-| **Leniency (1-5)** | 3 (this atlas's own scale: use is allowed for ideas, copyediting, translation, literature classification and coding help, with a mandatory disclosure statement; replacing core author responsibilities is not allowed) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | Taylor & Francis (policy page archive 2026-11-20) supports responsible use for idea exploration, copyediting, language improvement and translation, literature classification and coding assistance; authors must acknowledge any use with the tool's full name and version, how it was used and why, in a specific disclosure statement; AI tools must not be listed as authors; authors stay accountable for content and references. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20 (journal checklist item); https://web.archive.org/web/20261120051400/https://taylorandfrancis.com/our-policies/ai-policy/ (publisher policy) |
 
@@ -241,12 +241,12 @@
 | **Independent scholar friendliness** | No affiliation requirement stated; the affiliation listed is the one where the research was conducted (live instructions, read in a real browser on 2026-11-24). One associate editor/Reviews Editor is listed as an independent scholar on the live board page (https://www.tandfonline.com/journals/rics20/about-this-journal). |
 | **Data transparency requirement** | Stricter than the 2022 copy said: the live instructions require a data availability statement ('Authors are required to provide a data availability statement') and the journal applies the Taylor & Francis share-upon-reasonable-request data sharing policy: authors agree to make data and materials available upon reasonable request, with data shared only where ethically appropriate; authors cite any data sets referenced and say at submission whether a data set exists (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). The 2022 copy described the Basic Data Sharing Policy (encouraged, not mandated); that is superseded. |
 | **OPSEC compatibility** | Double-anonymized; the live instructions warn that anonymity cannot be guaranteed if an earlier version is on a preprint server (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). |
-| **Fees and OA** | No submission, publication or page fee on the live instructions, with a colour-in-print charge (GBP 300 per figure); hybrid Open Select with an APC for open access, amount not readable (https://www.tandfonline.com/journals/rics20/about-this-journal, https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). |
+| **Fees and OA** | No submission, publication or page fee on the live instructions, with a colour-in-print charge (GBP 300 per figure); hybrid Open Select with an APC of USD 4,536 plus taxes if open access is chosen, see Open Access (https://www.tandfonline.com/journals/rics20/about-this-journal, https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). |
 | **Competing interests** | A disclosure statement of financial and non-financial interests is part of the required items (live instructions, read in a real browser on 2026-11-24). |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (aims, metrics, board, open access and instructions for authors read live in a real browser on 2026-11-24; the APC amount stayed unreadable and the live page does not show the issue count); soft-metadata counts 2/5 (Crossref counts over titles only, 0% abstract coverage, so methods and topics are understated); experiential 2/5 (the journal's own speed and acceptance averages, plus Crossref received and accepted dates for 1013 records; no SciRev or LetPub data and no first-hand reports).
+**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (aims, metrics, board, open access and instructions for authors read live in a real browser on 2026-11-24; the APC amount was read later, on 2026-12-23, and the live page does not show the issue count); soft-metadata counts 2/5 (Crossref counts over titles only, 0% abstract coverage, so methods and topics are understated); experiential 2/5 (the journal's own speed and acceptance averages, plus Crossref received and accepted dates for 1013 records; no SciRev or LetPub data and no first-hand reports).
 
 **Method note:** the live OpenAlex API was out of budget on 2026-11-23 (HTTP 429, daily budget used). All counts therefore use Crossref-deposited records, not OpenAlex, and Crossref holds no abstracts for this journal, so keyword counts cover titles only. The spine snapshot of 2026-07-13 supplies the OpenAlex-derived metrics and topics. Counts come from regex matching and some patterns are broad (for example "platform", "politic", "data", "participation").
 
@@ -262,11 +262,11 @@
 - SciRev: no page for the journal (HTTP 404)
 
 **Fields deliberately left blank, and why:**
-- **Founded, transferable or cascade, R+R rounds, reviewer-report publication, APC amount, abstract-based first-person use, issue count:** not stated on the live pages read, or no abstracts exist in Crossref.
+- **Founded, transferable or cascade, R+R rounds, reviewer-report publication, abstract-based first-person use, issue count:** not stated on the live pages read, or no abstracts exist in Crossref.
 - **Impact factor, CiteScore, quartile:** paywalled; the journal page shows them but they are not copied here.
 - **Reviewer culture:** no first-hand source found.
 
-**Unreadable pages:** the live instructions (https://www.tandfonline.com/action/authorSubmission?journalCode=rics20&page=instructions returned 403 to the earlier tool) and the about page were read in a real browser on 2026-11-24 and no longer count as unreadable; the 2022-01-20 archive copy is now only the older reading. Still not read: T&F's interactive open-access cost finder (it loads without results unless its form is used) and the sharing-your-work pages. No separate instructions-for-authors or editorial-board URL was needed, because the about page carries both.
+**Unreadable pages:** the live instructions (https://www.tandfonline.com/action/authorSubmission?journalCode=rics20&page=instructions returned 403 to the earlier tool) and the about page were read in a real browser on 2026-11-24 and no longer count as unreadable; the 2022-01-20 archive copy is now only the older reading. T&F's interactive open-access cost finder, which loads without results unless its form is used, was read later, on 2026-12-23. Still not read: the sharing-your-work pages. No separate instructions-for-authors or editorial-board URL was needed, because the about page carries both.
 
 **Cross-language and experiential checks performed:**
 - SciRev: two guessed addresses for the journal both returned HTTP 404; 0 reviews located.
@@ -293,7 +293,7 @@
 
 - Time: the journal reports 114 days on average to a first post-review decision (live page, read in a real browser on 2026-11-24); Crossref dates show a median of 245 days from receipt to acceptance (n=1013), and 281 days for papers accepted in 2025 (Review Cycle Time).
 - A 250-word abstract, a generative-AI declaration (including a statement when none was used), an ethics-approval statement in the Methods for research on humans, and a data availability statement (Format; AI Policy; Practical Concerns).
-- Open access is a paid option; the amount was not read (Open Access).
+- Open access is a paid option: USD 4,536 plus taxes (Open Access).
 
 ### Best Suited For
 
@@ -331,3 +331,5 @@
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |

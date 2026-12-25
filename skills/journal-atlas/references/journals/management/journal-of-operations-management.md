@@ -242,3 +242,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Open access price from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee changed from USD 3,880 to USD 3,700, from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

@@ -83,8 +83,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Partly. The live instructions page (read in a real browser 2026-11-24) asks every submission to include a "Declaration of generative AI use": a statement disclosing whether and how generative AI was used in the research and manuscript preparation (https://www.tandfonline.com/action/authorSubmission?journalCode=tcus20&page=instructions). The 2022-02-18 copy predates this. The publisher-wide Taylor & Francis policy applies; that policy itself warns that some journals may restrict AI use beyond language improvement and tells authors to check the journal's instructions |
-| **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
-| **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
+| **Explicit permission gate?** | No gate found. Publisher-wide rule (Taylor & Francis), in two parts: generative AI may not be used to draft any part of the manuscript, not even a first draft; language editing, translation and other supporting uses are allowed with a mandatory disclosure statement ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use in a specific statement giving the tool name and version, how it was used and why. Text or code generation without rigorous revision, synthetic data standing in for missing data, and AI creation or manipulation of research outputs or images are not permitted. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
@@ -246,7 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal applies the Taylor & Francis Basic Data Sharing Policy: data sharing is encouraged, not required; authors are asked at submission whether a data set exists and for its identifier; data sets are not peer reviewed (archived instructions, 2022-02-18) |
 | **OPSEC compatibility** | The live instructions say single anonymous review (reviewers anonymous) and warn that a preprint removes any anonymity guarantee (https://www.tandfonline.com/action/authorSubmission?journalCode=tcus20&page=instructions, read 2026-11-24); the 2022-02-18 copy called the review double blind and asked for name and affiliation on the cover page. Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/) |
 | **AI use** | Disclosure statement required; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid; no submission or page charges on the non-OA route (archived instructions, 2022-02-18); APC for open access not read (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
+| **Open access and cost** | Hybrid; no submission or page charges on the non-OA route (archived instructions, 2022-02-18); open access costs USD 4,536 plus taxes (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
 | **Originality screening** | All submissions are screened for unoriginal material with Crossref similarity checking (archived instructions, 2022-02-18) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -272,7 +272,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, review times, reviewer culture, reviewer competence variance, quantitative bias: no first-hand source exists; SciRev has no reviews and LetPub 0 reviews (LetPub's displayed 24 weeks and 7% have no stated provenance).
-- APC, ethics-approval rule: the cost finder was not read, and the live instructions state no ethics rule in the passages read.
+- Ethics-approval rule: the live instructions state no ethics rule in the passages read.
 - Impact factor, quartile: paywalled, not stated by policy. OpenAlex topic table: added on 2026-11-25 from one works-API request (see Subject Density).
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
@@ -301,7 +301,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - **Time**: no verified turnaround figure exists (Review Cycle Time); plan on an unknown first-decision time.
 - **Abstract format**: the live instructions ask for an unstructured 200-word abstract (Format); the 2022-02-18 copy asked for a structured one, so older advice on the abstract format no longer applies.
-- **Open access cost**: green deposit of the accepted manuscript is subject to a typical 18-month embargo for social-science and humanities journals on the publisher page (Preprint Policy; not confirmed for this journal); gold open access carries an APC whose amount was not found (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript has the embargo given for this title under Preprint Policy; gold open access costs USD 4,536 plus taxes (Open Access).
 - **Anonymisation**: the live instructions say single anonymous review and warn that a preprint removes any anonymity guarantee (Peer Review, Practical Concerns; read 2026-11-24).
 
 ### Best Suited For
@@ -341,3 +341,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |

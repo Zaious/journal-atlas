@@ -2,7 +2,7 @@
 
 # ACM TheWebConf / WWW (International World Wide Web Conference)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -20,7 +20,7 @@
 | **ISSN (Online)** | *(N/A)* |
 | **Series ID** | ISBN 979-8-4007-2307-0 (WWW '26 proceedings) ([source](https://dl.acm.org/doi/10.1145/3774904), read 2026-12-19) |
 | **Founded** | 1994 |
-| **URL** | https://www2026.thewebconf.org/ |
+| **URL** | https://www2027.thewebconf.org/ |
 | **Author / Submission Guidelines** | https://www2027.thewebconf.org/research-track-papers/ |
 | **Society / Association** | International World Wide Web Conferences Steering Committee (IW3C2) + ACM SIGWEB |
 | **Submission Languages** | English ([archived copy](https://web.archive.org/web/20261207034133/https://www2026.thewebconf.org/calls/research-tracks.html) of 2026-12-07, read 2026-12-22) |
@@ -67,7 +67,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind; after the rebuttal, reviewers together with senior PC members and track chairs consider the authors' responses; reviewer count not stated (2026 research tracks) ([source](https://www2026.thewebconf.org/calls/research-tracks.html), read 2026-12-19) |
+| **Type** | Double-blind; reviewer count not stated (2027 research tracks) ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
 | **Typical R+R rounds** | Single decision |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
-| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide rate, read on the UMAP 2027 page; this conference's own page gives no 2027 figure yet |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 discounted rate); none when the corresponding author is at an ACM Open institution ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
 ---
@@ -202,11 +202,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | 2026 research tracks: abstract 30 September 2025; full paper 7 October 2025 ([source](https://www2026.thewebconf.org/calls/research-tracks.html), read 2026-12-19) |
+| **Submission deadline pattern** | 2027 research tracks: long papers abstract 18 October 2026, paper 25 October 2026; short papers abstract 9 November 2026, paper 16 November 2026 (AoE) ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
 | **Acceptance rate (recent year)** | 20% (676 of 3,370 submissions, WWW '26) ([source](https://dl.acm.org/doi/10.1145/3774904), read 2026-12-19) |
-| **Notification timeline** | ~12-14 weeks |
-| **Camera-ready deadline** | ~5-6 weeks |
-| **Rebuttal allowed?** | Yes: authors' rebuttal period 24 November – 1 December 2025 (2026 research tracks) ([source](https://www2026.thewebconf.org/calls/research-tracks.html), read 2026-12-19) |
+| **Notification timeline** | 10 weeks for long papers: 25 October 2026 to 4 January 2027 ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
+| **Camera-ready deadline** | 31 January 2027, about 4 weeks after notification ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
+| **Rebuttal allowed?** | Yes: rebuttal period 15–20 December 2026 (2027 research tracks) ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
 
 ### Program Committee
 
@@ -221,8 +221,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 8 pages as main paper, plus references and an optional appendix, up to 12 pages in total (2026 research tracks) ([source](https://www2026.thewebconf.org/calls/research-tracks.html), read 2026-12-19) |
-| **Page limit (camera-ready)** | 10 pages main |
+| **Page limit (submission)** | Long papers 8 pages as main paper, plus references and an optional appendix, up to 12 pages in total; short papers 4 pages, references and appendix included (2027 research tracks) ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
+| **Page limit (camera-ready)** | 12 pages, of which 8 are content pages (2027 research tracks) ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
 | **Format requirements** | ACM double-column WWW format |
 | **Supplementary material** | Allowed |
 | **Code / data sharing requirement** | Encouraged |
@@ -232,7 +232,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind (2026 research tracks) ([source](https://www2026.thewebconf.org/calls/research-tracks.html), read 2026-12-19) |
+| **Anonymization** | Double-blind (2027 research tracks) ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
 | **Author response (rebuttal)** | Author response |
 | **Discussion phase** | Yes |
 | **Re-submission policy** | New submission |
@@ -243,7 +243,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | Abstract 30 September 2025; full paper 7 October 2025 ([source](https://www2026.thewebconf.org/calls/research-tracks.html), read 2026-12-19) |  | 29 June – 3 July 2026 ([source](https://dl.acm.org/doi/10.1145/3774904), read 2026-12-19) | Dubai, United Arab Emirates ([source](https://dl.acm.org/doi/10.1145/3774904), read 2026-12-19) |
-| 2027 |  |  | 10–14 May 2027 ([source](https://www2026.thewebconf.org/), read 2026-12-19) | Dublin, Ireland ([source](https://www2026.thewebconf.org/), read 2026-12-19) |
+| 2027 | Long papers: abstract 18 October 2026, paper 25 October 2026; short papers: abstract 9 November 2026, paper 16 November 2026 ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) | 4 January 2027 ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) | 10–14 May 2027 (main conference 12–14 May) ([source](https://www2027.thewebconf.org/), read 2026-12-25) | Dublin, Ireland ([source](https://www2027.thewebconf.org/), read 2026-12-25) |
 
 ---
 
@@ -286,3 +286,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 2,012 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the site of The Web Conference 2027: deadlines, rebuttal, notification, page limits, open access price. | @Zaious (AI-assisted) |
