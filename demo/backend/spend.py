@@ -7,7 +7,10 @@ anything costs nothing and adds nothing; a call that was cut off before the API
 said what it used adds an estimate.
 
 A search is let in only when the most it can cost still fits (RESERVE), counting
-those still running, so the cap is not passed by the last ones. One day may use
+those still running, and that amount is reserved in the same step, so the cap is
+not passed by the last ones. How many are running is saved too: a search that a
+crash cut off is counted at its full reserve after the restart, because nobody
+will say what it used. One day may use
 at most DAY_SHARES times an even share of what the month has left: a busy day
 cannot end the month, and a quiet one is not wasted.
 
@@ -101,7 +104,7 @@ class Ledger:
         self._path = Path(path) if path else None
         self._lock = threading.Lock()
         self._holds: dict[int, float] = {}
-        self._next = 0
+        self._next = self._saved_holds = 0
         self._state = {"month": "", "usd": 0.0, "day": "", "day_usd": 0.0,
                        "per_search": first_guess, "least_left": None, "cap": cap}
         self._load()
@@ -115,6 +118,9 @@ class Ledger:
                 if not isinstance(raw[key], kind) or (kind is not str and not raw[key] >= 0):
                     raise ValueError(key)
                 self._state[key] = raw[key]
+            held = raw.get("held", 0)  # a file from before 2026-12-25 has none
+            if type(held) is not int or held < 0:
+                raise ValueError("held")
             # Only for the number on the page; a file from before they existed has none.
             if isinstance(raw.get("per_search"), (int, float)) and raw["per_search"] > 0:
                 self._state["per_search"] = raw["per_search"]
@@ -129,6 +135,10 @@ class Ledger:
             now = time.time()
             self._state.update(month=time.strftime("%Y-%m", time.gmtime(now)), usd=float(self.cap))
             self._path = None  # leave the damaged file for a person to look at
+            return
+        # The searches that were running when the process ended.
+        for key in ("usd", "day_usd"):
+            self._state[key] += held * self.reserve
 
     def _save(self) -> None:
         if not self._path:
@@ -136,8 +146,9 @@ class Ledger:
         try:
             self._path.parent.mkdir(parents=True, exist_ok=True)
             tmp = self._path.with_suffix(".tmp")
-            tmp.write_text(json.dumps(self._state), encoding="utf-8")
+            tmp.write_text(json.dumps({**self._state, "held": len(self._holds)}), encoding="utf-8")
             os.replace(tmp, self._path)
+            self._saved_holds = len(self._holds)
         except OSError as exc:
             print(f"warning: {self._path.name} was not saved: {type(exc).__name__}", file=sys.stderr)
 
@@ -163,9 +174,13 @@ class Ledger:
         return "day" if s["day_usd"] + held + self.reserve > max(today, self.reserve) else None
 
     def refusal(self, now: float | None = None) -> Refusal | None:
+        """Why no further search fits, or None. It reserves nothing."""
         now = time.time() if now is None else now
         with self._lock:
-            closed = self._closed(now)
+            return self._refusal(now)
+
+    def _refusal(self, now: float) -> Refusal | None:
+        closed = self._closed(now)
         if closed == "month":
             t = time.gmtime(now)
             end = calendar.timegm((t.tm_year + t.tm_mon // 12, t.tm_mon % 12 + 1, 1, 0, 0, 0))
@@ -176,17 +191,30 @@ class Ledger:
                            "The skill runs the same search in your own AI, with no such limit.", 86_400 - now % 86_400)
         return None
 
-    def hold(self, now: float | None = None) -> int:
+    def reserve_one(self, now: float | None = None) -> int | Refusal:
+        """Check that one more search fits and set its amount aside, in one step:
+        a token for release(), or why it does not fit."""
         now = time.time() if now is None else now
         with self._lock:
-            self._roll(now)
+            refusal = self._refusal(now)
+            if refusal is not None:
+                return refusal
             self._next += 1
             self._holds[self._next] = now
             return self._next
 
+    def save_holds(self) -> None:
+        """Before the first call of a search, so that a crash does not lose it.
+        Not in reserve_one(): a visitor over their own limit needs no write."""
+        with self._lock:
+            if self._saved_holds != len(self._holds):
+                self._save()
+
     def release(self, token: int) -> None:
         with self._lock:
             self._holds.pop(token, None)
+            if self._saved_holds != len(self._holds):
+                self._save()
 
     def add(self, usd: float, now: float | None = None) -> None:
         with self._lock:
@@ -223,13 +251,16 @@ class Ledger:
 
 
 class Tab:
-    """A provider for one search: what it uses goes into the ledger."""
+    """A provider for one search: what it uses goes into the ledger. `token` is
+    what reserve_one() gave; close() gives that amount back."""
 
-    def __init__(self, provider, ledger: Ledger) -> None:
+    def __init__(self, provider, ledger: Ledger, token: int | None = None) -> None:
         self._provider, self._ledger, self.usd = provider, ledger, 0.0
         # Only a provider that reports what it used is asked to.
         self._meter = {"meter": self._add} if getattr(provider, "metered", False) else {}
-        self._token = ledger.hold() if self._meter else None
+        self._token = token
+        if token is not None:
+            ledger.save_holds()
 
     def _add(self, model: str, used) -> None:
         usd = cost(model, used)

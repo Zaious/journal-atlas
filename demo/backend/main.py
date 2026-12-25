@@ -913,10 +913,10 @@ async def _closing(stream: AsyncIterator[str], state: dict, stage: str) -> Async
     yield _event("done", {"outcome": state["outcome"], **state.get("done", {})})
 
 
-async def sse_recommend(req: RecommendRequest) -> AsyncIterator[str]:
+async def sse_recommend(req: RecommendRequest, tab: spend.Tab | None = None) -> AsyncIterator[str]:
     """Run the pipeline and record, anonymously, how it ended."""
     state = {"outcome": "abandoned", "top_field": None}
-    tab = spend.Tab(PROVIDER, LEDGER)
+    tab = tab or spend.Tab(PROVIDER, LEDGER)
     try:
         async with contextlib.aclosing(_closing(_sse_recommend(req, state, tab), state, "searching")) as chunks:
             async for chunk in chunks:
@@ -1051,6 +1051,25 @@ SSE_HEADERS = {
     "Connection": "keep-alive",
 }
 
+
+class PaidStream(StreamingResponse):
+    """A stream that ends its tab however it ends. A generator's own `finally`
+    does not run when the visitor left before the first event was asked for."""
+
+    def __init__(self, content: AsyncIterator[str], tab: spend.Tab) -> None:
+        super().__init__(content, media_type="text/event-stream", headers=SSE_HEADERS)
+        self._content, self._tab = content, tab
+
+    async def __call__(self, scope, receive, send) -> None:
+        try:
+            await super().__call__(scope, receive, send)
+        finally:
+            try:
+                await self._content.aclose()
+            finally:
+                self._tab.close()
+
+
 def _paid_by(start: str):
     """The provider a search uses and the ledger its cost goes to."""
     if start == "calls" and CALLS_PROVIDER is not None:
@@ -1058,8 +1077,9 @@ def _paid_by(start: str):
     return PROVIDER, LEDGER
 
 
-def _rate_limited(request: Request, followup: bool = False, start: str = "paper") -> JSONResponse | None:
-    """429 with a plain explanation, or None to proceed.
+def _admit(request: Request, followup: bool = False, start: str = "paper") -> spend.Tab | JSONResponse:
+    """The tab of a search that may go on, its amount already reserved, or a 429
+    with a plain explanation. Whoever gets a tab has to close it.
 
     Returned as JSON rather than as an SSE `error` event because the refusal
     happens before the stream starts, and a 429 the browser can see is more
@@ -1067,10 +1087,12 @@ def _rate_limited(request: Request, followup: bool = False, start: str = "paper"
     """
     provider, ledger = _paid_by(start)
     # The money first: a search it refuses should not use up the visitor's own.
-    refusal = ledger.refusal() if getattr(provider, "metered", False) else None
-    refusal = refusal or LIMITER.check(ratelimit.client_key(request))
+    token = ledger.reserve_one() if getattr(provider, "metered", False) else None
+    refusal = token if isinstance(token, spend.Refusal) else LIMITER.check(ratelimit.client_key(request))
     if refusal is None:
-        return None
+        return spend.Tab(provider, ledger, token)
+    if isinstance(token, int):
+        ledger.release(token)
     if followup:
         USAGE.record_followup(refused=True)
     else:
@@ -1080,11 +1102,10 @@ def _rate_limited(request: Request, followup: bool = False, start: str = "paper"
 
 @app.post("/api/recommend")
 async def recommend(req: RecommendRequest, request: Request):
-    limited = _rate_limited(request, start=req.start)
-    if limited is not None:
-        return limited
-    return StreamingResponse(sse_recommend(req), media_type="text/event-stream",
-                             headers=SSE_HEADERS)
+    tab = _admit(request, start=req.start)
+    if isinstance(tab, JSONResponse):
+        return tab
+    return PaidStream(sse_recommend(req, tab), tab)
 
 
 # ---------- Calls for papers ----------
@@ -1101,11 +1122,10 @@ async def find_calls(req: CallsRequest, request: Request):
     It counts as one search. When the sentence cannot be read the page falls
     back to its filters, so every failure answers with a code and never with a
     list that looks like a result."""
-    limited = _rate_limited(request, start="calls")
-    if limited is not None:
-        return limited
+    tab = _admit(request, start="calls")
+    if isinstance(tab, JSONResponse):
+        return tab
     provider, ledger = _paid_by("calls")
-    tab = spend.Tab(provider, ledger)
     outcome = "error"
     try:
         if provider is None:
@@ -1161,9 +1181,8 @@ def build_followup_prompt(req: FollowupRequest) -> str:
     )
 
 
-async def sse_followup(req: FollowupRequest) -> AsyncIterator[str]:
+async def sse_followup(req: FollowupRequest, tab: spend.Tab) -> AsyncIterator[str]:
     state = {"outcome": "error"}
-    tab = spend.Tab(PROVIDER, LEDGER)
     try:
         async with contextlib.aclosing(_closing(_sse_followup(req, state, tab), state, "answering the follow-up")) as chunks:
             async for chunk in chunks:
@@ -1195,12 +1214,11 @@ async def _sse_followup(req: FollowupRequest, state: dict, tab: spend.Tab) -> As
 
 @app.post("/api/followup")
 async def followup(req: FollowupRequest, request: Request):
-    limited = _rate_limited(request, followup=True)
-    if limited is not None:
-        return limited
+    tab = _admit(request, followup=True)
+    if isinstance(tab, JSONResponse):
+        return tab
     USAGE.record_followup()
-    return StreamingResponse(sse_followup(req), media_type="text/event-stream",
-                             headers=SSE_HEADERS)
+    return PaidStream(sse_followup(req, tab), tab)
 
 
 # ---------- Coverage disclosure ----------
