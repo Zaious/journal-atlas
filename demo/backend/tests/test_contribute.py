@@ -24,6 +24,7 @@ import contribute  # noqa: E402
 import main  # noqa: E402
 import review_contributions  # noqa: E402
 
+GUIDE = Path(__file__).resolve().parents[2] / "DEPLOY_SERVER.md"
 UA = "Mozilla/5.0 UNIQUE-AGENT-7731"
 ADDR = "203.0.113.77"
 
@@ -367,8 +368,14 @@ def test_a_daily_purge_keeps_the_ninety_day_promise(tmp_path, monkeypatch):
 
 
 def test_the_deployment_guide_runs_the_purge_every_day():
-    guide = (Path(__file__).resolve().parents[2] / "DEPLOY_OUTPOST.md").read_text(encoding="utf-8")
-    assert re.search(r"^\d+ \d+ \* \* \* \S+ .*review_contributions\.py .*purge", guide, re.M)
+    assert re.search(r"^\d+ \d+ \* \* \* \S+ .*review_contributions\.py .*purge", GUIDE.read_text(encoding="utf-8"), re.M)
+
+
+def test_the_deployment_guide_names_only_example_machines():
+    text = GUIDE.read_text(encoding="utf-8")
+    assert set(re.findall(r"\b\d{1,3}(?:\.\d{1,3}){3}\b", text)) == {"127.0.0.1"}
+    assert set(re.findall(r"https?://([^/\s`)]+)", text)) == {"api.example.org", "www.example.org"}
+    assert not re.search(r"\b[A-Z]:[\\/]", text)
 
 
 def test_research_use_is_separate_optional_and_only_for_an_experience(contrib):
