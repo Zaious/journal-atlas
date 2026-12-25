@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes, on the page of the Association for Symbolic Logic |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is Cambridge University Press's general publisher-level AI ethics policy (not a journal-specific page): authors/reviewers/editors may use generative AI tools on condition of disclosure, but AI/LLMs may not be listed as authors, use must comply with originality and plagiarism rules, and authors are fully responsible for the accuracy of the content. A check of the author-instructions / journal-policies pages on this journal's (RSL) official site found no journal-specific AI clause, so the publisher's general rules apply; permissiveness is rated medium (3/5), and confidence is not high. |
-| **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **Summary** | Journal's own (Association for Symbolic Logic): AI tools cannot be listed as authors; any use of AI tools in research or preparation, help with translation, writing and editing included, must be fully acknowledged in the text where relevant, and generally in the acknowledgements. Standard word processing and translation programs are exempt ([source](https://aslonline.org/journals/rsl/), read 2026-12-25) |
+| **Source URL** | https://aslonline.org/journals/rsl/ |
 
 ### Preprint Policy
 
@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Counted in pages, not words: 25 pages for a first submission, up to 30 in revision; longer papers are considered but judged by higher standards, and the cover letter should explain the length ([source](https://aslonline.org/journals/rsl/), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 300 words ([source](https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -204,7 +204,7 @@
 - **peer_review.type**: Neither the journal's journal-policies page nor its instructions-for-peer-reviewers page (the latter 404) states whether review is single-blind/double-blind/open; it was only confirmed that the OPRS (Online Peer Review Service) submission platform is used, with no statement of the degree of anonymization.
 - **experiential.desk_reject_pct**: The SciRev page field shows n/a, and there is no supplementary data from cross-language forums, so it is left blank.
 - **experiential.reviewer_culture**: There is no text on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit/SciRev describing reviewer style or review culture; only 1 SciRev report mentions that 'one reviewer was unfamiliar with the field', too small a sample to summarise as a description of culture, so the field is not filled and it is recorded in acceptance_note as a single case instead.
-- **ai_policy.gate/leniency**: No AI policy page specific to this journal (RSL) was found, only Cambridge University Press's publisher-level 2023 generic AI ethics policy, not journal-specific, so signal_quality is only 2.
+- **ai_policy.gate**: the society's page asks for acknowledgement and names no permission step ([source](https://aslonline.org/journals/rsl/), read 2026-12-25)
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 (Muchong) muchong.com — searched submission threads related to "Review of Symbolic Logic" (Chinese title, translated), 0 substantive results related to this journal, only general forum entry pages
@@ -249,3 +249,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-25 | The society's own AI rule replaces the publisher's; page limit added. | @Zaious (AI-assisted) |

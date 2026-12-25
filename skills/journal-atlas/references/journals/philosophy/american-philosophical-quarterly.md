@@ -114,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | 2,000 to 7,000 words ([source](https://www.press.uillinois.edu/journals/?id=apq&tab=Submissions), read 2026-12-25) |
+| **Word limit** | 2,000 to 7,000 words; the page does not say whether notes and references count ([source](https://www.press.uillinois.edu/journals/?id=apq), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Fewer than 125 words; up to 5 keywords ([source](https://www.press.uillinois.edu/journals/?id=apq), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -248,3 +248,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | The journal's own AI rule added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit and abstract limit added from the journal's page. | @Zaious (AI-assisted) |

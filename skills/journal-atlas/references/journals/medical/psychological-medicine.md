@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 398 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | Two calls for papers are listed, on proteomics and on artificial intelligence ([source](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers), read 2026-12-22) |
+| **Special issues?** | Yes, two open calls, both with submissions due 28 February 2027: proteomics in psychiatry ([call](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers/proteomic-insights-for-psychiatry-biomarkers-mechanisms-and-clinical-translation)) and artificial intelligence in mental health ([call](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers/artificial-intelligence-in-mental-health-from-methods-to-clinical-impact)); listed on the journal's calls page ([source](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers), read 2026-12-25) |
 
 ---
 
@@ -82,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | The journal prints the Cambridge University Press policy in its instructions ([source](https://www.cambridge.org/core/journals/psychological-medicine/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of Cambridge University Press, scored the same in every entry that rests on it) |
 | **Summary** | Use of an AI tool to generate text or images, to translate, or to analyse material must be declared and described; basic spelling or language checking need not be. AI may not replace human judgement to the point that the author is no longer accountable, and cannot be an author ([source](https://www.cambridge.org/core/journals/psychological-medicine/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Source URL** | https://www.cambridge.org/core/journals/psychological-medicine/information/author-instructions/preparing-your-materials |
 
@@ -235,3 +235,5 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Deadlines of the two open special issues added from their own pages. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

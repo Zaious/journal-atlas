@@ -105,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
 | **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
+| **Over-length page charge** | USD 175 for each page over 12 in the final version of a regular paper, over 14 for a survey paper, over 3 for a communication; it applies with or without open access ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | Limit in pages: a first submission should be at most 18 pages ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-22) |
+| **Word limit** | Limit in pages: a first submission of a regular or survey paper at most 18 pages, the final version at most 20; a communication at most 4 ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-25). Pages over a lower number are charged (see Open Access) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -268,3 +269,4 @@ SciRev shows a review report quality rating of 4.5/5.0, review comment difficult
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own AI rule added; word limit added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open. | @Zaious (AI-assisted) |
+| 2026-12-25 | Mandatory charge for over-length pages added; page limits of the final version added. | @Zaious (AI-assisted) |

@@ -82,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
+| **Leniency (1-5)** | 1 (generative AI may not contribute to the content or the citations) |
 | **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content, style, or citations of manuscripts submitted to ACPQ; any other use of AI tools must be disclosed to the editors at submission ([source](https://www.pdcnet.org/acpq/Submission-Guidelines), read 2026-12-18) |
 | **Source URL** | https://www.pdcnet.org/acpq/Submission-Guidelines |
 
@@ -252,3 +252,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to 1, the score for a ban on generative AI in the manuscript. | @Zaious (AI-assisted) |

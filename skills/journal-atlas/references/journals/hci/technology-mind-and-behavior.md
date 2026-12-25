@@ -83,8 +83,8 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 4 |
-| **Summary** | This is an APA society-wide uniform policy (not set by the journal): use of generative AI is allowed for literature search, translation/editing, code and data analysis, and content drafting, but disclosure of the tool name, manner and extent of use in Methods/Author Note is mandatory, with a software citation; authors must themselves verify the correctness of AI output; reviewers are prohibited from entering submission content into AI tools (confidentiality); AI may not be listed as an author. There is no formal "approval" gate, it follows a "usable with disclosure" model, hence rated medium-high leniency (4/5, not fully open because of mandatory disclosure and some restrictions). |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of the American Psychological Association, scored the same in every entry that rests on it) |
+| **Summary** | This is an APA society-wide uniform policy (not set by the journal): use of generative AI is allowed for literature search, translation/editing, code and data analysis, and content drafting, but disclosure of the tool name, manner and extent of use in Methods/Author Note is mandatory, with a software citation; authors must themselves verify the correctness of AI output; reviewers are prohibited from entering submission content into AI tools (confidentiality); AI may not be listed as an author. There is no formal "approval" gate, it follows a "usable with disclosure" model, hence rated 3/5 (allowed with mandatory disclosure and some restrictions). |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
 ### Preprint Policy
@@ -267,3 +267,4 @@ Founding editor Danielle McNamara, in her outgoing editorial (Winter 2026 issue,
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

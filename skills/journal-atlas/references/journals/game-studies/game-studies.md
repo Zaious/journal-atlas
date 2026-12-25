@@ -4,7 +4,7 @@
 
 # Game Studies: The International Journal of Computer Game Research
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The journal's own site (gamestudies.org) refused every curl connection and a WebFetch connection on 2026-11-23, so its about, submission-guideline, board and archive pages were read as Wayback copies of different dates (each dated where used). Crossref and the spine hold no usable record, so counts are over article titles from the archive page and are lower bounds. OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -84,11 +84,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Blank. The guidelines copy 2025-12-04 has no AI-use section; "artificial intelligence" appears only as a spelling example (https://web.archive.org/web/20251204211103id_/https://gamestudies.org/2501/submission_guidelines) |
-| **Explicit permission gate?** | Blank. No source read |
+| **Has journal-specific AI policy?** | None found: the submission guidelines have no rule on AI; they name artificial intelligence only as a spelling example ([source](https://gamestudies.org/2601/submission_guidelines), read 2026-12-25) |
+| **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | Blank. Cannot be scored without a policy text |
-| **Summary** | Nothing recorded; the live guidelines may differ from the October 2025 copy |
-| **Source URL** | https://web.archive.org/web/20251204211103id_/https://gamestudies.org/2501/submission_guidelines |
+| **Summary** | The pages read do not mention AI in papers: the submission guidelines, as linked from the issue of 2026 ([source](https://gamestudies.org/2601/submission_guidelines), read 2026-12-25). This is not a statement that the journal has no rule |
+| **Source URL** | https://gamestudies.org/2601/submission_guidelines |
 
 ### Preprint Policy
 
@@ -242,7 +242,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Independent scholar friendliness** | One of the five advisory editors is listed as an independent scholar (editorial board copy 2025-05-23, https://web.archive.org/web/20250523074433id_/https://gamestudies.org/2501/ed_board); the guidelines ask for institution or organisation in the contact file, with no rule against independent authors |
 | **Data transparency requirement** | Blank. No data statement in the guidelines copy |
 | **OPSEC compatibility** | Double-blind: personal information, the author name in file properties and all references to the author's own work must be removed; articles must not be "available online" before review, so a public preprint conflicts with the checklist wording (guidelines copy 2025-12-04, https://web.archive.org/web/20251204211103id_/https://gamestudies.org/2501/submission_guidelines) |
-| **AI use** | Blank. No AI text in the guidelines copy (see AI Policy) |
+| **AI use** | No rule in the submission guidelines (see AI Policy) |
 | **Open access and cost** | Non-profit open access; no fee statement on the pages read (see Open Access) |
 | **Funding and permissions** | Each author is responsible for appropriate use of copyrighted or protected material (guidelines copy 2025-12-04) |
 | **Prior and parallel publication** | The article must be unpublished, not available online and not under review elsewhere, and only one submission per author or team is reviewed at a time (guidelines copy 2025-12-04) |
@@ -292,7 +292,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### Hard Blockers
 
-- **Submissions closed at last record**: the guidelines copies of 2025-12-04 and 2026-04-18 say submissions are closed for the time being; the 2026-04-18 copy gives "an unusually high volume of submissions in 2025" as the reason and names no reopening date (https://web.archive.org/web/20260418203749id_/https://gamestudies.org/2601/submission_guidelines). The live status was not readable (Format, AI-Research Notes).
+- **Submissions closed**: the guidelines page says that submissions are closed for the time being "due to an unusually high volume of submissions in 2025" and names no reopening date ([source](https://gamestudies.org/2601/submission_guidelines), read 2026-12-25). Copies of 2025-12-04 and 2026-04-18 also said that they were closed.
 - **No prior online availability**: the checklist requires that the article has not been published or made available online, which conflicts with posting a public preprint (Preprint Policy).
 - **Length and anonymity**: 8000 words, abstract at most 300 words, double-blind anonymisation including removal of self-references (Format, Peer Review).
 - **One submission at a time**: only one submission per author or team is reviewed at once (Practical Concerns).
@@ -313,7 +313,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - Authors with a public preprint, because the checklist requires that the article is not available online (Preprint Policy).
 - Quantitative, experimental or education-focused studies: 1 of 98 titles carries quantitative wording and 1 carries learning wording, so the evidence base here is thin (Methodological Preferences).
-- Authors who need an AI policy, ethics rule, timing or fee statement before submitting: none could be read (AI Policy, Practical Concerns).
+- Authors who need an AI policy, ethics rule, timing or fee statement before submitting: none was found (AI Policy, Practical Concerns).
 
 ### Rejection Fallback Chain
 
@@ -337,3 +337,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (History topic count 4 to 5; reopening claim dropped, 2026-04-18 guidelines copy cited; board countries printed for only some entries) | @Zaious |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed; banner added: closed to unsolicited submissions; submission status corrected. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-25 | Live submission guidelines read: they hold no AI rule and still say that submissions are closed. | @Zaious (AI-assisted) |

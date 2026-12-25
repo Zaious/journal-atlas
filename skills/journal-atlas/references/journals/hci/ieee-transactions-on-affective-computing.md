@@ -98,7 +98,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: supported by subscriptions and applicable article processing charges ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165369), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 2,800 if open access is chosen ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165369), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 (IEEE's price for its hybrid journals) ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-25) |
+| **Over-length page charge** | USD 200 for each page over 12 formatted pages of a regular paper, references and author biographies included; mandatory, with or without open access (IEEE Computer Society policy for a list of its journals, this one among them, in force since 18 February 2018) ([source](https://ieeecs-media.computer.org/assets/pdf/MOPC_policy.pdf), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -108,7 +109,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | No word limit stated; regular papers 12 formatted pages for Transactions, including references and author biographies (IEEE Computer Society page-length policy; limit stated in pages) ([source](https://ieeecs-media.computer.org/assets/pdf/MOPC_policy.pdf), read 2026-12-18) |
+| **Word limit** | No word limit stated; regular papers 12 formatted pages for Transactions, including references and author biographies and at most 18 pages at submission (IEEE Computer Society page-length policy; limit stated in pages) ([source](https://ieeecs-media.computer.org/assets/pdf/MOPC_policy.pdf), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 100 to 200 words for regular and special-issue papers, 50 for short papers (IEEE Computer Society page for all its journals) ([source](https://www.computer.org/publications/author-resources), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -274,3 +275,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Abstract limit now cited from the journal's own page; review type corrected. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 2 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-25 | Mandatory charge for over-length pages added; open access price for 2026 and 2027. | @Zaious (AI-assisted) |

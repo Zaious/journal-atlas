@@ -82,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
+| **Leniency (1-5)** | 1 (generative AI may not contribute to the content or the citations) |
 | **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content, style, or citations of manuscripts submitted to Ancient Philosophy; any other use of AI tools must be disclosed to the editors at submission ([source](https://www.pdcnet.org/ancientphil/Submission-Guidelines), read 2026-12-18) |
 | **Source URL** | https://www.pdcnet.org/ancientphil/Submission-Guidelines |
 
@@ -240,3 +240,4 @@ Only a single anonymous commenter states that "reports are, in my experience, al
 | 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Home page that no longer opens replaced by the publisher's journal page. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to 1, the score for a ban on generative AI in the manuscript. | @Zaious (AI-assisted) |

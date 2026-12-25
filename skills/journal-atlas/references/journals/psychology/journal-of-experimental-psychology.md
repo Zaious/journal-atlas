@@ -100,7 +100,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 4 |
+| **Leniency (1-5)** | N/A (the title is discontinued) |
 | **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
 | **Source URL** | https://www.apa.org/pubs/journals/policies/ |
 ### Preprint Policy
@@ -278,3 +278,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: status (ceased, split in 1975) recorded from a third-party source; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to N/A, as in the entry's own note: the title is discontinued. | @Zaious (AI-assisted) |

@@ -82,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | Conditional — no prior-approval/opt-in gate required, but disclosure is mandatory (must disclose AI use in Methods/Acknowledgments; AI cannot be listed as author; reviewers/editors barred from inputting manuscripts into AI tools per APA policy) |
-| **Leniency (1-5)** | 4 — permissive on use itself (no pre-approval needed), disclosure-gated. An independent AI-research pass scored this 3/5, weighting the mandatory-disclosure + no-AI-authorship + reviewer-input-ban terms more heavily as constraints. Both scores describe the same APA-wide policy (https://www.apa.org/pubs/journals/policies/) — divergence is scoring-weight, not fact. |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of the American Psychological Association, scored the same in every entry that rests on it) |
 | **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
@@ -272,3 +272,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

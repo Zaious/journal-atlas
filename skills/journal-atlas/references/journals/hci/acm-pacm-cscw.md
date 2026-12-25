@@ -20,7 +20,7 @@
 | **ISSN (Online)** | 2573-0142 |
 | **Founded** | 2017 |
 | **URL** | https://dl.acm.org/journal/pacmhci |
-| **Author / Submission Guidelines** | https://cscw.acm.org/2025/index.php/submit-papers/ |
+| **Author / Submission Guidelines** | https://cscw.acm.org/2025/index.php/submit-papers/ (the latest page found that states the rules on review and AI). For 2027 the conference page sends papers to the [CSCW track of the journal](https://dl.acm.org/journal/pacmhci/tracks/cscw), names no deadline and repeats no rules ([source](https://cscw.acm.org/2027/submit/), read 2026-12-25) |
 | **Society / Association** | ACM SIGCHI / SIGMOD |
 | **Editorial Board Location** | International (rotating editors) |
 
@@ -274,3 +274,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | The journal track's own AI rule added; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-25 | Guidelines row says what the page for CSCW 2027 gives and what still comes from the 2025 page. | @Zaious (AI-assisted) |

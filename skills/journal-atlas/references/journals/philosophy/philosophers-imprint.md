@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | Yes: ethical guidelines published on the journal's site in December 2026; its site refuses automated reading, so they were read as quoted in a news report ([source](https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/), read 2026-12-24) |
 | **Explicit permission gate?** | No permission needed; all use must be disclosed on submission ([source](https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/), read 2026-12-24) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal rule, as quoted in a news report of 2026-12-18: all use of AI tools must be disclosed on submission, and the disclosure is published with the article. AI use is allowed only within limits: AI may not make any contribution that would count as authorship, and the journal counts drafting or substantively revising the work among such contributions, so a paper substantially written by generative AI is not accepted. AI cannot be an author ([source](https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/), read 2026-12-24) |
+| **Summary** | Journal rule, as quoted in a news report of 2026-12-18: all use of AI tools must be disclosed on submission, and the disclosure is published with the article. AI use is allowed only within limits: AI may not make any contribution that would count as authorship, and the journal counts drafting or substantively revising the work among such contributions, and the editors reserve the right not to go on with a manuscript that uses AI too extensively. AI use that produces text or images beyond basic copyediting should come with a methods section. AI cannot be an author, and reviewers may not write their reviews with AI ([source](https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/), read 2026-12-25) |
 | **Source URL** | https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/ |
 
 ### Preprint Policy
@@ -256,3 +256,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule added: the journal published ethical guidelines in December 2026. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule worded as the guidelines word it: the editors may decline a paper that uses AI too extensively; methods section added. | @Zaious (AI-assisted) |
