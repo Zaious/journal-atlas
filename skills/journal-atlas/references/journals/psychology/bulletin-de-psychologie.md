@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not stated for a single article. Long summaries of a doctoral thesis 2,000 to 2,600 words, of a habilitation 3,000 to 5,000 words ([source](https://site.bulletindepsychologie.net/index.php/consignes/), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |

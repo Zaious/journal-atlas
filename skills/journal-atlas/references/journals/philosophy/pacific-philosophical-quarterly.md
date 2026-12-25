@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | *(pending: the figure given further down in this entry was not confirmed; the author guidelines returned HTTP 403 on 2026-12-25)* |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Approx. 150 words ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(pending)* |

@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 12,000 words, with abstract, keywords, references and all other text; longer papers are returned. Comments and Criticism at most 5,000 words ([source](https://www.journalofphilosophy.org/memotoauthors.html), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |

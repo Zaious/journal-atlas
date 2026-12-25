@@ -117,7 +117,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original articles at most 10,000 words, not counting abstract, footnotes and bibliography; footnotes at most 2,000 words. Musings at most 4,000 words, review essays 3,500, book reviews 1,500 ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -155,7 +155,7 @@
 
 **Current positioning (what the journal accepts now):** Topics actually published in the Spring 2026 issue (Vol 41, Issue 2) cover: feminist methodology and epistemology, gender theory and questions of exclusion, medical ethics (informed consent, regret), embodied experience and hermeneutics, masculinity studies and online misogynist culture (incel), the ethics of resistance to oppression, feminist rereadings of philosophical traditions such as Heidegger/Levinas, and the epistemic exclusion of Dalit feminism. Overall the orientation is across traditions, values lived experience and attends to marginalised voices.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** traditional philosophical argument and textual interpretation (Articles, main text up to 10,000 words), Musings — shorter, more personal reflective pieces focused on current issues (up to 4,000 words, with less requirement to be grounded in specific literature), Review Essays (up to 2,500 words), Book Reviews (up to 1,500 words), Interviews (up to 10,000 words), Feminism in Translation, i.e. translations of foreign-language feminist works (up to 10,000 words), empirically oriented cross-disciplinary research in philosophy and psychology (see the 2026 special issue call for papers, which welcomes empirically informed philosophers and psychologists with a feminist orientation)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** traditional philosophical argument and textual interpretation (Articles, main text up to 10,000 words), Musings — shorter, more personal reflective pieces focused on current issues (up to 4,000 words, with less requirement to be grounded in specific literature), Review Essays (up to 3,500 words), Book Reviews (up to 1,500 words), Interviews (up to 10,000 words), Feminism in Translation, i.e. translations of foreign-language feminist works (up to 10,000 words), empirically oriented cross-disciplinary research in philosophy and psychology (see the 2026 special issue call for papers, which welcomes empirically informed philosophers and psychologists with a feminist orientation)
 
 ---
 

@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 20 to 25 double-spaced pages in total, with references, tables and appendices. Brief reports at most 3,500 words (15 pages) ([source](https://acesonline.net/ces-guidelines-for-authors/), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |

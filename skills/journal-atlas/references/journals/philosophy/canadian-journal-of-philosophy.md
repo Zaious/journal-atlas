@@ -116,7 +116,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No fixed limit for articles: normally fewer than 10,000 words, footnotes and references included, and a longer paper is considered only if it clearly needs the length. Discussion notes at most 3,000 words ([source](https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
