@@ -151,3 +151,34 @@ and the date it was read, and "not found" where a page says nothing; the entry
 is written from that table by the reviewing agent, which checks each row against
 its source first. The first table ([#33](https://github.com/Zaious/journal-atlas/pull/33))
 became the entries for three new journals.
+
+## 2026-12-18 → 12-25: facts from the venues' own pages, 502 → 872 entries
+
+Between 07-31 and 12-17 the knowledge base grew from 399 to 502 entries, most of
+them in new fields added on 11-23. The eight days after that changed it more:
+
+| Date | What changed | Entries after it |
+|---|---|---:|
+| 12-18 → 12-19 | Submission facts for 229 existing venues in nine tables: length limits, fees, review type, AI rules. The last Estimated entries became AI-Researched | 502 |
+| 12-19 | 25 library and information science journals and 10 HCI conferences; a pilot of editorial boards for 20 venues | 537 |
+| 12-21 | 10 Taiwanese core journals; submission languages and length limits in Chinese characters are read and compared | 547 |
+| 12-22 | 19 venues in information systems and communication, then 305 more in psychology, philosophy, health, management, economics, linguistics, the social sciences and Taiwanese core journals, then one more | 872 |
+| 12-22 | Fees, rules, links and closed venues corrected across the older entries; topic scores follow the share of a venue's articles ([how it was set](status/TOPIC_SHARE_2026-12.md)) | 872 |
+| 12-22 → 12-23 | A separate list of open calls for papers, each with its source; calls with nothing to show who is behind them are left out | 872 |
+| 12-24 | AI rules read again for 37 journals, and for the 50 entries that said nothing on AI | 872 |
+| 12-25 | The skill asks what a publication is for, and can keep a record of the choice | 872 |
+
+The new entries were written the same way as before: an AI reads the venue's own
+pages and cites them, and what it cannot find stays blank. No person has checked
+them one by one. How often such facts are wrong was measured on samples:
+
+- **Before entry.** Of 2,473 rows in the nine tables, 1,952 were right, 362 partly
+  right, 85 wrong and 74 not counted either way. The entries hold the corrected
+  values ([the tables and results](../research-inbox/facts-tables/README.md)).
+- **After entry.** Of 299 facts drawn from the new entries of 12-22, 4 were wrong or
+  unsupported. The health entries had 2 wrong of 108, and the Taiwanese ones none of
+  162; reading seven points in all 56 Taiwanese entries then found 11 more. All of
+  these were corrected.
+
+Topic matches, fees and rules also change after the date they were read. Each fact
+carries that date, so check the page it links to before you submit.
