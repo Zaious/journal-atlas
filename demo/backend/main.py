@@ -324,7 +324,7 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
     calls_guidance = (
         "For `call_topics`: open calls for papers are filed under the labels below. "
         "Copy every label that the paper's own subject falls under, and none that is only "
-        "loosely related.\n\nCall labels:\n" + "\n".join(calls.LABELS) + "\n\n"
+        "loosely related.\n\nCall labels:\n" + providers.quoted("call_labels", "\n".join(calls.LABELS)) + "\n\n"
         if calls.LABELS else ""
     )
     return (
@@ -332,7 +332,7 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
         "academic-journal-matching tool. Do not invent facts not implied by "
         "the text — leave arrays empty / booleans at their conservative "
         f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}{calls_guidance}"
-        + (DIRECTION_RULE if start == "direction" else "") + f"{providers.PAPER_FOLLOWS}{freeform_text}"
+        + (DIRECTION_RULE if start == "direction" else "") + providers.PAPER_FOLLOWS + providers.quoted("visitor_text", freeform_text)
     )
 
 
@@ -752,6 +752,9 @@ NO_TOPIC_NOTE = (
     "Keep it under 150 words")
 
 
+ENTRY_TAGS = len(providers.quoted("entry", ""))
+
+
 def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore],
                            reading: Reading | None = None, fallbacks: list[tuple] = (),
                            language: str | None = None, start: StartingPoint = "paper") -> str:
@@ -790,7 +793,7 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
                 f"evidence tier: {entry.tier}) ==="
                 + (f"\nWhy that entry names it: {why}" if why else "")
                 + _warning_lines(explain.reader_warnings(paper, entry, js))
-                + _cost_line(js) + f"\n{explain.policy_digest(entry)}"
+                + _cost_line(js) + "\n" + providers.quoted("entry", explain.policy_digest(entry))
                 for entry, js, source, why in fallbacks))
     no_topic = bool(paper.topics) and all(fit_score.topic_basis(paper, c) != fit_score.TOPIC_MATCH for c in candidates)
     contract_block = f"{CONSUMPTION_CONTRACT}\n\n---\n\n" if CONSUMPTION_CONTRACT else ""
@@ -800,8 +803,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         + ("A researcher has a direction but no paper yet; it has already been parsed and "
            if direction else "A researcher described their paper; it has already been parsed and ") +
         "pre-ranked by a deterministic scorer against a curated knowledge base. "
-        f"Here is their original description:\n\n{freeform_text}\n\n"
-        f"Parsed attributes: {_shown_attributes(paper, reading)}\n\n"
+        f"Here is their original description:\n\n{providers.quoted('visitor_text', freeform_text)}\n\n"
+        f"Parsed attributes:\n{providers.quoted('parsed_attributes', _shown_attributes(paper, reading))}\n\n"
         "Below are excerpts from the top pre-ranked candidates' curated entries "
         "(policy digest + Subject Density + Soft Metadata + Strategic Notes), in "
         + ("rank order within each kind, journals before conferences. " if direction else "rank order. ") +
@@ -830,11 +833,11 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
     )
     # What the visitor wrote is not counted: a long description must not cost
     # the entries their evidence.
-    used = len(before) + len(after) + sum(len(h) + 3 for h in heads) - len(freeform_text)
+    used = len(before) + len(after) + sum(len(h) + 3 + ENTRY_TAGS for h in heads) - len(freeform_text)
     texts = explain.excerpts([_entry_at(c.path) for c in candidates],
                              " ".join([*paper.topics, paper.methodology or "", *paper.sensitive_content, freeform_text]),
                              trim.PROMPT_CHARS - used)
-    return before + "\n\n".join(f"{h}\n{t}" for h, t in zip(heads, texts)) + after
+    return before + "\n\n".join(f"{h}\n{providers.quoted('entry', t)}" for h, t in zip(heads, texts)) + after
 
 
 def _field_of(path: Path) -> str:
@@ -1159,20 +1162,20 @@ def build_followup_prompt(req: FollowupRequest) -> str:
     # A venue that the question or the recommendation names is shortened last.
     order = sorted(range(len(names)), key=lambda i: (names[i].lower() not in req.question.lower(),
                                                      names[i].lower() not in req.recommendation.lower(), i))
-    fixed = len(contract) + len(explain.SHOWN_RULE) + 1500 + sum(len(h) + 3 for h in heads)
+    fixed = len(contract) + len(explain.SHOWN_RULE) + 1500 + sum(len(h) + 3 + ENTRY_TAGS for h in heads)
     texts = explain.excerpts([known[name] for name in names], req.question + " " + req.paper_description,
                              trim.PROMPT_CHARS - fixed, order)
-    entries = [f"{h}\n{t}" for h, t in zip(heads, texts)]
+    entries = [f"{h}\n{providers.quoted('entry', t)}" for h, t in zip(heads, texts)]
     return (
         "You are the Journal Atlas skill, answering a follow-up about a recommendation "
         "you already gave. Follow these rules when citing anything.\n\n" + contract
         + ("The author's research direction (no paper yet):\n\n" if req.start == "direction"
            else "The author's paper:\n\n")
-        + with_conditions(req.paper_description, req.conditions) + "\n\n"
-        + "The recommendation you gave:\n\n" + req.recommendation + "\n\n"
+        + providers.quoted("visitor_text", with_conditions(req.paper_description, req.conditions)) + "\n\n"
+        + "The recommendation you gave:\n\n" + providers.quoted("recommendation", req.recommendation) + "\n\n"
         + (("Curated entries for the candidates, to answer from:\n\n"
             + "\n\n".join(entries) + "\n\n") if entries else "")
-        + "---\n\nTheir follow-up question:\n\n" + req.question + "\n\n"
+        + "---\n\nTheir follow-up question:\n\n" + providers.quoted("question", req.question) + "\n\n"
         + "Answer it directly and briefly. Stay inside what the excerpts actually say \u2014 if "
           "the answer is not in them, say so rather than filling the gap from general "
           "knowledge, and name what would be needed to answer it properly. " + explain.SHOWN_RULE
