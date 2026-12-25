@@ -62,7 +62,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 76 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | Open call: Neurotoxicant Exposures and Neuropsychological Outcomes (manuscript deadline 15 January 2027) ([source](https://think.taylorandfrancis.com/special_issues/neurotoxicant-exposures-and-neuropsychological-outcomes/), read 2026-12-19) |
+| **Special issues?** | One call, closed to new authors: Neurotoxicant Exposures and Neuropsychological Outcomes. Letters of intent were due 18 September 2026; the guest editors invite full manuscripts from those, due 15 January 2027. Suggested length for this issue: 3,500 words for original articles, 1,500 for brief reports and case studies ([source](https://callforpapers.taylorandfrancis.com/special_issues/neurotoxicant-exposures-and-neuropsychological-outcomes/), read 2026-12-25) |
 
 ---
 
@@ -221,7 +221,7 @@
 - **experiential.desk_reject_pct**: No first-hand source; SciRev shows 'n/a', no forum discussion found.
 - **experiential.acceptance_note**: No first-hand author accounts found in any searched source.
 - **experiential.reviewer_culture**: Zero results on 小木虫 (muchong.com), zhihu, fabiaoji, and Reddit r/AskAcademia for this specific journal name in both English and Chinese searches; no subjective claim can be sourced.
-- **positioning.accepts_now (active special issue CFP)**: No active 2025-2026 special-issue CFP with a public deadline was located; only a past special issue tied to the 2024 APA/SCN convention was found (already reflected above), and a Facebook mention of a 'mentoring in neuropsychology' special issue could not be verified with dates/details.
+- **positioning.accepts_now (active special issue CFP)**: This pass (2026-07) located no 2025-2026 special-issue CFP with a public deadline (one was read later, see Publication Frequency); only a past special issue tied to the 2024 APA/SCN convention was found (already reflected above), and a Facebook mention of a 'mentoring in neuropsychology' special issue could not be verified with dates/details.
 
 **Cross-language checks performed:**
 - 小木虫 (muchong.com) via site:muchong.com search — 0 relevant results (only unrelated NCBI/arXiv items returned)
@@ -275,3 +275,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission fee added; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: the call is closed to new authors since 18 September 2026; stages and suggested lengths read on the call page. | @Zaious (AI-assisted) |

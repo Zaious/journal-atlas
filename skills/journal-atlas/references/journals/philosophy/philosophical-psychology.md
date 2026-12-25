@@ -63,7 +63,7 @@
 |--------|--------|
 | **Schedule** | Eight issues per year (journal-information page, Wayback copy 2022-10-07, https://web.archive.org/web/20221007023339/https://www.tandfonline.com/action/journalInformation?journalCode=cphp20). The home page copy of 2025-11-30 shows Volume 38, Issue 8, 2025 as the current issue |
 | **Articles per year (approx.)** | OpenAlex records of type article by publication year (https://api.openalex.org/works, source S27428843): 2021 = 70, 2022 = 116, 2023 = 109, 2024 = 127, 2025 = 142, 2026 = 127 (partial year, to 2026-11-23); 691 articles, 90 book reviews, 32 editorials, 5 errata and 2 letters in 2021-2026. Crossref lists 825 journal-article DOIs over the same window (https://api.crossref.org/journals/0951-5089/works), which includes the non-article types. Retrieved 2026-11-23. The editor reports research-article submissions rising from 190 in 2021 to 290 in the first ten months of 2022 and book-review submissions from 3 to 22 (Dailynous post above) |
-| **Special issues?** | Yes. The home page copy of 2025-11-30 lists four calls for papers: "Ian Hacking and the Philosophy of Psychiatry", "Experimental argument analysis", "Imagination, Creativity and AI" and "Philosophy through art, games, and fiction" (https://web.archive.org/web/20251130030340/https://www.tandfonline.com/journals/cphp20). The 2022 editor's post named calls on understanding bias and affordances and planned symposia on three books |
+| **Special issues?** | Yes. The home page copy of 2025-11-30 lists four calls for papers, and the deadlines found for all four have passed: "Ian Hacking and the Philosophy of Psychiatry" (1 February 2026, [PhilEvents](https://philevents.org/event/show/138082), read 2026-12-25), "Experimental argument analysis" (30 April 2026, see Editorial Statements), "Imagination, Creativity and AI" (31 July 2026, see Editorial Statements) and "Philosophy through art, games, and fiction" (31 July 2026, [PhilEvents](https://philevents.org/event/show/137962), read 2026-12-25) (https://web.archive.org/web/20251130030340/https://www.tandfonline.com/journals/cphp20). Newer calls were not looked up. The 2022 editor's post named calls on understanding bias and affordances and planned symposia on three books |
 
 ---
 
@@ -178,7 +178,7 @@
 - **Mandatory framing?** One scope statement from the journal itself: contributions should develop and strengthen links between philosophy and the psychological sciences; the journal publishes empirical and conceptual work relevant to philosophical debate and philosophical work relevant to research in the psychological sciences (https://web.archive.org/web/20250627011527/https://www.tandfonline.com/journals/cphp20/about-this-journal, Wayback copy dated 2025-06-27; retrieved 2026-11-23).
 - **What kind of engagement?** Engagement with both sides of the philosophy-psychology link, not a named theoretical school. The 2021 editor announcement says the scope stays the same, original research articles, commentaries and book reviews at the intersection of philosophy and the psychological sciences (https://dailynous.com/2021/10/15/journal-news-philosophical-psychology-and-neuroethics-guest-post/).
 - **Article type and length**: original articles and book reviews, up to about 10,000 words including references, an unstructured 200-word abstract and up to 6 keywords (instructions copy dated 2022-01-20, https://web.archive.org/web/20220120065638/https://www.tandfonline.com/action/authorSubmission?journalCode=cphp20&show=instructions).
-- **Special-issue framing seen**: four open calls on the 2025-11-30 home copy ("Ian Hacking and the Philosophy of Psychiatry", "Experimental argument analysis", "Imagination, Creativity and AI", "Philosophy through art, games, and fiction"; https://web.archive.org/web/20251130030340/https://www.tandfonline.com/journals/cphp20).
+- **Special-issue framing seen**: four calls on the 2025-11-30 home copy, all past their deadlines (see Publication Frequency) ("Ian Hacking and the Philosophy of Psychiatry", "Experimental argument analysis", "Imagination, Creativity and AI", "Philosophy through art, games, and fiction"; https://web.archive.org/web/20251130030340/https://www.tandfonline.com/journals/cphp20).
 - **Consequences of ignoring it**: Blank. No page read states what happens to out-of-scope submissions, and no desk-rejection figure exists (SciRev "immediately rejected" n/a: https://scirev.org/journal/philosophical-psychology/).
 
 ### Methodological Preferences
@@ -318,8 +318,8 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 ### Best Suited For
 
 - Philosophy of mind and cognition that engages empirical science: concept and representation terms 35.7%, perception and attention 21.0%, emotion 20.3%, consciousness 19.5% (Epistemological & Political Leanings).
-- Philosophy of psychiatry and mental health: psychiatry and mental-disorder terms 18.5%, and a current call on Ian Hacking and the philosophy of psychiatry (Sensitive Topics).
-- Experimental philosophy and participant-based studies framed for a philosophical audience: 11.8% of abstracts report participant data, the aims text names experimental philosophy, and a current call is on experimental argument analysis (Methodological Preferences, Special issues).
+- Philosophy of psychiatry and mental health: psychiatry and mental-disorder terms 18.5%, and a call on Ian Hacking and the philosophy of psychiatry that closed on 1 February 2026 (Sensitive Topics).
+- Experimental philosophy and participant-based studies framed for a philosophical audience: 11.8% of abstracts report participant data, the aims text names experimental philosophy, and a call that closed on 30 April 2026 was on experimental argument analysis (Methodological Preferences, Special issues).
 - Sole-authored work: 62.3% of article records are single-author (Voice & Style).
 
 ### Not Recommended For
@@ -360,3 +360,4 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: all four calls on the 2025 home page copy are past their deadlines; two deadlines read on PhilEvents. | @Zaious (AI-assisted) |

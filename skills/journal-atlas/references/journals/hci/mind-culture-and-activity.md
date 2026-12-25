@@ -209,7 +209,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- current CFPs listed on journal page: "Enacted Utopias and Collective Futures" and "special issue on play" (Beth Ferholt, Carrie Lobman & Fernanda Coelho Liberali)
+- CFPs listed on the journal page on 2026-07-13 (deadlines not recorded): "Enacted Utopias and Collective Futures" and "special issue on play" (Beth Ferholt, Carrie Lobman & Fernanda Coelho Liberali)
 - https://scirev.org/journal/mind-culture-and-activity/ (all fields n/a, 'No reviews have yet been submitted for this journal')
 - https://taylorandfrancis.com/our-policies/ai-policy/
 - https://www.tandfonline.com/journals/hmca20/about-this-journal (Journal metrics/Speed & acceptance panel, live browser fetch 2026-07-13: '95 days avg. from submission to first decision', '230 days avg. from submission to first post-review decision', '33 days avg. from acceptance to online publication', '17% acceptance rate')
@@ -268,3 +268,4 @@
 | 2026-12-22 | Word limit added; submission language added; the journal's request for an AI statement added. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript; open access model. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: the calls in the research notes now carry the date they were seen. | @Zaious (AI-assisted) |
