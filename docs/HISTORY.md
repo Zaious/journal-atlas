@@ -65,15 +65,15 @@ So v2 went coverage-first, in one day:
 - An **AI research pipeline** ([WO2](workorders/WO2_SOFT_METADATA_BATCH.md))
   that took the corpus from 163 to **399** the same day.
 
-The pipeline's rule is the whole point, and it is why the coverage table above
+The pipeline's rule is the whole point, and it is why the [coverage table](../README.md#coverage-and-inclusion-status)
 reads the way it does: **facts with a source URL, or a blank with a recorded
 reason.** Not a plausible sentence. `review_time: SciRev returned 0 reviews` is
 a correct output. Chinese-language sources (小木虫, 知乎) were mandatory rather
 than optional, because for many journals they carry the only first-hand signal
 that exists.
 
-That rule is exactly why 236 AI-researched entries sit at ~40% evidence
-coverage instead of 100%. The four dimensions they are missing — methodology
+That rule is exactly why the 236 AI-researched entries sat at ~40% evidence
+coverage then, instead of 100%. The four dimensions they were missing — methodology
 fit, reviewer pool, voice, strategic notes — are the ones that need someone who
 has actually submitted. A pipeline that filled them would have produced a
 better-looking corpus and a worse one.

@@ -76,8 +76,8 @@ get two mechanisms. If a *claim* is wrong, the [dispute
 process](GOVERNANCE.md) corrects it in place. If you think the *standard*
 is wrong — that Estimated is too generous, that AI-Researched entries should not
 ship at all, that the weights are miscalibrated — you fork, change the rules,
-and run your own. That is cheap here specifically because there is no service to
-duplicate: clone the repository, edit Markdown, done. Two corpora with different
+and run your own. That is cheap here because you need no website to do
+it: clone the repository, edit Markdown, and the skill and the scripts use your copy. Two corpora with different
 bars can both be right for different readers, which is not true of a tool with
 one hosted answer.
 

@@ -31,8 +31,8 @@ If you mention your own experience with a venue while asking (a submission, a
 review, a fee you were charged), the skill answers your question first. At the
 end it may ask, once, whether you would like that experience written up as a
 first-hand report. Say no, or just carry on, and it does not ask again. If you
-say yes, the report holds only what you said, and you see all of it before
-anything is sent.
+say yes, the report holds only what you said. You see all of it, and you send
+it yourself, through the form.
 
 ### `journal-atlas-contribute`: The Contributor
 
@@ -117,7 +117,7 @@ the AI.
 
 **You get back**: a table. A venue whose entry does not state the value is not in
 it; the answer says how many were left out for that reason alone. "HCI" means
-journals; ask for conferences by name. Quartile, impact factor and acceptance rate are missing in most entries, so a
+journals; ask for conferences by name. No entry holds an Impact Factor figure, and quartile and acceptance rate are missing in most, so a
 list of "Q1 journals" is far from complete.
 
 #### `/journal-atlas:ja-similar`

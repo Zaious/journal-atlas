@@ -1,6 +1,6 @@
 # 取自三份人工維護清單的研討會
 
-[`calls.json`](calls.json) 裡醫學、自然科學、工程、經濟與計算機領域的研討會，取自三個公開的程式庫。
+[`calls.json`](calls.json) 裡醫學、自然科學、工程、經濟與資訊領域的研討會，取自三個公開的 GitHub repo。
 這些清單由人工維護，並附上每場研討會自己的網頁。本專案只從中取用事實：名稱、日期、地點與網址。
 
 ## 清單
@@ -9,9 +9,9 @@
 |---|---|---|
 | [Conference Map](https://github.com/conference-map/conference-map)（`conference-map`） | 醫學、生命科學、工程、物理、化學、地球科學、數學、經濟與商管、社會科學 | 還有日期未到的每一屆。它的規則：日期必須來自官方頁，不得推估 |
 | [hci-deadlines](https://github.com/hci-deadlines/conf-database)（`hci-deadlines`） | 人機互動 | 還有日期未到的每一屆；收哪些研討會由它的維護者挑選 |
-| [CCF Deadlines](https://github.com/ccfddl/ccf-deadlines)（`ccfddl`） | 計算機科學 | 還有日期未到，且中國計算機學會評為 A、B、C，或 CORE 評為 A*、A、B 的研討會。其餘不收 |
+| [CCF Deadlines](https://github.com/ccfddl/ccf-deadlines)（`ccfddl`） | 資訊科學 | 還有日期未到，且中國計算機學會評為 A、B、C，或 CORE 評為 A*、A、B 的研討會。其餘不收 |
 
-計算機領域的研討會若在本庫有條目，會連到該條目。條目本身已有未到的截止日時，以條目為準，這裡不重複列出。
+資訊領域的研討會若在本庫有條目，會連到該條目。條目本身已有未到的截止日時，以條目為準，這裡不重複列出。
 兩份清單有同一屆時，依上表的順序取用。條目與清單、或兩份清單的日期不同時，收集程式會逐筆印出。
 
 ## 每筆紀錄的意思
@@ -21,7 +21,7 @@
   `late`（主要一輪已過，只剩最新成果補投、海報或其他附屬形式）、`null`（清單沒寫）。
 - `dates` 列出該屆所有日期。`track` 是 `regular`、`late-breaking`、`side-format` 或 `invited`；
   `for` 是 `abstract`、`paper` 或 `optional-paper`。這兩項由清單的備註判讀，備註原文不存。
-- 某個日期的網址若帶有文件金鑰參數，會被密鑰掃描誤判，該日期就不存 `page`；`official_url` 仍保留。
+- 某個日期的網址若帶有文件金鑰參數，會被金鑰掃描誤判，該日期就不存 `page`；`official_url` 仍保留。
 - 清單標為 `unstated` 的時區照樣寫 `unstated`。
 - 截止時間寫 00:00 的，存成前一天。寫 11:59 UTC 的，等於地球上最晚時區（AoE）前一天結束，存成那一天。
 - 清單說日期是暫定的，`note` 會註明。

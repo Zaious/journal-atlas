@@ -275,24 +275,21 @@ What is thin or absent, why the distribution looks like this, and how complete a
 
 ## Tier System
 
-Each entry has two orthogonal axes:
+Two things are recorded separately for each entry:
 
-**Evidence Quality** (`Sourced` ↔ `Estimated`) — how are the Soft Metadata claims backed? (Not: has a person checked them. None has.)
+**Evidence Quality** (`Estimated`, `AI-Researched`, `Sourced`) — how are the Soft Metadata claims backed? (Not: has a person checked them. None has.)
 
 **Completeness** (`Skeleton` ↔ filled) — has Soft Metadata been written at all?
 
 Lifecycle:
 
 ```
-Skeleton ──[Soft Metadata written from family-level norms]──► Estimated
-   (no tier yet, > [!NOTE] banner)                            (> [!WARNING] banner)
-                                                                     │
-                                              [evidence accumulates: article counts,
-                                               source URLs, first-hand experience]
-                                                                     ▼
-                                                                 Sourced
-                                                              (no banner)
+Skeleton ──[per-journal research in public sources]──► AI-Researched ──[gate and spot-check]──► Sourced
+(structure only)                                            ▲
+   └──[family-level estimate]──► Estimated ──[per-journal research]
 ```
+
+New entries take the upper row. Estimated is the older way; the last of those entries became AI-Researched on 2026-12-19.
 
 Current distribution: **<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->749<!--/n--> AI-Researched · <!--n:skeleton-->9<!--/n--> Skeleton = <!--n:total-->872<!--/n--> total** (<!--n:journals-->817<!--/n--> journals + <!--n:conferences-->55<!--/n--> conferences). On 2026-11-23 and 2026-11-24, 103 entries moved to Sourced after meeting the gate in `scripts/tier1_gate.py` (at least 6 of 7 Soft Metadata subsections with two or more cited lines each) and an independent spot-check of their claim–source pairs; the check found no pair contradicted by its source, but a handful of pairs were only partly supported, and those were corrected.
 
@@ -390,7 +387,7 @@ See [`use-cases/`](use-cases/) for the contribution template and how to submit y
 - **Not a paper writer or a topic generator.** It does not choose what you study, write your manuscript or submit it. It starts from an idea you already have, and tells you which communities it could speak to and what each venue requires, including its rules on AI use where they are recorded.
 - **Not a journal ranking.** We provide metadata; you decide what matters.
 - **Not a predatory journal blacklist.** Use [Cabells](https://www2.cabells.com/) for that.
-- **Not a replacement for Scimago/JCR.** We aggregate their quantitative metrics as a convenience. Our value is the soft metadata they don't have.
+- **Not a replacement for Scimago/JCR.** We record open metrics such as OpenAlex's h-index, and no JCR Impact Factor. Our value is the soft metadata they don't have.
 - **Not a paper-discovery tool.** For finding papers across the web related to your research, use [Connected Papers](https://www.connectedpapers.com/), [Research Rabbit](https://www.researchrabbit.ai/), [Litmaps](https://www.litmaps.com/), or [Semantic Scholar](https://www.semanticscholar.org/). Journal Atlas does help you find papers **within a specific journal** via `/journal-atlas:ja-related` — useful for cover-letter prep.
 
 ---
