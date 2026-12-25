@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 398 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | Two calls for papers are listed, on proteomics and on artificial intelligence ([source](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers), read 2026-12-22) |
+| **Special issues?** | Yes, two open calls, both with submissions due 28 February 2027: proteomics in psychiatry ([call](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers/proteomic-insights-for-psychiatry-biomarkers-mechanisms-and-clinical-translation)) and artificial intelligence in mental health ([call](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers/artificial-intelligence-in-mental-health-from-methods-to-clinical-impact)); listed on the journal's calls page ([source](https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers), read 2026-12-25) |
 
 ---
 
@@ -235,3 +235,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Deadlines of the two open special issues added from their own pages. | @Zaious (AI-assisted) |

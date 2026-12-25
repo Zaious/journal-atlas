@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 175 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | Special issues are announced as calls for papers ([source](https://www.cambridge.org/core/journals/european-psychiatry/announcements/call-for-papers), read 2026-12-22) |
+| **Special issues?** | Yes, three open calls, each with submissions due 31 December 2027: precision psychiatry ([call](https://www.cambridge.org/core/journals/european-psychiatry/announcements/call-for-papers/special-issue-precision-psychiatry-from-individual-differences-to-better-care)), brain and mental health across the lifespan ([call](https://www.cambridge.org/core/journals/european-psychiatry/announcements/call-for-papers/special-issue-promoting-brain-and-mental-health-across-the-lifespan)), and artificial intelligence in psychiatry ([call](https://www.cambridge.org/core/journals/european-psychiatry/announcements/call-for-papers/special-issue-transformative-role-of-artificial-intelligence-ai-in-psychiatry-and-mental-health)); listed on the journal's calls page ([source](https://www.cambridge.org/core/journals/european-psychiatry/announcements/call-for-papers), read 2026-12-25) |
 
 ---
 
@@ -235,3 +235,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Three open special issues with their deadline added from the journal's calls pages. | @Zaious (AI-assisted) |
