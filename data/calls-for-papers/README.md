@@ -42,7 +42,7 @@ cannot be cut without guessing is shown as the entry has it.
 | `calls.json` | The calls, one record each. Written by `skills/journal-atlas/scripts/collect_calls.py`; never edited by hand. `as_of` is the date of the run that wrote it. |
 | `venue-candidates.json` | Journals and conference series that calls name and that have no entry, each with the calls and addresses it was read from, and for a journal what the ISSN spine holds under that name (`verification`). A list for the editors of the entries; nothing creates an entry from it. |
 | `sources.json` | One row per site: when it was last read, whether it let itself be read, how many calls its lists said they had and how many were read. |
-| `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out on request (`remove`), two addresses that are one call (`same_call`), the ISSN of a journal whose name alone does not single it out (`venues`), a page of the host institution that announces the call (`host_page`, with the date it was `read`), a host of an institution that the registry does not give (`institution_hosts`). The only file here that is edited by hand. |
+| `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out (`remove`: on request, or because the listing asks for no contribution), a date read on the call's own page (`deadline`, for as long as the source gives `deadline_was`; with it `submit`, `extended`, `paper` for the date of the paper after an abstract, and `gives` where the page has a second date), two addresses that are one call (`same_call`), the ISSN of a journal whose name alone does not single it out (`venues`), a page of the host institution that announces the call (`host_page`, with the date it was `read`), a host of an institution that the registry does not give (`institution_hosts`). The only file here that is edited by hand. |
 
 ## What a record holds
 
@@ -79,17 +79,17 @@ cannot be cut without guessing is shown as the entry has it.
 | `venue`, `venue_rule` | The entry's file name, and how the link was made: `field`, `marker`, `title`, `series` or `override` (see "Link to an entry"). `null` for a standalone call. |
 | `venue_name` | The journal's name: the entry's title for a linked call, else the name as read from the call. `venue_rule` then says how it was read: `field` (the site has a field for it), `marker`, `journal-word`, `issue-number` or `override`. |
 | `organizer`, `series` | The institution or society that hosts an event, and the series it belongs to. Never a person. |
-| `deadline` | The first date an author has to meet. Where the site gives an earlier deadline for abstracts in a field of its own, that one; else the submission deadline. `null` when the site gives none. |
+| `deadline` | The first date an author has to meet. Where the site gives an earlier deadline for abstracts in a field of its own, that one; else the submission deadline. `null` when the site gives none, or while the call is on hold (`note` says why). |
 | `previous_deadlines`, `extended` | Deadlines this call had before, with the date the change was read. `extended` is true when the deadline moved later, or the title says it was extended. |
 | `status` | `open`, `expired` or `undated`, on the date in `as_of`. An expired call is kept, not deleted. |
-| `submit` | Conferences from the three lists: `abstract`, `paper` or `late`; `null` where the list does not say. See [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md). |
-| `dates` | The same conferences: every date of the edition, with what is due (`for`), whether it is the main round (`track`), the time zone in the list's words (`unstated` stays `unstated`) and the conference's page that states it. |
+| `submit` | What is due: `abstract`, `paper` (with or without an abstract due before it) or `late`; absent or `null` where the source does not say. For conferences from the three lists see [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md); for the other sites it is read from the text of the call. |
+| `dates` | For conferences from the three lists every date of the edition, for other calls the deadline and, where the text gives one, the date of the paper after it: with what is due (`for`), whether it is the main round (`track`), the time zone in the list's words (`unstated` stays `unstated`) and the conference's page that states it. |
 | `area` | `biomed`, `engineering` (with the natural sciences and mathematics), `computing`, `humanities-social`, `business-economics`, `education` or `multidisciplinary`; from the source, not from the title. |
 | `topics` | Topic areas in the site's own words. |
 | `event` | For events: `start`, `end`, `city`, `country`, `mode` (`in-person`, `online`, `hybrid`). Present only where the site gives them. |
 | `official_url` | The call's own page: the organizer's or publisher's page when it was read, else the address an aggregator gives for it (not read by this project). |
 | `verification` | What the call rests on: `status` is `entry` or `evidence`, with what was found (`signals`; `spine` says why a journal was not found there when the address still showed something). See "What gets in" and "What could be checked about the venue". |
-| `sources` | Every address the call was read from: the site, its `role` (`organizer`, `publisher`, `aggregator`), the deadline that page showed, the first and the latest date it was read. |
+| `sources` | Every address the call was read from: the site, its `role` (`organizer`, `publisher`, `aggregator`), the deadline that page shows in its field for it, the first and the latest date it was read. `read_as` is there where that is not the date to go by: the date used instead, or `null` while the call is on hold. |
 | `note` | Optional. One line, at most 160 characters, in our own words. |
 
 ## What is recorded and what is not
@@ -376,7 +376,9 @@ Which site is believed: a record's deadline, title and names come from the
 most authoritative source that states them: the organizer's own page, then the
 publisher's page, then an aggregator. An aggregator is a lead. As soon as the
 organizer's or publisher's page of a call has been read, its facts overrule
-the aggregator's row, also when the aggregator is read again later.
+the aggregator's row, also when the aggregator is read again later. Where two
+aggregators give different dates, the record has the earliest that is still to
+come, and each source keeps its own.
 
 The rule never guesses, so it misses real matches: two sites that word a title
 differently, or one site that lists a call twice under two titles. The command
@@ -436,10 +438,9 @@ event) and all 347 were read, with 345 requests five seconds apart and no page
 refused. They became 343 calls: one was listed twice under the same title and
 three more pairs were joined by a reviewer in `overrides.json`. 230 of them meet
 the rule above. 13 are linked to 10 entries. PhilEvents has one field,
-"Submission deadline", and none for abstracts: an earlier date for abstracts
-that stands only in the announcement's text is not read, so for such a call the
-stored date can be too late (3 such calls were seen in the 347 pages). Check the
-call's own page before relying on a deadline.
+"Submission deadline", and none for abstracts. Organizers type into it, and for
+some calls it holds the first day of the event, a later step or the wrong year.
+Check the call's own page before relying on a deadline.
 
 Pennsylvania, first read 2026-12-23: 290 list pages, one a minute, none refused.
 Of 1,608 posts, 509 had a deadline that had not passed, and 8 of those call for
@@ -448,6 +449,8 @@ survey). The site gives no address for a call, so what can show who is behind
 one is the journal it names: 28 calls of journals at level 1 or above were
 added, and 9 calls already here gained a second address. The other posts,
 calls for anthologies of fiction and poetry among them, are not in the dataset.
+A post's own page is read where the post names a journal or is in the dataset;
+the other pages are not, because of the minute between requests.
 The name field of a post holds a person as often as an institution: only a part
 that is plainly an institution, a society or a journal is kept.
 
@@ -460,6 +463,25 @@ an entry. A first sample of twenty, drawn at random from the open calls before
 the rule was applied, matched its issue page in title, deadline, dates and town;
 on the organizer's own page the deadline was the same for 9 and was not seen for
 6, one site refused, and 4 have no address.
+
+**The deadline field is compared with the text.** On PhilEvents and the
+Pennsylvania site the text of the call is read for the dates it calls a deadline
+(`skills/journal-atlas/scripts/cfp/wording.py`; nothing of the text is kept). A
+call is put on hold, without a deadline and not shown, when
+
+- the field shows a day on or after the start of the event and the text does not
+  give that same day as the deadline;
+- the text gives deadlines and the field's date is not one of them (the same day
+  with another year counts as a slip in the text); or
+- the text has abstracts due first and the field has the date of the paper.
+
+A text in which no deadline was found does not put a call on hold by itself. A
+date that was right before stays when only the field changes and the text still
+names it. The run prints every call on hold; a reviewer reads it and gives the
+date in `overrides.json`. On 2026-12-25 the rules held 29 of the calls in the
+dataset, 23 from PhilEvents and 6 from the Pennsylvania site. All were read by
+hand: 28 have a date from the call or the organizer's page, and 1, whose text
+gives no deadline, stays on hold.
 
 The reader (`skills/journal-atlas/scripts/cfp/fetch.py`) asks `robots.txt`
 first, waits at least 3 seconds between requests (5 by default, longer when
@@ -490,7 +512,7 @@ more than 35 days old, because both happen without anybody changing a file.
 ```bash
 python skills/journal-atlas/scripts/collect_calls.py            # read every site, rewrite the files
 python skills/journal-atlas/scripts/collect_calls.py --dry-run  # read and print the summary only
-python skills/journal-atlas/scripts/collect_calls.py --no-read  # no network: statuses, links, candidates, verification
+python skills/journal-atlas/scripts/collect_calls.py --no-read  # no network: reviewed dates, statuses, links, candidates, verification
 python skills/journal-atlas/scripts/validate_calls.py
 ```
 

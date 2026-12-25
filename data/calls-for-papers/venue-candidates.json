@@ -236,7 +236,7 @@
         {
           "call": "upenn-109887",
           "title": "Special Issue of Christianity and Literature | When Faith Fails",
-          "deadline": "2027-06-01",
+          "deadline": "2026-12-30",
           "urls": [
             "https://call-for-papers.sas.upenn.edu/node/109887"
           ]
@@ -393,7 +393,7 @@
         {
           "call": "upenn-105766",
           "title": "'Forms, Limits and Future Directions of Storytelling in Migration Research'",
-          "deadline": "2027-02-28",
+          "deadline": "2026-09-30",
           "urls": [
             "https://call-for-papers.sas.upenn.edu/node/105766"
           ]
@@ -632,7 +632,7 @@
         {
           "call": "upenn-109488",
           "title": "Digital Gothic: Hoax Horror, Collaborative Storytelling, Internet Folklore, and the Contemporary Gothic Online Special Issue of Gothic Studies",
-          "deadline": "2027-03-06",
+          "deadline": "2027-03-01",
           "urls": [
             "https://call-for-papers.sas.upenn.edu/node/109488"
           ]
@@ -712,7 +712,7 @@
         {
           "call": "upenn-107958",
           "title": "'What Did Get Out Get Us?'",
-          "deadline": "2027-02-15",
+          "deadline": "2026-10-31",
           "urls": [
             "https://call-for-papers.sas.upenn.edu/node/107958"
           ]
@@ -835,7 +835,7 @@
         {
           "call": "upenn-109776",
           "title": "'Theorizing Fashion Beyond Sustainability'",
-          "deadline": "2027-08-01",
+          "deadline": "2027-02-19",
           "urls": [
             "https://call-for-papers.sas.upenn.edu/node/109776"
           ]
@@ -1229,7 +1229,7 @@
         {
           "call": "upenn-111205",
           "title": "M/C journal issue on the theme of ‘surface’",
-          "deadline": "2027-06-16",
+          "deadline": "2027-04-16",
           "urls": [
             "https://call-for-papers.sas.upenn.edu/node/111205"
           ]
@@ -3008,19 +3008,19 @@
       "name": "Dortmund Disputes on Economic Justice",
       "calls": [
         {
+          "call": "philevents-139894",
+          "title": "2nd Dortmund Disputes on Economic Justice",
+          "deadline": "2026-02-01",
+          "urls": [
+            "https://philevents.org/event/show/139894"
+          ]
+        },
+        {
           "call": "philevents-153829",
           "title": "3rd Dortmund Disputes on Economic Justice",
           "deadline": "2027-01-15",
           "urls": [
             "https://philevents.org/event/show/153829"
-          ]
-        },
-        {
-          "call": "philevents-139894",
-          "title": "2nd Dortmund Disputes on Economic Justice",
-          "deadline": "2027-02-01",
-          "urls": [
-            "https://philevents.org/event/show/139894"
           ]
         }
       ]
@@ -3742,7 +3742,7 @@
         {
           "call": "philevents-157617",
           "title": "The 17th European Workshop on Ecological Psychology",
-          "deadline": "2027-02-04",
+          "deadline": "2027-02-05",
           "urls": [
             "https://philevents.org/event/show/157617"
           ]
@@ -3755,7 +3755,7 @@
         {
           "call": "conference-map-life-evolution-2027",
           "title": "Evolution Meeting 2027",
-          "deadline": "2027-04-01",
+          "deadline": "2027-05-01",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/life/evolution.yml#2027"
           ]
@@ -3846,7 +3846,7 @@
         {
           "call": "conference-map-earth-gsa-2027",
           "title": "GSA Connects 2027",
-          "deadline": "2027-05-18",
+          "deadline": "2027-08-05",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/gsa.yml#2027"
           ]
@@ -4054,7 +4054,7 @@
         {
           "call": "conference-map-engineering-cdc-2027",
           "title": "CDC 2027",
-          "deadline": "2027-03-17",
+          "deadline": "2027-03-31",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/cdc.yml#2027"
           ]
@@ -4405,7 +4405,7 @@
         {
           "call": "conference-map-econ-msom-2027",
           "title": "MSOM Conference 2027",
-          "deadline": "2027-01-04",
+          "deadline": "2027-01-18",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/econ/msom.yml#2027"
           ]
@@ -5335,19 +5335,6 @@
       ]
     },
     {
-      "name": "MindGrad-Warwick Graduate Conference in the Philosophy of Mind",
-      "calls": [
-        {
-          "call": "philevents-152113",
-          "title": "Attendee Registration: MindGrad 2027",
-          "deadline": "2027-01-31",
-          "urls": [
-            "https://philevents.org/event/show/152113"
-          ]
-        }
-      ]
-    },
-    {
       "name": "National Communication Association Annual Convention",
       "calls": [
         {
@@ -5496,7 +5483,7 @@
         {
           "call": "philevents-155201",
           "title": "PLP Graduate Forum Seminar Series 2026–27",
-          "deadline": "2027-02-01",
+          "deadline": "2026-11-20",
           "urls": [
             "https://philevents.org/event/show/155201"
           ]
@@ -5691,7 +5678,7 @@
         {
           "call": "philevents-149609",
           "title": "Junior Faculty Workshop on Unalienable Rights",
-          "deadline": "2027-05-21",
+          "deadline": "2027-01-04",
           "urls": [
             "https://philevents.org/event/show/149609"
           ]

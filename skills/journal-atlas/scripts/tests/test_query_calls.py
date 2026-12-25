@@ -121,3 +121,11 @@ def test_a_conference_matches_on_its_topics():
     journal = {"topics": [("Innovative Human-Technology Interaction", 40), ("Digital Economy and Work Transformation", 20)]}
     assert query_calls.topics_met(["human-AI", "work", "botany"], journal, []) == ["human-AI", "work"]
     assert query_calls.topics_met(["botany"], journal, ["botany"]) == ["botany"]
+
+
+def test_a_date_for_one_part_is_printed_although_it_is_before_the_deadline():
+    call = {"deadline": "2027-01-18", "days_left": 14, "dates": [
+        {"date": "2026-11-01", "for": "abstract", "track": "side-format"},
+        {"date": "2027-01-04", "for": "paper", "track": "side-format"},
+        {"date": "2027-01-18", "for": "abstract", "track": "regular", "part": "talk"}]}
+    assert query_calls.dates_after(call) == " (paper (side-format) 2027-01-04, abstract for a talk 2027-01-18)"

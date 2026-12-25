@@ -12,11 +12,16 @@ deadline, so every page is read and the posts whose deadline has passed are
 left out. A row gives the title, the deadline and one field for "full name /
 name of organization". The category lists say which categories a post is in.
 
-Not read: a call's own page. It adds nothing in a field of its own but the
-categories and a contact's address, and at one request a minute the open calls
-would take a working day. So a record from here has no address for the call's
-own page and no dates or place for an event: the site has no field for either.
-The start of the announcement's text, which the lists show, is not kept.
+A post's own page is read only where the post names a journal or is in the
+dataset already: at one request a minute all the open posts would take a working
+day. The page has the whole text of the announcement, which is read for its own
+deadline and for what is due (cfp/wording.py), and not kept: the site has one
+"deadline for submissions", and posters put the date of the finished articles
+there when abstracts are due months before. A post where the two do not agree is
+held until somebody has looked.
+
+The site has no field for the address of a call's own page, nor for the dates or
+place of an event, so a record from here has none.
 
 The one name field holds a person as often as an institution. Only a part of it
 that is plainly an institution, a society or a journal is kept
@@ -29,7 +34,8 @@ import html
 import re
 from typing import Iterator
 
-from ..fetch import Fetcher
+from .. import wording
+from ..fetch import FetchError, Fetcher
 from ..model import JOURNAL_WORDS, Listing, fold
 
 NAME = "upenn"
@@ -39,6 +45,7 @@ ROLE = "aggregator"
 HOME = "https://call-for-papers.sas.upenn.edu"
 MAX_PAGES = 80               # of one list; the list of all posts had 33 on the first read
 CATEGORY_MAX_AGE_DAYS = 6.0  # a weekly run reads the categories again
+POST_MAX_AGE_DAYS = 30.0     # a post's own page
 
 _ARTICLE = re.compile(r"<article class=\"[^\"]*\bnode-(\d+) node\b(.*?)</article>", re.S)
 _CATEGORY = re.compile(r"href=\"/category/([a-z-]+)\"[^>]*>([^<]+)</a>")
@@ -183,6 +190,12 @@ def parse_list(page: str) -> list[dict]:
     return rows
 
 
+def post_text(page: str) -> str:
+    """The announcement on a post's own page. Read for dates, never kept."""
+    m = re.search(r'field-name-field-cfp-content .*?<div class="field-item even">(.*?)</div>\s*</div>\s*</div>', page, re.S)
+    return wording.plain(m.group(1)) if m else ""
+
+
 def _pages(fetcher: Fetcher, category: str, max_age_days: float) -> Iterator[str]:
     for number in range(MAX_PAGES):
         page = fetcher.get(list_url(category, number), max_age_days=max_age_days)
@@ -193,7 +206,8 @@ def _pages(fetcher: Fetcher, category: str, max_age_days: float) -> Iterator[str
 
 def read(fetcher: Fetcher, today: dt.date, details: bool = True,
          known: dict[str, str | None] | None = None, report: dict | None = None) -> Iterator[Listing]:
-    """Every post whose deadline has not passed. `details` False leaves out the category lists."""
+    """Every post whose deadline has not passed. `details` False leaves out the category lists and the posts' own pages."""
+    known = known or {}
     report = report if report is not None else {}
     rows: dict[str, dict] = {}
     names: dict[str, str] = {}
@@ -215,7 +229,16 @@ def read(fetcher: Fetcher, today: dt.date, details: bool = True,
     for key, row in rows.items():
         event = is_event(row["title"], topics.get(key, []))
         journal = None if event else journal_in(row["name"])
-        yield Listing(
+        one = Listing(
             site=NAME, role=ROLE, key=key, url=f"{HOME}/node/{key}", title=row["title"],
             listing="event" if event else "publication", deadline=row["deadline"], topics=topics.get(key, []),
-            organizer=institution_in(row["name"]) if not journal else None, venue_name=journal)
+            organizer=institution_in(row["name"]) if not journal else None, venue_name=journal, checked=False)
+        if details and (journal or one.url in known):
+            changed = one.url in known and known[one.url] != row["deadline"].isoformat()
+            try:
+                text = post_text(fetcher.get(one.url, max_age_days=0 if changed else POST_MAX_AGE_DAYS))
+                one.checked = True
+                wording.apply(one, text)
+            except FetchError:         # one page missing does not lose the row
+                report["all"]["pages_not_read"] += 1
+        yield one

@@ -244,6 +244,20 @@ def test_read_without_details_asks_only_for_the_lists():
     assert not any("/event/show/" in url for url in web.asked)
 
 
+def test_a_run_from_the_cache_keeps_the_day_each_page_was_read(tmp_path):
+    lists, page = dt.datetime(2026, 12, 20, 12, tzinfo=dt.timezone.utc), dt.datetime(2026, 12, 21, 12, tzinfo=dt.timezone.utc)
+    now = [lists]
+    first, _, _ = reader(tmp_path=tmp_path, now=lambda: now[0])
+    for url in SITE:
+        now[0] = page if "/event/show/" in url else lists
+        first.get(url)
+    offline, web, _ = reader(tmp_path=tmp_path, offline=True, now=lambda: page + dt.timedelta(days=5))
+    data = model.Dataset()
+    (row,) = collect_calls.read_sites(data, ["philevents"], offline, dt.date(2026, 12, 26), True, [])
+    assert row["read"] == "2026-12-20" and web.asked == []
+    assert {s["read"] for r in data.records for s in r["sources"]} == {"2026-12-21"}
+
+
 def test_one_missing_page_keeps_the_row_and_a_refusal_stops_the_site():
     pages = {k: v for k, v in SITE.items() if not k.endswith("/103")}
     report: dict = {}
@@ -318,6 +332,78 @@ def test_an_extended_deadline_updates_the_same_record():
     assert record["previous_deadlines"] == [{"deadline": "2027-01-10", "replaced": "2026-12-29"}]
     assert record["sources"][0]["first_seen"] == "2026-12-22" and record["sources"][0]["read"] == "2026-12-29"
     assert ds.stats["seen_again"] == 1 and ds.stats["deadline_changed"] == 1
+
+
+def test_two_lists_that_disagree_give_the_earliest_date_still_to_come_whichever_is_read_last():
+    early, late = dt.date(2027, 1, 17), dt.date(2027, 1, 18)
+    for first, second in ((early, late), (late, early)):
+        ds = model.Dataset()
+        ds.add(L(deadline=first), TODAY)
+        ds.add(L(url="https://other.example.org/9", site="upenn", deadline=second), TODAY + dt.timedelta(days=1))
+        (record,) = ds.records
+        assert record["deadline"] == "2027-01-17" and not record["extended"]
+        assert {s["deadline"] for s in record["sources"]} == {"2027-01-17", "2027-01-18"}
+    ds.add(L(deadline=dt.date(2027, 2, 18)), dt.date(2027, 1, 19))      # one list has the extension, the other the date that has passed
+    assert ds.records[0]["deadline"] == "2027-02-18"
+
+
+FIX = {"url": "https://agg.example.org/1", "deadline": "2027-01-04", "deadline_was": "2027-05-21"}
+
+
+@pytest.mark.parametrize("more, gives, read_as", [({}, "2027-05-21", "2027-01-04"), ({"gives": "2027-01-15"}, "2027-01-15", "2027-01-04")])
+def test_a_reviewed_date_applies_to_the_file_and_to_every_later_read(more, gives, read_as):
+    ds = model.Dataset()
+    ds.add(L(deadline=dt.date(2027, 5, 21)), TODAY)
+    again = model.Dataset(ds.records, corrections=[{**FIX, **more, "submit": "paper"}])
+    for step in (lambda: again.correct(TODAY), lambda: again.add(L(deadline=dt.date(2027, 5, 21)), TODAY), lambda: again.correct(TODAY)):
+        step()
+        (record,) = again.finish(TODAY)
+        assert (record["deadline"], record["submit"], record["extended"]) == ("2027-01-04", "paper", False)
+        assert (record["sources"][0]["deadline"], record["sources"][0]["read_as"]) == (gives, read_as)
+        assert "previous_deadlines" not in record      # the source did not move: it was misread
+    ds = model.Dataset([], corrections=[{**FIX, **more}])
+    ds.add(L(deadline=dt.date(2027, 5, 21)), TODAY)
+    assert "previous_deadlines" not in ds.records[0]
+    again.add(L(deadline=dt.date(2027, 6, 1)), TODAY)  # the source changes its date: the correction has ended
+    assert again.records[0]["deadline"] == "2027-06-01" and "read_as" not in again.records[0]["sources"][0]
+
+
+@pytest.mark.parametrize("more, submit, dates", [
+    ({"submit": "abstract"}, "abstract", [("2027-01-04", "abstract")]),
+    ({"paper": "2027-03-01"}, "paper", [("2027-01-04", "abstract"), ("2027-03-01", "paper")]),
+])
+def test_a_reviewed_date_says_what_is_due_on_it(more, submit, dates):
+    ds = model.Dataset([], corrections=[{**FIX, **more}])
+    ds.add(L(deadline=dt.date(2027, 5, 21)), TODAY)
+    ds.correct(TODAY)
+    assert ds.records[0]["submit"] == submit and [(d["date"], d["for"]) for d in ds.records[0]["dates"]] == dates
+
+
+def test_a_reviewed_extension_says_so():
+    ds = model.Dataset([], corrections=[{**FIX, "deadline": "2027-05-25", "extended": True}])
+    assert ds.add(L(deadline=dt.date(2027, 5, 21)), TODAY)["extended"] is True
+
+
+def test_a_call_on_hold_has_no_date_until_somebody_reads_one():
+    held = dict(deadline=None, gives=dt.date(2027, 5, 21), held="The field shows the day of the event.")
+    ds = model.Dataset()
+    ds.add(L(**held), TODAY)
+    (record,) = ds.finish(TODAY)
+    assert (record["deadline"], record["status"], record["note"]) == (None, "undated", "The field shows the day of the event.")
+    assert (record["sources"][0]["deadline"], record["sources"][0]["read_as"]) == ("2027-05-21", None)
+    again = model.Dataset(ds.records, corrections=[FIX])
+    again.correct(TODAY)
+    (record,) = again.finish(TODAY)
+    assert (record["deadline"], record["status"]) == ("2027-01-04", "open") and "note" not in record
+
+
+def test_a_field_changed_to_the_day_of_the_event_does_not_replace_a_date_that_the_text_still_names():
+    ds = model.Dataset()
+    ds.add(L(deadline=dt.date(2027, 2, 1), event_start=dt.date(2027, 5, 21)), TODAY)
+    held = dict(deadline=None, gives=dt.date(2027, 5, 21), held="The field shows the day of the event.", event_start=dt.date(2027, 5, 21))
+    record = ds.add(L(**held, stated=[dt.date(2027, 2, 1), dt.date(2027, 2, 2)]), TODAY)
+    assert record["deadline"] == "2027-02-01" and "note" not in record and not record["extended"]
+    assert ds.add(L(**held, stated=[dt.date(2027, 3, 1)]), TODAY)["deadline"] is None      # the text has another date now
 
 
 def test_a_deadline_moved_earlier_is_recorded_but_is_no_extension():

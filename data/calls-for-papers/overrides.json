@@ -194,7 +194,8 @@
       "url": "https://philevents.org/event/show/152113",
       "host_page": "https://warwick.ac.uk/fac/soc/philosophy/research/researchcentres/wma/",
       "read": "2026-12-23",
-      "why": "The research centre's calendar lists the MindGrad conference for 20-21 February 2027."
+      "why": "The research centre's calendar lists the MindGrad conference for 20-21 February 2027. Read on 2026-12-25: the listing is a registration for people who attend; it asks for no contribution.",
+      "remove": true
     },
     {
       "url": "https://philevents.org/event/show/154333",
@@ -212,7 +213,9 @@
       "url": "https://philevents.org/event/show/139894",
       "host_page": "https://ipp.ht.tu-dortmund.de/veranstaltungsdetail/2nd-dortmund-disputes-on-economic-justice-2-1-60970/",
       "read": "2026-12-23",
-      "why": "The philosophy institute's event page announces the 2nd edition under this title for 25-26 June 2026 at TU Dortmund."
+      "why": "The philosophy institute's event page announces the 2nd edition under this title for 25-26 June 2026 at TU Dortmund. Read on 2026-12-25: the text gives 1 February 2026, and the event was in June 2026; the deadline field has the year wrong.",
+      "deadline": "2026-02-01",
+      "deadline_was": "2027-02-01"
     },
     {
       "url": "https://philevents.org/event/show/156561",
@@ -236,7 +239,8 @@
       "url": "https://philevents.org/event/show/152145",
       "host_page": "https://philreligion.nd.edu/research-initiatives/notre-dame-summer-seminars-in-philosophy-of-religion/apply-summer-seminar-2027/",
       "read": "2026-12-23",
-      "why": "The centre's application page for the 2027 summer seminar gives 28 June to 9 July 2027 and a 15 January 2027 deadline."
+      "why": "The centre's application page for the 2027 summer seminar gives 28 June to 9 July 2027 and a 15 January 2027 deadline. A funded summer seminar that people apply to attend with a statement and a CV; no paper is presented. Read on 2026-12-25: the listing says so.",
+      "kind": "summer-school"
     },
     {
       "url": "https://philevents.org/event/show/156809",
@@ -266,13 +270,18 @@
       "url": "https://philevents.org/event/show/157069",
       "host_page": "https://www.helsinki.fi/en/conferences/18th-biennial-inem-conference",
       "read": "2026-12-23",
-      "why": "The university's conference site presents the 18th biennial conference of the network with its call for papers and a January 2027 deadline."
+      "why": "The university's conference site presents the 18th biennial conference of the network with its call for papers and a January 2027 deadline. Read on 2026-12-25: https://inem2027.sciencesconf.org/ gives 11 January 2027, as the deadline field does; the text of the listing still has 4 January.",
+      "deadline": "2027-01-11",
+      "deadline_was": "2027-01-11",
+      "gives": "2027-01-04",
+      "submit": "abstract"
     },
     {
       "url": "https://philevents.org/event/show/156849",
       "host_page": "https://philosophy.rutgers.edu/philosophyevents/event-details/1887-rutgersmetaphysicalmayhem",
       "read": "2026-12-23",
-      "why": "The department's event page lists Rutgers Metaphysical Mayhem as a conference starting 24 May 2027 in its seminar room."
+      "why": "The department's event page lists Rutgers Metaphysical Mayhem as a conference starting 24 May 2027 in its seminar room. A summer school for doctoral students who apply to attend; no paper is asked for. Read on 2026-12-25: the listing says so.",
+      "kind": "summer-school"
     },
     {
       "url": "https://call-for-papers.sas.upenn.edu/node/105690",
@@ -302,7 +311,10 @@
     {
       "url": "https://call-for-papers.sas.upenn.edu/node/107958",
       "venue_name": "Horror Studies",
-      "why": "The name field of the listing gives the journal."
+      "why": "The name field of the listing gives the journal. Read on 2026-12-25: the post asks for abstracts by 31 October 2026; 15 February 2027 is for the full articles.",
+      "deadline": "2026-10-31",
+      "deadline_was": "2027-02-15",
+      "submit": "abstract"
     },
     {
       "url": "https://call-for-papers.sas.upenn.edu/node/111045",
@@ -538,6 +550,201 @@
       "url": "https://github.com/hci-deadlines/conf-database/blob/main/conferences/imwut.yml#2027",
       "venue": "acm-ubicomp",
       "why": "IMWUT papers are the main track of UbiComp/ISWC, which has an entry; the list's own title names both, and its edition is the conference of 3-7 October 2027 in Seoul."
+    },
+    {
+      "url": "https://philevents.org/event/show/149609",
+      "deadline": "2027-01-04",
+      "deadline_was": "2027-05-21",
+      "submit": "paper",
+      "why": "Read on 2026-12-25: the text says that applications must be submitted by 4 January 2027; the deadline field has the first day of the workshop."
+    },
+    {
+      "url": "https://philevents.org/event/show/157441",
+      "deadline": "2027-01-08",
+      "deadline_was": "2027-05-14",
+      "why": "Read on 2026-12-25: the text asks for a full paper or an extended abstract by 8 January 2027, 5pm Mountain Time; the deadline field has the first day of the event. Full papers follow by 16 April.",
+      "paper": "2027-04-16"
+    },
+    {
+      "url": "https://philevents.org/event/show/157597",
+      "deadline": "2027-01-10",
+      "deadline_was": "2027-03-10",
+      "gives": "2027-01-15",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives two dates, \"Deadline for submission: 15.01.2027\" and abstracts by 10.01.2027; the earlier is used. The deadline field has the first day of the event."
+    },
+    {
+      "url": "https://call-for-papers.sas.upenn.edu/node/109887",
+      "deadline": "2026-12-30",
+      "deadline_was": "2027-06-01",
+      "why": "Read on 2026-12-25: the post asks for abstracts by 30 December 2026; 1 June 2027 is for first drafts.",
+      "paper": "2027-06-01"
+    },
+    {
+      "url": "https://philevents.org/event/show/155725",
+      "deadline": "2027-01-04",
+      "deadline_was": "2026-12-31",
+      "submit": "abstract",
+      "extended": true,
+      "why": "Read on 2026-12-25: the text says the deadline is extended to 4 January, and https://shaunak-phadnis.github.io/nictacg-2027/ gives 4 January 2027 beside a struck-out date."
+    },
+    {
+      "url": "https://philevents.org/event/show/156969",
+      "deadline": "2027-01-11",
+      "deadline_was": "2027-01-10",
+      "submit": "abstract",
+      "extended": true,
+      "why": "Read on 2026-12-25: the organizer's page gives an extended abstract deadline of 11 January 2027."
+    },
+    {
+      "url": "https://philevents.org/event/show/156113",
+      "deadline": "2027-02-01",
+      "deadline_was": "2027-05-21",
+      "gives": "2027-02-02",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives 1 February 2027 as the deadline and also asks for abstracts by 2 February; the earlier is used. The deadline field now has the first day of the conference."
+    },
+    {
+      "url": "https://philevents.org/event/show/156665",
+      "deadline": "2027-01-15",
+      "deadline_was": "2027-01-16",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text asks for abstracts by 15 January 2027; the deadline field has the 16th."
+    },
+    {
+      "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ims.yml#2027",
+      "deadline": "2027-01-06",
+      "deadline_was": "2027-01-06",
+      "submit": "late",
+      "why": "Read on 2026-12-25: the list gives 8 December 2026 for the papers of two of the three meetings (RFSA, RFTT). 6 January 2027 is for the integrated-circuits symposium (RFIC) alone."
+    },
+    {
+      "url": "https://philevents.org/event/show/153113",
+      "deadline": "2026-10-13",
+      "deadline_was": "2027-01-07",
+      "why": "Read on 2026-12-25: the text gives 13 October 2026; the deadline field has a day of the event."
+    },
+    {
+      "url": "https://philevents.org/event/show/154097",
+      "deadline": "2026-12-01",
+      "deadline_was": "2027-04-02",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text asks for abstracts by 1 December 2026; the deadline field has the first day of the event."
+    },
+    {
+      "url": "https://philevents.org/event/show/154377",
+      "deadline": "2026-12-18",
+      "deadline_was": "2027-04-13",
+      "why": "Read on 2026-12-25: the text gives 18 December 2026; the deadline field has the first day of the event."
+    },
+    {
+      "url": "https://philevents.org/event/show/155201",
+      "deadline": "2026-11-20",
+      "deadline_was": "2027-02-01",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives 20 November 2026, and https://plpoxford.org/graduate-forum/seminars says that the call closed on that day."
+    },
+    {
+      "url": "https://philevents.org/event/show/146681",
+      "deadline": "2026-06-01",
+      "deadline_was": "2027-06-01",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives 1 June 2026, and the event is in January 2027; the deadline field has the year wrong."
+    },
+    {
+      "url": "https://philevents.org/event/show/144522",
+      "deadline": "2026-04-01",
+      "deadline_was": "2027-04-01",
+      "why": "Read on 2026-12-25: the text gives 1 April 2026, and the event was in December 2026; the deadline field has the year wrong."
+    },
+    {
+      "url": "https://call-for-papers.sas.upenn.edu/node/105766",
+      "deadline": "2026-09-30",
+      "deadline_was": "2027-02-28",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the post asks for abstracts by 30 September 2026; the due date of the post is another one."
+    },
+    {
+      "url": "https://philevents.org/event/show/155145",
+      "deadline": "2027-01-30",
+      "deadline_was": "2027-04-03",
+      "submit": "paper",
+      "why": "Read on 2026-12-25: the text asks for papers by 30 January 2027; the deadline field has the first day of the conference."
+    },
+    {
+      "url": "https://philevents.org/event/show/156893",
+      "deadline": "2027-01-31",
+      "deadline_was": "2027-05-21",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text asks for extended abstracts by 31 January 2027; the deadline field has the first day of the workshop."
+    },
+    {
+      "url": "https://philevents.org/event/show/156077",
+      "deadline": "2027-02-20",
+      "deadline_was": "2027-06-16",
+      "why": "Read on 2026-12-25: the text and https://eacap.github.io/cfp give 20 February 2027; the deadline field has the first day of the conference."
+    },
+    {
+      "url": "https://philevents.org/event/show/155437",
+      "deadline": "2027-03-31",
+      "deadline_was": "2027-10-12",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives the end of March 2027 and https://ff.uhk.cz/navigating/ gives 31 March 2027; the deadline field has the first day of the event."
+    },
+    {
+      "url": "https://philevents.org/event/show/155297",
+      "deadline": "2027-01-30",
+      "deadline_was": "2027-06-16",
+      "gives": "2027-01-15",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: https://peircesociety.org/2027-general-meeting/ asks for abstracts no later than 30 January 2027; the text of the listing has 15 January, its deadline field the first day of the event."
+    },
+    {
+      "url": "https://philevents.org/event/show/155709",
+      "deadline": "2027-01-10",
+      "deadline_was": "2027-01-10",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text has 11 January 2026, a year that has passed; the deadline field, one day earlier in 2027, is used."
+    },
+    {
+      "url": "https://philevents.org/event/show/156717",
+      "deadline": "2027-01-27",
+      "deadline_was": "2027-01-20",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: https://mcct.site/ says that applications close on 27 January 2027; the listing has 20 January."
+    },
+    {
+      "url": "https://call-for-papers.sas.upenn.edu/node/109488",
+      "deadline": "2027-03-01",
+      "deadline_was": "2027-03-06",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text of the post asks for proposals by 1 March 2027; the due date of the post is the 6th."
+    },
+    {
+      "url": "https://call-for-papers.sas.upenn.edu/node/111205",
+      "deadline": "2027-04-16",
+      "deadline_was": "2027-06-16",
+      "submit": "paper",
+      "why": "Read on 2026-12-25: the text of the post gives 16 April 2027 for articles; the due date of the post is two months later."
+    },
+    {
+      "url": "https://call-for-papers.sas.upenn.edu/node/109776",
+      "deadline": "2027-02-19",
+      "deadline_was": "2027-08-01",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text of the post asks for abstracts by 19 February 2027; the due date of the post is a later step."
+    },
+    {
+      "url": "https://philevents.org/event/show/157037",
+      "deadline": "2027-02-28",
+      "deadline_was": "2027-06-17",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives 28 February 2027 for abstracts; the deadline field has the first day of the conference."
+    },
+    {
+      "url": "https://philevents.org/event/show/157585",
+      "kind": "summer-school",
+      "why": "A summer programme for undergraduates who apply with a form and a letter; no paper is asked for. Read on 2026-12-25: the listing says so."
     }
   ],
   "same_call": [
@@ -673,6 +880,13 @@
         "https://github.com/conference-map/conference-map/blob/main/disciplines/life/ebsa.yml#2027"
       ],
       "why": "One joint congress in Berlin, 5 September 2027: the list gives both the same page and the same dates."
+    },
+    {
+      "urls": [
+        "https://philevents.org/event/show/156077",
+        "https://philevents.org/event/show/156097"
+      ],
+      "why": "Read on 2026-12-25: one conference in Seoul, 16-18 June 2027, entered twice under two titles; both name the same site and the same deadline."
     }
   ],
   "institution_hosts": [

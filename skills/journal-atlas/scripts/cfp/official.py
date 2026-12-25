@@ -337,8 +337,10 @@ def _read_all(root: Path) -> tuple[list[dict], list[dict]]:
                     whole.append({**facts, "kind": "conference" if is_event else "special-issue", "text": text, "urls": urls,
                                   "why": why, "dates": dates_in(text), "conditions": conditions(journal, content)})
                     continue
-                # A link that carries a label of its own belongs to one call; "source 1" and the like do not say which.
-                own = len(links) == len(calls) > 1 and not any(re.match(r"source\b", label, re.I) for label, _ in links)
+                # A link that carries a label of its own belongs to one call, and so does "source 2" where there is one number for each call.
+                labels = [label.strip().lower() for label, _ in links]
+                own = len(links) == len(calls) > 1 and (labels == [f"source {n}" for n in range(1, len(calls) + 1)]
+                                                        or not any(re.match(r"source\b", label) for label in labels))
                 for n, call in enumerate(calls):
                     items.append({**facts, "kind": "conference" if is_event else "special-issue", "title": call["title"],
                                   "stages": call["stages"], "closed": call["closed"], "urls": [links[n][1]] if own else urls,

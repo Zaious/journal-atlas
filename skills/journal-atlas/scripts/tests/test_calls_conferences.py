@@ -31,6 +31,28 @@ def test_what_is_due_and_when():
     assert cm(("d", "2026-12-01", "Papers"), ("a", "2027-02-01", "Industry abstracts")) == ("2027-02-01", "late")
 
 
+@pytest.mark.parametrize("rows, expected", [
+    ((("d", "2027-02-01", "Full paper for the Rivers Day mini-conferences"), ("a", "2027-02-15", "Extended abstract for the main conference")), ("2027-02-15", "abstract")),
+    ((("d", "2027-02-01", "Joint LETTERS and RIV papers"), ("d", "2027-02-15", "RIV-only papers")), ("2027-02-15", "paper")),
+    ((("a", "2027-02-01", "Early decision abstracts"), ("a", "2027-04-15", "Regular abstracts")), ("2027-04-15", "abstract")),
+    ((("a", "2027-02-01", "Virtual and Rivers Prize talks"), ("a", "2027-03-01", "In-person talks"), ("a", "2027-04-01", "Posters")), ("2027-03-01", "abstract")),
+])
+def test_a_date_for_one_part_is_not_the_deadline_of_the_meeting(rows, expected):
+    assert cm(*rows) == expected
+    assert cm(rows[0]) is not None         # with nothing else, it is what there is
+
+
+@pytest.mark.parametrize("comment, part", [
+    ("Oral abstracts", "talk"), ("Oral presentation consideration", "talk"), ("In-person talks", "talk"), ("Poster abstracts", "poster"),
+    ("In-person poster abstracts", "poster"), ("Virtual poster abstracts", "poster"), ("Oral and poster abstracts", None),
+    ("Regular abstracts", None), ("Posters, roundtables and lightning talks", None), ("Talk and poster abstracts", None),
+])
+def test_what_a_date_is_for(comment, part):
+    timeline = [{"abstract_deadline": "2027-02-01", "comment": comment}]
+    one = conf.listing(conf.Edition("X", 2027, conference_map.tracks_of({"timeline": timeline})), "conference-map", "https://github.com/a/b/blob/main/d/m/x.yml#2027", TODAY)
+    assert one.dates[0].get("part") == part
+
+
 def test_a_paper_whose_abstract_was_due_is_closed():
     assert cm(("a", "2026-12-01", "Regular abstracts"), ("d", "2027-04-01", "Full manuscripts")) is None
     assert cm(("a", "2026-12-01", "Initial abstracts"), ("a", "2027-02-01", "Extended abstracts")) is None
@@ -140,11 +162,12 @@ def test_the_next_round_is_not_an_extension():
 
 
 def test_a_correction_ends_when_the_list_changes():
-    fix = {"deadline": "2027-02-06", "deadline_was": "2027-02-01"}
-    one, later = listing("ccfddl"), listing("ccfddl", day="2027-02-09")
-    conf.correct(one, fix)
-    conf.correct(later, fix)
-    assert (one.deadline.isoformat(), one.dates[0]["date"], later.deadline.isoformat()) == ("2027-02-06", "2027-02-06", "2027-02-09")
+    one = listing("ccfddl")
+    data = model.Dataset(corrections=[{"url": one.url, "deadline": "2027-02-06", "deadline_was": "2027-02-01"}])
+    record = data.add(one, TODAY)
+    assert (record["deadline"], record["dates"][0]["date"]) == ("2027-02-06", "2027-02-06")
+    assert (record["sources"][0]["deadline"], record["sources"][0]["read_as"]) == ("2027-02-01", "2027-02-06")   # what the list gives stays visible
+    assert data.add(listing("ccfddl", day="2027-02-09"), TODAY)["deadline"] == "2027-02-09" and "read_as" not in record["sources"][0]
 
 
 def test_the_basis_says_which_list_and_needs_the_official_page():
