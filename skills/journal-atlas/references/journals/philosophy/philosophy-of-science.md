@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | No: the publisher's policy, printed in the journal's instructions |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
-| **Summary** | Cambridge University Press's general AI ethics policy applies (not a page of the journal's own; it links to CUP's publishing ethics page): generative AI (such as ChatGPT) may not be listed as an author; if AI tools are used for text/images/data analysis this must be disclosed in the Acknowledgements, stating the tool version, date of use, how it was used and what changes were made; AI output must not breach CUP's duplication/plagiarism policy. No clause of the journal's own tightening or loosening it was seen, so it is judged to be CUP's standard policy applied (not tailored to the journal). leniency=2 because the direction is usable with disclosure, but the requirements are quite specific and strict (version/date/changes must be detailed), on the conservative side. |
-| **Source URL** | https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of Cambridge University Press, scored the same in every entry that rests on it) |
+| **Summary** | Publisher-wide (Cambridge University Press), printed in the journal's instructions: authors must always declare and describe AI used to generate text or images, translation included, or to analyse or extract insights from data or other materials. Basic spelling or language checks, single words or brief phrases, and minor formatting need no declaration. AI cannot be an author, and must not replace human critical thinking to an extent that the author is no longer fully accountable ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/preparing-your-materials), read 2026-12-25). Generated text is declared in the acknowledgments or a footnote, data work in the methods section, images in their captions (same page) |
+| **Source URL** | https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
@@ -204,7 +204,7 @@
 - **experiential.desk_reject_pct**: The SciRev page provides no rejection rate figure; PhilSci's official editorial policy page does not quantify the rejection rate; because this is a pure philosophy journal, it is outside the coverage of the mainstream science and engineering submission community on the Chinese forums (小木蟲 (Muchong)/知乎 (Zhihu)), and searching showed no specific first-hand discussion of rejection rates; only SEO-style paper agency sites (letpub/iikx etc.) give a vague '6-12 weeks' figure and wrongly name the publisher as Elsevier (it is actually Cambridge University Press), so that source is judged unreliable, not used, and the field is left blank.
 - **experiential.acceptance_note**: No specific first-hand forum/community discussion of the journal's acceptance rate or acceptance preferences was found (a reddit r/AskAcademia search had no relevant result; a 知乎 (Zhihu) search returned only SCI ranking-tier / impact factor SEO pages, not real submission experience sharing).
 - **experiential.reviewer_culture**: No specific source describes the journal's reviewer culture (harsh/friendly/ideological leaning etc.); the only specific first-hand experience (a single SciRev review) mentions only a drawn-out process and doubts about editorial professionalism, which is not enough to summarise 'reviewer culture', so it is not written into that field and is only kept in the review_time_months description with the source noted.
-- **ai_policy.gate/leniency (journal-specific)**: No AI use policy page unique to this journal was found (it only links to the CUP publishing group's generic ethics policy), so this field is judged to apply a group-level policy rather than journal-customised rules, as noted in the summary.
+- **ai_policy — rule of the journal's own**: none found; the AI section of the journal's instructions is Cambridge's text ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/preparing-your-materials), read 2026-12-25)
 - **positioning.accepts_now (CFP)**: The search found no recent (2024-2026) special issue call (special issue CFP) from this journal (Philosophy of Science, the official PSA journal); the special issue calls found belong to other journals in the same field (Journal for General Philosophy of Science, Studies in History and Philosophy of Science), not this one, so they are not counted as positioning support for this journal; inference is made only from the topics actually published in the latest issue and the scope of the official call for submissions.
 
 **Cross-language checks performed (mandatory per methodology):**
@@ -221,7 +221,8 @@
 
 ### Hard Blockers
 
-*(pending)*
+
+- **Submission caps**: one article or discussion note under review at a time, and at most one every six months; coauthored papers may be excepted from the six-month rule if the editors agree. After an acceptance the author waits 12 months before submitting another. Essay reviews, book reviews and submissions for the PSA biennial meeting are not counted ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions), read 2026-12-25).
 
 ### Soft Tax
 
@@ -251,3 +252,5 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
+| 2026-12-25 | Submission caps added; AI rule corrected: where to declare, and what needs no declaration. | @Zaious (AI-assisted) |

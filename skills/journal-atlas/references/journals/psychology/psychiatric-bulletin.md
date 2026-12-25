@@ -87,7 +87,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | AI and LLM tools may not be listed as an author on any work published by Cambridge; authors are accountable for any use of AI, which must not replace human critical thinking, judgement and oversight (rules of the successor, BJPsych Bulletin) ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/journal-policies/publishing-ethics), read 2026-12-22) |
+| **Summary** | AI and LLM tools may not be listed as an author on any work published by Cambridge; authors are accountable for any use of AI, which must not replace human critical thinking, judgement and oversight (rules of the successor, BJPsych Bulletin) ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/journal-policies/publishing-ethics), read 2026-12-22). The successor also asks for help from AI tools to be noted in the acknowledgements, and for a set statement when none was used ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/author-instructions/preparing-your-materials), read 2026-12-25) |
 | **Source URL** | https://www.cambridge.org/core/journals/bjpsych-bulletin/information/journal-policies/publishing-ethics |
 
 ### Preprint Policy
@@ -250,3 +250,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,655; open access model filled; abstract limit filled; peer review type filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-25 | The successor's rule on acknowledging AI use added. | @Zaious (AI-assisted) |
