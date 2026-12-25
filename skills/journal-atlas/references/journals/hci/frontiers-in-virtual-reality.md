@@ -4,7 +4,7 @@
 
 # Frontiers in Virtual Reality
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-25
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | This is Frontiers' uniform publisher policy, not a journal-specific page. The policy allows use of generative AI to help write the main text, but requires disclosure in Acknowledgments; AI may not be listed as author/co-author; authors must themselves verify the factual correctness and plagiarism concerns of AI output (including citations and figures). It is "conditionally allowed" (disclosure gate), neither a total ban nor fully open. |
-| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics |
+| **Has journal-specific AI policy?** | Follows Frontiers publisher AI policy |
+| **Explicit permission gate?** | No — disclosure-based |
+| **Leniency (1-5)** | 4 |
+| **Summary** | Publisher-wide (Frontiers): AI may support research and manuscript preparation without replacing human judgement. Authors must disclose any use of AI in their research or manuscript preparation on submission, with the tool, its version, its purpose and how the output was checked; the disclosure is published with the article. Uses that affect methods, analysis or interpretation go in the methods section. AI cannot be an author and must not fabricate data or images; prompts and outputs are to be kept, since they may be asked for ([source](https://www.frontiersin.org/guidelines/policies-and-publication-ethics), read 2026-12-25). The publisher's text in the journal's author guidelines also wants AI use named in the acknowledgements, and in the methods if applicable, and encourages uploading prompts and outputs as supplementary files ([source](https://www.frontiersin.org/journals/virtual-reality/for-authors/author-guidelines), read 2026-12-25). Neither page bans figures made with AI; they must match the data |
+| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics ; https://www.frontiersin.org/journals/virtual-reality/for-authors/author-guidelines |
 
 ### Preprint Policy
 
@@ -265,3 +265,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 18 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
