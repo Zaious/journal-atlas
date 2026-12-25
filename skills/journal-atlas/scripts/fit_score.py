@@ -331,6 +331,17 @@ def publication_status(content: str, today: Optional[date] = None) -> tuple[Opti
     return CEASED, (after.group(1).replace("*", "") if after else None) or None
 
 
+# Text that a rendered page does not show. A comment that is never closed hides
+# everything after it. Joiners (U+200C, U+200D) stay: some scripts need them.
+HTML_COMMENT = re.compile(r"<!--(.*?)(?:-->|\Z)", re.S)
+INVISIBLE = re.compile("[\u00ad\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f\ufeff\U000e0000-\U000e007f]")
+
+
+def visible_text(content: str) -> str:
+    """An entry as a reader of the rendered page sees it."""
+    return INVISIBLE.sub("", HTML_COMMENT.sub("", content))
+
+
 def parse_journal_file(path: Path) -> dict[str, Any]:
     """Extract structured data from a journal markdown file.
 
@@ -341,7 +352,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
     TODO: This parser is regex-based and brittle. Once seed data lands,
     replace with a proper structured markdown parser.
     """
-    content = path.read_text(encoding="utf-8")
+    content = visible_text(path.read_text(encoding="utf-8"))
 
     name = _extract_h1(content) or path.stem
 
