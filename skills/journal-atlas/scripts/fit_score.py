@@ -67,7 +67,7 @@ import json
 import re
 import sys
 from collections import Counter
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date
 from pathlib import Path
 from typing import Any, Optional
@@ -215,6 +215,8 @@ class JournalScore:
     apc_subscription_usd: Optional[int] = None
     apc_oa_usd: Optional[int] = None
     apc_other: Optional[str] = None  # a price in another currency, "CHF 1,795"
+    charges: tuple["Charge", ...] = ()  # owed beside the open access fee
+    submission_fee_status: Optional[str] = None  # "charged" / "none" / None: not recorded
     # Languages the venue accepts manuscripts in; None = not verified.
     submission_languages: Optional[list[str]] = None
     # Why it was left out for language ("language" / "preference"), else None.
@@ -246,10 +248,23 @@ class JournalScore:
         ethics approval, AI text. The name is older than the last three, and
         demo/backend/main.py calls it."""
         self.apc_other = journal.get("apc_other")
+        self.charges = tuple(journal.get("charges") or ())
+        self.submission_fee_status = journal.get("submission_fee_status")
         self.warnings.extend(constraint_notes(paper, journal))
 
     def cost_note(self) -> str:
-        """Short human-readable cost annotation."""
+        """What a paper costs here, in one line: the open access fee, then what
+        an ordinary paper owes beside it."""
+        owed = [c.describe() for c in self.charges if c.due]
+        unread = [f"may charge a {c.kind}, amount not read" for c in self.charges if c.applies == CHARGE_UNREAD]
+        first = self._open_access_note()
+        if first == "unknown" and owed:
+            first = "; plus ".join(owed) + " (open access model not on record)"
+        else:
+            first = "; plus ".join([first, *owed])
+        return "; ".join([first, *unread])
+
+    def _open_access_note(self) -> str:
         if self.oa_model == "hybrid":
             oa = f"${self.apc_oa_usd:,}" if self.apc_oa_usd else self.apc_other or "?"
             return f"$0 via subscription / {oa} via OA"
@@ -257,7 +272,11 @@ class JournalScore:
             return "$0 (subscription only — paywalled)"
         if self.oa_model == "full_oa":
             oa = f"${self.apc_oa_usd:,}" if self.apc_oa_usd is not None else self.apc_other or "?"
+            if self.apc_oa_usd and self.apc_other:
+                oa = f"{self.apc_other}, or {oa} for some authors"
             return f"{oa} (full OA)"
+        if self.apc_oa_usd == 0:
+            return "no fee to publish"
         return "unknown"
 
     def as_dict(self) -> dict:
@@ -277,6 +296,8 @@ class JournalScore:
             "apc_subscription_usd": self.apc_subscription_usd,
             "apc_oa_usd": self.apc_oa_usd,
             "apc_other": self.apc_other,
+            "charges": [c.as_dict() for c in self.charges],
+            "submission_fee_status": self.submission_fee_status,
             "cost_note": self.cost_note(),
             "language_class": self.language_class,
             "submission_languages": self.submission_languages,
@@ -347,6 +368,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
 
     status, status_note = publication_status(content)
     access = read_open_access(content)
+    charges, submission_fee_status = read_charges(content, access.model)
 
     return {
         "name": name,
@@ -356,6 +378,8 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "apc_other": access.apc_other,  # "CHF 1,795": known, but not in US dollars
         "apc_usd_subscription": 0 if access.subscription_path else None,  # $0 if available
         "oa_model": access.model,  # "subscription" / "hybrid" / "full_oa" / "unknown"
+        "charges": charges,  # Charge objects: what is owed beside the open access fee
+        "submission_fee_status": submission_fee_status,  # "charged" / "none" / None: not recorded
         "no_oa_route": access.no_oa_route,
         "fee_cover": access.fee_cover,  # full open access only
         "has_subscription_path": access.subscription_path,
@@ -610,6 +634,8 @@ USD_AMOUNT = r"(?:(?<![A-Za-z])|(?<=US))\$\s*([\d,]+)"
 # labelled "APC" and the rows say "APC (if OA chosen)".
 
 OA_SUBSCRIPTION, OA_HYBRID, OA_FULL, OA_UNKNOWN = "subscription", "hybrid", "full_oa", "unknown"
+_MONTH_NAMES = ("January", "February", "March", "April", "May", "June", "July", "August", "September",
+                "October", "November", "December")
 
 _TEMPLATE_CELL = re.compile(r"\s*\*\(.*\)\*\s*", re.DOTALL)  # "*(pending)*"
 _NO_VALUE_CELL = re.compile(
@@ -671,7 +697,8 @@ _FEE = re.compile(
     rf"|(?<![\d,.])(?P<n2>\d[\d,]*(?:\.\d+)?)\s*(?P<c2>US\$|\$|USD|US dollars|£|GBP|€|EUR|CHF)(?![A-Za-z\d])",
     re.IGNORECASE)
 _CURRENCY_CODE = {"$": "USD", "US$": "USD", "USD": "USD", "USDOLLARS": "USD",
-                  "£": "GBP", "GBP": "GBP", "€": "EUR", "EUR": "EUR", "CHF": "CHF"}
+                  "£": "GBP", "GBP": "GBP", "€": "EUR", "EUR": "EUR", "CHF": "CHF",
+                  "NT$": "TWD", "TWD": "TWD"}
 # A segment about one of these does not state the price of open access.
 _NOT_THE_APC = re.compile(
     r"submission fee|to submit|processing fee|processing charge of [^.;]{0,20} per submission|"
@@ -682,7 +709,7 @@ _MEMBER_PRICE = re.compile(r"^(?!\s*if no )[^.;]{0,40}?(?<!non-)\bmembers?\b", r
 _UNCHECKED_FEE = re.compile(
     r"\bunverified\b|\bnot (?:re-?)?(?:verified|confirmed|checked)\b", re.IGNORECASE)
 _NO_FEE = re.compile(
-    r"^\W*(?:none\b(?! (?:described|stated|found|given|recorded|through))|no (?:APC|author|publication|article|fee|charge)s?\b"
+    r"^\W*(?:none\b(?! (?:described|stated|found|given|recorded|through))|no (?:general )?(?:APC|author|publication|article|fee|charge)s?\b"
     r"(?! (?:fees? )?(?:is |are )?(?:described|stated|found|given|recorded|page|figure|amount|information))|"
     r"(?:US)?\$\s?0\b|0 USD|USD 0\b|zero\b|free\b|waived\b|not applicable\b|n/a\W+(?:diamond|no (?:APC|fee)))", re.IGNORECASE)
 _NO_FEE_MODEL = re.compile(
@@ -734,6 +761,35 @@ def parse_fee(cell: Optional[str]) -> tuple[Optional[int], Optional[str]]:
                 return amount, None
             other = other or f"{code} {amount:,}"
     return None, other
+
+
+_NT_DOLLARS = re.compile(r"\b(?:NT\s?\$|TWD)\s*(\d[\d,]*)", re.IGNORECASE)
+
+
+def parse_nt_fee(cell: Optional[str]) -> Optional[str]:
+    """The publication fee an APC cell gives in New Taiwan dollars, as "TWD
+    3,000", or None. Read apart from parse_fee() because such a cell often has a
+    second price, in US dollars, for authors abroad, and both count. Two amounts
+    that every author pays ("NT$2,000 ..., plus NT$3,000 for typesetting") are
+    added up. Review, page and editing charges are for read_charges()."""
+    text = _drop_source_notes(cell or "")
+    if _NO_FEE.match(text) or _NO_VALUE_CELL.match(text):
+        return None
+    for sentence in re.split(r"[.;]\s", text):
+        total = end = 0
+        for m in _NT_DOLLARS.finditer(sentence):
+            before = sentence[end:m.start()]
+            after = re.split(r",|\bNT\$", sentence[m.end():])[0]
+            end = m.end()
+            if re.search(r"\ba page\b|\beach\b|\bif the\b|\bup to\b|\bediting\b|review fee|handling",
+                         before.split(",")[-1] + " " + after, re.IGNORECASE):
+                continue
+            if total and not re.search(r"\bplus\b", before):
+                break
+            total += int(m.group(1).replace(",", ""))
+        if total:
+            return f"TWD {total:,}"
+    return None
 
 
 @dataclass(frozen=True)
@@ -792,16 +848,198 @@ def read_open_access(content: str) -> OpenAccess:
     usd = other = None
     for m in re.finditer(r"^\|\s*\**\s*(?:Standard )?APC\b[^|\n]*\|([^|\n]*)\|", section, re.IGNORECASE | re.MULTILINE):
         usd, other = parse_fee(m.group(1))
+        other = parse_nt_fee(m.group(1)) or other
         if usd is not None or other:
             break
-    if usd == 0 and model in (OA_HYBRID, OA_SUBSCRIPTION, OA_UNKNOWN):
+    if usd == 0 and model in (OA_HYBRID, OA_SUBSCRIPTION):
         # "None" on a subscription journal is the price of the subscription route.
+        # Where no model is on record the 0 stays: no route costs the author anything.
         usd = None
     if model == OA_FULL and usd is None and not other and _NO_FEE_MODEL.search(model_cell):
         usd = 0
     return OpenAccess(model, usd, other,
                       model == OA_SUBSCRIPTION and bool(_NO_OA_ROUTE.search(section)),
                       _read_fee_cover(content, section) if model == OA_FULL else None)
+
+
+# ---------- Charges beside the open access fee ----------
+#
+# A journal can be free to publish in on the subscription route and still ask
+# for money at submission or for every page. Until 2026-12-25 only
+# cfp/official.py read those rows, so the scorer called the Journal of Financial
+# Economics (USD 850 to submit) "$0 via subscription".
+
+_MONEY = re.compile(
+    r"(?<![A-Za-z$])(?P<c1>NT\s?\$|TWD|US\s?\$|\$|USD|£|GBP|€|EUR|CHF)\s*(?P<n1>\d[\d,]*)"
+    r"|(?<![\d,.])(?P<n2>\d[\d,]*)\s*(?P<c2>TWD|USD|GBP|EUR|CHF)(?![A-Za-z\d])", re.IGNORECASE)
+
+CHARGE_ALWAYS = "always"            # every author of a new paper pays it
+CHARGE_UNLESS = "unless"            # the entry names authors who do not
+CHARGE_CONDITIONAL = "conditional"  # only for extra length, colour or another choice
+CHARGE_UNREAD = "unread"            # there is a charge, but its amount could not be read
+
+# Sentences in a fee cell about something other than the price of a new paper.
+_NOT_THE_PRICE = re.compile(
+    r"(?<!not )\brefund(?:ed|s)?\b|(?<!not )\breturned\b|\breferees?\b|\breviewers\b|\breferee reports\b|donation|voluntary", re.IGNORECASE)
+_STARTS_ON = re.compile(rf"\bfrom (\d{{1,2}}) ({'|'.join(_MONTH_NAMES)}) (\d{{4}})", re.IGNORECASE)
+_NOBODY_PAYS = re.compile(
+    r"\W*(?:none\b(?! (?:when|if|for|with|up to|stated)\b)|free\b(?! (?:for|to)\b)|"
+    r"no (?:charge|fee|submission|general|separate|publication|author|article|processing|APC)\b)", re.IGNORECASE)
+_NOT_RECORDED = re.compile(r"\W*(?:no fee is stated|no page charges; the page read does not name)", re.IGNORECASE)
+_SOME_DO_NOT_PAY = re.compile(
+    r"\bnone\b|\bfree (?:for|to)\b|\bwaive(?:d|rs?)\b|\bnot charged to\b|\bno fee for\b|\bexcept when\b|"
+    r"\bunless all\b|authors outside the association", re.IGNORECASE)
+_WHO = re.compile(
+    r"member|low-income|low- |middle-income|student|hardship|unable to pay|subscription\b|"
+    r"when the first author|its authors|outside the association", re.IGNORECASE)
+_ONLY_SOMETIMES = re.compile(
+    r"\b(?:over|beyond|above|further|additional(?! tax)|extra|exceed\w*|overage|over-?length|colou?r|"
+    r"romanis\w+|editing|translation|proof)\b", re.IGNORECASE)
+
+
+@dataclass(frozen=True)
+class Charge:
+    """Money an author may owe beside the open access fee."""
+    kind: str  # "submission fee", "publication fee", "page charge", "colour charge", "other charge"
+    applies: str
+    text: str  # what the entry says, shortened
+    currency: Optional[str] = None  # ISO code; None when no amount was read
+    low: Optional[int] = None       # the lowest and the highest rate, equal when there is one
+    high: Optional[int] = None
+    per_page: bool = False
+
+    @property
+    def due(self) -> bool:
+        """Whether an ordinary paper owes it, unless its author is exempt."""
+        return self.applies in (CHARGE_ALWAYS, CHARGE_UNLESS)
+
+    @property
+    def amount(self) -> str:
+        if self.low is None:
+            return "of an amount that was not read"
+        spread = f"{self.currency} {self.low:,}" + (f" to {self.high:,}" if self.high != self.low else "")
+        return spread + (" a page" if self.per_page else "")
+
+    def describe(self) -> str:
+        """"submission fee USD 100 to 300, not for every author"."""
+        if self.applies == CHARGE_CONDITIONAL:
+            return f"may charge in some cases: {self.text}"
+        if self.applies == CHARGE_UNREAD:
+            return f"may charge a {self.kind}: {self.text}"
+        return f"{self.kind} {self.amount}" + (", not for every author" if self.applies == CHARGE_UNLESS else "")
+
+    def as_dict(self) -> dict:
+        return {"kind": self.kind, "applies": self.applies, "currency": self.currency, "low": self.low,
+                "high": self.high, "per_page": self.per_page, "text": self.text}
+
+
+def _amounts(text: str, today: Optional[date] = None) -> dict[str, list[int]]:
+    """{currency: [amounts]} that a charge cell gives for a new paper today."""
+    clauses = [re.sub(r"\([^()]*\bbefore\)", "", c)
+               for c in re.split(r"[.;]\s", text) if not _NOT_THE_PRICE.search(c)]
+
+    def started(clause: str) -> bool:
+        m = _STARTS_ON.search(clause)
+        return not m or date(int(m.group(3)), _MONTH_NAMES.index(m.group(2).capitalize()) + 1,
+                             int(m.group(1))) <= (today or date.today())
+
+    # A rate that starts later counts only when the cell gives no other.
+    now = [c for c in clauses if started(c)]
+    found: dict[str, list[int]] = {}
+    for clause in now if any(_MONEY.search(c) for c in now) else clauses:
+        for m in _MONEY.finditer(clause):
+            code = _CURRENCY_CODE[re.sub(r"\s", "", m.group("c1") or m.group("c2")).upper()]
+            value = int((m.group("n1") or m.group("n2")).replace(",", ""))
+            if value:
+                found.setdefault(code, []).append(value)
+    return found
+
+
+def _charge(kind: str, cell: str, applies: Optional[str] = None, per_page: bool = False) -> Charge:
+    amounts = _amounts(cell)
+    # US dollars when the cell has them, except beside New Taiwan dollars: there
+    # they are the price for authors abroad.
+    code = "USD" if "USD" in amounts and "TWD" not in amounts else next(iter(amounts), None)
+    if applies is None:
+        exempt = any(_SOME_DO_NOT_PAY.search(c) and _WHO.search(c) and "cannot be waived" not in c
+                     for c in re.split(r"[.;]\s", cell) if not _NOT_THE_PRICE.search(c))
+        applies = CHARGE_UNLESS if exempt else CHARGE_ALWAYS
+    if code is None and applies != CHARGE_CONDITIONAL:
+        applies = CHARGE_UNREAD
+    values = amounts.get(code or "", [])
+    return Charge(kind, applies, shorten(cell, 200), code, min(values, default=None),
+                  max(values, default=None), per_page)
+
+
+_EVERY_PAPER = re.compile(r"every accepted (?:manuscript|paper|article)", re.IGNORECASE)
+_AT_SUBMISSION = re.compile(r"submission fee|(?:processing|handling|review) fee\b", re.IGNORECASE)
+_PUBLICATION_FEE = re.compile(
+    r"publication fee|(?:after|on|at) acceptance|\ban article\b|when the paper goes to", re.IGNORECASE)
+_NOT_THIS_ROWS_CHARGE = re.compile(
+    r"\bno (?:submission|review)\b[^.;]*\bfees?\b|print colou?r|colou?r (?:figures|print\w*|in print)|"
+    r"fees? (?:of [^.;]{1,12})?is separate\b", re.IGNORECASE)
+
+
+def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, ...], Optional[str]]:
+    """(charges, submission fee status). The status is "charged", "none", or
+    None when the entry does not record whether a submission fee is asked for.
+
+    Read from the rows "Submission fee", "Page charge", "Other charges" and
+    "Colour in print", and from the sentences of the APC row that name a charge
+    which is not the price of open access.
+    """
+    charges: list[Charge] = []
+    status = None
+    cell = table_cell(content, r"Submission fee\b")
+    if cell and re.match(r"\W*none stated\b", cell, re.IGNORECASE):
+        status = "none"
+    elif cell and not _NO_VALUE_CELL.match(cell) and not _NOT_RECORDED.match(cell):
+        status = "none" if _NOBODY_PAYS.match(cell) else "charged"
+        if status == "charged":
+            charges.append(_charge("submission fee", cell))
+
+    for label, kind in ((r"Page charges?\b", "page charge"), (r"Other charges?\b", "other charge"),
+                        (r"Colou?r(?: in print)?\s*\*", "colour charge")):
+        cell = table_cell(content, label)
+        if not cell or _NO_VALUE_CELL.match(cell) or _NOBODY_PAYS.match(cell):
+            continue
+        sometimes = kind == "colour charge" or _ONLY_SOMETIMES.search(re.split(r"[;,]", cell)[0])
+        charges.append(_charge(kind, "colour in print, " + cell if kind == "colour charge" else cell,
+                               CHARGE_CONDITIONAL if sometimes else None, kind == "page charge"))
+
+    apc = table_cell(_extract_subsection(content, "Open Access"), r"(?:Standard )?APC\b") or ""
+    has_page = any(c.kind == "page charge" for c in charges)
+    apc = re.sub(r"\ba voluntary\b[^,;.]*,\s*and\b", "", apc.replace("*", ""))
+    for sentence in re.split(r"[.;]\s", apc):
+        if (not _MONEY.search(sentence) or _NOT_THE_PRICE.search(sentence)
+                or _NOT_THIS_ROWS_CHARGE.search(sentence)):
+            continue
+        if _EVERY_PAPER.search(sentence):
+            charges.append(_charge("publication fee", sentence))
+        elif re.search(r"\bpage charge of\b", sentence, re.IGNORECASE):
+            if not has_page:
+                charges.append(_charge("page charge", sentence, per_page=True))
+        elif _AT_SUBMISSION.search(sentence) and not re.search(r"publication fee|\bin all\b", sentence, re.IGNORECASE):
+            if status is None:
+                status = "charged"
+                charges.append(_charge("submission fee", sentence))
+        elif model == OA_UNKNOWN and _PUBLICATION_FEE.search(sentence):
+            # A fee on every accepted paper is no option an author can decline.
+            if re.search(r"\bin all\b", sentence):  # "US$290 in all for funded work or US$190 for unfunded: ..."
+                charges.append(replace(_charge("publication fee", sentence.split(":")[0]), text=shorten(sentence, 200)))
+                continue
+            fee = parse_nt_fee(sentence) or parse_fee(sentence)
+            if isinstance(fee, tuple):
+                fee = f"USD {fee[0]:,}" if fee[0] else fee[1]
+            if fee:
+                amount = int(fee.split()[1].replace(",", ""))
+                charges.append(Charge("publication fee", CHARGE_ALWAYS, shorten(sentence, 200),
+                                      fee.split()[0], amount, amount))
+        elif _ONLY_SOMETIMES.search(sentence) and re.search(
+                r"\b(?:pages?|words|editing|translation)\b", sentence, re.IGNORECASE) and not re.search(
+                r"\bpublication fee\b|article types?", sentence, re.IGNORECASE):
+            charges.append(_charge("other charge", sentence, CHARGE_CONDITIONAL))
+    return tuple(charges), status
 
 
 def _extract_listed_apc(content: str) -> Optional[int]:
@@ -827,6 +1065,8 @@ def effective_apc(journal: dict, oa_required: bool) -> Optional[int]:
         return listed
     if journal.get("apc_usd_subscription") is not None and not oa_required:
         return journal["apc_usd_subscription"]
+    if listed == 0:  # "no fees or charges for publishing", whatever the model
+        return 0
     return listed if oa_required else None
 
 
@@ -841,19 +1081,25 @@ def check_cost(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], 
             return "no open access route; paper needs open access", None
         return None, "subscription journal; no open access option is recorded, ask before you submit"
     cost = effective_apc(journal, paper.oa_required)
+    if cost and other and paper.apc_budget:
+        # Two prices for two groups of authors ("NT$3,000 for authors living in
+        # Taiwan, US$100 elsewhere"): which one applies is not known here.
+        return None, f"fee {other}, or USD {cost:,} for some authors; only the second can be compared with your budget"
     if paper.apc_budget is not None and cost is not None and cost > paper.apc_budget:
         if model == OA_FULL and journal.get("fee_cover"):
             return None, (f"fee USD {cost:,} unless {journal['fee_cover']}; "
                           f"your budget is ${paper.apc_budget:,}")
-        reason = f"APC ${cost:,} exceeds budget ${paper.apc_budget:,}"
+        reason = f"APC {other or f'${cost:,}'} exceeds budget ${paper.apc_budget:,}"
         if paper.oa_required and model == OA_HYBRID:
             reason += " (hybrid OA path required — subscription path unavailable per user preference)"
         return reason, None
     if cost is not None:
+        if model == OA_UNKNOWN and paper.oa_required and cost == 0:
+            return None, "no fee to publish; the entry does not say whether open access is offered"
         return None, None
     if model == OA_UNKNOWN and not paper.oa_required:
-        if paper.apc_budget is None:
-            return None, None
+        if paper.apc_budget is None or any(c.kind != "colour charge" for c in journal.get("charges") or ()):
+            return None, None  # check_charges() says what is charged
         listed = journal.get("apc_usd_oa")
         fee = f"${listed:,}" if listed else other
         return None, (f"an open access fee of {fee} is listed, but not whether open access is optional; check it"
@@ -869,6 +1115,49 @@ def check_cost(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], 
         return None, "open access; fee not read, check it"
     return None, "open access fee not known, check it" + (
         "" if model == OA_HYBRID else "; the entry does not say whether open access is offered")
+
+
+def check_charges(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], list[str]]:
+    """(elimination reason, notes) for submission fees, page charges and the
+    like, which are owed whichever route to publication is chosen.
+
+    A charge that every author pays counts against the budget. One that the
+    entry waives for some authors, one that depends on length or on a choice,
+    and one whose amount was not read are notes: nothing here says whether they
+    apply to this author. The reasons begin with "APC", as check_cost()'s do,
+    because the website sorts the reasons by how they begin.
+    """
+    budget = paper.apc_budget
+    notes: list[str] = []
+    fixed: list[Charge] = []  # what every author pays, in US dollars
+    for charge in journal.get("charges") or ():
+        if paper.oa_required and "not for articles that pay the open access charge" in charge.text:
+            continue
+        if not charge.due:
+            notes.append(charge.describe())
+        elif budget is None:
+            notes.append(charge.describe())
+        elif charge.applies == CHARGE_UNLESS:
+            if charge.currency != "USD" or charge.per_page or charge.high > budget:
+                notes.append(f"{charge.kind} {charge.amount}, but not for every author; "
+                             f"check whether you must pay it: {charge.text}")
+        elif budget == 0:
+            return f"APC aside, the {charge.kind} of {charge.amount} exceeds budget $0", []
+        elif charge.currency != "USD" or charge.per_page:
+            notes.append(f"{charge.kind} {charge.amount}, not compared with your budget of ${budget:,}")
+        else:
+            fixed.append(charge)
+    if fixed:
+        cost = effective_apc(journal, paper.oa_required) or 0
+        if cost > budget:  # check_cost() has decided about this one
+            cost = 0
+        owed = " and the ".join(f"{c.kind} of {c.amount}" for c in fixed)
+        if cost + sum(c.low for c in fixed) > budget:
+            return (f"APC ${cost:,} plus the {owed} exceeds budget ${budget:,}" if cost else
+                    f"APC aside, the {owed} exceeds budget ${budget:,}"), []
+        if cost + sum(c.high for c in fixed) > budget:
+            notes.append(f"{owed}; the highest rate is above your budget of ${budget:,}")
+    return None, notes
 
 
 def _detect_ai_permission_gate(content: str) -> Optional[bool]:
@@ -1797,7 +2086,7 @@ def check_length(paper: Paper, journal: dict[str, Any]) -> tuple[Optional[str], 
 def constraint_notes(paper: Paper, journal: dict[str, Any]) -> list[str]:
     """What the user must check because the entry could not decide it: length,
     cost, ethics approval, AI text. None of these eliminates a venue."""
-    notes = [check_length(paper, journal)[1], check_cost(paper, journal)[1]]
+    notes = [check_length(paper, journal)[1], check_cost(paper, journal)[1], *check_charges(paper, journal)[1]]
     if paper.irb is False and journal.get("irb_strictness") == "strict":
         notes.append("asks for ethics approval for work with human participants; the paper has none, "
                      "so check whether an exemption applies")
@@ -1832,6 +2121,9 @@ def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[st
     too_dear = check_cost(paper, journal)[0]
     if too_dear:
         return too_dear
+    charged = check_charges(paper, journal)[0]
+    if charged:
+        return charged
 
     if paper.ai_use == AI_EDITING and journal.get("ai_editing_banned"):
         return "AI policy does not accept AI use, not even for language editing"
@@ -2527,13 +2819,15 @@ def main() -> int:
             print(f"\n{i}. {r.name}  {shown}")
             if topic_basis(paper, r):
                 print(f"     Topic match: {TOPIC_BASIS_NOTES[topic_basis(paper, r)]}")
-            print(f"     Cost: {r.cost_note()}")
+            print(f"     Cost: {r.cost_note()}"
+                  + ("" if r.submission_fee_status else " (whether there is a submission fee is not recorded)"))
             print(f"     Submission languages: {describe_languages(r.submission_languages)}")
             limit = describe_length_limit(parsed[r.path])
             if limit:
                 print(f"     Length limit: {limit}")
             for note in r.warnings:
-                if note != LANGUAGE_UNVERIFIED_NOTE:  # the language line says it
+                # The language line and the cost line have said these.
+                if note != LANGUAGE_UNVERIFIED_NOTE and note not in r.cost_note():
                     print(f"     Note: {note}")
             for dim, score in r.dimension_scores.items():
                 shown = "no data" if score is None else f"{score:.1f}"

@@ -193,6 +193,11 @@ For each venue that stays, **read the lines the script prints under it**:
 - When a fee note names an agreement or a waiver, the listed fee is above the
   budget and somebody else may pay it. Tell the user to check that they are
   covered before they submit, and do not call the venue free.
+- The **Cost** line gives the open access fee and, after "plus", what is owed on
+  any route: a submission fee, a page charge, a publication fee. Repeat all of it.
+  "may charge" means that the entry records a charge and the script could not tell
+  the amount or whether it applies; never present that as free. When the line says
+  that nothing records whether there is a submission fee, say that it must be checked.
 
 Eliminate journals that fail any hard constraint:
 
@@ -223,6 +228,11 @@ Eliminate journals that fail any hard constraint:
   - Full-OA journal → effective cost = listed APC; eliminate if it exceeds budget
   - Fee not known → do not eliminate and do not call it free; say that the fee
     must be checked
+  - **Submission fee, page charge or publication fee** → owed on the subscription
+    route too, so the script adds it to the APC. With no budget it eliminates the
+    venue, unless the entry names authors who do not pay; then it is a note, and
+    you ask the user whether that applies. Charges for extra length or for
+    colour are notes and never eliminate
 - AI policy forbids what the user did with AI (editing or drafting), or asks for
   permission first and the user won't email ahead
 - IRB hard gate (and user has no IRB). Exemptions exist, so state the rule and
@@ -302,7 +312,7 @@ Output a ranked list with rejection-fallback chains:
 - **Why it fits**: [2-3 sentences with specific evidence from the journal file]
 - **Watch out for**: [risks or adaptation needed]
 - **Key stats**: IF X.X | h-index XX | Review ~X months
-- **Cost**: [Subscription-only: $0 / Hybrid: $0 sub or $X OA / Full OA: $X]
+- **Cost**: [Subscription-only: $0 / Hybrid: $0 sub or $X OA / Full OA: $X] [+ submission fee or page charge, if any]
 - **Evidence**: [tier] | coverage X%
 - **If rejected, try next**: [Fallback A] → [Fallback B] → [Fallback C]
   *(pulled from the Rejection Fallback Chain section of [Journal Name]'s file)*
