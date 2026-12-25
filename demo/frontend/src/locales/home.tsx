@@ -203,8 +203,8 @@ export const HOME: Record<Lang, HomeText> = {
       <>
         A real screening run, not a mock-up: the top {f.shown} of the {f.returned} candidates the scoring script
         returned for this example, from corpus <code>{f.corpus}</code> on {f.date}. An AI read the
-        example on {f.read}, and that reading is kept here. A new search reads the text again and can give a somewhat
-        different order.
+        example on {f.read}, and that reading is kept here. A new search reads the text again: it can pick
+        out other topics, and then other journals come first.
       </>
     ),
     coverageSummary: (c) => (
@@ -530,7 +530,7 @@ export const HOME: Record<Lang, HomeText> = {
     shotCaption: (f) => (
       <>
         這是一次真實的篩選，不是示意圖：評分腳本為這個範例回傳的 {f.returned} 個候選中的前 {f.shown} 名，語料版本 <code>{f.corpus}</code>，{f.date}
-        。範例是 AI 在 {f.read} 讀的，這裡保留當時的讀法。重新搜尋時會再讀一次，順序可能略有不同。
+        。範例是 AI 在 {f.read} 讀的，這裡保留當時的讀法。重新搜尋時會再讀一次，讀出的主題可能不同，排在前面的期刊也會跟著變。
       </>
     ),
     coverageSummary: (c) => (
