@@ -261,7 +261,7 @@ Chinese interface), **decision 12** as item 4 (IndexNow). Decisions 1, 3, 13 and
    with its corpus version and date. After the corpus changes, re-run
    `python demo/backend/make_hero_sample.py` and rebuild, so the picture
    matches the corpus the site serves. The model's reading of the example is
-   recorded in `demo/backend/hero_reading.json` (the most frequent of twenty);
+   recorded in `demo/backend/hero_reading.json` (the most frequent of twenty, with how they were made);
    record it again when the text, the extraction prompt or the model changes.
 
 ### Home page as a product page (decision 13, 2026-11-23)
@@ -303,7 +303,9 @@ wrote it.*
   2026-12-25 it was one on older adults and voice assistants, which the model
   read differently from one search to the next. The present text was read ten
   times in each language, and all twenty readings put the same three venues
-  first.
+  first. Those readings were made with the model thinking before it answers,
+  which the search's own call does not do: of six searches checked on
+  2026-12-25, three put these venues first.
 - The recorded run is shown as the scorer returns it; the example was not
   chosen to make the picture look better. The recording of 2026-11-25 (493
   entries) has two Estimated entries and one Sourced. Re-record with
