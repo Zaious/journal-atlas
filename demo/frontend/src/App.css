@@ -672,7 +672,8 @@ html:has(.results > .calls-results) {
 }
 
 /* Why a venue without a topic match is listed, on its own line. */
-.topic-reason {
+.topic-reason,
+.candidate-fee {
   display: block;
 }
 

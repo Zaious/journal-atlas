@@ -78,7 +78,7 @@ const WORDS: Record<Lang, Words> = {
     anyTime: "Any time",
     area: "Area",
     publisher: "Publisher",
-    noFee: "Free to publish",
+    noFee: "Usually free",
     noBan: "Leave out journals that ban AI-drafted text",
     all: "All",
     count: "{n} open calls",
@@ -94,9 +94,9 @@ const WORDS: Record<Lang, Words> = {
     howHead: "What is listed, and what is not",
     shown: (
       <>
-        The special issues, and the deadlines of conferences that have an entry here, were read on the venues&apos; own pages. &quot;Free to publish&quot;
-        keeps journals whose entry shows a way to publish without a fee and no charge to submit; a charge that the entry
-        does not mention cannot be known here. A call from a listing site is shown only when its journal or its host could be found outside
+        The special issues, and the deadlines of conferences that have an entry here, were read on the venues&apos; own pages. &quot;Usually free&quot;
+        keeps journals whose entry says that authors pay nothing, and journals with a subscription route and no charge on record;
+        the journal&apos;s page here says which. A call from a listing site is shown only when its journal or its host could be found outside
         that listing, and it says what was found. Conferences also come from three lists that people keep by hand, each with
         its official page; their dates were not checked one by one here. {readme("How that is checked")}.
       </>
@@ -124,7 +124,7 @@ const WORDS: Record<Lang, Words> = {
     anyTime: "不限",
     area: "領域",
     publisher: "出版社",
-    noFee: "不用付費",
+    noFee: "通常免費",
     noBan: "排除禁止 AI 起草的",
     all: "全部",
     count: "符合條件的有 {n} 筆",
@@ -140,7 +140,7 @@ const WORDS: Record<Lang, Words> = {
     howHead: "哪些列出來，哪些沒有",
     shown: (
       <>
-        特刊，以及本站有條目的研討會截止日，是從官方頁讀來的。「不用付費」列出的，是條目查得到免費刊登方式、也沒有查到投稿費的期刊；條目沒寫到的費用，這裡無從得知。彙整站的徵稿，只列期刊或主辦單位能在該站以外查到的，每一筆都寫明查到什麼。另有研討會來自三份人工維護的清單，每場都附官方頁，日期沒有在本站逐筆核對。查核方式見{readme("英文說明")}。
+        特刊，以及本站有條目的研討會截止日，是從官方頁讀來的。「通常免費」列出的，是條目寫明不用付費，或有訂閱制、也沒有查到收費的期刊；是哪一種，本站的期刊介紹頁會寫。彙整站的徵稿，只列期刊或主辦單位能在該站以外查到的，每一筆都寫明查到什麼。另有研討會來自三份人工維護的清單，每場都附官方頁，日期沒有在本站逐筆核對。查核方式見{readme("英文說明")}。
       </>
     ),
     noVerdict: "列在這裡不代表推薦，也不代表期刊或活動的品質。",

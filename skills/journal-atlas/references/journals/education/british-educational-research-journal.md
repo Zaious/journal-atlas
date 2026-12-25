@@ -84,8 +84,8 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | Yes. The live guidelines have an "Artificial Intelligence Generated Content" paragraph that points to the BERA AI Statement and COPE's position: AI tools cannot be listed as authors; use of an AI tool to develop any portion of a manuscript "must be described, transparently and in detail" in the Methods or Acknowledgements; tools for spelling, grammar, language polishing and formatting need no disclosure; and the journal's editor decides whether use is permissible. Authors must also include an "AI Use Declaration Statement" at the end of the paper, alongside the conflict-of-interest and data-availability statements, naming the tool and the purpose, or stating that no AI tools were used (https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/forauthors.html, read in a real browser 2026-11-24). The 2024-02-01 copy had no such rule. The publisher-wide Wiley policy also applies |
 | **Explicit permission gate?** | No gate; the editor decides on permissibility case by case (live guidelines, read 2026-11-24). Disclosure is mandatory for anything beyond spelling, grammar, language polishing and formatting |
-| **Leniency (1-5)** | 3 (allowed with mandatory disclosure and an AI Use Declaration Statement; same rubric as other entries in this corpus) |
-| **Summary** | Wiley guidance: authors must disclose use of AI technologies when submitting to a Wiley-published journal and keep documentation of the tool, its purpose and how they verified the output; AI may be a companion to writing, not a replacement; AI tools cannot be authors because they cannot be held accountable. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
+| **Leniency (1-5)** | 3 (allowed with mandatory disclosure and an AI Use Declaration Statement) |
+| **Summary** | Journal's own guidelines: use of an AI tool to develop any part of a manuscript must be described in detail in the Methods or Acknowledgements, and every paper ends with an AI Use Declaration Statement, also when no AI was used; tools for spelling, grammar, language polishing and formatting need no disclosure; AI tools cannot be authors ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/forauthors.html), read 2026-11-24). Publisher-wide (Wiley): authors must disclose the use of AI technologies when submitting and should keep documentation of it; AI may be a companion to the writing process, not a replacement ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 
 ### Preprint Policy
@@ -301,7 +301,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Data statement**: all papers need a data archiving statement with the dataset cited in the Methods, except where legal or ethical limits are explained to the editors at submission (Practical Concerns).
 - **AI use**: undisclosed AI use breaches the publisher policy (AI Policy, https://www.wiley.com/en-us/publish/article/ai-guidelines/).
 - **AI use**: the live guidelines require an AI Use Declaration Statement and a detailed description of any non-trivial AI use in the Methods or Acknowledgements (AI Policy; read 2026-11-24). No other hard blocker is supported by a fact read.
-- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -347,4 +346,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule corrected: Wiley publishes the journal, so the Taylor & Francis rule added on 2026-12-22 is removed; the summary now gives the journal's own rule and Wiley's policy page, read again. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

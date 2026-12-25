@@ -13,10 +13,10 @@ import pytest
 SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
 
+import author_fees  # noqa: E402
 import fit_score  # noqa: E402
 import query_calls  # noqa: E402
 import query_journals  # noqa: E402
-from cfp import official  # noqa: E402
 
 ROOT = fit_score.JOURNALS_ROOT
 
@@ -172,7 +172,7 @@ def test_the_entries_that_charge_are_never_free_in_silence():
     for path in fit_score.entry_files(ROOT):
         journal = fit_score.parse_journal_file(path)
         owed = [c for c in journal["charges"] if c.applies != fit_score.CHARGE_CONDITIONAL]
-        assert (official.conditions(journal, path.read_text(encoding="utf-8"))["no_fee"] is False) or not owed, path.stem
+        assert (author_fees.as_conditions(path.read_text(encoding="utf-8"), journal)["no_fee"] is False) or not owed, path.stem
         if owed:
             seen += 1
             reason = fit_score.check_hard_constraints(paper, journal)
@@ -182,7 +182,7 @@ def test_the_entries_that_charge_are_never_free_in_silence():
 
 def test_the_calls_name_a_charge_that_only_some_papers_pay(tmp_path):
     venue = entry(tmp_path, ("Submission fee", "None"), ("Other charges", "USD 750 for color figures"))
-    terms = official.conditions(venue, (tmp_path / "venue.md").read_text(encoding="utf-8"))
+    terms = author_fees.as_conditions((tmp_path / "venue.md").read_text(encoding="utf-8"), venue)
     assert terms["no_fee"] is True and terms["page_charge"] is None
     assert "in some cases also: USD 750 for color figures" in query_calls.fee_line(terms)
 

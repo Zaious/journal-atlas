@@ -22,6 +22,7 @@ import { VersionLine } from "../components/VersionLine";
 import { useLang } from "../i18n";
 import { useKept } from "../kept";
 import { HOME, STARTING_POINTS, fieldLabel, type HomeText, type StageName, type StageStatus, type StartingPoint } from "../locales/home";
+import { TIER_NAME } from "../locales/tiers";
 import { RESULTS, type Conditions, type Failure } from "../locales/results";
 
 const loadResults = () => import("../components/Results");
@@ -56,11 +57,11 @@ function CoverageNotice({ data }: { data: Coverage | null }) {
               <th scope="col">{m.colField}</th>
               <th scope="col">{m.colEntries}</th>
               <th scope="col" title={m.tierTitles.t1}>
-                Sourced
+                {TIER_NAME[lang].Sourced}
               </th>
               {data.tiers.tier2 > 0 && (
                 <th scope="col" title={m.tierTitles.t2}>
-                  Estimated
+                  {TIER_NAME[lang].Estimated}
                 </th>
               )}
               <th scope="col" title={m.tierTitles.ai}>
@@ -192,6 +193,7 @@ const NO_RESULTS: SearchState = {
   candidates: null,
   leftOutForLanguage: null,
   leftOut: [],
+  notes: [],
   calls: null,
   entryCalls: [],
   text: "",
@@ -296,7 +298,7 @@ export default function Home() {
             if (data.status !== "done") return;
             if (stage === "parsing") patch({ paper: data.paper, unstated: data.unstated ?? [], unstatedKeys: data.unstated_keys ?? [] });
             if (stage === "screening")
-              patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [], calls: data.calls ?? null, entryCalls: data.entry_calls ?? [] });
+              patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [], notes: data.ranking_notes ?? [], calls: data.calls ?? null, entryCalls: data.entry_calls ?? [] });
             if (stage === "synthesis") ended = true;
           } else if (name === "text") {
             setSearch((s) => ({ ...s, text: s.text + data.delta }));

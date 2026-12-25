@@ -15,24 +15,6 @@ import venue_terms  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[4]
 TERMS = venue_terms.all_terms()
-CONDITIONS = {"no_fee": None, "apc": None, "submission_fee": None, "page_charge": None, "submission_fee_status": None}
-
-
-def fee(oa_model=fit_score.OA_HYBRID, **conditions):
-    return venue_terms.fee_terms({**CONDITIONS, **conditions}, {"oa_model": oa_model, "has_subscription_path": oa_model == fit_score.OA_HYBRID})
-
-
-def test_a_hybrid_journal_is_free_by_subscription_unless_it_charges_to_submit():
-    free = fee(no_fee=True, apc="USD 3,000", submission_fee_status="none")
-    assert (free["pay"], free["route"], free["open_access"], free["asks_to_submit"]) == ("no", "subscription", "USD 3,000", False)
-    charged = fee(no_fee=False, submission_fee="USD 1,250", submission_fee_status="charged")
-    assert (charged["pay"], charged["submission"], charged["asks_to_submit"]) == ("yes", "USD 1,250", True)
-
-
-def test_what_is_not_known_is_not_called_free():
-    assert fee()["pay"] is None
-    assert fee(no_fee=True)["asks_to_submit"] is None
-    assert fee(fit_score.OA_FULL, no_fee=True, apc="0")["open_access"] is None
 
 
 def test_the_calls_of_the_entries_carry_their_conditions():
@@ -53,6 +35,7 @@ def test_imprints_count_as_their_publisher(cell, name):
 def test_the_entries_give_all_three_answers():
     assert len(TERMS) > 800
     assert {t["fee"]["pay"] for t in TERMS.values()} == {"yes", "no", None}
+    assert {t["fee"]["answer"] for t in TERMS.values()} == {"charged", "free", "unknown"}
     assert {t["ai_text"] for t in TERMS.values()} == {"banned", "editing_only", "limited", None}
     assert TERMS["the-review-of-economic-studies"]["fee"]["pay"] == "yes"
 
@@ -82,3 +65,25 @@ def test_the_page_and_the_filters_refuse_ai_drafts_by_the_same_rules():
     assert set(table) == {t["ai_text"] for t in TERMS.values()} - {None}
     for rule, refuses in table.items():
         assert (query_calls.fits({"ai_text_rule": rule}, False, True) == "ai") == (refuses == "true")
+
+
+def test_length_in_the_entrys_own_words_where_there_is_no_word_count():
+    def note(cell, label="Word limit"):
+        return venue_terms.length_note(f"# X\n\n### Format\n\n| Aspect | Detail |\n|---|---|\n| **{label}** | {cell} |\n")
+
+    assert note("No overall limit; Comments under 2,000 words") == "No overall limit; Comments under 2,000 words"
+    assert note("Up to 40 double-spaced pages, everything included.") == "Up to 40 double-spaced pages, everything included"
+    assert note("Long papers up to 8 pages", "Page limit (submission)") == "Long papers up to 8 pages"
+    assert note("Not stated on the pages read") is None
+    assert note("No word limit is stated in the author guidelines") is None
+    assert note("No word limit; " + "a long remark about how the length is counted " * 5) == "No word limit \u2026"
+
+
+def test_a_card_leaves_out_how_the_entry_was_made():
+    import site_manifest
+
+    assert site_manifest.without_notes("USD 3,655 (retrieved 2026-11-23). The scaffold carried no APC value") == "USD 3,655 (retrieved 2026-11-23)."
+    assert site_manifest.without_notes("USD 1. The spine's figure differs; the publisher's list has USD 1") == "USD 1. The publisher's list has USD 1"
+    assert site_manifest.without_notes("14 days, a median (home page: Wayback 2025-01-04 URL above)") == "14 days, a median (home page)"
+    assert site_manifest.plain("Hybrid (home page, read in a real browser on 2026-11-24)") == "Hybrid (home page, read on 2026-11-24)"
+    assert site_manifest.plain("Full OA (APC-funded;, read 2026-11-23)") == "Full OA (APC-funded, read 2026-11-23)"

@@ -9,7 +9,7 @@ const S = sections([
   ["contributions", "你為貢獻而送出的內容"],
   ["editorial-boards", "列在編輯委員會名單上的人"],
   ["browser", "在你的瀏覽器中"],
-  ["others", "還有誰涉入"],
+  ["others", "還有誰會經手"],
   ["questions", "問題與請求"],
 ] as const);
 
@@ -32,7 +32,7 @@ export default function Privacy() {
     <article className="prose">
       <h1>隱私：你貼上的文字會怎麼處理</h1>
       <p className="lede">
-        Journal Atlas 沒有帳號。它處理的唯一東西，是你輸入或貼上的論文描述，而這份描述會離開本站：它會被送到語言模型供應商供其閱讀。
+        Journal Atlas 沒有帳號。它主要處理的是你輸入或貼上的論文描述，而這份描述會離開本站：它會被送到語言模型供應商供其閱讀。
       </p>
       <p className="footnote">生效日 {EFFECTIVE}。儲存庫的歷史紀錄就是本頁的變更紀錄。</p>
 
@@ -131,7 +131,7 @@ export default function Privacy() {
       <section id="questions">
         <h2>{S.h("questions")}</h2>
         <p>
-          除非你透過貢獻表單或 skill 送出過內容，專案沒有儲存任何能識別你的東西，這一側沒有什麼可以查詢或刪除。要撤回一份貢獻，請附上你拿到的編號。其他事情請在 GitHub{" "}
+          除非你透過貢獻表單或 skill 送出過內容，專案沒有儲存任何能識別你的東西，我們這邊沒有資料可以查或刪。要撤回一份貢獻，請附上你拿到的編號。其他事情請在 GitHub{" "}
           <a href={ISSUES_URL} target="_blank" rel="noreferrer">
             開一則 issue
           </a>

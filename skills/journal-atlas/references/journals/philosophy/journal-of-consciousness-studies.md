@@ -335,3 +335,4 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Board count: two associate editors. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule corrected: the ban cited to another publisher is replaced by the policy of Imprint Academic, which allows AI only for readability and language. | @Zaious (AI-assisted) |

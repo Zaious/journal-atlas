@@ -480,8 +480,9 @@ python "${CLAUDE_SKILL_DIR}/scripts/query_calls.py" --words "generative AI,large
 - Give three to six terms in English, with synonyms and the spelled-out form of
   an abbreviation: the search compares words, not meaning. If little is found,
   try broader terms once.
-- `--no-fee` keeps only venues where nothing has to be paid to publish, by what
-  their entry says. Use it when the user cannot or will not pay.
+- `--no-fee` keeps venues where publishing is usually free: the entry says so, or
+  it names a subscription route and no charge. Use it when the user cannot or
+  will not pay, and say so where the entry does not rule out page or other charges.
 - `--ai-drafting` leaves out venues that do not accept text written with AI. Use
   it when AI wrote part of the paper's text, not for language editing.
 - `--kind special-issue,journal-call` limits the kind, and `--venue <entry file

@@ -20,7 +20,7 @@ proposals from guest editors), the row is kept whole and nothing is guessed;
 A call whose abstract deadline has passed, or that takes papers by invitation,
 is not open to a new author: it is left out.
 
-The conditions of the venue (fees, length limit, rule on text written with AI)
+The conditions of the venue (length limit, rule on text written with AI)
 come from the same entry through fit_score.py and are given with each call.
 
 License: MIT
@@ -273,34 +273,9 @@ def _ai_policy(content: str) -> str | None:
 
 
 def conditions(journal: dict, content: str) -> dict:
-    """What the entry says a paper here costs, how long it may be, and what it
-    may owe to AI. Every "not known" stays None."""
-    # The same reader as the scorer's, so that the two cannot disagree about a venue.
-    charges = journal.get("charges") or ()
-    owed = [c for c in charges if c.applies != fit_score.CHARGE_CONDITIONAL]
-
-    def amount_of(at_submission: bool) -> str | None:
-        found = [c.amount if c.low is not None else "amount not read" for c in owed
-                 if (c.kind == "submission fee") == at_submission]
-        return " and ".join(found) or None
-
-    apc, other = journal.get("apc_usd_oa"), journal.get("apc_other")
-    if any(c.kind == "publication fee" for c in owed) and journal.get("oa_model") == fit_score.OA_UNKNOWN:
-        apc = other = None  # given as page_charge: not a price for open access
-    to_publish = fit_score.effective_apc(journal, False)
-    free = None if to_publish is None and not other else to_publish == 0
+    """What the entry says about length and AI. What a paper costs is in
+    author_fees.py. Every "not known" stays None."""
     return {
-        "oa_model": journal.get("oa_model"),
-        "apc": other or (f"USD {apc:,}" if apc else "0" if apc == 0 else None),
-        "submission_fee": amount_of(True),
-        "page_charge": amount_of(False),  # page charges and publication fees
-        # What only a longer paper, or one with colour or the like, pays; in the entry's words.
-        "extra_charges": [c.text for c in charges if c.applies == fit_score.CHARGE_CONDITIONAL],
-        # True: a paper can appear here without a payment, extra_charges apart. None: the entry does not say.
-        "no_fee": False if owed else free,
-        # "none", "charged", or None: the entry does not record whether one is asked for.
-        "submission_fee_status": journal.get("submission_fee_status"),
-        "fee_cover": journal.get("fee_cover"),  # who may pay it instead of the author
         "word_limit": journal.get("word_limit"), "character_limit": journal.get("character_limit"),
         # "banned", "editing_only", "limited", or None: the entry records none of them. None is not a permission, and it is not "no policy":
         # most such venues ask for disclosure, which `ai_policy` says in the entry's words (None: no rule was found).

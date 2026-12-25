@@ -509,14 +509,31 @@ async function checkEntries({ LANGS }, generated) {
     "zh-Hant": { lead: "AI 規定：", journal: "使用 AI 須揭露（期刊自己的規定）", conference: "使用 AI 須揭露（會議自己的規定）", publisher: "使用 AI 須揭露（出版社通用規定）", cited: "使用 AI 須揭露（依條目所引的規定）", silent: "官方頁面沒有提到 AI，不代表允許", not_a_target: "不適用，已停刊或不開放投稿",
       no_disclosure: "AI 協助寫作不須揭露；用在研究本身仍須說明", allowed: "可用 AI 協助寫作，條文沒有要求揭露", polishing: "可用 AI 潤飾文字，條文沒有提到起草", research: "條文只提到研究用途，沒有提到寫作", authorship: "條文只提到作者資格，沒有提到寫作", authorship_research: "條文只提到作者資格和研究用途，沒有提到寫作", short_type: "條文只提到一種短文，沒有提到一般論文", refused: "沒有判定：網站拒絕程式讀取", unread: "沒有判定：有部分規定沒讀到", unpublished: "沒有判定：規定尚未公布", two_rules: "沒有判定：引用兩家出版社，規定不同" },
   };
+  // A call gives the short answer: whose rule it is, or why none is known, stands on the card.
+  const short = {
+    en: { disclose: "AI rule: AI use must be disclosed", unknown: "Text drafted by AI: not known; ask the journal" },
+    "zh-Hant": { disclose: "AI 規定：使用 AI 須揭露", unknown: "用 AI 起草：不明，請問期刊" },
+  };
+  const onWriting = ["no_disclosure", "allowed", "polishing"];
+  /** What an author pays: the same answer beside a call, on the card and in the filter. */
+  const money = (lang, amount) => (lang === "en" ? amount : amount.replace(/USD /g, "US$").replace(/ to (?=\d)/g, "–"));
+  const feeWords = {
+    en: { call: { free: "Fee: usually free", unknown: "Fee: unknown" }, card: { free: "Usually free", unknown: "Fee unknown" } },
+    "zh-Hant": { call: { free: "費用：通常免費", unknown: "費用：不明" }, card: { free: "通常免費", unknown: "費用不明" } },
+  };
+  const feeSays = (lang, where, fee, text) => {
+    if (fee.answer !== "charged") return text.startsWith(feeWords[lang][where][fee.answer]);
+    const due = [fee.submission, fee.publication, fee.page, fee.route === "open" && !fee.publication && fee.open_access].filter(Boolean);
+    return !text.includes(feeWords[lang].card.free) && !/usually free/.test(text.slice(0, 30)) && due.every((amount) => text.includes(money(lang, amount)));
+  };
   /** The sentence for one entry: on its card, and with its lead beside a call. */
   const answer = (lang, { ai_text, ai_notice }) => {
     const [lead, ...words] = verdicts[lang];
     const notice = !ai_text && ai_notice && notices[lang][ai_notice.by ?? ai_notice.kind];
     const text = notice || words[{ banned: 0, editing_only: 1, limited: 2 }[ai_text] ?? 3];
-    return notice ? { card: text[0].toUpperCase() + text.slice(1), call: notices[lang].lead + text } : { card: lead + text, call: lead + text };
+    return notice ? { card: text[0].toUpperCase() + text.slice(1), call: notice && ai_notice.kind === "disclose" ? short[lang].disclose : ["silent", "unknown"].includes(ai_notice.kind) || (ai_notice.kind === "writing" && !onWriting.includes(ai_notice.by)) ? short[lang].unknown : notices[lang].lead + text } : { card: lead + text, call: ai_text ? lead + text : short[lang].unknown };
   };
-  const seen = {};
+  const seen = {}, costs = {};
   for (const slug of slugs) {
     for (const lang of LANGS) {
       const at = `${JOURNALS[lang]}${slug}/`;
@@ -527,22 +544,35 @@ async function checkEntries({ LANGS }, generated) {
       const cell = card.match(/<dt>(?:AI policy|AI 規定)<\/dt><dd>([\s\S]*?)<\/dd>/)?.[1];
       if (cell ? !cell.startsWith(`<strong class="fact-verdict">${want}</strong>`) : ai_text || ai_notice) fail(at, `the card does not open its AI cell with "${want}"`);
       if (cell) seen[want] = (seen[want] ?? 0) + 1;
+      const cost = card.match(/<dt>(?:Cost to authors|作者要付的費用)<\/dt><dd><strong class="fact-verdict">([^<]*)<\/strong>([^<]*)/);
+      if (cost) {
+        costs[fee.answer] = (costs[fee.answer] ?? 0) + 1;
+        if (!feeSays(lang, "card", fee, cost[1]) || !cost[2].trim()) fail(at, `the card says "${cost[1]}" about what an author pays; venue_terms.py says "${fee.answer}"`);
+      }
       const asks = card.match(/<dt>(?:Submission fee|投稿費)<\/dt><dd>(?:<span lang="en">)?([^<]*)/)?.[1] ?? null;
       if (asks !== fee.submission) fail(at, `the card says "${asks}" about a fee to submit; the calls page goes by "${fee.submission}"`);
     }
   }
   if (Object.keys(seen).length !== 38) fail("/journals/", `the cards show ${Object.keys(seen).length} of 38 answers on AI; the check above proves little`);
+  if (Object.keys(costs).length !== 3) fail("/journals/", `the cards show ${Object.keys(costs).length} of the 3 answers on fees`);
   for (const lang of LANGS) {
     const html = await read(join(DIST, CALLS_PAGE[lang], "index.html"));
     let compared = 0;
-    for (const [, slug, row] of html.matchAll(/<li class="call"[^>]*data-j="[^"]*"[^>]*>(?:(?!<\/ul>)[\s\S])*?\/journals\/([a-z0-9-]+)\/"((?:(?!<\/ul>)[\s\S])*)<\/ul>/g)) {
+    const paid = new Set();
+    for (const [, tag, slug, row] of html.matchAll(/<li class="call"([^>]*data-j="[^"]*"[^>]*)>(?:(?!<\/ul>)[\s\S])*?\/journals\/([a-z0-9-]+)\/"((?:(?!<\/ul>)[\s\S])*)<\/ul>/g)) {
       const flat = (s) => textOf(s).replace(/\s+/g, "");
       const said = flat(row.replace(/<details>[\s\S]*?<\/details>/g, " "));
       if (!terms[slug]) continue;
       compared++;
       if (!said.includes(flat(answer(lang, terms[slug]).call))) fail(CALLS_PAGE[lang], `${slug}: its call and its entry's card disagree on AI`);
+      const { fee } = terms[slug];
+      paid.add(fee.answer);
+      const line = textOf(row.match(/<li>([\s\S]*?)<\/li>/)?.[1] ?? "").replace(/\s+/g, " ").replace(/： /, "：").trim();
+      if (!feeSays(lang, "call", fee, line)) fail(CALLS_PAGE[lang], `${slug}: its call says "${line}"; venue_terms.py says "${fee.answer}"`);
+      if (!tag.includes(`data-pay="${fee.answer}"`)) fail(CALLS_PAGE[lang], `${slug}: the fee filter and the fee line disagree`);
     }
     if (compared < 20) fail(CALLS_PAGE[lang], `only ${compared} calls were compared with their entries on AI`);
+    if (paid.size !== 3) fail(CALLS_PAGE[lang], `the calls show ${paid.size} of the 3 answers on fees; the check above proves little`);
   }
   for (const slug of slugs) {
     const [en, zh] = await Promise.all(LANGS.map((l) => read(join(DIST, JOURNALS[l], slug, "index.html"))));

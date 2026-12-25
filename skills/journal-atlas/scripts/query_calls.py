@@ -18,10 +18,9 @@ into one item per call, and these are printed first, each with what the entry
 says of fees, length and text written with AI. The dataset holds what
 aggregators list.
 
---no-fee keeps the calls of venues whose entry shows that a paper can appear
-there without a payment: no compulsory publication fee, and no submission or
-page charge recorded. A charge for pages over the limit alone is printed with the
-call and does not leave it out. A venue whose cost is not known is left out and counted.
+--no-fee keeps the calls of venues where publishing is usually free: the entry
+says so, or it names a subscription route and records no submission, publication
+or page charge. A venue whose cost is not known is left out and counted.
 --ai-drafting is for a paper with text written by AI: it leaves out the venues
 that do not accept such text. A venue whose entry records no ban and no limit is
 kept and says so, with the entry's words on the policy: most ask for
@@ -45,6 +44,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import functools
 import json
 import re
 import sys
@@ -52,6 +52,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fit_score  # noqa: E402
+import ai_notice  # noqa: E402
+import author_fees  # noqa: E402
 from cfp import official, publish  # noqa: E402
 from cfp.official import dates_in  # noqa: E402,F401  (demo/backend and the tests read it here)
 
@@ -89,7 +91,19 @@ def checked(call: dict) -> str:
 def entry_conditions(slug: str) -> dict | None:
     """The fees, length limit and AI rule of an entry; None when there is no such entry."""
     path = next((p for p in fit_score.entry_files(fit_score.JOURNALS_ROOT) if p.stem == slug), None)
-    return official.conditions(fit_score.parse_journal_file(path), path.read_text(encoding="utf-8")) if path else None
+    return _read_here(path) if path else None
+
+
+def conditions_of(content: str, journal: dict) -> dict:
+    """What an entry asks of a paper: the fees (author_fees.py), the length limit, and the AI rule with the words it rests on."""
+    found = official.conditions(journal, content)
+    return {**found, **author_fees.as_conditions(content, journal),
+            "ai_policy": found["ai_policy"] and ai_notice.supporting_words(content)}
+
+
+@functools.lru_cache(maxsize=None)
+def _read_here(path: Path) -> dict:
+    return conditions_of(path.read_text(encoding="utf-8"), fit_score.parse_journal_file(path))
 
 
 def search(calls: list[dict], today: dt.date, terms: list[str] = (), within_days: int | None = None,
@@ -192,7 +206,7 @@ def search_entries(today: dt.date, terms: list[str] = (), within_days: int | Non
     return found
 
 
-FEES = {True: "none to publish", False: "charged", None: "not known"}
+FEES = {True: "usually free", False: "charged", None: "not known"}
 AI_RULES = {"banned": "text written with AI is not accepted",
             "editing_only": "AI is accepted for language editing only, not for drafting",
             "limited": "text written with AI is limited; read the policy",
@@ -202,12 +216,18 @@ AI_RULES = {"banned": "text written with AI is not accepted",
 def fee_line(call: dict) -> str:
     """What the entry says a paper costs, in one line."""
     parts = [FEES[call["no_fee"]] + (f", unless {call['fee_cover']}" if call["no_fee"] is False and call["fee_cover"] else "")]
+    if call["no_fee"] and not call["no_fee_stated"]:
+        parts.append("it has a subscription route, and the entry does not say whether there are page or other charges")
     if call["submission_fee"]:
         parts.append(f"submission fee {call['submission_fee']}")
-    elif call["no_fee"] and call["submission_fee_status"] is None:
+    elif call["no_fee_stated"] and call["submission_fee_status"] is None:
         parts.append("whether there is a submission fee is not recorded")
+    if call["publication_fee"]:
+        parts.append(f"publication fee {call['publication_fee']}")
     if call["page_charge"]:
-        parts.append(f"page or publication charge {call['page_charge']}")
+        parts.append(f"page charge {call['page_charge']}")
+    if call["donation"]:
+        parts.append("a donation is compulsory")
     parts += [f"in some cases also: {text}" for text in call.get("extra_charges") or ()]
     if call["apc"] and call["apc"] != "0":
         parts.append(f"open access {call['apc']}" + (" (optional)" if call["oa_model"] in ("hybrid", "subscription") else ""))
@@ -261,6 +281,8 @@ def search_official(today: dt.date, terms: list[str] = (), within_days: int | No
         return kept
 
     calls, whole = official.open_calls(today, fit_score.JOURNALS_ROOT)
+    paths = {p.stem: p for p in fit_score.entry_files(fit_score.JOURNALS_ROOT)}
+    calls, whole = ([{**item, **_read_here(paths[item["entry"]])} for item in items] for items in (calls, whole))
     return pick(calls), pick(whole), left_out
 
 

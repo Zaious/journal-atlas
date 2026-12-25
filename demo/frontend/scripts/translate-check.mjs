@@ -121,7 +121,8 @@ function mockApi(callIds) {
   };
   const candidate = (name, extra) => ({
     name, slug: "x", score: 81.2, coverage: 0.7, tied_with: 1, tier: "Sourced", publisher: "Example", issn: "1568-7759",
-    url: "https://example.org", publication_status: null, warnings: [], disputes: [],
+    url: "https://example.org", publication_status: null, warnings: [], disputes: [], needs_waiver: true, wants_open_access: false,
+    fee: { answer: "charged", pay: "yes", route: "open", open_access: "USD 3,655", submission: null, asks_to_submit: null, publication: null, abroad: null, page: null, page_unpriced: false, donation: false, some: [], extra: [] },
     top_topics: [{ name: "Embodied cognition", count: 40 }], topic_basis: "match", ...extra,
   });
   const stage = (s, status, more) => ev("stage", { stage: s, status, ...more });
@@ -149,7 +150,7 @@ function mockApi(callIds) {
         stage("parsing", "start"),
         stage("parsing", "done", { paper, unstated: ["Budget"], unstated_keys: ["budget"] }),
         stage("screening", "start"),
-        stage("screening", "done", { calls: callIds, left_out: [{ reason: "fee", count: 4 }], candidates: [candidate("Journal A"), candidate("Journal B", { score: 60, topic_basis: "none" })] }),
+        stage("screening", "done", { calls: callIds, left_out: [{ reason: "fee", count: 4 }], ranking_notes: [{ code: "narrow", count: 1, of: 3, venues: ["Journal B"], text: "The first venue matches 1 of your 3 topics. These match more: Journal B." }], candidates: [candidate("Journal A"), candidate("Journal B", { score: 60, topic_basis: "none" })] }),
         stage("synthesis", "start"),
         ev("text", { delta: "## Recommendation\n\n**Journal A** fits" }),
         ev("text", { delta: " your topic.\n\n- one\n" }),

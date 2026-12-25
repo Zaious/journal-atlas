@@ -97,7 +97,8 @@ def fee_warning(paper: fit_score.Paper, entry: Entry) -> dict | None:
     if journal.get("fee_cover") and note.startswith("fee USD"):
         fee = fit_score.effective_apc(journal, paper.oa_required)
         return {"code": "fee_agreement", "text": f"The open access fee is US${fee:,} unless {journal['fee_cover']}; "
-                                                 f"your budget comes to US${paper.apc_budget:,}."}
+                                                 f"your budget comes to US${paper.apc_budget:,}."
+                + (" The entry records that authors who cannot pay do not have to." if journal.get("fee_cover_open") else "")}
     other = _in_other_currency(journal)
     if other and (paper.oa_required or journal.get("oa_model") == "full_oa"):
         budget = f"; your budget comes to US${paper.apc_budget:,}" if paper.apc_budget is not None else ""
@@ -122,6 +123,15 @@ def reader_warnings(paper: fit_score.Paper, entry: Entry, js: fit_score.JournalS
     if fee:
         out.append(fee)
     handled.add(fit_score.check_cost(paper, entry.data)[1])
+
+    # The card gives the other charges as its fee, and says of a venue that needs
+    # a waiver that it is listed later. What is left is the comparison with the budget.
+    charged = fit_score.check_charges(paper, entry.data)[1]
+    handled |= set(charged)
+    if any("the highest rate is above your budget" in note for note in charged):
+        out.append({"code": "fee_highest", "text": "The highest rate is above your budget; check which rate applies to you."})
+    if any("not compared with your budget" in note for note in charged):
+        out.append({"code": "fee_not_compared", "text": "What it charges could not be compared with your budget."})
 
     length = fit_score.check_length(paper, entry.data)[1]
     if length:
@@ -156,6 +166,78 @@ def reader_warnings(paper: fit_score.Paper, entry: Entry, js: fit_score.JournalS
         if note not in handled and not note.startswith(said):
             out.append({"code": "other", "text": note})
     return out
+
+
+# ---------- The list as a whole ----------
+
+# fit_score.ranking_warnings() writes for an agent that reads all of it. The page
+# has room for what a reader can act on. Its sentence on languages is not here:
+# unconfirmed_language() counts the venues that are shown.
+_RANKING = (
+    ("no_topic", re.compile(r"WARNING: no topic was given")),
+    ("not_covered", re.compile(r"WARNING: the entries searched do not cover the subject well\.")),
+    ("limits", re.compile(r"(?:WARNING: the entries cover the subject, but|Note:) the paper's limits ruled out "
+                          r"(?P<count>\d+) of the (?P<of>\d+) ")),
+    ("narrow", re.compile(r"Note: the first place matches (?P<count>\d+) of the (?P<of>\d+) topics\. "
+                          r"[^:]*: (?P<venues>.*)\.$")),
+    ("few_on_topic", re.compile(r"Note: few venues here publish much on ")),
+    ("language", re.compile(r"WARNING: nobody has checked whether ")),
+)
+_TOPIC_NAMED = re.compile(r'"([^"]+)" \(\d+\)')
+
+
+def _quoted(names: list[str]) -> str:
+    return ", ".join(f"\u201c{name}\u201d" for name in names)
+
+
+def _ranking_text(note: dict) -> str:
+    topics = _quoted(note.get("topics", []))
+    return {
+        "no_topic": "Your description names no subject that could be used, so the order says nothing about fit. Add the subject and search again.",
+        "unmatched": f"No venue here lists {topics}, so it did not count. Try another word for it.",
+        "not_covered": f"Few venues here publish much on {topics}. Take these as leads, and look beyond this list as well.",
+        "limits": f"Your limits ruled out {note.get('count')} of the {note.get('of')} venues that publish much on this subject. Changing a limit brings them back.",
+        "narrow": f"The first venue matches {note.get('count')} of your {note.get('of')} topics. These match more: {'; '.join(note.get('venues', []))}.",
+        "few_on_topic": f"Few venues here publish much on {topics}, so the order rests on your other topics.",
+        "general": f"{topics} is too broad to tell venues apart. Name the subject more closely.",
+        "language": f"Nobody has confirmed that {note.get('count')} of these venues take manuscripts in {' or '.join(note.get('languages', []))}. Check their own pages first.",
+    }[note["code"]]
+
+
+def ranking_note(line: str) -> dict | None:
+    """One line of fit_score.ranking_warnings() as {"code", ...}, without its text."""
+    for code, pattern in _RANKING:
+        if m := pattern.match(line):
+            note: dict = {"code": code}
+            for key, value in m.groupdict().items():
+                note[key] = value.split("; ") if key == "venues" else int(value)
+            if code in ("not_covered", "few_on_topic"):
+                note["topics"] = _TOPIC_NAMED.findall(line)
+            return note
+    return None
+
+
+def ranking_notes(paper: fit_score.Paper, results: list[fit_score.JournalScore], shown: list[fit_score.JournalScore],
+                  report: dict[str, dict], data: dict, direction: bool = False) -> list[dict]:
+    """[{"code", "text", and what the text names}] above the list: what to know
+    before trusting its order. `results` holds the venues ruled out too, `report`
+    is expand_topics()'s, `data` each venue's parsed entry by path."""
+    matched = not report or any(found["matches"] for found in report.values())
+    notes = [ranking_note(line) for line in fit_score.ranking_warnings(
+        paper, results, {js.path: fit_score.topic_strengths(paper, data[js.path]) for js in results}, matched)]
+    # With journals and conferences apart there is no one first place.
+    notes = [n for n in notes if n and n["code"] != "language" and not (direction and n["code"] == "narrow")]
+    if matched:  # the page says it by itself when nothing matches
+        unknown = [topic for topic, found in report.items() if not found["matches"] and not found.get("ignored")]
+        if unknown:
+            notes.insert(0, {"code": "unmatched", "topics": unknown})
+        broad = [topic for topic, found in report.items() if found["venues"] > fit_score.TOO_GENERAL * len(results)]
+        if broad and len(results) >= 100:
+            notes.append({"code": "general", "topics": broad})
+    unconfirmed = sum(fit_score.language_unconfirmed(paper, js) for js in shown)
+    if unconfirmed:
+        notes.append({"code": "language", "count": unconfirmed, "languages": list(paper.manuscript_languages)})
+    return [{**note, "text": _ranking_text(note)} for note in notes]
 
 
 # ---------- What the recommendation model is shown ----------
