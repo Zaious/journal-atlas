@@ -81,6 +81,8 @@ export interface Candidate {
   wants_open_access?: boolean;
   /** The budget is enough only with a waiver, an agreement or an exemption. */
   needs_waiver?: boolean;
+  /** It is below a venue with a lower score because it matches only part of the topics. */
+  partial_topics?: boolean;
   warnings?: { code: string; text: string }[];
 }
 
@@ -339,7 +341,7 @@ function CandidateCard({ c }: { c: Candidate }) {
           <span>
             {c.name}
             {reason && <span className="entry-tier topic-reason">{m.topicReason[reason]}</span>}
-            {c.fee && <span className="entry-tier candidate-fee">{feeLine(c.fee, !!c.wants_open_access, !!c.needs_waiver, lang)}</span>}
+            {c.fee && <span className="entry-tier candidate-fee">{feeLine(c.fee, !!c.wants_open_access, { waiver: !!c.needs_waiver, topics: !!c.partial_topics }, lang)}</span>}
           </span>
           {c.language_class && languageLabel(c.language_class, lang) && (
             <span className="entry-tier">
