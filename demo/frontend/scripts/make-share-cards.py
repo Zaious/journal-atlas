@@ -174,7 +174,7 @@ BUILD = r"""
   const sub = hero.querySelector('.hero-sub').textContent.replace(/Journal Atlas( (?=[\u4e00-\u9fff]))?/, (m, space) =>
     'Journal\u00a0Atlas' + (space ? '\u00a0' : ''));
   const shot = document.querySelector('.hero-shot .shot-window').cloneNode(true);
-  // A number stays with the word it counts (24 households, 24 個).
+  // A number stays with the word it counts (9,500 words, 9,500 字).
   const query = shot.querySelector('.shot-query').lastChild;
   query.textContent = query.textContent.replace(/(\d) (?=[\u4e00-\u9fffa-z])/g, '$1\u00a0');
   // In the preview the score sits on the row below, so a long name keeps to one line.
