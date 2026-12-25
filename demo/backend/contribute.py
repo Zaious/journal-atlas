@@ -325,11 +325,19 @@ async def _read_body(request: Request) -> bytes:
     return b"".join(chunks)
 
 
+def _is_json(request: Request) -> bool:
+    return request.headers.get("content-type", "").split(";")[0].strip().lower() == "application/json"
+
+
 async def handle(request: Request, limiter: ClientLimiter, store: Store, client_key: str) -> JSONResponse:
     now = time.time()
     root = contrib_dir()
     if root is None:
         return _error(503, "Contributions are not configured on this server.")
+    if not _is_json(request):
+        # What the site's form and the older copies of the skill send. The CORS
+        # rules in main.py apply to it in full.
+        return _error(415, "Send the contribution as JSON, with the header Content-Type: application/json.")
     try:
         raw = await _read_body(request)
         try:

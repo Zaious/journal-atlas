@@ -145,6 +145,30 @@ def test_health_says_how_long_the_oldest_has_waited(contrib):
     assert client.get("/api/health").json()["contributions_oldest_days"] == 0
 
 
+@pytest.mark.parametrize("kind", ["text/plain", "text/plain; charset=utf-8", "application/x-www-form-urlencoded",
+                                  "multipart/form-data; boundary=x", "text/plain; note=application/json", None])
+def test_only_json_is_accepted(contrib, kind):
+    client, root = contrib
+    r = client.post("/api/contribute", content=json.dumps(VALID).encode(), headers={"content-type": kind} if kind else {})
+    assert r.status_code == 415 and "application/json" in r.json()["message"]
+    assert stored(root) == []
+    # Nothing is counted against the sender either.
+    assert not main.CONTRIB_LIMITER._clients
+
+
+@pytest.mark.parametrize("kind", ["application/json", "application/json; charset=utf-8", "Application/JSON"])
+def test_json_is_accepted_however_it_is_written(contrib, kind):
+    client, root = contrib
+    r = client.post("/api/contribute", content=json.dumps(VALID).encode(), headers={"content-type": kind})
+    assert r.status_code == 202 and len(stored(root)) == 1
+
+
+def test_the_form_on_the_site_sends_json():
+    form = Path(__file__).resolve().parents[2] / "frontend" / "src" / "components" / "ContributeForm.tsx"
+    call = form.read_text(encoding="utf-8").split("/api/contribute`, {")[1].split("body:")[0]
+    assert '"Content-Type": "application/json"' in call
+
+
 def test_no_user_agent_is_needed(contrib):
     """No header or timing checks: a bare script or agent call is accepted."""
     client, root = contrib
