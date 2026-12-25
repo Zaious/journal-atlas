@@ -58,7 +58,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 4 open calls: L'agir revisité (15 January 2027); Mauvais parents (1 July 2027); Aiguillage (1 September 2027); Mourir (15 November 2027) ([source](https://www.rfpsy.fr/arguments-2/), read 2026-12-25) |
 
 ---
 
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Founded 1927, published under the Société psychanalytique de Paris (SPP), an IPA-affiliated society; flagship French-language psychoanalysis journal. 5 issues/year (4 quarterly + 1 congress special issue), each with a themed section (1/3-1/2 of an issue's original articles) built from a published 'argument', plus a dossier on a current clinical/societal issue, miscellaneous articles, and book/journal reviews. Current 2027-2028 CFP themes (checked 2026-07-13): 'De l'avenir d'une illusion' (deadline 2026-07-01, passed), 'Transferts' (2026-09-01, passed), 'Temps mêlés, temps démêlés' (2026-11-15, passed), 'L'agir revisité' (2027-01-15), 'Mauvais parents' (2027-07-01).
+**Current positioning (what the journal accepts now):** Founded 1927, published under the Société psychanalytique de Paris (SPP), an IPA-affiliated society; flagship French-language psychoanalysis journal. 5 issues/year (4 quarterly + 1 congress special issue), each with a themed section (1/3-1/2 of an issue's original articles) built from a published 'argument', plus a dossier on a current clinical/societal issue, miscellaneous articles, and book/journal reviews. The themes now open are in the Special issues row.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** clinical case discussion (psychoanalytic), metapsychological/theoretical essay, close reading of classical Freudian and post-Freudian texts, critical review of books/journals/cultural works
 
@@ -267,3 +267,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: 4 open calls read on the journal's page, two of them new to this entry; passed themes removed. | @Zaious (AI-assisted) |
