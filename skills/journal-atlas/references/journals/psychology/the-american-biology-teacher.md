@@ -104,7 +104,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | No open access price is given on the page read. A page charge of USD 100 per page is due before publication unless all authors are members of NABT (2026 guidelines) ([source](https://nabt.org/files/galleries/ABT_Author_Submission_Guidelines_2026-0002.pdf), read 2026-12-23) |
+| **APC (if OA chosen)** | No open access price is given on the page read; for the page charge see the next row ([source](https://nabt.org/files/galleries/ABT_Author_Submission_Guidelines_2026-0002.pdf), read 2026-12-25) |
+| **Page charge** | USD 100 per page, due before publication, unless all authors are current members of NABT (2026 guidelines) ([source](https://nabt.org/files/galleries/ABT_Author_Submission_Guidelines_2026-0002.pdf), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Feature articles 4,500 words; research on learning 5,000; inquiry and investigations 4,000; tips, tricks and techniques 1,700; guest commentaries 900. References, tables, figures and photographs count ([source](https://nabt.org/files/galleries/ABT_Author_Submission_Guidelines_2026-0002.pdf), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -268,3 +269,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; the journal's own AI rule. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limits filled and the page charge given its own row, from the 2026 author guidelines. | @Zaious (AI-assisted) |

@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription with a paid open access option (CC BY, CC BY-NC or CC BY-NC-ND) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,040 / GBP 2,020 / EUR 2,520 if open access is chosen (Wiley list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,900 / GBP 1,930 / EUR 2,400 if open access is chosen, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25); the file of 12 October 2026 had USD 3,040 (read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 8,000-10,000 word manuscripts prepared for blind review, in English; standard analytic-style argumentative paper, not continental/interpretive or applied/policy framing based on observed recent TOC.
+- **Framing requirement noted by AI research:** manuscripts prepared for blind review, in English; standard analytic-style argumentative paper, not continental/interpretive or applied/policy framing based on observed recent TOC.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -200,6 +200,7 @@
 - https://www.thephilosophypaperboy.com/journal/125
 
 **Fields deliberately left blank, and why:**
+- **format.word_limit**: an earlier note gave 8,000-10,000 words without a source, so the word limit row stays blank until the figure is read on a page.
 - **experiential.review_time_months**: SciRev page for this journal shows 'n/a' on all metrics with explicit note 'No reviews have yet been submitted for this journal'; no Reddit r/AskAcademia thread found (site:reddit.com search returned zero results); no 小木虫/fabiaoji/知乎 thread found naming this journal specifically (zhihu results were generic philosophy-journal discussions, none mentioning PPQ by name).
 - **experiential.desk_reject_pct**: Same as above — SciRev n/a, no first-hand forum data found in English or Chinese.
 - **experiential.acceptance_note**: No first-hand author account found; only generic aggregator claims (e.g. Editage-style pages citing '15-20% acceptance, 3-4 months to decision') which are unsourced/derivative, not first-hand, so excluded per no-invented-numbers rule.
@@ -252,3 +253,4 @@
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee changed from USD 3,040 to USD 2,900, from the publisher's price file of 23 December 2026; a length given without a source moved out of the framing note. | @Zaious (AI-assisted) |

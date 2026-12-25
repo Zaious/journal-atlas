@@ -62,7 +62,7 @@
 |--------|--------|
 | **Schedule** | Four issues per year per the T&F page archived on 2022-03-03 (https://web.archive.org/web/20220303093745/https://www.tandfonline.com/action/journalInformation?journalCode=cjem20). The publication-details block of the live about page (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24) shows no issue count, so the current schedule is still not confirmed |
 | **Articles per year (approx.)** | Crossref journal-article DOIs by publication year: 2021 = 47, 2022 = 64, 2023 = 70, 2024 = 47, 2025 = 61, 2026 = 75 (to 2026-11-19); 364 in total (https://api.crossref.org/journals/1743-9884/works?filter=from-pub-date:2021-01-01, retrieved 2026-11-23) |
-| **Special issues?** | Yes. The live about page lists two calls for papers: 'Reframing AI ethics in education: From individual responsibilisation to shared responsibility' and 'Critical Approach to AI in Education' (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). The two calls seen on the 2025-06-30 archive ('Post-Platform Education...' and 'How edtech is made...') are no longer listed there. Special issue proposal details were not read |
+| **Special issues?** | Yes. The live about page lists two calls for papers: 'Reframing AI ethics in education: From individual responsibilisation to shared responsibility' and 'Critical Approach to AI in Education' (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). The first is past its abstract stage: abstracts were due 10 July 2026, full papers are due 31 March 2027 ([source](https://callforpapers.taylorandfrancis.com/special_issues/reframing-ai-ethics-in-education-from-individual-responsibilisation-to-shared-responsibility/), read 2026-12-25). The dates of the second were not found. The two calls seen on the 2025-06-30 archive ('Post-Platform Education...' and 'How edtech is made...') are no longer listed there. Special issue proposal details were not read |
 
 ---
 
@@ -83,8 +83,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Yes, a journal-level section 'Using Generative AI' in the live instructions (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20, read in a real browser on 2026-11-24): authors must clearly acknowledge use of generative AI tools in the Methods or Acknowledgments with the tool's full name and version, how it was used and the reason for use; the section adds that editors and reviewers should be able to judge whether use was appropriate, and, 'in line with the critical AI research published' in the journal, invites authors to reflect critically on the wider impacts of these technologies before using them. A separate checklist item asks for a 'Declaration of generative AI use' statement, including a statement when AI was not used. The page points to the Taylor & Francis AI policy for details |
-| **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
-| **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
+| **Explicit permission gate?** | No gate found. Publisher-wide rule (Taylor & Francis), in two parts: generative AI may not be used to draft any part of the manuscript, not even a first draft; language editing, translation and other supporting uses are allowed with a mandatory disclosure statement ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25) |
+| **Leniency (1-5)** | 3 (for the journal's own section, which asks for disclosure; the publisher's rule against AI drafting applies as well, see Summary) |
 | **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use, naming the tool and version, how it was used and why, in a specific AI-usage statement. AI-generated text or code submitted without rigorous revision is prohibited, as is AI creation or alteration of research outputs such as results or images. Copyediting, language improvement and translation are named as supported uses. Reviewers and editors may not upload unpublished manuscripts into AI tools. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20 (journal section); https://taylorandfrancis.com/our-policies/ai-policy/ (publisher policy) |
 
@@ -172,7 +172,7 @@
 - **Mandatory framing?** Yes, stated by the journal: it 'aims to stimulate debate on digital media, digital technology and digital cultures in education' and seeks submissions taking a critical approach, 'primarily from the perspective of the social sciences, humanities and arts'. Source: live about page, https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24 (same wording in the Wayback copy dated 2025-06-30).
 - **If yes, what kind?** The live aims text says the journal is 'not looking to publish context-free studies of individual technologies in individual institutional settings', how-to guides for the practical use of technologies in the classroom, or 'articles about optimising the potential of technology in education'; it invites submissions that 'clearly show how they make a robust theoretical, conceptual or empirically grounded contribution to contemporary debates' and expects manuscripts to show clearly their contribution to the concepts and approaches of interdisciplinary critical studies on education and technology (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). Correction: the earlier version of this entry quoted 'speculation on the future potential of technology' from the 2025-06-30 copy; the live wording is 'optimising the potential of technology in education'. Topics named include platforms, infrastructures, algorithmic systems and AI shaping educational practice, the changing nature of knowledge and pedagogy, and edtech entangled with democracy, equity and social justice.
 - **Consequences of ignoring it**: no source states what happens to out-of-scope submissions, and no first-hand report exists (SciRev lists no reviews: https://scirev.org/reviews/learning-media-and-technology/). The scope exclusions above are the journal's own words.
-- **Current calls seen**: on the live about page, 'Reframing AI ethics in education: From individual responsibilisation to shared responsibility' and 'Critical Approach to AI in Education' (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24); call details were not opened. The two calls on the 2025-06-30 archive are no longer listed there.
+- **Current calls seen**: on the live about page, 'Reframing AI ethics in education: From individual responsibilisation to shared responsibility' and 'Critical Approach to AI in Education' (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). The first closed to new abstracts on 10 July 2026; the dates of the second were not found (see Publication Frequency). The two calls on the 2025-06-30 archive are no longer listed there.
 
 ### Methodological Preferences
 
@@ -234,7 +234,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal applies the Taylor & Francis Basic Data Sharing Policy: authors are encouraged, not required, to share data supporting their results where this does not violate the protection of human subjects or other valid concerns, and a data availability statement is requested if a data set exists (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20, read in a real browser on 2026-11-24) |
 | **OPSEC compatibility** | Review is double anonymous (live instructions, read in a real browser on 2026-11-24), with names and affiliations on the cover page; a manuscript on a preprint server has no anonymity guarantee. Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/) |
 | **AI use** | Journal-level rule: acknowledge generative AI use in Methods or Acknowledgments with tool name, version, how and why, and file a declaration statement (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20, read in a real browser on 2026-11-24); AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/) |
-| **Open access and cost** | Hybrid (Open Select) stated on the live about page; no submission, publication or page charges; the APC applies only if open access is chosen and its amount was not readable (https://www.tandfonline.com/journals/cjem20/about-this-journal, https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20, read in a real browser on 2026-11-24) |
+| **Open access and cost** | Hybrid (Open Select) stated on the live about page; no submission, publication or page charges; the APC applies only if open access is chosen and is USD 5,355 plus taxes, see Open Access (https://www.tandfonline.com/journals/cjem20/about-this-journal, https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20, read in a real browser on 2026-11-24) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -256,15 +256,15 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - https://scirev.org/reviews/learning-media-and-technology/
 
 **Unreadable pages (never filled from memory):**
-- Read live on 2026-11-24 in a real browser (it had returned 403 and had no Wayback snapshot on 2026-11-23): https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20. Still unreadable: the interactive APC finder (it loads without results unless its form is used).
+- Read live on 2026-11-24 in a real browser (it had returned 403 and had no Wayback snapshot on 2026-11-23): https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20. The interactive APC finder, which loads without results unless its form is used, was read later, on 2026-12-23.
 - Read live on 2026-11-24 in a real browser (it had returned 403 on 2026-11-23): https://www.tandfonline.com/journals/cjem20/about-this-journal.
-- The board and metrics blocks are part of the live about page and were read on 2026-11-24; no separate board URL was needed. Not read: the special-issue proposal guidelines and the two calls for papers' own pages.
+- The board and metrics blocks are part of the live about page and were read on 2026-11-24; no separate board URL was needed. Not read: the special-issue proposal guidelines and the page of the second call for papers (the first was read on 2026-12-25).
 - The speed and acceptance figures once seen only in a search summary are now read on the publisher page itself (5% acceptance, 6 and 90 days); the earlier decision not to record the summary stands, the page reading replaces it.
 - No Sherpa Romeo or SJR page was read.
 
 **Fields deliberately left blank, and why:**
 - Desk rejection rate: no percentage is published and SciRev lists no reviews. Review times and acceptance rate are now recorded from the publisher's metrics block.
-- APC amount (interactive finder not readable), word-limit negotiability, whether references count in the 8,000 words (the page's list omits them), abbreviation, journal-specific issue count: not stated or not readable on the live pages.
+- Word-limit negotiability, whether references count in the 8,000 words (the page's list omits them), abbreviation, journal-specific issue count: not stated or not readable on the live pages.
 - Society ownership: the live page names no owner (only a subscription rate for ODLAA members). Board composition is now recorded from the live page.
 - First-person voice: Crossref holds no abstracts; article pages unreadable.
 - Impact factor, quartile: paywalled, not stated by policy.
@@ -292,7 +292,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Critical framing**: the aims text asks for a critical approach primarily from the social sciences, humanities and arts (Framing Requirements), and titles with "critical" are 26 of 364 (Methodological Preferences). A purely descriptive or evaluative technology study would have to be reframed to fit.
-- **Open access cost**: green deposit of the accepted manuscript is subject to the publisher's 18-month embargo for humanities and social sciences (Preprint Policy; not confirmed for this journal); gold open access carries an APC whose amount was not read (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript has the embargo given for this title under Preprint Policy; gold open access costs USD 5,355 plus taxes (Open Access).
 - **Selectivity and timing**: the publisher's figures are a 5% acceptance rate, 6 days average to first decision and 90 days average to first post-review decision (Metrics, Review Cycle Time); the page does not say how many first decisions are desk rejections.
 
 ### Best Suited For
@@ -304,7 +304,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Not Recommended For
 
 - Practical or evaluative edtech studies, classroom how-to pieces and speculation about future technology: excluded by the journal's own aims text (Hard Blockers).
-- Authors who need a published data-sharing mandate or an APC figure up front: the data policy is encouragement only and the APC amount was not readable (Practical Concerns, Open Access).
+- Authors who need a published data-sharing mandate: the data policy is encouragement only (Practical Concerns).
 - Primarily quantitative studies: "quantitative" appears in no title and "survey" in 1 of 364 (Methodological Preferences); title-only evidence, so this shows rarity in titles, not rejection.
 
 ### Rejection Fallback Chain
@@ -332,3 +332,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: one of the two listed calls is past its abstract deadline; read on the call page. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |

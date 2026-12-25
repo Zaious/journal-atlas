@@ -23,6 +23,7 @@
 | **URL** | https://www.sciencedirect.com/journal/lingua |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/lingua/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
+| **Editorial history** | The editors and the whole editorial board resigned in late 2015 and started a new journal, Glossa ([source 1](https://languagelog.ldc.upenn.edu/nll/?p=22162); [source 2](https://www.insidehighered.com/news/2019/01/14/elsevier-journal-editors-resign-start-rival-open-access-journal), read 2026-12-25) |
 | **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/lingua/publish/guide-for-authors), read 2026-12-22; the guide recommends American or British English) |
 | **Stated scope** | All linguistic disciplines, from phonology, morphology, syntax and semantics to philosophy of language, historical linguistics, sociolinguistics, psycholinguistics and neurolinguistics; data-driven or theoretical, with no favoured theory ([source](https://www.sciencedirect.com/journal/lingua/about/aims-and-scope), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S105737376 |
@@ -85,7 +86,7 @@
 | **Has journal-specific AI policy?** | No separate rule: the guide carries the publisher's text ([source](https://www.sciencedirect.com/journal/lingua/publish/guide-for-authors), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The guide carries the publisher's text: AI tools may support the work under human control; their use in preparing the manuscript must be declared at first submission in a section before the reference list; AI tools cannot be authors; AI may not create or alter primary research images. Basic grammar, spelling and reference tools need no statement ([source 1](https://www.sciencedirect.com/journal/lingua/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Summary** | The guide carries the publisher's text: AI tools may support the work under human control; their use in preparing the manuscript must be declared at first submission in a section before the reference list; AI tools cannot be authors; AI may not create or alter primary research images. Basic grammar, spelling and reference tools need no statement ([source 1](https://www.sciencedirect.com/journal/lingua/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.sciencedirect.com/journal/lingua/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -235,3 +236,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Editorial board change recorded from public sources; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

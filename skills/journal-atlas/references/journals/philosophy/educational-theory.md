@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the live open-access page offers an Open Access option with a Creative Commons licence choice, and the news article says about half of the previous year's articles were open access (https://onlinelibrary.wiley.com/page/journal/17415446/homepage/fundedaccess.html, read in a real browser on 2026-11-24; https://education.illinois.edu/about/news-events/news/article/2026/04/20/educational-theory--75-years-young-and-growing-stronger, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | USD 3,040 / GBP 2,020 / EUR 2,570, excluding taxes, payable if the Open Access option is selected and the article is accepted (journal open-access page, https://onlinelibrary.wiley.com/page/journal/17415446/homepage/fundedaccess.html, read in a real browser on 2026-11-24). The 2026-07-13 spine snapshot said USD 2630; the live page is the later source and the spine figure is older; the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 2,900 / GBP 1,930 / EUR 2,450 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,040 / GBP 2,020 / EUR 2,570, excluding taxes, payable if the Open Access option is selected and the article is accepted (journal open-access page, https://onlinelibrary.wiley.com/page/journal/17415446/homepage/fundedaccess.html, read in a real browser on 2026-11-24). The 2026-07-13 spine snapshot said USD 2630; the live page is the later source and the spine figure is older; the publisher's price file of 23 December 2026 has USD 2,900 / GBP 1,930 / EUR 2,450 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | The live page says that if the corresponding author's institution, funder or society has a Wiley Open Access Account, all or part of the APC might be covered, depending on the acceptance date and an active partnership (https://onlinelibrary.wiley.com/page/journal/17415446/homepage/fundedaccess.html, read in a real browser on 2026-11-24). No list of participating institutions was read; the news article says nearly 5,000 institutions have access |
 
 ---
@@ -315,3 +315,4 @@ Counts of articles mentioning each topic in titles/abstracts, 348 articles 2021-
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead addresses of old author pages no longer linked; the current page is the Wiley one. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

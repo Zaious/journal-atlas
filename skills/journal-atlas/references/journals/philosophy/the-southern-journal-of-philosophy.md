@@ -40,8 +40,8 @@
 | **h-index** | 66 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.78 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Multiple independent first-hand author reports on Daily Nous (Jan 2024 'Notably Good Experiences with Philosophy Journals' thread) describe SJP favorably: one author was rejected but received the decision '2 months to the day' after submission with helpful comments from 2 reviewers; another received an R&R decision and reported editorial help with the prose and that the original reviewers were kept even after a ~6-month author-side delay; a third lists SJP among journals giving 'helpful, quick feedback' even on rejections, calling it 'an amazing bright spot in our profession.' Of revised/conditional submissions in the APA Survey (n=26), 76.92% were ultimately accepted. | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | Not separately broken out from full rejections. APA Survey initial-verdict breakdown (n=99): reject 69.70%, R&R 21.21%, conditional accept 7.07%, outright accept 2.02%. Wiley's own official 'Acceptance Rate' metric (all stages combined) = 12%. These are two different metrics (initial-verdict-reject vs final-acceptance-rate) and are not directly comparable — presented separately rather than merged. | AI research |
+| **Acceptance Rate** | 12%, the publisher's own figure for all stages together. In the APA survey 76.92% of revised or conditionally accepted submissions were accepted in the end (n=26) | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | No rate found: desk rejections are not counted apart from other rejections. APA survey, initial verdicts (n=99): reject 69.70%, R&R 21.21%, conditional accept 7.07%, outright accept 2.02% | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [62/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | The original text of Wiley's official AI policy page could not be read directly (403/402), but the journal's own Author Guidelines page makes no mention at all of AI/generative AI; SJP has not set a journal-specific policy, and Wiley's uniform publisher policy applies. A secondhand source (a library LibGuide) summarizes that policy: AI assistance is allowed for language polishing, structural suggestions, literature sorting and coding help, but the tool name and purpose must be disclosed in Methods/Acknowledgments; AI may not be listed as an author, using AI to generate or alter research data/figures is prohibited, and unverified AI-generated content (abstract/results/conclusions) is prohibited. This is "conditionally allowed + mandatory disclosure", so gate=conditional, leniency=3 (not a total ban, not fully open). This is a publisher-level policy, not one verified first-hand at the SJP journal level, so signal_quality is on the low side. |
+| **Summary** | The original text of Wiley's official AI policy page could not be read directly (403/402), but the journal's own Author Guidelines page makes no mention at all of AI/generative AI; SJP has not set a journal-specific policy, and Wiley's uniform publisher policy applies. A secondhand source (a library LibGuide) summarizes that policy: AI assistance is allowed for language polishing, structural suggestions, literature sorting and coding help, but the tool name and purpose must be disclosed in Methods/Acknowledgments; AI may not be listed as an author, using AI to generate or alter research data or evidential images is prohibited ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25), and unverified AI-generated content (abstract/results/conclusions) is prohibited. This is "conditionally allowed + mandatory disclosure", so gate=conditional, leniency=3 (not a total ban, not fully open). This is a publisher-level policy, not one verified first-hand at the SJP journal level, so signal_quality is on the low side. |
 | **Source URL** | https://libguides.iou.edu.gm/c.php?g=1482669&p=11061033 (secondary summary of Wiley publisher-wide policy); https://onlinelibrary.wiley.com/page/journal/20416962/homepage/forauthors.html (journal author guidelines, no AI-specific clause found) |
 
 ### Preprint Policy
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/20416962/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/20416962/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/20416962/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -202,6 +202,7 @@
 - https://onlinelibrary.wiley.com/page/journal/20416962/homepage/forauthors.html (submission guideline framing rules)
 
 **Fields deliberately left blank, and why:**
+- **experiential.acceptance_note**: Multiple independent first-hand author reports on Daily Nous (Jan 2024 'Notably Good Experiences with Philosophy Journals' thread) describe SJP favorably: one author was rejected but received the decision '2 months to the day' after submission with helpful comments from 2 reviewers; another received an R&R decision and reported editorial help with the prose and that the original reviewers were kept even after a ~6-month author-side delay; a third lists SJP among journals giving 'helpful, quick feedback' even on rejections, calling it 'an amazing bright spot in our profession.'
 - **ai_policy.summary (journal-specific text)**: SJP's own Author Guidelines page (onlinelibrary.wiley.com/page/journal/20416962/homepage/forauthors.html) contains zero mention of AI/generative AI; only the generic Wiley publisher-wide policy applies, and the primary Wiley policy PDF/pages returned 402/403 errors on direct fetch, so the summary relies on a secondary (LibGuide) source rather than the primary document text.
 - **experiential.reviewer_culture**: No cross-language or English forum source discusses SJP reviewer culture (political leaning, tone, rigor patterns) with concrete first-hand detail beyond general 'quick and helpful' framing already captured in acceptance_note. Left null per hard rule against inventing generic reviewer-culture narrative.
 - **cross_language (Chinese sources)**: 小木虫/fabiaoji/知乎 searches returned zero SJP-specific results — this is an English-language humanities/philosophy journal essentially absent from Chinese academic forums, which skew STEM/social-science and journals relevant to Chinese institutional evaluation (SCI/SSCI-indexed, higher IF). Reported honestly as 0 results rather than omitted.
@@ -250,3 +251,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; an editor's characterisation by name removed, the reported fact kept; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; the publisher's 12% acceptance rate moved to its own row. | @Zaious (AI-assisted) |

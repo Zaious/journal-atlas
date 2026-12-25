@@ -2,7 +2,7 @@
 
 # Frontiers in Psychology — Personality and Social Psychology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-25
 > **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 
@@ -83,11 +83,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No; publisher-wide Frontiers rules, stated in the author guidelines and the policies page (read 2026-11-23). |
-| **Explicit permission gate?** | No gate; disclosure-based: AI-generated main text must be disclosed in the acknowledgments (tool name, version, model, source) and, for figures and where applicable, also in the methods; authors remain responsible for accuracy of quotes, citations and references; AI cannot be an author. Reviewers and editors may not upload manuscript content to external generative AI tools (https://www.frontiersin.org/guidelines/policies-and-publication-ethics ). |
-| **Leniency (1-5)** | 4 (my judgment from the rule above: disclosure only, no editor permission) |
-| **Summary** | Disclosure of AI use in the acknowledgments and methods; uploading prompts and outputs as supplementary files is encouraged (author guidelines). |
-| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics (earlier entry cited https://www.frontiersin.org/about/policies-and-publication-ethics) |
+| **Has journal-specific AI policy?** | Follows Frontiers publisher AI policy |
+| **Explicit permission gate?** | No — disclosure-based |
+| **Leniency (1-5)** | 4 (my judgment from the rule below: disclosure only, no editor permission) |
+| **Summary** | Publisher-wide (Frontiers): AI may support research and manuscript preparation without replacing human judgement. Authors must disclose any use of AI in their research or manuscript preparation on submission, with the tool, its version, its purpose and how the output was checked; the disclosure is published with the article. Uses that affect methods, analysis or interpretation go in the methods section. AI cannot be an author and must not fabricate data or images; prompts and outputs are to be kept, since they may be asked for ([source](https://www.frontiersin.org/guidelines/policies-and-publication-ethics), read 2026-12-25). The publisher's text in the journal's author guidelines also wants AI use named in the acknowledgements, and in the methods if applicable, and encourages uploading prompts and outputs as supplementary files ([source](https://www.frontiersin.org/journals/psychology/for-authors/author-guidelines), read 2026-12-25). Neither page bans figures made with AI; they must match the data |
+| **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics ; https://www.frontiersin.org/journals/psychology/for-authors/author-guidelines |
 
 ### Preprint Policy
 
@@ -309,7 +309,7 @@ Each line names the recorded fact it rests on.
 
 ### Soft Tax
 
-Cost: CHF 3,250 for A-type articles, CHF 2,600 for B-type (Open Access). Disclosure and data burden: a data availability statement on every article, FAIR-aligned minimal dataset, ethics statement, AI disclosure in acknowledgments and methods (Practical Concerns; AI Policy). Review: 2.3 rounds and 3.1 months total from n=33 SciRev reviews (Review Cycle Time). Scope: section-level fit could not be checked, since the section page showed no scope text (Subject Density); the journal-level exclusions apply (Format > Article Types).
+Cost: CHF 3,250 for A-type articles, CHF 2,600 for B-type (Open Access). Disclosure and data burden: a data availability statement on every article, FAIR-aligned minimal dataset, ethics statement, AI disclosure on submission and in acknowledgments and methods (Practical Concerns; AI Policy). Review: 2.3 rounds and 3.1 months total from n=33 SciRev reviews (Review Cycle Time). Scope: section-level fit could not be checked, since the section page showed no scope text (Subject Density); the journal-level exclusions apply (Format > Article Types).
 
 ### Best Suited For
 
@@ -357,3 +357,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; publishing fees corrected from CHF 3,150 to CHF 3,250 (A-type) and from CHF 2,500 to CHF 2,600 (B-type); a forum link that no longer shows its thread marked. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |

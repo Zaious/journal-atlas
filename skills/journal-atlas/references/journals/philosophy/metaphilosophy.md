@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,040 / GBP 2,020 / EUR 2,520 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 2,900 / GBP 1,930 / EUR 2,400 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,040 / GBP 2,020 / EUR 2,520 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 2,900 / GBP 1,930 / EUR 2,400 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/forauthors.html), read 2026-12-22) |
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; recorded that there is no submission fee. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

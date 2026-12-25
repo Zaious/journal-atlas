@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Open access with no author fees (Core-wide statement for its three journals) ([source](https://www.ala.org/core/publications/journals), read 2026-12-19) |
-| **APC (if OA chosen)** | No APC (Core-wide statement) ([source](https://www.ala.org/core/publications/journals), read 2026-12-19) |
+| **APC (if OA chosen)** | None: no submission fees and no article processing charges ([source](https://ital.corejournals.org/index.php/ital/information/authors), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -110,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Feature articles; communications such as brief research reports, technical findings and application notes; tutorials; letters to the editor — third-party (University of Illinois Library, 2017) ([source](https://www.library.illinois.edu/infosci/is-publications/is-scholarly-journals/information-technology-and-libraries-ital/), read 2026-12-22) |
-| **Word limit** | No upper limit found: feature articles of 3,000 to 5,000 words or longer, communications of 1,000 to 3,000 words — third-party (University of Illinois Library, 2017) ([source](https://www.library.illinois.edu/infosci/is-publications/is-scholarly-journals/information-technology-and-libraries-ital/), read 2026-12-22). The call for the September 2026 special issue set 5,000 words as its own maximum — third-party copy ([source](https://librarywriting.blogspot.com/2025/12/cfp-special-issues-on-genai-tools.html), read 2026-12-22) |
+| **Word limit** | No upper limit found: articles are most often 3,000 to 5,000 words and longer ones may be considered; communications are generally 1,000 to 3,000 words ([source](https://ital.corejournals.org/index.php/ital/information/authors), read 2026-12-25). The call for the September 2026 special issue set 5,000 words as its own maximum — third-party copy ([source](https://librarywriting.blogspot.com/2025/12/cfp-special-issues-on-genai-tools.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -228,3 +228,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Schedule counted from Crossref; article types and lengths from a university library profile (2017, labelled); special issue rule from a copy of its call; submission-to-publication time from DOAJ. The journal's own site did not answer. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Length and fees now from the journal's own author page. | @Zaious (AI-assisted) |

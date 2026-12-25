@@ -2,7 +2,7 @@
 
 # ACII (International Conference on Affective Computing and Intelligent Interaction)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-18–2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -66,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind (2026 main track); reviewer count not stated ([source](https://acii-conf.net/2026/index.php/submission-guidelines/), read 2026-12-18) |
+| **Type** | Double-blind (ACII 2027); reviewer count not stated ([source](https://acii-conf.net/2027/index.php/submission-guidelines/), read 2026-12-25) |
 | **Transferable / Cascade?** | *(typical: no transfer; new submission required)* |
 | **Reviewer reports published?** | No (typical conference) |
 | **Typical R+R rounds** | Single decision per submission cycle |
@@ -76,11 +76,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes — society/conference disclosure policies (2023+) |
-| **Explicit permission gate?** | No — disclosure-based |
+| **Has journal-specific AI policy?** | Yes: the ACII 2027 guidelines ask for an AI statement and refer to the IEEE rules ([source](https://acii-conf.net/2027/index.php/submission-guidelines/), read 2026-12-25) |
+| **Explicit permission gate?** | No permission needed; disclosure is required ([source](https://acii-conf.net/2027/index.php/submission-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (IEEE): the use of AI-generated content in an article must be disclosed in the acknowledgments section ([source](https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/), read 2026-12-18) |
-| **Source URL** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
+| **Summary** | ACII 2027 guidelines, following IEEE: the use of AI-generated content in a paper must be disclosed in an AI statement; the section can be left out if no AI was used. The AI statement and the mandatory ethical impact statement together may take one page beyond the page limit ([source](https://acii-conf.net/2027/index.php/submission-guidelines/), read 2026-12-25). Publisher-wide (IEEE): the use of AI-generated content in an article must be disclosed in the acknowledgments section ([source](https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/), read 2026-12-18) |
+| **Source URL** | https://acii-conf.net/2027/index.php/submission-guidelines/ |
 
 ### Preprint Policy
 
@@ -199,11 +199,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | 2026 main track: 24 April 2026 (extended deadline) ([source](https://acii-conf.net/2026/index.php/sample-page/), read 2026-12-18) |
+| **Submission deadline pattern** | ACII 2027 main track: abstract 1 March 2027, paper 7 March 2027 (AoE) ([source](https://acii-conf.net/2027/index.php/important-dates/), read 2026-12-25) |
 | **Acceptance rate (recent year)** | *(pending)* |
-| **Notification timeline** | ~10 weeks |
-| **Camera-ready deadline** | ~6 weeks after notification |
-| **Rebuttal allowed?** | Yes: rebuttal period 10–14 June 2026 (2026 main track) ([source](https://acii-conf.net/2026/index.php/sample-page/), read 2026-12-18) |
+| **Notification timeline** | 15 June 2027, about 14 weeks after the paper deadline ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-25) |
+| **Camera-ready deadline** | 15 July 2027, about 4 weeks after notification ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-25) |
+| **Rebuttal allowed?** | Yes: rebuttal period 26–30 April 2027 (ACII 2027 main track) ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-25) |
 
 ### Program Committee
 
@@ -218,9 +218,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | Main body, from beginning to conclusions, up to 7 pages (2026 main track) ([source](https://acii-conf.net/2026/index.php/submission-guidelines/), read 2026-12-18) |
+| **Page limit (submission)** | Main body, from the beginning to the conclusion, up to 7 pages; one more page for the ethical impact and AI statements; references unlimited (ACII 2027) ([source](https://acii-conf.net/2027/index.php/submission-guidelines/), read 2026-12-25) |
 | **Page limit (camera-ready)** | Same |
-| **Format requirements** | IEEE template |
+| **Format requirements** | IEEE template; papers that depart from it are desk rejected (ACII 2027) ([source](https://acii-conf.net/2027/index.php/submission-guidelines/), read 2026-12-25) |
 | **Supplementary material** | Allowed |
 | **Code / data sharing requirement** | Encouraged |
 | **Anonymous submission** | Yes (double-blind) |
@@ -229,7 +229,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind (2026 main track) ([source](https://acii-conf.net/2026/index.php/submission-guidelines/), read 2026-12-18) |
+| **Anonymization** | Double-blind (ACII 2027) ([source](https://acii-conf.net/2027/index.php/submission-guidelines/), read 2026-12-25) |
 | **Author response (rebuttal)** | Single submission per paper |
 | **Discussion phase** | Yes |
 | **Re-submission policy** | New submission to next ACII |
@@ -240,7 +240,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | 24 April 2026 (main track, extended) ([source](https://acii-conf.net/2026/index.php/sample-page/), read 2026-12-18) |  | 7–10 September 2026 ([source](https://acii-conf.net/), read 2026-12-18) | Puebla, Mexico ([source](https://acii-conf.net/), read 2026-12-18) |
-| 2027 |  |  | 1–4 September 2027 ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-18) | Dublin City University St Patrick's Campus, Dublin, Ireland ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-18) |
+| 2027 | Abstract 1 March 2027; paper 7 March 2027 (main track) ([source](https://acii-conf.net/2027/index.php/important-dates/), read 2026-12-25) | 15 June 2027 ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-25) | 1–4 September 2027 ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-18) | Dublin City University St Patrick's Campus, Dublin, Ireland ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-18) |
 
 ---
 
@@ -280,3 +280,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 200 papers of the 2021 to 2024 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the ACII 2027 call, dates and submission guidelines: deadlines, rebuttal, notification, page limit, AI statement. | @Zaious (AI-assisted) |

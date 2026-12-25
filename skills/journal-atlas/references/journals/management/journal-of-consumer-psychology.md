@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with an open access option ([source 1](https://onlinelibrary.wiley.com/page/journal/15327663/homepage/fundedaccess.html); [source 2](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,940 / GBP 2,630 / EUR 3,320 excl. tax, for the open access option, on the first sheet of the publisher's price file of 17 December 2026; its second sheet has USD 3,750 / GBP 2,500 / EUR 3,160 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,160 for the open access option, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25); the first sheet of the file of 17 December 2026 had USD 3,940 (read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the guidelines ([source](https://onlinelibrary.wiley.com/page/journal/15327663/homepage/forauthors.html), read 2026-12-22) |
 
@@ -240,3 +240,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Open access fee changed from USD 3,940 to USD 3,750, from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

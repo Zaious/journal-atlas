@@ -80,8 +80,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Has journal-specific AI policy?** | Yes: the journal's author page has a disclosure rule; the publisher's policy applies beside it (see the summary) |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Journal's own: AI use must be disclosed transparently and in detail at submission; AI tools must not be listed as authors ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or open access under a Creative Commons licence ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,040 / GBP 2,680 / EUR 3,360 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,040 / GBP 2,680 / EUR 3,360 if open access is chosen, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -201,7 +201,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** The Publisher (Wiley)-level policy applies to this journal (no journal-written AI page seen). Generative AI is allowed to assist with language polishing, restructuring, idea development and literature search, but it is prohibited to list AI as author/co-author, to use AI to generate or alter images/figures/raw data, or to produce unchecked content; disclosure of AI tool use is required in Materials/Methods or an equivalent section. leniency=3 (assistance allowed but with clear thresholds and disclosure required, neither a total ban nor fully open). gate=conditional (disclosure required, not case-by-case editorial approval).
+**AI-research finding (policy):** The Publisher (Wiley)-level policy applies to this journal (no journal-written AI page seen). Generative AI is allowed to assist with language polishing, restructuring, idea development and literature search, but it is prohibited to list AI as author/co-author, to use AI to edit photographs or to make or alter evidential images ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) or raw data, or to produce unchecked content; disclosure of AI tool use is required in Materials/Methods or an equivalent section. leniency=3 (assistance allowed but with clear thresholds and disclosure required, neither a total ban nor fully open). gate=conditional (disclosure required, not case-by-case editorial approval).
 
 **AI-research finding (positioning — what the journal accepts now):** Recently (2025) published articles include: longitudinal research on intergroup contact and social cohesion (adolescents, divided society context, Belfast/Bradford), and traditional social psychology topics such as social cognition, attitudes and group processes. The journal explicitly welcomes "empirical, meta-analytical or theoretical research" and "methodological contributions", covering intergroup relations, group processes, social cognition, attitudes, social influence and persuasion, self and identity, language and thought, affect, embodied cognition, cross-cultural phenomena, etc.
 
@@ -215,10 +215,8 @@
 - https://www.wiley.com/en-ae/publish/ai-insights/author-usage-generative-ai/
 
 **Fields no evidence was found for:**
-- **peer_review.type verification specific to EJSP (vs generic Wiley Social/Personality Psychology Network boilerplate)**: Author guidelines page confirms double-blind requirement but WebFetch returned HTTP 402 on direct journal homepage; info sourced via WebSearch snippet only, not primary-page fetch
 - **experiential.desk_reject_pct**: SciRev page marks % immediately rejected as 'n/a' with only n=5 total reviews — insufficient sample, no percentage published
 - **experiential.reviewer_culture**: No first-hand discussion found on SciRev comments, 小木虫 muchong.com (zero results), 知乎 zhihu (only journal-ranking-list mentions, no review-experience threads), fabiaoji (not found), or Reddit r/AskAcademia (zero threads found) — cannot support any reviewer-culture claim with a concrete source
-- **ai_policy journal-specific page**: No EJSP-specific AI policy page found; relying on Wiley publisher-wide generative AI policy, noted as such rather than journal-specific
 - **experiential 'acceptance rate 16%, review speed 6 days' claim seen on aggregator site Researcher.Life**: Deliberately excluded — aggregator sites (Researcher.Life/Resurchify-style) publish templated/unverifiable numbers with no cited methodology; not first-hand, so treated as non-fact per hard rules rather than reported as fact
 
 **Cross-language checks performed:**
@@ -269,3 +267,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; AI policy row brought in line with its summary; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |

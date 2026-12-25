@@ -4,7 +4,7 @@
 
 # Australasian Journal of Philosophy
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-25
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -84,11 +84,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes, in the editorial policy, which says it reflects its publisher's guidance ([source](https://aap.org.au/editorial-policy), read 2026-12-25) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Editorial policy: accepted papers carry a statement of any use of generative AI tools ([source](https://aap.org.au/editorial-policy), read 2026-12-23). Submission page, earlier reading: AAP/journal-specific submission guidance (fetched from aap.org.au/submissions, 2026-07-13): authors must acknowledge and document any significant use of generative AI tools beyond grammar correction or prose refinement. Implication: minor language-polishing use is unrestricted/undisclosed; substantive use (drafting content, argument generation) requires disclosure. This is journal/AAP-specific, distinct from but consistent with publisher Taylor & Francis's general AI policy. T&F's own policy page (taylorandfrancis.com/our-policies/ai-policy/) returned HTTP 403 on direct fetch, so publisher-level detail is relayed only via third-party WebSearch snippets, not verbatim-read: generative AI tools may not be listed as authors, and any use must be disclosed per T&F's general author guidance. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
-| **Source URL** | https://aap.org.au/submissions |
+| **Summary** | Journal's own editorial policy: generative AI is not ruled out in producing a submission, and cosmetic use for prose style or grammar is permitted; an accepted paper must end with a statement on the scale and nature of any AI use; where AI is central to the method, prompts or logs may be asked for; undisclosed or unsuitable use found late can stop acceptance. The policy says it reflects the publisher's guidance and links to it ([source](https://aap.org.au/editorial-policy), read 2026-12-25). Publisher's author services page (Taylor & Francis), the guidance it links to: generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
+| **Source URL** | https://aap.org.au/editorial-policy ; https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/ |
 
 ### Preprint Policy
 
@@ -117,9 +117,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles at least 4,500 words and normally at most 8,000, in exceptional cases up to 15,000 words; Discussion Notes 3,000; Critical Notices 5,000; notes, abstract, acknowledgements and references count ([source](https://aap.org.au/editorial-policy), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200 words for a full-length paper ([source](https://aap.org.au/submissions), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -259,3 +259,4 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 | 2026-12-22 | Publication status added: closed to submissions until 2027-02-08. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI statement now asked for on accepted papers. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule read again on the editorial policy page (the submissions page no longer mentions AI); word and abstract limits filled. | @Zaious (AI-assisted) |

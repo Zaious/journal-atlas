@@ -40,7 +40,7 @@
 | **h-index** | 246 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.32 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | LetPub Chinese-author aggregator rates overall acceptance likelihood as '容易' (relatively favorable/easy) with only 0.8% of published authors being China-affiliated (low representation, not necessarily low acceptance odds); no acceptance-rate percentage found from any source. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | No rate found | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [585/5603] (Medicine); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -81,7 +81,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes: guidelines that the journal published in 2025; the publisher's policy applies beside them (see the summary) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
 | **Summary** | IJED Executive Committee published journal-specific generative-AI guidelines (Linardon et al. 2025, eat.24543, open access via PMC12703213). Disclosure required, not pre-approval: authors must disclose AI use in methods/acknowledgments; a mandatory disclosure prompt/checkbox at submission is recommended but not yet confirmed as implemented. Permitted uses are limited to low-level support (proofreading, formatting, code debugging, language correction). Prohibited: using AI to write main text or generate analytic/interpretive content, uploading identifiable/sensitive participant data, relying on AI for clinical/diagnostic judgment or lived-experience content, using AI output verbatim. Reviewers may use AI only for minor tasks (e.g., proofreading) with disclosure to editors; editors may use AI for administrative tasks (reviewer selection, plagiarism detection). Authors remain fully responsible for verifying AI-generated content. Survey backing this policy: 70% of ED researchers report using generative AI, 90% verify output, but only 1 in 3 disclose use. Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,370 / GBP 2,910 / EUR 3,640 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 4,300 / GBP 2,860 / EUR 3,580 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,370 / GBP 2,910 / EUR 3,640 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,300 / GBP 2,860 / EUR 3,580 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -215,6 +215,7 @@
 - https://www.aedweb.org/Go.aspx?MicrositeGroupTypeRouteDesignKey=7cc90ef3-3466-4d05-bbb6-8bb41c8f9602&NavigationKey=f6362b60-f49a-4787-9dfc-4be67a7e0150
 
 **Fields deliberately left blank, and why:**
+- **experiential.acceptance_note**: LetPub Chinese-author aggregator rates overall acceptance likelihood as '容易' (relatively favorable/easy) with only 0.8% of published authors being China-affiliated (low representation, not necessarily low acceptance odds); no acceptance-rate percentage found from any source.
 - **experiential.desk_reject_pct**: SciRev lists it as n/a (0 reviews submitted for this journal); no muchong/zhihu/Reddit threads found discussing desk-rejection rate.
 - **experiential.reviewer_culture**: No first-hand forum narrative found on muchong, zhihu, or Reddit r/AskAcademia describing reviewer tone/culture for this specific journal; only aggregator scorecards (LetPub) with no qualitative detail.
 - **peer_review.type exact confirmation**: WebSearch surfaced a single-anonymous characterization attributed to the Wiley author-guidelines page, but the page itself returned HTTP 402 on direct WebFetch, so this could not be independently verified against the primary source text — treat as moderate rather than high confidence.
@@ -264,3 +265,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,940 to USD 4,370; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; AI policy row brought in line with its summary; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |

@@ -106,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription journal with an open access option (hybrid). The guidelines describe OA for primary research articles, chosen after acceptance via Author Services; OpenAlex lists the journal as not fully OA and DOAJ membership as no (spine snapshot 2026-07-13). |
-| **APC (if OA chosen)** | USD 4,680 / GBP 3,130 / EUR 3,930 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14678535/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 4,460 / GBP 2,980 / EUR 3,750 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,680 / GBP 3,130 / EUR 3,930 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14678535/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,460 / GBP 2,980 / EUR 3,750 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | The guidelines say a number of funders and institutions have arrangements with Wiley to pay the fee directly; no list was read. |
 
 ---
@@ -327,3 +327,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

@@ -240,7 +240,7 @@ def test_language_editing_is_refused_only_where_the_entry_says_so(corpus):
 def test_venues_that_refuse_ai_text(corpus):
     banned = {p.stem for p, j in zip(FILES, corpus["fit"]) if j["ai_text_rule"] == "banned"}
     assert {"kennedy-institute-of-ethics-journal", "nova-religio-the-journal-of-alternative-and-emergent-religions",
-            "the-journal-of-philosophy"} <= banned
+            "journal-of-the-history-of-philosophy"} <= banned
 
 
 def test_missing_ethics_approval_warns_and_eliminates_only_when_the_entry_says_so():

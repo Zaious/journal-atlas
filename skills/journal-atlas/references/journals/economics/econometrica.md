@@ -101,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: open access with a charge is optional ([source](https://onlinelibrary.wiley.com/page/journal/14680262/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 5,830 / GBP 4,380 / EUR 5,070 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680262/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 5,550 / GBP 4,170 / EUR 4,830 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,830 / GBP 4,380 / EUR 5,070 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680262/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 5,550 / GBP 4,170 / EUR 4,830 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | USD 125, or USD 50 for student members; none for residents of low-income countries; the lower rates need all coauthors to qualify. Society membership is required as well. Non-refundable, also when rejected without review; invited resubmissions need only membership ([source](https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles), read 2026-12-22) |
 | **Page charge** | Half of the production cost per typeset page, on acceptance; no amount is stated; none for residents of low-income and lower-middle-income countries ([source](https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles), read 2026-12-22) |
@@ -239,3 +239,5 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

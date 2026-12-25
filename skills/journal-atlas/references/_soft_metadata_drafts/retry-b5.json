@@ -119,7 +119,7 @@
     ]
    },
    "experiential": {
-    "acceptance_note": "LetPub 網友評分(50人):聲譽 7.6、影響力 5.3、速度 9.4(滿分10,速度偏快)。網友分享『平均錄取比例』標示為『較難』;唯一可見具體留言(2016年,近期更新於2024)稱『比較容易，審稿也挺快的，不錯！』。SciRev 僅2筆評論,其一為『編輯與3位審稿人中2位表現優異』但1位審稿人拖延且審查草率後退出,最終『Accepted』,整體流程評4/5→3/5(good process)。",
+    "acceptance_note": "LetPub 網友評分(50人):速度偏快。網友分享『平均錄取比例』標示為『較難』;唯一可見具體留言(2016年,近期更新於2024)稱『比較容易，審稿也挺快的，不錯！』。SciRev 僅2筆評論,其一為『編輯與3位審稿人中2位表現優異』但1位審稿人拖延且審查草率後退出,最終『Accepted』,整體流程評4/5→3/5(good process)。",
     "desk_reject_pct": null,
     "review_time_months": "來源不一:SciRev(僅2筆)顯示首輪審查約3.8個月、總處理時間約7.1個月(最新一筆為23.4週);LetPub 網友經驗匯總則稱『一般3-8週』。兩者差距大且樣本量都極小,故不宜取單一數字。",
     "reviewer_culture": null,
@@ -149,7 +149,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com: 搜尋 ISSN 0898-929X 及刊名關鍵字未命中本刊專屬點評頁(命中的 jid=8372 頁面經核實為同名而不同刊的英國期刊 Cognitive Neuroscience, ISSN 1758-8928, 0人參與點評, 已排除不採用)",
-    "LetPub letpub.com.cn: 命中本刊專屬頁面,有50人評分(聲譽7.6/影響力5.3/速度9.4)、16則投稿經驗留言(僅1則可見全文,其餘需登入)、審稿速度『一般3-8週』、錄取比例『較難』、近期中國學者發文4篇列表",
+    "LetPub letpub.com.cn: 命中本刊專屬頁面,有50人評分、16則投稿經驗留言(僅1則可見全文,其餘需登入)、審稿速度『一般3-8週』、錄取比例『較難』、近期中國學者發文4篇列表",
     "知乎 zhihu.com: 搜尋『Journal of Cognitive Neuroscience 知乎 投稿』僅得刊物介紹類文章與期刊分區列表,無具體審稿/投稿經驗貼文 (0 first-hand results)",
     "Reddit r/AskAcademia: 搜尋未返回任何相關討論串 (0 results)",
     "eshukan.com 萬維書刊網: 命中頁面但遭滑動拼圖驗證碼阻擋,無法讀取內容 (blocked, not accessed)"
@@ -302,7 +302,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com — 站內搜尋(site:muchong.com Social Psychology Quarterly)0 相關結果,僅返回不相關的一般心理學文獻",
-    "知乎 zhihu — 找到 SSCI 期刊清單提及 SPQ 分區資訊(Q3,近三年 IF 約 2.1-2.7,資料年份不詳可能已過時),但無投稿/審稿經驗第一手貼文",
+    "知乎 zhihu — 找到 SSCI 期刊清單提及 SPQ 分區資訊(資料年份不詳可能已過時),但無投稿/審稿經驗第一手貼文",
     "fabiaoji.com — 站內未見 SPQ 專屬頁面(僅檢索到同類期刊如 Asian Journal of Social Psychology 的頁面),0 相關結果",
     "wdcsci.com — 找到 SPQ 投稿經驗分享頁面標題,但未能取得頁面具體量化內容",
     "editage.cn — 有 SPQ 投稿指南概覽文章,但為約2015年資料,缺乏審稿時長/拒稿率量化數據,僅重複官網基本資訊",
@@ -595,7 +595,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com — 搜尋「Business Ethics Quarterly 小木虫 投稿」僅返回SCI分區資訊網站(deeredit.com等)及一則不相關的2013年財經類期刊諮詢帖，未見BEQ專屬投稿討論串，實質0結果",
     "知乎 zhihu.com — 搜尋「Business Ethics Quarterly 审稿 知乎」未返回任何知乎專欄或問答直接討論BEQ審稿經驗，僅一則討論Journal of Business Ethics(不同期刊)的知乎專欄，BEQ本身0結果",
-    "fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字(2024:3.4, 2025:3.1, 2026:4.3)及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容",
+    "fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容",
     "LetPub letpub.com.cn — 期刊詳情頁明確顯示「同領域作者分享投稿經驗：共0條」，屬誠實0結果",
     "Reddit r/AskAcademia — 搜尋未找到任何具名討論BEQ審稿或投稿經驗的貼文，搜尋引擎僅返回維基百科及Cambridge官方頁面，0結果"
    ],

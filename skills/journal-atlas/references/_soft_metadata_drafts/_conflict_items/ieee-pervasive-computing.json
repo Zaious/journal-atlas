@@ -1,6 +1,6 @@
 {
  "name": "IEEE Pervasive Computing",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ieee-pervasive-computing.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/ieee-pervasive-computing.md",
  "conflicts": [
   {
    "field": "Policies > AI Policy > Explicit permission gate",
