@@ -23,6 +23,7 @@
 | **URL** | https://www.sciencedirect.com/journal/journal-of-informetrics |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/journal-of-informetrics/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
+| **Editorial history** | The whole editorial board resigned on 10 January 2019 and started a new journal, Quantitative Science Studies, owned by the International Society for Scientometrics and Informetrics ([source 1](https://www.issi-society.org/blog/posts/2019/january/resignation-of-the-editorial-board-of-the-journal-of-informetrics/); [source 2](https://news.mit.edu/2019/new-quantitative-science-studies-journal-mit-press-0118), read 2026-12-25) |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S205292342 |
 
@@ -83,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Generative AI use must be declared on submission (a statement before the reference list); AI tools may support authors under human oversight but cannot be authors; follows Elsevier's generative AI policies (publisher-wide) ([source](https://www.sciencedirect.com/journal/journal-of-informetrics/publish/guide-for-authors), read 2026-12-19). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
+| **Summary** | Generative AI use must be declared on submission (a statement before the reference list); AI tools may support authors under human oversight but cannot be authors; follows Elsevier's generative AI policies (publisher-wide) ([source](https://www.sciencedirect.com/journal/journal-of-informetrics/publish/guide-for-authors), read 2026-12-19). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight but may not replace their own judgement, analysis or intellectual contribution; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.sciencedirect.com/journal/journal-of-informetrics/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -228,3 +229,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Editorial board change recorded from public sources; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

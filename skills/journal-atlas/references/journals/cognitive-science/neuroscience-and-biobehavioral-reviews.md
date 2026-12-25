@@ -82,7 +82,7 @@
 | **Has journal-specific AI policy?** | Yes ([source](https://www.sciencedirect.com/journal/neuroscience-and-biobehavioral-reviews/publish/guide-for-authors), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal rule: a statement on any AI writing help is required, and authors who used none must say so; undisclosed use may lead to withdrawal by the editors. The guide also carries the publisher's text: declaration in a section before the reference list, no AI authors, no AI-made or AI-altered primary research images ([source 1](https://www.sciencedirect.com/journal/neuroscience-and-biobehavioral-reviews/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Summary** | Journal rule: a statement on any AI writing help is required, and authors who used none must say so; undisclosed use may lead to withdrawal by the editors. The guide also carries the publisher's text: declaration in a section before the reference list, no AI authors, no AI-made or AI-altered primary research images ([source 1](https://www.sciencedirect.com/journal/neuroscience-and-biobehavioral-reviews/publish/guide-for-authors); [source 2](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.sciencedirect.com/journal/neuroscience-and-biobehavioral-reviews/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -237,3 +237,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

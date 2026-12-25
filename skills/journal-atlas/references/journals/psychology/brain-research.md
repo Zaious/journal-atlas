@@ -150,7 +150,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Broad, interdisciplinary neuroscience journal covering nervous system structure/function from molecular/cellular to systems level, plus cognition and disease models. Currently running at least one live special issue solicitation.
+**Current positioning (what the journal accepts now):** Broad, interdisciplinary neuroscience journal covering nervous system structure/function from molecular/cellular to systems level, plus cognition and disease models. A special issue on central metabolic pathway regulation took submissions until 23 March 2026 (from a search summary; see the sources below).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** molecular/cellular neuroscience methods, systems neuroscience methods, neuromodulation techniques (optogenetics, DREADDs, deep brain stimulation, TMS, tDCS) per ScienceDirect topic tagging, neuroinflammation-related research (adjacent-literature topical interest; not confirmed as a Brain Research-specific trend from a first-hand article list)
 
@@ -168,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** For the currently open special issue, submissions must frame findings around central metabolic pathway mechanisms (molecular/cellular/systems-level) and their regulation of physiological/pathological processes across the lifespan.
+- **Framing requirement noted by AI research:** For a special issue whose deadline was 23 March 2026, submissions had to frame findings around central metabolic pathway mechanisms (molecular/cellular/systems-level) and their regulation of physiological/pathological processes across the lifespan.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -266,3 +266,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,080 to USD 3,540; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Past call for papers no longer described as current. | @Zaious (AI-assisted) |
