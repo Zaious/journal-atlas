@@ -40,7 +40,7 @@
 | **h-index** | 157 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.55 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | LetPub aggregate impression from the same 7 Chinese-author reports characterizes acceptance as '较易' (relatively easy), but this is a low-n, unverified crowd-sourced summary rating, not a stated acceptance-rate figure from the publisher. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | No rate found | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [426/1091] (Biology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -81,7 +81,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes: the journal's author page has text of its own; the publisher's policy applies beside it (see the summary) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
 | **Summary** | Wiley/AJP-specific policy (per journal for-authors page): GenAI tools cannot be listed as authors and cannot be assigned responsibility for content. AI-generated images are not permitted on the cover or in articles. Tools used only for spelling/grammar/general editing are permitted if fully disclosed; authors remain fully responsible for all content including AI-assisted portions and must correctly reference supporting work. Final call on whether GenAI use is acceptable in a given manuscript rests with the editor. GenAI use in peer review itself is stated to be limited/restricted. This reads as journal-specific text consistent with Wiley's group-wide AI policy, not a generic publisher boilerplate link only — leniency rated 2/5 (permitted for light editing only, banned for content generation/authorship/images, editor has final discretion). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10982345/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,460 / GBP 2,980 / EUR 3,720 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10982345/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 4,330 / GBP 2,890 / EUR 3,610 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,460 / GBP 2,980 / EUR 3,720 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10982345/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,330 / GBP 2,890 / EUR 3,610 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -150,7 +150,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Broad-scope primatology journal; per its aims & scope it currently publishes across behavioral ecology, conservation biology, evolutionary biology, life history, demography, paleontology, physiology, endocrinology, genetics/molecular genetics, and psychobiology of nonhuman primates, plus a 'New Approaches' article type for emerging methods. A 2025/2026 special-issue call tied to the ASP 2026 conference symposium ('Looking at the Past, the Present and to the Future: What Is to Come for Primatology?') is soliciting submissions with a Jan 5 2026 deadline, explicitly inviting early-career primatologist contributions — signals current editorial appetite for retrospective/field-direction pieces alongside standard empirical work.
+**Current positioning (what the journal accepts now):** Broad-scope primatology journal; per its aims & scope it currently publishes across behavioral ecology, conservation biology, evolutionary biology, life history, demography, paleontology, physiology, endocrinology, genetics/molecular genetics, and psychobiology of nonhuman primates, plus a 'New Approaches' article type for emerging methods. A special issue tied to a symposium of the ASP 2026 conference ('Looking at the Past, the Present and to the Future: What Is to Come for Primatology?') was open to all primatologists, early-career ones above all; the symposium's deadline, 5 January 2026, has passed ([source](https://asp.org/2025/10/23/looking-at-the-past-the-present-and-to-the-future-what-is-to-come-for-primatology/), read 2026-12-25).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** behavioral ecology, conservation biology, evolutionary biology, life history/demography, paleontology, physiology/endocrinology, genetics/molecular genetics, psychobiology, review articles, commentaries, New Approaches (novel/methodological) papers, plenary addresses
 
@@ -216,10 +216,11 @@
 - https://scirev.org/journal/american-journal-of-primatology/ (0 reviews, all metrics n/a)
 
 **Fields deliberately left blank, and why:**
+- **experiential.acceptance_note**: LetPub aggregate impression from the same 7 Chinese-author reports characterizes acceptance as '较易' (relatively easy), but this is a low-n, unverified crowd-sourced summary rating, not a stated acceptance-rate figure from the publisher.
 - **peer_review.type**: Could not confirm single-blind vs double-blind vs open from the journal's own for-authors page (fetch returned HTTP 402) or any secondary source specific to AJP; only generic articles about peer-review models in the primatology field surfaced (e.g. International Journal of Primatology's unrelated switch to double-blind).
 - **experiential.reviewer_culture**: No Reddit r/AskAcademia, Zhihu, or 小木虫 muchong threads found discussing this specific journal's reviewer tone/culture; only generic LetPub aggregate ratings exist, which don't describe reviewer behavior.
 - **experiential.desk_reject_pct**: SciRev shows 0 reviews submitted (all fields n/a for this journal); no publisher-disclosed desk-reject percentage found; no forum discussion quantifying it.
-- **positioning.framing_required**: No explicit framing/positioning requirement (e.g. 'must include conservation implications') was stated in aims & scope or the current CFP beyond normal topical fit; leaving null rather than inventing a requirement.
+- **positioning.framing_required**: No explicit framing/positioning requirement (e.g. 'must include conservation implications') was stated in aims & scope or the call for the 2026 special issue beyond normal topical fit; leaving null rather than inventing a requirement.
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org/journal/american-journal-of-primatology): 0 reviews submitted, all quantitative fields n/a
@@ -267,3 +268,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,330 to USD 4,460; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked; AI policy row brought in line with its summary; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |

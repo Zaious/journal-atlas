@@ -81,9 +81,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
-| **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based for text; images by type under the publisher's policy: explanatory images such as flow charts allowed, disclosed in the caption and the declaration; data visualizations only when derived from the underlying data by reproducible methods, described in Methods; primary research images not allowed; general-purpose image tools not for graphical abstracts; cover art only with prior permission ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Elsevier): AI use must be declared in a separate section at the end of the manuscript, immediately before the references ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
+| **Summary** | Publisher-wide (Elsevier): AI use must be declared in a separate section at the end of the manuscript, immediately before the references ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 ### Preprint Policy
 
@@ -198,7 +198,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** Follows the Elsevier group's general GenAI policy (not a journal-specific page): AI/AI-assisted tools may be used in the writing preparation stage (literature organization, language polishing, etc.), but use must be disclosed at submission; generative AI may not be used to create or alter images/artwork, unless the AI is itself part of the research method, in which case the model name/version/vendor must be detailed in the methods section. No tightened or loosened terms specific to JEP (differing from group policy) were seen.
+**AI-research finding (policy):** Follows the Elsevier group's general GenAI policy (not a journal-specific page): AI/AI-assisted tools may be used in the writing preparation stage (literature organization, language polishing, etc.), but use must be disclosed at submission; explanatory images may be made with AI if disclosed, data visualizations must be derived from the underlying data, and primary research images may not be created or altered with AI (publisher's policy, read 2026-12-25). No tightened or loosened terms specific to JEP (differing from group policy) were seen.
 
 **AI-research finding (positioning — what the journal accepts now):** Recent (2024-2026) calls and the journal scope show JEP is currently actively soliciting empirical research on themes such as natural experiments on the built environment and health behavior, psychology of climate change adaptation, and home environment for specific populations and times. The journal's long-term scope covers psychological interaction between people and built/social/natural/virtual environments: place attachment/identity, environmental risk perception, pro-environmental behavior theory, sustainability and climate psychology, spatial cognition and wayfinding, social space use issues such as crowding/privacy/territoriality, focusing on analysis at the individual and small group level.
 
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,900 to USD 4,130; open access model sourced; preprint rule sourced. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI image rule restated by image type from the publisher's current policy; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

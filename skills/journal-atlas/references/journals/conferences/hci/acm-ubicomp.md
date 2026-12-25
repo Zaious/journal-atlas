@@ -206,7 +206,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | IMWUT: three deadlines a year (1 February, 1 May, 1 November; next 1 February 2027); ISWC 2026 Notes & Briefs: 24 May 2026 (extended from 17 May) ([source](https://www.ubicomp.org/ubicomp-iswc-2026/iswc-cfp/); [source](https://www.ubicomp.org/), read 2026-12-19) |
+| **Submission deadline pattern** | IMWUT, which takes the main-track papers: 1 February, 1 May and 1 November each year, as a third-party list of deadlines gives them ([hci-deadlines](https://github.com/hci-deadlines/conf-database/blob/main/conferences/imwut.yml), read 2026-12-25); the conference's home page gave no submission date on that day, and the journal's author page did not open to our reader. ISWC 2026 Notes & Briefs: 24 May 2026, extended from 17 May ([source](https://www.ubicomp.org/ubicomp-iswc-2026/iswc-cfp/), read 2026-12-19) |
 | **Acceptance rate (recent year)** | 25% (33 of 132, ISWC '26 Notes & Briefs) ([source](https://dl.acm.org/doi/proceedings/10.1145/3830727), read 2026-12-19) |
 | **Notification timeline** | *(pending)* |
 | **Camera-ready deadline** | *(pending)* |
@@ -247,7 +247,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | 24 May 2026 (ISWC Notes & Briefs) ([source](https://www.ubicomp.org/ubicomp-iswc-2026/iswc-cfp/), read 2026-12-19) |  | Main conference 13–15 October 2026; workshops and tutorials 11–12 October ([source](https://www.ubicomp.org/ubicomp-iswc-2026/), read 2026-12-19) | Shanghai, China ([source](https://www.ubicomp.org/ubicomp-iswc-2026/), read 2026-12-19) |
-| 2027 | IMWUT: 1 February 2027 ([source](https://www.ubicomp.org/), read 2026-12-19) |  | 3–7 October 2027 ([source](https://www.ubicomp.org/), read 2026-12-19) | Seoul, Republic of Korea ([source](https://www.ubicomp.org/), read 2026-12-19) |
+| 2027 | IMWUT: 1 February 2027 and 1 May 2027 — third-party (list of deadlines) ([hci-deadlines](https://github.com/hci-deadlines/conf-database/blob/main/conferences/imwut.yml), read 2026-12-25) |  | 3–7 October 2027 ([source](https://www.ubicomp.org/), read 2026-12-19) | Seoul, Republic of Korea ([source](https://www.ubicomp.org/), read 2026-12-19) |
 
 ---
 
@@ -286,3 +286,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 1,058 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | The IMWUT dates now cite the list that gives them; the page cited before shows no submission date. | @Zaious (AI-assisted) |

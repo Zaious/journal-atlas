@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA: fully gold open access since 1 January 2025 ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
-| **APC (if OA chosen)** | USD 2,520 / GBP 2,090 / EUR 2,410 excl. tax ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx), read 2026-12-22). No submission fee; ALPSP members get 10% off, and ALPSP covers the fee for members without funding ([source](https://www.alpsp.org/learned-publishing), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 2,520 / GBP 2,090 / EUR 2,410, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx), read 2026-12-25). ALPSP members get 10% off, and ALPSP covers the fee for members without funding ([source](https://www.alpsp.org/learned-publishing), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -229,3 +229,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; a statement on submission fees that its source does not carry removed. | @Zaious (AI-assisted) |

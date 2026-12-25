@@ -1,0 +1,227 @@
+<!-- schema: v1.3 -->
+
+# Learning and Instruction
+
+> **Last verified**: 2026-12-25
+> **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy; pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+---
+
+## Identity
+
+| Field | Value |
+|-------|-------|
+| **Abbreviation** | *(pending)* |
+| **Venue type** | Journal |
+| **Publisher** | Elsevier |
+| **ISSN (Print)** | 0959-4752 |
+| **ISSN (Online)** | 1873-3263 |
+| **Founded** | *(pending)* |
+| **URL** | https://www.sciencedirect.com/journal/learning-and-instruction |
+| **Author Guidelines** | https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors |
+| **Society / Association** | *(pending)* |
+| **Editorial Board Location** | GB |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
+| **OpenAlex ID** | https://openalex.org/S78398831 |
+| **Stated scope** | Human learning in instructional settings of all kinds; multidisciplinary ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
+
+---
+
+## Metrics
+
+> Source: OpenAlex 2-year mean citedness. Retrieved 2026-12-25.
+
+| Metric | Value | Date |
+|--------|-------|------|
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
+| **h-index** | 245 | 2026-12-25 |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.73 | 2026-12-25 |
+| **i10-index** | 1696 | 2026-12-25 |
+| **Total Works** | 2447 | 2026-12-25 |
+
+### Review Cycle Time
+
+| Stage | Typical Time | Notes |
+|-------|-------------|-------|
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
+
+### Publication Frequency
+
+| Aspect | Detail |
+|--------|--------|
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | *(pending: the page with the journal's calls refuses automated reading, 2026-12-25)* |
+
+---
+
+## Policies
+
+### Peer Review
+
+| Aspect | Detail |
+|--------|--------|
+| **Type** | Double-anonymous; typically at least two reviewers ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
+
+### AI Policy
+
+| Aspect | Detail |
+|--------|--------|
+| **Has journal-specific AI policy?** | Yes: the guide lets authors use AI tools in support, never in place of their own critical thinking, and asks for a declaration at the end of the manuscript when it is first submitted ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
+| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+
+### Preprint Policy
+
+| Stage | Allowed? | Notes |
+|-------|----------|-------|
+| Pre-submission | Yes | The guide exempts preprints from its rule on earlier publication ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* |  |
+| Version of Record | *(pending)* | |
+
+### Open Access
+
+| Aspect | Detail |
+|--------|--------|
+| **Model** | Hybrid (subscription with an open access option) ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,060 / EUR 3,700 / GBP 3,250 excl. tax if open access is chosen, prices as of 2 December 2026 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
+
+---
+
+## Format
+
+| Aspect | Detail |
+|--------|--------|
+| **Article types accepted** | Empirical studies: laboratory experiments, field studies, analyses of large-scale surveys, case studies ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
+| **Word limit** | 8,000 words with tables, figures and references ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | 250 words ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
+
+---
+
+## Subject Density
+
+> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+
+### Top Topics (last 5 years)
+
+| Topic | Article Count |
+|-------|--------------|
+| Innovative Teaching and Learning Methods | 716 |
+| Visual and Cognitive Learning Processes | 553 |
+| Education, Achievement, and Giftedness | 410 |
+| Educational Strategies and Epistemologies | 271 |
+| Science Education and Pedagogy | 219 |
+| Reading and Literacy Development | 200 |
+| Mathematics Education and Pedagogy | 195 |
+| Mathematics Education and Teaching Techniques | 192 |
+| Early Childhood Education and Development | 180 |
+| Cognitive and developmental aspects of mathematical skills | 164 |
+
+### Orientation
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
+
+---
+
+## Soft Metadata
+
+> [!NOTE]
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+### Epistemological & Political Leanings
+
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
+
+### Framing Requirements
+
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
+
+### Methodological Preferences
+
+| Method | Receptiveness (0-5) | Evidence |
+|--------|---------------------|----------|
+| Quantitative experimental | *(pending)* |  |
+| Qualitative interviews | *(pending)* |  |
+| Autoethnography | *(pending)* |  |
+| Theoretical / Conceptual | *(pending)* |  |
+| Mixed methods | *(pending)* |  |
+| Meta-analysis | *(pending)* |  |
+
+### Voice & Style
+
+*(pending — no evidentiary basis collected)*
+
+### Reviewer Pool Characteristics
+
+*(pending — no per-journal source)*
+
+### Sensitive Topics
+
+| Topic Category | Receptiveness | Evidence |
+|----------------|---------------|----------|
+|  | *(pending)* | |
+
+### Practical Concerns
+
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+
+---
+
+## Strategic Notes
+
+> These notes restate what the journal or its society publishes; nothing here comes from submission experience. The rest stay pending until a public source or someone with submission experience fills them in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
+### Hard Blockers
+
+*(pending)*
+
+### Soft Tax
+
+*(pending)*
+
+### Best Suited For
+
+- Empirical work on learning and instruction, whatever the setting or method: experiments, field studies, large-scale surveys, case studies ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24)
+
+### Not Recommended For
+
+*(pending)*
+
+### Rejection Fallback Chain
+
+*(pending — no fallback-chain research performed)*
+
+---
+
+## Changelog
+
+| Date | Change | By |
+|------|--------|----|
+| 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |

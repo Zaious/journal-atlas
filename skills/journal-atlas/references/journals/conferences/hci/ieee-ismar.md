@@ -2,7 +2,7 @@
 
 # IEEE ISMAR (International Symposium on Mixed and Augmented Reality)
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the conference's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -21,7 +21,7 @@
 | **Series ID** | *(pending)* |
 | **Founded** | *(pending)* |
 | **URL** | https://www.ieeeismar.net/2027/ |
-| **Author / Submission Guidelines** | https://www.ieeeismar.net/2026/guidelines/author-guidelines |
+| **Author / Submission Guidelines** | https://www.ieeeismar.net/2027/call-for-papers/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 | **Conference Rank** | A* in ICORE2026 ([source](https://portal.core.edu.au/conf-ranks/785/), read 2026-12-22) |
@@ -212,7 +212,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | ISMAR 2026: abstract 9 March, paper 16 March 2026 (23:59 AoE) ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22). For ISMAR 2027 the deadline was still to be announced ([source](https://www.ieeeismar.net/2027/), read 2026-12-22) |
+| **Submission deadline pattern** | ISMAR 2027, tentative dates: abstract 8 March 2027, paper 15 March 2027 (23:59 AoE) ([source](https://www.ieeeismar.net/2027/call-for-papers/), read 2026-12-25) |
 | **Acceptance rate (recent year)** | ISMAR 2025: 763 submissions; 60 accepted as journal papers and 157 as conference papers (28% together, computed from these counts) ([source](https://ismar.net/posts/ismar2025/), read 2026-12-22) |
 | **Notification timeline** | About 14 weeks: 16 March to 22 June 2026 ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
 | **Camera-ready deadline** | 21 July 2026, about 4 weeks after notification ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
@@ -231,7 +231,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 4 to 9 pages of content, 11 pages in total with references (ISMAR 2026) ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
+| **Page limit (submission)** | 4 to 9 pages, plus 2 more for references (ISMAR 2027) ([source](https://www.ieeeismar.net/2027/call-for-papers/), read 2026-12-25) |
 | **Page limit (camera-ready)** | *(pending)* |
 | **Format requirements** | IEEE VGTC conference style, not the TVCG journal template; submission through PCS (ISMAR 2026) ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
 | **Supplementary material** | Allowed, archived with the paper; videos up to five minutes (ISMAR 2026) ([source](https://www.ieeeismar.net/2026/guidelines/author-guidelines), read 2026-12-22) |
@@ -253,7 +253,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | Abstract 9 March, paper 16 March 2026 (23:59 AoE) ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) | 22 June 2026 ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) | 5–9 October 2026 ([source](https://www.ieeeismar.net/2026/), read 2026-12-22) | Bari, Italy ([source](https://www.ieeeismar.net/2026/), read 2026-12-22) |
-| 2027 |  |  | 11–15 October 2027 ([source](https://www.ieeeismar.net/2027/), read 2026-12-22) | Kobe, Japan ([source](https://www.ieeeismar.net/2027/), read 2026-12-22) |
+| 2027 | Tentative: abstract 8 March 2027, paper 15 March 2027 (23:59 AoE) ([source](https://www.ieeeismar.net/2027/call-for-papers/), read 2026-12-25) |  | 11–15 October 2027 ([source](https://www.ieeeismar.net/2027/), read 2026-12-22) | Kobe, Japan ([source](https://www.ieeeismar.net/2027/), read 2026-12-22) |
 
 ---
 
@@ -289,3 +289,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the ISMAR 2027 call: deadlines, which the page calls tentative, and page limit. Facts marked ISMAR 2026 were not in the 2027 call or were not read again. | @Zaious (AI-assisted) |

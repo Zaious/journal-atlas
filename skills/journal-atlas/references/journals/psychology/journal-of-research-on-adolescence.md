@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with an open access option under CC BY, CC BY-NC or CC BY-NC-ND ([source 1](https://onlinelibrary.wiley.com/page/journal/15327795/homepage/fundedaccess.html); [source 2](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | US$3,750 / £2,500 / €3,160 plus tax for the open access option ([source](https://onlinelibrary.wiley.com/page/journal/15327795/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its first sheet has USD 3,570 / GBP 2,380 / EUR 3,010 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | US$3,750 / £2,500 / €3,160 plus tax for the open access option ([source](https://onlinelibrary.wiley.com/page/journal/15327795/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15327795/homepage/forauthors.html), read 2026-12-22) |
 
@@ -239,3 +239,4 @@ Positionality statements are encouraged, not required, for quantitative and qual
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

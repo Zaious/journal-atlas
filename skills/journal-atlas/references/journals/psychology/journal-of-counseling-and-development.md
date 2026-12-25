@@ -40,7 +40,7 @@
 | **h-index** | 191 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.57 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Only 1 SciRev data point exists and it was a rejection after 5 rounds, citing a methodological dispute (dichotomizing a continuous variable vs. cluster analysis) between authors and associate editor. No corroborating cross-language forum discussion found. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | No rate found | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [179/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -219,11 +219,10 @@
 - https://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11906&xuanxiangk_id=2
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type (double-blind confirmation)**: Wiley's official ForAuthors page for JCD (onlinelibrary.wiley.com/page/journal/15566676/homepage/ForAuthors.html) returned HTTP 402 Payment Required and could not be fetched directly; a web-search snippet claimed double-blind but with no traceable primary-source URL, so left as unconfirmed rather than asserted as fact.
+- **experiential.acceptance_note**: Only 1 SciRev data point exists and it was a rejection after 5 rounds, citing a methodological dispute (dichotomizing a continuous variable vs. cluster analysis) between authors and associate editor. No corroborating cross-language forum discussion found.
 - **preprint.allowed (JCD-specific)**: Only the Wiley publisher-wide preprint policy was accessible; the journal-specific ForAuthors page (which would state any JCD-specific override) was paywalled (402).
 - **experiential.desk_reject_pct**: SciRev has only 1 review for this journal and it does not report a desk-reject percentage; no forum (小木虫/知乎/fabiaoji/Reddit) discussion of desk-rejection rate was found.
 - **experiential.reviewer_culture**: No first-hand accounts (Chinese or English) describing reviewer tone/culture were found; LetPub explicitly shows zero Chinese-author submission comments for this journal, and no Reddit/zhihu/muchong threads surfaced.
-- **ai_policy (journal-specific leniency/gate)**: Could not access JCD's own author-guidelines page (402 paywall) to confirm whether it adopts Wiley's generic policy verbatim or has stricter/looser journal-level rules; leniency rating of 3 is inferred from the Wiley publisher-wide policy only.
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com: no direct thread found for this journal via search; only tangential forum index pages surfaced, 0 usable results
@@ -272,3 +271,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,630 to USD 3,190; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; the journal's own AI rule added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |

@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | 6 issues per year ([source](https://www.tandfonline.com/journals/tjis20/about-this-journal), read 2026-12-22) |
 | **Articles per year (approx.)** | 42 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | Yes, three open calls: "Theorizing the Data-AI Nexus", by 15 January 2027; "Digital Visibility", by 31 March 2027; "Native IS Theories", by 1 December 2027, after an abstract stage that closed on 29 June 2026 ([source 1](https://callforpapers.taylorandfrancis.com/special_issues/theorizing-the-data-ai-nexus/); [source 2](https://callforpapers.taylorandfrancis.com/special_issues/ejis-digital-visibility/); [source 3](https://callforpapers.taylorandfrancis.com/special_issues/ejis-native-is-theories/), read 2026-12-22) |
+| **Special issues?** | Yes, two open calls: "Theorizing the Data-AI Nexus", by 15 January 2027; "Digital Visibility", by 31 March 2027. A third, "Native IS Theories", asks for an extended abstract first, and that stage closed on 29 June 2026; papers are due 1 December 2027, and the page does not say whether authors who sent no abstract may submit ([source 1](https://callforpapers.taylorandfrancis.com/special_issues/theorizing-the-data-ai-nexus/); [source 2](https://callforpapers.taylorandfrancis.com/special_issues/ejis-digital-visibility/); [source 3](https://callforpapers.taylorandfrancis.com/special_issues/ejis-native-is-theories/), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to the submission portal and announce no pause ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tjis20), read 2026-12-22) |
 
 ---
@@ -244,3 +244,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: the third call is listed apart, because its abstract stage has closed; call page read again. | @Zaious (AI-assisted) |

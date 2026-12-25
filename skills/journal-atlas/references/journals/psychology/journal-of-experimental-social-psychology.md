@@ -81,9 +81,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
-| **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based for text; images by type under the publisher's policy: explanatory images such as flow charts allowed, disclosed in the caption and the declaration; data visualizations only when derived from the underlying data by reproducible methods, described in Methods; primary research images not allowed; general-purpose image tools not for graphical abstracts; cover art only with prior permission ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Elsevier): authors must include a declaration in the manuscript describing their use of AI tools during manuscript preparation ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
+| **Summary** | Publisher-wide (Elsevier): authors must include a declaration in the manuscript describing their use of AI tools during manuscript preparation ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 ### Preprint Policy
 
@@ -276,3 +276,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI image rule restated by image type from the publisher's current policy; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

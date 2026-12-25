@@ -5,10 +5,10 @@
 > **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Note**: Partial entry. The journal's submission page was read on 2026-12-25; the rest of its site did not accept a connection on 2026-12-22. Rows marked third-party come from its DOAJ record (last full review 2024-11-09), Crossref, OpenAlex and a special-issue call of 2016, everything else is pending.
+> **Note**: Partial entry. The journal's submission page and its announcement of the pause were read on 2026-12-25; the rest of its site did not accept a connection on 2026-12-22. Rows marked third-party come from its DOAJ record (last full review 2024-11-09), Crossref, OpenAlex and a special-issue call of 2016, everything else is pending.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
 
-> **Publication status:** Paused — closed to submissions until 2027-02-01 (the journal pauses the processing of new submissions from 2026-12-01) ([source](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-25).
+> **Publication status:** Paused — closed to submissions until 2027-02-01 (the journal pauses the processing of new submissions from 2026-12-01) ([source 1](https://journals.le.ac.uk/index.php/mas/about/submissions), read 2026-12-25; [source 2](https://journals.le.ac.uk/index.php/mas/announcement/view/21), read 2026-12-25).
 
 ---
 
@@ -230,4 +230,5 @@
 | 2026-12-22 | Schedule counted from Crossref; submission-to-publication time from DOAJ; special-issue length from a 2016 call. Stays a Skeleton: the university's own site refused automated reading. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy: the submission page was read and does not mention AI. Publication status added: new submissions paused until 2027-02-01. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-25 | Publication status: the journal's announcement of the pause added as a second source; no fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limit for regular articles added from the journal's submission page, where the entry had said none was found; fees and review type now cited from the same page instead of DOAJ. | @Zaious (AI-assisted) |
