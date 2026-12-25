@@ -192,15 +192,6 @@ def listing(edition: Edition, site: str, url: str, today: dt.date, unsure: bool 
         submit=None if unsure else submit_of(track, edition.tracks, today), dates=dates)
 
 
-def correct(one: Listing, correction: dict) -> None:
-    """A date that a reviewer read on the conference's own page, in place of the
-    one the list still gives. It ends by itself when the list changes its date."""
-    if one.deadline and one.deadline.isoformat() == correction["deadline_was"]:
-        one.deadline = dt.date.fromisoformat(correction["deadline"])
-        one.dates = sorted(({**d, "date": correction["deadline"]} if d["date"] == correction["deadline_was"] else d for d in one.dates),
-                           key=lambda d: d["date"])
-
-
 def date_page(url: str | None) -> str | None:
     """The page that states a date, unless its address holds a document key: a
     scan for secrets takes that for a credential. The official page stays."""

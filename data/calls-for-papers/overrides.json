@@ -538,6 +538,73 @@
       "url": "https://github.com/hci-deadlines/conf-database/blob/main/conferences/imwut.yml#2027",
       "venue": "acm-ubicomp",
       "why": "IMWUT papers are the main track of UbiComp/ISWC, which has an entry; the list's own title names both, and its edition is the conference of 3-7 October 2027 in Seoul."
+    },
+    {
+      "url": "https://philevents.org/event/show/149609",
+      "deadline": "2027-01-04",
+      "deadline_was": "2027-05-21",
+      "submit": "paper",
+      "why": "Read on 2026-12-25: the text says that applications must be submitted by 4 January 2027; the deadline field has the first day of the workshop."
+    },
+    {
+      "url": "https://philevents.org/event/show/157441",
+      "deadline": "2027-01-08",
+      "deadline_was": "2027-05-14",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text asks for a full paper or an extended abstract by 8 January 2027, 5pm Mountain Time; the deadline field has the first day of the event. Full papers follow by 16 April."
+    },
+    {
+      "url": "https://philevents.org/event/show/157597",
+      "deadline": "2027-01-10",
+      "deadline_was": "2027-03-10",
+      "gives": "2027-01-15",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives two dates, \"Deadline for submission: 15.01.2027\" and abstracts by 10.01.2027; the earlier is used. The deadline field has the first day of the event."
+    },
+    {
+      "url": "https://call-for-papers.sas.upenn.edu/node/109887",
+      "deadline": "2026-12-30",
+      "deadline_was": "2027-06-01",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the post asks for abstracts by 30 December 2026; 1 June 2027 is for first drafts."
+    },
+    {
+      "url": "https://philevents.org/event/show/155725",
+      "deadline": "2027-01-04",
+      "deadline_was": "2026-12-31",
+      "submit": "abstract",
+      "extended": true,
+      "why": "Read on 2026-12-25: the text says the deadline is extended to 4 January, and https://shaunak-phadnis.github.io/nictacg-2027/ gives 4 January 2027 beside a struck-out date."
+    },
+    {
+      "url": "https://philevents.org/event/show/156969",
+      "deadline": "2027-01-11",
+      "deadline_was": "2027-01-10",
+      "submit": "abstract",
+      "extended": true,
+      "why": "Read on 2026-12-25: the organizer's page gives an extended abstract deadline of 11 January 2027."
+    },
+    {
+      "url": "https://philevents.org/event/show/156113",
+      "deadline": "2027-02-01",
+      "deadline_was": "2027-05-21",
+      "gives": "2027-02-02",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text gives 1 February 2027 as the deadline and also asks for abstracts by 2 February; the earlier is used. The deadline field now has the first day of the conference."
+    },
+    {
+      "url": "https://philevents.org/event/show/156665",
+      "deadline": "2027-01-15",
+      "deadline_was": "2027-01-16",
+      "submit": "abstract",
+      "why": "Read on 2026-12-25: the text asks for abstracts by 15 January 2027; the deadline field has the 16th."
+    },
+    {
+      "url": "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ims.yml#2027",
+      "deadline": "2027-01-06",
+      "deadline_was": "2027-01-06",
+      "submit": "late",
+      "why": "Read on 2026-12-25: the list gives 8 December 2026 for the papers of two of the three meetings (RFSA, RFTT). 6 January 2027 is for the integrated-circuits symposium (RFIC) alone."
     }
   ],
   "same_call": [

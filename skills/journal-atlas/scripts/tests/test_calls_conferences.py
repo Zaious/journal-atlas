@@ -140,11 +140,12 @@ def test_the_next_round_is_not_an_extension():
 
 
 def test_a_correction_ends_when_the_list_changes():
-    fix = {"deadline": "2027-02-06", "deadline_was": "2027-02-01"}
-    one, later = listing("ccfddl"), listing("ccfddl", day="2027-02-09")
-    conf.correct(one, fix)
-    conf.correct(later, fix)
-    assert (one.deadline.isoformat(), one.dates[0]["date"], later.deadline.isoformat()) == ("2027-02-06", "2027-02-06", "2027-02-09")
+    one = listing("ccfddl")
+    data = model.Dataset(corrections=[{"url": one.url, "deadline": "2027-02-06", "deadline_was": "2027-02-01"}])
+    record = data.add(one, TODAY)
+    assert (record["deadline"], record["dates"][0]["date"]) == ("2027-02-06", "2027-02-06")
+    assert (record["sources"][0]["deadline"], record["sources"][0]["read_as"]) == ("2027-02-01", "2027-02-06")   # what the list gives stays visible
+    assert data.add(listing("ccfddl", day="2027-02-09"), TODAY)["deadline"] == "2027-02-09" and "read_as" not in record["sources"][0]
 
 
 def test_the_basis_says_which_list_and_needs_the_official_page():
