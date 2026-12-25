@@ -60,12 +60,30 @@ def test_cost_is_the_reported_tokens_at_list_price():
     assert spend.cost("claude-sonnet-5-5", SimpleNamespace(input_tokens=None)) == 0
 
 
+def test_an_estimate_counts_other_scripts_higher():
+    def tokens(text, written=""):
+        used_ = spend.estimate(text, written)
+        return used_.input_tokens, used_.output_tokens
+    assert tokens("abc" * 1000, "ab" * 100) == (1000, 100)
+    assert tokens("\u7814" * 3000, "\u7814" * 100) == (3000, 150)
+    assert tokens("\U00010330" * 3000)[0] == 4000
+    assert tokens("\ud83d" * 3)[0] == 1  # half of an emoji does not raise
+
+
+def test_the_reserve_covers_the_longest_follow_up():
+    """With four bytes a character and a token for every byte and a half, more
+    than estimate() counts: nobody has measured the rarest scripts."""
+    pasted = 4 * (main.MAX_DESCRIPTION_CHARS + main.MAX_RECOMMENDATION_CHARS + main.MAX_ANSWER_CHARS)
+    tokens = int(pasted / 1.5) + main.trim.PROMPT_CHARS // 3
+    assert spend.cost("claude-sonnet-5-5", used(tokens, out=2048)) < spend.RESERVE
+
+
 def test_searches_stop_before_the_cap_and_come_back_the_next_month():
     ledger = spend.Ledger(10)
-    ledger.add(9.75, JAN_1 + 30 * DAY)
+    ledger.add(9.55, JAN_1 + 30 * DAY)
     assert ledger.refusal(JAN_1 + 30 * DAY) is None
     token = ledger.reserve_one(JAN_1 + 30 * DAY)
-    # One is running and may cost 0.20: another does not fit.
+    # One is running and may cost 0.40: another does not fit.
     refusal = ledger.refusal(JAN_1 + 30 * DAY)
     assert refusal.code == "budget_month" and refusal.as_json()["retry_after_minutes"] == 1441
     ledger.release(token)
@@ -101,7 +119,7 @@ def test_december_resets_in_january():
 
 
 def test_a_search_that_never_ended_gives_its_place_back():
-    ledger = spend.Ledger(0.2)
+    ledger = spend.Ledger(spend.RESERVE)
     ledger.reserve_one(JAN_1)
     assert ledger.refusal(JAN_1).code == "budget_month"
     assert ledger.refusal(JAN_1 + spend.HOLD_SECONDS + 1) is None
@@ -155,12 +173,12 @@ def test_the_number_left_does_fall_as_money_is_spent():
 
 
 def test_searches_still_running_do_not_leave_the_number_at_zero():
-    ledger, last_day = spend.Ledger(1), JAN_1 + 30 * DAY
+    ledger, last_day = spend.Ledger(2), JAN_1 + 30 * DAY
     holds = [ledger.reserve_one(last_day) for _ in range(5)]
     assert ledger.snapshot(last_day)["left"] == 0
     for token in holds:
         ledger.release(token)
-    assert ledger.snapshot(last_day)["left"] == int(1 / spend.FIRST_GUESS)
+    assert ledger.snapshot(last_day)["left"] == int(2 / spend.FIRST_GUESS)
 
 
 def test_a_ledger_from_before_keeps_its_amounts_and_drops_its_average(tmp_path):

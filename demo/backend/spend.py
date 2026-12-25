@@ -51,7 +51,8 @@ LONG_PROMPT = {"claude-haiku-5-5": (100_000, 5)}
 # A model that is not in the table is counted at a high price, never at none.
 UNKNOWN = (10.00, 12.50, 1.00, 50.00)
 
-RESERVE = 0.20        # above the most one recommendation costs: about 60,000 tokens in, 2,048 out
+RESERVE = 0.40        # above the most one search costs: about 60,000 tokens in and 2,048 out for a usual
+                      # one, up to three times as many in when the pasted text is in a rarer script
 FIRST_GUESS = 0.08    # a recommendation, until some have been measured; the first one cost 0.077
 DAY_SHARES = 3
 HOLD_SECONDS = 600    # a search that never reported its end
@@ -68,8 +69,11 @@ def cost(model: str, used) -> float:
 
 
 def estimate(prompt: str, written: str = "") -> SimpleNamespace:
-    """Token counts for a call that never said what it used, on the high side."""
-    return SimpleNamespace(input_tokens=len(prompt) // 3, output_tokens=len(written) // 2)
+    """Token counts for a call that never said what it used, on the high side.
+    From bytes: a letter of English is one, a Chinese character three, and a
+    character of a rarer script up to four, which can be more than one token."""
+    return SimpleNamespace(input_tokens=len(prompt.encode("utf-8", "replace")) // 3,
+                           output_tokens=len(written.encode("utf-8", "replace")) // 2)
 
 
 @dataclass
