@@ -79,6 +79,14 @@ yours is listed before every venue without a match, whatever their scores, and a
 topic counts for more the larger its share of what the venue publishes
 ([the rules and how they were tested](status/TOPIC_SHARE_2026-12.md)).
 
+Since 2026-12-25 three more rules decide the order among the venues that match, again
+whatever their scores, and in this order. For a paper that is not in English, venues
+known to take its language come before those whose languages nobody has checked. A
+venue that fits the budget only with an agreement or a waiver comes after those that
+fit it anyway. With three topics or more, a venue that matches only one comes after
+those that match more. And when few venues publish much on a topic, the script prints a
+warning before the list: the first places are then leads, not recommendations.
+
 **Philosophy as an example: <!--n:philosophy-->145<!--/n--> entries, none human-verified.** It is the
 second-largest field in the corpus, and <!--n:philosophy_ai-->121<!--/n--> of its entries are still AI-Researched.
 Treat the recommendations as leads to check, not as findings.

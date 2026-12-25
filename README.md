@@ -18,7 +18,7 @@ Paste an abstract and get a ranked list with sources. No account, no install.
 
 <img src="docs/media/readme-hero.png" width="720" alt="A two-sentence description of a paper, and under it three ranked journals, each with a fit score and the share of that score that had data behind it.">
 
-*A real screening run on an example paper (corpus `jcdl2026-463-g195313fa`, 2026-12-25). The bar shows how much of the score had actual data behind it.*
+*A real screening run on an example paper (corpus `jcdl2026-557-g04790dc1`, 2026-12-25). The bar shows how much of the score had actual data behind it.*
 
 ## How It Works
 
@@ -105,7 +105,7 @@ Restart Claude Code, then ask:
 use a scheduling app. Ethics approval, no budget for fees. Which journals fit?
 ```
 
-You'll get a ranked recommendation with evidence citations from the knowledge base, hard-constraint elimination, and strategic notes. Where an entry records fallback venues after a rejection, you get those too; most entries do not record any yet. Venues with a recorded topic that matches your paper are listed first; venues without a match, or without topic data, come after them ([the rules and how they were tested](docs/status/TOPIC_SHARE_2026-12.md)).
+You'll get a ranked recommendation with evidence citations from the knowledge base, hard-constraint elimination, and strategic notes. Where an entry records fallback venues after a rejection, you get those too; most entries do not record any yet. Venues with a recorded topic that matches your paper are listed first; venues without a match, or without topic data, come after them ([the rules and how they were tested](docs/status/TOPIC_SHARE_2026-12.md)). Among the matches, a venue whose fee is above your budget unless an agreement or a waiver covers it comes after those you can afford. When the entries hardly cover your subject, the result says so first.
 
 ### Try It Without Installing: **[journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com)** — live, no account, no install
 

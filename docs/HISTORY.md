@@ -168,6 +168,7 @@ them in new fields added on 11-23. The eight days after that changed it more:
 | 12-24 | AI rules read again for 37 journals, and for the 50 entries that said nothing on AI | 872 |
 | 12-25 | The skill asks what a publication is for, and can keep a record of the choice | 872 |
 | 12-25 | 21 education journals; AI rules, fees, length limits, calls and deadlines read again, and more than 400 older entries corrected or brought up to date | 893 |
+| 12-25 | The ranking reads the forms of a word as one, counts submission fees and page charges, and among venues on the subject puts those that fit the budget first; it warns when the entries hardly cover a subject | 893 |
 
 The new entries were written the same way as before: an AI reads the venue's own
 pages and cites them, and what it cannot find stays blank. No person has checked
