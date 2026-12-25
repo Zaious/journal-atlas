@@ -1,6 +1,8 @@
 import type { Coverage } from "../api";
 import { useLang } from "../i18n";
 import { HOME, absentLabel } from "../locales/home";
+import { unstatedText } from "../locales/results";
+import { TIER_NAME } from "../locales/tiers";
 import sample from "../sample/screening-sample.json";
 import type { SampleCandidate } from "./HeroShot";
 
@@ -9,7 +11,7 @@ import type { SampleCandidate } from "./HeroShot";
  * are drawn from real output, not illustrations: the tier legend and score row
  * come from the same recorded screening run (sample/screening-sample.json), the
  * "not covered yet" list is live from /api/coverage, and the "not stated" lines
- * are the backend's own wording for that run.
+ * are the backend's for that run, on the Chinese page as the results word them.
  */
 
 function Meter({ value }: { value: number }) {
@@ -23,18 +25,19 @@ function Meter({ value }: { value: number }) {
 }
 
 export function EvidenceVisual() {
-  const m = HOME[useLang()];
+  const lang = useLang();
+  const m = HOME[lang];
   const top = (sample.candidates as SampleCandidate[])[0];
   return (
     <div className="visual-card">
       <p className="visual-title">{m.legendTitle}</p>
       <ul className="legend-list">
         <li>
-          <span className="tier-badge tier-1">Sourced</span>
+          <span className="tier-badge tier-1">{TIER_NAME[lang].Sourced}</span>
           <span>{m.legend.t1}</span>
         </li>
         <li>
-          <span className="tier-badge tier-ai">AI-Researched</span>
+          <span className="tier-badge tier-ai">{TIER_NAME[lang]["AI-Researched"]}</span>
           <span>{m.legend.ai}</span>
         </li>
       </ul>
@@ -79,9 +82,7 @@ export function UnknownVisual({ coverage }: { coverage: Coverage | null }) {
       <p className="visual-title visual-title-second">{m.unstatedTitle}</p>
       <ul className="unstated-list">
         {sample.unstated.map((u) => (
-          <li key={u} lang="en">
-            {u}
-          </li>
+          <li key={u}>{unstatedText(u, u.startsWith("No ethics/IRB") ? "irb" : u.startsWith("No venue type") ? "venue_type" : undefined, lang)}</li>
         ))}
       </ul>
       <p className="visual-label">{m.unstatedCaption}</p>

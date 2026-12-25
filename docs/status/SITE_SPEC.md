@@ -422,8 +422,28 @@ or local.
   to disclose, and it changes no score.
 - Cells on fees and length are never shortened. A fee to submit has a cell of its
   own, with the amount the calls page shows.
+- **A list answers the reader's question; the journal's page gives the detail**
+  (2026-12-25). On fees a call says one of three things, and the filter and the
+  counts go by the same three (`answer` in `author_fees.py`): "usually free",
+  where the entry says so or names a subscription route and no charge; the
+  amount, where an ordinary paper pays; "unknown". The card of the journal opens
+  with that answer and says in one sentence what it rests on, with charges that
+  depend on length or colour. On AI a call says that use must be disclosed, and
+  the card says by whose rule; where the entry cannot tell, a call says "not
+  known; ask the journal", and the card says why.
+- **The amounts are the scorer's** (2026-12-25): `author_fees.py` words the
+  `charges` and the open access price that `fit_score.py` reads, and a test holds
+  the scorer, the calls and the journal's page to one answer for every entry. A
+  recommendation card shows the same answer; a venue that fits the budget only
+  with a waiver, an agreement or an exemption says that it is listed later for
+  that reason. Above the list stand the scorer's warnings about the whole ranking,
+  in one sentence each (`ranking_notes()` in `demo/backend/explain.py`).
+- Where an entry gives a length without a word count, the calls page shows the
+  entry's words; `src/locales/length-notes.ts` holds the Chinese for them. A note
+  that changes is shown in English until it is translated again.
 - `scripts/check-site.mjs` compares every card, in both languages, with
-  `venue_terms.py`, and the rows of the calls page with the same answers.
+  `venue_terms.py`, and the rows of the calls page with the same answers, on AI
+  and on fees.
 - Chinese pages and documents say 開放近用 for open access. The glossary notes
   that 開放取用 is also in use; official names keep their own wording.
 

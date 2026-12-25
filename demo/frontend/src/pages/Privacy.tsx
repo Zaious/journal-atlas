@@ -40,7 +40,7 @@ export default function Privacy() {
     <article className="prose">
       <h1>Privacy: what happens to the text you paste</h1>
       <p className="lede">
-        Journal Atlas has no accounts. The one thing it handles is the description
+        Journal Atlas has no accounts. The main thing it handles is the description
         of your paper that you type or paste, and that description leaves this
         site: it is sent to a language-model provider to be read.
       </p>

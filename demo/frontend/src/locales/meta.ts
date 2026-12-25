@@ -69,7 +69,7 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       title: "Journal Atlas：論文投稿期刊推薦，附上證據程度",
       description:
         "不知道論文該投哪本期刊？貼上摘要，取得期刊與研討會候選，每筆都標示證據程度。免費、開源、免註冊。",
-      navLabel: "找投稿處",
+      navLabel: "找投稿的地方",
     },
     about: {
       title: "關於 Journal Atlas",

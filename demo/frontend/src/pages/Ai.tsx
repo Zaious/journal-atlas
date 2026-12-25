@@ -74,8 +74,8 @@ export default function Ai() {
                 Written by Claude models working under the maintainer&apos;s direction.
               </td>
               <td>
-                The commit history is public. Commits carry a{" "}
-                <code>Co-Authored-By</code> trailer naming the exact model.
+                The commit history is public. Most commits carry a{" "}
+                <code>Co-Authored-By</code> trailer naming the model.
               </td>
             </tr>
             <tr>
@@ -88,7 +88,7 @@ export default function Ai() {
                 (publisher policy pages, recent publications, review-time
                 aggregators). Where no public source existed the field is blank.
                 Since 2026-12-16 the per-venue facts and first-hand ledgers are
-                gathered by Meta, an AI research agent on <a href="https://muse.ai/" target="_blank" rel="noreferrer">Muse</a>; Claude checks
+                gathered by <a href="https://muse.ai/" target="_blank" rel="noreferrer">Muse</a>, an AI agent made by Meta; Claude checks
                 every row against its source page before writing it into an entry,
                 and the maintainer decides what merges.
               </td>

@@ -80,6 +80,7 @@
     var days = Math.round((Date.parse(s.dataset.left) - Date.parse(now)) / 86400000);
     if (s !== form && days >= 0) s.textContent = days === 0 ? form.dataset.today : form.dataset.left.replace("{n}", days).replace(/^\(1 days/, "(1 day");
   });
+  document.querySelectorAll("[data-until]").forEach(function (s) { s.hidden = s.dataset.until < now; });
   // A filter that belongs to the other tab is out of sight and does nothing.
   var value = function (f) {
     var input = el("calls-" + f), owner = input.closest("[data-only]");
@@ -136,7 +137,7 @@
     var inTab = { journals: 0, conferences: 0 }, inArea = { "": 0 };
     rows.forEach(function (r) {
       var d = r.li.dataset, ok = words.every(function (w) { return r.text.indexOf(w) >= 0; }) && d.d <= last;
-      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!free || d.pay === "no") && (!noban || !("noai" in d));
+      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!free || d.pay === "free") && (!noban || !("noai" in d));
       if (ok && r.tab === tab) {
         inArea[""]++;
         inArea[d.a] = (inArea[d.a] || 0) + (d.a ? 1 : 0);

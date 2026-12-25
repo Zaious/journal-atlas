@@ -1,7 +1,8 @@
 import type { Area, Call, EntryCall, Submit, Terms } from "../calls";
 import { areaOf, REFUSES_DRAFTS, siteName } from "../calls";
+import { LENGTH_NOTES_ZH } from "../locales/length-notes";
 import { localePath, useLang } from "../i18n";
-import { aiAnswer, CALLS } from "../locales/calls";
+import { aiInList, aiLead, CALLS } from "../locales/calls";
 import { JOURNALS_PATH, SITE } from "../site";
 
 /** Days to a deadline: filled in by public/calls.js on /calls/, which is built once. */
@@ -16,20 +17,33 @@ function DaysLeft({ date }: { date: string }) {
   );
 }
 
+/** A date before the main deadline: who misses it misses that part. public/calls.js hides it on /calls/ once it is over. */
+function Earlier({ date, part }: NonNullable<Call["earlier"]>) {
+  const t = CALLS[useLang()];
+  if (typeof window !== "undefined" && date < new Date().toLocaleDateString("sv-SE")) return null;
+  return (
+    <span data-until={date}>
+      {" · "}
+      {t.earlier(part)} <time dateTime={date}>{date}</time>
+    </span>
+  );
+}
+
 /** Fee, length limit and AI rule, as the journal's entry states them. */
 function CallTerms({ terms }: { terms: Terms | null | undefined }) {
-  const t = CALLS[useLang()];
-  const length = terms?.words ? t.words(terms.words.toLocaleString("en")) : terms?.characters ? t.characters(terms.characters.toLocaleString("en")) : t.notStated;
+  const lang = useLang();
+  const t = CALLS[lang];
+  const length = terms?.words ? t.words(terms.words.toLocaleString("en")) : terms?.characters ? t.characters(terms.characters.toLocaleString("en")) : terms?.length_note ? (LENGTH_NOTES_ZH[terms.length_note] && lang === "zh-Hant" ? LENGTH_NOTES_ZH[terms.length_note] : <span lang="en">{terms.length_note}</span>) : t.notStated;
   return (
     <ul className="call-terms">
       <li>
-        <strong>{t.fee}</strong> {terms ? t.feeText(terms.fee) : t.notStated}
+        <strong>{t.fee}</strong> {t.feeAnswer(terms?.fee)}
       </li>
       <li>
         <strong>{t.length}</strong> {length}
       </li>
       <li>
-        <strong>{terms?.ai_notice ? t.aiRule : t.aiDraft}</strong> {terms ? aiAnswer(t, terms) : t.notStated}
+        <strong>{aiLead(t, terms)}</strong> {aiInList(t, terms)}
         {terms?.ai_policy && (
           <details>
             <summary>{t.aiPolicy}</summary>
@@ -77,7 +91,7 @@ const filterData = (terms: Terms | null | undefined, area: Area | null, submit?:
   "data-a": area ?? "",
   "data-s": submit ?? "",
   "data-p": terms?.publisher ?? "",
-  "data-pay": terms?.fee.pay ?? "",
+  "data-pay": terms?.fee.answer ?? "unknown",
   "data-noai": terms?.ai_text && REFUSES_DRAFTS[terms.ai_text] ? "1" : undefined,
 });
 
@@ -102,7 +116,7 @@ function SpecialIssue({ call }: { call: EntryCall }) {
       <CallTerms terms={call.terms} />
       <p className="call-links">
         <span>
-          <a href={url} target="_blank" rel="noreferrer">
+          <a href={url} target="_blank" rel="noreferrer" aria-label={`${call.urls[0] ? officialLabel(call.urls[0], t) : t.seeEntry}${lang === "en" ? ": " : "："}${call.title}`}>
             {call.urls[0] ? officialLabel(call.urls[0], t) : t.seeEntry}
           </a>{" "}
           ({call.read ? t.readOn(call.read) : t.noReadDate})
@@ -131,7 +145,9 @@ export function CallItem({ call }: { call: Call }) {
       </p>
       <p className="call-deadline">
         {call.due ? t.dueFor[call.due] : t.deadline} <time dateTime={call.deadline}>{call.deadline}</time>
+        {call.part && ` (${t.forPart(call.part)})`}
         {call.extended && ` (${t.extended})`} <DaysLeft date={call.deadline} />
+        {call.earlier && <Earlier {...call.earlier} />}
         {call.paperDue && (
           <span>
             {" · "}
@@ -167,7 +183,7 @@ export function CallItem({ call }: { call: Call }) {
       </p>
       <p className="call-links">
         {call.official ? (
-          <a href={call.official} target="_blank" rel="noreferrer">
+          <a href={call.official} target="_blank" rel="noreferrer" aria-label={`${t.official}${lang === "en" ? ": " : "："}${call.title}`}>
             {t.official}
           </a>
         ) : (
@@ -193,9 +209,10 @@ export function CallItem({ call }: { call: Call }) {
 }
 
 function CalendarButton({ id, title, date, url }: { id: string; title: string; date: string; url: string }) {
-  const t = CALLS[useLang()];
+  const lang = useLang();
+  const t = CALLS[lang];
   return (
-    <button type="button" className="secondary call-ics" data-ics={id} data-title={title} data-date={date} data-url={url} data-note={t.confirm}>
+    <button type="button" className="secondary call-ics" data-ics={id} data-title={title} data-date={date} data-url={url} data-note={t.confirm} aria-label={`${t.calendar}${lang === "en" ? ": " : "："}${title}`}>
       {t.calendar}
     </button>
   );

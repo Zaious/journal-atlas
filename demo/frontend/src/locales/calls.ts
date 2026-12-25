@@ -25,9 +25,17 @@ export interface CallsText {
   archivedPage: string;
   noReadDate: string;
   provisional: string;
+  /** Beside a deadline that is for one part of the program. */
+  forPart: (part: string) => string;
+  /** Before a date that comes ahead of the main deadline. */
+  earlier: (part: string | null) => string;
   dueFor: Record<Due, string>;
   fee: string;
-  feeText: (fee: Terms["fee"]) => string;
+  /** In a list: does an author have to pay? */
+  feeAnswer: (fee: Terms["fee"] | undefined) => string;
+  /** On the journal's own page: the same answer, standing alone, and one sentence on what it rests on. */
+  feeVerdict: (fee: Terms["fee"]) => string;
+  feeDetail: (fee: Terms["fee"]) => string;
   length: string;
   words: (n: string) => string;
   characters: (n: string) => string;
@@ -35,6 +43,9 @@ export interface CallsText {
   aiText: Record<"banned" | "editing_only" | "limited", string>;
   /** The lead before a notice. "Text drafted by AI: must be disclosed" would read as a permission to draft. */
   aiRule: string;
+  /** In a list: whose rule it is, or why none is known, stands on the journal's page. */
+  aiMustDisclose: string;
+  aiNotKnown: string;
   aiDisclose: Record<"journal" | "conference" | "publisher" | "cited", string>;
   aiSilent: string;
   aiNotATarget: string;
@@ -85,6 +96,35 @@ export interface CallsText {
   relatedNone: string;
 }
 
+/** What an ordinary paper pays: "USD 200 + USD 15 per page". */
+function amounts(fee: Terms["fee"], page: string, perPage: string, donation: string, lead = ""): string {
+  const priced = [fee.submission, fee.publication, fee.page && fee.page + page, fee.route === "open" && !fee.publication && fee.open_access].filter(Boolean);
+  return priced.length ? lead + priced.join(" + ") : fee.page_unpriced ? perPage : donation;
+}
+const PART_ZH: Record<string, string> = { poster: "海報", talk: "口頭報告" };
+const capital = (s: string) => s[0].toUpperCase() + s.slice(1);
+const zhMoney = (s: string) => s.replace(/(USD |[A-Z]{3} |NT\$)([\d,]+)(?: to ([\d,]+))?/g, (_, unit, low, high) => `${unit === "USD " ? "US$" : unit}${low}${high ? `–${high}` : ""}`);
+
+type Extra = Terms["fee"]["extra"][number];
+const extraEn = (e: Extra): string => {
+  switch (e.kind) {
+    case "page": return `${e.amount} for each page over ${e.over ?? "the limit"}`;
+    case "colour": return `${e.amount} for colour figures${e.print ? " in print" : ""}`;
+    case "words": return `${e.amount} per ${e.each} words over ${e.over}`;
+    case "editing": return `${e.amount} for English editing`;
+    case "references": return "a fee for references above the limit";
+  }
+};
+const extraZh = (e: Extra): string => {
+  switch (e.kind) {
+    case "page": return `超過${e.over ? ` ${e.over} 頁` : "上限"}每頁加收 ${e.amount}`;
+    case "colour": return `${e.print ? "紙本" : ""}彩色圖要 ${e.amount}`;
+    case "words": return `超過 ${e.over} 字每 ${e.each} 字加收 ${e.amount}`;
+    case "editing": return `英文編修要 ${e.amount}`;
+    case "references": return "參考文獻超過上限要加收";
+  }
+};
+
 export const CALLS: Record<Lang, CallsText> = {
   en: {
     kinds: { journal: "Journal", conference: "Conference", workshop: "Workshop", other: "Other" },
@@ -98,25 +138,41 @@ export const CALLS: Record<Lang, CallsText> = {
     readOn: (day) => `read ${day}`,
     saysDeadline: (day) => `gives ${day}`,
     calendar: "Add deadline to calendar",
-    entry: "This venue has an entry here",
+    entry: "Fees, rules and reviewers: its page on this site",
     specialIssue: "Special issue",
     nextDate: "Next date:",
     venuePage: "the venue's official page",
-    seeEntry: "named in the entry",
+    seeEntry: "the venue's page on this site",
     daysLeft: (n) => (n === 0 ? "(due today)" : `(${n} ${n === 1 ? "day" : "days"} left)`),
     journalPage: "The journal's official page",
     archivedPage: "Archived copy of the official page",
     noReadDate: "read date not recorded",
-    provisional: "the list marks these dates as provisional",
+    provisional: "dates are provisional",
+    forPart: (part) => `for a ${part}`,
+    earlier: (part) => (part ? `Earlier for a ${part}:` : "Earlier for some submissions:"),
     dueFor: { proposal: "Proposal due:", abstract: "Abstract due:", manuscript: "Manuscript due:" },
     fee: "Fee:",
-    feeText: ({ pay, route, open_access, submission, page, asks_to_submit }) => {
-      const unknown = asks_to_submit === null ? "; whether it charges to submit is not recorded" : "";
-      const parts = [submission && `yes, ${submission} to submit`, page && `${submission ? "" : "yes, "}${page} per page`].filter(Boolean);
-      if (route === "open" && open_access && pay === "yes") parts.push(`${parts.length ? "" : "yes, "}${open_access} to publish (open access)`);
-      if (parts.length) return parts.join("; ");
-      if (pay === "no") return route === "open" ? `none to publish (open access)${unknown}` : `none to publish by subscription${open_access ? `; ${open_access} for open access, if you choose it` : ""}${unknown}`;
-      return "not stated";
+    feeAnswer: (fee) => (fee?.answer === "free" ? "usually free" : fee?.answer === "charged" ? amounts(fee, " per page", "charged per page", "a donation is required") : "unknown"),
+    feeVerdict: (fee) => (fee.answer === "unknown" ? "Fee unknown" : capital(CALLS.en.feeAnswer(fee))),
+    feeDetail: (fee) => {
+      const { answer, pay, route, open_access, submission, publication } = fee;
+      const extra = fee.extra.map(extraEn);
+      const some = (kind: Terms["fee"]["some"][number]) => (fee.some.includes(kind) ? " (not every author)" : "");
+      const abroad = fee.abroad ? ` (${fee.abroad} from abroad)` : "";
+      const due = [
+        submission && `${submission} to submit${some("submission")}`,
+        publication && `${publication} to publish${abroad}${some("publication")}`,
+        fee.page && `${fee.page} per page${some("page")}`,
+        fee.page_unpriced && "a charge per page, amount not stated",
+        fee.donation && "a compulsory donation of no fixed amount",
+        route === "open" && !publication && open_access && `${open_access} to publish open access${abroad}`,
+      ].filter(Boolean);
+      const depends = extra.length ? `; depending on the paper, also ${extra.join(" and ")}` : "";
+      if (answer === "charged") return `Authors pay ${due.join(" and ")}${depends}.`;
+      if (pay === "no") return `This entry says that ${route === "subscription" ? "publishing by subscription is free" : `authors pay nothing${route === "open" ? " and papers are open access" : ""}`}${depends}.`;
+      if (route === "subscription")
+        return `Papers can appear by subscription, which usually costs authors nothing; this entry ${extra.length ? `records ${extra.join(" and ")}, and does not say whether there are other charges` : "does not say whether there are page or other charges"}.`;
+      return route === "open" ? "The journal is open access; this entry does not record what it charges." : `This entry does not record what authors pay${open_access ? `, only that open access costs ${open_access}` : ""}.`;
     },
     length: "Length:",
     words: (n) => `up to ${n} words`,
@@ -126,6 +182,8 @@ export const CALLS: Record<Lang, CallsText> = {
     notStated: "not stated",
     aiNoVerdict: "this entry records no verdict; check the journal's rules",
     aiRule: "AI rule:",
+    aiMustDisclose: "AI use must be disclosed",
+    aiNotKnown: "not known; ask the journal",
     aiDisclose: {
       journal: "AI use must be disclosed (the journal's own rule)",
       conference: "AI use must be disclosed (the conference's own rule)",
@@ -149,9 +207,9 @@ export const CALLS: Record<Lang, CallsText> = {
       unpublished: "no verdict: the rule is not published yet",
       two_rules: "no verdict: it cites two publishers whose rules differ",
     },
-    aiPolicy: "What its entry says about AI",
+    aiPolicy: "More on the AI rule",
     specialIssues: "Special issues of journals",
-    moreIssues: "Special issues, as their entries describe them",
+    moreIssues: "More special issues",
     conferences: "Conferences and other calls",
     conferencesNote: "Each deadline comes with a link to the official page; where the source gives none, it says so.",
     listedJournals: "Calls of journals on listing sites",
@@ -170,7 +228,7 @@ export const CALLS: Record<Lang, CallsText> = {
     submitUnknown: "the source does not say whether an abstract or a paper",
     fromVenues: "Conference deadlines read on official pages",
     termsNote:
-      "Fee, length and AI rule are the journal's general ones, from its entry here. A special issue can set its own. \"Not stated\" means that the entry has no such rule on record, not that anything goes.",
+      "Fee, length and AI rule are the journal's general ones; a special issue can set its own. The journal's page on this site has the details.",
     basis: (b) => {
       if (b.type === "list") return `On ${b.lists.join(" and ")}, kept by hand, with the official page. The date was not checked again here.`;
       if (b.type === "host")
@@ -216,25 +274,47 @@ export const CALLS: Record<Lang, CallsText> = {
     readOn: (day) => `${day} 讀取`,
     saysDeadline: (day) => `上面寫 ${day}`,
     calendar: "把截止日加入行事曆",
-    entry: "這個發表管道在本站有條目",
+    entry: "費用、規定和審稿情況：看本站的介紹頁",
     specialIssue: "特刊",
     nextDate: "最近的日期：",
     venuePage: "期刊或研討會官方頁",
-    seeEntry: "見條目",
+    seeEntry: "本站的介紹頁",
     daysLeft: (n) => (n === 0 ? "（今天截止）" : `（剩 ${n} 天）`),
     journalPage: "期刊官方頁",
     archivedPage: "官方頁的存檔",
     noReadDate: "讀取日未記",
-    provisional: "清單標示日期為暫定",
+    provisional: "日期暫定",
+    forPart: (part) => `限${PART_ZH[part] ?? ` ${part} `}`,
+    earlier: (part) => (part ? `${PART_ZH[part] ?? ` ${part} `}較早截止：` : "部分投稿較早截止："),
     dueFor: { proposal: "提案截止：", abstract: "摘要截止：", manuscript: "全文截止：" },
     fee: "費用：",
-    feeText: ({ pay, route, open_access, submission, page, asks_to_submit }) => {
-      const unknown = asks_to_submit === null ? "；有沒有投稿費，條目沒記" : "";
-      const parts = [submission && `投稿費 ${submission}`, page && `版面費每頁 ${page}`].filter(Boolean);
-      if (route === "open" && open_access && pay === "yes") parts.push(`刊登費 ${open_access}（開放近用）`);
-      if (parts.length) return `要，${parts.join("；")}`;
-      if (pay === "no") return route === "open" ? `刊登不用付費（開放近用）${unknown}` : `走訂閱路線，刊登不用付費${open_access ? `；選開放近用才要 ${open_access}` : ""}${unknown}`;
-      return "未載明";
+    feeAnswer: (fee) => (fee?.answer === "free" ? "通常免費" : fee?.answer === "charged" ? zhMoney(amounts(fee, "／頁", "按頁收費", "必須捐款", "要付 ")) : "不明"),
+    feeVerdict: (fee) => (fee.answer === "unknown" ? "費用不明" : CALLS["zh-Hant"].feeAnswer(fee)),
+    feeDetail: (fee) => {
+      const { answer, pay, route, open_access, submission, publication } = fee;
+      const extra = fee.extra.map(extraZh);
+      const some = (kind: Terms["fee"]["some"][number]) => (fee.some.includes(kind) ? "（不是每位作者都要付）" : "");
+      const abroad = fee.abroad ? `（國外作者 ${fee.abroad}）` : "";
+      const due = [
+        submission && `投稿費 ${submission}${some("submission")}`,
+        publication && `刊登費 ${publication}${abroad}${some("publication")}`,
+        fee.page && `版面費每頁 ${fee.page}${some("page")}`,
+        fee.page_unpriced && "按頁計的版面費（金額未載明）",
+        fee.donation && "一筆捐款（金額不限）",
+        route === "open" && !publication && open_access && `開放近用刊登費 ${open_access}${abroad}`,
+      ].filter(Boolean);
+      const depends = extra.length ? `；視稿件而定，${extra.join("、")}` : "";
+      const said =
+        answer === "charged"
+          ? `作者要付${due.join("、")}${depends}。`
+          : pay === "no"
+            ? `條目寫明${route === "subscription" ? "走訂閱制刊登不用付費" : `作者不用付費${route === "open" ? "，文章開放近用" : ""}`}${depends}。`
+            : route === "subscription"
+              ? `可以走訂閱制刊登，通常不用付費；條目${extra.length ? `記了${extra.join("、")}，沒寫有沒有其他費用` : "沒寫有沒有版面費或其他費用"}。`
+              : route === "open"
+                ? "這是開放近用期刊，條目沒有記錄收費金額。"
+                : `條目沒有記錄作者要付多少${open_access ? `，只記了開放近用要 ${open_access}` : ""}。`;
+      return zhMoney(said);
     },
     length: "篇幅：",
     words: (n) => `上限 ${n} 字（英文字數）`,
@@ -244,6 +324,8 @@ export const CALLS: Record<Lang, CallsText> = {
     notStated: "未載明",
     aiNoVerdict: "條目沒有判定，請看期刊的規定",
     aiRule: "AI 規定：",
+    aiMustDisclose: "使用 AI 須揭露",
+    aiNotKnown: "不明，請問期刊",
     aiDisclose: {
       journal: "使用 AI 須揭露（期刊自己的規定）",
       conference: "使用 AI 須揭露（會議自己的規定）",
@@ -267,9 +349,9 @@ export const CALLS: Record<Lang, CallsText> = {
       unpublished: "沒有判定：規定尚未公布",
       two_rules: "沒有判定：引用兩家出版社，規定不同",
     },
-    aiPolicy: "條目記的 AI 規定（英文）",
+    aiPolicy: "AI 規定細節（英文）",
     specialIssues: "期刊特刊",
-    moreIssues: "條目裡記的特刊",
+    moreIssues: "其他特刊",
     conferences: "研討會與其他徵稿",
     conferencesNote: "截止日附官方頁連結；來源沒有提供官方頁的，會寫明。",
     listedJournals: "徵稿彙整站上的期刊徵稿",
@@ -287,7 +369,7 @@ export const CALLS: Record<Lang, CallsText> = {
     submit: { abstract: "投摘要", paper: "投全文", late: "只剩補投，主要截止日已過" },
     submitUnknown: "來源沒寫投摘要還是全文",
     fromVenues: "從官方頁讀到的研討會截止日",
-    termsNote: "費用、篇幅和 AI 規則是期刊的一般規定，取自本站條目；特刊可能另有規定。「未載明」是指條目沒有查到這項規定，不代表可以。",
+    termsNote: "費用、篇幅和 AI 規定是期刊的一般規定，特刊可能另有規定。細節在本站的期刊介紹頁。",
     basis: (b) => {
       if (b.type === "list") return `收錄於人工維護的清單 ${b.lists.join("、")}，附官方頁；日期沒有在本站逐筆核對。`;
       if (b.type === "host")
@@ -323,7 +405,21 @@ export const CALLS: Record<Lang, CallsText> = {
   },
 };
 
-/** What an entry says about AI, in the same words on its card and beside its calls. */
+type Ai = Pick<Terms, "ai_text" | "ai_notice">;
+/** Rules on something else (authorship, the research) do not answer whether AI may help with the text. */
+const ON_WRITING = ["no_disclosure", "allowed", "polishing"];
+const hasRule = ({ ai_text, ai_notice }: Ai) =>
+  !ai_text && (ai_notice?.kind === "disclose" || ai_notice?.kind === "not_a_target" || (ai_notice?.kind === "writing" && ON_WRITING.includes(ai_notice.by)));
+
+/** Beside a call. "Text drafted by AI: must be disclosed" would read as a permission, so such a rule has its own lead. */
+export const aiLead = (t: CallsText, terms: Ai | null | undefined) => (terms && hasRule(terms) ? t.aiRule : t.aiDraft);
+/** Beside a call: may the text be drafted by AI? Where the entry cannot tell, that is "not known", never a permission. */
+export function aiInList(t: CallsText, terms: Ai | null | undefined): string {
+  if (!terms || (!terms.ai_text && !hasRule(terms))) return t.aiNotKnown;
+  return !terms.ai_text && terms.ai_notice?.kind === "disclose" ? t.aiMustDisclose : aiAnswer(t, terms);
+}
+
+/** What an entry says about AI, in full, on its own page. */
 export function aiAnswer(t: CallsText, { ai_text, ai_notice }: Pick<Terms, "ai_text" | "ai_notice">): string {
   if (ai_text) return t.aiText[ai_text];
   if (ai_notice?.kind === "disclose") return t.aiDisclose[ai_notice.by];
@@ -332,4 +428,16 @@ export function aiAnswer(t: CallsText, { ai_text, ai_notice }: Pick<Terms, "ai_t
   if (ai_notice?.kind === "writing") return t.aiWriting[ai_notice.by];
   if (ai_notice?.kind === "unknown") return t.aiUnknown[ai_notice.by];
   return t.aiNoVerdict;
+}
+
+/** The fee in the closed card: the answer of the calls page, and why a venue that needs a waiver comes later. */
+export function feeLine(fee: Terms["fee"], wantsOpenAccess: boolean, needsWaiver: boolean, lang: Lang): string {
+  const optional = wantsOpenAccess && fee.route === "subscription";
+  const cost = !optional
+    ? CALLS[lang].feeVerdict(fee)
+    : lang === "en"
+      ? `Open access: ${fee.open_access ?? "price unknown"}`
+      : `開放近用：${fee.open_access ? zhMoney(fee.open_access) : "價格不明"}`;
+  if (!needsWaiver) return cost;
+  return lang === "en" ? `${cost}; listed later because you would need a waiver, an agreement or an exemption` : `${cost}，要有減免、學校協議或豁免才付得起，所以排在後面`;
 }

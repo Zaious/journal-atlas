@@ -41,6 +41,7 @@ import type { Terms } from "./calls";
 import { aiAnswer, CALLS } from "./locales/calls";
 import { FACT_LABELS, languageZh, localizeEntry, newReport, valueZh } from "./locales/entry";
 import { fieldLabel } from "./locales/home";
+import { TIER_NAME, type Tier } from "./locales/tiers";
 import { INDEX_SCRIPT, ISSUES_URL, JOURNALS_PATH, SITE, type PageMeta } from "./site";
 import { slugify } from "./slug";
 import { languageLabel, type LanguageClass } from "./language";
@@ -51,7 +52,7 @@ export interface ManifestEntry {
   path: string;
   folder: string;
   name: string;
-  tier: "Sourced" | "AI-Researched" | "Estimated" | "Skeleton";
+  tier: Tier;
   disputes: string[];
   venue_type: string | null;
   publisher: string | null;
@@ -61,9 +62,12 @@ export interface ManifestEntry {
   fields: number;
   /** The venue's own submission facts, plain text, in display order. */
   facts: { label: string; value: string; links?: { text: string; url: string }[]; more?: boolean }[];
+  fee: Terms["fee"];
   /** Whether the venue takes text drafted by AI: the calls page's answer (venue_terms.py). null: no verdict, not a permission. */
   ai_text: Terms["ai_text"];
   ai_notice: Terms["ai_notice"];
+  /** The entry's own rating of the AI policy as a whole, 1 to 5. */
+  ai_leniency: number | null;
   abbreviation: string | null;
   /** From the entry's Publication status banner (fit_score.publication_status). */
   publication_status: { status: "ceased" | "closed" | "paused" | "dormant"; note: string | null } | null;
@@ -76,8 +80,9 @@ export interface ManifestEntry {
 
 const ENTRY_ROOT = "skills/journal-atlas/references/journals";
 
-type Tier = ManifestEntry["tier"];
 type Status = NonNullable<ManifestEntry["publication_status"]>["status"];
+
+const isJournal = (e: ManifestEntry) => !e.venue_type || /journal/i.test(e.venue_type);
 
 /** What each tier means, in the words SEED_DATA_QUALITY.md and the /ai/ page use. */
 const TIER_LINE: Record<Lang, Record<Tier, string>> = {
@@ -93,10 +98,6 @@ const TIER_LINE: Record<Lang, Record<Tier, string>> = {
     Estimated: "估計值（Estimated）：依相似的期刊推估，沒有逐刊查證。",
     Skeleton: "骨架（Skeleton）：大部分欄位還是空的。",
   },
-};
-const TIER_NAME: Record<Lang, Record<Tier, string>> = {
-  en: { Sourced: "Sourced", "AI-Researched": "AI-Researched", Estimated: "Estimated", Skeleton: "Skeleton" },
-  "zh-Hant": { Sourced: "附來源", "AI-Researched": "AI 研究", Estimated: "估計值", Skeleton: "骨架" },
 };
 
 const STATUS_LABEL: Record<Lang, Record<Status, string>> = {
@@ -142,36 +143,40 @@ export function entryPage(e: ManifestEntry, lastmod: string | null, lang: Lang =
   };
   if (lang === "zh-Hant") return { ...shared, ...zhHead(e), noindex: true };
   const short = shortName(e.name);
-  const isJournal = !e.venue_type || /journal/i.test(e.venue_type);
+  const journal = isJournal(e);
   const title = fit(
     [
-      isJournal ? `${short}: submission facts, APC and reviewer culture` : `${short}: submission facts and reviewer culture`,
+      journal ? `${short}: submission facts, APC and reviewer culture` : `${short}: submission facts and reviewer culture`,
       `${short}: submission facts`,
       short,
     ],
     70,
   );
   // The description is this venue's own facts, so no two pages share one.
-  // A long fact is cut at its first clause boundary, so the snippet ends on a
-  // whole phrase rather than mid-word.
+  // A long fact is cut where a sentence or clause ends; where none ends early
+  // enough, at a word, and then "…" says so. Brackets are left out.
   const clause = (v: string) => {
-    if (v.length <= 80) return v.replace(/…$/, "").replace(/[.;,:]$/, "");
-    const cut = v.slice(20).search(/ — |; |: | \(|\. /);
-    return cut >= 0 ? v.slice(0, cut + 20).replace(/[.;,:]$/, "") : v.slice(0, 80).replace(/\s+\S*$/, "");
+    const text = v.replace(/^…\s*|\s*…$/g, "").replace(/ \([^()]*(?:\([^()]*\)[^()]*)*\)/g, "").replace(/ \([^)]*$/, "");
+    const end = text.length <= 80 ? text.length : text.slice(20, 100).search(/ — |; |\. /) + 20;
+    let kept = end >= 20 || end === text.length ? text.slice(0, end) : `${text.slice(0, 80).replace(/[\s,:]+\S*$/, "")}…`;
+    // A quotation that would be left open is left out from its first mark.
+    if ((kept.match(/"/g) ?? []).length % 2) kept = `${kept.slice(0, kept.lastIndexOf('"')).replace(/[\s,:]+$/, "")}…`;
+    return kept.replace(/[.;,:]$/, "");
   };
   const factLine = (n: number) =>
     e.facts
       .slice(0, n)
       .map((f) => f.label === "AI policy" && (e.ai_text || e.ai_notice) ? aiVerdict(e, "en") : `${f.label}: ${clause(f.value)}`)
-      .join(". ");
+      .join(". ")
+      .replace(/…\. /g, "… ");
   const generic = `What ${short} expects from submissions, from its own pages and public sources. ${TIER_LINE.en[e.tier]}`;
   // What a reader needs first about a venue nobody can submit to is that.
   const gone = e.publication_status && NOT_A_TARGET.includes(e.publication_status.status) ? e.publication_status : null;
   const goneLine = gone && `${short}: ${STATUS_LABEL.en[gone.status].toLowerCase()}.`;
   const facts = gone
-    ? fit([`${goneLine} ${clause(gone.note ?? "")}.`, `${goneLine} This page is kept for reference.`], 200)
+    ? fit([`${goneLine} ${clause(gone.note ?? "")}.`.replace(/…\.$/, "…"), `${goneLine} This page is kept for reference.`], 200)
     : e.facts.length
-    ? fit([`${short}. ${factLine(3)}.`, `${short}. ${factLine(2)}.`, `${short}. ${factLine(1)}.`, generic], 200)
+    ? fit([3, 2, 1].map((n) => `${short}. ${factLine(n)}.`.replace(/…\.$/, "…")).concat(generic), 200)
     : generic;
   // A one-fact line can be short; the tier line makes it a useful snippet.
   const description = facts.length >= 60 ? facts : fit([`${facts} ${TIER_LINE.en[e.tier]}`, generic], 200);
@@ -301,7 +306,7 @@ export function entryHtml(e: ManifestEntry, markdown: string, slugs: Set<string>
     .replace(/^(\s*>\s*)\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\][ \t]*\r?\n(?:\s*>[ \t]*\r?\n)?/gm, "");
   return renderToStaticMarkup(
     <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={lang === "en" ? [] : [localizeEntry(zhReport)]} components={components}>
-      {visible}
+      {lang === "en" ? visible : visible.replaceAll("中科院分区", "中科院分區")}
     </ReactMarkdown>,
   );
 }
@@ -316,11 +321,14 @@ function Frame({ page, children }: { page: PageMeta; children: ReactNode }) {
 
 const NOTES = {
   en: {
+    cost: "Cost to authors",
     toolLink: "Have an abstract? See which journals fit it",
     kept: " This page is kept for reference; Journal Atlas does not recommend the venue.",
     source: (i: number, label: string) => `Source ${i} for ${label}`,
     more: " Shortened; the full value is below.",
     noFacts: "No submission facts are filled in for this venue yet; the entry below shows what is.",
+    leniency: (n: number) =>
+      `The entry also rates this AI policy ${n} of 5 for leniency. That number is about AI use as a whole, such as ideas and language editing; it does not mean that drafted text is accepted.`,
     disputed: "Disputed: ",
     changed: (day: string) => ` File last changed ${day}.`,
     file: "Source file on GitHub",
@@ -332,11 +340,13 @@ const NOTES = {
     all: "All journals and conferences",
   },
   "zh-Hant": {
+    cost: "作者要付的費用",
     toolLink: "手上有摘要？看看哪些期刊適合",
     kept: " 這一頁保留供查閱；Journal Atlas 不推薦投稿。",
     source: (i: number, label: string) => `${label}的來源 ${i}`,
     more: "（已截短，完整內容在下方）",
     noFacts: "這個條目還沒有填入投稿條件；下方是目前有的內容。",
+    leniency: (n: number) => `條目另外把這份 AI 規定的寬鬆程度評為 ${n}（滿分 5）。那個數字看的是整體的 AI 使用，例如發想和潤飾文字，不代表可以用 AI 起草。`,
     disputed: "有爭議：",
     changed: (day: string) => `檔案最後修改於 ${day}。`,
     file: "GitHub 上的原始檔",
@@ -403,6 +413,15 @@ export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, 
         )}
         {e.facts.length > 0 || e.ai_notice ? (
           <dl className="entry-facts entry-source-text">
+            {isJournal(e) && !(e.publication_status && NOT_A_TARGET.includes(e.publication_status.status)) && (
+              <div>
+                <dt>{t.cost}</dt>
+                <dd>
+                  <strong className="fact-verdict">{CALLS[lang].feeVerdict(e.fee)}</strong>
+                  {CALLS[lang].feeDetail(e.fee)}
+                </dd>
+              </div>
+            )}
             {e.ai_notice && !e.facts.some((f) => f.label === "AI policy") && (
               <div>
                 <dt>{lang === "en" ? "AI policy" : FACT_LABELS["AI policy"]}</dt>
@@ -431,6 +450,9 @@ export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, 
                       </span>
                     )}
                     {f.more && <span className="entry-tier">{t.more}</span>}
+                    {f.label === "AI policy" && e.ai_text === "banned" && (e.ai_leniency ?? 0) >= 3 && (
+                      <span className="entry-tier"> {t.leniency(e.ai_leniency!)}</span>
+                    )}
                   </dd>
                 </div>
               );
@@ -542,7 +564,7 @@ const INDEX_WORDS: Record<
     language: "有語言標註，代表收英文以外的稿件。沒有標註，代表只收英文稿，或還沒查證；條目裡會寫明是哪一種。",
     how: (
       <>
-        分層怎麼決定、還有哪些事沒有任何條目記錄，見<a href="/zh-hant/ai/">如何製作</a>。想替論文找投稿處，請
+        分層怎麼決定、還有哪些事沒有任何條目記錄，見<a href="/zh-hant/ai/">如何製作</a>。想替論文找投稿的地方，請
         <a href="/zh-hant/">到首頁描述你的論文</a>。
       </>
     ),

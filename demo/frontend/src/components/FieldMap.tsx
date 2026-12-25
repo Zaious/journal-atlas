@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useCoverage, type Coverage, type CoverageField } from "../api";
 import { localePath, useLang, type Lang } from "../i18n";
 import { fieldLabel } from "../locales/home";
+import { tierName } from "../locales/tiers";
 import { JOURNALS_PATH } from "../site";
 import { slugify } from "../slug";
 
@@ -61,14 +62,14 @@ const TEXT = {
     slice: (name: string, n: number, pct: string) => `${name}：${n} 筆條目，占全部條目的 ${pct}`,
     otherMembers: (list: string) => `；包含${list}。`,
     listSep: "、",
-    byTier: "各領域與 tier",
+    byTier: "各領域與標籤",
     modeAria: "長條長度",
     counts: "數量",
     share: "領域內占比",
     row: (name: string, f: CoverageField) =>
-      `${name}：${f.total} 筆條目；Sourced ${f.tier1}、AI-Researched ${f.ai}${f.tier2 ? `、Estimated ${f.tier2}` : ""}`,
+      `${name}：${f.total} 筆條目；附來源 ${f.tier1}、AI 研究 ${f.ai}${f.tier2 ? `、估計值 ${f.tier2}` : ""}`,
     rowLink: "開啟期刊索引中的該領域。",
-    tableCaption: "各領域與 tier 的條目數，取自 API",
+    tableCaption: "各領域、各種標籤的條目數，取自 API",
     cols: { field: "領域", total: "條目數" },
     hintBars: "將游標移到某一列上（或以鍵盤聚焦）可看到確切數量。",
   },
@@ -241,7 +242,7 @@ function Bars({ coverage, lang }: { coverage: Coverage; lang: Lang }) {
             <svg className="swatch" viewBox="0 0 10 10">
               <rect className={k.cls} width="10" height="10" rx="2" />
             </svg>
-            {k.name}
+            {tierName(k.name, lang)}
           </li>
         ))}
       </ul>
@@ -280,7 +281,7 @@ function Bars({ coverage, lang }: { coverage: Coverage; lang: Lang }) {
                 </svg>
                 {isActive && (
                   <span className="row-detail" aria-hidden="true">
-                    {TIERS.map((k) => `${k.name} ${f[k.key]} (${percent(f[k.key], f.total)})`).join(" · ")}
+                    {TIERS.map((k) => `${tierName(k.name, lang)} ${f[k.key]} (${percent(f[k.key], f.total)})`).join(" · ")}
                   </span>
                 )}
               </a>
@@ -299,7 +300,7 @@ function Bars({ coverage, lang }: { coverage: Coverage; lang: Lang }) {
             <th scope="col">{t.cols.total}</th>
             {TIERS.map((k) => (
               <th key={k.key} scope="col">
-                {k.name}
+                {tierName(k.name, lang)}
               </th>
             ))}
           </tr>

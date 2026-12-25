@@ -1,5 +1,6 @@
 import { useLang } from "../i18n";
 import { HOME } from "../locales/home";
+import { tierName } from "../locales/tiers";
 import sample from "../sample/screening-sample.json";
 
 /**
@@ -61,7 +62,7 @@ export function HeroShot() {
                   </span>
                 </div>
                 <div className="shot-meta">
-                  <span className={`tier-badge ${tierClass(c.tier)}`}>{c.tier}</span>
+                  <span className={`tier-badge ${tierClass(c.tier)}`}>{tierName(c.tier, lang)}</span>
                   <span className="shot-coverage">
                     {/* SVG attributes, not an inline style: the CSP allows no style="". */}
                     <svg className="shot-meter" viewBox="0 0 100 6" preserveAspectRatio="none">
