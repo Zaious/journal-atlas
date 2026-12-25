@@ -144,4 +144,4 @@ def test_the_entries_of_the_repository():
     assert of("behaviour-and-information-technology")["asks_to_submit"] is False
     assert [slug for slug in PATHS if of(slug)["page"]] == [slug for slug in PATHS if slug in {
         "american-economic-journal-applied-economics", "american-economic-journal-economic-policy", "american-economic-review",
-        "molecular-psychiatry", "the-american-biology-teacher"}], "a new page charge: read the cell, it may be a charge for colour or length"
+        "journal-of-the-american-society-of-nephrology", "molecular-psychiatry", "the-american-biology-teacher"}], "a new page charge: read the cell, it may be a charge for colour or length"
