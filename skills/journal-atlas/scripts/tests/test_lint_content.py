@@ -541,3 +541,49 @@ ALLOWED_LINES = [
 @pytest.mark.parametrize("line", ALLOWED_LINES)
 def test_allowed_metric_text_passes(line):
     assert not lint_content.check_no_impact_factor_figures(line + "\n")
+
+
+def _ai_entry(publisher, summary):
+    return (f"| **Publisher** | {publisher} |\n\n## Soft Metadata\n\n### AI Policy\n\n"
+            f"| Field | Value |\n|---|---|\n| **Summary** | {summary} |\n")
+
+
+def test_ai_rule_of_another_publisher_fails():
+    text = "No drafting ([source](https://authorservices.taylorandfrancis.com/x/), read 2026-12-18)"
+    publisher = "Wiley, for a society. Source: Crossref. Note: a Taylor & Francis page names it too"
+    assert lint_content.check_ai_rule_of_own_publisher(_ai_entry(publisher, text))
+
+
+@pytest.mark.parametrize("publisher,url", [
+    ("Routledge", "https://authorservices.taylorandfrancis.com/x/"),
+    ("Multidisciplinary Digital Publishing Institute", "https://www.mdpi.com/ethics"),
+    ("A society, published by Wiley", "https://www.wiley.com/ai"),
+    ("Imprint Academic", "https://www.imprint.co.uk/AI-Policy.pdf"),
+    ("*(pending)*", "https://www.wiley.com/ai"),
+])
+def test_ai_rule_of_own_publisher_passes(publisher, url):
+    assert not lint_content.check_ai_rule_of_own_publisher(_ai_entry(publisher, f"Disclose use ({url})"))
+
+
+NOTE = "> AI-research note (not broken down per-stage): "
+POINTER = "\n\n| Pre-submission | *(see note above)* | |\n"
+
+
+@pytest.mark.parametrize("text", [
+    NOTE + "*(pending)*" + POINTER,
+    "| **ISSN (Print)** | 1751-9004 |\n| **ISSN (Online)** | 1751-9004 (source) |\n",
+    "Notes: pages.txt in the researcher's scratch folder.\n",
+    "The text was saved for the independent verifier.\n",
+])
+def test_pointers_that_lead_nowhere_fail(text):
+    assert len(lint_content.check_pointers_lead_somewhere(text)) == 1
+
+
+@pytest.mark.parametrize("text", [
+    NOTE + "Preprints are accepted." + POINTER,
+    "| **ISSN (Print)** | None stated; the journal gives a single ISSN, 2414-4088 |\n| **ISSN (Online)** | 2414-4088 |\n",
+    "| **ISSN (Print)** | 1751-9003 |\n| **ISSN (Online)** | 1751-9004 |\n",
+    "A theory built from scratch.\n",
+])
+def test_pointers_that_lead_somewhere_pass(text):
+    assert not lint_content.check_pointers_lead_somewhere(text)

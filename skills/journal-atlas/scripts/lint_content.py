@@ -53,6 +53,11 @@ Checks:
  10. **No long quotations.** A quotation of 200 characters or more fails.
      Summarise the source in your own words, link it, and quote only the
      few words that have to be exact.
+ 11. **AI rule of another publisher.** The AI Policy section must not cite a
+     policy page of a large publisher that the Publisher row does not name.
+ 12. **Pointers that lead nowhere.** "(see note above)" with an empty note, one
+     ISSN given as both print and online, and references to saved files that
+     are not in this repository.
 
 Usage:
     python lint_content.py [--json] [paths...]
@@ -586,11 +591,71 @@ def check_no_long_quotations(content: str) -> list[str]:
     return problems
 
 
+# --- Check 11: the AI rule belongs to the entry's own publisher
+
+# Hosts of publisher-wide policy pages, and the names an entry may use for
+# that publisher in its Publisher row.
+_POLICY_HOSTS = [
+    (r"elsevier\.com|sciencedirect\.com", r"Elsevier|Cell Press|Academic Press|KeAi"),
+    (r"wiley\.com", r"Wiley"),
+    (r"springer(?:nature)?\.com|(?<![\w-])nature\.com|biomedcentral\.com",
+     r"Springer|Nature|BioMed|BMC|Palgrave"),
+    (r"tandfonline\.com|taylorandfrancis\.com", r"Taylor|Routledge|T&F|Informa"),
+    (r"sagepub\.com", r"Sage"),
+    (r"mdpi\.com", r"MDPI|Multidisciplinary Digital"),
+    (r"frontiersin\.org", r"Frontiers"),
+]
+
+
+def check_ai_rule_of_own_publisher(content: str) -> list[str]:
+    """The AI Policy section cites no policy page of another large publisher.
+
+    Only the part of the Publisher row before its source and notes counts: a
+    note may name a publisher that the journal does not belong to.
+    """
+    row = re.search(r"^\|\s*\*\*Publisher\*\*\s*\|([^|\n]*)", content, re.MULTILINE)
+    section = fit_score._extract_subsection(content, "AI Policy")
+    if not row or not section:
+        return []
+    publisher = re.split(r"\.\s|\bSource\b|\bNote\b|\bCorrection\b", row.group(1))[0].strip()
+    if not publisher or publisher.startswith("*("):
+        return []
+    problems = []
+    for host, names in _POLICY_HOSTS:
+        link = re.search(rf"https?://[\w.-]*(?:{host})[^\s)|]*", section)
+        if link and not re.search(names, publisher, re.IGNORECASE):
+            problems.append(f"AI Policy cites {link.group(0)[:80]}, but the publisher is '{publisher[:60]}'")
+    return problems
+
+
+# --- Check 12: pointers that lead nowhere
+
+_EMPTY_NOTE = re.compile(r"^> AI-research note \(not broken down per-stage\): \*\(pending\)\*\s*$", re.MULTILINE)
+_NOTE_POINTER = re.compile(r"^\| Pre-submission \| \*\(see note above\)\*", re.MULTILINE)
+_FILES_ELSEWHERE = re.compile(r"\bscratch (?:folder|directory|file)s?\b|\bindependent verifier\b|\bassignment note\b",
+                              re.IGNORECASE)
+
+
+def check_pointers_lead_somewhere(content: str) -> list[str]:
+    """A reader can follow what an entry points to: the note, the ISSN, the source."""
+    problems = []
+    if _EMPTY_NOTE.search(content) and _NOTE_POINTER.search(content):
+        problems.append("Pre-submission says '(see note above)' and the note is empty: write *(pending)*")
+    issn = {kind: re.search(rf"^\|\s*\*\*ISSN \({kind}\)\*\*\s*\|\s*(\d{{4}}-\d{{3}}[\dXx])", content, re.MULTILINE)
+            for kind in ("Print", "Online")}
+    if all(issn.values()) and issn["Print"].group(1) == issn["Online"].group(1):
+        problems.append(f"print and online ISSN are both {issn['Print'].group(1)}: leave blank the one that does not exist")
+    for m in _FILES_ELSEWHERE.finditer(content):
+        problems.append(f"'{m.group(0)}' refers to files outside this repository: cite the page and the date instead")
+    return problems
+
+
 CHECKS = [check_uncited_high_scores, check_tier1_placeholders,
           check_ai_researched_has_signal_quality, check_no_bare_contact_addresses,
           check_experiential_score_backed, check_no_value_cell_not_read,
           check_first_hand_items, check_editorial_statements_score,
-          check_no_impact_factor_figures, check_no_long_quotations]
+          check_no_impact_factor_figures, check_no_long_quotations,
+          check_ai_rule_of_own_publisher, check_pointers_lead_somewhere]
 
 
 def lint_file(path: str) -> list[str]:
