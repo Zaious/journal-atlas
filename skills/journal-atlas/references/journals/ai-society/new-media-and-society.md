@@ -8,7 +8,7 @@
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports at that pass; one has since been added (2026-12-16), quoted from an author's public submission log; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports; not human-verified.
 
 ---
 
@@ -255,10 +255,6 @@
 | **Competing interests** | A "Declaration of conflicting interest" statement is required (https://web.archive.org/web/20250612103223/https://journals.sagepub.com/author-instructions/NMS, archive 2025-06-12). |
 | **Article types not taken** | Proposals for special issues are not accepted at present, and book reviews and review articles have ended; research articles are open ([source](https://journals.sagepub.com/author-instructions/NMS), read 2026-12-22) |
 
-### First-hand reports
-
-- year: 2026 | role: author | outcome: under consideration | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | public: yes | submissions: 1 | verified: no | notes: submitted 2026-05-25 (NMS-26-1869); still under consideration at last check 2026-12-16
-
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Overall signal_quality: 3/5.** Layer scores: policy and format 3/5 (guidelines read through an archive copy of 2025-06-12 that contains leftover template text and conflicts with itself on blinding; description page of 2023-06-14; Sage AI policy of 2024-12); soft-metadata counts 4/5 (Crossref counts, keyword-based, 90.7% abstract coverage); experiential 2/5 (SciRev n=7, no LetPub, Chinese-language or Reddit report found).
@@ -339,7 +335,7 @@
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
-| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, under consideration since 2026-05-25) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added first-hand report via public log (later removed: it gave no decision) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected the evidence banner, which still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; the journal's own AI rule added; article types not taken at present; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

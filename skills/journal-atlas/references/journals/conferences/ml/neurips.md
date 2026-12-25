@@ -68,7 +68,7 @@
 |--------|--------|
 | **Type** | Double-blind; each paper was matched to 3 reviewers, and over 95% of papers had at least three reviews in the end (NeurIPS 2026 main track) ([main track handbook](https://nips.cc/Conferences/2026/MainTrackHandbook); [program chairs' report](https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/), read 2026-12-19) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
-| **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Single decision per cycle (Datasets and Benchmarks track has R&R) |
 | **Reviewer recommendations** | *(varies; some conferences allow author-suggested reviewers)* |
 
@@ -87,8 +87,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (typical) | arXiv preprints common in ML/NLP/CV |
-| Under review | Varies | Conferences typically permit; some require anonymization of preprint identity |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Camera-ready posted to ACM DL / ACL Anthology / PMLR / arXiv |
 | Version of Record | Open access via proceedings | |
 
@@ -98,7 +98,7 @@
 |--------|--------|
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | No per-paper open access charge stated on the pages read ([source](https://neurips.cc/Conferences/2026/CallForPapers), read 2026-12-22) |
-| **Read & Publish agreements** | ACM TAP agreements with universities |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,7 +111,7 @@
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
 | **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
-| **Abstract limit** | *(per conference; typically 150-300 words)* |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
 | **Supplementary material** | Allowed, no size limit; reviewers not required to read |
 | **Figure/Table limits** | *(no formal limit, count toward page budget)* |

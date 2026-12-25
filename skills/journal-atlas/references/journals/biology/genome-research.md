@@ -36,8 +36,8 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 424 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate)* | |
-| **Desk Rejection Rate** | *(community estimate)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -45,9 +45,9 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 30 days average turnaround time for review (all papers); the page does not call it time to first decision ([source](https://genome.cshlp.org/ifora_overview), read 2026-12-19) | |
-| **Time to first review** | *(community estimate)* | |
-| **Time to acceptance (total)** | *(community estimate)* | |
-| **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
@@ -55,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -66,8 +66,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Peer-reviewed once the editor selects a paper as within scope; review anonymity not stated on the journal's pages ([source](https://genome.cshlp.org/ifora_overview), read 2026-12-19) |
-| **Transferable / Cascade?** | *(varies by publisher)* |
-| **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
 
@@ -86,9 +86,9 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | arXiv / bioRxiv / similar permitted by most publishers |
+| Pre-submission | *(pending)* | |
 | Under review | Yes | Most journals permit |
-| Post-acceptance (AAM) | Yes | Embargo varies by publisher (0-12 months) |
+| Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | OA model determines | |
 
 ### Open Access
@@ -107,9 +107,9 @@
 |--------|--------|
 | **Article types accepted** | Research, Method, Resource, Letter, Perspective |
 | **Word limit** | Between 2 and 12 journal pages (stated in pages) ([source](https://genome.cshlp.org/ifora_mspreparation), read 2026-12-19) |
-| **Word limit negotiability** | Soft (extensions possible) |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://genome.cshlp.org/ifora_mspreparation), read 2026-12-19) |
-| **Reference limit** | None (typical) |
+| **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
 
@@ -139,8 +139,8 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | Primarily empirical |
-| **Quantitative vs. Qualitative** | Mixed (per family norm) |
-| **Cross-disciplinary openness** | Medium-High within field bounds |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 

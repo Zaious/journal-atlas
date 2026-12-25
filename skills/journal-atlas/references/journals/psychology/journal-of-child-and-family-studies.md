@@ -189,7 +189,7 @@
 
 ### Reviewer Pool Characteristics
 
-Assessments are polarised. Positive (AJustPeer, 1 report): review comments 'detailed, insightful, comprehensive', the editor replies quickly, good typesetting assistance. Negative (SciRev, 3 reports): reviewers hard to find, only 1 of 4 reviewers submitted a report and rejection was still based on it, editorial decisions delayed for months with the submitter saying repeated follow-ups got nowhere, 1 report uses the words 'editorial misconduct' to describe the delay, and the editorial side has explained delays by 'editorial transition' and 'a 20% increase in submissions'. Selective reporting bias cannot be ruled out (SciRev/AJustPeer users are mostly people with negative experiences who post on their own initiative).
+Assessments are polarised. Positive (AJustPeer, 1 report): review comments 'detailed, insightful, comprehensive', the editor replies quickly, good typesetting assistance. Negative (SciRev, 3 reports): reviewers hard to find, only 1 of 4 reviewers submitted a report and rejection was still based on it, editorial decisions delayed for months with the submitter saying repeated follow-ups got nowhere, and the editorial side has explained delays by 'editorial transition' and 'a 20% increase in submissions'. Selective reporting bias cannot be ruled out (SciRev/AJustPeer users are mostly people with negative experiences who post on their own initiative).
 
 ### Sensitive Topics
 

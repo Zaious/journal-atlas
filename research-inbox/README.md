@@ -26,7 +26,7 @@ reporter,source_url,paper,journal_name,entry,submission_id,submitted,outcome,dec
 
 | Column | What goes in it |
 |---|---|
-| `reporter` | The author as the source names them, e.g. `Frank C. Gahl`. Must match the `reporter:` field the entry line will use. |
+| `reporter` | The author as the source names them, e.g. `Ann Lee`. The entry line does not repeat it: it says `an author's public submission log`, and the check matches the two by the host of the link. |
 | `source_url` | The `https://` page this row was read from (the paper's own page if there is one, else the index). |
 | `paper` | The source's own label for the manuscript, e.g. `Paper 15`. |
 | `journal_name` | The journal as the source writes it. |
@@ -78,6 +78,10 @@ was handled. A bare publication or acceptance announcement, or a paper the
 author withdrew or retired, tells a reader nothing about the venue. Such a row
 stays in the ledger, because it is what the source says, and its `notes` cell
 starts `not used: <reason>`, e.g. `not used: publication announcement only`.
+
+A row whose `outcome` is still open (`under review`, `under consideration`,
+`submitted`) needs no mark. It is not counted, and the entry does not mention
+it, because the paper may still be in anonymous review.
 It is not counted and no report line is expected for it.
 
 ## What the check enforces

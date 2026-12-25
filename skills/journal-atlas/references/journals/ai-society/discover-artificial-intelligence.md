@@ -212,7 +212,7 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 |---------|--------|
 | **IRB requirement strictness** | *(pending — not checked 2026-12-16)* |
 | **Single-author acceptance** | One case: a single-author paper by an independent researcher was published here 2026-05-17 (DOI 10.1007/s44163-026-01415-9; author's public log, https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html, read 2026-12-16). One case only — not rated. |
-| **Independent scholar friendliness** | One case: the same independent researcher (Frank C. Gahl) published here and has 10 further papers submitted, under review or transferred to this journal (portfolio index, https://frankgahl.com/research_portfolio/index.html, updated 2026-12-12, read 2026-12-16). One author only — do not generalise; not rated. |
+| **Independent scholar friendliness** | One case: the same independent researcher published here and has sent this journal further papers (an author's public submission log, https://frankgahl.com/research_portfolio/index.html, updated 2026-12-12, read 2026-12-16). One author only — do not generalise; not rated. |
 | **Data transparency requirement** | *(pending — not checked 2026-12-16)* |
 | **OPSEC compatibility** | *(pending — not checked 2026-12-16)* |
 
@@ -239,7 +239,7 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 
 ### First-hand reports
 
-- year: 2026 | role: author | outcome: 1 published; 2 rejected with peer review; 2 withdrawn by editor, no reviewers; 1 under revision; 5 under review/submitted | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html | public: yes | submissions: 11 | verified: no | also: https://frankgahl.com/research_portfolio/index.html
+- year: 2026 | role: author | outcome: 1 published; 2 rejected with peer review; 2 withdrawn by editor, no reviewers | reporter: an author's public submission log | via: public log https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html | public: yes | submissions: 5 | verified: no | also: https://frankgahl.com/research_portfolio/index.html
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -250,8 +250,8 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 - https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 (Springer Nature group AI guidance)
 - https://journalcompass.com/en/journals/discover-artificial-intelligence-27310809.html (second-hand: publisher-reported first-decision time, Crossref-derived medians, LetPub average review time, APC history)
 - https://scirev.org/journal/discover-artificial-intelligence/ (0 reviews displayed; all editor-provided fields n/a)
-- https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html (Paper 03, published 2026-05-17, DOI 10.1007/s44163-026-01415-9)
-- https://frankgahl.com/research_portfolio/index.html (updated 2026-12-12; Papers 21, 22, 23, 28, 29, 31, 33, 34, 38, 43 — index rows only, no individual paper pages found)
+- https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html (the published paper, 2026-05-17, DOI 10.1007/s44163-026-01415-9)
+- https://frankgahl.com/research_portfolio/index.html (updated 2026-12-12; index rows only for the other papers)
 
 **Blanks and what was checked:**
 - Current Editor-in-Chief: not determinable from the journal's own pages (board page names only the Founding Editor-in-Chief, retired 2024); Open Editors Plus counts 1 EiC position but does not name the holder on the page fetched.
@@ -259,8 +259,8 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 - Desk-reject rate, desk-reject timing, overall acceptance rate: no published figures; SciRev fields all n/a; APA Journal Survey has no record for this journal (the survey covers psychology journals).
 - Time to first decision (16 days) is second-hand via JournalCompass citing the publisher; it could not be confirmed in the Springer pages fetched 2026-12-16.
 - LetPub's own page could not be opened directly (figures via JournalCompass citing LetPub, observed 2026-11-01); no LetPub n or review-count breakdown was obtainable.
-- Gahl Papers 21, 23, 28, 29: individual frankgahl.com paper pages, submission IDs, submission/decision dates and exact decision-letter wording could not be verified — only the portfolio-index status strings (Paper 21/23 "Rejected with Peer Review Feedback"; Paper 28/29 "Withdrawn by Editor - No Reviewers"). The Zenodo pre-print links could not be fetched (HTTP 403). The journal's own guidelines state it "may also withdraw submissions if sufficient reviewers cannot be secured within a reasonable timeframe", which matches the Paper 28/29 mechanism.
-- Gahl Paper 03: submission ID and submission/decision dates for the Discover Artificial Intelligence submission are not on the paper page (only "Published: 2026-05-17" and the AI & Society → Discover Artificial Intelligence path).
+- First-hand report, the four papers not published: dates and the wording of the decision letters could not be verified — only the status in the log's index (two "Rejected with Peer Review Feedback"; two "Withdrawn by Editor - No Reviewers"). The journal's own guidelines state it "may also withdraw submissions if sufficient reviewers cannot be secured within a reasonable timeframe", which matches the two withdrawals.
+- First-hand report, the published paper: submission and decision dates are not on its page in the log (only "Published: 2026-05-17" and the AI & Society → Discover Artificial Intelligence path).
 - Whether the complete fee waiver for transferred manuscripts advertised in 2025 is still current: not confirmed on the journal's own pages.
 - Cross-language checks (小木虫 / 知乎 / fabiaoji): not run for this entry — the journal is a computer-science venue outside the APA Journal Survey's coverage; SciRev and the author's public log are the experiential sources used.
 
@@ -270,7 +270,7 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 
 ### Hard Blockers
 
-- Reviewer scarcity can end a submission without peer review: the journal's own guidelines state it "may also withdraw submissions if sufficient reviewers cannot be secured within a reasonable timeframe" — two of one author's submissions were withdrawn by the editor on exactly those grounds (Gahl Papers 28/29, 2026; see First-hand reports).
+- Reviewer scarcity can end a submission without peer review: the journal's own guidelines state it "may also withdraw submissions if sufficient reviewers cannot be secured within a reasonable timeframe" — two of one author's submissions were withdrawn by the editor on exactly those grounds (2026; see First-hand reports).
 - No full-text word limit is stated, but Review articles are the only type explicitly accepted at any length; other types should follow the guidelines' templates.
 
 ### Soft Tax
@@ -290,7 +290,7 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 
 | Rank | Journal | Why this fallback works |
 |------|---------|------------------------|
-| 1 | AI & Society | Same Springer AI-and-society space; Gahl's Paper 03 went AI & Society first, then here |
+| 1 | AI & Society | Same Springer AI-and-society space; one author's paper went to AI & Society first, then here |
 | 2 | Philosophy & Technology | Same Springer family; philosophy-of-technology framing for conceptual AI work |
 | 3 | Minds and Machines | Same Springer family; philosophy of AI and cognitive science |
 
@@ -302,7 +302,7 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log (Frank C. Gahl, 11 submissions). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
-| 2026-12-17 | Revision per Claude review on PR #26: outcome field corrected (Paper 33 is 'Under Revision', not under review — 1 under revision; 5 under review/submitted, total still 11); Single-author acceptance and Independent scholar friendliness left unrated (one case only, facts kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log. Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: outcome field corrected; Single-author acceptance and Independent scholar friendliness left unrated (one case only, facts kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

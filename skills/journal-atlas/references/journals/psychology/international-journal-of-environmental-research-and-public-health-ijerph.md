@@ -40,7 +40,7 @@
 | **h-index** | 379 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.03 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev satisfaction rating 4.1/5.0 ('Very good process', n=16); reviewer-comment difficulty rated 3.8/5.0 ('difficult'), review-report quality 3.7/5.0. Chinese-forum users separately describe the journal (pre-delisting era) as having 'very high acceptance' and 'large publication volume' - consistent with the post-delisting volume collapse from ~2,000 to ~200 papers/month, i.e. acceptance bar likely tightened materially after Feb 2023 but no post-2023 acceptance-rate figure was found. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | No aggregate % found. One first-hand fabiaoji.com report (May 2023) describes an immediate desk rejection on day 3 with 'no reason, no reviewer comments given' - an anecdote, not a rate. | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 0; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -203,6 +203,8 @@
 
 ### Practical Concerns
 
+**Reported about the process (not an acceptance rate):** SciRev satisfaction rating 4.1/5.0 ('Very good process', n=16); reviewer-comment difficulty rated 3.8/5.0 ('difficult'), review-report quality 3.7/5.0. Chinese-forum users separately describe the journal (pre-delisting era) as having 'very high acceptance' and 'large publication volume'; no acceptance rate after 2023 was found.
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -220,7 +222,6 @@
 - https://zhuanlan.zhihu.com/p/1952057277465998451
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type (single vs double blind, confirmed IJERPH-specific)**: mdpi.com/journal/ijerph/about and mdpi.com/ethics both returned HTTP 403 on direct WebFetch; only WebSearch snippets of general MDPI-wide process were available, not an IJERPH-specific confirmation of blind type.
 - **experiential.desk_reject_pct (aggregate rate)**: SciRev lists this journal's rejection rate as 'n/a'; only a single first-hand anecdote of a 3-day desk reject was found on fabiaoji.com, insufficient to construct a rate.
 - **cross_language_checked: Reddit r/AskAcademia**: Targeted searches (site:reddit.com IJERPH MDPI; reddit AskAcademia IJERPH) returned zero relevant results - genuinely no English-language forum discussion found, not a search failure to report honestly.
 - **ai_policy.source_url (IJERPH-specific AI policy page)**: No IJERPH-specific AI policy distinct from the site-wide MDPI ethics/announcement pages was located; both candidate primary pages (mdpi.com/ethics, mdpi.com/about/announcements/5687) returned HTTP 403 on direct fetch and had to be reconstructed from WebSearch snippets/third-party summaries only.

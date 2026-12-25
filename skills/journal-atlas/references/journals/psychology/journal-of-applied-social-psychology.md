@@ -73,9 +73,9 @@
 |--------|--------|
 | **Type** | Double-blind ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
-| **Reviewer reports published?** | No (per Wiley default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Wiley default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |
@@ -90,7 +90,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes (Wiley permits preprints on subject-specific servers) | |
-| Under review | No updates (per Wiley default) | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 months |
 | Version of Record | Restricted unless OA APC paid | |
 ### Open Access

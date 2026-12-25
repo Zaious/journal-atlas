@@ -73,7 +73,7 @@
 |--------|--------|
 | **Type** | *(pending)* |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No (per Springer default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
@@ -90,7 +90,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes (Submitted version has no embargo) | |
-| Under review | No updates (per Springer default) | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 months |
 | Version of Record | Restricted unless OA APC paid | |
 ### Open Access

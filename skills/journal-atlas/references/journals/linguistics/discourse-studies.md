@@ -52,7 +52,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | 1 days, median; the page gives no period ([source](https://journals.sagepub.com/metrics/dis), read 2026-12-22) | |
 | **Time to first review** | 38 days in peer review, median ([source](https://journals.sagepub.com/metrics/dis), read 2026-12-22) | |
-| **Time to acceptance (total)** | The page prints 2 days (median) from submission to acceptance, which does not fit its own 38 days for peer review ([source](https://journals.sagepub.com/metrics/dis), read 2026-12-22) | |
+| **Time to acceptance (total)** | Not usable: the page prints 2 days (median) from submission to acceptance, which does not fit its own 38 days for peer review ([source](https://journals.sagepub.com/metrics/dis), read 2026-12-22) | |
 | **Time to publication (after acceptance)** | 65 days, median, acceptance to online publication ([source](https://journals.sagepub.com/metrics/dis), read 2026-12-22) | |
 
 ### Publication Frequency

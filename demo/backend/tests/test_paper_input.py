@@ -193,7 +193,7 @@ def test_matched_methods_reach_many_entries_and_the_wording_is_kept():
 
 def test_the_prompt_offers_the_method_names():
     prompt = main._build_extraction_prompt("TEXT")
-    assert "autoethnography\n" in prompt and "methodology_as_written" in prompt and prompt.endswith("TEXT")
+    assert "autoethnography\n" in prompt and "methodology_as_written" in prompt and prompt.endswith("<visitor_text>\nTEXT\n</visitor_text>")
 
 
 @pytest.mark.parametrize("method,theoretical", [

@@ -40,7 +40,7 @@
 | **h-index** | 257 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 7.53 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev provides no acceptance rate figure (n/a). The LetPub Chinese page describes acceptance qualitatively as "较易" (fairly easy), but gives no data source or methodology, has low credibility, and contradicts the 小木虫 statement "录取难度高" (acceptance is difficult), so neither is taken as conclusive; both are only shown. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [32/758] (Computer Science); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -50,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 5.3 months in total (SciRev). Detail: Official data diverge: SciRev (4 reviews) shows a first round averaging 2.7 months, total handling time (to acceptance) averaging 5.3 months, and an average of 1.8 review rounds; the most recent case had a first round of 9.8 weeks (result accepted, rated excellent). LetPub statistics from Chinese authors show an average review cycle of 6.0 months. A 小木虫 forum user (cuiminyue, 2000+ experience posts) says "审稿速度比同类期刊快,但录取难度高" (review is faster than at comparable journals, but acceptance is difficult), without giving specific figures. The two sources are of similar magnitude (about 3-6 months), but the sample is very small (only 4 on SciRev), so this should be treated as a rough range rather than a precise value. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 5.3 months in total (SciRev). Detail: Official data diverge: SciRev (4 reviews) shows a first round averaging 2.7 months, total handling time (to acceptance) averaging 5.3 months, and an average of 1.8 review rounds; the most recent case had a first round of 9.8 weeks (result accepted, rated excellent). LetPub statistics from Chinese authors show an average review cycle of 6.0 months. A 小木虫 forum user says "审稿速度比同类期刊快,但录取难度高" (review is faster than at comparable journals, but acceptance is difficult), without giving specific figures. The two sources are of similar magnitude (about 3-6 months), but the sample is very small (only 4 on SciRev), so this should be treated as a rough range rather than a precise value. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -203,6 +203,8 @@ SciRev shows a review report quality rating of 4.5/5.0, review comment difficult
 | Other: _______ | | |
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** SciRev provides no acceptance rate figure (n/a). The LetPub Chinese page describes acceptance qualitatively as "较易" (fairly easy), but gives no data source or methodology, has low credibility, and contradicts the 小木虫 statement "录取难度高" (acceptance is difficult), so neither is taken as conclusive; both are only shown.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

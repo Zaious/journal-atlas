@@ -220,7 +220,6 @@
 - zhihu.com (知乎) — targeted search returned no articles/discussions specifically about The Psychological Record's review process (only about unrelated journals like Psychological Review, Psychological Bulletin)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: Springer's link.springer.com pages for this specific journal (submission-guidelines, aims-and-scope) all redirected to an idp.springer.com login wall and could not be fetched directly; only the publisher-wide default (single-blind) could be inferred, not confirmed as journal-specific.
 - **preprint.allowed**: Journal-specific submission-guidelines page was login-walled; only Springer's general publisher-wide preprint stance could be cited, not a confirmed journal-specific rule.
 - **experiential.review_time_months**: SciRev shows zero submitted reviews for this journal; no discussion found on muchong, zhihu, fabiaoji, or Reddit r/AskAcademia after targeted cross-language searches — genuinely no first-hand public data exists as of 2026-07-13.
 - **experiential.desk_reject_pct**: Same as above — no source (SciRev, Chinese forums, Reddit) reports any figure; Editage/iikx metrics pages only carry citation metrics (CiteScore, IF, SJR), not editorial/turnaround statistics.

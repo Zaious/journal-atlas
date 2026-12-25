@@ -68,7 +68,7 @@
 |--------|--------|
 | **Type** | Anonymized under the ACM CHI Anonymization Policy; ACs assign papers to reviewers; reviewer count not stated (IDC 2027 call) ([source](https://idc.acm.org/2027/calls/full-and-short-papers/), read 2026-12-18) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
-| **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Single decision |
 | **Reviewer recommendations** | *(varies; some conferences allow author-suggested reviewers)* |
 
@@ -86,8 +86,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (typical) | arXiv preprints common in ML/NLP/CV |
-| Under review | Varies | Conferences typically permit; some require anonymization of preprint identity |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
 | Post-acceptance (AAM) | Yes | Camera-ready posted to ACM DL / ACL Anthology / PMLR / arXiv |
 | Version of Record | Open access via proceedings | |
 
@@ -97,7 +97,7 @@
 |--------|--------|
 | **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide rate, read on the UMAP 2027 page; this conference's own page gives no 2027 figure yet |
-| **Read & Publish agreements** | ACM TAP agreements with universities |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 

@@ -331,6 +331,17 @@ def publication_status(content: str, today: Optional[date] = None) -> tuple[Opti
     return CEASED, (after.group(1).replace("*", "") if after else None) or None
 
 
+# Text that a rendered page does not show. A comment that is never closed hides
+# everything after it. Joiners (U+200C, U+200D) stay: some scripts need them.
+HTML_COMMENT = re.compile(r"<!--(.*?)(?:-->|\Z)", re.S)
+INVISIBLE = re.compile("[\u00ad\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f\ufeff\U000e0000-\U000e007f]")
+
+
+def visible_text(content: str) -> str:
+    """An entry as a reader of the rendered page sees it."""
+    return INVISIBLE.sub("", HTML_COMMENT.sub("", content))
+
+
 def parse_journal_file(path: Path) -> dict[str, Any]:
     """Extract structured data from a journal markdown file.
 
@@ -341,7 +352,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
     TODO: This parser is regex-based and brittle. Once seed data lands,
     replace with a proper structured markdown parser.
     """
-    content = path.read_text(encoding="utf-8")
+    content = visible_text(path.read_text(encoding="utf-8"))
 
     name = _extract_h1(content) or path.stem
 
@@ -1401,6 +1412,23 @@ def reporter_key(value: str) -> str:
     return re.sub(r"\s+", " ", value.strip().lstrip("@").casefold())
 
 
+# What `reporter` says when the report comes from a public log. The person is
+# not named: their paper may be in anonymous review. The log's host tells two
+# such reporters apart.
+UNNAMED_REPORTER = "an author's public submission log"
+
+
+def reporter_of(fields: dict[str, str]) -> str:
+    """The reporter of one report line, as a key."""
+    key = reporter_key(fields.get("reporter", ""))
+    host = re.search(r"https?://([^/\s]+)", fields.get("via", ""))
+    return f"{key} ({host.group(1).casefold()})" if key == UNNAMED_REPORTER and host else key
+
+
+# An outcome that is not a decision yet.
+OPEN_OUTCOME = re.compile(r"\b(?:under (?:review|revision|consideration)|with (?:the )?editor)\b|^\s*submitted\b", re.IGNORECASE)
+
+
 def first_hand_items(content: str) -> list[dict[str, str]]:
     """The well-formed report lines, as field dicts with 'reporter' normalised."""
     items = []
@@ -1408,7 +1436,7 @@ def first_hand_items(content: str) -> list[dict[str, str]]:
         if FIRST_HAND_ITEM.match(line):
             fields = report_fields(line)
             if fields.get("reporter"):
-                fields["reporter"] = reporter_key(fields["reporter"])
+                fields["reporter"] = reporter_of(fields)
             items.append(fields)
     return items
 

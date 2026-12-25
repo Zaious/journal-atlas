@@ -15,9 +15,9 @@ Everything else you can do: [README](../README.md#contributing--the-two-things-t
 > [README](../README.md).
 >
 > **Hole 2: hardly any entry has a person behind it who has submitted or
-> reviewed there.** <!--n:first_hand-->12<!--/n--> of
+> reviewed there.** <!--n:first_hand-->11<!--/n--> of
 > <!--n:total-->893<!--/n--> entries carry a first-hand report, and
-> <!--n:first_hand_public_log-->12<!--/n--> of these quote a submission log that
+> <!--n:first_hand_public_log-->11<!--/n--> of these quote a submission log that
 > an author keeps in public. The <!--n:ai-->770<!--/n--> AI-Researched entries
 > have policy and topic facts with sources and little about how a submission
 > goes. The <!--n:sourced-->114<!--/n--> Sourced entries cite more, but

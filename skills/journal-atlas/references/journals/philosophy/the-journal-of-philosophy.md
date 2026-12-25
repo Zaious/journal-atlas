@@ -95,7 +95,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -183,7 +183,7 @@
 
 ### Reviewer Pool Characteristics
 
-One first-hand Daily Nous commenter (2024) reported unusually responsive/proactive editorial communication (an apology email when review exceeded 6 months) despite the journal's "terrible reputation" among philosophers generally — a single anecdote, not a pattern. No SciRev page exists for this specific journal (SciRev only has pages for other philosophy titles, e.g. Australasian Journal of Philosophy, Journal of Philosophy of Education — confirmed not the same journal). No results found on 小木虫/muchong, 知乎, or Reddit r/AskAcademia specifically discussing this journal — philosophy submission culture on those Chinese platforms is thin/absent for this niche analytic-philosophy title.
+One commenter on Daily Nous (2024; [source](https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/), read 2026-12-25) reports substantive comments after about 4.5 months, and a message explaining the delay when a review ran past six months. One report, not a pattern. No SciRev page exists for this specific journal (SciRev only has pages for other philosophy titles, e.g. Australasian Journal of Philosophy, Journal of Philosophy of Education — confirmed not the same journal). No results found on 小木虫/muchong, 知乎, or Reddit r/AskAcademia specifically discussing this journal — philosophy submission culture on those Chinese platforms is thin/absent for this niche analytic-philosophy title.
 
 ### Sensitive Topics
 

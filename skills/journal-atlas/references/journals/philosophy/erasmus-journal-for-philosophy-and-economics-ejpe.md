@@ -41,7 +41,7 @@
 | **h-index** | 23 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.99 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Editors first screen submissions and notify authors 'within a few weeks' whether the piece advances to full peer review -- an initial editorial screening stage before double-blind review, functioning as a soft desk-reject gate, per the journal's own Submissions page. No numeric desk-reject rate published or found in third-party sources. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -95,7 +95,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -190,6 +190,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** Editors first screen submissions and notify authors 'within a few weeks' whether the piece advances to full peer review -- an initial editorial screening stage before double-blind review, functioning as a soft desk-reject gate, per the journal's own Submissions page. No numeric desk-reject rate published or found in third-party sources.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 

@@ -46,7 +46,7 @@
 
 > ⚠️ **OpenAlex metrics caveat**: Frontiers in Psychology shares a single ISSN (1664-1078) across all sections including PSP. The h-index 302 / 50,856 works reflect the megajournal as a whole, not the Personality & Social Psychology section.
 
-⚠️ **Reputational note (carried over, not re-verified)**: the 2026-07-13 notes below cite Wikipedia, a Norwegian register and a community discussion for reservations about Frontiers' peer-review rigor; those pages were not re-read in this pass, so treat the claim as secondary. The only first-hand datum read today is SciRev (n=33 reviews): overall rating 3.8/5.
+**Index level**: Wikipedia reports that the Norwegian Scientific Index rated the journal 2 in 2016, listed it as a channel in doubt in 2023 and rated it 1 (standard academic) in 2024 ([source](https://en.wikipedia.org/wiki/Frontiers_in_Psychology), read 2026-12-25; the index itself was not read). SciRev (n=33 reviews, read 2026-11-23) gives an overall rating of 3.8/5.
 
 ### Review Cycle Time
 
@@ -252,7 +252,7 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 
 **AI-research finding (positioning — what the journal accepts now):** All of psychology, divided into 30 specialty sections, covering cognitive psychology, social psychology, clinical psychology, developmental psychology, perception, consciousness, human factors, animal cognition, organizational psychology and others. Every article must have a clear fundamental psychological basis. Explicitly excluded: manuscripts in education/linguistics/business/economics/management/AI/environment etc. without a psychological basis, purely technical research (digital technology, neural network analysis), and purely bibliometric studies. (Correction of 2026-11-23: the journal's about page now lists 33 specialty sections.)
 
-**AI-research finding (experiential):** 知乎 (Zhihu) material: acceptance rate about 37% in 2024, the rejection rate has risen and review has become stricter in recent years, not an 'easy to publish' journal (despite its large output). APC: Original Research about US$2,950, type B (such as case report) about US$1,850. SciRev overall score 3.8/5, review difficulty 3.2/5, report quality 3.7/5; most describe it as fast, with an interactive online review forum and constructive review. Negative comments: one author received a cold form rejection letter, and a long wait for a replacement after the editor quit midway. Reputation controversies (with specific sources): Frontiers Media was once on Beall's list of potential predatory publishers; the Norwegian science index downgraded it to the X list in 2023 (questionable channel); the community debates whether the 'Frontiers series are low-quality mass-publishing journals'. (2026-11-23: the USD APC and the reputation sources were not re-read; the journal's fees page now lists type A CHF 3,150, type B CHF 2,500. 2026-12-22: the fees page now lists CHF 3,250 for A-type and CHF 2,600 for B-type articles.)
+**AI-research finding (experiential):** 知乎 (Zhihu) material: acceptance rate about 37% in 2024, the rejection rate has risen and review has become stricter in recent years, not an 'easy to publish' journal (despite its large output). APC: Original Research about US$2,950, type B (such as case report) about US$1,850. SciRev overall score 3.8/5, review difficulty 3.2/5, report quality 3.7/5; most describe it as fast, with an interactive online review forum and constructive review. Negative comments: one author reports a form rejection letter, and a long wait when the handling editor was replaced. (2026-11-23: the USD APC was not re-read; the journal's fees page now lists type A CHF 3,150, type B CHF 2,500. 2026-12-22: the fees page now lists CHF 3,250 for A-type and CHF 2,600 for B-type articles.)
 
 **Sources cited in this pass:**
 - SciRev journal stats (n=33): https://scirev.org/journal/frontiers-in-psychology/
@@ -262,7 +262,7 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 - https://www.frontiersin.org/guidelines/policies-and-publication-ethics
 - publisher aims&scope: https://www.frontiersin.org/journals/psychology/about
 - recent-topics + scope synthesis (research.com): https://research.com/journal/frontiers-in-psychology
-- reputation/predatory 爭議 (Wikipedia, 引 Beall/挪威索引): https://en.wikipedia.org/wiki/Frontiers_in_Psychology
+- Norwegian Scientific Index level, as reported by Wikipedia: https://en.wikipedia.org/wiki/Frontiers_in_Psychology
 - 小木虫 muchong 投稿討論串: https://muchong.com/html/201605/10326757.html (2026-12-22: only the page shell opens; what this line rests on could not be confirmed)
 - 知乎 (Zhihu) submission guide (acceptance rate/number of reviewers/APC): https://zhuanlan.zhihu.com/p/501241722
 
@@ -273,7 +273,7 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 
 **Cross-language checks performed:**
 - 小木虫 (Muchong) muchong.com: matched several real submission progress threads — first round about 1 month, later exchanges 1-2 weeks, some accepted within 3 months, occasional delays at the final editorial stage
-- 知乎 (Zhihu) zhihu: matched submission guides and journal introductions — 2024 acceptance rate about 37%, about 3 reviewers, about 25 days for revision, APC US$2,950, debate over being a 'low-quality mass-publishing journal' and the rising rejection rate
+- 知乎 (Zhihu) zhihu: matched submission guides and journal introductions — 2024 acceptance rate about 37%, about 3 reviewers, about 25 days for revision, APC US$2,950, and a rising rejection rate
 - fabiaoji.com: matched the 'Frontiers in Psychology 發表記' entry (user submission records exist; details not extracted one by one)
 - English Reddit r/AskAcademia: 0 direct matches — neither of two web search queries returned a Reddit link, no first-hand Reddit discussion to cite
 
@@ -286,7 +286,7 @@ Overall `signal_quality` for this pass: **3/5**. Per layer: policy and format 4/
 - Crossref: journal record (53,940 DOIs), earliest record (2010), total journal-article count since 2021 (35,123), and a 12 x 100 random sample (1,185 unique records, 1,090 with abstracts). Crossref's `sample` is random, so the counts above are estimates; the per-year spread of the sample (2021: 239, 2022: 267, 2023: 172, 2024: 126, 2025: 136, 2026: 245) is not a publication count.
 - SciRev re-read: 33 reviews, 2.2 months first round, 3.1 months total, 2.3 rounds, 2.1 reports, rating 3.8/5, immediate-rejection decision time 16 days; popularity quartile Psychology Q1 (SciRev-internal).
 - OpenAlex: no daily budget; Metrics and Subject Density figures date from 2026-05-13.
-- Not repeated this pass: Chinese-language and Reddit searches (the 2026-07-13 results above stand); Wikipedia and the Norwegian register behind the reputational note.
+- Not repeated this pass: Chinese-language and Reddit searches (the 2026-07-13 results above stand).
 
 **Corrections made to the earlier entry:** peer review is single anonymized per the publisher's about page (earlier text said authors are anonymous during review and called it collaborative); 33 sections not 30; APC USD conversion and "USD 9 million waived" removed; "3–6 months" total time replaced with SciRev's 3.1 months (n=33); IF (figure not copied) and SCImago Q1 marked unverified; word limits, abstract rule, data and ethics rules filled from pages; the "Reflexive and Context-Sensitive" research-topic inference and unsourced reviewer, framing and sensitive-topic ratings removed or re-derived from counts; Subject Density counts relabelled as topic-assignment counts; Strategic Notes rebuilt from recorded facts.
 

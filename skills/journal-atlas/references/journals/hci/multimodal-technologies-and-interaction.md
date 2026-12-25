@@ -74,7 +74,7 @@
 | **Type** | Single-anonymized (single-blind): reviewers are aware of the authors' identities ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (MDPI default) |
-| **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Allowed |
 ### AI Policy
 

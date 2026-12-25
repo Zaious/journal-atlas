@@ -74,9 +74,9 @@
 |--------|--------|
 | **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
-| **Reviewer reports published?** | No (per Elsevier default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
-| **Reviewer recommendations** | Allowed (per Elsevier default) |
+| **Reviewer recommendations** | *(pending)* |
 ### AI Policy
 
 | Aspect | Detail |
@@ -207,7 +207,7 @@
 
 **AI-research finding (positioning — what the journal accepts now):** Journal explicitly studies design activity/process across engineering & product design, architectural & urban design, and computer artefacts/systems design, from cognition to methodology to values/philosophy. Confirmed active 2024-2025 topic uptake: generative-AI-in-design-process papers, e.g. a 2025 systematic review 'Generative AI-enhanced human-AI collaborative conceptual design' (Design Studies 97, Art. 101300) and a 2024 review 'AI-against-design map: a systematic review of 20 years of AI-focused studies in design research' (Design Studies, doi via ScienceDirect S0142694X24000425). Journal launched a standing new article type, 'Research Notes', starting Vol. 78 (2022) and continuing — short papers on design-research quality/methods topics: sampling in design research, formulating research questions, design methods, literature review practice, theory development, design methodology, ethics, research scholarship generally.
 
-**AI-research finding (experiential):** LetPub.com.cn author-experience aggregator characterizes acceptance difficulty as "较易" (relatively easy), but gives no percentage and is a promotional/paid-editing-adjacent site (LetPub sells manuscript editing), so treat as low-confidence. One SciRev first-hand reviewer report (2026, single data point) described being rejected specifically because the manuscript did not cite prior Design Studies articles, and criticized this as a self-reinforcing citation-gatekeeping norm that could suppress new research themes. This is a single anecdote, not a pattern — do not generalize.
+**AI-research finding (experiential):** LetPub.com.cn author-experience aggregator characterizes acceptance difficulty as "较易" (relatively easy), but gives no percentage and is a promotional/paid-editing-adjacent site (LetPub sells manuscript editing), so treat as low-confidence. One SciRev first-hand reviewer report (2026, single data point) described being rejected specifically because the manuscript did not cite prior Design Studies articles. This is a single anecdote, not a pattern — do not generalize.
 
 **Sources cited in this pass:**
 - https://scirev.org/journal/design-studies/

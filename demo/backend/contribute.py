@@ -31,6 +31,7 @@ pending files, never from today's, so it cannot race an append.
 
 from __future__ import annotations
 
+import asyncio
 import calendar
 import json
 import os
@@ -208,7 +209,7 @@ def pending(root: Path, done: set[str] | None = None) -> list[dict]:
 
 
 def pending_count() -> int | None:
-    """For /api/health: a number, never content. None when not configured."""
+    """A number, never content. None when not configured."""
     root = contrib_dir()
     if root is None:
         return None
@@ -239,6 +240,38 @@ def oldest_pending_days(now: float | None = None) -> int | None:
             continue
         ages.append(int((now - received) // DAY))
     return max(0, *ages) if ages else None
+
+
+class QueueNumbers:
+    """pending_count() and oldest_pending_days() for /api/health, kept for
+    KEEP_SECONDS. Anyone may ask for them, and each reads the whole queue: one
+    reading at a time, in a thread, and those who ask meanwhile wait for it."""
+
+    KEEP_SECONDS = 60
+
+    def __init__(self) -> None:
+        self._known: tuple[Path | None, float, dict] | None = None
+        self._reading: asyncio.Task | None = None
+
+    def forget(self) -> None:
+        """A submission came in: the next reading shows it."""
+        self._known = None
+
+    async def get(self) -> dict:
+        root = contrib_dir()
+        known = self._known
+        if known and known[0] == root and time.monotonic() - known[1] < self.KEEP_SECONDS:
+            return known[2]
+        if self._reading is None or self._reading.done():
+            self._reading = asyncio.create_task(self._read(root))
+        # A visitor who leaves does not stop the reading that others wait for.
+        return await asyncio.shield(self._reading)
+
+    async def _read(self, root: Path | None) -> dict:
+        numbers = await asyncio.to_thread(
+            lambda: {"contributions_pending": pending_count(), "contributions_oldest_days": oldest_pending_days()})
+        self._known = (root, time.monotonic(), numbers)
+        return numbers
 
 
 def _error(status: int, message: str) -> JSONResponse:
@@ -325,11 +358,19 @@ async def _read_body(request: Request) -> bytes:
     return b"".join(chunks)
 
 
+def _is_json(request: Request) -> bool:
+    return request.headers.get("content-type", "").split(";")[0].strip().lower() == "application/json"
+
+
 async def handle(request: Request, limiter: ClientLimiter, store: Store, client_key: str) -> JSONResponse:
     now = time.time()
     root = contrib_dir()
     if root is None:
         return _error(503, "Contributions are not configured on this server.")
+    if not _is_json(request):
+        # What the site's form and the older copies of the skill send. The CORS
+        # rules in main.py apply to it in full.
+        return _error(415, "Send the contribution as JSON, with the header Content-Type: application/json.")
     try:
         raw = await _read_body(request)
         try:

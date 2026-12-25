@@ -41,7 +41,7 @@
 | **h-index** | 51 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.40 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev's most recent logged submission for this journal was withdrawn by the author ("drawn back") rather than accepted or rejected; that submitter rated the overall process 4.0/5 ("very good process") but rated manuscript feedback difficulty 5.0/5 ("very difficult"), with review-report quality rated 4.0/5, averaging ~2.0 reviewers and ~2.0 rounds. This is a single data point, not a stable acceptance-rate figure. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [148/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -189,6 +189,8 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+**Reported about the process (not an acceptance rate):** SciRev's most recent logged submission for this journal was withdrawn by the author ("drawn back") rather than accepted or rejected; that submitter rated the overall process 4.0/5 ("very good process") but rated manuscript feedback difficulty 5.0/5 ("very difficult"), with review-report quality rated 4.0/5, averaging ~2.0 reviewers and ~2.0 rounds. This is a single data point, not a stable acceptance-rate figure.
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
