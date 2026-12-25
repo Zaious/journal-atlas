@@ -246,7 +246,7 @@
 
 ### First-hand reports
 
-- year: 2026 | role: author | outcome: desk rejection, transfer | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html | notes: Paper 05 desk rejected 2026-03-18 (ID aa921b23-1944-4d71-a9bc-514237f53756); Paper 13 submitted 2026-05-18, later transferred to Postdigital Science and Education (PSE row dated 2026-07-03; no transfer date given) (same ID f0082e80-6520-4180-8dc6-7b4926b28e3b)
+- year: 2026 | role: author | outcome: desk rejection, transfer | reporter: an author's public submission log | via: public log https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html | notes: one paper desk rejected one day after submission; the other later transferred to Postdigital Science and Education, no transfer date given
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -334,7 +334,7 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 supported and 2 partial of 10 sampled pairs over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
-| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 05 desk rejected 2026-03-18; Paper 13 transferred to Postdigital Science and Education) | Muse (Meta), AI-assisted (maintainer-directed) |
-| 2026-12-17 | Revision per Claude review on PR #26: Paper 13 transfer date corrected — 2026-05-18 is the submission date, no transfer date is given on the log (PSE row dated 2026-07-03); stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added first-hand report via public log (2 submissions: one desk rejected, one transferred to Postdigital Science and Education) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: transfer date corrected — the log gives a submission date and no transfer date; stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; dead link replaced by plain text. | @Zaious (AI-assisted) |

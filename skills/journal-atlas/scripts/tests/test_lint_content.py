@@ -326,7 +326,7 @@ def _reports(*lines: str) -> str:
     return "\n### First-hand reports\n" + "\n".join(lines) + "\n\n### Next section\n"
 
 
-_GOOD = "- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl (public log) | via: public log https://example.org/log | public: yes"
+_GOOD = "- year: 2026 | role: author | outcome: desk rejection | reporter: an author's public submission log | via: public log https://example.org/log | public: yes"
 
 
 def test_well_formed_first_hand_items_pass():
@@ -342,13 +342,13 @@ def test_same_reporter_twice_is_flagged():
 
 
 def test_reporter_compared_without_case_or_at_sign():
-    content = _reports(_GOOD.replace("Frank C. Gahl (public log)", "@FrankG"),
-                       _GOOD.replace("Frank C. Gahl (public log)", "frankg"))
+    content = _reports(_GOOD.replace("an author's public submission log", "@AnnL"),
+                       _GOOD.replace("an author's public submission log", "annl"))
     assert any("2 items" in p for p in lint_content.check_first_hand_items(content))
 
 
 def test_indented_or_free_text_items_are_flagged():
-    content = _reports(_GOOD, "  - submissions: 3", "- Frank Gahl, 2026, desk rejected")
+    content = _reports(_GOOD, "  - submissions: 3", "- Ann Lee, 2026, desk rejected")
     problems = lint_content.check_first_hand_items(content)
     assert len(problems) == 2 and all("not a report line" in p for p in problems)
 
@@ -368,7 +368,7 @@ def test_one_reporter_with_many_submissions_counts_once_toward_the_score():
 
 
 def test_five_reporters_still_reach_the_top_band():
-    items = [_GOOD.replace("Frank C. Gahl (public log)", f"@r{i}") for i in range(5)]
+    items = [_GOOD.replace("an author's public submission log", f"@r{i}") for i in range(5)]
     content = _overall("experiential 5/5 (first-hand reports below)") + _reports(*items)
     assert lint_content.check_experiential_score_backed(content) == []
 
@@ -376,7 +376,7 @@ def test_five_reporters_still_reach_the_top_band():
 
 def test_via_must_be_contributor_or_a_public_log_url():
     content = _reports(_GOOD.replace("public log https://example.org/log", "twitter"),
-                       _GOOD.replace("Frank C. Gahl (public log)", "@x").replace(
+                       _GOOD.replace("an author's public submission log", "@x").replace(
                            "public log https://example.org/log", "public log (no link)"))
     problems = lint_content.check_first_hand_items(content)
     assert len(problems) == 2 and all("via must be" in p for p in problems)
@@ -384,13 +384,35 @@ def test_via_must_be_contributor_or_a_public_log_url():
 
 def test_first_hand_kinds_tell_contributor_from_public_log():
     from fit_score import first_hand_kinds, has_first_hand_report
-    contributor = _GOOD.replace("Frank C. Gahl (public log)", "@x").replace(
+    contributor = _GOOD.replace("an author's public submission log", "@x").replace(
         "public log https://example.org/log", "contributor")
     assert first_hand_kinds(_reports(_GOOD)) == {"public_log"}
     assert first_hand_kinds(_reports(_GOOD, contributor)) == {"public_log", "contributor"}
     assert first_hand_kinds("Desk reject in 6 days (personal experience 2026).") == {"contributor"}
     # A line without a valid via is not counted anywhere; the lint flags it.
     assert not has_first_hand_report(_reports(_GOOD.replace("public log https://example.org/log", "twitter")))
+
+
+def test_a_public_log_is_reported_without_name_number_or_open_outcome():
+    def problems(**swap):
+        line = _GOOD
+        for old, new in swap.values():
+            line = line.replace(old, new)
+        return lint_content.check_first_hand_items(_reports(line))
+
+    assert problems() == []
+    assert "do not name" in problems(a=("an author's public submission log", "Ann Lee"))[0]
+    assert "no decision yet" in problems(a=("desk rejection", "desk rejection; under review"))[0]
+    assert "manuscript number" in problems(a=("public: yes", "public: yes | notes: SYNT-D-26-01234"))[0]
+    # A contributor may use a handle, and an address may hold a number of that shape.
+    assert problems(a=("an author's public submission log", "@x"), b=("public log https://example.org/log", "contributor")) == []
+    assert problems(a=("example.org/log", "example.org/SYNT-D-26-01234")) == []
+
+
+def test_two_public_logs_are_two_reporters():
+    content = _reports(_GOOD, _GOOD.replace("example.org", "example.net"))
+    assert lint_content.check_first_hand_items(content) == []
+
 
 # --- Check 8: editorial statements on their own 0-4 scale
 

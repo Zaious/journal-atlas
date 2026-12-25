@@ -271,7 +271,9 @@ raise the experiential score.
 > with the year. One reporter is one line: several submissions go in
 > `submissions: N`. `via` is `contributor` when the reporter writes it
 > here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. `outcome` is `reviewed` for a reviewer; a reporter who
+> author keeps in public; then `reporter` is `an author's public submission
+> log`, never the name, with no manuscript number and no paper still
+> under review. `outcome` is `reviewed` for a reviewer; a reporter who
 > gives no name is `anonymous` with the date. More detail goes in further `| key: value`
 > fields on the same line.
 

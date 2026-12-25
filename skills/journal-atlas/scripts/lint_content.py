@@ -38,7 +38,9 @@ Checks:
      reporters, so one person's ten submissions are n=1, not n=10. `via` is
      `contributor` or `public log <URL>`. A report that cannot inform the
      choice of venue (a bare publication announcement, a withdrawal or
-     retirement by the author) is not written.
+     retirement by the author) is not written. The author of a public log is
+     not named, no manuscript number is given, and a paper that has no
+     decision yet is left out: its review may be anonymous.
   8. **Editorial statements score on its own 0-4 scale.** What an editor
      says is not what a journal does, so the score of `### Editorial
      Statements` stops at 4 and is written as N/4, never N/5.
@@ -394,6 +396,10 @@ NO_VENUE_SIGNAL = re.compile(
     re.IGNORECASE)
 
 
+# "TECHIS-D-26-02486", "SYNT-26-1869": the number a submission system gives a paper.
+MANUSCRIPT_ID = re.compile(r"\b[A-Z]{2,8}-(?:D-)?(?:20)?\d\d-\d{4,6}\b")
+
+
 def check_first_hand_items(content: str) -> list[str]:
     """Each first-hand report is one line with the six fields, one per reporter.
 
@@ -426,17 +432,28 @@ def check_first_hand_items(content: str) -> list[str]:
                 "submission (a publication announcement, a withdrawal or retirement by the author). A report "
                 "goes in only if it can inform the choice of venue; leave it out and mark the ledger row "
                 "'not used: <reason>'.")
+        if (fit_score.via_kind(fields.get("via")) == "public_log" and
+                fit_score.reporter_key(fields.get("reporter", "")) not in ("", "anonymous", fit_score.UNNAMED_REPORTER)):
+            problems.append(
+                f"First-hand reports: do not name the author of a public log beside a submission. Write "
+                f"'reporter: {fit_score.UNNAMED_REPORTER}' and keep the link in `via`.")
+        if fit_score.OPEN_OUTCOME.search(fields.get("outcome", "")):
+            problems.append(
+                f"First-hand reports: outcome {fields['outcome'][:60]!r} includes a paper that has no decision "
+                "yet. Its review may be anonymous; report it once it is decided.")
         n = fields.get("submissions")
         if n is not None and not re.fullmatch(r"[1-9]\d*", n):
             problems.append(f"First-hand reports: submissions must be a whole number, got {n!r}.")
         if fields.get("reporter"):
-            key = fit_score.reporter_key(fields["reporter"])
+            key = fit_score.reporter_of(fields)
             seen[key] = seen.get(key, 0) + 1
     for key, count in seen.items():
         if count > 1:
             problems.append(
                 f"First-hand reports: reporter {key!r} has {count} items. One reporter is one item: put the "
                 "number of submissions in '| submissions: N' and the decisions in 'outcome'.")
+    for found in sorted(set(MANUSCRIPT_ID.findall(re.sub(r"https?://\S+", "", content)))):
+        problems.append(f"manuscript number {found!r}: it identifies one paper to its reviewers; leave it out.")
     return problems
 
 

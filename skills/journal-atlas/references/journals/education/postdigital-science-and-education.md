@@ -320,7 +320,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
-| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, transferred in 2026-07-03, retired 2026-07-05) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added first-hand report via public log (1 submission) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Removed the First-hand reports line: it records a transfer in followed by the author retiring the paper two days later, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |

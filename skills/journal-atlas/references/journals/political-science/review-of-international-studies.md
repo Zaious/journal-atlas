@@ -251,7 +251,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### First-hand reports
 
-- year: 2026 | role: author | outcome: rejected with comments | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/09_verification_attribution_credibility.html | public: yes | submissions: 2 | verified: no | notes: same paper both times; submitted 2026-03-19 (RIS-2026-0183), rejected with comments 2026-03-23; submitted again 2026-03-25 (ID 269855889), rejected with comments, decision date not given
+- year: 2026 | role: author | outcome: rejected with comments | reporter: an author's public submission log | via: public log https://frankgahl.com/research_portfolio/09_verification_attribution_credibility.html | public: yes | submissions: 2 | verified: no | notes: same paper both times; rejected with comments 4 days after submission; submitted again, rejected with comments, decision date not given
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -356,6 +356,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
-| 2026-12-17 | Added first-hand report via public log (Frank C. Gahl, 2 submissions of one paper, both rejected with comments); banner and signal note updated | AI-assisted (maintainer-directed) |
+| 2026-12-17 | Added first-hand report via public log (2 submissions of one paper, both rejected with comments); banner and signal note updated | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |

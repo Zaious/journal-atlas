@@ -23,7 +23,13 @@ from it. This checks the two against each other:
     not counted and no report line is expected for it: the source records the
     submission but says nothing a reader could use to choose a venue (a
     publication announcement, a withdrawal by the author). The reason may not
-    be empty. When to use it is in research-inbox/README.md ("Rows not used").
+    be empty. When to use it is in research-inbox/README.md ("Rows not used");
+  * a row whose outcome is still open ("under review", "under consideration",
+    "submitted") is not counted either: an entry reports decisions, and does
+    not point to a paper that is still in anonymous review.
+
+An entry does not name the author of a public log. Its report line is matched
+to the ledger by the log's host.
 
 Exit 0 when consistent, 1 otherwise.
 
@@ -145,9 +151,15 @@ def check(inbox: Path = INBOX, journals: Path = JOURNALS, strict: bool = False) 
     ledger_count = Counter(
         (fit_score.reporter_key(r["reporter"]), r["entry"])
         for r in rows if r["entry"] and r["reporter"] and not r["_same_as"] and not r["_not_used"]
+        and not fit_score.OPEN_OUTCOME.search(r["outcome"])
     )
+    by_log = {fit_score.reporter_of({"reporter": fit_score.UNNAMED_REPORTER, "via": r["source_url"]}):
+              fit_score.reporter_key(r["reporter"]) for r in rows if r["reporter"]}
     reporters = {fit_score.reporter_key(r["reporter"]) for r in rows if r["reporter"]}
     reports = entry_reports(journals)
+    for items in reports.values():
+        for item in items:
+            item["reporter"] = by_log.get(item.get("reporter", ""), item.get("reporter", ""))
 
     pending: list[str] = []
     for entry, items in sorted(reports.items()):

@@ -352,7 +352,7 @@
 | 2026-12-16 | Pilot batch 1 bake-in: APA n=13 re-verified unchanged 2026-12-16, staleness note added (latest report Oct 2023); LetPub count of 2 verified at the direct source 2026-12-16; experiential signal_quality 1/5 unchanged (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — APA n=13, stale, no other corroborating source; LetPub wording shortened in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added Editorial Statements (2/4), AI policy split journal/publisher (journal page silent; publisher default only) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
-| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, withdrawn by author, index-only, see First-hand reports note) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added first-hand report via public log (1 submission) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Removed the First-hand reports line: it records a withdrawal by the author, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed. | @Zaious (AI-assisted) |
