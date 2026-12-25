@@ -71,6 +71,39 @@ def test_open_access_that_is_wanted_reaches_the_card():
     assert card("american-journal-of-public-health", oa_required=True)["wants_open_access"] is True
 
 
+# ---------- Later than its score ----------
+
+def placed(name, score, narrow=0, waiver=False):
+    return fit_score.JournalScore(path=Path(name), name=name, score=score, narrow_match=narrow, needs_waiver=waiver,
+                                  submission_languages=["English"], dimension_scores={"topic_density": score})
+
+
+@pytest.mark.parametrize("js, earlier, said", [
+    (placed("part", 33.2, 1), [placed("whole", 12.6)], True),
+    (placed("part", 9.0, 1), [placed("whole", 12.6)], False),                   # its score alone puts it there
+    (placed("part", 33.2, 1), [placed("other part", 40.0, 1)], False),          # so does every venue of the list
+    (placed("least", 20.0, 2), [placed("part", 40.0, 1)], False),
+    (placed("least", 50.0, 2), [placed("part", 40.0, 1)], True),
+    (placed("first", 33.2, 1), [], False),
+    (placed("whole", 33.2), [placed("whole too", 40.0)], False),
+    (placed("part", 47.0, 1, waiver=True), [placed("affordable", 12.6)], False),  # the waiver is the reason
+    (placed("part", 47.0, 1, waiver=True), [placed("whole", 30.0, waiver=True)], True),
+])
+def test_a_card_says_when_matching_part_of_the_topics_moved_it_back(js, earlier, said):
+    assert main.moved_back_for_topics(Paper(topics=["a", "b"]), js, earlier) is said
+
+
+def test_the_reason_reaches_the_card_of_a_real_search(monkeypatch):
+    topics = ["Artificial Intelligence in Education", "Educational Technology and Pedagogy"]
+    got = list(cards(monkeypatch, Fake({**COMPLETE, "topics": topics, "budget_amount": 0})).values())
+    assert all(isinstance(c["partial_topics"], bool) for c in got)
+    # Out of the order of the scores, with the same fee answer: the card has to say why.
+    for i, c in enumerate(got):
+        if c["partial_topics"]:
+            assert any(e["score"] < c["score"] for e in got[:i]), c["name"]
+    assert any(c["partial_topics"] for c in got), [(c["name"], c["score"]) for c in got]
+
+
 # ---------- Above the list ----------
 
 def venue(name, strengths, score=50.0, languages=("English",), ruled_out=None):

@@ -677,7 +677,18 @@ def build_evidence_card(path: Path) -> dict:
     }
 
 
-def candidate_card(paper: fit_score.Paper, js: fit_score.JournalScore, tied_with: int) -> dict:
+def moved_back_for_topics(paper: fit_score.Paper, js: fit_score.JournalScore,
+                          earlier: list[fit_score.JournalScore]) -> bool:
+    """Whether one of the `earlier` venues is before this one only because this
+    one matches part of the topics (fit_score.narrow_match()). A list in which
+    every venue matches part of them has nothing to explain."""
+    return any(e.narrow_match < js.narrow_match
+               and fit_score.ranking_key(paper, replace(js, narrow_match=e.narrow_match)) < fit_score.ranking_key(paper, e)
+               for e in earlier)
+
+
+def candidate_card(paper: fit_score.Paper, js: fit_score.JournalScore, tied_with: int,
+                   earlier: list[fit_score.JournalScore] | None = None) -> dict:
     return {
         "name": js.name, "score": round(js.score, 1),
         "coverage": fit_score.score_coverage(js.dimension_scores, fit_score.DEFAULT_WEIGHTS),
@@ -688,6 +699,7 @@ def candidate_card(paper: fit_score.Paper, js: fit_score.JournalScore, tied_with
         # On the subscription route the paper is free and not open access.
         "wants_open_access": paper.oa_required,
         "needs_waiver": js.needs_waiver,
+        "partial_topics": moved_back_for_topics(paper, js, earlier or []),
         "warnings": explain.reader_warnings(paper, _entry_at(js.path), js),
     }
 
@@ -1015,7 +1027,10 @@ async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> 
     def screen_and_describe() -> tuple[Screening, list[dict], str]:
         found = screen(paper, venue_type, req.start)
         ties = tie_sizes(found.candidates)
-        cards = [candidate_card(paper, c, ties.get(c.name, 1) - 1) for c in found.candidates]
+        cards = [candidate_card(paper, c, ties.get(c.name, 1) - 1, [
+            # A direction lists the journals first and then the conferences, each in its own order.
+            e for e in found.candidates[:i] if req.start != "direction" or _venue_type_of(e.path) == _venue_type_of(c.path)])
+            for i, c in enumerate(found.candidates)]
         prompt = (build_synthesis_prompt(with_conditions(freeform_text, req.conditions), paper, found.candidates,
                                          reading, found.fallbacks, req.language, req.start, found.notes)
                   if found.candidates else "")

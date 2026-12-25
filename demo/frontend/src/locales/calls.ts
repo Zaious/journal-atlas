@@ -430,14 +430,19 @@ export function aiAnswer(t: CallsText, { ai_text, ai_notice }: Pick<Terms, "ai_t
   return t.aiNoVerdict;
 }
 
-/** The fee in the closed card: the answer of the calls page, and why a venue that needs a waiver comes later. */
-export function feeLine(fee: Terms["fee"], wantsOpenAccess: boolean, needsWaiver: boolean, lang: Lang): string {
+/** The fee in the closed card: the answer of the calls page, and why a venue comes later than its score: it needs a waiver, or matches part of the topics. */
+export function feeLine(fee: Terms["fee"], wantsOpenAccess: boolean, later: { waiver: boolean; topics: boolean }, lang: Lang): string {
   const optional = wantsOpenAccess && fee.route === "subscription";
   const cost = !optional
     ? CALLS[lang].feeVerdict(fee)
     : lang === "en"
       ? `Open access: ${fee.open_access ?? "price unknown"}`
       : `開放近用：${fee.open_access ? zhMoney(fee.open_access) : "價格不明"}`;
-  if (!needsWaiver) return cost;
-  return lang === "en" ? `${cost}; listed later because you would need a waiver, an agreement or an exemption` : `${cost}，要有減免、學校協議或豁免才付得起，所以排在後面`;
+  if (!later.waiver && !later.topics) return cost;
+  if (lang === "en") {
+    const why = [later.waiver && "you would need a waiver, an agreement or an exemption", later.topics && "it matches only part of your topics"];
+    return `${cost}; listed later because ${why.filter(Boolean).join(", and because ")}`;
+  }
+  if (!later.waiver) return `${cost}；只符合部分主題，所以排在後面`;
+  return `${cost}，要有減免、學校協議或豁免才付得起，${later.topics ? "也只符合部分主題，" : ""}所以排在後面`;
 }
