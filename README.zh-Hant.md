@@ -469,7 +469,7 @@ Journal Atlas 立基於 20 年期刊推薦器的傳統，從 JANE（2007）到 B
 Journal Atlas 採**雙 libre/open 授權**模式：
 
 - **內容**（Markdown 檔、期刊條目、文件、模板）—— [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)（CC BY-SA 4.0）—— 與 Wikipedia 採用相同的 copyleft 授權。
-- **程式碼**（`skills/journal-atlas/scripts/` 下所有檔案）—— [MIT License](LICENSE-CODE)
+- **程式碼**（`skills/journal-atlas/scripts/`，以及 `demo/` 裡的網站與後端）—— [MIT License](LICENSE-CODE)。`demo/` 裡的圖片和知識庫資料仍採 CC BY-SA 4.0。
 
 **所有使用都必須保留 attribution。** 偏好引用格式見 [CITATION.cff](CITATION.cff)，完整作者清單見 [AUTHORS.md](AUTHORS.md)。
 

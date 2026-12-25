@@ -487,7 +487,7 @@ See [INSPIRATION.md](INSPIRATION.md) for a full list of tools, papers, and conce
 Journal Atlas uses a **dual libre/open-license** model:
 
 - **Content** (Markdown files, journal entries, documentation, templates) — [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0) — the same copyleft license used by Wikipedia.
-- **Code** (everything under `skills/journal-atlas/scripts/`) — [MIT License](LICENSE-CODE)
+- **Code** (`skills/journal-atlas/scripts/`, and the website and its back end in `demo/`) — [MIT License](LICENSE-CODE). Pictures and knowledge base data inside `demo/` stay under CC BY-SA 4.0.
 
 **Attribution is required for all uses.** See [CITATION.cff](CITATION.cff) for the preferred citation format and [AUTHORS.md](AUTHORS.md) for the full credits.
 

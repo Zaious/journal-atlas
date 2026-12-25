@@ -170,6 +170,7 @@ them in new fields added on 11-23. The eight days after that changed it more:
 | 12-25 | 21 education journals; AI rules, fees, length limits, calls and deadlines read again, and more than 400 older entries corrected or brought up to date | 893 |
 | 12-25 | The ranking reads the forms of a word as one, counts submission fees and page charges, and among venues on the subject puts those that fit the budget first; it warns when the entries hardly cover a subject | 893 |
 | 12-25 | 24 medical journals. Which journals to add was taken from the journal profiles of [MedSci Skills](https://github.com/Aperivue/medsci-skills) (MIT); the facts come from the pages each entry cites | 917 |
+| 12-25 | The website and its back end (`demo/`) are released under the MIT licence, like the scripts; entries stay under CC BY-SA 4.0 | 917 |
 
 The new entries were written the same way as before: an AI reads the venue's own
 pages and cites them, and what it cannot find stays blank. No person has checked

@@ -2,9 +2,16 @@ MIT License — Code Components Only
 
 Copyright (c) 2026 Meng-Han Lee (Zaious) and the ChronicleCore AI Agent Team.
 
-This MIT License applies ONLY to the code in the scripts/ directory.
-The content of this repository (Markdown files, journal entries, documentation,
-templates) is licensed separately under CC BY-SA 4.0. See LICENSE for details.
+This MIT License applies to the program code of this repository:
+
+  - skills/journal-atlas/scripts/  (the scripts and their tests)
+  - demo/                          (the website and its back end, with their
+                                   tests, build files and configuration)
+
+It does not apply to content: Markdown files, journal entries, documentation,
+templates, and, inside demo/, the pictures and the data files that hold
+knowledge base content (demo/backend/*.json, demo/frontend/src/sample/).
+Content is licensed under CC BY-SA 4.0. See LICENSE for details.
 
 ================================================================================
 
