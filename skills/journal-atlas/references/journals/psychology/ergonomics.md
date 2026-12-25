@@ -84,7 +84,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20 |
 
@@ -170,7 +170,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** The official aims & scope explicitly welcomes theoretical and applied research across physical, cognitive, organisational and environmental ergonomics (original theoretical and applied submissions). There is also an ongoing special issue "Evolution of Human Factors and Ergonomics in AI-Driven New Scenarios" (think.taylorandfrancis.com/special_issues/62460; the page content could not be fetched directly to confirm the call details and deadline, and its existence is confirmed only from the search result title).
+- **Framing requirement noted by AI research:** The official aims & scope explicitly welcomes theoretical and applied research across physical, cognitive, organisational and environmental ergonomics (original theoretical and applied submissions). There is also a special-issue call, "Evolution of Human Factors and Ergonomics in AI-Driven New Scenarios". Its page gives two dates and does not say how they relate: a submission deadline of 30 November 2026, which has passed, and a manuscript deadline of 28 February 2027; ask the guest editors which one applies ([source](https://callforpapers.taylorandfrancis.com/special_issues/62460/), read 2026-12-25).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -222,7 +222,7 @@
 - **whether ai_policy is specific to the journal Ergonomics (vs general T&F policy)**: taylorandfrancis.com/our-policies/ai-policy/ is a group-level page that returned 403, so the terms could not be fetched directly to confirm, and no separate Ergonomics journal page overriding or annotating the policy was found
 - **experiential.desk_reject_pct**: The journal's SciRev page has 0 reviews, LetPub provides no specific rejection rate figure, and Chinese forum (小木虫 (Muchong)) search results matched only threads on Applied Ergonomics (Elsevier, a different journal) and International Journal of Industrial Ergonomics; no specific discussion of the rejection rate of Ergonomics (T&F, ISSN 0014-0139) itself was found
 - **experiential.reviewer_culture**: No specific first-hand forum post on this journal's reviewer culture/style was found (小木虫 (Muchong) search results all matched the neighboring but different journals Applied Ergonomics / International Journal of Industrial Ergonomics; the Reddit r/AskAcademia search matched no relevant thread; the 知乎 (Zhihu) search also matched no discussion dedicated to this journal)
-- **positioning.accepts_now special issue details**: The think.taylorandfrancis.com special issue page returned 403; only the search result title confirms that the special issue "Evolution of Human Factors and Ergonomics in AI-Driven New Scenarios" exists, and the scope of the call, deadline and method preference details could not be confirmed
+- **positioning.accepts_now special issue details**: the scope and method preferences of the special issue "Evolution of Human Factors and Ergonomics in AI-Driven New Scenarios" were not recorded; its page was read on 2026-12-25 for the dates only
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 (Muchong) muchong.com: the search 'Ergonomics journal submission/review' matched only threads on the neighboring journals Applied Ergonomics (Elsevier) and International Journal of Industrial Ergonomics; no first-hand submission discussion dedicated to this journal (T&F, ISSN 0014-0139) was found
@@ -271,3 +271,5 @@
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript; open access model. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issue call: the two dates on the call page recorded. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |

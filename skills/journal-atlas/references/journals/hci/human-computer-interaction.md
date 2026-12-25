@@ -78,9 +78,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
-| **Explicit permission gate?** | No pre-use approval required — conditional/disclosure-based: AI permitted for idea generation, language polishing, literature search/coding support if disclosed (tool name, version, purpose); prohibited for generating/manipulating research data, images, or figures; AI cannot be listed as author |
-| **Leniency (1-5)** | 4 (broad disclosure-based allowance for non-data/non-authorship uses, offset by firm categorical prohibitions — not a strict case-by-case permission gate, but not unconditional either) |
-| **Summary** | Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author; authors must clearly acknowledge within the article any use of generative AI tools ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
+| **Explicit permission gate?** | No gate found. Publisher-wide rule (Taylor & Francis), in two parts: generative AI may not be used to draft any part of the manuscript, not even a first draft; language editing, translation and other supporting uses are allowed with a mandatory disclosure statement ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
+| **Summary** | Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author; authors must clearly acknowledge within the article any use of generative AI tools ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18). It may not be used to create or alter research results, clinical samples or diagnostic images ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -276,3 +276,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
