@@ -44,6 +44,7 @@ from enrich_methodology_evidence import (  # noqa: E402 - reuse, don't reimpleme
     METHODOLOGY_KEYWORDS, SENSITIVE_KEYWORDS, MIN_SAMPLE_FOR_CORRECTION,
     find_section, parse_table_row, insert_changelog_row,
 )
+from report_io import load_report, save_report  # noqa: E402
 
 SKILL_ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", ".."))
 REPORT_PATH = os.path.join(SKILL_ROOT, "references", "_soft_metadata_drafts", "_cite_uncited_report.json")
@@ -219,7 +220,7 @@ def main() -> None:
     if args.write:
         if not os.path.exists(REPORT_PATH):
             ap.error(f"no report at {REPORT_PATH} — run --dry-run first")
-        apply_results(json.load(open(REPORT_PATH, encoding="utf-8")))
+        apply_results(load_report(REPORT_PATH))
         return
 
     # Only files that actually have a contentless high score in a row this
@@ -243,7 +244,7 @@ def main() -> None:
     downs = sum(len([a for a in r.get("actions", []) if a["action"] == "DOWNGRADE"]) for r in results)
     print(f"\n=== {len(targets)} files | {cites} citations | {downs} downgrades | "
           f"{len([r for r in results if 'skip' in r])} skipped ===", file=sys.stderr)
-    json.dump(results, open(REPORT_PATH, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    save_report(REPORT_PATH, results)
     print(f"Report -> {REPORT_PATH}", file=sys.stderr)
 
 

@@ -1,6 +1,6 @@
 [
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-interactions.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/acm-interactions.md",
   "name": "ACM Interactions",
   "identity_check": "WO2 草稿 ISSN 1558-3449 與現有檔案 Identity 表的 ISSN (Online) 1558-3449 完全相符，兩者確為同一份持續發行的刊物，WO2 內容可套用。",
   "changes": [
@@ -24,7 +24,7 @@
   "summary": "識別確認通過（ISSN 相符），本次僅提出 1 項變更：Preprint Policy 表「Under review」列原為 *(pending)* 佔位符，依 WO2 找到的 ACM 全站預印本政策（可張貼投稿/審稿中版本至 arXiv 等，無禁運期）予以填入；其餘 in-scope 欄位（Metrics 的 Acceptance/Desk Rejection Rate、Review Cycle 的 first review/acceptance total、Peer Review Type、AI Policy 全欄、Preprint 其餘三列）皆已有實質內容或 WO2 對應欄位為 null（無資料可填），故不變動。另標記 1 項衝突：WO2 指出 ACM 已於 2026年1月起將旗下雜誌（含 Interactions）全面轉為開放取用，這與現有 Preprint>Version of Record 及 Open Access>Model 所述的『需付費 ACM Open 才開放』/『Hybrid』模式有實質矛盾，因涉及 out-of-scope 的 Open Access 區塊且屬重大時效性變更，故列入 conflicts 交由人工查證，不逕自覆寫。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-transactions-on-computer-human-interaction.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/acm-transactions-on-computer-human-interaction.md",
   "name": "ACM Transactions on Computer-Human Interaction (TOCHI)",
   "identity_check": "WO2 draft的ISSN(1073-0516)與既有檔案Identity表的ISSN (Print)完全相符,name欄位也是同一刊名(TOCHI),無改名情形,確認為同一份持續出版品,WO2內容適用。",
   "changes": [],
@@ -39,7 +39,7 @@
   "summary": "身分確認通過(ISSN相符、無改名),但逐項核對後未發現可套用的填補:Metrics的Acceptance Rate與Desk Rejection Rate雖是空白佔位符,WO2的experiential欄位(review_time_months/desk_reject_pct/acceptance_note/reviewer_culture)全為null(SciRev零則評論、各中英論壇均無第一手資料),故無資料可填;Review Cycle Time四列同理,WO2完全沒有審稿週期的實測數字;Peer Review的Type、AI Policy各列、Preprint Policy各列在既有檔案中皆已有實質內容(非佔位符),依規則不得覆蓋。因此本次changes為空清單,僅將Preprint Policy「Under review」一列的措辭落差(既有寫「不得更新」vs. WO2引述原文為「僅鼓勵、非強制」)列為1則衝突供人工複核。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\acm-transactions-on-interactive-intelligent-systems.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/acm-transactions-on-interactive-intelligent-systems.md",
   "name": "ACM Transactions on Interactive Intelligent Systems (TiiS)",
   "identity_check": "WO2 draft的 ISSN「2160-6455」與既有檔案 Identity 表的 ISSN (Print) 完全相符，name 欄位「ACM Transactions on Interactive Intelligent Systems (TiiS)」與既有標題也一致，非改名/前身情況，可視為同一份連續出版品，WO2 內容可正常套用審查。",
   "changes": [],
@@ -66,7 +66,7 @@
   "summary": "身分核對通過（ISSN 與名稱一致），但本次審閱沒有提出任何可套用的填補：範圍內的可填空白欄位（Metrics 的 Acceptance Rate / Desk Rejection Rate、Review Cycle Time 四列）在 WO2 draft 中對應數值全為 null（experiential.review_time_months / desk_reject_pct / acceptance_note 均查無資料），故無法填補；AI Policy 各列在既有檔案中已有具體政策描述（非裸佔位），依規則不予覆蓋；Preprint Policy 各列同樣已有實質內容。共標記 3 筆衝突供人工核實：Peer Review Type 與 Preprint「Under review」列，既有描述為「ACM 預設」，但 WO2 找到具體、帶日期的期刊專屬政策變更（2025-07-01 起改雙盲），屬矛盾而非單純補充；另一筆是 WO2 的 positioning（收稿定位）發現觸及 Soft Metadata 主觀章節，依規則不得直接編輯，僅供人工參考（且該內容其實已由先前的自動化流程以 AI-Research Notes 附錄形式記錄在檔案中）。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\archives-of-clinical-neuropsychology.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/archives-of-clinical-neuropsychology.md",
   "name": "Archives of Clinical Neuropsychology",
   "identity_check": "WO2 draft的 ISSN (0887-6177) 與既有檔案 Identity 表的 ISSN (Print) 完全相符，name 欄位亦完全一致（無更名情形），確認為同一份持續發行的期刊，WO2 內容適用。",
   "changes": [],
@@ -87,7 +87,7 @@
   "summary": "比對確認WO2 draft與既有條目為同一期刊（ISSN 0887-6177相符，無更名疑慮），適用WO2內容。範圍內欄位（Metrics接受率/退稿率、Review Cycle Time四列、Peer Review Type、AI Policy各列、Preprint Policy各列）逐一檢視後：Metrics接受率/退稿率與Review Cycle Time雖為佔位符，但WO2本身該部分（experiential）全為null、查無資料，無可填內容；Peer Review Type、AI Policy、Preprint Policy在既有檔案中皆已有具體實質內容（非裸佔位符），依規則不可覆蓋。故本次不提出任何欄位變更（changes: []），僅標記2項供人工覆核的衝突：一是AI Policy寬容度與許可門檻判讀的實質分歧，二是WO2一項觸及範圍外主觀章節（Framing Requirements）的補充定位發現（該發現內容已存在於檔案的AI-Research Notes區塊）。</summary>\n"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ai-and-society.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/ai-and-society.md",
   "name": "AI & Society",
   "identity_check": "ISSN 完全相符（Print 0951-5666，WO2 draft 亦為 0951-5666），WO2 draft 的 name 欄本身即已標明現行完整刊名「AI & Society (AI & SOCIETY: Knowledge, Culture and Communication)」，與現有檔案標題一致，無改名/沿革疑慮，屬同一份連續出版品，WO2 內容可適用。",
   "changes": [],
@@ -103,7 +103,7 @@
  },
  {
   "name": "ACM Transactions on Accessible Computing (TACCESS)",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-transactions-on-accessible-computing.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/acm-transactions-on-accessible-computing.md",
   "identity_check": "WO2 草稿 ISSN(1936-7228)與既有檔案 Identity 表格的 ISSN (Print) 完全一致,期刊名稱亦相同(ACM TACCESS),無更名註記,確認為同一連續出版品,WO2 內容可適用。",
   "changes": [],
   "conflicts": [
@@ -123,7 +123,7 @@
   "summary": "本次比對未發現任何可直接套用的填補:Metrics(Acceptance Rate/Desk Rejection Rate)與 Review Cycle Time 各列雖為佔位符,但 WO2 對應欄位(experiential.review_time_months、desk_reject_pct)皆為 null,無實際數據可填;Peer Review > Type 既有內容(single-blind,推定)與 WO2 推定結論一致,且既有欄位已非空白,不予變更;Policies > AI Policy 與 Preprint Policy 各列既有檔案皆已有具體實質內容,非裸佔位符,依規則不可覆蓋。因此 changes 為空。另標記兩項供人工複核的衝突:(1) AI Policy 中「是否需揭露 AI 撰寫」既有描述與 WO2 描述方向相反;(2) WO2 提及 ACM 已於 2026-01-01 全面轉為 Open Access 出版社,可能與既有 Hybrid OA 描述牴觸,但此欄位本屬本次任務排除範圍,故僅記錄供後續人工評估、未提議編輯。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\annual-review-of-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/annual-review-of-psychology.md",
   "name": "Annual Review of Psychology",
   "identity_check": "WO2 draft的 issn 欄位為 \"0066-4308\"，與既有檔案 Identity 表的 ISSN (Print) 0066-4308 完全相符，name 也一致（無改名情形），確認為同一份持續出版品，WO2 內容適用。",
   "changes": [],
@@ -138,7 +138,7 @@
   "summary": "此檔案的 Metrics（Acceptance Rate、Desk Rejection Rate）與 Review Cycle Time 四列雖為典型佔位符（*(fill manually...)*），但 WO2 draft 對應的 experiential 欄位（review_time_months、desk_reject_pct、acceptance_note、reviewer_culture）全部為 null，無可填資料；Preprint Policy 各列與 Peer Review > Type 均已有具體內容（非佔位符），依規則不得覆蓋，且與 WO2 內容為「補充細節」而非「矛盾」，故不提出變更。唯一屬於實質分歧的是 AI Policy 的 Leniency 分數與 gate 描述（既有 3/disclosure-based vs WO2 2/conditional），已列入 conflicts 供人工覆核；值得注意的是，此檔案的 Changelog 與 Soft Metadata 已顯示先前曾執行過同一份 WO2 draft 的補充合併（2026-07-13），故本次比對結果為 changes: [] 並不意外。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\applied-cognitive-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/applied-cognitive-psychology.md",
   "name": "Applied Cognitive Psychology",
   "identity_check": "WO2 draft的 ISSN(0888-4080)與 name(Applied Cognitive Psychology)均與既有檔案 Identity 表完全一致,無更名註記,確認為同一份持續出版的期刊,WO2 內容可套用。",
   "changes": [
@@ -161,7 +161,7 @@
   "summary": "提出 2 筆變更,均為 Review Cycle Time 表中原本標示 *(fill manually)* 的空白列(Time to first review、Time to acceptance total),以 WO2 的 SciRev 單筆(n=1)自陳審稿時間填入並於 Notes 欄註明樣本極小、不具代表性,信心度標為 low。Acceptance Rate/Desk Rejection Rate 因 WO2 無對應數據(desk_reject_pct 為 null,亦無 acceptance rate),未提出變更。Peer Review > Type、AI Policy、Preprint Policy 三處既有內容皆非佔位符(已有具體描述),且與 WO2 findings 語意一致(雙盲審 vs 雙向匿名審查為同義措辭;AI 政策皆指向同一份 Wiley 通用政策 PDF;預印本政策內容與既有 12 個月禁運期一致),依規則不予更動,亦未構成需要記錄的實質衝突,故 conflicts 為空。另外,WO2 的 positioning/experiential 定性發現(如真實情境認知心理學定位、SARMAC 審稿文化等)其實已於此檔案先前的「AI-Research Notes (WO2 supplement, 2026-07-13)」附註段落中完整收錄,屬於既有紀錄,故本次不再重複提出。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\british-journal-of-educational-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/british-journal-of-educational-psychology.md",
   "name": "British Journal of Educational Psychology",
   "identity_check": "WO2 draft的 issn 為 0007-0998，與既有檔案 Identity 表中 ISSN (Print) 0007-0998 完全一致，name 欄位亦與目標期刊名稱相同，無改名註記爭議，確認為同一份連續出版品，WO2 內容可正常套用。",
   "changes": [],
@@ -169,7 +169,7 @@
   "summary": "既有檔案已在 2026-07-13 經歷過一次 WO2 補充合併（Changelog 與 Soft Metadata > AI-Research Notes 小節可見），本次檢視的所有 in-scope 欄位（Metrics 的 Acceptance Rate / Desk Rejection Rate、Review Cycle Time 四列、Peer Review > Type、AI Policy 全列、Preprint Policy 四列）逐一比對後：凡屬佔位符（Acceptance Rate、Desk Rejection Rate、Review Cycle Time 四列皆為 *(fill manually)*）者，WO2 的 experiential.review_time_months / desk_reject_pct / acceptance_note 均為 null，並無實際數據可填；凡 WO2 確有資料者（Peer Review Type、AI Policy、Preprint Policy），既有欄位皆已有具體實質內容（非佔位符），且與 WO2 的敘述在事實上一致（僅是來源出處或措辭細節不同，非矛盾），依規則不得覆蓋既有已填內容，故本次不提出任何欄位變更；亦未發現符合「既有內容 vs WO2 內容實質矛盾」定義的衝突，故 changes 與 conflicts 皆為空。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-transactions-on-human-robot-interaction.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/acm-transactions-on-human-robot-interaction.md",
   "name": "ACM Transactions on Human-Robot Interaction (THRI)",
   "identity_check": "WO2 draft 的 ISSN「2573-9522」與既有檔案 Identity 表的 ISSN (Online) 完全一致,WO2 name 欄位「ACM Transactions on Human-Robot Interaction (THRI)」與現行刊名及既有檔案的更名註記(2012 年創刊為 Journal of Human-Robot Interaction,2018 年更名 TOHRI)無矛盾,確認為同一連續出版品,WO2 內容可適用。",
   "changes": [],
@@ -202,7 +202,7 @@
   "summary": "本次比對後未提出任何 changes:Metrics 的 Acceptance Rate / Desk Rejection Rate / Review Cycle Time 四列雖是空白 placeholder,但 WO2 對這些精確欄位本身也是 null(無實證數據),沒有可套用的具體答案;AI Policy 與既有內容高度吻合(且該 WO2 素材其實已在 2026-07-13 由既有的『AI-Research Notes (WO2 supplement)』章節逐字納入,屬於已處理過的同一批研究成果);Peer Review > Type 與 Preprint Policy > Post-acceptance embargo 兩欄位既有內容已具體(非 placeholder),但與 WO2 引用 THRI/ACM 官方頁面得出的結論有實質矛盾(single-blind vs double-blind;embargo 0-12 個月 vs no embargo),故列為 2 項需人工核覆的衝突,另有 2 項因屬本次範圍外(審稿週期精確定義不符、Soft Metadata 主觀子章節)而僅作補充線索列出,共 0 項變更、4 項衝突/補充提醒。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\alzheimers-and-dementia.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/alzheimers-and-dementia.md",
   "name": "Alzheimer's & Dementia: The Journal of the Alzheimer's Association",
   "identity_check": "WO2 草稿 ISSN \"1552-5260\" 與現有檔案 Identity 表 ISSN (Print) 1552-5260 完全相符,WO2 name 欄位本身即為目標期刊全名(Alzheimer's & Dementia: The Journal of the Alzheimer's Association),無更名或姊妹刊混淆疑慮(WO2 自身也明確區分本刊 ISSN 1552-5260 與姊妹刊 DADM ISSN 2352-8729),確認為同一連續出版品,WO2 內容可套用。",
   "changes": [
@@ -239,7 +239,7 @@
   "summary": "身分確認通過(ISSN 相符、WO2 name 即為本刊全名),故對 Acceptance Rate、Review Cycle Time 之「Time to first decision」與「Time to acceptance (total)」共 3 個原本為裸露 \"*(community estimate)*\" 佔位符的欄位提出低信度、附來源標註的補填;Desk Rejection Rate 因 WO2 明確查無數字(desk_reject_pct: null)故保留原狀未動;Peer Review > Type、AI Policy、Preprint Policy 三區塊因既有內容已非佔位符(已有具體文字)且與 WO2 發現無實質矛盾,依規則不予覆蓋、亦不列為衝突;另有 1 則 WO2 定位性發現(本刊涵蓋 AI/數位健康與 bench-to-bedside 全光譜、強制'Research in Context'摘要格式)因觸及主觀章節(Best Suited For / Framing Requirements)不可直接編輯,列為衝突供人工複核。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\cognitive-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/cognitive-psychology.md",
   "name": "Cognitive Psychology",
   "identity_check": "ISSN 完全吻合(0010-0285),WO2 draft 的 name 欄位亦直接為「Cognitive Psychology」,無更名情形,確認為同一連續出版品,WO2 內容可適用。另外注意到此檔案的 Soft Metadata 已於 2026-07-13 以「AI-Research Notes (WO2 supplement)」形式附加了與本 WO2 draft 逐字相同的 positioning/experiential/sources 內容,顯示這份 WO2 draft 先前已被當作補充資訊納入(未覆蓋既有 Tier 2 評估),本次審閱僅需檢查結構化 in-scope 欄位是否有可安全填補的留白格。",
   "changes": [],
@@ -254,7 +254,7 @@
   "summary": "此期刊條目為 Tier 2(社群估計)但已相對完整填寫;逐一核對 in-scope 欄位後,Acceptance Rate、Desk Rejection Rate、Review Cycle Time(四列)雖為留白格,但 WO2 draft 對應欄位(experiential.review_time_months / desk_reject_pct)皆為 null,無資料可填;Peer Review Type 與 AI Policy 各列、Preprint Policy 各列既有內容皆非留白格(已有具體政策描述),依規則不得覆寫。因此提出 0 筆變更,僅將 AI Policy 的 leniency/gate 程度判讀差異列為 1 筆衝突供人工複核;另注意到 WO2 的 positioning/experiential 補充資訊已於本檔先前的維護紀錄中以獨立附註形式收錄,無需重複處理。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\assessment.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/assessment.md",
   "name": "Assessment",
   "identity_check": "WO2 草案 ISSN(1073-1911)與現有檔案 Identity 表格中的 Print ISSN 完全相符,刊名同為「Assessment」,無更名註記,判定為同一連續出版品,WO2 內容可套用於本檔案。",
   "changes": [
@@ -304,7 +304,7 @@
   "summary": "身分核對通過(ISSN 相符、無更名),共提出 4 項欄位填補(Acceptance Rate、Desk Rejection Rate、Time to first review、Time to acceptance total,皆為原本 *(community estimate)* 佔位符,現以 WO2 引用 SciRev 樣本 n=4 的低信心數據填入並標註樣本限制),另標記 2 項衝突交人工判斷(Peer Review Type 單盲 vs 雙盲的實質矛盾;Preprint Policy 現有籠統敘述 vs WO2 較具體的期刊專屬條件),AI Policy 與其餘欄位因已有實質內容(非佔位符)故未變動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\british-journal-of-social-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/british-journal-of-social-psychology.md",
   "name": "British Journal of Social Psychology",
   "identity_check": "WO2 draft 的 ISSN(0144-6665)與既有檔案 Identity 表的 ISSN (Print) 完全相符，期刊名稱一致，無改名註記，確認為同一持續出版品，WO2 內容適用。",
   "changes": [],
@@ -312,7 +312,7 @@
   "summary": "此檔案先前已針對同一份 WO2 草稿跑過一次合併（Changelog 2026-07-13 已記錄，Soft Metadata 內已附上完整「AI-Research Notes (WO2 supplement)」原文段落），本次逐欄核對範圍內欄位後判定 changes 為 0、conflicts 為 0：Metrics 的 Acceptance Rate／Desk Rejection Rate 雖是空白佔位符，但 WO2 明確表示查無公開百分比數字（experiential.desk_reject_pct 為 null，acceptance_note 也聲明樣本不足以推論母體比率），無可靠數字可填；Review Cycle Time 四列雖全為 \"*(fill manually)*\" 佔位符，但 WO2 自身標註 signal_quality 僅 2/5，且 SciRev(n=3)與中國二手轉述站數字互相矛盾（如 2.8 個月 vs 6 天初審），維護者先前已選擇僅以附註方式呈現而非填入結構化表格，本次維持相同保守判斷不強行拆分填入四個階段；Peer Review > Type、AI Policy 全列、Preprint Policy 各列在既有檔案中皆已有具體實質內容（非佔位符），且與 WO2 的對應發現方向一致、無實質矛盾，故依規則不予觸碰。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\cerebral-cortex.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/cerebral-cortex.md",
   "name": "Cerebral Cortex",
   "identity_check": "WO2 draft的 ISSN(1047-3211)與既有檔案 Identity 表的 ISSN (Print) 完全一致，且刊名相同（無改名註記），確認為同一份持續發行的期刊，WO2 內容可套用。",
   "changes": [
@@ -342,7 +342,7 @@
   "summary": "身分確認通過後，僅發現 Review Cycle Time 表中「Time to first decision」「Time to first review」「Time to acceptance (total)」三格為純占位符（*(community estimate)*），且 WO2 的 experiential.review_time_months 提供了有來源可查（雖多方訊號互相矛盾）的具體數字，故提出 3 筆填補，皆保留「訊號混雜」的措辭並附來源；Metrics 表的 Acceptance Rate / Desk Rejection Rate 因 WO2 明確表示查無可靠數字（desk_reject_pct 為 null，acceptance 僅有無法佐證的難度標籤）故不填；Peer Review > Type、AI Policy、Preprint Policy 三處既有內容皆非占位符（已有具體描述，AI Policy 甚至已在 2026-07-13 由前一次 WO2 補充納入 Soft Metadata 的 AI-Research Notes），依規則不得覆蓋，故未提出任何修改；WO2 的 positioning（學科範疇）與 acceptance-difficulty 質性發現屬於範圍外的主觀章節內容，且已由既有檔案的 AI-Research Notes 區塊記錄過，故不重複列為衝突。無發現需要人工裁決的衝突項。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\cognition.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/cognition.md",
   "name": "Cognition",
   "identity_check": "ISSN 完全吻合（0010-0277，既有檔案的 ISSN (Print) 與 WO2 draft 的 \"issn\" 欄位一致），刊名亦相同（Cognition），無改名註記，確認為同一份連續出版品，WO2 內容可套用。",
   "changes": [
@@ -378,7 +378,7 @@
   "summary": "識別確認為同一期刊（ISSN 0010-0277 相符）後，僅發現 2 處符合「空白/佔位符」條件的欄位可用 WO2 資料填補——皆在 Review Cycle Time 表格（Time to first decision、Time to acceptance total），資料來自 SciRev 自選樣本（n=19，WO2 signal quality 3/5），信心度標記為 medium 因原始 4 個時間階段與 SciRev 提供的分類存在對應上的解讀空間。另外標記 2 項衝突：(1) Peer Review Type 欄位既有值（single-blind 推測）與 WO2 引用該刊 guide-for-authors 頁面的具體說法（double-blind）實質矛盾，需人工查證；(2) Preprint Policy 的 SSRN 預印本服務細節屬補充資訊、不衝突但既有儲存格已有內容，未直接覆蓋。其餘欄位（Acceptance Rate、Desk Rejection Rate、Time to first review、Time to publication、AI Policy 各列、Preprint 其餘列）因既有內容已足夠或 WO2 本身也無具體數值/佔位符判定不符，故未提出變更。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\clinical-psychology-review.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/clinical-psychology-review.md",
   "name": "Clinical Psychology Review",
   "identity_check": "WO2 草稿 ISSN 為 0272-7358，與既有檔案 Identity 表的 ISSN (Print) 0272-7358 完全相符，期刊名稱亦一致（Clinical Psychology Review），確認為同一連續出版品，WO2 內容可套用。另注意此檔案已於 2026-07-13 併入過同一份 WO2 草稿的定性補充內容（見 Soft Metadata > AI-Research Notes 區塊），本次任務僅需補足該次補充未觸及的量化表格欄位。",
   "changes": [
@@ -408,7 +408,7 @@
   "summary": "本次僅對 Review Cycle Time 表中原為 *(fill manually)* 的「Time to first review」與「Time to acceptance (total)」兩列，依 WO2 引用的 SciRev(n=3) 數據補上具體數字並註明樣本量小、僅供參考；Acceptance Rate、Desk Rejection Rate 因 WO2 亦查無具體數字（desk_reject_pct 為 null，acceptance 欄位留白）故維持原樣未變動；Peer Review > Type、AI Policy 各列（除下述衝突外）、Preprint Policy 各列因既有內容皆已非佔位符且與 WO2 無實質矛盾（僅是更多細節），依規則不予更動；另標記 1 則衝突（AI Policy 的 permission gate 分類用語：既有「No」vs WO2「conditional」）供人工複核，其餘 WO2 涉及主觀性定位/方法學偏好的內容因已於 2026-07-13 併入過本檔案的 AI-Research Notes 補充區塊，故不再重複標記。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\behaviour-and-information-technology.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/behaviour-and-information-technology.md",
   "name": "Behaviour & Information Technology",
   "identity_check": "WO2 草稿之 ISSN（0144-929X）與既有檔案 Identity 表格之 Print ISSN 完全相符，期刊名稱亦一致（無更名註記），確認為同一份連續出版品，WO2 內容可適用。",
   "changes": [
@@ -459,12 +459,12 @@
    }
   ],
   "identity_check": "WO2草稿ISSN「1873-2011」與現有檔案Identity表的ISSN (Print) 1873-2011完全相符，WO2的name欄位「Computers and Composition (Computers & Composition: An International Journal)」亦與現有期刊全名一致，確認為同一連續出版品，WO2內容可正常適用。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\computers-and-compositioncomputers-and-composition.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/computers-and-compositioncomputers-and-composition.md",
   "name": "Computers and Composition",
   "summary": "身分核對通過（ISSN相符），但在範圍內的欄位中未發現任何可填的佔位符：Acceptance Rate、Desk Rejection Rate與Review Cycle Time四項WO2皆查無數據（experiential區塊全為null，SciRev零評論、中英文論壇皆無討論串）；Peer Review Type與AI Policy欄位現有內容已具體填寫（非佔位符），不可覆蓋，但WO2分別提供了矛盾/不同角度的發現，故各記一筆conflict供人工核實；Preprint Policy各列現有內容也已填妥，WO2內容並無實質矛盾，故不變動。最終提出0筆變更、2筆衝突。另外注意：此檔案先前已有一次WO2補充通過（Soft Metadata > AI-Research Notes區塊，2026-07-13），本次比對針對的是尚未處理的「範圍內結構化欄位」，結論仍是不動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\computational-linguistics.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/computational-linguistics.md",
   "name": "Computational Linguistics",
   "identity_check": "WO2 draft的 ISSN「0891-2017」與現有檔案 Identity 表中的 ISSN (Print) 完全相符，期刊名稱亦一致（Computational Linguistics），無更名情形，確認為同一連續出版品，WO2 內容可套用。",
   "changes": [
@@ -494,7 +494,7 @@
   "summary": "識別確認為同一期刊後，逐欄檢視六大 in-scope 欄位：Acceptance Rate / Desk Rejection Rate 因 WO2 也查無資料（experiential 相關欄位為 null）維持原樣未動；AI Policy 與 Preprint Policy 表格既有內容已具體（非佔位符），且與 WO2 無實質矛盾，故不動；僅在 Review Cycle Time 表中的兩列（Time to first review、Time to acceptance total）原為 *(fill manually)* 佔位符，用 WO2 的 SciRev 資料（n=1，訊號品質僅 1/5）填入並在 Notes 欄清楚註記「僅單筆樣本、不具代表性」以維持保守；同時發現 Peer Review > Type 欄位既有內容（雙盲）與 WO2 引用期刊官網投稿頁得出的結論（單盲）直接矛盾，故列為衝突交由人工查證，不做覆蓋。共提出 2 項填補、1 項衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\cognitive-science.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/cognitive-science.md",
   "name": "Cognitive Science",
   "identity_check": "WO2 草稿 ISSN「0364-0213」與現有檔案 Identity 表「ISSN (Print) 0364-0213」完全相符,期刊名稱一致(Cognitive Science),現有檔案標題/banner 亦無更名註記,判定為同一連續出版品,WO2 內容可直接套用。另注意:現有檔案 Soft Metadata 區已存在一段「AI-Research Notes (WO2 supplement, 2026-07-13)」,內容與本次 WO2 JSON 逐字相同——顯示先前已有一輪自動化流程把 WO2 全文以「補充說明」形式附加,但尚未對 Metrics / Review Cycle Time 等佔位符欄位做逐格填入,故本次任務聚焦在這些尚未處理的佔位符欄位。",
   "changes": [
@@ -537,7 +537,7 @@
   "summary": "確認 WO2 草稿與現有檔案為同一期刊(ISSN 相符、無更名)後,提出 3 項純填空變更(Metrics > Acceptance Rate、Desk Rejection Rate,以及 Review Cycle Time > Time to first review),均取自 WO2 的 SciRev 樣本數據(n=5,訊號品質偏低,已在填入值中註明信心水準與來源)。另有 2 項列入衝突待人工判斷:一是 Review Cycle Time > Time to first decision 因 WO2 提供的「4.7個月」數字語意含糊(可能對應 first decision 或 acceptance total 兩種不同定義),為避免誤植暫不填入;二是 Peer Review > Type 欄位雖非佔位符不可編輯,但 WO2 找到本刊自有頁面(而非僅 Wiley 通用頁)佐證同一結論並補充匿名化實務細節,值得標記供未來升級 Tier 依據。AI Policy 與 Preprint Policy 兩區塊因現有內容已具體填寫(非佔位符),依規則不予變動,也未發現實質矛盾。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\cognitive-therapy-and-research.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/cognitive-therapy-and-research.md",
   "name": "Cognitive Therapy and Research",
   "identity_check": "WO2 草稿的 ISSN(0147-5916)與現有檔案 Identity 表的 ISSN(Print)完全相符，期刊名稱亦直接對應「Cognitive Therapy and Research」，現有檔案無任何更名註記，故確認為同一份連續出版品，WO2 內容可套用。",
   "changes": [
@@ -579,7 +579,7 @@
   "summary": "逐一比對後，僅對 Review Cycle Time 表中兩列（Time to first review、Time to acceptance total）提出填補，兩者原本皆為 *(fill manually)* 佔位符，且已在 Notes 欄清楚標註 WO2 資料來源僅 SciRev n=2 筆評論、不具統計代表性，屬低信心填補；Metrics 的 Acceptance Rate / Desk Rejection Rate、Peer Review Type、Preprint Policy 各列因 WO2 無資料或既有內容已非佔位符而維持不變；另標記 3 項衝突（AI Policy 的 Leniency 分數與 permission gate 分類、以及觸及主觀章節的 positioning 發現）留待人工判斷，未逕行覆蓋既有內容。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\college-composition-and-communication.md",
+  "md_path": "skills/journal-atlas/references/journals/qualitative-methods/college-composition-and-communication.md",
   "name": "College Composition and Communication",
   "identity_check": "WO2 草稿 ISSN(0010-096X)與既有檔案 Identity 表完全一致,名稱亦相同(College Composition and Communication),無更名註記,確認為同一連續出版品,WO2 內容可套用。",
   "changes": [
@@ -622,7 +622,7 @@
   "summary": "共提出3項欄位填補(Acceptance Rate、Desk Rejection Rate、Time to first decision,皆為裸佔位符「(community estimate)」且WO2有具體來源可填),並標記2項衝突待人工核實(AI Policy摘要與來源網址WO2找到更具體的專屬政策但既有內容非佔位符不可直接覆蓋;Time to publication既有估計與WO2「兩期內刊出」說法量級可能不合)。其餘同分類欄位(Time to first review、Time to acceptance total、Peer Review Type、Preprint Policy各列)WO2無資料或既有內容已非佔位符,故不予變動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\counselling-psychology-quarterly.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/counselling-psychology-quarterly.md",
   "name": "Counselling Psychology Quarterly",
   "identity_check": "WO2 草稿 ISSN(0951-5070)與既有檔案 Identity 表 ISSN (Print) 完全相符,且既有檔案無任何更名註記,判定為同一份持續發行之期刊,WO2 內容可正常套用。",
   "changes": [
@@ -671,7 +671,7 @@
   "summary": "身分核對通過(ISSN 相符、無更名爭議)。本次僅提出 3 項填補:Acceptance Rate、Time to first decision、Time to first review 三個原本為裸露『(community estimate)』佔位符的欄位,均以 WO2 從 T&F 官方期刊指標頁查得之具體數字(21% 接受率、11 天首次決定、125 天首次審後決定)填入,並在 Notes 欄註記官方用語與可能的語意落差。另外標記 3 項衝突不予自動套用:Peer Review Type(single-blind vs WO2 查得的 double-anonymized,直接矛盾)、Time to publication after acceptance(既有『2-6週』估計 vs WO2 官方『8天』,數字實質不同)、以及一項超出範圍的 Soft Metadata 去殖民化/批判取向定位發現(僅供人工參考,不逕行編輯主觀分節)。Desk Rejection Rate 因 WO2 亦查無資料,維持原狀未變動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\cultural-studies-critical-methodologies.md",
+  "md_path": "skills/journal-atlas/references/journals/qualitative-methods/cultural-studies-critical-methodologies.md",
   "name": "Cultural Studies Critical Methodologies",
   "identity_check": "WO2 草案 ISSN「1532-7086」與現有檔案 Identity 表「ISSN (Print) 1532-7086」完全相符,期刊名稱(Cultural Studies ↔ Critical Methodologies)一致,無改名註記,確認為同一連續出版品,WO2 內容可適用於本檔案。",
   "changes": [],
@@ -698,7 +698,7 @@
   "summary": "本次比對未發現任何可直接套用的空格填補:Metrics 的 Acceptance Rate/Desk Rejection Rate、Review Cycle Time 四欄雖確為佔位符,但 WO2 對應欄位(experiential.review_time_months、desk_reject_pct)本身即為 null,查無可填資料;Preprint Policy 表既有內容完整,WO2 亦坦承未查得 CSC 專屬 preprint 條款,無新資訊可補;AI Policy 各欄已有具體政策描述(非裸佔位符),依規則不予觸碰。共列出 3 項衝突供人工複核:(1) Peer Review Type 欄位既有「雙盲匿名」與 WO2「開放式同行評審」直接矛盾,需人工查證;(2)(3) WO2 的近期收稿主題定位發現與投稿者軼事屬 Soft Metadata/Strategic Notes 範疇之補充資訊,超出本次可編輯欄位範圍,一併列入供後續人工評估是否採用。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\contemporary-educational-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/contemporary-educational-psychology.md",
   "name": "Contemporary Educational Psychology",
   "identity_check": "WO2 草稿 ISSN「0361-476X」與現有檔案 Identity 表的 ISSN (Print) 完全相符，名稱亦一致（無更名註記），確認為同一份持續發行的期刊，WO2 內容適用。",
   "changes": [
@@ -734,7 +734,7 @@
   "summary": "識別確認為同一期刊後，僅在授權範圍內找到 2 處可安全填補的真正空白欄位：Review Cycle Time 表的「Time to first review」與「Time to acceptance (total)」兩列（原為 *(fill manually)* 佔位符），已用 WO2 引用 SciRev 的低信度數據（n=2）填入並註明樣本量小、信心度低；Acceptance Rate 與 Desk Rejection Rate 因 WO2 亦無數據（null）故維持原樣未動。另標記 2 項衝突而非直接覆蓋：(1) Peer Review Type 現有值（single-blind）與 WO2 值（double-anonymized）方向相反，雙方皆非一手來源，需人工查證；(2) WO2 對期刊定位（偏好實證、不鼓勵純理論）的補充發現，雖具參考價值，但落在 Framing Requirements 等主觀子章節，超出本次范围授權，僅供人工日後評估是否納入。AI Policy 與 Preprint Policy 表格因現有內容已具體且非佔位符，故不做任何更動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\consciousness-and-cognition.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/consciousness-and-cognition.md",
   "name": "Consciousness and Cognition",
   "identity_check": "WO2 草稿 issn 為 \"1053-8100\"，與既有檔案 Identity 表 ISSN (Print) 1053-8100 完全相符；期刊名稱亦一致（\"Consciousness and Cognition\"），既有檔案標題無任何更名註記。可確認為同一連續出版品，WO2 內容原則上適用。",
   "changes": [],
@@ -750,7 +750,7 @@
  },
  {
   "name": "Computers in Human Behavior",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\computers-in-human-behavior.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/computers-in-human-behavior.md",
   "identity_check": "WO2 草稿的 ISSN（0747-5632）與刊名「Computers in Human Behavior」與既有檔案 Identity 表完全一致，無更名紀錄或歷史刊名問題，確認為同一連續出版品，WO2 內容適用於本檔案。",
   "changes": [
    {
@@ -785,7 +785,7 @@
   "summary": "身分確認通過後，僅提出 2 項可安全填補的裸 placeholder 欄位變更（Preprint Policy > Under review、Review Cycle Time > Time to first decision，皆低/中信心度並附樣本侷限說明）；Acceptance Rate 與 Desk Rejection Rate 因 WO2 本身也查無可靠數字而維持原狀；AI Policy 因既有內容已描述具體政策（非裸 placeholder）故不觸碰且與 WO2 大致相符無衝突；另標記 2 項實質衝突（Peer Review Type 單盲 vs WO2 雙盲、Time to acceptance total 既有猜測 4-6 個月 vs WO2 實測 7.3 個月）待人工複核，不逕行覆蓋；Soft Metadata / Strategic Notes 等主觀章節維持範圍外不觸碰（且既有檔案已於先前一輪合併中，將 WO2 定位性/經驗性發現存入 AI-Research Notes 補充區塊，故本輪未重複列為衝突）。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\collabra-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/collabra-psychology.md",
   "name": "Collabra: Psychology",
   "identity_check": "WO2 草稿的 ISSN(2474-7394)與現有檔案 Identity 表的 ISSN (Online)(2474-7394)完全一致,期刊名稱亦相同(Collabra: Psychology),兩者確認為同一持續出版品,WO2 內容可套用,無需列入 conflicts。",
   "changes": [
@@ -878,12 +878,12 @@
    }
   ],
   "identity_check": "WO2 草稿 ISSN(1354-067X)與現有檔案 Identity 表 ISSN (Print) 完全一致，期刊名稱亦同為「Culture & Psychology」，無更名或停刊跡象，確認為同一連續出版品，WO2 內容可適用。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\culture-and-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/culture-and-psychology.md",
   "name": "Culture & Psychology",
   "summary": "身分核對通過(ISSN 相符)，但範圍內欄位(Acceptance Rate、Desk Rejection Rate、Review Cycle Time 四列)雖為佔位符，WO2 對應欄位(review_time_months/desk_reject_pct/acceptance_note)皆為 null、signal_quality 0，無可用數據可填；Peer Review Type、AI Policy、Preprint Policy 等欄位既有內容皆非空白佔位，故本次提出 0 筆變更、3 筆衝突(Peer Review Type 實質矛盾、AI Policy 寬容度/閘門評分差異、以及超出範圍的 Framing 補充發現)供人工複核，不做任何覆蓋式編輯。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\entertainment-computing.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/entertainment-computing.md",
   "name": "Entertainment Computing",
   "identity_check": "ISSN 完全吻合(Print 1875-9521,WO2 draft 亦為 1875-9521),期刊名稱完全一致「Entertainment Computing」,無改名註記,判定為同一連續出版品,WO2 內容適用。",
   "changes": [],
@@ -891,7 +891,7 @@
   "summary": "此檔案在 2026-07-13(今日)已被前一輪 patch 腳本處理過——Soft Metadata 底下已存在與本次 WO2 draft 內容逐字相符的「AI-Research Notes (WO2 supplement, 2026-07-13)」小節,且 Changelog 已記錄該次新增。重新核對本次 in-scope 欄位:Metrics 的 Acceptance Rate / Desk Rejection Rate 與 Review Cycle Time 四列雖仍是「*(fill manually)*」佔位符,但 WO2 draft 的 experiential.review_time_months / desk_reject_pct / acceptance_note 均為 null(WO2 自陳無一手資料,SciRev/LetPub 皆無使用者填寫數據),故無可套用內容;Peer Review > Type 與 Preprint Policy 各列在既有檔案中已有具體內容(非佔位符),且 WO2 的 peer_review.type 亦為 null,無新資訊可比對;AI Policy 全部列已有完整實質內容(非空白佔位符),且該內容已與本次 WO2 draft 一致(已於同日前次 patch 併入為補充小節),無需也不應再次覆蓋。因此本輪不提出任何欄位變更,也無新增衝突需要人工判斷。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\design-issues.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/design-issues.md",
   "name": "Design Issues",
   "identity_check": "WO2 草稿的 ISSN(0747-9360)與現有檔案 Identity 表的 ISSN (Print) 完全一致,name 欄位亦同為 \"Design Issues\",無改名情況,確認為同一份持續出版品,WO2 內容適用。",
   "changes": [],
@@ -912,7 +912,7 @@
   "summary": "檢視所有 in-scope 欄位後,現有檔案中真正屬於佔位符的欄位(Acceptance Rate、Desk Rejection Rate、Review Cycle Time 四列)WO2 草稿在 experiential 區塊皆為 null(SciRev 0 筆評論、中英文論壇皆查無經驗分享),故無資料可填,changes 為空清單;Peer Review Type、AI Policy、Preprint Policy 三處在現有檔案中皆已有具體內容(非佔位符),依規則不可覆蓋,其中 Peer Review Type 與 AI Policy 兩處與 WO2 獨立研究存在細微出入,已列入 conflicts 供人工複核(且注意 AI Policy 部分的 WO2 內容其實已於 2026-07-13 以補充說明形式併入本檔案,本次為重複確認)。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\developmental-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/developmental-psychology.md",
   "name": "Developmental Psychology",
   "identity_check": "ISSN 完全吻合（Print 0012-1649、與 WO2 draft 的 \"issn\": \"0012-1649\" 一致），期刊名稱亦相同，非改名情形，確認為同一連續出版品，WO2 內容適用。",
   "changes": [],
@@ -933,7 +933,7 @@
   "summary": "身分核對通過（ISSN一致），但逐項比對後未提出任何變更：Metrics的Acceptance Rate與Desk Rejection Rate、Review Cycle Time四列雖為空白佔位符，WO2對應數據不是自相矛盾（拒絕率三個數字互斥且WO2自承不採信）就是樣本量過小且WO2自己列為未解決空白（審稿時間僅n=1）；Peer Review Type、AI Policy各列、Preprint Policy各列在既有檔案中皆已有具體內容（非佔位符），且與WO2內容無實質衝突，故依規則不予覆蓋。已將兩項低信心/矛盾數據標記為conflicts供人工日後查證，changes維持空陣列。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\design-studies.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/design-studies.md",
   "name": "Design Studies",
   "identity_check": "WO2 草稿 ISSN「0142-694X」與既有檔案 Identity 表 ISSN (Print) 完全相符，期刊名稱亦一致（Design Studies），無更名註記，確認為同一連續出版品，WO2 內容適用。",
   "changes": [],
@@ -1010,12 +1010,12 @@
    }
   ],
   "identity_check": "WO2 draft 的 ISSN「0925-9724」與現有檔案 Identity 表的 Print ISSN 完全一致；WO2 的 name 欄位只是多了副標題「— The Journal of Collaborative Computing and Work Practices」，並非改名或停刊前身，屬同一份持續出版品，故 WO2 內容可套用於本檔案。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\computer-supported-cooperative-work-cscw.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/computer-supported-cooperative-work-cscw.md",
   "name": "Computer Supported Cooperative Work (CSCW)",
   "summary": "提出 3 項純填補（Metrics > Acceptance Rate 的質化描述、Review Cycle Time 的「Time to first review」與「Time to acceptance (total)」兩列），均為原本的 *(fill manually)* 佔位符，且 WO2 有可引用的來源；Desk Rejection Rate、Time to first decision、Time to publication 三格因 WO2 完全無資料（null／未研究）故維持原樀不動。另標記 3 項衝突供人工複核：Peer Review > Type（既有「雙盲」 vs WO2 稱「單盲＋3審＋1副編輯」，屬直接矛盾但 WO2 信心中等）、AI Policy 的 gate/leniency 描述落差（既有內容非佔位符不可編輯，僅記錄詮釋差異）、以及 positioning.framing_required 對 Framing Requirements 主觀章節的補充發現（超出可編輯範圍，僅供未來人工升級參考）。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\dementia-and-geriatric-cognitive-disorders.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/dementia-and-geriatric-cognitive-disorders.md",
   "name": "Dementia and Geriatric Cognitive Disorders",
   "identity_check": "WO2 draft的 name 與 ISSN（1420-8008）與既有檔案 Identity 表完全一致（Print ISSN 1420-8008），無更名註記、無爭議，確認為同一連續出版品，WO2 內容可適用於本檔案。",
   "changes": [],
@@ -1036,7 +1036,7 @@
   "summary": "身分核對通過（ISSN一致），但本次未提出任何直接欄位變更（changes: []）。原因：Peer Review Type、AI Policy、Preprint Policy 等 in-scope 欄位在既有檔案中皆已有具體內容（非空白佔位符），依規則不得覆寫；而 Metrics（Acceptance Rate、Desk Rejection Rate）與 Review Cycle Time 雖仍是空白佔位符，但WO2對應資料僅是未經驗證、signal_quality僅2/5的中文論壇網友估計值，且WO2自身研究筆記已明言不應作為可信量化事實填入，故不勉強套用。已將「Peer Review Type 措辭具體化」及「低信度量化估計數據」兩點列為conflicts供人工複核判斷。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\environment-and-behavior.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/environment-and-behavior.md",
   "name": "Environment and Behavior",
   "identity_check": "ISSN 相符（0013-9165，Print），無更名紀錄，確認為同一連續出版品，WO2 內容適用。",
   "changes": [],
@@ -1051,7 +1051,7 @@
   "summary": "逐項比對後，changes 為空：Metrics 的 Acceptance Rate / Desk Rejection Rate 及 Review Cycle Time 各列雖為空白佔位符，但 WO2 對應欄位（experiential.review_time_months、desk_reject_pct）皆為 null（僅有一項非同類指標的低品質單點數據「立即退稿決定時間約3天」，已記載於既有檔案的 AI-Research Notes 區塊，不重複填入正式欄位）；AI Policy 與 Preprint Policy 現有內容均非空白佔位符（已有實質敘述），依規則不得填入。唯一發現的實質分歧是 Peer Review Type 欄位：現有值為家族範本猜測，WO2 則有官方來源佐證且結論相反，予以列為 1 項衝突交人工判斷，不做任何直接改動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\educational-psychology-review.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/educational-psychology-review.md",
   "name": "Educational Psychology Review",
   "identity_check": "WO2 draft 的 ISSN 1040-726X 與現有檔案 Identity 表格中的 ISSN (Print) 1040-726X 完全相符,期刊名稱亦一致(Educational Psychology Review),無改名註記,確認為同一連續出版品,WO2 內容可正常套用。",
   "changes": [
@@ -1080,7 +1080,7 @@
   "summary": "身分核對通過(ISSN 一致),但本次僅提出 1 項填補:Review Cycle Time 的「Time to first decision」原為 (fill manually) 佔位符,以 WO2 找到的 Springer 官方中位數 3 天數據填入並標註低信心來源;Metrics 的 Acceptance Rate / Desk Rejection Rate 因 WO2 明確查無數據(null)故不填;AI Policy 與 Preprint Policy 各行因既有內容並非佔位符(已有具體政策敘述),故未直接修改,而是將其中與 WO2 有實質數字/標籤分歧的兩處(AI Policy 的 gate 標籤與寬容度分數、Preprint AAM 禁運月數)列為衝突交由人工判斷;Peer Review Type 與 WO2 補充細節一致無矛盾,故未列入任何動作;WO2 的 positioning/experiential 定性發現已於檔案既有的 AI-Research Notes 補充區塊記載,無需重複列為衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\human-computer-interaction.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/human-computer-interaction.md",
   "name": "Human-Computer Interaction",
   "identity_check": "WO2 草稿的 ISSN（0737-0024）與既有檔案 Identity 表的 ISSN (Print) 完全一致，且刊名相同（無更名註記），確認是同一份持續發行的期刊，WO2 內容適用。",
   "changes": [],
@@ -1095,7 +1095,7 @@
   "summary": "此檔案的 in-scope 欄位中，真正符合佔位符定義的只有 Metrics 的 Acceptance Rate / Desk Rejection Rate 與 Review Cycle Time 四列，但 WO2 草稿在這些欄位（experiential.review_time_months / desk_reject_pct / acceptance_note）全部為 null，沒有可填的實據；其餘 in-scope 欄位（Peer Review Type、AI Policy 各列、Preprint Policy 各列）皆已有具體內容而非佔位符，依規則不得覆蓋。因此提出 0 筆變更、1 筆衝突（AI Policy 的寬容度評分與 gate 類型分歧）。另外注意到此檔案已於 2026-07-13 由先前流程將這份 WO2 草稿的 positioning/experiential/ai_policy 內容整段收錄為 Soft Metadata 底下的獨立「AI-Research Notes (WO2 supplement)」區塊並記入 Changelog，屬於「補充說明、不覆蓋既有 Tier 評級」的正確處理方式，本次覆核未發現需要進一步逐欄覆蓋的空缺。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\human-factors.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/human-factors.md",
   "name": "Human Factors",
   "identity_check": "WO2 draft的 ISSN(0018-7208)與既有檔案 Identity 表的 ISSN (Print) 完全相符,且刊名一致(Human Factors: The Journal of the Human Factors and Ergonomics Society),無改名情形,確認為同一連續出版品,WO2 內容可正常套用。",
   "changes": [],
@@ -1174,12 +1174,12 @@
    }
   ],
   "identity_check": "WO2 草稿之 ISSN(0890-2070)與既有檔案 Identity 表之 ISSN (Print)(0890-2070)完全一致,期刊名稱亦相同(\"European Journal of Personality\"),既有檔案無改名/停刊註記,判定為同一連續出版品,WO2 內容可適用於本檔案。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\european-journal-of-personality.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/european-journal-of-personality.md",
   "name": "European Journal of Personality",
   "summary": "身分核對通過後,逐一比對 in-scope 欄位:Metrics 表的 Acceptance Rate、Desk Rejection Rate 兩格,以及 Review Cycle Time 表中 first decision/first review/acceptance total 三格皆為原始 \"(fill manually)\" 空格,故以 WO2 低信心但有明確來源的數據填入,並在文字中保留信心限定語與來源說明;Time to publication 因 WO2 無對應資料故未填。Peer Review > Type 與 AI Policy > Leniency/Gate 因既有內容已有具體判斷且與 WO2 發現存在實質分歧,列為 2 處衝突留待人工複核;另有 1 處 Methodological Preferences 相關的補充性方法學發現(Registered Reports、network psychometrics 等)因屬主觀分類章節、依規則不可直接編輯,亦列為衝突供維護者參考。Preprint Policy 各列與 AI Policy 摘要因既有內容已具體且與 WO2 無矛盾,依規則保持不動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\frontiers-in-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/frontiers-in-psychology.md",
   "name": "Frontiers in Psychology",
   "identity_check": "ISSN 完全相符（雙方皆為 1664-1078）。現有檔案為 Frontiers in Psychology 底下 Personality and Social Psychology 分刊（section），WO2 草稿針對整本 megajournal，兩者屬同一連續刊物（分刊共用主刊 ISSN），延續性明確，可套用 WO2 內容。",
   "changes": [
@@ -1209,7 +1209,7 @@
   "summary": "識別確認為同一刊物（ISSN 1664-1078 相符）。逐欄比對後，僅有 2 個真正空白/佔位欄位有 WO2 可靠佐證可填：Review Cycle Time 的「Time to first review」（WO2 引用 SciRev n=33 調查數據）與 Preprint Policy 的「Under review」列（WO2 明確指出審稿期間可預印本）。其餘多數 in-scope 欄位（AI Policy 全部、Peer Review Type、Desk Rejection Rate 等）皆非可埋填的空白，或已有具體內容/WO2 亦無資料，故未動。發現 1 處實質衝突：Acceptance Rate 現有「~50%+」與 WO2「約 37%（知乎，2024）」矛盾，已列入 conflicts 待人工核實，未逕行覆蓋。檔案內已存在的 WO2 補充註記（Soft Metadata > AI-Research Notes）已涵蓋 positioning/experiential/聲譽爭議等軟性發現，故未重複列為衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\health-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/health-psychology.md",
   "name": "Health Psychology",
   "identity_check": "ISSN 完全吻合（既有檔案 Identity 表與 WO2 draft 皆為 0278-6133），期刊名稱一致，無改名情形，確認為同一連續出版品，WO2 內容可套用。",
   "changes": [
@@ -1239,7 +1239,7 @@
   "summary": "本次提出 2 項填補：Acceptance Rate 與 Review Cycle Time 中的 Time to publication (after acceptance)，兩者原本皆為 *(fill manually)* 佔位符，且 WO2 有 APA 官方 2023 年 Division Journal Operations 報告作為具體來源佐證。另標記 1 項衝突：Peer Review > Type 現有寫「雙盲（APA 預設）」，但 WO2 依本刊官方投稿頁面查得為「單盲」，屬直接矛盾，因現有欄位已有具體內容故不覆蓋，留待人工核實。Desk Rejection Rate 與其餘三項 Review Cycle Time（first decision / first review / acceptance total）因 WO2 本身也查無數據（blanks 已載明），故維持原樣未變動；AI Policy 與 Preprint Policy 兩表因現有內容已非空泛佔位符，且與 WO2 內容並無實質矛盾（此外 AI 政策相關 WO2 發現已於 2026-07-13 以獨立補充章節形式併入 Soft Metadata，未變動主表），故不予改動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\european-journal-of-social-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/european-journal-of-social-psychology.md",
   "name": "European Journal of Social Psychology",
   "identity_check": "WO2 草稿 ISSN(0046-2772)與既有檔案 Identity 表 ISSN(Print)完全相符,期刊名稱一致,檔案內無更名註記,確認為同一連續出版品,WO2 內容可正常套用。",
   "changes": [
@@ -1275,7 +1275,7 @@
   "summary": "身分核對通過(ISSN 一致、無更名疑慮)。共提出 2 項可套用的填補(Review Cycle Time 中「首次審查時間」與「總接受時間」兩格原為 *(fill manually)* 占位符,WO2 有 SciRev 來源的具體數字,但樣本僅 n=5,故標記為低信心並在儲存格內註明樣本警語);另有 2 項標記為 conflicts 待人工覆核 —— 一是既有 Preprint Policy 的 12 個月禁運期與 WO2 引用 Wiley SSH 標準 24 個月禁運期矛盾,二是 WO2 唯一的「首次決定時間」數據(23天)僅涵蓋桌拒子集、不適合直接套用至一般性欄位。Metrics 中 Acceptance Rate / Desk Rejection Rate 因 WO2 明確表示樣本不足以推論比率(且刻意排除聚合網站的可疑數字),故維持原占位符不動。Peer Review > Type 與整段 AI Policy、Preprint Policy 其餘列因既有內容已非占位符(已有具體敘述),依規則不予覆蓋或改動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ieee-pervasive-computing.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/ieee-pervasive-computing.md",
   "name": "IEEE Pervasive Computing",
   "identity_check": "ISSN 1536-1268(印刷版)在既有檔案與 WO2 草稿中一致,WO2 draft 的 \"name\" 亦直接標示為 \"IEEE Pervasive Computing\",無更名或不同刊物疑慮,確認為同一份持續出版品,可依規則比對套用。",
   "changes": [],
@@ -1302,7 +1302,7 @@
   "summary": "逐欄核對 Metrics(Acceptance Rate / Desk Rejection Rate)、Review Cycle Time、Peer Review Type、AI Policy 各列、Preprint Policy 各列後,未提出任何直接修改(changes 為空):Acceptance Rate 與 Desk Rejection Rate 雖為空白 placeholder,但 WO2 對應欄位皆為 null,無資料可填;Peer Review Type、AI Policy 各列、Preprint Policy 各列在既有檔案中都已有具體實質內容(非空白 placeholder),依規則不覆蓋。另外發現 3 處與 WO2 資料有實質出入或低信度疑慮,已列入 conflicts 供人工複核,不予自動套用:AI Policy 的 Explicit permission gate 欄位(WO2 結構化欄位與其自身文字描述互相矛盾)、Preprint Policy 的 Pre-submission 列(WO2 指出 IEEE 僅認可 arXiv/TechRxiv,不含既有欄位所寫的 bioRxiv)、以及 Review Cycle Time 三列的低信度審稿週期聚合估計(~12 週,WO2 自評證據不足,未達填入門檻)。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\frontiers-in-computer-science.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/frontiers-in-computer-science.md",
   "name": "Frontiers in Computer Science",
   "identity_check": "WO2 草稿 ISSN 2624-9898 與現有檔案 Identity 表 ISSN (Online) 2624-9898 完全一致，且無任何更名註記，確認為同一本刊物（本刊與同名但不同出版社的《Frontiers of Computer Science》ISSN 1673-7350 已在 WO2 草稿內被正確排除），身分核實通過，WO2 內容可套用。",
   "changes": [
@@ -1331,7 +1331,7 @@
   "summary": "身分核實通過（ISSN 一致，確認同一刊物）。逐項比對後，僅發現一處真正的空白佔位符可直接依 WO2 有來源資料填補：Preprint Policy 表的「Under review」列（WO2 明確說明審稿期間可上傳 preprint，但版本不得含 Frontiers 標誌且需標註原始出處）。其餘 in-scope 欄位中，Acceptance Rate、Desk Rejection Rate（WO2 亦無數據）、Time to acceptance/publication、Peer Review Type、AI Policy 全部欄位、以及 Preprint 表其餘三列，皆已有具體內容或 WO2 本身無實質數據，故不予變動。另外提出兩項衝突留待人工裁決：(1) Peer Review Type 現有敘述（協作互動式）與 WO2 的正式分類（單向匿名審稿）用詞角度不同；(2) WO2 的審稿週期「約13週」數字有來源但無法確定該對應 Review Cycle Time 表中哪一具體列，避免粗暴指定造成錯誤歸類。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-child-computer-interaction.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/international-journal-of-child-computer-interaction.md",
   "name": "International Journal of Child-Computer Interaction",
   "identity_check": "WO2 草稿的 ISSN「2212-8689」與既有檔案 Identity 表格中的 ISSN (Print) 2212-8689 完全相符，刊名亦一致（International Journal of Child-Computer Interaction），既有檔案無更名註記，確認為同一份持續出版的期刊，WO2 內容適用。",
   "changes": [],
@@ -1346,7 +1346,7 @@
   "summary": "逐項比對後未發現任何可安全套用的填補：Metrics表的Acceptance Rate/Desk Rejection Rate與Review Cycle Time四列在既有檔案中確實是空白佔位符，但WO2對應的experiential欄位（review_time_months/desk_reject_pct/acceptance_note）皆為null（訊號品質0，SciRev該刊頁面顯示0筆審稿人回報），故無數據可填；AI Policy與Preprint Policy各列既有內容已具體描述真實政策（非裸佔位符），且與WO2結論實質一致，故未提出變更。唯一發現的實質衝突是Policies > Peer Review > Type：既有條目標注single-blind（基於Elsevier預設推測），WO2則依Editage該刊專屬頁面指出為double-blind、至少2位審稿人，屬實質矛盾，已列入conflicts供人工核實。另外注意到此WO2草稿的AI政策與定位發現內容，先前（2026-07-13）已被另一流程當作補充註記寫入既有檔案Soft Metadata > AI-Research Notes小節，因此本次比對本來就不會再有新增填補空間。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ieee-transactions-on-affective-computing.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/ieee-transactions-on-affective-computing.md",
   "name": "IEEE Transactions on Affective Computing",
   "identity_check": "WO2 草稿的 ISSN「1949-3045」與現有檔案 Identity 表的「ISSN (Print)」完全相符，期刊名稱亦一致（IEEE Transactions on Affective Computing），現有檔案無改名/停刊註記，可判定為同一份持續發行之期刊 —— WO2 內容適用於本檔案，非身分不符案例。",
   "changes": [],
@@ -1379,7 +1379,7 @@
   "summary": "本次比對後未提出任何直接編輯（changes 為空陣列）：Peer Review Type、AI Policy、Preprint Policy 等在檔案中皆已具體填寫（非佔位符），WO2 亦無足夠、可靠的證據構成矛盾以外的直接覆蓋理由；Acceptance/Desk Rejection Rate 與 Review Cycle Time 雖在現有檔案中為佔位符，但 WO2 自陳訊號品質偏低（2/5）、樣本數過小(n=1-2)、數據彼此矛盾且無法乾淨對應到四個獨立階段欄位，故未逕行套用，改列 4 項 conflicts 供人工判斷（AI 政策寬容度/許可關卡定性落差、未經證實的70%拒稿傳言、過於片段化的審稿週期資料，以及觸及範圍外主觀章節的定位與審稿文化補充發現）。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\interacting-with-computers.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/interacting-with-computers.md",
   "name": "Interacting with Computers",
   "identity_check": "既有檔案 ISSN(Print 0953-5438 / Online 1873-7951)與 WO2 草稿 ISSN(0953-5438)相符,期刊名稱亦一致(Interacting with Computers),無更名註記需求 — 確認為同一連續出版品,WO2 內容可套用。",
   "changes": [
@@ -1449,11 +1449,11 @@
   "conflicts": [],
   "identity_check": "WO2 草稿 ISSN(1572-0373)與現有檔案 Identity 表格中的 ISSN (Print) 1572-0373 完全相符,檔案標題也無更名註記;WO2 的 name 欄位只是把期刊全稱副標題(Social Behaviour and Communication in Biological and Artificial Systems)也寫出來,確認為同一連續出版品,WO2 內容可套用。",
   "summary": "共提出 5 項變更,全部集中在 Policies > AI Policy 區塊——該區塊除 Source URL 外原本皆是 \"(pending...)\" 佔位,Source URL 也只是泛用出版社首頁、未描述任何實際政策,依規則屬於「整節未描述真實政策」的可填情形,因此依 WO2 有來源根據的發現(John Benjamins 出版社層級的 AI 聲明:AI 不得列為作者、審稿人禁止使用生成式 AI 撰寫審稿意見、來源 URL 更精確指向 authors/ethics 頁面)逐格填入,並在內容中註明「非期刊專屬、為出版社層級政策」與訊號品質(2/5)以利日後覆核。其餘量表如 Acceptance/Desk Rejection Rate、Review Cycle Time、Preprint Policy 因 WO2 對應欄位皆為 null(無資料)故未變更;Peer Review > Type 因既有內容(\"Double-anonymized (per Benjamins default)\")已非佔位、且 WO2 也無資料,故不變更。未發現需要人工判斷的矛盾項,conflicts 留空;WO2 的 positioning/experiential 等主觀發現屬於 Soft Metadata 範圍,檔案中已有獨立的「AI-Research Notes (WO2 supplement)」補充區塊呈現,不在本次表格填補的處理範圍內。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\interaction-studies.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/interaction-studies.md",
   "name": "Interaction Studies"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ieee-access.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/ieee-access.md",
   "name": "IEEE Access",
   "identity_check": "WO2 草稿的 ISSN(2169-3536)與現有檔案 Identity 表的 ISSN (Print)(2169-3536)完全相符,期刊名稱同為 \"IEEE Access\",無改名或不同刊物疑慮,判定為同一連續出版品,WO2 內容可直接套用於範圍內欄位。",
   "changes": [
@@ -1553,7 +1553,7 @@
   "summary": "身分核對通過(ISSN 2169-3536 相符),故提出 12 項變更:皆為填補既有的空白/佔位符欄位(Review Cycle Time 的「首次決定時間」與「總接受時間」2 項、Peer Review Type 1 項、AI Policy 全部 5 項、Preprint Policy 全部 4 項),資料皆取自 WO2 有具體來源支持的發現;Metrics 表格的 Acceptance Rate / Desk Rejection Rate 因 WO2 本身也承認缺乏權威一手數字而未填入,亦未動任何已有實質內容的欄位或 Soft Metadata 主觀子區塊。額外標記 1 筆 conflict,提醒既有 Soft Metadata 中「~27% 錄取率」估計與 WO2 「近年由 ~50% 降至 ~30%」的論壇趨勢描述可互相佐證,留待人工複核是否要補充说明。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-human-computer-interaction.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/international-journal-of-human-computer-interaction.md",
   "name": "International Journal of Human-Computer Interaction",
   "identity_check": "WO2 草稿 ISSN 1044-7318 與現存檔案 Identity 表格中的 Print ISSN 完全吻合，期刊名稱亦逐字相符，無更名註記，確認為同一連續出版品，WO2 內容原則上適用。",
   "changes": [],
@@ -1580,7 +1580,7 @@
   "summary": "此檔案先前已執行過一次 WO2 補充（2026-07-13 Changelog 與 Soft Metadata 內的 AI-Research Notes 區塊即為證據），本次逐欄核對後，範圍內欄位（Metrics 接受率/退稿率、Review Cycle Time 四列、Peer Review Type、AI Policy 各列、Preprint Policy 各列）中，AI Policy 與 Preprint Policy 已有具體內容非佔位符，故不予變動；Peer Review Type 已有內容且 WO2 該欄位為 null，無需變動；僅 Acceptance Rate 與 Review Cycle Time 四列仍為佔位符，但 WO2 提供的資料本身信度偏低（signal_quality 2/5）、屬群眾聚合質性標籤或彼此矛盾的區間，且部分來源主題相關性存疑，若直接套入表格恐造成「粗填」的精確度假象，故本次不提出任何 changes（changes: []），改將三項發現移入 conflicts 供人工判斷，包含一項觸及 Strategic Notes 主觀章節的特刊徵稿矛盾訊號。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-social-robotics.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/international-journal-of-social-robotics.md",
   "name": "International Journal of Social Robotics",
   "identity_check": "WO2 草稿 ISSN「1875-4791」與現有檔案 Identity 表的 ISSN (Print) 1875-4791 相符,期刊名稱亦一致,無更名記錄,可確認為同一延續性期刊。WO2 內容可套用於本檔案。",
   "changes": [
@@ -1609,7 +1609,7 @@
   "summary": "本次比對僅提出 1 項填補：Metrics > Acceptance Rate(原為 fill-manually 佔位符,套用 WO2 引用 LetPub 第三方聚合站的低信度估算 ~25%);其餘 in-scope 欄位中,Desk Rejection Rate 與 Review Cycle Time 四列因 WO2 明確查無資料(blanks 清單載明)故不變動,Peer Review > Type、AI Policy、Preprint Policy 因現有檔案已有實質內容(非佔位符)而不予覆蓋。另標記 2 項需人工複核的衝突(審稿制度單盲 vs 雙盲、AI Policy 寬容度評分 3 vs 4)。補充說明:此檔案已於 2026-07-13 將本 WO2 草稿的完整研究內容以獨立章節形式併入 Soft Metadata > AI-Research Notes(supplement),故本次僅處理尚未套用的結構化 in-scope 欄位,未重複列入 positioning/methods 等主觀性補充發現。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-human-computer-studies.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/international-journal-of-human-computer-studies.md",
   "name": "International Journal of Human-Computer Studies",
   "identity_check": "WO2 草稿 ISSN(1071-5819)與既有檔案 Identity 表格中「ISSN (Print)」完全相符,name 欄位亦與目標期刊名稱一致,無更名/續刊疑慮,確認為同一連續出版品,WO2 內容適用。另外注意到:此檔案的 Soft Metadata 區塊底部已存在一段「AI-Research Notes (WO2 supplement, 2026-07-13)」,其內容與本次讀到的 WO2 JSON 逐字相同——顯示這份 WO2 草稿先前已被同一套流程(patch_existing_entries.py)以「補充說明」形式併入過此檔案一次,並未觸碰任何表格式量化欄位。",
   "changes": [],
@@ -1624,7 +1624,7 @@
   "summary": "既有檔案的所有 in-scope 欄位(Acceptance Rate、Desk Rejection Rate、Peer Review Type、AI Policy 全欄、Preprint Policy 各列)不是已有具體內容(即使簡短),就是 WO2 本身也查無可量化的確切答案(接受率/桌拒率兩邊都明確承認查無數字),因此本次提出 0 筆變更(changes: [])。唯一值得標記的是 Review Cycle Time 表中兩個仍為空白的列(first decision / first review),WO2 內部就存在兩組互相矛盾且低信心的數字,故不直接填入,改列為 1 筆 conflict 供人工判斷。此檔案先前已由同一流程將完整 WO2 內容以「AI-Research Notes」補充區塊形式併入 Soft Metadata,本次審閱未發現需要再額外處理之處。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-design.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/international-journal-of-design.md",
   "name": "International Journal of Design",
   "identity_check": "WO2 draft 的 ISSN（1991-3761）與現有檔案 Identity 表格的 ISSN (Print) 完全相符，且 name 欄位與現行刊名一致，無改名/前身情況，確認為同一連續出版品，WO2 內容可適用於本檔案。",
   "changes": [],
@@ -1651,7 +1651,7 @@
   "summary": "本次逐一比對後，changes 為 0 項，未提出任何直接覆蓋/填入既有欄位的變更：Metrics 表的 Acceptance Rate 與 Desk Rejection Rate 兩格，WO2 明確將對應數值留空(null)，誠實表示查無資料，故無可填內容；Review Cycle Time 四列中僅 Time to first decision 仍為純佔位符，但 WO2 提供的審稿週期敘述含糊（>12週 或 屬邀稿二選一）且該子項信度僅2/5，保守起見未逕行套入特定列；Preprint Policy 表格 WO2 本身亦為 null，無變更亦無衝突。另外發現 3 處既有內容與 WO2 發現直接矛盾（Peer Review Type 現有「單盲」vs WO2「雙盲」；AI Policy 現有假設「有政策」vs WO2 查無任何政策證據；Review Cycle Time 階段對應含糊），均列入 conflicts 供人工複核，不逕行覆蓋，符合「不粗填不覆蓋」的保守處理原則。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-abnormal-child-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-abnormal-child-psychology.md",
   "name": "Journal of Abnormal Child Psychology",
   "identity_check": "ISSN 0091-0627 與現存檔案 Identity 表一致，WO2 draft 的 name 欄位本身即註明「now: Research on Child and Adolescent Psychopathology, Springer journal 10802, current ISSN 2730-7166；0091-0627 為改名前的舊識別碼，指涉同一連續出版品」，且現存檔案 Soft Metadata 警示區塊也已載明 2021 年改名事實。兩者屬同一連續刊物，WO2 內容可套用。",
   "changes": [
@@ -1698,7 +1698,7 @@
    }
   ],
   "identity_check": "WO2 draft的 ISSN（0021-9010）與現有檔案 Identity 表的 ISSN (Print) 完全一致，且期刊名稱相同（Journal of Applied Psychology），無更名註記，確認為同一連續出版品，WO2 內容適用。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-applied-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-applied-psychology.md",
   "name": "Journal of Applied Psychology",
   "summary": "提出 1 項變更、2 項衝突：現有檔案的 Review Cycle Time、Preprint Policy、AI Policy 表格多已有實質內容（且 AI Policy 與定位發現已在同日稍早以「AI-Research Notes」附註方式併入，避免重複），僅 Review Cycle Time 的「Time to first decision」為真正空白佔位符，以 WO2 低信度數據（SciRev n=3）填入；Peer Review Type 因現有「雙盲」與 WO2 引用官方投稿頁得出的「單盲」屬實質矛盾而列為衝突待人工核對；Acceptance/Desk Rejection Rate 雖為佔位符但 WO2 本身也無具體數字可填，故僅列為衝突供留意，未做表格編輯。"
  },
@@ -1725,7 +1725,7 @@
    }
   ],
   "identity_check": "ISSN 完全吻合（Print 0021-843X / Online 1939-1846，現有檔案 Identity 表與 WO2 draft 一致），且現有檔案標題下方已有「⚠️ Renamed in 2022: Formerly Journal of Abnormal Psychology」的改名說明，與 WO2 draft 自身註記的「本刊於 2022 年由 Journal of Abnormal Psychology 更名為 JPCS，舊 ISSN 現導向 JPCS」完全對應——確認為同一連續刊物，WO2 內容可適用。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-psychopathology-and-clinical-science.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-psychopathology-and-clinical-science.md",
   "name": "Journal of Psychopathology and Clinical Science (formerly Journal of Abnormal Psychology)",
   "summary": "身分確認通過（ISSN 一致、已有改名註記），但本次審閱結論為 changes: []——範疇內唯一真正的佔位符欄位（Acceptance Rate、Desk Rejection Rate、Review Cycle Time 四列）在 WO2 draft 自身的 blanks 清單中已明確承認「無法確認為 JPCS 現行數據」（僅有更名前 n=3 的 SciRev 舊資料，且 desk-reject/acceptance 率被 SciRev 標為 n/a），不符合「有真實、有來源答案」的填寫門檻；而 Peer Review Type、AI Policy、Preprint Policy 等欄位現有檔案已有具體內容（非佔位符），且此檔案先前已於同日（2026-07-13）新增過一份完整的 WO2 supplement 段落收錄所有原始發現，故不再重複搬入表格。另外標記 3 則衝突供人工複核：Peer Review Type 的預設審查制度（雙盲 vs 單盲+可選雙盲）實質矛盾、Preprint Policy 審查中可否更新的潛在牴觸（WO2 來源為不相符的 SAGE DOI，可信度存疑）、以及一則屬於範疇外主觀欄位（Framing Requirements）的補充定位發現。"
  },
@@ -1761,12 +1761,12 @@
    }
   ],
   "identity_check": "WO2 草稿 ISSN(0021-9029)與既有檔案 Identity 表 ISSN (Print) 完全相符,期刊名稱一致(Journal of Applied Social Psychology,無改名紀錄),確認為同一連續出版品,WO2 內容可適用。另注意:此 WO2 草稿的部分內容(positioning/experiential/sources)已於 2026-07-13 由既有腳本作為「AI-Research Notes (WO2 supplement)」自由格式段落寫入 Soft Metadata 區塊末尾(見 Changelog 該日條目),本次任務是要另外檢視是否有「結構化欄位」(Metrics/Peer Review/AI Policy/Preprint)可依同一份 WO2 資料做外科手術式填補。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-applied-social-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-applied-social-psychology.md",
   "name": "Journal of Applied Social Psychology",
   "summary": "識別確認為同一刊物後,僅發現 2 處可安全填補的空白欄位(Review Cycle Time 的 Time to first review 與 Time to acceptance (total),皆來自 SciRev n=5 小樣本、已標註低信心);Acceptance Rate/Desk Rejection Rate 兩表 WO2 均無具體數字故不填;Peer Review Type 與 Preprint Policy 既有內容與 WO2 大致一致、非佔位符,未變動。另標記 2 項衝突供人工複核:AI Policy 的 leniency/gate 既有值與 WO2 值不同但屬已填欄位不可覆蓋,以及 WO2 的審稿經驗性發現(可能繞過標準送審流程直接拒稿)屬 Soft Metadata 主觀子章節範疇,僅供參考不直接編輯。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ieee-transactions-on-human-machine-systems.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/ieee-transactions-on-human-machine-systems.md",
   "name": "IEEE Transactions on Human-Machine Systems",
   "identity_check": "WO2 draft的 ISSN「2168-2291」與現有檔案 Identity 表的 ISSN (Print) 完全相符,期刊名稱亦逐字相同,且現有檔案並無改名註記,可確認為同一份持續發行的期刊,WO2 內容適用。",
   "changes": [
@@ -1796,7 +1796,7 @@
   "summary": "身分核對通過(ISSN 相符、無改名),故評估 WO2 內容之適用性。範圍內欄位中,Metrics > Acceptance Rate、Policies > Peer Review Type、AI Policy、Preprint Policy 現有內容皆已具體填寫(非佔位符),且與 WO2 發現並無實質矛盾(僅細節更精確,如 Peer Review Type 的「single-anonymous」與既有「single-blind」同義),依規則不予覆蓋,亦非真衝突故不列入 conflicts。唯一真正的佔位符欄位為 Metrics > Desk Rejection Rate 與 Review Cycle Time 表中「Time to first decision」「Time to acceptance (total)」三格,WO2 對此三格確有來源可查但數據彼此矛盾、樣本量極小(signal_quality 2/5),故提出的填值刻意保留「有爭議/低信心」的誠實措辭而非給出單一武斷數字。Review Cycle Time 的「Time to first review」與「Time to publication (after acceptance)」兩格因 WO2 無對應資料,維持原樣未提案。另外,WO2 的 positioning/experiential 定性發現(reviewer 態度、接受主題等)已由既有檔案中 2026-07-13 新增的「AI-Research Notes (WO2 supplement)」段落逐字收錄,無需再重複列入 conflicts。共提出 3 項變更、0 項衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\journal-of-clinical-and-experimental-neuropsychology.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/journal-of-clinical-and-experimental-neuropsychology.md",
   "name": "Journal of Clinical and Experimental Neuropsychology",
   "identity_check": "WO2 draft的 ISSN(1380-3395)與既有檔案 Identity 表的 ISSN (Print) 完全相符,期刊名稱也一致,無更名註記需求,可確認為同一份持續出版品。身份確認通過,WO2 內容可用於本次比對。",
   "changes": [],
@@ -1811,7 +1811,7 @@
   "summary": "本次比對未發現任何可套用的填空:Metrics 表的 Acceptance Rate、Desk Rejection Rate 與 Review Cycle Time 四列雖為占位符,但 WO2 的 experiential 欄位（review_time_months、desk_reject_pct、acceptance_note）皆為 null(signal_quality 0,無事證來源),故無資料可填;Peer Review、AI Policy 各列與 Preprint Policy 表既有內容皆非占位符(已有具體描述),依規則不予覆蓋。唯 Peer Review > Type 一項,既有「雙盲(推測)」與 WO2 引用期刊官方頁面得出的「單盲」之間存在實質矛盾,已列入 conflicts 供人工核實,不逕自覆蓋。另外,檔案中的 Soft Metadata > AI-Research Notes (WO2 supplement) 區塊先前(2026-07-13)已收錄本次 WO2 draft 的完整定位與 AI 政策研究內容,本次比對未發現需要再補充的新資訊。因此本次 changes 為空,conflicts 僅 1 項。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-counseling-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-counseling-psychology.md",
   "name": "Journal of Counseling Psychology",
   "identity_check": "WO2 草稿 ISSN「0022-0167」與既有檔案 Identity 表格 ISSN (Print) 完全吻合，兩者確為同一份持續發行的期刊，無更名或不連續問題，WO2 內容適用於本檔案。",
   "changes": [],
@@ -1832,7 +1832,7 @@
   "summary": "既有檔案的所有 in-scope 欄位（Acceptance Rate、Desk Rejection Rate、Review Cycle Time 四列、Peer Review Type、AI Policy 全部列、Preprint Policy 表格）皆非真正空白：Metrics 與 Review Cycle Time 雖仍是 *(fill manually)* 佔位符，但 WO2 本身在 experiential 區塊對應欄位也全為 null（明確排除未經查證的第三方聚合數據），因此無可靠事實可填；Peer Review Type、AI Policy、Preprint Policy 三處早已有實質內容（非佔位符），故不提出任何 changes（changes: []）。另外標記 2 項需人工複核的分歧：AI Policy 的寬容度評分與閘門定性（既有4分/No vs WO2的3分/conditional），以及 Peer Review Type 的確定性語氣差異（既有肯定為APA預設雙盲 vs WO2明確指出JCP層級未經確認）——兩者皆為既有內容與WO2發現的評分/確定性口徑分歧，而非新增事實，故列入 conflicts 供人工判斷，不直接覆蓋。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-consulting-and-clinical-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-consulting-and-clinical-psychology.md",
   "name": "Journal of Consulting and Clinical Psychology",
   "identity_check": "WO2 草稿的 ISSN（0022-006X）與現有檔案 Identity 表的 ISSN (Print) 完全相符，期刊名稱也一致，非改名或不同期刊的混淆情況（WO2 筆記中特別註明未與同名相似的 \"Journal of Clinical Psychology\" 混淆）。確認為同一份持續出版品，WO2 內容可正常適用。",
   "changes": [],
@@ -1853,7 +1853,7 @@
   "summary": "本次比對未發現任何可直接套用的欄位填補：Metrics 的 Acceptance Rate、Desk Rejection Rate 與 Review Cycle Time 四列在現有檔案中均為佔位符，但 WO2 草稿對應欄位（experiential.review_time_months、desk_reject_pct）皆為 null，無資料可填；Peer Review Type、AI Policy 各列、Preprint Policy 各列在現有檔案中皆已有具體內容（非佔位符），依規則不可覆蓋。故 changes 為空。另外標記 2 項留供人工複核的差異（Peer Review Type 用詞差異、AI Policy 寬容度評分與 gate 標籤差異），皆非同一救援等級的矛盾，而是量化/措辭層級的落差，不強行判定對錯。值得注意的是，本檔案 Soft Metadata 底部已存在一份 2026-07-13 加入的 WO2 supplement 筆記，內容與本次讀到的 WO2 草稿完全相同，顯示此期刊的 WO2 研究筆記先前已被當作補充說明整合過一次；本次任務聚焦於「表格內佔位符欄位」的逐一比對，結論仍是不需改動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\journal-of-design-history.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/journal-of-design-history.md",
   "name": "Journal of Design History",
   "identity_check": "ISSN 0952-4649 與現有檔案 Identity 表中的 Print ISSN 完全相符,標題亦一致,無更名註記,可確認 WO2 draft 與現有條目指向同一份持續出版的期刊,身份確認通過。",
   "changes": [],
@@ -1874,7 +1874,7 @@
   "summary": "身份確認通過後檢視所有 in-scope 欄位:Metrics 的 Acceptance Rate/Desk Rejection Rate 與 Review Cycle Time 四列雖為佔位符(*(community estimate)*),但 WO2 的 experiential 區塊(review_time_months/desk_reject_pct/acceptance_note)全為 null、且明確記錄 SciRev 該刊頁面查無資料,故無可用數據可填,changes 維持空陣列;Preprint Policy 表格既有內容與 WO2 查證結果方向一致,無需變動也無矛盾。另外發現兩處「已有內容 vs WO2 查證結果」的實質分歧——Peer Review Type(single-blind vs double-blind)與 AI Policy 的 permission gate/寬容度評分/Source URL——因既有欄位並非空白佔位符,依規則不可覆蓋,已整理為 2 筆 conflicts 供人工核實。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\journal-of-cognitive-neuroscience.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/journal-of-cognitive-neuroscience.md",
   "name": "Journal of Cognitive Neuroscience",
   "identity_check": "ISSN 完全吻合(Print 0898-929X / Online 1530-8898 對應 WO2 的 0898-929X),刊名亦一致,無更名紀錄,確認為同一份持續發行的期刊,WO2 內容適用。",
   "changes": [],
@@ -1895,7 +1895,7 @@
   "summary": "此條目的 Metrics > Acceptance Rate、Desk Rejection Rate 為佔位符但 WO2 並無可用的具體數字（WO2 blanks 明確標註查無來源），故未提出任何變更；Policies > Peer Review Type、AI Policy、Preprint Policy 三處在現有檔案中皆已有具體實質內容（非佔位符），依規則不得覆蓋。最終提出 0 筆可套用變更（changes: []），但標記 2 筆衝突供人工複核：AI Policy 是否真有專屬政策（現有=無 vs WO2=有,寬嚴度4 vs 3）,以及 Review Cycle Time 因 WO2 自認來源矛盾且樣本量過小而不建議直接填入單一數字。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-child-psychology-and-psychiatry.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-child-psychology-and-psychiatry.md",
   "name": "Journal of Child Psychology and Psychiatry",
   "identity_check": "WO2 草稿的 ISSN(0021-9630)與現有檔案 Identity 表的 ISSN(Print)完全一致,期刊名稱亦相同(WO2 僅多附縮寫 JCPP),確認為同一連續出版品,WO2 內容可套用於本檔案。",
   "changes": [
@@ -1943,7 +1943,7 @@
   "summary": "本次比對確認 WO2 草稿與現有檔案為同一期刊(ISSN 一致),共提出 2 項可填補的空白佔位欄位(Desk Rejection Rate 約 50%、Review Cycle Time 之 Time to acceptance total 約 3.6 個月),兩者皆有明確來源且信心度中高;另有 4 項因與既有內容產生矛盾(盲審類型、AI 政策寬鬆度評分)或屬主觀/範圍外章節(Framing Requirements 之補充定位發現、Time to first decision 與檔案內既有「~5 週」敘述量級不符)而列入 conflicts 供人工複核,未逕自覆蓋。Peer Review Type、AI Policy 各欄位、Preprint Policy 各列因既有內容已非空白佔位,依規則未提出變更。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-experimental-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-experimental-psychology.md",
   "name": "Journal of Experimental Psychology",
   "identity_check": "ISSN 相符(WO2 的 0022-1015 = 既有檔案 Identity 表的 ISSN Print 0022-1015),且兩份文件對「這是什麼」的認定完全一致:既有檔案本身已是 pre-1975 歷史刊名的交叉索引(1975年遭 APA 拆分為多本後繼期刊,標明 DO NOT SUBMIT),WO2 draft 也獨立查證得出同一結論(期刊已停刊,不套用後繼期刊的政策以免張冠李戴)。屬同一份出版品的延續性認定成立,可以套用——但 WO2 本身 signal_quality 為 0,所有欄位刻意留空(null),沒有可套用的實質內容。",
   "changes": [],
@@ -1951,7 +1951,7 @@
   "summary": "未提出任何變更:WO2 draft 的 overall_signal_quality 為 0,ai_policy/peer_review/preprint/experiential 各欄位皆為 null,WO2 自己在 sensitive_topics_note 中說明是刻意留白(避免把已停刊刊名的資料誤植、或誤用後繼期刊資料張冠李戴)。此外,既有檔案的 Changelog 顯示同一份 WO2 研究結論已於 2026-07-13(今日)透過 patch_existing_entries.py 以「AI-Research Notes (WO2 supplement)」區塊方式併入 Soft Metadata 章節,內容與這次讀到的 WO2 json 逐字對應,故本次比對屬於「已完成合併、無新資料」的情況,in-scope 欄位(Metrics 的 Acceptance/Desk Rejection Rate、Review Cycle Time 四列、Peer Review Type、AI Policy、Preprint Policy)要嘛已有實質內容非空白格,要嘛 WO2 沒有對應資料可填,故 changes 與 conflicts 皆為空。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\journal-of-experimental-psychology-learning-memory-and-cognition.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/journal-of-experimental-psychology-learning-memory-and-cognition.md",
   "name": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
   "identity_check": "WO2 draft的ISSN(0278-7393)與既有檔案Identity表的Print ISSN完全相符，期刊名稱亦完全一致，非改名情況，確認為同一連續出版品，WO2內容可正常適用。",
   "changes": [],
@@ -1967,7 +1967,7 @@
  },
  {
   "name": "Journal of Environmental Psychology",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-environmental-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-environmental-psychology.md",
   "identity_check": "WO2 草稿的 ISSN(0272-4944)與既有檔案 Identity 表格中的 ISSN (Print) 完全一致，且刊名相同（無更名註記），確認為同一份持續出版的期刊，WO2 內容可正常套用。",
   "changes": [
    {
@@ -2021,12 +2021,12 @@
   ],
   "conflicts": [],
   "identity_check": "WO2 草稿的 ISSN(0022-0965)與現有檔案 Identity 表的 ISSN (Print) 完全一致,期刊名稱亦逐字相同,無更名註記,確認為同一份連續出版品,WO2 內容適用。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-experimental-child-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-experimental-child-psychology.md",
   "name": "Journal of Experimental Child Psychology",
   "summary": "身分核對通過後,逐一檢視六類 in-scope 欄位:Metrics 的 Acceptance Rate / Desk Rejection Rate 仍是空白但 WO2 明確表示查無可靠數據(SciRev 顯示 n/a,且刻意捨棄了不可信的「29%」網路數字),故不填;Review Cycle Time 的「Time to first decision」與「Time to acceptance (total)」原為 *(fill manually)* 佔位符,WO2 有 SciRev 來源的具體估計值(~1.5 個月),故提出 2 項填補(信心度標為 low,因 WO2 signal_quality 僅 2/5 且樣本極小);「Time to first review」與「Time to publication」WO2 無對應數據,維持空白。Peer Review Type、AI Policy 全部欄位、Preprint Policy 各列在現有檔案中均已有具體實質內容(非佔位符),且與 WO2 對應內容一致無矛盾,故不變動,也不構成衝突。WO2 的 positioning/AI 政策補充性質內容已於先前一次 patch(2026-07-13)以「AI-Research Notes」附加區塊形式併入 Soft Metadata,本次不重複提出衝突。最終:2 項填補建議,0 項衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-educational-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-educational-psychology.md",
   "name": "Journal of Educational Psychology",
   "identity_check": "WO2 草稿的 ISSN「0022-0663」與現有檔案 Identity 表的「ISSN (Print)」0022-0663 完全相符，期刊名稱亦完全一致（Journal of Educational Psychology），無改名註記，確認兩者指涉同一份持續發行之期刊，WO2 內容可適用於本檔案。",
   "changes": [
@@ -2049,7 +2049,7 @@
   "summary": "本次比對僅發現 1 處真正的空白佔位符可用 WO2 資料填補：Review Cycle Time 表的「Time to first review」列（原為 *(fill manually)*），採用 SciRev n=3 的低信度數據補上並明確標註樣本量與信心度為 low。Metrics 的 Acceptance Rate、Desk Rejection Rate 兩列，以及 Review Cycle Time 的「first decision」「acceptance total」「publication」三列，因 WO2 本身也標示為查無資料（acceptance_desk_reject_pct 留空）或資料語意不完全對應（total processing time 摻雜一筆 desk-reject 案例，若填入「acceptance total」恐產生誤導），故不予填寫。Peer Review > Type、AI Policy 全部欄位、Preprint Policy 各列因現有內容皆已有具體實質敘述（非空白佔位符），依規則維持不動、不覆蓋。另標記 1 處衝突：AI Policy 的 Leniency 評分現有為 4，WO2 判定為 3，分歧留待人工覆核，未逕行修改。WO2 對 Soft Metadata 主觀章節（positioning/methods_welcome 等）之補充發現，此檔案先前已以「AI-Research Notes」章節完整呈現，本次未見需要新增之額外衝突項目。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-personality-assessment.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-personality-assessment.md",
   "name": "Journal of Personality Assessment",
   "identity_check": "ISSN 完全吻合(Print 0022-3891 = WO2 issn 0022-3891),期刊名稱一致,現存檔案無改名註記,確認為同一連續出版品,WO2 內容可適用。",
   "changes": [],
@@ -2064,7 +2064,7 @@
   "summary": "本次檢視發現:(1) Metrics 的 Acceptance Rate、Desk Rejection Rate,以及 Review Cycle Time 四列雖為 placeholder,但 WO2 draft 的 experiential 區塊(review_time_months / desk_reject_pct / acceptance_note)全部為 null,沒有可填入的實質數據;(2) Policies > Peer Review > Type、AI Policy 全部欄位、Preprint Policy 全部欄位在現存檔案中都已有具體內容(非裸 placeholder),依規則不得覆蓋,且內容與 WO2 findings 並無實質矛盾(Peer Review Type 的「double-anonymized」與 WO2 的「double-blind」為同義敘述的細節補充,非衝突);(3) 值得注意的是,此檔案的 Soft Metadata > AI-Research Notes 小節已在 2026-07-13 由同一份 WO2 資料以「補充獨立研究」形式加入過(Changelog 亦有記錄),故本次 WO2 draft 內容已透過先前的流程完整體現於檔案中,不需重複套用。因此本次 in-scope 欄位提出 changes: [],僅標記 1 筆 AI Policy 寬容度評分的主觀分歧供人工複核。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\journal-of-experimental-psychology-general.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/journal-of-experimental-psychology-general.md",
   "name": "Journal of Experimental Psychology: General",
   "identity_check": "ISSN 相符：既有檔案 Identity 表 ISSN (Print) 為 0096-3445，WO2 草稿 issn 欄位亦為 0096-3445，且刊名指涉同一份連續出版品，無更名註記或身分疑義，判定為同一期刊，WO2 內容可比對套用。",
   "changes": [
@@ -2112,7 +2112,7 @@
   "summary": "本次比對共提出 2 項可套用之變更，均為 Review Cycle Time 表中原本空白的「Time to first review」與「Time to acceptance (total)」兩列，依 WO2 引用的 SciRev 數據（n=6 自報樣本，信心度低）填入中位數估計值；Metrics 中的 Acceptance Rate 與 Desk Rejection Rate 因 WO2 同樣查無具體數字而維持原空白、未變動。另標記 4 項衝突／待複核事項：Peer Review Type 是否強制雙盲的直接矛盾、AI Policy 寬容度評分不一致（4 vs 3）、以及兩項觸及主觀章節（Framing Requirements、Reviewer Pool Characteristics）的補充性發現，皆依規則不逕行覆蓋，留待人工判斷。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-occupational-health-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-occupational-health-psychology.md",
   "name": "Journal of Occupational Health Psychology",
   "identity_check": "WO2 草稿 ISSN(1076-8998)與現有檔案 Identity 表之 ISSN (Print) 完全相符,期刊名稱亦一致,無更名註記,確認為同一連續出版品,WO2 內容可正常套用審查流程。",
   "changes": [],
@@ -2145,7 +2145,7 @@
   "summary": "身分核對通過(ISSN一致、無更名),但逐項比對後,所有 in-scope 佔位符欄位皆因 WO2 缺乏足夠具體且明確可對應的資料而未提出任何 changes(如 Acceptance Rate/Desk Rejection Rate 完全查無數據;Review Cycle Time 雖有 SciRev 數字但樣本僅2筆、訊號品質1/5且無法乾淨對應四個子欄位)。另外標記4項衝突供人工複核:Peer Review Type(雙盲 vs 疑似單盲的用詞差異)、AI Policy Leniency 評分(4 vs 3)、Review Cycle Time 的低品質數據是否採用、以及 WO2 對 Framing/Aims & Scope 的補充發現。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-personality.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-personality.md",
   "name": "Journal of Personality",
   "identity_check": "WO2 草稿的 ISSN（0022-3506）與現有檔案 Identity 表的 ISSN (Print) 完全一致，刊名亦均為「Journal of Personality」，無任何更名註記，確認為同一連續出版品，WO2 內容可正常套用。",
   "changes": [
@@ -2175,7 +2175,7 @@
   "summary": "身分核對通過（ISSN 與刊名一致）。Metrics 的 Acceptance Rate／Desk Rejection Rate 兩格仍為空白佔位符，但 WO2 該二欄位本身也是 null（無證據），故未提出變更。Review Cycle Time 表格中的「Time to first review」與「Time to acceptance (total)」原為空白佔位符，WO2 提供了有來源（SciRev）但樣本極小、附帶明確保留字句的粗略估計，已提出 2 筆低信心度填補建議，並保留原文的不確定性用語；「Time to first decision」與「Time to publication」因 WO2 無對應資料，維持空白。Peer Review > Type、AI Policy 全部欄位、Preprint Policy 全部欄位在現有檔案中皆已有實質內容（非裸佔位符），依規則不得覆蓋；其中 Peer Review > Type 與 WO2 結論直接矛盾（雙盲 vs 單盲），已列為 1 筆衝突待人工複核，AI Policy 與 Preprint Policy 的 WO2 內容與現有描述大致一致（僅措辭/評分些微差異，非實質矛盾），故未另外列為衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-experimental-psychology-human-perception-and-performance.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-experimental-psychology-human-perception-and-performance.md",
   "name": "Journal of Experimental Psychology: Human Perception and Performance",
   "identity_check": "WO2 草稿 ISSN(0096-1523)與現有檔案 Identity 表 ISSN (Print) 完全相符,期刊名稱亦一致,確認為同一連續出版品,無改名或身分不符問題,WO2 內容適用審閱。",
   "changes": [],
@@ -2196,7 +2196,7 @@
   "summary": "身分確認通過(ISSN 相符),但逐欄檢視後未提出任何直接變更:Metrics 的 Acceptance Rate/Desk Rejection Rate 雖為佔位符,WO2 並無實際數字可填;Peer Review Type、AI Policy 各欄、Preprint Policy 表格在現有檔案中皆已有實質內容(非佔位符,且多由維護者於 2026-05-16 手動填寫),依規則不得覆蓋;Review Cycle Time 四列雖為佔位符,但 WO2 提供的時間數字本身標註來源樣本極小且對應哪個階段不明確,故不逕自填入。共標記 2 項衝突供人工複核(Review Cycle Time 的模糊時間數據、AI Policy Leniency 評分 4 分 vs 3 分的主觀差異),其餘 WO2 內容(定位/AI 政策敘述/經驗發現)已由先前一輪處理原樣寫入檔案的『AI-Research Notes』補充區塊,無需重複處理。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-experimental-social-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-experimental-social-psychology.md",
   "name": "Journal of Experimental Social Psychology",
   "identity_check": "WO2 草稿 ISSN(0022-1031)與現有檔案 Identity 表 ISSN (Print) 完全相符,name 欄位僅多附註 \"(JESP)\" 縮寫,無改名情況,確認為同一份持續發行的期刊,WO2 內容適用。另外注意:現有檔案 Soft Metadata > AI-Research Notes 區塊已於 2026-07-13 收錄過這份 WO2 草稿的完整內容(逐字相同),本次任務僅需再檢視結構化表格(Metrics/Review Cycle Time/Policies)欄位是否有可填的空格。",
   "changes": [],
@@ -2223,7 +2223,7 @@
   "summary": "此檔案的結構化 in-scope 欄位(Metrics 表 Acceptance/Desk Rejection Rate、AI Policy 各列、Preprint Policy 表)多數已有實質內容或 WO2 本身無具體數據可填,故本次未提出任何 changes(0 筆);另發現 3 處值得人工複核的衝突——(1) Peer Review Type 現有寫「single-blind 預設值」但 WO2 引用該刊 Guide for Authors 證實為 double-blind,屬實質矛盾;(2) Review Cycle Time 兩個欄位雖為空白,但 WO2 自承其審稿時間數據(2.1 個月 vs 知乎轉述 5-7 個月)互相矛盾且訊號品質僅 2/5,不足以視為「有把握的答案」故不填入;(3) AI Policy 摘要中「審稿人是否可用 AI」的範圍描述,現有版本寫全面禁止,WO2 版本則指出僅禁止上傳稿件、允許潤飾審稿意見等有限度使用,兩者範圍不同。三項皆已列入 conflicts 供人工判斷,未擅自覆蓋既有內容。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-social-and-clinical-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-social-and-clinical-psychology.md",
   "name": "Journal of Social and Clinical Psychology",
   "identity_check": "ISSN 完全吻合（Print 0736-7236 / WO2 亦引用 0736-7236），期刊名稱一致，無更名註記，確認為同一連續出版品，WO2 內容可適用。",
   "changes": [],
@@ -2254,12 +2254,12 @@
    }
   ],
   "identity_check": "WO2 草稿的 name 為「Journal of Research in Personality」,ISSN 0092-6566 與既有檔案 Identity 表的 ISSN (Print) 完全相符,確認為同一份連續出版品,無更名或身分不符問題,WO2 內容原則上適用。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-research-in-personality.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-research-in-personality.md",
   "name": "Journal of Research in Personality",
   "summary": "本次比對未提出任何可套用的填補(changes 為 0 筆):Metrics 的 Acceptance Rate/Desk Rejection Rate 與 Review Cycle Time 四列雖為空白佔位符,但 WO2 對應欄位(experiential.review_time_months、desk_reject_pct、acceptance_note)全部為 null 且已在 blanks 中說明證據不足,故無資料可填;Peer Review > Type 與 Preprint Policy 表既有內容已具體且與 WO2 未直接牴觸,不予變更;AI Policy 表既有內容已完整(非佔位符),不可覆蓋,但發現與 WO2 對同一份 Elsevier 通用政策給出不同寬容度評分(3 vs 2)的實質分歧,已列入 1 筆 conflicts 供人工覆核;另外注意到既有檔案中已於 2026-07-13 由同一批次腳本在 Soft Metadata > AI-Research Notes 補上 WO2 的 AI 政策與定位補充說明,屬於本次審閱範圍之外的區塊,故未再重複處理。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-personality-and-social-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-personality-and-social-psychology.md",
   "name": "Journal of Personality and Social Psychology",
   "identity_check": "WO2 草稿的 ISSN「0022-3514」與現有檔案 Identity 表的 ISSN (Print) 完全相符,期刊名稱亦一致,現有檔案標題/橫幅未見更名註記,判定為同一連續出版品,可直接套用 WO2 內容進行審閱。",
   "changes": [
@@ -2288,7 +2288,7 @@
   "summary": "本次比對僅發現 1 處可套用的空白填補(Review Cycle Time 表的 Time to first review 列,以 SciRev 小樣本數據回填並於備註中標明樣本量小、年代較舊的侷限);另有 2 處既有內容已具體填寫但與 WO2 產生實質分歧(Peer Review 的 Type 列、AI Policy 的 Leniency/守門機制定性),依規則列為衝突留待人工裁決,未逕行覆蓋。Metrics 表的 Acceptance Rate 與 Desk Rejection Rate 雖為空白,但 WO2 本身也明確表示查無可靠公開數字,故維持原狀;Preprint Policy 表各列因現有內容已具體且與 WO2 無矛盾,不予變動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\memory-and-cognition.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/memory-and-cognition.md",
   "name": "Memory & Cognition",
   "identity_check": "WO2 draft的 ISSN（0090-502X）與既有檔案 Identity 表的 ISSN (Print) 完全一致，且 WO2 draft 的 \"name\" 欄位本身就是 \"Memory & Cognition\"，與目標清單名稱相同，無改名或身分歧異疑慮，判定為同一份連續出版品，WO2 內容可正常套用。",
   "changes": [
@@ -2325,7 +2325,7 @@
   "summary": "身分確認通過（ISSN 與名稱皆一致）。在授權範圍內，Review Cycle Time 表中「Time to first decision」與「Time to first review」兩列原為裸占位符 *(community estimate)*，WO2 提供了具體且可溯源（SciRev）的月數數據，予以填入（惟樣本僅 3 筆、信心偏低已加註）；Acceptance Rate、Desk Rejection Rate、Time to acceptance (total) 因 WO2 無具體數字或已有實質內容而不予更動。另標記兩項衝突：Peer Review Type 既有「單盲」與 WO2 二手來源提及「雙盲」矛盾且雙方皆非一手驗證，需人工查證；以及 Acceptance Rate 相關的 SciRev 難度評分（非接受率數字，僅供參考）。Policies > AI Policy 與 Preprint Policy 因既有內容已非裸占位符（已有實質敘述），依規則不予更動。</summary>\n"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-vocational-behavior.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-vocational-behavior.md",
   "name": "Journal of Vocational Behavior",
   "identity_check": "WO2 草稿 name 為「Journal of Vocational Behavior」，ISSN 0001-8791 與既有檔案 Identity 表 ISSN (Print) 完全一致，無更名註記問題——確認為同一份持續發行的期刊，WO2 內容可直接套用。另注意：檔案內已有一個由同一 pipeline 先前執行留下的「AI-Research Notes (WO2 supplement, 2026-07-13)」補充小節（在 Soft Metadata 下），內容與本次讀到的 WO2 JSON 完全對應——這是另一機制已完成的附註動作，不影響本次任務範圍判斷。",
   "changes": [
@@ -2348,7 +2348,7 @@
   "summary": "識別確認通過（ISSN 一致，非更名情形）。範圍內欄位逐一比對後，僅「Time to first decision」與「Time to first review」兩格是真正的裸占位符（*(community estimate)*）且 WO2 有可歸屬的具體來源數據（SciRev 調查，惟樣本僅 6 筆，已在備註欄註明樣本量小以求誠實），故提出 2 處填補。其餘同屬範圍的欄位——Acceptance Rate、Desk Rejection Rate（WO2 該二值均為 null，查無數據）、Time to acceptance total（WO2 無對應可歸屬數值）、Peer Review Type（WO2 為 null，且既有內容已非裸占位符）、AI Policy 全部欄位（既有內容已描述具體政策，非占位符，依規則不得覆蓋）、Preprint Policy 各列（既有內容已具體，非占位符）——皆維持原樣，未發現需要人工判斷的實質衝突，故 conflicts 為空。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\multimodal-technologies-and-interaction.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/multimodal-technologies-and-interaction.md",
   "name": "Multimodal Technologies and Interaction",
   "identity_check": "ISSN 2414-4088 於WO2草稿與現有檔案Identity表完全一致，WO2的\"name\"欄位（Multimodal Technologies and Interaction）亦與現有檔案標題相同，無任何改名註記，確認為同一持續發行之期刊，WO2內容可直接套用。",
   "changes": [
@@ -2371,7 +2371,7 @@
   "summary": "本次審閱僅提出1項變更：Review Cycle Time表的「Time to first decision」原為純佔位符(*(fill manually)*)，WO2提供了具體來源數據（MDPI官方自報中位數21.7天，H2 2025），雖signal_quality僅1/5（出版社自報、非期刊獨有一手資料），但符合「有出處即可填」的判準，故予以填入並註明其信賴限制。另標記1項衝突：AI Policy的Leniency評分現有為4、WO2為3，雙方對同一揭露式政策的寬鬆度評價不同，留待人工複核，未逕自覆蓋。其餘同範疇欄位（Acceptance Rate、Desk Rejection Rate、Time to first review/acceptance total/publication、Peer Review Type、AI Policy其餘四列、Preprint Policy四列）皆因既有具體內容（非佔位符）或WO2本身查無對應資料（experiential.desk_reject_pct、acceptance_note等WO2自陳為null）而不予變動；Special Issue收稿方向等主觀定位發現，因已於檔案中「AI-Research Notes」補充區塊完整呈現（前次通過同一機制加入），不重複列為衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\neuropsychology.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/neuropsychology.md",
   "name": "Neuropsychology",
   "identity_check": "WO2 draft的 ISSN(0894-4105)與既有檔案 Identity 表的 ISSN (Print) 完全相符,期刊名稱亦相符(\"Neuropsychology\"),為同一連續出版品,可套用 WO2 內容。且此檔案 Soft Metadata 區已有先前一輪 patch(2026-07-13)加入的「AI-Research Notes (WO2 supplement)」段落,顯示 WO2 draft 先前已被引入作補充說明;本次任務僅檢視尚未處理的結構化欄位(Metrics/Review Cycle Time/Peer Review/AI Policy/Preprint Policy)。",
   "changes": [
@@ -2407,7 +2407,7 @@
   "summary": "身份確認通過(ISSN 與刊名相符),故針對既有檔案中仍為 placeholder 的 Review Cycle Time 兩列(Time to first review、Time to acceptance total)提出 2 項填補,皆取自 WO2 唯一可用的 SciRev n=1 自陳資料(訊號品質低,已標註來源與限制);Acceptance Rate 與 Desk Rejection Rate 因 WO2 同樣查無數據,維持原狀未變動。另因既有 Peer Review Type 與 AI Policy 的 gate/寬鬆度欄位已有實質內容且與 WO2 發現存在直接矛盾,依規則不覆蓋,改列為 2 項衝突交由人工複核;Preprint Policy 與已在 Soft Metadata 補充過的定位/經驗性發現則因無實質矛盾或已處理而未再重複列出。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\new-ideas-in-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/new-ideas-in-psychology.md",
   "name": "New Ideas in Psychology",
   "identity_check": "WO2 draft的 ISSN(0732-118X)與 name(New Ideas in Psychology)與既有檔案 Identity 表完全一致,無更名註記,確認為同一份持續出版的期刊,WO2 內容可適用審查。",
   "changes": [],
@@ -2428,7 +2428,7 @@
   "summary": "本次比對後未提出任何 changes——Metrics 的 Acceptance Rate/Desk Rejection Rate 與 Review Cycle Time 四列雖為占位符,但 WO2 自身在 blanks 清單中已承認錄用率(17%,僅二手彙整來源)、審稿週期(SciRev n=1、二手 3 個月)等數據證據力不足,不符合『有把握、有來源的答案』門檻,故不予填入(此結論已於既有檔案的 AI-Research Notes 區塊中如實記錄);Preprint Policy 各列既有內容與 WO2 一致,無需變動。另發現兩處實質衝突已列入 conflicts:(1) Peer Review Type 既有條目傾向 single-blind(待驗證)但 WO2 從同一份 Guide for Authors 得出 double-blind 的相反結論;(2) AI Policy 既有條目主張 NIP 有期刊特化的影像生成限制,但 WO2 表示查無期刊層級政策、僅有 Elsevier 通用政策。兩者皆因既有欄位已有實質內容且與 WO2 直接矛盾,依規則保留原文、留待人工核實,不逕行覆蓋。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\neuroscience-of-consciousness.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/neuroscience-of-consciousness.md",
   "name": "Neuroscience of Consciousness",
   "identity_check": "WO2 draft的 ISSN(2057-2107)與 name(「Neuroscience of Consciousness」)與既有檔案 Identity 表完全一致,確認為同一份連續出版品,WO2 內容可正常套用。",
   "changes": [
@@ -2444,7 +2444,7 @@
   "summary": "逐欄比對後僅提出 1 項變更:Review Cycle Time 的「Time to first decision」原為空白佔位符(*(community estimate)*),WO2 提供了有來源的數據,但該數據本身officially聲稱的6週與多個中國聚合站聲稱的19週互相矛盾且都無法交叉驗證,故填入時保留兩者並註明衝突狀態,而非武斷取一。其餘同範圍欄位:Acceptance Rate、Desk Rejection Rate、Time to first review、Time to acceptance (total) 雖為空白佔位符,但WO2本身也明確查無數據(experiential.desk_reject_pct為null、無接受率數字、無單獨「first review」時間),故不填;Peer Review > Type、AI Policy 全表、Preprint Policy 全表已有具體實質內容(非佔位符),WO2雖有更細節或一致的補充,但未構成實質矛盾,依規則不觸碰、不強行「改善」。因此本次無需列入 conflicts。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\neuroimage.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/neuroimage.md",
   "name": "NeuroImage",
   "identity_check": "WO2 草稿 ISSN(1053-8119)與現有檔案 Identity 表之 ISSN (Print)(1053-8119)相符,name 亦一致為「NeuroImage」,現有檔案標題/banner 無更名註記。確認為同一持續出版品,WO2 內容可套用於本檔案。",
   "changes": [
@@ -2452,28 +2452,28 @@
     "field": "Metrics > Acceptance Rate",
     "old_snippet": "| **Acceptance Rate** | *(community estimate)* | |",
     "new_value": "| **Acceptance Rate** | *(Not officially disclosed. SciRev sample n=8: ~12.5% (1/8 accepted); one muchong.com user estimate ~20% for domestic-author submissions — both small-sample/unofficial, see Soft Metadata § AI-Research Notes)* | |",
-    "source": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\_soft_metadata_drafts\\_per_journal\\neuroimage.json (experiential.acceptance_note); https://scirev.org/reviews/neuroimage/; https://muchong.com/bbs/journal.php?view=detail&jid=6178",
+    "source": "skills/journal-atlas/references/_soft_metadata_drafts/_per_journal/neuroimage.json (experiential.acceptance_note); https://scirev.org/reviews/neuroimage/; https://muchong.com/bbs/journal.php?view=detail&jid=6178",
     "confidence": "medium"
    },
    {
     "field": "Metrics > Desk Rejection Rate",
     "old_snippet": "| **Desk Rejection Rate** | *(community estimate)* | |",
     "new_value": "| **Desk Rejection Rate** | *(Not officially disclosed. SciRev sample n=8: ~75% (6/8) desk-rejected; desk-reject turnaround 3–41 days — small sample, see Soft Metadata § AI-Research Notes)* | |",
-    "source": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\_soft_metadata_drafts\\_per_journal\\neuroimage.json (experiential.desk_reject_pct); https://scirev.org/reviews/neuroimage/",
+    "source": "skills/journal-atlas/references/_soft_metadata_drafts/_per_journal/neuroimage.json (experiential.desk_reject_pct); https://scirev.org/reviews/neuroimage/",
     "confidence": "medium"
    },
    {
     "field": "Review Cycle Time > Time to first decision",
     "old_snippet": "| **Time to first decision** | *(community estimate)* | |",
     "new_value": "| **Time to first decision** | *(Not officially disclosed. SciRev n=8 average ~6.1 weeks (non-reject cases 3.0–8.4 weeks); muchong.com users report ~2 months, unofficial — see Soft Metadata § AI-Research Notes)* | |",
-    "source": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\_soft_metadata_drafts\\_per_journal\\neuroimage.json (experiential.review_time_months); https://scirev.org/reviews/neuroimage/; https://muchong.com/bbs/journal.php?view=detail&jid=6178",
+    "source": "skills/journal-atlas/references/_soft_metadata_drafts/_per_journal/neuroimage.json (experiential.review_time_months); https://scirev.org/reviews/neuroimage/; https://muchong.com/bbs/journal.php?view=detail&jid=6178",
     "confidence": "medium"
    },
    {
     "field": "Review Cycle Time > Time to first review",
     "old_snippet": "| **Time to first review** | *(community estimate)* | |",
     "new_value": "| **Time to first review** | *(Not officially disclosed. Academic-accelerator aggregator reports ~41.5 days to first revision report, ~13.8 days to first editorial decision — aggregator methodology unclear, cross-reference only, see Soft Metadata § AI-Research Notes)* | |",
-    "source": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\_soft_metadata_drafts\\_per_journal\\neuroimage.json (experiential.review_time_months); https://academic-accelerator.com/Review-Speed/NeuroImage",
+    "source": "skills/journal-atlas/references/_soft_metadata_drafts/_per_journal/neuroimage.json (experiential.review_time_months); https://academic-accelerator.com/Review-Speed/NeuroImage",
     "confidence": "low"
    }
   ],
@@ -2494,7 +2494,7 @@
   "summary": "身分核對通過（ISSN 相符、無更名爭議）。提出 4 項填補：Metrics 的 Acceptance Rate、Desk Rejection Rate，以及 Review Cycle Time 的 Time to first decision、Time to first review，四者原值皆為裸的「*(community estimate)*」佔位符，改以 WO2 SciRev(n=8)/muchong.com/academic-accelerator 之具體但小樣本、已明確加註限制的數據填入，並指向既有 AI-Research Notes 詳情；Time to acceptance (total) 因 WO2 無對應資料故未動。另標記 2 項衝突不逕行覆蓋：(1) Peer Review Type 現有「single-blind 通則猜測」與 WO2「double-anonymized(雙盲)」之實質矛盾，留待人工查證現行 guide-for-authors；(2) WO2 審稿人文化/國際作者接受度等經驗性發現觸及主觀評估區塊且已於前一輪收錄於 AI-Research Notes，僅供留意不重複處理。AI Policy 與 Preprint Policy 表格因現有內容已非佔位符（有具體描述），依規則不予變動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\personality-and-social-psychology-review.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/personality-and-social-psychology-review.md",
   "name": "Personality and Social Psychology Review",
   "identity_check": "WO2草稿的ISSN（1088-8683）與既有檔案Identity表格的ISSN (Print)完全一致，刊名亦相同（Personality and Social Psychology Review），無更名情形，判定為同一連續出版品，WO2內容可適用。",
   "changes": [],
@@ -2509,7 +2509,7 @@
   "summary": "本次比對後未提出任何欄位變更：Metrics的Acceptance Rate/Desk Rejection Rate與Review Cycle Time四列雖仍為佔位符，但WO2對應欄位（experiential.review_time_months、desk_reject_pct、acceptance_note）皆為null、無實據可填；Peer Review > Type、AI Policy全部欄位、以及Preprint Policy表格既有內容皆已具體（非裸佔位符），依規則不得覆蓋，其中WO2內容多為佐證或補充細節而非矛盾，故不動。唯一列入conflicts的是AI Policy的寬嚴度評分（既有4分 vs WO2的3分）之程度差異，留供人工複核。另外，這份WO2草稿的AI政策與定位發現實際上已於2026-07-13以「AI-Research Notes (WO2 supplement)」補充區塊逐字併入該檔案的Soft Metadata章節（見檔案第221-251行、Changelog第297行），顯示此次合併工作先前已完成，本次為重複檢查，故範圍內表格無新增變更是合理且預期的結果。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\personality-and-individual-differences.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/personality-and-individual-differences.md",
   "name": "Personality and Individual Differences",
   "identity_check": "WO2 draft的 name 與 ISSN(0191-8869)與現有檔案 Identity 表完全一致,同一份連續出版品,無更名疑慮,WO2 內容可直接套用審查。",
   "changes": [
@@ -2552,7 +2552,7 @@
   "summary": "共提出 3 項可安全填補的變更,皆為 Review Cycle Time 表格中原本標示 *(fill manually)* 的空白列(首次決定、首次審查、接受總時程),依據 WO2 引用的 SciRev(n=13)與中文論壇(fabiaoji/papertrans, n=1009)數據填入,並在 Notes 欄位如實註明樣本來源與兩來源時程差異,不做武斷合併。另標記 2 項衝突留待人工判斷:(1) Peer Review Type 欄位現有的「單盲(因刊而異)」與 WO2 引用官方 Guide for Authors 的「雙盲」明確矛盾;(2) Acceptance/Desk Rejection Rate 雖是空白 placeholder,但 WO2 自己也承認無官方數字、僅有不具代表性的極小樣本自述,不宜直接當作確定數字填入,故不填入具體百分比,改列為衝突供後續核實。AI Policy、Preprint Policy 各列現有內容皆已具體且與 WO2 一致或無實質矛盾,故未提出變更;經查該檔案先前已有一次 WO2 supplement 追加(2026-07-13 changelog),本次審查未在既有 Soft Metadata / Strategic Notes / Changelog 範圍內做任何改動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\personality-and-social-psychology-bulletin.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/personality-and-social-psychology-bulletin.md",
   "name": "Personality and Social Psychology Bulletin",
   "identity_check": "WO2 草稿的 issn 欄位「0146-1672」與既有檔案 Identity 表格中的 ISSN (Print) 完全相符,且既有檔案標題無任何更名註記,確認為同一份持續發行的期刊,WO2 內容可正常套用。另外注意:此檔案在 2026-07-13 已被同一批 WO2 資料的補充段落(Soft Metadata > AI-Research Notes)處理過一次,但那次只新增了獨立研究附註,並未觸碰本次要檢查的結構化表格(Metrics/Policies)欄位,故本次仍需針對 in-scope 欄位單獨比對。",
   "changes": [
@@ -2649,12 +2649,12 @@
    }
   ],
   "identity_check": "WO2 草稿的 ISSN(2522-5839)與現有檔案 Identity 表的 ISSN (Print)(2522-5839)完全相符,期刊名稱亦一致(Nature Machine Intelligence),無改名情況,判定為同一連續出版品,WO2 內容可直接套用。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\nature-machine-intelligence.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/nature-machine-intelligence.md",
   "name": "Nature Machine Intelligence",
   "summary": "提出 9 處填補:Peer Review > Type 1 處、Policies > AI Policy 5 處、Review Cycle Time 2 處、Preprint Policy 1 處,均為原本空白佔位符(*(fill manually)*)且 WO2 有具體來源佐證(其中 AI Policy 內容其實已以「WO2 supplement」形式存在於 Soft Metadata 區塊,但結構化的 Policies > AI Policy 表格本身仍是空的,故此次予以補齊,並在填入值中保留「非 NMI 專屬頁」的重要限定說明)。Review Cycle Time 的兩處填補雖有來源(SciRev)但樣本僅 n=4,已於 Notes 欄註記信心偏低,標記為 low confidence。Metrics 表的 Acceptance Rate 與 Desk Rejection Rate 因 WO2 該欄位皆為 null,未提出填補。另標記 1 則衝突:WO2 positioning.methods_welcome 觸及範圍外的主觀章節(Methodological Preferences / Best Suited For),故僅列入 conflicts 供人工參考,未直接編輯。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\personnel-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/personnel-psychology.md",
   "name": "Personnel Psychology",
   "identity_check": "WO2 draft 的 ISSN(0031-5826)與現有檔案 Identity 表格中的 ISSN (Print) 完全相符，且刊名同為 \"Personnel Psychology\"，無改名註記，判定為同一連續性刊物，WO2 內容可直接適用。",
   "changes": [
@@ -2677,7 +2677,7 @@
   "summary": "提出 2 筆變更，均為「Review Cycle Time」表格中原本標示 *(fill manually)* 的空格，改填 WO2 從 SciRev（n=3）與 LetPub 取得、方向一致但樣本極小的審稿時程數據，並在 Notes 欄註明樣本量與來源以維持透明度；Metrics 的 Acceptance Rate / Desk Rejection Rate 因 WO2 明確表示查無可信數字（並主動排除網傳「4%接受率」為不可信）故未填；Peer Review > Type、AI Policy 全部欄位、Preprint Policy 表格因原本已有具體內容（非佔位符）而未觸碰，WO2 在這些欄位上的發現與既有內容並無實質矛盾（僅更細節或本身也不確定），故未列入 conflicts；此外 WO2 的 positioning/experiential/AI政策敘事型發現已於 2026-07-13 的 Changelog 中以「AI-Research Notes (WO2 supplement)」區塊完整收錄於 Soft Metadata 之下，不再重複標記為 conflicts。未發現需要人工裁決的真正衝突項目。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\personal-and-ubiquitous-computing.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/personal-and-ubiquitous-computing.md",
   "name": "Personal and Ubiquitous Computing",
   "identity_check": "WO2 草稿的 ISSN 為 1617-4909,與既有檔案 Identity 表的 ISSN (Print) 1617-4909 完全相符;name 欄位亦同為 \"Personal and Ubiquitous Computing\",無更名情形,判定為同一份持續出版之期刊,WO2 內容可套用。另注意:此檔案 Soft Metadata 底下已存在一段 2026-07-13 由 patch_existing_entries.py 加入的「AI-Research Notes (WO2 supplement)」,內容與本次讀到的 WO2 JSON 幾乎逐字相同——代表 WO2 的敘事性內容已透過另一機制併入為補充說明,但本次任務聚焦的是「結構化表格欄位」是否仍為 placeholder,故仍需檢查 Metrics/Review Cycle Time/Peer Review/AI Policy/Preprint 表格本身。",
   "changes": [
@@ -2712,7 +2712,7 @@
   "summary": "確認身分無誤後,僅在 Review Cycle Time 表的「Time to first decision」提出 1 項填補(既有為完全空白 placeholder,WO2 提供有來源但信度偏低的 6-12 週數字,標註信心為 low);Metrics 的 Acceptance Rate 與 Desk Rejection Rate 因 WO2 本身承認資料可信度低且無具體百分比/樣本數,不足以構成「真實、可溯源的答案」,故不填。另發現 3 項需人工複核的分歧:AI Policy 的 Leniency 數值(既有 4 vs WO2 2)為同一量表下的實質分歧;Framing Requirements 與 Methodological Preferences 屬於範圍外的 Soft Metadata 主觀子區塊,WO2 有值得參考但角度不同的補充發現,均已列入 conflicts 供人工判斷,未直接編輯。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\qualitative-inquiry.md",
+  "md_path": "skills/journal-atlas/references/journals/qualitative-methods/qualitative-inquiry.md",
   "name": "Qualitative Inquiry",
   "identity_check": "ISSN 一致（Print 1077-8004，WO2 draft 亦為 1077-8004），無更名註記，確認為同一份持續出版的期刊，WO2 內容適用。",
   "changes": [],
@@ -2733,7 +2733,7 @@
   "summary": "此檔案為 Tier 2 條目，Metrics 表格中所有空缺欄位（Acceptance Rate、Desk Rejection Rate、Review Cycle Time 四項）皆為合法的 placeholder，但 WO2 draft 對應欄位（review_time_months、desk_reject_pct、acceptance_note）皆為 null（WO2 自陳查無一手資料），故無可填入內容，changes 為空。另外，既有的 Peer Review > Type 與 AI Policy 的 gate/leniency 欄位已有具體內容，但與 WO2 發現存在實質分歧（審稿制度雙盲 vs. 非雙盲；AI 政策門檻有無及寬容度評分不同），依規則不逕自覆蓋，列為 2 筆衝突交人工複核。Preprint Policy 表格既有內容與 WO2 描述基本一致，非衝突亦非空缺，不予變動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\review-of-general-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/review-of-general-psychology.md",
   "name": "Review of General Psychology",
   "identity_check": "WO2 草稿 ISSN (1089-2680) 與既有檔案 Identity 表 ISSN (Print) 完全相符,刊名亦一致,確認為同一持續發行之期刊,無改名或身分不符問題,WO2 內容可套用。",
   "changes": [],
@@ -2741,7 +2741,7 @@
   "summary": "本次比對未提出任何變更:真正空白的欄位(Acceptance Rate、Desk Rejection Rate、Review Cycle Time 四列)在 WO2 草稿的 experiential 區塊中對應欄位(acceptance_note、desk_reject_pct、review_time_months)全為 null,WO2 自身也在 blanks 陣列中說明查無來源,故無資料可填;而 Peer Review > Type、AI Policy 全表、Preprint Policy 全表在既有檔案中皆已有具體實質內容(非佔位符),依規則不得覆蓋,且 WO2 內容與既有敘述並非實質矛盾(僅細節更豐富或量表分數些微差異,如 Leniency 4 vs 3),不構成需人工裁決的衝突;此外該檔案的 Changelog 顯示 2026-07-13 已執行過一次 WO2 補充(Soft Metadata > AI-Research Notes),本次比對的 AI Policy / positioning 相關 WO2 發現已在該補充區塊呈現,無需重複處理。因此本次為合法的「無變更」結果,不勉強湊數。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-pacm-imwut.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/acm-pacm-imwut.md",
   "name": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
   "identity_check": "WO2 draft 的 ISSN「2474-9567」與既有檔案 Identity 表的 ISSN (Online) 完全一致，刊名（PACM IMWUT）亦一致，屬同一連續出版品，WO2 內容可套用。",
   "changes": [
@@ -2777,7 +2777,7 @@
   "summary": "身分核對通過（ISSN 一致）後，僅在「Review Cycle Time」表填入 2 個原為 *(community estimate)* 佔位符的欄位（Time to first review、Time to acceptance total），皆採用 WO2 的 SciRev 來源數據並註明其為單一自陳樣本（n=1、signal_quality 2/5）以維持透明；Acceptance Rate、Desk Rejection Rate 因 WO2 亦無實際數值（null）故未填。AI Policy、Preprint Policy 各列因既有內容已具體（非佔位符）且與 WO2 無實質矛盾，依規定不予編輯、也不列衝突。另有 2 項列入 conflicts 待人工複核：(1) Peer Review > Type 既有『single-blind』推測與 WO2 找到的『AE 分級審稿流程』屬不同面向、無法逕行判定或合併；(2) WO2 的 positioning/methods_welcome 屬於本次任務明列超出範圍的主觀子章節（Methodological Preferences/Subject Density），僅供參考不逕行編輯。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\self-and-identity.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/self-and-identity.md",
   "name": "Self and Identity",
   "identity_check": "WO2 草稿 ISSN「1529-8868」與既有檔案 Identity 表格中的 ISSN (Print) 完全吻合，且無任何更名註記，確認為同一份連續出版品，WO2 內容可套用審查。",
   "changes": [],
@@ -2798,7 +2798,7 @@
   "summary": "既有檔案的 Metrics（Acceptance Rate、Desk Rejection Rate）與 Review Cycle Time 四列雖為 placeholder，但 WO2 草稿在這些欄位（experiential.review_time_months / desk_reject_pct / acceptance_note）皆為 null（WO2 明確記載查無可靠來源、且對疑似數據做了交叉驗證後排除），故無資料可填，changes 為空。Peer Review > Type 與 AI Policy 的 Leniency/Summary 因既有欄位已有具體內容且與 WO2 的結論存在實質分歧（單盲 vs 猜測雙盲；寬容度 3 vs 4），依規則不得逕行覆蓋，故列為 2 筆衝突交由人工複核；其餘 Preprint Policy 各列既有內容具體且與 WO2 無矛盾，維持不動。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\psychology-and-aging.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/psychology-and-aging.md",
   "name": "Psychology and Aging",
   "identity_check": "WO2 草稿的 ISSN(0882-7974)與現有檔案 Identity 表的 ISSN (Print) 完全一致,name 欄位也同為「Psychology and Aging」,無改名跡象,確認為同一份持續發行的期刊 —— WO2 內容可套用。另外注意:此檔案的 Soft Metadata 區塊已在 2026-07-13 由先前的 patch 加入過一份「AI-Research Notes (WO2 supplement)」補充敘述(policies/positioning 的文字說明已存在),但當時未觸碰任何結構化欄位(Metrics/Review Cycle Time/Peer Review/AI Policy/Preprint 表格),本次審閱僅針對這些尚未處理的結構化欄位。",
   "changes": [
@@ -2828,7 +2828,7 @@
   "summary": "身分核對通過(ISSN 一致、無改名),提出 2 項變更,皆為 Review Cycle Time 表中原本是 *(fill manually)* 佔位符的列(Time to first decision、Time to acceptance total),依 WO2 的 SciRev 引用數據填入,但因 WO2 自評 signal_quality 僅 2/5 且樣本不明,標記為低信心並在 Notes 欄註明來源與限制。另外標記 1 項衝突:AI Policy 的 Leniency 評分既有為 4、WO2 為 3,數值不同但兩者引用同一份 APA 政策,不逕行覆蓋,留待人工判斷。其餘 in-scope 欄位(Acceptance Rate、Desk Rejection Rate、Peer Review Type、AI Policy 其餘四列、Preprint Policy 四列)因既有內容已有具體文字或 WO2 無資料(acceptance/desk-reject 皆為 null),依規則不予變更。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\qualitative-research-in-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/qualitative-methods/qualitative-research-in-psychology.md",
   "name": "Qualitative Research in Psychology",
   "identity_check": "ISSN 一致(1478-0887),WO2 draft 的 name 與現有標題相同,無改名情況,確認為同一連續出版品——WO2 內容可套用(但實際比對後多數欄位無新資料可填,詳見 summary)。",
   "changes": [],
@@ -2849,7 +2849,7 @@
   "summary": "逐欄比對後未發現符合條件的可自動套用變更:Metrics 的 Acceptance Rate/Desk Rejection Rate 與 Review Cycle Time 四列雖為佔位符,但 WO2 對應欄位(experiential.desk_reject_pct、review_time_months 等)皆為 null,查無實質資料可填;Peer Review Type、AI Policy、Preprint Policy 現有內容皆已有具體敘述(非裸佔位符),依規則不可覆蓋。故 changes 為空。另標記 2 項供人工複核的衝突(Peer Review Type 措辭可能可用期刊專屬來源強化、AI Policy Leniency 數值 4 vs 3 有落差),WO2 的 positioning/AI 政策發現本身已於 2026-07-13 以「AI-Research Notes」補充段落形式存在於檔案中,未重複列為衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-pacm-cscw.md",
+  "md_path": "skills/journal-atlas/references/journals/hci/acm-pacm-cscw.md",
   "name": "Proceedings of the ACM on Human-Computer Interaction — CSCW (PACM CSCW)",
   "identity_check": "ISSN 一致(現有檔案 Online ISSN 2573-0142 = WO2 draft issn 2573-0142),WO2 draft 的 name 欄位「Proceedings of the ACM on Human-Computer Interaction (PACM HCI)」與現有檔案標題為同一期刊的傘型/軌道關係(現有檔案是其 CSCW 軌道的具體條目),屬同一連續出版品,無改名/停刊疑慮。此外此檔案先前已被同一 WO2 pass 加過一次「AI-Research Notes」補充區塊(2026-07-13),故本次比對聚焦於尚未套用到嚴格 in-scope 欄位(Metrics 表格、Review Cycle Time、Peer Review Type、AI Policy、Preprint Policy)的殘留空白格。",
   "changes": [
@@ -2878,7 +2878,7 @@
   "summary": "識別確認為同一期刊(ISSN 相符)後,嚴格套用「僅填空白格、不覆蓋既有內容」原則:僅發現 1 處符合空白格定義的欄位(Metrics > Desk Rejection Rate,原為裸 `*(community estimate)*`),已用 WO2 引自 CSCW 官方審稿流程頁的 2026 週期具體數字填入;其餘 in-scope 欄位(Review Cycle Time 四列、Preprint Policy 各列、AI Policy 各列)皆已有實質內容或 WO2 本身無證據(review_time_months 為 null),故不予變動。另標記 2 項衝突交人工判斷:(1) Peer Review > Type 現有寫「single-blind」但 WO2 查得官方流程為「double-blind」且與檔案內既有 AI Policy 摘要提到的『CSCW 要求匿名投稿』相矛盾;(2) Acceptance Rate 現有為模糊估計,WO2 雖有具體歷史區間數字但自承是 2013-2019 舊制、未涵蓋近年改制後現況,不宜逕行覆蓋。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\social-cognitive-and-affective-neuroscience.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/social-cognitive-and-affective-neuroscience.md",
   "name": "Social Cognitive and Affective Neuroscience",
   "identity_check": "WO2 draft 的 ISSN(1749-5016)與現存檔案 Identity 表的 ISSN (Print) 完全相符,期刊名稱也完全一致(均為 \"Social Cognitive and Affective Neuroscience\"),無改名註記,判定為同一份連續出版品,WO2 內容可適用。",
   "changes": [
@@ -2914,7 +2914,7 @@
   "summary": "身分核對通過(ISSN 與刊名皆相符)。本次提出 2 項變更,皆為 Review Cycle Time 表中原本 \"(fill manually)\" 的空白列(Time to first review / Time to acceptance total),依 WO2 引用 SciRev(n=5)的自陳數據填入,但因樣本數極小、WO2 自身也註明不具統計代表性,故均標記為 low confidence 供人工複核。Acceptance Rate / Desk Rejection Rate 兩列因 WO2 明確表示查無可靠數字(desk_reject_pct 為 null)而維持空白未動。另提出 2 項衝突:Peer Review Type(既有稱 double-anonymized,WO2 依期刊自己頁面稱 single-anonymized)與整組 AI Policy(既有稱無期刊專屬政策且套用集團泛用頁,WO2 指出有 SCAN 專屬 author-guidelines 頁面與不同的 leniency/gate 描述)——兩者既有欄位皆已有具體內容,依規則不覆蓋,僅列為衝突待人工核實。Preprint Policy 各列因既有內容已具體且與 WO2 描述無明顯矛盾,故未提出變更。Soft Metadata 主觀章節與 Strategic Notes 均在範圍外,且該部分的 WO2 定位/經驗性發現已由先前一次 patch(2026-07-13)以獨立補充章節形式收錄於檔案內,本次不重複處理。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\qualitative-health-research.md",
+  "md_path": "skills/journal-atlas/references/journals/qualitative-methods/qualitative-health-research.md",
   "name": "Qualitative Health Research",
   "identity_check": "WO2 草稿 ISSN「1049-7323」與現有檔案 Identity 表的 ISSN (Print) 1049-7323 完全相符,期刊名稱亦一致(Qualitative Health Research),無改名或不同期刊疑慮,確認為同一連續出版品,WO2 內容可直接適用。",
   "changes": [
@@ -2950,7 +2950,7 @@
   "summary": "確認 WO2 草稿與現有檔案為同一期刊(ISSN 相符)後,逐欄檢視:Metrics 的 Acceptance Rate / Desk Rejection Rate 兩列 WO2 均無資料(desk_reject_pct 為 null,且未找到 acceptance rate 數字),故未提出變更;Review Cycle Time 表中『Time to first review』與『Time to acceptance (total)』兩列原為空白佔位符,以 WO2 的 SciRev 自報資料(n=5,樣本極小)填入,均標註低信心度與樣本說明,共提出 2 項變更。Peer Review > Type、AI Policy 各欄、Preprint Policy 各列因既有內容已非空白佔位符(已有具體敘述),依規則不得逕行覆蓋;其中 AI Policy 的『是否有期刊專屬政策』與『Leniency』兩欄與 WO2 發現存在實質分歧(現有稱『無』但 WO2 找到 QHR 具體揭露規則;寬容度評分 4 vs 3),故列為 2 項衝突留待人工判斷,不自動覆蓋。WO2 的 positioning 與 AI policy 摘要性內容其實已於 2026-07-13 由先前的 patch 腳本以『AI-Research Notes』補充區塊形式併入 Soft Metadata 章節末尾(非覆蓋),故本次未重複處理該部分。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\social-and-personality-psychology-compass.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/social-and-personality-psychology-compass.md",
   "name": "Social and Personality Psychology Compass",
   "identity_check": "WO2 草稿的 ISSN「1751-9004」與既有檔案 Identity 表的 ISSN (Print) 完全一致，期刊名稱亦直接相符，確認為同一份連續出版品，WO2 內容可正常套用。",
   "changes": [
@@ -2973,7 +2973,7 @@
   "summary": "Metrics 的 Acceptance Rate / Desk Rejection Rate 為佔位符但 WO2 無對應數據，故不填；Review Cycle Time 四列原皆為佔位符，僅「Time to first decision」有 WO2 來源(SciRev n=1)可填，已提出一筆低信心度的變更提案；Peer Review > Type、AI Policy 全部欄位、Preprint Policy 表格皆已有實質內容（非裸佔位符），依規則不觸碰，且與 WO2 發現（皆顯示查無期刊專屬政策/資料）並無矛盾。另標記一筆衝突：WO2 發現期刊近期已開放簡潔實徵報告，與既有 Strategic Notes 中「Original empirical work」為 Hard Blocker 的既有措辭可能已不合時宜，但因屬範疇外的主觀章節，僅列入 conflicts 供人工複核，不直接編輯（此發現已存在於檔案的 AI-Research Notes 補充區塊，但正文措辭尚未同步更新）。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\american-journal-of-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/american-journal-of-psychology.md",
   "name": "The American Journal of Psychology",
   "identity_check": "WO2 草稿 ISSN「0002-9556」與現有檔案 Identity 表格 ISSN (Print) 完全相符，期刊名稱「The American Journal of Psychology」也一致，無改名註記，確認為同一連續出版品，WO2 內容可適用。",
   "changes": [],
@@ -2988,7 +2988,7 @@
   "summary": "Metrics 的 Acceptance Rate、Desk Rejection Rate 與 Review Cycle Time 四列在 WO2 對應欄位(experiential.acceptance_note / desk_reject_pct / review_time_months)皆為 null，無可用資料可填；Policies > Peer Review > Type 現有值「Double-anonymized (per UIP default)」已有具體內容，WO2 的「double-blind」說法與其一致、僅多了題頁匿名化細節，非矛盾，故不觸碰；Policies > AI Policy 各欄位現有內容並非空白佔位符(已有具體政策描述與寬容度評分)，不符合可填條件，但與 WO2「查無任何公開 AI 政策頁面」的研究結果構成實質矛盾，已列入 1 筆 conflict 供人工複核；Preprint Policy 表格中「Pre-submission」列現值為「*(pending — varies by journal)*」，非題目所列之精確佔位符字串，且 WO2 對應資料(大學典藏庫存放但條件不完整)本身也模糊不確定，為求保守故未提出填補；其餘 Preprint Policy 列已有具體內容或 WO2 無資料，故本次比對未提出任何欄位變更(changes: [])，僅回報一筆需人工複核的衝突。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\social-psychology-quarterly.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/social-psychology-quarterly.md",
   "name": "Social Psychology Quarterly",
   "identity_check": "ISSN 一致(既有檔案 Print 0190-2725 = WO2 draft issn 0190-2725),名稱也相符(WO2 draft name 為 \"Social Psychology Quarterly (SPQ)\"),同一份持續發行的期刊,無改名疑慮,WO2 內容可正常套用。",
   "changes": [
@@ -3018,7 +3018,7 @@
   "summary": "已確認 ISSN 與名稱一致,身份無誤,WO2 內容可套用;但逐項比對後發現既有檔案的 Peer Review Type、AI Policy(全五項)、Preprint Policy 均已有具體真實內容(且 AI Policy 部分文字與本次 WO2 draft 幾乎逐字相同,顯示先前已有一次 WO2 併入),依規則不得覆蓋;Metrics 的 Acceptance Rate / Desk Rejection Rate 因 WO2 本身查無資料(desk_reject_pct 為 null)故維持空白。僅對 Review Cycle Time 表中原為 *(fill manually)* 的兩格(Time to first decision、Time to acceptance total)提出低信賴度填補,資料來自 WO2 引用的 SciRev 經驗回報(僅 2 筆評論,signal_quality 2/5),已在儲存格內註明樣本極小、低信賴度與來源。另標記 1 則衝突:WO2 原始 JSON 的 AI Policy 結構化欄位(gate=conditional, leniency=3)與既有檔案已填內容(gate=No, leniency=4)不一致,且與 WO2 自己的敘述摘要內部矛盾,故不予自動修改,留待人工複核。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\clinical-neuropsychologist.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/clinical-neuropsychologist.md",
   "name": "The Clinical Neuropsychologist",
   "identity_check": "WO2 draft的 ISSN(1385-4046)與現有檔案 Identity 表的 ISSN (Print) 完全一致,期刊名稱也完全相同(The Clinical Neuropsychologist),無改名情形,判定為同一連續出版品,WO2 內容可套用。",
   "changes": [
@@ -3061,7 +3061,7 @@
   "summary": "身分核對通過(ISSN 與刊名完全吻合,非改名個案)。提出 3 項填補:Metrics 的 Acceptance Rate(原為空白 community estimate)、Review Cycle Time 的 Time to first decision 與 Time to first review(原皆為空白 community estimate),均以 WO2 引用之出版社自報數據(~30% 接受率、平均4天初審、平均47天送外審後決定)填入,並在儲存格內註明「出版社自報、未經第三方驗證」以維持信度標示。Desk Rejection Rate 與 Time to acceptance(total)因 WO2 明確表示查無數據,維持原樣未動。Peer Review > Type 與 Preprint Policy 各列因現有內容已具體(非佔位符),且 WO2 資訊與其相容無實質衝突,故不予變動。另外標記 2 項衝突留待人工裁決:(1) AI 政策是否存在期刊專屬版本 —— 現有描述暗示可能有,WO2 實查後未找到;(2) AI 政策寬容度分數 3-4 vs WO2 的 2,兩者皆屬實質數值/事實分歧而非細節補充,且 WO2 信度偏低(2/5,來自二手摘要而非原文),不逕自覆蓋。AI Policy 其餘欄位(Has policy/Summary/Source URL)因現有內容已描述真實政策(非空白佔位符),依規則不予填改。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journals-of-gerontology-b-psychological-sciences.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/journals-of-gerontology-b-psychological-sciences.md",
   "name": "The Journals of Gerontology: Series B",
   "identity_check": "WO2 草稿的 name 與 issn(1079-5014)與既有檔案 Identity 表的 ISSN (Print) 完全一致，且刊名相同（無改名情形），確認為同一本連續出版之期刊，WO2 內容適用。",
   "changes": [],
@@ -3076,7 +3076,7 @@
   "summary": "身分核對通過(ISSN 與刊名一致)。逐項比對後，五個 in-scope 欄位群組（Acceptance Rate/Desk Rejection Rate、Review Cycle Time 四列、Peer Review Type、AI Policy、Preprint Policy）均未提出直接修改：Acceptance Rate 與 Desk Rejection Rate 雖為空白佔位符，但 WO2 明確表示未找到可信具體數字（desk_reject_pct 為 null，接受率僅有不可信的聚合站『<20%』傳言），故不填；Peer Review Type、AI Policy、Preprint Policy 既有欄位皆已有實質內容（非裸佔位符），且 WO2 未提出矛盾發現，故不動；Review Cycle Time 三個空白列雖有 WO2 的 SciRev 來源數字，但因數字與本表三個階段定義的對應關係不明確、且來源自身也承認『說法不一』，為避免粗暴誤植，已列為 1 筆 conflict 供人工判斷，其餘正常結案，changes 為空陣列。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\transactions-of-acl.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/transactions-of-acl.md",
   "name": "Transactions of the Association for Computational Linguistics",
   "identity_check": "WO2 草稿的 ISSN「2307-387X」與現有檔案 Identity 表的 ISSN (Online) 完全相符，且無任何改名跡象（現有檔案標題與 banner 亦未見「Renamed」註記），確認為同一份持續出版的期刊，WO2 內容可正常套用。",
   "changes": [
@@ -3131,7 +3131,7 @@
   "summary": "本次比對確認 WO2 草稿與現有 TACL 條目屬同一出版品（ISSN 相符），故提出 3 項可套用的修改：Review Cycle Time 表中原本為空白佔位符「*(community estimate)*」的「首次決議時間」「首次審稿時間」「總接受時間」三列，依 WO2 有來源佐證（主要引自 Ehud Reiter 2023 部落格與知乎社群經驗）的具體資訊填入；Metrics 的 Acceptance Rate / Desk Rejection Rate 因 WO2 本身也查無具體數字而維持不變。另標記 4 項衝突供人工判斷：Peer Review Type（single-blind vs double-blind 的實質矛盾）、AI Policy 整節（既有內容非空白但與 WO2「TACL 無專屬政策」及 Source URL 疑似指錯範疇的發現不符）、Preprint Policy 的 Pre-submission/Under review 兩列（既有簡化為「Yes」但 WO2 找到更嚴格的匿名窗口限制）、以及審稿人文化與獨立學者職涯採認度等主觀性補充發現（依規則不可直接編輯 Soft Metadata 主觀性子項）。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\universal-access-in-the-information-society.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/universal-access-in-the-information-society.md",
   "name": "Universal Access in the Information Society",
   "identity_check": "ISSN 一致（現有 Identity 表 ISSN (Print) = 1615-5289，WO2 draft issn 欄位同為 1615-5289），期刊名稱完全相同，現有檔案標題無改名註記，可確認為同一連續出版品，WO2 內容適用。",
   "changes": [],
@@ -3152,7 +3152,7 @@
   "summary": "本次逐欄比對後，changes 為空：WO2 對本文件所有仍是佔位符的 in-scope 欄位（Acceptance Rate、Desk Rejection Rate、Review Cycle Time 四列）均未提供足夠可靠的具體數據——Acceptance Rate 僅有 letpub/ablesci 共 2 筆網友「容易」評語且 WO2 自承樣本量不足以採信；Desk Rejection Rate 為 null；Review Cycle Time 只有兩個互相矛盾的中文聚合站數字（>12週 vs 平均82天），且 WO2 自身已將其列入 blanks（低信度未驗證），故依「不粗填」原則全數維持原樣未動。已有實質內容的欄位中發現兩處與 WO2 結論不一致，已列入 conflicts 供人工核實：(1) Peer Review Type（現有「雙盲」vs WO2「單盲雙審稿人」，屬直接矛盾），(2) AI Policy 的 permission gate 分類與 leniency 評分（No/disclosure-based vs conditional，4 vs 3）。Preprint Policy 各列現有內容與 WO2 外推說明方向一致、無實質矛盾，故未列入 conflicts。WO2 的 positioning/experiential 質性發現（近期AI於無障礙情境應用主題、投稿難度軼事）已於此檔案先前的「AI-Research Notes」補充段落中完整收錄，未重複列出。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\theory-and-psychology.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/theory-and-psychology.md",
   "name": "Theory & Psychology",
   "identity_check": "WO2 草稿 name 欄位本身即為「Theory & Psychology」,ISSN 0959-3543 與既有檔案 Identity 表 ISSN (Print) 完全相符,無更名情形,確認為同一連續出版品,WO2 內容可正常適用審閱。",
   "changes": [],
@@ -3223,12 +3223,12 @@
    }
   ],
   "identity_check": "WO2 草稿的 ISSN(1364-6613)與現有檔案 Identity 表的 ISSN (Print) 完全相符,期刊名稱亦逐字相同(Trends in Cognitive Sciences),無任何更名註記。確認為同一連續出版品,WO2 內容可套用。",
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\trends-in-cognitive-sciences.md",
+  "md_path": "skills/journal-atlas/references/journals/cognitive-science/trends-in-cognitive-sciences.md",
   "name": "Trends in Cognitive Sciences",
   "summary": "身份核對通過後,僅發現 3 個真正的空白欄位可填(Metrics > Acceptance Rate,以及 Review Cycle Time 的 Time to first review / Time to acceptance total),且填入內容均為低至中信心的質化描述並附來源,未捏造具體數字;Desk Rejection Rate、Time to first decision、Time to publication 因 WO2 本身也查無資料,維持原樣不動。Peer Review > Type、AI Policy 全部欄位、Preprint Policy 全部欄位均已有實質內容(非佔位符),依規則不予覆蓋——其中 AI Policy 的『Explicit permission gate』欄位與 WO2 結構化欄位存在分類粒度落差,列為 1 筆待人工複核的 conflict,而非逕行修改。另外,此檔案先前已有一次自動化通行(2026-07-13 Changelog)把 WO2 的敘事型發現(AI 政策摘要、定位發現、經驗發現、查無證據清單、跨語言查核紀錄)逐字補進 Soft Metadata > AI-Research Notes 補充小節,本次任務聚焦在把同一批已驗證資料落地到結構化表格欄位,故未重複記錄那些已存在的敘事型內容為新 conflicts。"
  },
  {
-  "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\phenomenology-and-the-cognitive-sciences.md",
+  "md_path": "skills/journal-atlas/references/journals/psychology/phenomenology-and-the-cognitive-sciences.md",
   "name": "Phenomenology and the Cognitive Sciences",
   "changes": [
    {

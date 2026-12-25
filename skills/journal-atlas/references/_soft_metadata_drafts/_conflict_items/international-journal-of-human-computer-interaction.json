@@ -1,6 +1,6 @@
 {
  "name": "International Journal of Human-Computer Interaction",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-human-computer-interaction.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/international-journal-of-human-computer-interaction.md",
  "conflicts": [
   {
    "field": "Metrics > Acceptance Rate",

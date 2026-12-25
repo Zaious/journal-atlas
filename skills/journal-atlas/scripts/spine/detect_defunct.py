@@ -49,6 +49,7 @@ for _s in (sys.stdout, sys.stderr):
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import lint_content  # noqa: E402 - reuse collect_files/relkey
 from enrich_methodology_evidence import extract_issn, _retry, normissn  # noqa: E402
+from report_io import load_report, save_report  # noqa: E402
 
 try:
     from pyalex import Sources, config
@@ -278,7 +279,7 @@ def main() -> None:
             ln = ln.split("#", 1)[0].strip()
             if ln:
                 confirmed.add(ln)
-        apply_results(json.load(open(REPORT_PATH, encoding="utf-8")), confirmed)
+        apply_results(load_report(REPORT_PATH), confirmed)
         return
 
     files = lint_content.collect_files([])
@@ -298,7 +299,7 @@ def main() -> None:
     skips = [r for r in results if "skip" in r]
     print(f"\n=== {len(files)} entries | {len(dead)} ceased | {len(dying)} nearly inactive | "
           f"{len(skips)} skipped ===", file=sys.stderr)
-    json.dump(results, open(REPORT_PATH, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    save_report(REPORT_PATH, results)
     print(f"Report -> {REPORT_PATH}", file=sys.stderr)
 
 

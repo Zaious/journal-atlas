@@ -1,6 +1,6 @@
 {
  "name": "Human Factors",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\human-factors.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/human-factors.md",
  "conflicts": [
   {
    "field": "Policies > Peer Review > Type",
