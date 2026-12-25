@@ -5,7 +5,8 @@
  * project never records (it is subscription data), so "pending" there promised
  * a figure that will not come. The rows are left out while the page is built
  * and one line under the table says why; the Markdown is not touched. A row
- * that says something else ("not indexed in Web of Science") stays.
+ * that says something else ("not indexed in Web of Science") stays. The rows for
+ * CiteScore and the SCImago quartile are left out in the same way, with no line.
  *
  * Runs before localizeEntry(), on the English names. Server-only.
  */
@@ -14,10 +15,15 @@ import type { Lang } from "./i18n";
 
 const IMPACT_FACTOR = /^Impact Factor( \(JCR\))?$/;
 const FIVE_YEAR = /^5-Year IF$/;
+const OTHER = /^(CiteScore|Quartile \(by field\))$/;
 const CITEDNESS = /^2-(yr|Year) Mean Citedness/;
 const FIRST = [/^h-index$/, CITEDNESS];
 /** A cell that only says there is no figure. */
-const NO_FIGURE = /^\W*($|pending|n\/a|not stated|not recorded|see jcr|see the publisher|none found|none — see above)/i;
+const NO_FIGURE = /^\W*($|pending|blank|n\/a|not (stated|recorded|read|collected)|see (jcr|scopus|scimago)|see the publisher|none found|none — see above)/i;
+/** Quartiles of an earlier version that nobody could confirm. */
+const UNCONFIRMED = /^(the )?(earlier entry|previously recorded)|in the earlier version: unverified/i;
+/** "Not stated", and then the journal's level on a national list or its SJR value: that is a figure. */
+const OTHER_FIGURE = /JUFO|Norwegian|CAS-zone|SJR value of/i;
 const NOT_FOR_CONFERENCES = /^\W*n\/a/i;
 
 const NOTE = {
@@ -55,15 +61,17 @@ export function metricsTable(lang: Lang) {
       const [name, value] = row.children.filter((n): n is Element => isEl(n, "td", "th"));
       return { row, value, name: textOf(name).trim(), says: value ? textOf(value).trim() : "" };
     });
-    const out = rows.filter((r) => (IMPACT_FACTOR.test(r.name) || FIVE_YEAR.test(r.name)) && NO_FIGURE.test(r.says));
+    const jcr = rows.filter((r) => (IMPACT_FACTOR.test(r.name) || FIVE_YEAR.test(r.name)) && NO_FIGURE.test(r.says));
+    const other = rows.filter((r) => OTHER.test(r.name) && (NO_FIGURE.test(r.says) || UNCONFIRMED.test(r.says)) && !OTHER_FIGURE.test(r.says));
+    const out = [...jcr, ...other];
     const left = rows.filter((r) => !out.includes(r));
     // Only a figure moves up: a conference has neither, and "pending" is no way to begin.
     const first = FIRST.flatMap((name) => left.filter((r) => name.test(r.name) && /^\d/.test(r.says)));
     body.children = [...first, ...left.filter((r) => !first.includes(r))].map((r) => r.row);
 
-    if (!out.some((r) => IMPACT_FACTOR.test(r.name) && !NOT_FOR_CONFERENCES.test(r.says))) return;
+    if (!jcr.some((r) => IMPACT_FACTOR.test(r.name) && !NOT_FOR_CONFERENCES.test(r.says))) return;
     const t = NOTE[lang];
-    const links = out.flatMap((r) => (r.value ? linksIn(r.value) : []));
+    const links = jcr.flatMap((r) => (r.value ? linksIn(r.value) : []));
     const link = links.find((a) => /^https?:/.test(String(a.properties.href)));
     const note: Element = {
       type: "element",
