@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22",
-  "corpus": "jcdl2026-302-gdf0125a",
+  "generated": "2026-12-25",
+  "corpus": "jcdl2026-563-g6f6730bd",
   "returned": 10,
   "example": {
     "description": "A mixed-methods study of how older adults use voice assistants at home: diaries and interviews with 24 households. About 8,000 words, no budget for open-access fees.",
@@ -19,52 +19,8 @@
   },
   "candidates": [
     {
-      "name": "Technology in Society",
-      "score": 53.2,
-      "coverage": 0.6,
-      "tied_with": 0,
-      "tier": "Sourced",
-      "disputes": [],
-      "top_topics": [
-        {
-          "name": "Technology Adoption and User Behaviour",
-          "count": 264
-        },
-        {
-          "name": "Innovation and Knowledge Management",
-          "count": 250
-        },
-        {
-          "name": "Digital Marketing and Social Media",
-          "count": 217
-        }
-      ]
-    },
-    {
-      "name": "International Journal of Educational Technology in Higher Education",
-      "score": 49.3,
-      "coverage": 0.6,
-      "tied_with": 0,
-      "tier": "Sourced",
-      "disputes": [],
-      "top_topics": [
-        {
-          "name": "Online Learning and Analytics",
-          "count": 195
-        },
-        {
-          "name": "Online and Blended Learning",
-          "count": 172
-        },
-        {
-          "name": "Innovative Teaching and Learning Methods",
-          "count": 103
-        }
-      ]
-    },
-    {
       "name": "International Journal of Mobile Human Computer Interaction (IJMHCI)",
-      "score": 38.3,
+      "score": 51.1,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "AI-Researched",
@@ -81,6 +37,50 @@
         {
           "name": "Usability and User Interface Design",
           "count": 39
+        }
+      ]
+    },
+    {
+      "name": "International Journal of Human-Computer Interaction",
+      "score": 49.5,
+      "coverage": 0.25,
+      "tied_with": 0,
+      "tier": "AI-Researched",
+      "disputes": [],
+      "top_topics": [
+        {
+          "name": "Technology Adoption and User Behaviour",
+          "count": 637
+        },
+        {
+          "name": "Human-Automation Interaction and Safety",
+          "count": 566
+        },
+        {
+          "name": "Virtual Reality Applications and Impacts",
+          "count": 508
+        }
+      ]
+    },
+    {
+      "name": "Universal Access in the Information Society",
+      "score": 49.4,
+      "coverage": 0.25,
+      "tied_with": 0,
+      "tier": "AI-Researched",
+      "disputes": [],
+      "top_topics": [
+        {
+          "name": "Digital Accessibility for Disabilities",
+          "count": 119
+        },
+        {
+          "name": "Technology Use by Older Adults",
+          "count": 42
+        },
+        {
+          "name": "Assistive Technology in Communication and Mobility",
+          "count": 27
         }
       ]
     }
