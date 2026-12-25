@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or open access under a Creative Commons licence ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,920 / GBP 2,630 / EUR 3,270 excl. tax if open access is chosen ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
+| **APC (if OA chosen)** | USD 3,920 / GBP 2,630 / EUR 3,270 excl. tax if open access is chosen ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has the same ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -270,4 +270,5 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,920. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected. | @Zaious (AI-assisted) |

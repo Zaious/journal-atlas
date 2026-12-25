@@ -114,10 +114,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit on the whole paper. In Research Articles the introduction, discussion, footnotes, acknowledgments and appendices together have at most 2,000 words; method and results do not count, and 2,500 words are said to be enough for them in almost all cases. Commentaries: 1,000 words ([source](https://www.psychologicalscience.org/publications/psychological_science/ps-submissions), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | 150 words ([source](https://www.psychologicalscience.org/publications/psychological_science/ps-submissions), read 2026-12-25) |
+| **Reference limit** | About 40 for Research Articles and 20 for Commentaries, as a general rule and not a fixed limit ([source](https://www.psychologicalscience.org/publications/psychological_science/ps-submissions), read 2026-12-25) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 
@@ -265,3 +265,4 @@ Only SciRev aggregate ratings are available as support (not narrative): review r
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; open access model filled. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word, abstract and reference limits filled from the submission guidelines. | @Zaious (AI-assisted) |
