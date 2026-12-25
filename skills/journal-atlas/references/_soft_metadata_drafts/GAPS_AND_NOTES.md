@@ -1,4 +1,4 @@
-# WO1 + WO3 Merge — Gaps & Notes (2026-07-13)
+# Merge of the first research drafts: gaps and notes (2026-07-13)
 
 ## Coverage: zero gaps
 
