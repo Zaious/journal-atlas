@@ -122,7 +122,7 @@ function mockApi(callIds) {
   const candidate = (name, extra) => ({
     name, slug: "x", score: 81.2, coverage: 0.7, tied_with: 1, tier: "Sourced", publisher: "Example", issn: "1568-7759",
     url: "https://example.org", publication_status: null, warnings: [], disputes: [], needs_waiver: true, partial_topics: true, wants_open_access: false,
-    fee: { answer: "charged", pay: "yes", route: "open", open_access: "USD 3,655", submission: null, asks_to_submit: null, publication: null, abroad: null, page: null, page_unpriced: false, donation: false, some: [], extra: [] },
+    fee: { answer: "charged", pay: "yes", route: "open", open_access: "USD 3,655", submission: null, asks_to_submit: null, publication: null, abroad: null, page: null, page_unpriced: false, conditions: true, donation: false, some: [], extra: [] },
     top_topics: [{ name: "Embodied cognition", count: 40 }], topic_basis: "match", ...extra,
   });
   const stage = (s, status, more) => ev("stage", { stage: s, status, ...more });

@@ -43,6 +43,8 @@ export interface Fee {
   page: string | null;
   page_unpriced: boolean;
   donation: boolean;
+  /** An amount above differs by author or by kind of paper; the entry's Open Access section says how. */
+  conditions: boolean;
   /** The amounts that not every author owes. */
   some: ("submission" | "publication" | "page")[];
   /** Charges that depend on the paper, said beside the answer. `over` null: over the limit. */

@@ -85,6 +85,25 @@ def test_an_amount_that_not_every_author_pays_says_so(tmp_path):
     assert (found["submission"], found["some"]) == ("USD 200 to 300", ["submission"])
 
 
+@pytest.mark.parametrize("rows, said", [
+    ({"model": "Subscription", "page": "USD 77 per page when the corresponding author is not a member of the society; members get 10% off"}, True),
+    ({"model": "Full open access", "apc": "USD 500 for ACM/SIG members, USD 750 for non-members"}, True),
+    ({"model": "Full open access", "apc": "USD 100 on acceptance; none for invited articles and letters"}, True),
+    ({"model": "Full open access", "apc": "CHF 1,795 (A-type), CHF 1,440 (B-type), free (C-type)"}, True),
+    ({"model": "Full open access", "apc": "USD 2,425 / GBP 1,900 for research articles, before tax; USD 1,213 for comments"}, True),
+    ({"model": "Full open access", "apc": "USD 2,425 / GBP 1,900 excl. tax"}, False),
+    ({"model": "Full open access", "apc": "USD 3,450 excl. tax; USD 3,590 on the publisher's 2027 list"}, False),
+    ({"model": "Full open access", "apc": "USD 1,450 until 31 December 2026; USD 1,494 from 1 January 2027"}, False),
+    ({"model": "Full open access", "apc": "Publication fee of NT$3,000 on acceptance, plus NT$600 for each typeset page beyond 18"}, False),
+    ({"model": "Hybrid", "submission": "USD 75 for a new submission; non-refundable; no student discount"}, False),
+    # "Not every author" is said beside the amount already, and what is not due is not in the sentence.
+    ({"model": "Hybrid", "submission": "USD 25; none for student members"}, False),
+    ({"model": "Hybrid", "apc": "USD 3,000; 10% off for members"}, False),
+])
+def test_an_amount_that_depends_on_the_author_or_the_paper_says_so(tmp_path, rows, said):
+    assert fees(tmp_path, **rows)["conditions"] is said
+
+
 @pytest.mark.parametrize("budget, reason", [(0, "APC aside, the publication fee of USD 2,510 exceeds budget $0"), (2510, None)])
 def test_delayed_open_access_is_owed_on_the_subscription_route(budget, reason):
     journal = fit_score.parse_journal_file(PATHS["proceedings-of-the-national-academy-of-sciences"])
@@ -142,6 +161,8 @@ def test_the_entries_of_the_repository():
     assert of("ieee-transactions-on-human-machine-systems")["extra"] == [{"kind": "page", "amount": "USD 220", "over": None}]
     assert of("contemporary-educational-research-quarterly")["abroad"] == "USD 100"
     assert of("behaviour-and-information-technology")["asks_to_submit"] is False
+    assert of("journal-of-the-american-society-of-nephrology")["conditions"] and of("korean-journal-of-radiology")["conditions"]
+    assert not of("lancet-digital-health")["conditions"] and not of("synthese")["conditions"]
     assert [slug for slug in PATHS if of(slug)["page"]] == [slug for slug in PATHS if slug in {
         "american-economic-journal-applied-economics", "american-economic-journal-economic-policy", "american-economic-review",
         "journal-of-the-american-society-of-nephrology", "molecular-psychiatry", "the-american-biology-teacher"}], "a new page charge: read the cell, it may be a charge for colour or length"

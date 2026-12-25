@@ -168,7 +168,7 @@ export const CALLS: Record<Lang, CallsText> = {
         route === "open" && !publication && open_access && `${open_access} to publish open access${abroad}`,
       ].filter(Boolean);
       const depends = extra.length ? `; depending on the paper, also ${extra.join(" and ")}` : "";
-      if (answer === "charged") return `Authors pay ${due.join(" and ")}${depends}.`;
+      if (answer === "charged") return `Authors pay ${due.join(" and ")}${depends}.${fee.conditions ? " Some authors or papers pay another amount or nothing: see Open Access in the entry." : ""}`;
       if (pay === "no") return `This entry says that ${route === "subscription" ? "publishing by subscription is free" : `authors pay nothing${route === "open" ? " and papers are open access" : ""}`}${depends}.`;
       if (route === "subscription")
         return `Papers can appear by subscription, which usually costs authors nothing; this entry ${extra.length ? `records ${extra.join(" and ")}, and does not say whether there are other charges` : "does not say whether there are page or other charges"}.`;
@@ -306,7 +306,7 @@ export const CALLS: Record<Lang, CallsText> = {
       const depends = extra.length ? `；視稿件而定，${extra.join("、")}` : "";
       const said =
         answer === "charged"
-          ? `作者要付${due.join("、")}${depends}。`
+          ? `作者要付${due.join("、")}${depends}。${fee.conditions ? "有些作者或文章付的金額不同，或不用付，見條目的「開放近用」。" : ""}`
           : pay === "no"
             ? `條目寫明${route === "subscription" ? "走訂閱制刊登不用付費" : `作者不用付費${route === "open" ? "，文章開放近用" : ""}`}${depends}。`
             : route === "subscription"
