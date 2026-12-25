@@ -220,7 +220,12 @@ Eliminate journals that fail any hard constraint:
     tell the user to write to it before preparing anything.
 - Venue accepts manuscripts in none of the user's languages (never eliminate one
   whose submission languages are not verified; say that they are not)
-- Word limit too low for the paper. A limit in Chinese characters (字) is not a
+- Word limit too low for the paper. When the limit leaves out references or notes,
+  or the entry says that longer papers are considered, the script keeps the venue
+  and prints a note: pass on what to check. If the user's count has no references
+  in it, add `--word-count-without-references`. "5,000 words for research
+  articles, 8,000 at most" means that the higher figure is for another article
+  type; ask which type the paper is. A limit in Chinese characters (字) is not a
   word limit: never compare it with an English word count or convert it. It
   applies to a Chinese manuscript, whose length goes in `--character-count`
 - **APC exceeds budget** — apply this carefully:

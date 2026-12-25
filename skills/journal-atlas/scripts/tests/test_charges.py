@@ -87,7 +87,8 @@ def test_a_charge_that_depends_on_length_or_colour_is_a_note(tmp_path):
                   apc="USD 2,800. Page charges are separate: a voluntary USD 110 per printed page, and a mandatory USD 200 for each page over 10")
     reason, notes = judged(venue, 0)
     assert reason is None
-    assert len(notes) == 2 and all(n.startswith("may charge in some cases") for n in notes)
+    assert notes[0].startswith("may charge in some cases: colour in print")
+    assert notes[1:] == ["no page charge up to 10 pages, then USD 200 for each page beyond"]
     assert "USD 110" not in "".join(notes)
     assert cost_line(venue) == "$0 via subscription / $2,800 via OA"
 
@@ -194,3 +195,29 @@ def test_max_apc_counts_the_submission_fee(tmp_path):
     assert "other_fees" in query_journals.default_columns([record], query_journals.argparse.Namespace(language_class=None, submission_language=None))
     entry(tmp_path, ("Submission fee", "GBP 100"))
     assert query_journals.parse_journal_file(tmp_path / "venue.md").fees_usd is None
+
+
+@pytest.mark.parametrize("cell,free,amount", [
+    ("USD 455 for each page beyond 5, before tax, on the standard licence; none up to 5 pages, and none on the "
+     "open access route; a waiver can be requested", 5, 455),
+    ("Mandatory over the length limit: USD 220 for each page over 10", 10, 220),
+    ("USD 175 per printed page, for every page beyond 12", 12, 175)])
+def test_a_charge_beyond_free_pages_is_a_note(cell, free, amount):
+    """An author without money can stay within the free pages."""
+    (charge,), _ = fit_score.read_charges(f"### Open Access\n\n| **Page charge** | {cell} |\n")
+    assert charge.applies == fit_score.CHARGE_CONDITIONAL and not charge.due
+    assert (charge.free_pages, charge.low) == (free, amount)
+    reason, notes = fit_score.check_charges(fit_score.Paper(apc_budget=0), {"charges": (charge,)})
+    assert reason is None
+    assert notes == [f"no page charge up to {free} pages, then USD {amount} for each page beyond"]
+
+
+def test_free_pages_may_be_named_first():
+    (charge,), _ = fit_score.read_charges("### Open Access\n\n| **Page charge** | None up to 12 pages; USD 175 a page after that |\n")
+    assert not charge.due
+
+
+def test_a_charge_on_every_page_with_a_dearer_rate_beyond_is_owed():
+    (charge,), _ = fit_score.read_charges(
+        "### Open Access\n\n| **Page charge** | USD 15 a page; USD 100 for each page beyond 40 |\n")
+    assert charge.due and fit_score.check_charges(fit_score.Paper(apc_budget=0), {"charges": (charge,)})[0]

@@ -163,6 +163,9 @@ class Paper:
     topics: list[str] = field(default_factory=list)
     methodology: Optional[str] = None
     word_count: Optional[int] = None
+    # False = word_count is the text without references and notes. None = not
+    # stated; it is then taken to hold them.
+    word_count_includes_references: Optional[bool] = None
     # Length of a Chinese manuscript in characters (字). Never converted to
     # words or compared with a limit in words.
     character_count: Optional[int] = None
@@ -210,6 +213,7 @@ class Paper:
             topics=_list_of(data, "topics"),
             methodology=data.get("methodology"),
             word_count=_whole_number(data, "word_count"),
+            word_count_includes_references=data.get("word_count_includes_references"),
             character_count=_whole_number(data, "character_count"),
             apc_budget=_whole_number(data, "apc_budget"),
             oa_required=data.get("oa_required", False),
@@ -406,6 +410,9 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "name": name,
         "word_limit": _extract_word_limit(content),
         "character_limit": extract_character_limit(content),
+        "limit_leaves_out": words_left_out(content, _extract_word_limit(content)),
+        "article_word_limit": article_limit(content, _extract_word_limit(content)),
+        "longer_papers": longer_papers(content),
         "apc_usd_oa": access.apc_usd,  # Cost if OA path is chosen
         "apc_other": access.apc_other,  # "CHF 1,795": known, but not in US dollars
         "apc_usd_subscription": 0 if access.subscription_path else None,  # $0 if available
@@ -531,11 +538,15 @@ def format_characters(n: int) -> str:
 
 
 def describe_length_limit(journal: dict[str, Any]) -> Optional[str]:
-    """"10,000 words" / "20,000 characters (字) in Chinese; 7,500 words"."""
+    """"10,000 words" / "20,000 characters (字) in Chinese; 7,500 words" /
+    "9,000 words for research articles, 12,000 at most, references not counted"."""
     words, characters = journal.get("word_limit"), journal.get("character_limit")
     parts = [f"{format_characters(characters)} in Chinese"] if characters else []
     if words:
-        parts.append(f"{words:,} words")
+        article = journal.get("article_word_limit")
+        text = f"{article:,} words for research articles, {words:,} at most" if article else f"{words:,} words"
+        left_out = journal.get("limit_leaves_out")
+        parts.append(text + (f", {' and '.join(left_out)} not counted" if left_out else ""))
     return "; ".join(parts) or None
 
 
@@ -630,7 +641,7 @@ def _extract_word_limit(content: str) -> Optional[int]:
     # cell with only such figures is for extract_character_limit().
     unlabelled = [] if _CHARACTER_FIGURE.search(cell) else [
         m for m in re.finditer(r"(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)(?!,?\d)", cell)
-        if (not worded or "," in m.group(1) or len(m.group(1)) == 4)
+        if (not worded or "," in m.group(1) or len(m.group(1)) in (4, 5))
         and not re.fullmatch(r"(?:19|20)\d\d", m.group(1))
         and not _OTHER_UNIT.match(cell, m.end()) and about_the_manuscript(m)]
 
@@ -651,6 +662,92 @@ def _extract_word_limit(content: str) -> Optional[int]:
 # The smallest number read as a manuscript word limit. Anything lower is
 # treated as unknown rather than eliminating every realistic manuscript.
 MIN_PLAUSIBLE_WORD_LIMIT = 1500
+
+# What a limit may leave out that an author's own count usually holds. Tables
+# and the abstract are not here: they are short.
+_COUNTED_APART = r"(?:referenc\w*(?: lists?)?|bibliograph\w*|works cited|endnotes?|footnotes?|\bnotes|\bMethods)\b"
+_LEAVES_OUT = re.compile(
+    rf"(?:exclud\w+|exclusive of|without|not (?:counting|including))\b"
+    rf"((?:(?!includ|inclusive|\bwith\b)[^.;(])){{0,140}}?{_COUNTED_APART}[^.;()\d]*", re.IGNORECASE)
+_NOT_COUNTED = re.compile(
+    rf"{_COUNTED_APART}(?:(?: (?:and|or) \w+)? (?:not counted|not included|excluded)"
+    rf"|(?:,? (?:(?:and|or) )?[\w/]+(?: \w+)?){{0,5}} (?:(?:are|is) (?:not counted|not included|excluded)"
+    rf"|(?:do|does) not(?: count\b|\s*(?:$|[.;)]))))", re.IGNORECASE)
+_LEFT_OUT_ITEM = re.compile(_COUNTED_APART, re.IGNORECASE)
+_THE_REFERENCES = r"(?:referenc\w*|bibliograph\w*|works cited)\b"
+_COUNTS_IT = re.compile(
+    rf"(?:includ\w+|inclusive|with|counting)\b[^.;]{{0,140}}?{_THE_REFERENCES}|"
+    rf"{_THE_REFERENCES}[\w ,]{{0,40}}(?:included|counted|count\b)|all-inclusive|everything (?:included|counted)", re.IGNORECASE)
+_MAIN_ARTICLE = re.compile(
+    r"\W*(?:full[- ]length |full |major |main |general |regular |standard |original )*"
+    r"(?:(?:research|original|regular|empirical) (?:articles?|papers?)|(?:articles?|papers?|research)\b)", re.IGNORECASE)
+
+
+def _limit_cell(content: str) -> str:
+    row = _WORD_LIMIT_ROW.search(content)
+    return _drop_source_notes(row.group(1)).strip() if row else ""
+
+
+def _figures_in(text: str) -> list[int]:
+    return [int(f.replace(",", "")) for f in re.findall(r"(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d{4,5})(?![\d-])", text)
+            if not re.fullmatch(r"(?:19|20)\d\d", f)]
+
+
+def words_left_out(content: str, limit: Optional[int]) -> tuple[str, ...]:
+    """What the word limit does not count, of references, notes and a Methods
+    section: ("references", "endnotes"). Empty when the limit counts them or
+    the entry does not say. The clause with the figure decides; a clause
+    without any figure ("References are not counted") applies to every limit;
+    what is said of another figure does not apply."""
+    if not limit:
+        return ()
+    clauses = re.split(r";\s|\.\s", _limit_cell(content))
+    own = [c for c in clauses if limit in _figures_in(c)]
+    general = [c for c in clauses if not _figures_in(c) or re.search(r"\bboth exclud", c, re.IGNORECASE)]
+    for group in (own, general):
+        for clause in group:
+            if re.search(r"\bwhether\b|not stated|does not say", re.sub(r"\([^)]*\)?", "", clause), re.IGNORECASE):
+                continue
+            found = _LEAVES_OUT.search(clause) or _NOT_COUNTED.search(clause)
+            if found:
+                return tuple(dict.fromkeys(item.lower() for item in _LEFT_OUT_ITEM.findall(found.group(0))))
+            if _COUNTS_IT.search(clause):
+                return ()
+    return ()
+
+
+_LONGER_PAPERS = re.compile(
+    r"(?<!no )(?<!not )(?<!normally )(?<!generally )\blonger\b[^.;]{0,70}?\b(?:considered|accepted|published|allowed|welcome|"
+    r"possible|discretion|permission|approval|arrangement|justif\w+|appropriate)\b|"
+    r"(?:permission|approval|rationale|case)\b[^.;]{0,50}\blonger\b|\bno (?:strict|fixed)\b|not impose a strict|"
+    r"\bexceptions are considered", re.IGNORECASE)
+_NOT_LONGER_PAPERS = re.compile(
+    r"\bnone\b|\bnot (?:considered|sent|reviewed|accepted)|\bcannot\b|\breturned?\b|no exception|older copy|unsolicited|only the\b|later stage|editorials may", re.IGNORECASE)
+_NEGOTIABILITY_ROW = re.compile(
+    r"^\|\s*\*\*Word limit negotiability[^*]*\*\*\s*\|([^|]*)\|", re.IGNORECASE | re.MULTILINE)
+
+
+def longer_papers(content: str) -> Optional[str]:
+    """The entry's own words when it says that a paper over the limit may still
+    be taken ("longer and shorter papers both welcome"), else None. Read from
+    the Word limit row and from Word limit negotiability."""
+    row = _NEGOTIABILITY_ROW.search(content)
+    for cell in (_limit_cell(content), _drop_source_notes(row.group(1)).strip() if row else ""):
+        for clause in re.split(r";\s|\.\s", cell):
+            if _LONGER_PAPERS.search(clause) and not _NOT_LONGER_PAPERS.search(clause):
+                return clause.strip(" .")
+    return None
+
+
+def article_limit(content: str, limit: Optional[int]) -> Optional[int]:
+    """The highest figure of the clause that names the main article type first,
+    when it is below `limit`, which is the highest in the cell: 9,000 for
+    "Research Articles 9,000 words; Keynote and Review Articles 12,000"."""
+    first = re.split(r";\s|\.\s", _limit_cell(content))[0]
+    if not limit or not _MAIN_ARTICLE.match(first):
+        return None
+    figures = [n for n in _figures_in(first) if n >= MIN_PLAUSIBLE_WORD_LIMIT]
+    return max(figures) if figures and max(figures) < limit else None
 
 
 # "$90" and "US$90", but not "NT$2,000" or "HK$500": the figure is compared with
@@ -939,6 +1036,7 @@ class Charge:
     low: Optional[int] = None       # the lowest and the highest rate, equal when there is one
     high: Optional[int] = None
     per_page: bool = False
+    free_pages: Optional[int] = None  # the charge starts after this many pages
 
     @property
     def due(self) -> bool:
@@ -955,6 +1053,9 @@ class Charge:
     def describe(self) -> str:
         """"submission fee USD 100 to 300, not for every author"."""
         if self.applies == CHARGE_CONDITIONAL:
+            if self.free_pages and self.low is not None:
+                return (f"no page charge up to {self.free_pages} pages, then {self.currency} {self.low:,} "
+                        "for each page beyond")
             return f"may charge in some cases: {self.text}"
         if self.applies == CHARGE_UNREAD:
             return f"may charge a {self.kind}: {self.text}"
@@ -962,7 +1063,7 @@ class Charge:
 
     def as_dict(self) -> dict:
         return {"kind": self.kind, "applies": self.applies, "currency": self.currency, "low": self.low,
-                "high": self.high, "per_page": self.per_page, "text": self.text}
+                "high": self.high, "per_page": self.per_page, "free_pages": self.free_pages, "text": self.text}
 
 
 def _amounts(text: str, today: Optional[date] = None) -> dict[str, list[int]]:
@@ -999,8 +1100,25 @@ def _charge(kind: str, cell: str, applies: Optional[str] = None, per_page: bool 
     if code is None and applies != CHARGE_CONDITIONAL:
         applies = CHARGE_UNREAD
     values = amounts.get(code or "", [])
+    beyond = _PAGES_BEYOND.findall(cell)
+    free_pages = int(beyond[0]) if applies == CHARGE_CONDITIONAL and len(beyond) == len(values) == 1 else None
     return Charge(kind, applies, shorten(cell, 200), code, min(values, default=None),
-                  max(values, default=None), per_page)
+                  max(values, default=None), per_page, free_pages)
+
+
+_PAGES_BEYOND = re.compile(
+    r"\bpages?\b[^.;,\d]{0,20}\b(?:over|beyond|above|after|exceeding|in excess of)\s+(?:the first\s+)?(\d+)\b", re.IGNORECASE)
+_FREE_TO_BEGIN_WITH = re.compile(r"\b(?:none|free|no charge)\s+(?:for\s+)?(?:up to|the first)\s+\d+", re.IGNORECASE)
+
+
+def _only_beyond_a_length(cell: str) -> bool:
+    """Whether a page charge starts only after a number of free pages, in
+    whatever order the cell says so ("none up to 12 pages; USD 175 a page after
+    that"). "USD 15 a page; USD 100 for each page beyond 40" has no free page."""
+    if _FREE_TO_BEGIN_WITH.search(cell):
+        return True
+    priced = [c for c in re.split(r"[.;]\s", cell) if _MONEY.search(c)]
+    return bool(priced) and all(_PAGES_BEYOND.search(c) for c in priced)
 
 
 _EVERY_PAPER = re.compile(r"every accepted (?:manuscript|paper|article)", re.IGNORECASE)
@@ -1035,7 +1153,8 @@ def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, .
         cell = table_cell(content, label)
         if not cell or _NO_VALUE_CELL.match(cell) or _NOBODY_PAYS.match(cell):
             continue
-        sometimes = kind == "colour charge" or _ONLY_SOMETIMES.search(re.split(r"[;,]", cell)[0])
+        sometimes = (kind == "colour charge" or _ONLY_SOMETIMES.search(re.split(r"[;,]", cell)[0])
+                     or kind == "page charge" and _only_beyond_a_length(cell))
         charges.append(_charge(kind, "colour in print, " + cell if kind == "colour charge" else cell,
                                CHARGE_CONDITIONAL if sometimes else None, kind == "page charge"))
 
@@ -2106,6 +2225,11 @@ def language_left_out(results: list["JournalScore"]) -> dict[str, Any]:
 # ---------- Hard constraint checks ----------
 
 
+LEFT_OUT_AT_MOST = 2
+# A venue that considers longer papers is kept for one up to a quarter too long.
+SOFT_LIMIT_MARGIN = 1.25
+
+
 def check_length(paper: Paper, journal: dict[str, Any]) -> tuple[Optional[str], Optional[str]]:
     """(elimination reason, note), each None when there is nothing to say.
 
@@ -2124,9 +2248,23 @@ def check_length(paper: Paper, journal: dict[str, Any]) -> tuple[Optional[str], 
         characters = None
     word_limit, character_limit = journal.get("word_limit"), journal.get("character_limit")
 
-    over_words = over_characters = None
+    over_words = over_characters = scope_note = None
+    left_out = " and ".join(journal.get("limit_leaves_out") or ())
     if words and word_limit and words > word_limit:
-        over_words = f"word_limit too low ({word_limit:,} < paper {words:,})"
+        # The author's count may hold what the venue does not count. Unknown must
+        # not eliminate, but a paper over LEFT_OUT_AT_MOST times the limit would
+        # need references longer than its text.
+        if left_out and paper.word_count_includes_references is not False and words <= LEFT_OUT_AT_MOST * word_limit:
+            scope_note = (f"word limit {word_limit:,} without {left_out}; the paper has {words:,} words, "
+                          f"so check that it has at most {word_limit:,} when {left_out} are left out")
+        elif journal.get("longer_papers") and words <= SOFT_LIMIT_MARGIN * word_limit:
+            scope_note = (f"over the word limit ({word_limit:,}; the paper has {words:,}), but the entry says: "
+                          f"\"{shorten(journal['longer_papers'], 160)}\"; ask before you submit")
+        else:
+            over_words = f"word_limit too low ({word_limit:,} < paper {words:,})"
+    elif words and journal.get("article_word_limit") and words > journal["article_word_limit"]:
+        scope_note = (f"over the {journal['article_word_limit']:,} words the entry gives for research articles; "
+                      f"{word_limit:,} is its highest figure, so check that it applies to this paper")
     if characters and character_limit and characters > character_limit:
         over_characters = (f"length limit too low ({format_characters(character_limit)} < "
                            f"paper {characters:,})")
@@ -2142,6 +2280,8 @@ def check_length(paper: Paper, journal: dict[str, Any]) -> tuple[Optional[str], 
         if over_characters and usable - {"Chinese"} and not over_words:
             return None, f"over the limit for a manuscript in Chinese ({format_characters(character_limit)})"
         return over_words or over_characters, None
+    if scope_note:
+        return None, scope_note
 
     if words and character_limit and not word_limit and not characters:
         return None, (f"length limit is {format_characters(character_limit)} for manuscripts in Chinese; "
@@ -2784,6 +2924,9 @@ def parse_args() -> argparse.Namespace:
 
     parser.add_argument("--methodology", type=str, help="e.g. qualitative, theoretical")
     parser.add_argument("--word-count", type=int)
+    parser.add_argument("--word-count-without-references", action="store_true",
+                        help="The word count leaves out references and notes, so limits that leave them out "
+                             "too can be compared strictly")
     parser.add_argument("--character-count", type=int,
                         help="Length of a Chinese manuscript in characters (字)")
     parser.add_argument("--apc-budget", type=int)
@@ -2852,6 +2995,8 @@ def build_paper(args: argparse.Namespace) -> Paper:
             data[attribute] = value
     if args.require_oa:  # a switch: leaving it out says nothing
         data["oa_required"] = True
+    if args.word_count_without_references:
+        data["word_count_includes_references"] = False
     return Paper.from_dict(data)
 
 
