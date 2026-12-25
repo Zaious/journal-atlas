@@ -85,3 +85,48 @@ def test_the_corpus():
     assert found["dialectica"][1] == {"kind": "not_a_target"} == found["mental-health-weekly"][1]
     kinds = [said["kind"] for _, said in found.values() if said]
     assert kinds.count("disclose") > 450 and kinds.count("silent") > 30
+
+
+# ---------- the words the answer rests on ----------
+
+def entry(summary, leniency="3", gate="No"):
+    return ("# X\n\n### AI Policy\n\n| Aspect | Detail |\n|---|---|\n| **Has journal-specific AI policy?** | Yes |\n"
+            f"| **Explicit permission gate?** | {gate} |\n| **Leniency (1-5)** | {leniency} |\n| **Summary** | {summary} |\n\n### Preprint Policy\n")
+
+
+LONG = "Authors must state whether and how generative AI was used, with the tool, its version and the purpose. " * 4
+
+
+def test_a_ban_that_stands_late_in_a_long_summary_is_the_part_that_is_shown():
+    ban = "Publisher-wide (Example): generative AI may not be used to draft any part of the manuscript, not even a first draft"
+    words = ai_notice.supporting_words(entry(f"{LONG}{ban} ([source](https://example.org/ai), read 2026-12-22)"))
+    assert words == f"\u2026 {ban}"
+    assert ai_notice.supporting_text(entry(f"{LONG}{ban} ([source](https://example.org/ai), read 2026-12-22)"))["text"].endswith("read 2026-12-22)")
+
+
+def test_a_short_summary_is_given_whole():
+    text = "AI must not generate text; language polishing is allowed and must be disclosed"
+    assert ai_notice.supporting_words(entry(text)) == text
+
+
+def test_what_an_entry_says_about_itself_is_not_the_support():
+    rule = "Not allowed: AI writing a first draft of a manuscript or any section."
+    words = ai_notice.supporting_words(entry(f"{LONG}{rule} Correction to the previous version: it rated leniency 3; the policy also forbids AI drafting", "2"))
+    assert rule in words and "previous version" not in words
+
+
+def test_every_ban_in_the_repository_shows_its_rule_and_never_changes_the_words():
+    missing, changed = [], []
+    for path in fit_score.entry_files(fit_score.JOURNALS_ROOT):
+        content = path.read_text(encoding="utf-8")
+        rule, said = fit_score._extract_ai_text_rule(content), ai_notice.notice(content)
+        test = ai_notice._carries(rule, said)
+        if not test:
+            continue
+        found = ai_notice.supporting_text(content)
+        if not found or not test(fit_score._drop_source_notes(found["text"])):
+            missing.append(path.stem)
+        elif found["text"] not in content:
+            changed.append(path.stem)
+    assert not missing, "the card gives an answer on AI without the words it rests on"
+    assert not changed, "the words on the card are not the entry's"

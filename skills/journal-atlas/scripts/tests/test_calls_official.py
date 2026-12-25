@@ -88,10 +88,11 @@ AI = "\n### AI Policy\n\n| Field | Value |\n|---|---|\n| **Summary** | {} |\n| *
 
 @pytest.fixture
 def root(tmp_path, monkeypatch):
-    entry(tmp_path, "free", "1 open call: Maps (1 May 2027)", OPEN_ACCESS.format("Hybrid", "USD 3,000", "None") + AI.format("Use must be declared", "4"))
+    entry(tmp_path, "free", "1 open call: Maps (1 May 2027)", OPEN_ACCESS.format("Hybrid: subscription with no publication fee", "USD 3,000", "None") + AI.format("Use must be declared", "4"))
+    entry(tmp_path, "route", "1 open call: Atlases (2 May 2027)", OPEN_ACCESS.format("Hybrid", "USD 3,000", ""))
     entry(tmp_path, "asks", "1 open call: Maps (2 May 2027)", OPEN_ACCESS.format("Hybrid", "USD 3,000", "USD 850 plus VAT"))
     entry(tmp_path, "gold", "1 open call: Maps (3 May 2027)", OPEN_ACCESS.format("Full open access", "USD 1,000", "None"))
-    entry(tmp_path, "banned", "1 open call: Maps (4 May 2027)", OPEN_ACCESS.format("Hybrid", "USD 3,000", "None") + AI.format("Not accepted", "1"))
+    entry(tmp_path, "banned", "1 open call: Maps (4 May 2027)", OPEN_ACCESS.format("Hybrid: subscription with no publication fee", "USD 3,000", "None") + AI.format("Not accepted", "1"))
     entry(tmp_path, "blank", "1 open call: Maps (5 May 2027)")
     entry(tmp_path, "past", "1 open call: Maps (abstracts by 1 January 2027; papers by 6 May 2027)")
     entry(tmp_path, "whole", "Two calls on maps are open until 7 May 2027")
@@ -126,6 +127,9 @@ def test_numbered_sources_belong_to_the_calls_in_their_order(root):
 def test_the_filters_count_what_they_leave_out(root):
     calls, _, left_out = query_calls.search_official(TODAY, ["maps"], no_fee=True)
     assert names(calls) == ["free", "banned"] and (left_out["fee"], left_out["fee_unknown"]) == (2, 2)
+    calls, _, _ = query_calls.search_official(TODAY, ["atlases"], no_fee=True)
+    assert names(calls) == ["route"], "a subscription route with no charge on record is usually free, and the line says what is not known"
+    assert query_calls.fee_line(calls[0]).startswith("usually free; it has a subscription route, and the entry does not say")
     calls, _, left_out = query_calls.search_official(TODAY, ["maps"], ai_drafting=True)
     assert names(calls) == ["free", "asks", "gold", "blank"] and left_out["ai"] == 1
 
@@ -137,6 +141,7 @@ def test_no_rule_is_never_printed_as_a_permission(root):
     assert "not accepted" in query_calls.ai_line(calls["banned"])
     assert query_calls.fee_line(calls["asks"]).startswith("charged; submission fee USD 850")
     assert query_calls.fee_line(calls["blank"]) == "not known"
+    assert "does not say" not in query_calls.fee_line(calls["free"])
 
 
 def test_a_page_charge_is_printed(root):
@@ -151,7 +156,8 @@ def test_a_charge_for_pages_over_the_limit_is_shown_and_is_not_a_fee(root):
           "\n| **Over-length page charge** | USD 220 for each page over 10; USD 110 per page is voluntary |\n")
     call = query_calls.search_official(TODAY, ["atlases"], no_fee=True)[0][0]
     assert (call["no_fee"], call["page_charge"], call["extra_charges"]) == (True, None, ["USD 220 for each page over 10"])
-    assert query_calls.fee_line(call).startswith("none to publish; in some cases also: USD 220 for each page over 10")
+    assert query_calls.fee_line(call).startswith("usually free; it has a subscription route")
+    assert "in some cases also: USD 220 for each page over 10" in query_calls.fee_line(call)
 
 
 def test_the_entries_of_the_repository():

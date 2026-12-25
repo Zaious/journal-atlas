@@ -97,7 +97,7 @@ def read_entry(content: str, folder: Path) -> dict[str, list[str]]:
     status = [s for s in (journal["publication_status"], journal["publication_status_note"]) if s]
     out["Status"] = [": ".join(status) or "no banner: takes submissions"]
     out["Languages"] = [fit_score.describe_languages(journal["submission_languages"])]
-    out["Fees"] = [f"{journal['oa_model']}; {query_calls.fee_line(official.conditions(journal, content))}"]
+    out["Fees"] = [f"{journal['oa_model']}; {query_calls.fee_line(query_calls.conditions_of(content, journal))}"]
     out["AI rule"] = [_ai_rule(journal, content)]
     out["Length limit"] = [fit_score.describe_length_limit(journal) or "none read"]
     out["Deadlines"] = _deadlines(content)

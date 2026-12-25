@@ -1072,7 +1072,7 @@ OVER_LENGTH = "over-length page charge"
 @dataclass(frozen=True)
 class Charge:
     """Money an author may owe beside the open access fee."""
-    kind: str  # "submission fee", "publication fee", "page charge", "colour charge", "other charge", OVER_LENGTH
+    kind: str  # "submission fee", "publication fee", "page charge", "colour charge", "other charge", "donation", OVER_LENGTH
     applies: str
     text: str  # what the entry says, shortened
     currency: Optional[str] = None  # ISO code; None when no amount was read
@@ -1113,8 +1113,10 @@ class Charge:
 
 def _amounts(text: str, today: Optional[date] = None) -> dict[str, list[int]]:
     """{currency: [amounts]} that a charge cell gives for a new paper today."""
+    # "USD 200 for each page over 10, imposed if the voluntary charge is not paid" does state a price.
     clauses = [re.sub(r"\([^()]*\bbefore\)", "", c)
-               for c in re.split(r"[.;]\s", text) if not _NOT_THE_PRICE.search(c)]
+               for c in re.split(r"[.;]\s", text)
+               if not _NOT_THE_PRICE.search(re.sub("voluntary", "", c) if _PAGES_BEYOND.search(c) else c)]
 
     def started(clause: str) -> bool:
         m = _STARTS_ON.search(clause)
@@ -1183,6 +1185,11 @@ _EVERY_PAPER = re.compile(r"every accepted (?:manuscript|paper|article)", re.IGN
 _AT_SUBMISSION = re.compile(r"submission fee|(?:processing|handling|review) fee\b", re.IGNORECASE)
 _PUBLICATION_FEE = re.compile(
     r"publication fee|(?:after|on|at) acceptance|\ban article\b|when the paper goes to", re.IGNORECASE)
+# PNAS: a paper on the subscription route owes a fee of its own.
+_DELAYED_ACCESS = re.compile(r"^\W*delayed open access\b", re.IGNORECASE)
+_NOT_WITH_OPEN_ACCESS = re.compile(r"not for articles that pay the open access charge|^delayed open access", re.IGNORECASE)
+_MUST_DONATE = re.compile(r"\bdonation is compulsory\b", re.IGNORECASE)
+_PLUS_PER_PAGE = re.compile(r"\bplus (?=\S+ ?[\d,]+ for each (?:[\w-]+ )?page (?:over|beyond) \d)", re.IGNORECASE)
 _NOT_THIS_ROWS_CHARGE = re.compile(
     r"\bno (?:submission|review)\b[^.;]*\bfees?\b|print colou?r|colou?r (?:figures|print\w*|in print)|"
     r"fees? (?:of [^.;]{1,12})?is separate\b", re.IGNORECASE)
@@ -1240,10 +1247,15 @@ def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, .
     has_page = any(c.kind == "page charge" for c in charges)
     apc = re.sub(r"\ba voluntary\b[^,;.]*,\s*and\b", "", apc.replace("*", ""))
     for sentence in re.split(r"[.;]\s", apc):
+        if _MUST_DONATE.search(sentence):
+            charges.append(_charge("donation", sentence))
         if (not _MONEY.search(sentence) or _NOT_THE_PRICE.search(sentence)
                 or _NOT_THIS_ROWS_CHARGE.search(sentence)):
             continue
-        if _EVERY_PAPER.search(sentence):
+        if len(parts := _PLUS_PER_PAGE.split(sentence)) == 2:  # "NT$3,000 on acceptance, plus NT$600 for each page beyond 18"
+            sentence = parts[0].rstrip(" ,")
+            charges.append(_charge("page charge", parts[1], CHARGE_CONDITIONAL, per_page=True))
+        if _EVERY_PAPER.search(sentence) or _DELAYED_ACCESS.search(sentence):
             charges.append(_charge("publication fee", sentence))
         elif re.search(r"\bpage charge of\b", sentence, re.IGNORECASE):
             if not has_page:
@@ -1400,7 +1412,7 @@ def check_charges(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str
     notes: list[str] = []
     fixed: list[Charge] = []  # what every author pays, in US dollars
     for charge in journal.get("charges") or ():
-        if paper.oa_required and "not for articles that pay the open access charge" in charge.text:
+        if paper.oa_required and _NOT_WITH_OPEN_ACCESS.search(charge.text):
             continue
         if not charge.due:
             notes.append(charge.describe())

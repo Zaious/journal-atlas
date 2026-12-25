@@ -24,6 +24,8 @@ Each item:
     ai_text       "banned" | "editing_only" | "limited" | null (the entry records
                   none of them, which is not a permission): the same answer the
                   calls page and its filter go by (venue_terms.py)
+    ai_leniency   the entry's own rating of the AI policy, 1 to 5, or null
+    fee           what an author pays (author_fees.py)
     ai_notice     where ai_text is null: {kind: "disclose", by}, {kind: "silent"},
                   {kind: "not_a_target"}, {kind: "writing", by},
                   {kind: "unknown", by} or null (ai_notice.py)
@@ -44,8 +46,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ai_notice  # noqa: E402
 import fit_score  # noqa: E402
 import venue_terms  # noqa: E402
+from ai_notice import plain  # noqa: E402
 
 JOURNALS = Path(__file__).resolve().parent.parent / "references" / "journals"
 ISSN = re.compile(r"(?<![\d-])\d{4}-\d{3}[\dXx](?![\d-])")
@@ -167,9 +171,6 @@ KEY_FACTS = [
 WHOLE = {"Word limit", "Page limit (submission)", "Abstract limit", "APC (if OA chosen)"}
 
 
-# "([source](URL), read 2026-12-22)": the note that says where a value is from.
-SOURCE_NOTE = re.compile(
-    r"\s*\((?:sources?:?\s*)?((?:\[[^\]]+\]\([^)\s]+\)[\s,;]*(?:and\s+)?)+)(?:,?\s*(?:both\s+)?read\s+(\d{4}-\d{2}-\d{2}))?\)", re.I)
 MD_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 
 
@@ -192,25 +193,23 @@ def abbreviation(value: str | None) -> str | None:
     return v
 
 
-def plain(value: str, limit: int | None = 300) -> str:
-    """Markdown cell -> short plain text: source notes, URLs and emphasis
-    dropped (source_links() has them), other link text kept. A long value is
-    cut where a sentence or clause ends, so that no half statement is shown."""
-    v = SOURCE_NOTE.sub("", value)
-    v = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", v)
-    v = re.sub(r"<br\s*/?>", " ", v)
-    v = re.sub(r"https?://[^\s()]+(?:\([^\s()]*\)[^\s()]*)*", "", v)  # not the ")" after it
-    v = re.sub(r"[*_`]", "", v)
-    v = re.sub(r"\(\s*(?:sources?\s*)?[,;:]?\s*(?:read\s+\d{4}-\d{2}-\d{2})?\s*\)", "", v)
-    # What an address leaves behind: "(, read 2026-11-23)", "2026-11-23:)".
-    v = re.sub(r"\(\s*[,;:]\s*", "(", re.sub(r"[\s,;:]+\)", ")", v))
-    v = re.sub(r"\(\s+", "(", re.sub(r"\s+([).,;])", r"\1", v))
-    v = re.sub(r"\s+", " ", v).strip(" ;,—-")
-    if limit and len(v) > limit:
-        ends = [m.end() for m in re.finditer(r"[.;](?=\s)", v[:limit]) if m.end() >= 60
-                and v[:m.end()].count("(") == v[:m.end()].count(")")]
-        v = (v[: ends[-1]].rstrip(";") if ends else v[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:(")) + " …"
-    return v
+# Where a value came from while the entry was being written: "the scaffold carried no APC value".
+_WORKING_NOTE = re.compile(r"\b(?:scaffold|spine)(?:'s|ed)?\b|\bURL above\b|\bcurl\b", re.I)
+
+
+def without_notes(value: str) -> str:
+    """A cell without the sentences and clauses that are notes on the entry's own making."""
+    value = re.sub(r"[,;:]?\s*(?:mirror |(?:Wayback|page) (?:\d{4}-\d{2}-\d{2} )?)?URL above(?=[,;)])", "", value)
+    value = re.sub(r";[^();]*\bcurl\b[^();]*(?=\))", "", value)
+    if not _WORKING_NOTE.search(value):
+        return value
+    kept = []
+    for sentence in re.split(r"(?<=[.])\s+(?=[A-Z])", re.sub(r"\s*\([^()]*\b(?:scaffold|spine|URL above)\b[^()]*\)", "", value)):
+        clauses = [c for c in re.split(r"(?<=;)\s+", sentence) if not _WORKING_NOTE.search(c)]
+        if clauses:
+            text = re.sub(r";$", ".", " ".join(clauses))
+            kept.append(text[0].upper() + text[1:] if sentence[0].isupper() else text)
+    return " ".join(kept)
 
 
 def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
@@ -225,8 +224,13 @@ def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
             if NO_VALUE.match(value) or value == template.get(label):
                 continue
             key = (section, label)
-            if key not in found and not ABSENCE.search(value[:90]) and (short := plain(value, None if label in WHOLE else 300)):
-                found[key] = {"value": short, "links": source_links(value), "more": short.endswith("…")}
+            if key in found or ABSENCE.search(value[:90]) or not (short := plain(without_notes(value), None if label in WHOLE else 300)):
+                continue
+            found[key] = {"value": short, "links": source_links(value), "more": short.endswith("…")}
+            if key == ("ai policy", "Summary") and (words := ai_notice.supporting_words(text)):
+                # The part that the verdict above it rests on, not the first 300 characters.
+                links = source_links(ai_notice.supporting_text(text)["text"]) or source_links(value)
+                found[key] = {"value": words, "links": links, "more": words.endswith("…") or words.startswith("…")}
         elif h3 == "first-hand reports" and (v := _bullet_value(line)) and not NO_VALUE.match(v) and "pending" not in v.lower()[:20]:
             first_hand += 1
     facts = []
@@ -240,6 +244,10 @@ def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
         if value and name not in seen_names:
             facts.append({"label": name, **value})
             seen_names.add(name)
+    # A conference's two rows often say the same: "Double-blind".
+    blind = {f["label"]: set(re.findall(r"\b(single|double|triple|open)\b", f["value"].lower())) for f in facts if f["label"] in ("Peer review", "Review")}
+    if len(blind) == 2 and blind["Review"] and blind["Review"] == blind["Peer review"]:
+        facts = [f for f in facts if f["label"] != "Review"]
     if first_hand:
         facts.append({"label": "First-hand reports", "value": f"{first_hand} in this entry"})
     return facts
@@ -252,6 +260,12 @@ def with_submission_fee(facts: list[dict], fee: str | None) -> list[dict]:
         return facts
     at = next((i for i, f in enumerate(facts) if f["label"] == "APC"), len(facts))
     return [*facts[:at], {"label": "Submission fee", "value": fee}, *facts[at:]]
+
+
+def ai_leniency(text: str) -> int | None:
+    """The number in the entry's own row "Leniency (1-5)"."""
+    m = re.search(r"^\|\s*\**Leniency\b[^|]*\|\W*([1-5])\b", text, re.M)
+    return int(m.group(1)) if m else None
 
 
 def identity_field(text: str, label: str) -> str | None:
@@ -300,8 +314,10 @@ def main() -> int:
             "last_verified": verified.group(1) if verified else None,
             "fields": fields,
             "facts": facts,
+            "fee": terms["fee"],
             "ai_text": terms["ai_text"],
             "ai_notice": terms["ai_notice"],
+            "ai_leniency": ai_leniency(text),
             "language_class": fit_score.language_class(languages),
             "submission_languages": languages,
             "indexable": tier in INDEXABLE_TIERS and enough,
