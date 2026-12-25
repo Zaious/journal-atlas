@@ -83,8 +83,8 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
-| **Summary** | Cambridge University Press's general AI ethics policy applies (not a page of the journal's own; it links to CUP's publishing ethics page): generative AI (such as ChatGPT) may not be listed as an author; if AI tools are used for text/images/data analysis this must be disclosed in the Acknowledgements, stating the tool version, date of use, how it was used and what changes were made; AI output must not breach CUP's duplication/plagiarism policy. No clause of the journal's own tightening or loosening it was seen, so it is judged to be CUP's standard policy applied (not tailored to the journal). leniency=2 because the direction is usable with disclosure, but the requirements are quite specific and strict (version/date/changes must be detailed), on the conservative side. |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of Cambridge University Press, scored the same in every entry that rests on it) |
+| **Summary** | Cambridge University Press's general AI ethics policy applies (not a page of the journal's own; it links to CUP's publishing ethics page): generative AI (such as ChatGPT) may not be listed as an author; if AI tools are used for text/images/data analysis this must be disclosed in the Acknowledgements, stating the tool version, date of use, how it was used and what changes were made; AI output must not breach CUP's duplication/plagiarism policy. No clause of the journal's own tightening or loosening it was seen, so it is judged to be CUP's standard policy applied (not tailored to the journal). |
 | **Source URL** | https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics |
 
 ### Preprint Policy
@@ -251,3 +251,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

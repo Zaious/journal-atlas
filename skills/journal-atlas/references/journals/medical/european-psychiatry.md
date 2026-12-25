@@ -82,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | The journal prints the Cambridge University Press policy in its instructions ([source](https://www.cambridge.org/core/journals/european-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of Cambridge University Press, scored the same in every entry that rests on it) |
 | **Summary** | Use of an AI tool to generate text or images, to translate, or to analyse material must be declared and described; basic spelling or language checking need not be. AI may not replace human judgement to the point that the author is no longer accountable, and cannot be an author ([source](https://www.cambridge.org/core/journals/european-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Source URL** | https://www.cambridge.org/core/journals/european-psychiatry/information/author-instructions/preparing-your-materials |
 
@@ -236,3 +236,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Three open special issues with their deadline added from the journal's calls pages. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

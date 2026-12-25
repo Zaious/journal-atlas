@@ -82,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of Cambridge University Press, scored the same in every entry that rests on it) |
 | **Summary** | AI use is to be declared and explained; AI tools may not be listed as an author ([source](https://www.cambridge.org/core/journals/psychometrika/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Source URL** | https://www.cambridge.org/core/journals/psychometrika/information/author-instructions/preparing-your-materials |
 
@@ -236,3 +236,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1, part B: psychology and cognitive-science journals): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

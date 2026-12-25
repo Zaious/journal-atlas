@@ -84,7 +84,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of Cambridge University Press, scored the same in every entry that rests on it) |
 | **Summary** | Cambridge-wide policy applied at journal level: AI tools cannot be listed as author (accountability requirement not met by AI). Declaration required if AI used to generate text/images/translations or to analyze/extract insights from data, with tool name/version, access info, and dates disclosed (acknowledgments/footnote for text, methods section for data analysis, figure captions for visuals). Minor uses (spelling/grammar check, single words/brief phrases, formatting) do not require declaration. This is the general CUP author-instructions page for this journal, not a Religious-Studies-specific policy statement -- CUP's central AI ethics policy (2023) applies across ~400 journals. |
 | **Source URL** | https://www.cambridge.org/core/journals/religious-studies/information/author-instructions/preparing-your-materials |
 
@@ -251,3 +251,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

@@ -82,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | No; the instructions carry the publisher's text ([source](https://www.cambridge.org/core/journals/political-analysis/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Explicit permission gate?** | No permission needed; declaration is ([source](https://www.cambridge.org/core/journals/political-analysis/information/author-instructions/preparing-your-materials), read 2026-12-22) |
-| **Leniency (1-5)** | *(pending)* |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of Cambridge University Press, scored the same in every entry that rests on it) |
 | **Summary** | Publisher's text in the journal's instructions: declare any AI tool used to generate text or images, translations included, or to analyse data; basic spelling and language checks need no declaration; AI cannot be an author ([source](https://www.cambridge.org/core/journals/political-analysis/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Source URL** | https://www.cambridge.org/core/journals/political-analysis/information/author-instructions/preparing-your-materials |
 
@@ -235,3 +235,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |

@@ -83,7 +83,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no |
-| **Leniency (1-5)** | 4 |
+| **Leniency (1-5)** | 3 (allowed with a mandatory declaration; publisher-wide rule of the American Psychological Association, scored the same in every entry that rests on it) |
 | **Summary** | Publisher-wide APA policy (not journal-specific): generative AI is allowed for drafting, editing, literature search assistance, code, data analysis and visualisation, but the AI model used must be disclosed and cited in the Methods or most relevant section; AI may not be listed as an author; authors must themselves check the accuracy of AI output; reviewers and editors may not enter submission content into generative AI (confidentiality). No AJO journal-specific tightening clause was seen, so APA's general policy is taken to apply. |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
@@ -267,3 +267,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; abstract limit filled; peer review type checked and sourced. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
+| 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
