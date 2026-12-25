@@ -29,8 +29,8 @@ def test_a_venue_known_to_take_chinese_comes_before_one_nobody_checked():
     unchecked = scored("unchecked", 90, 80, None)
     known = scored("known", 60, 55, ("Chinese", "English"))
     assert order(CHINESE, unchecked, known) == ["known", "unchecked"]
-    # It is kept, and still comes before a venue on another subject.
-    assert order(CHINESE, unchecked, scored("off topic", 0, 99, ("Chinese",))) == ["unchecked", "off topic"]
+    # Also before one on the subject: that is no use in a language it refuses.
+    assert order(CHINESE, unchecked, scored("off topic", 0, 20, ("Chinese",))) == ["off topic", "unchecked"]
 
 
 @pytest.mark.parametrize("languages", [["English"], ["Chinese", "English"]])
@@ -38,12 +38,18 @@ def test_for_an_english_paper_nothing_moves(languages):
     paper = fit_score.Paper(topics=["education"], manuscript_languages=languages)
     unchecked, known = scored("unchecked", 90, 80, None), scored("known", 60, 55)
     assert order(paper, unchecked, known) == ["unchecked", "known"]
-    assert fit_score.ranking_warnings(paper, [unchecked, known], 5) == []
+    assert fit_score.ranking_warnings(paper, [unchecked, known]) == []
 
 
 def test_unchecked_languages_are_counted_in_a_warning():
-    (line,) = fit_score.ranking_warnings(CHINESE, [scored("known", 60, 55, ("Chinese",)), scored("u", 90, 80, None)], 5)
-    assert line.startswith("WARNING: for 1 of the 2 venues shown nobody has checked whether they take manuscripts in Chinese")
+    (line,) = fit_score.ranking_warnings(CHINESE, [scored("known", 60, 55, ("Chinese",)), scored("u", 90, 80, None)])
+    assert line.startswith("WARNING: nobody has checked whether 1 of the 2 venues take manuscripts in Chinese")
+    assert line.endswith("1 of them match the subject, the best being u.")
+
+
+def test_only_venues_known_to_take_the_language_count_as_coverage():
+    first, second = fit_score.ranking_warnings(CHINESE, [scored("x", 0, 50, ("Chinese",)), scored("u", 90, 80, None)])
+    assert "known to take the paper's language matches the subject" in first and "nobody has checked" in second
 
 
 def test_a_dormant_venue_is_not_first():
@@ -51,24 +57,24 @@ def test_a_dormant_venue_is_not_first():
     dormant = scored("dormant", 75, 60, status=fit_score.DORMANT)
     assert order(paper, dormant, scored("active", 60, 40), scored("off topic", 0, 90)) == ["active", "dormant", "off topic"]
     # Its match is no coverage either.
-    (line,) = fit_score.ranking_warnings(paper, [dormant], 5)
+    (line,) = fit_score.ranking_warnings(paper, [dormant])
     assert "do not cover the subject well" in line
 
 
 def test_a_weak_best_match_is_called_that():
     paper = fit_score.Paper(topics=["code review", "software"])
-    (line,) = fit_score.ranking_warnings(paper, [scored("a", 31), scored("b", 0)], 5)
+    (line,) = fit_score.ranking_warnings(paper, [scored("a", 31), scored("b", 0)])
     assert "do not cover the subject well" in line and "(best: 31)" in line
-    assert fit_score.ranking_warnings(paper, [scored("a", 72)], 5) == []
+    assert fit_score.ranking_warnings(paper, [scored("a", 72)]) == []
 
 
 def test_every_match_ruled_out_is_said():
-    (line,) = fit_score.ranking_warnings(fit_score.Paper(topics=["x"]), [scored("b", 0)], 5)
+    (line,) = fit_score.ranking_warnings(fit_score.Paper(topics=["x"]), [scored("b", 0)])
     assert "no venue that passed the limits matches the subject" in line
 
 
 def test_no_topic_is_said():
-    (line,) = fit_score.ranking_warnings(fit_score.Paper(), [scored("a", None)], 5)
+    (line,) = fit_score.ranking_warnings(fit_score.Paper(), [scored("a", None)])
     assert "no topic was given" in line
 
 

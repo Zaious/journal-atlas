@@ -2209,14 +2209,15 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, b
     below that (docs/status/TOPIC_SHARE_2026-12.md). Venues with no topic table
     stay among those without a match, by score. A venue about which nothing is
     known has the neutral 50 and comes after the others that have it. Within each
-    of these groups a venue that may be dormant comes after the active ones, and
-    one of language_unconfirmed() after those known to take the paper. Scores are
-    not changed.
+    of these groups a venue that may be dormant comes after the active ones.
+    Before all of that, a venue of language_unconfirmed() comes after those known
+    to take the paper: a subject that fits is no use in a language it refuses.
+    Scores are not changed.
     """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
+            language_unconfirmed(paper, js),
             topic_basis(paper, js) != TOPIC_MATCH,
             js.publication_status == DORMANT,
-            language_unconfirmed(paper, js),
             -js.score,
             not dimensions_with_data(js.dimension_scores))
 
@@ -2226,8 +2227,7 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, b
 COVERED = 50.0
 
 
-def ranking_warnings(paper: "Paper", passing: list["JournalScore"], shown: int,
-                     topic_found: bool = True) -> list[str]:
+def ranking_warnings(paper: "Paper", passing: list["JournalScore"], topic_found: bool = True) -> list[str]:
     """What the reader must know before trusting the first places: that the
     subject is not covered well here, and that a language was not confirmed.
     `topic_found` False: topic_messages() has said that no topic matched."""
@@ -2237,23 +2237,28 @@ def ranking_warnings(paper: "Paper", passing: list["JournalScore"], shown: int,
     elif not paper.topics:
         lines.append("WARNING: no topic was given, so this ranking says nothing about subject fit.")
     else:
-        matching = [js for js in passing if topic_basis(paper, js) == TOPIC_MATCH]
+        matching = [js for js in passing
+                    if topic_basis(paper, js) == TOPIC_MATCH and not language_unconfirmed(paper, js)]
         active = [js.dimension_scores["topic_density"] or 0.0 for js in matching if js.publication_status != DORMANT]
         if not matching:
-            lines.append("WARNING: no venue that passed the limits matches the subject, so the first place is "
-                         "no recommendation.")
+            lines.append("WARNING: no venue that passed the limits "
+                         + ("and is known to take the paper's language "
+                            if any(language_unconfirmed(paper, js) for js in passing) else "")
+                         + "matches the subject, so the first place is no recommendation.")
         elif not active or max(active) < COVERED:
             lines.append("WARNING: these entries do not cover the subject well. No venue that passed the limits "
                          f"reaches {COVERED:.0f} of 100 on "
                          + ("the topics together" if len(paper.topics) > 1 else "the topic")
-                         + f" (best: {max(active, default=0.0):.0f}), so treat the first places as leads and not as "
+                         + f" (best: {int(max(active, default=0.0))}), so treat the first places as leads and not as "
                          "recommendations.")
-    unconfirmed = sum(language_unconfirmed(paper, js) for js in passing[:shown])
+    unconfirmed = [js for js in passing if language_unconfirmed(paper, js)]
     if unconfirmed:
-        lines.append(f"WARNING: for {unconfirmed} of the {min(shown, len(passing))} venues shown nobody has checked "
-                     f"whether they take manuscripts in {' or '.join(paper.manuscript_languages)}. Many such venues "
-                     "publish in English only. They come after the venues known to take the paper; check the "
-                     "journal's own page first.")
+        on_subject = [js.name for js in unconfirmed if topic_basis(paper, js) == TOPIC_MATCH]
+        lines.append(f"WARNING: nobody has checked whether {len(unconfirmed)} of the {len(passing)} venues take "
+                     f"manuscripts in {' or '.join(paper.manuscript_languages)}, and many of them publish in English "
+                     "only. They come after the venues known to take the paper; check the journal's own page first."
+                     + (f" {len(on_subject)} of them match the subject, the best being {'; '.join(on_subject[:3])}."
+                        if on_subject else ""))
     return lines
 
 
@@ -3186,7 +3191,7 @@ def main() -> int:
             "paper": paper.__dict__,
             "weights": DEFAULT_WEIGHTS,
             "topic_reading": topic_report,
-            "ranking_warnings": [*ranking_warnings(paper, passing, args.top_n), *method_warning(paper, parsed.values())],
+            "ranking_warnings": [*ranking_warnings(paper, passing), *method_warning(paper, parsed.values())],
             "passing": [{**r.as_dict(), "topic_basis": topic_basis(paper, r),
                          "hard_blockers": parsed[r.path]["hard_blockers"]}
                         for r in passing[:args.top_n]],
@@ -3197,7 +3202,7 @@ def main() -> int:
         }, indent=2))
     else:
         for line in (*topic_messages(topic_report), *topic_counts(topic_report, len(parsed)),
-                     *ranking_warnings(paper, passing, args.top_n, any(f["matches"] for f in topic_report.values())),
+                     *ranking_warnings(paper, passing, any(f["matches"] for f in topic_report.values())),
                      *method_warning(paper, parsed.values())):
             print(line)
         oa_note = " [OA REQUIRED]" if paper.oa_required else ""
