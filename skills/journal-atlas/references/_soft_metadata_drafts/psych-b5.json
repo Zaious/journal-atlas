@@ -67,7 +67,7 @@
    "cross_language_checked": [
     "小木蟲 muchong.com — 站內搜尋(透過WebSearch)未取得任何本刊相關討論串,0 results",
     "知乎 zhihu — 搜尋未直接取得知乎內容,僅取得中文期刊資訊聚合站(好投稿/首發表等)之期刊基本指標頁,無投審稿經驗文",
-    "好投稿 haotougao.com 本刊頁面 — 僅含 Impact Factor(2.8)、CiteScore(7.5)、分區(中科院三區、JCR Q2)等量化指標,查無審稿時間/接受率/審稿人評論",
+    "好投稿 haotougao.com 本刊頁面 — 僅含 CiteScore(7.5)、Impact Factor、分區(中科院三區)等量化指標,查無審稿時間/接受率/審稿人評論",
     "Reddit r/AskAcademia — 搜尋未取得任何針對本刊的討論串,0 results"
    ],
    "overall_signal_quality": 2
@@ -146,7 +146,7 @@
    "cross_language_checked": [
     "小木蟲 muchong.com: 搜尋 'Mindfulness 期刊 正念' 未找到該期刊專屬討論串,0 直接命中",
     "知乎 zhihu: 搜尋 'Mindfulness 期刊 投稿 審稿週期' 未找到該期刊專屬文章,僅一般性審稿週期文章,0 直接命中",
-    "fabiaoji/sfabiao.com: 找到期刊頁面 (sfabiao.com/sci/18688527/) 但僅含期刊基本資料(影響因子4.1、年刊12期),無審稿時間/退稿率/審稿人評語等一手經驗資料",
+    "fabiaoji/sfabiao.com: 找到期刊頁面 (sfabiao.com/sci/18688527/) 但僅含期刊基本資料(年刊12期),無審稿時間/退稿率/審稿人評語等一手經驗資料",
     "Reddit r/AskAcademia: 搜尋 'site:reddit.com Mindfulness journal Springer submitted review' 0 直接命中,僅返回學術文獻資料庫結果"
    ],
    "overall_signal_quality": 3
@@ -641,7 +641,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com -- 0 results found via targeted search (site:muchong.com \"Death Studies\" and general Chinese-language queries); no accessible forum threads discussing this journal specifically",
     "知乎 zhihu.com -- 0 first-hand experience posts found; only tangential mentions in aggregator list-articles (e.g. an SSCI psychology-journal roundup zhuanlan.zhihu.com/p/565115337) with no reviewer-culture or review-time detail",
-    "fabiaoji-type Chinese submission-advice sites (sfabiao.com, LetPub letpub.com.cn, peipusci.com) -- found aggregate/paid-service pages, not first-hand peer accounts. LetPub shows a crowd score (5.2/10 overall from 50 raters; speed 7.0/10, reputation 6.3/10, influence 3.9/10) but explicitly '同领域作者分享投稿经验：共0条' (0 written submission-experience entries). peipusci.com repeats the same official '58-day review cycle' figure with no independent first-hand account -- appears to be marketing content for a paid manuscript-service, treated as low-trust/no new signal.",
+    "fabiaoji-type Chinese submission-advice sites (sfabiao.com, LetPub letpub.com.cn, peipusci.com) -- found aggregate/paid-service pages, not first-hand peer accounts. LetPub shows a crowd score (50 raters) but explicitly '同领域作者分享投稿经验：共0条' (0 written submission-experience entries). peipusci.com repeats the same official '58-day review cycle' figure with no independent first-hand account -- appears to be marketing content for a paid manuscript-service, treated as low-trust/no new signal.",
     "Reddit r/AskAcademia -- 0 results found for Death Studies-specific submission/review discussion"
    ],
    "blanks": [

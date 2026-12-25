@@ -1,6 +1,6 @@
 {
  "name": "Consciousness and Cognition",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\consciousness-and-cognition.md",
+ "md_path": "skills/journal-atlas/references/journals/cognitive-science/consciousness-and-cognition.md",
  "conflicts": [
   {
    "field": "Metrics > Review Cycle Time (四列：Time to first decision / Time to first review / Time to acceptance total / Time to publication)",

@@ -1,6 +1,6 @@
 {
  "name": "IEEE Access",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ieee-access.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/ieee-access.md",
  "conflicts": [
   {
    "field": "Metrics > Acceptance Rate (not filled) vs. Soft Metadata > Reviewer Pool Characteristics existing acceptance-rate claim",
