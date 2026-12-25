@@ -1,86 +1,85 @@
 {
   "generated": "2026-12-25",
-  "corpus": "jcdl2026-563-g6f6730bd",
+  "corpus": "jcdl2026-585-g18f50829",
   "returned": 10,
   "example": {
-    "description": "A mixed-methods study of how older adults use voice assistants at home: diaries and interviews with 24 households. About 8,000 words, no budget for open-access fees.",
-    "description_zh": "一項關於高齡者如何在家使用語音助理的混合方法研究：24 個家戶的日記與訪談。約 8,000 字，沒有開放近用費用的預算。",
+    "description": "A philosophical argument that luck does not weaken moral responsibility. About 9,500 words, no budget for open-access fees.",
+    "description_zh": "一篇哲學論證：運氣不會減弱道德責任。約 9,500 字，以英文投稿，沒有開放近用費用的預算。",
     "paper": {
       "topics": [
-        "older adults",
-        "voice assistants",
-        "smart home",
-        "technology adoption"
+        "Free Will and Agency",
+        "Philosophical Ethics and Theory"
       ],
-      "methodology": "mixed-methods",
-      "word_count": 8000,
+      "methodology": "philosophical argument",
+      "word_count": 9500,
       "apc_budget": 0
-    }
+    },
+    "read": "2026-12-25"
   },
   "candidates": [
     {
-      "name": "International Journal of Mobile Human Computer Interaction (IJMHCI)",
-      "score": 51.1,
+      "name": "Ethics: An International Journal of Social, Political, and Legal Philosophy",
+      "score": 62.4,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "AI-Researched",
       "disputes": [],
       "top_topics": [
         {
-          "name": "Innovative Human-Technology Interaction",
-          "count": 83
+          "name": "Political Philosophy and Ethics",
+          "count": 2242
         },
         {
-          "name": "Interactive and Immersive Displays",
-          "count": 46
+          "name": "Ethics in medical practice",
+          "count": 1894
         },
         {
-          "name": "Usability and User Interface Design",
-          "count": 39
+          "name": "Philosophical Ethics and Theory",
+          "count": 1039
         }
       ]
     },
     {
-      "name": "International Journal of Human-Computer Interaction",
-      "score": 49.5,
+      "name": "Ethical Theory and Moral Practice",
+      "score": 62.3,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "AI-Researched",
       "disputes": [],
       "top_topics": [
         {
-          "name": "Technology Adoption and User Behaviour",
-          "count": 637
+          "name": "Philosophical Ethics and Theory",
+          "count": 506
         },
         {
-          "name": "Human-Automation Interaction and Safety",
-          "count": 566
+          "name": "Political Philosophy and Ethics",
+          "count": 474
         },
         {
-          "name": "Virtual Reality Applications and Impacts",
-          "count": 508
+          "name": "Free Will and Agency",
+          "count": 403
         }
       ]
     },
     {
-      "name": "Universal Access in the Information Society",
-      "score": 49.4,
+      "name": "Journal of Moral Philosophy",
+      "score": 62.1,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "AI-Researched",
       "disputes": [],
       "top_topics": [
         {
-          "name": "Digital Accessibility for Disabilities",
-          "count": 119
+          "name": "Political Philosophy and Ethics",
+          "count": 338
         },
         {
-          "name": "Technology Use by Older Adults",
-          "count": 42
+          "name": "Philosophical Ethics and Theory",
+          "count": 282
         },
         {
-          "name": "Assistive Technology in Communication and Mobility",
-          "count": 27
+          "name": "Free Will and Agency",
+          "count": 206
         }
       ]
     }

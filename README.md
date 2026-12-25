@@ -18,7 +18,7 @@ Paste an abstract and get a ranked list with sources. No account, no install.
 
 <img src="docs/media/readme-hero.png" width="720" alt="A two-sentence description of a paper, and under it three ranked journals, each with a fit score and the share of that score that had data behind it.">
 
-*A real screening run on an example paper (corpus `jcdl2026-563-g6f6730bd`, 2026-12-25). The bar shows how much of the score had actual data behind it.*
+*A real screening run on an example paper (corpus `jcdl2026-585-g18f50829`, 2026-12-25). The bar shows how much of the score had actual data behind it.*
 
 ## How It Works
 

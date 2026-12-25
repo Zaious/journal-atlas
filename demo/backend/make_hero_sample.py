@@ -8,15 +8,19 @@ neutral example paper and writes the top candidates to
 demo/frontend/src/sample/screening-sample.json, with the corpus version and the
 date, so the page can caption exactly what the picture is.
 
-The paper's attributes are written here by hand, in the shape the extraction
-model produces; the ranking, scores, tiers, coverage and topic counts are the
-script's real output. Re-run it whenever the corpus changes:
+The model's reading of the paper is a recorded one, hero_reading.json, with its
+date and model. Readings of one text differ, so it holds the most frequent of
+twenty, and the example is a text whose readings all led to the same first three
+venues: a visitor who tries it should get this list. The ranking, scores, tiers, coverage and topic
+counts are the script's real output. Re-run it whenever the corpus changes, and
+record the readings again when the text, the prompt or the model changes:
 
     python demo/backend/make_hero_sample.py
 """
 
 from __future__ import annotations
 
+import asyncio
 import datetime as _dt
 import json
 import sys
@@ -27,29 +31,34 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import main  # noqa: E402
 import fit_score  # noqa: E402
 
+READING = json.loads((Path(__file__).resolve().parent / "hero_reading.json").read_text(encoding="utf-8"))
 OUT = Path(__file__).resolve().parents[1] / "frontend" / "src" / "sample" / "screening-sample.json"
 SHOWN = 3
 
-# A neutral example, unrelated to any manuscript of the maintainer.
-EXAMPLE = {
-    "description": (
-        "A mixed-methods study of how older adults use voice assistants at home: "
-        "diaries and interviews with 24 households. About 8,000 words, no budget "
-        "for open-access fees."
-    ),
-    # Shown on the Chinese page; the same example, translated.
-    "description_zh": "一項關於高齡者如何在家使用語音助理的混合方法研究：24 個家戶的日記與訪談。約 8,000 字，沒有開放近用費用的預算。",
-    "paper": {
-        "topics": ["older adults", "voice assistants", "smart home", "technology adoption"],
-        "methodology": "mixed-methods",
-        "word_count": 8000,
-        "apc_budget": 0,
-    },
-}
+
+class Recorded:
+    """Answers with the recorded reading, so that it passes through the same
+    steps as a live one."""
+
+    async def extract(self, prompt: str, schema: dict) -> dict:
+        return READING["answer"]
+
+
+def read_example() -> fit_score.Paper:
+    return asyncio.run(main.read_paper(Recorded(), READING["description"])).paper
 
 
 def main_() -> None:
-    paper = fit_score.Paper.from_dict(EXAMPLE["paper"])
+    paper = read_example()
+    # A neutral example, unrelated to any manuscript of the maintainer; the
+    # Chinese page shows the same text, translated.
+    example = {
+        "description": READING["description"],
+        "description_zh": READING["description_zh"],
+        "paper": {"topics": list(paper.topics), "methodology": paper.methodology,
+                  "word_count": paper.word_count, "apc_budget": paper.apc_budget},
+        "read": READING["date"],
+    }
     ranked = main.screen_candidates(paper)
     ties = main.tie_sizes(ranked)
     cards = []
@@ -72,7 +81,7 @@ def main_() -> None:
         "generated": _dt.date.today().isoformat(),
         "corpus": version.get("corpus_describe") or version.get("corpus_commit"),
         "returned": len(ranked),  # the screening returns its top N; this is N, not the corpus size
-        "example": EXAMPLE,
+        "example": example,
         "candidates": cards,
         # What the tool lists back as "not stated, so not applied" for this example,
         # in the backend's own words (it does not translate them).

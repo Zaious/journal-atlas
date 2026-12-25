@@ -1,0 +1,62 @@
+{
+  "_about": "What the language model read from the home page's example paper. make_hero_sample.py ranks this reading. The text was read twenty times, ten in each language, with the live search's prompt and schema; readings differ, so the one kept is the most frequent. All twenty put the same three venues first, which is why this text is the example.",
+  "date": "2026-12-25",
+  "model": "claude-haiku-5-5",
+  "description": "A philosophical argument that luck does not weaken moral responsibility. About 9,500 words, no budget for open-access fees.",
+  "description_zh": "一篇哲學論證：運氣不會減弱道德責任。約 9,500 字，以英文投稿，沒有開放近用費用的預算。",
+  "readings": [
+    {
+      "topics": [
+        "Free Will and Agency",
+        "Philosophical Ethics and Theory"
+      ],
+      "times": 17
+    },
+    {
+      "topics": [
+        "Free Will and Agency",
+        "Philosophical Ethics and Theory",
+        "Philosophical and Theoretical Analysis"
+      ],
+      "times": 2
+    },
+    {
+      "topics": [
+        "Philosophical Ethics and Theory",
+        "Free Will and Agency"
+      ],
+      "times": 1
+    }
+  ],
+  "answer": {
+    "word_count": 9500,
+    "character_count": null,
+    "budget_amount": 0,
+    "budget_currency": null,
+    "irb": null,
+    "venue_type": null,
+    "methodology_as_written": "A philosophical argument",
+    "topics": [
+      "Free Will and Agency",
+      "Philosophical Ethics and Theory"
+    ],
+    "subject_names": [
+      "moral responsibility",
+      "moral luck"
+    ],
+    "methodology": "philosophical argument",
+    "sensitive_content": [],
+    "fields": [
+      "philosophy"
+    ],
+    "timeline_priority": "normal",
+    "oa_required": false,
+    "ai_usage": "unstated",
+    "preprint_intent": false,
+    "call_topics": [
+      "normative ethics"
+    ],
+    "manuscript_languages": null,
+    "multilingual_venues": null
+  }
+}
