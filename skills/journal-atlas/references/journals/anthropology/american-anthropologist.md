@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal page describes the OnlineOpen option, which an author or funder can pay for, with Creative Commons licence choices (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23). The same page also states that the journal does not charge authors for submission or publication, meaning the subscription route has no author fee |
-| **APC (if OA chosen)** | USD 3750 for the hybrid open-access (OnlineOpen) route, from Wiley's price list, which is headed "Updated: 12 October 2026" (https://authorservices.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx, read 2026-11-23; reached from the OnlineOpen page https://authorservices.wiley.com/author-resources/Journal-Authors/open-access/onlineopen.html by two redirects). This replaces the earlier OpenAlex figure of USD 3400 |
+| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,990 for the hybrid open-access (OnlineOpen) route, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25); the file of 12 October 2026 had USD 3,750 (read 2026-11-23) |
 | **Read & Publish agreements** | Blank. Not read |
 
 ---
@@ -243,7 +243,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal's own page states none (searched the saved page text for "data availability": not present). Wiley's policy says all research published in its journals must include a Data Availability Statement, with an explanation where data cannot be shared (https://authorservices.wiley.com/ethics-guidelines/index.html, retrieved 2026-11-23) |
 | **OPSEC compatibility** | Reviewers are told not to expect the author's name; the Main Document must carry no identifying information and own-work citations are replaced with "Author", with those references left out of the reference list (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23). A manuscript already posted as a preprint, for example in the Association's repository, is identifiable by search |
 | **AI use** | Allowed with disclosure under Wiley's policy; AI cannot be an author (https://authorservices.wiley.com/ethics-guidelines/index.html, retrieved 2026-11-23); see AI Policy |
-| **Open access and cost** | No author fee on the subscription route; OnlineOpen is an optional paid route (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23); APC USD 3750 per Wiley's price list (https://authorservices.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx, updated 12 October 2026, read 2026-11-23) |
+| **Open access and cost** | No author fee on the subscription route; OnlineOpen is an optional paid route (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23); APC USD 3,570 per Wiley's price file (https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx, updated 23 December 2026, read 2026-12-25) |
 | **Platform change** | All new manuscripts since 15 April 2025 go through the Wiley Research Exchange platform; earlier submissions stay in ScholarOne (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23) |
 | **Article types not taken** | Proposals for special sections and Vital Topics Forums are not accepted at present; research articles are open ([source](https://www.americananthropologist.org/how-to-submit), read 2026-12-22) |
 
@@ -305,7 +305,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Time**: Wiley prints a 2025 median of 17 days to first decision, 253 days from submission to acceptance and 155 days from acceptance to publication (Review Cycle Time; real browser 2026-11-24); the one SciRev report shows 13 weeks to a rejection after 5 reports (n=1).
 - **Accessibility work**: every figure and table needs a caption, alt text and an image description supplied at the end of the manuscript (Format; same page).
 - **Word budget**: references and notes count within 8,000 words, which is tight for note-heavy or multi-site ethnography (Format; the claim about note-heavy work is an inference from the stated counting rule, not a reported experience).
-- **Open access**: the optional OnlineOpen route carries an APC, listed at USD 3750 on Wiley's price list of 12 October 2026 (Open Access).
+- **Open access**: the optional OnlineOpen route carries an APC, listed at USD 3,570 on Wiley's price file of 23 December 2026 (Open Access).
 
 ### Best Suited For
 
@@ -344,3 +344,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee changed from USD 3,750 to USD 3,570, from the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |

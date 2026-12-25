@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,650 / GBP 3,160 / EUR 3,880 excl. tax ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22); older prices still stand on milbank.org, USD 3,800 ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22), and in the guidelines on the Wiley site, USD 3,000 ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/forauthors.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,650 / GBP 3,160 / EUR 3,880, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25); older prices still stand on milbank.org, USD 3,800 ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22), and in the guidelines on the Wiley site, USD 3,000 ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -240,3 +240,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

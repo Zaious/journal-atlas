@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. OpenAlex open-access status of the 300 works dated 2021-2026: hybrid 161, closed 76, bronze 32, green 31 (OpenAlex works API, retrieved 2026-11-23). Crossref carries a Creative Commons licence URL on 154 of 277 journal articles in the same window |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680068/homepage/fundedaccess.html), read 2026-12-22). Open access is chosen after acceptance (guidelines, read 2026-11-24); the publisher's price file of 17 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680068/homepage/fundedaccess.html), read 2026-12-22). Open access is chosen after acceptance (guidelines, read 2026-11-24); the publisher's price file of 23 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -242,7 +242,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **OPSEC compatibility** | Anonymised review is stated (Peer Review: names and affiliations kept off the manuscript, editors and reviewers blind until after a decision). Wiley's publisher policy permits sharing the submitted version at any time (https://authors.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html); how a preprint interacts with this journal's anonymised review is not stated on the guidelines page |
 | **AI use** | Disclosure required when AI contributes substantially; AI cannot be an author (https://www.wiley.com/en-us/publish/article/ai-guidelines/), retrieved 2026-11-23. The journal asks that the disclosure be in the initial submission, in the Acknowledgements or notes (https://onlinelibrary.wiley.com/page/journal/14680068/homepage/forauthors.html, read 2026-11-24) |
 | **Concurrent-submission rules** | One paper at a time per author, and no new paper from an author with a paper in the Early View backlog; applies to co-authors too (guidelines page, read 2026-11-24) |
-| **Open access and cost** | Hybrid; 154 of 277 articles carry a Creative Commons licence URL in Crossref; APC USD 3,190 |
+| **Open access and cost** | Hybrid; 154 of 277 articles carry a Creative Commons licence URL in Crossref; APC USD 3,190 on the journal's page (see the Open Access table for the publisher's file) |
 | **Rejection feedback** | Survey respondents: 141 of 394 submissions carry free-text comments (APA Journal Survey Project, https://apasurvey.philx.org/journals/733). A SciRev review records a rejection email saying rejected papers get no comments (https://scirev.org/journal/nous/) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -293,7 +293,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Time**: publisher-reported median first decision 65 days and median submission to acceptance 278 days for 2025 (live metrics page, read 2026-11-24); older publisher figures 58 days (2023) to 67 days; survey respondents average 3.2 months to a verdict and 12.4 months to publication (Review Cycle Time). SciRev n=2 reports 4.4 months total handling for accepted manuscripts.
 - **Competition**: publisher-reported acceptance rate 7% for 2025 (live metrics page, read 2026-11-24), older figures 8% (2023) and 9% (2025 snapshot); survey respondents report 2.79% of 394 initial verdicts as acceptances (11); the survey's 10.91% "overall acceptance rate" also counts 32 later acceptances, (11 + 32) / 394 (Metrics). These numbers imply that most submissions are rejected.
 - **Feedback**: only 141 of 394 survey entries carry comments, and a SciRev review quotes a rejection email saying rejected papers get no comments (Practical Concerns), so a rejection may come without reviewer text.
-- **Open access cost**: green deposit of the accepted version is delayed 24 months for humanities and social science journals under the publisher page (Preprint Policy); gold access costs USD 3,190.
+- **Open access cost**: green deposit of the accepted version is delayed 24 months for humanities and social science journals under the publisher page (Preprint Policy); gold access costs USD 3,190 on the journal's page (see the Open Access table for the publisher's file).
 
 ### Best Suited For
 
@@ -333,3 +333,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |

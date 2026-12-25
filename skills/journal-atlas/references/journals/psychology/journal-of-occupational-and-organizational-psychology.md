@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with a paid open access option ([source](https://onlinelibrary.wiley.com/page/journal/20448325/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | US$3,910 / £2,610 / €3,260 for the open access option, from the updated sheet of the publisher's price list dated 17 December 2026; the first sheet of the same file still gives US$3,890 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 / GBP 2,610 / EUR 3,260 for the open access option, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the guidelines ([source](https://onlinelibrary.wiley.com/page/journal/20448325/homepage/forauthors.html), read 2026-12-22) |
 
@@ -235,3 +235,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

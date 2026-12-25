@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 5,500 / GBP 3,660 / EUR 4,640 excl. tax ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22); the journal's own page says USD 5,540 ([source](https://onlinelibrary.wiley.com/page/journal/13652648/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,540 ([source](https://onlinelibrary.wiley.com/page/journal/13652648/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 5,500 / GBP 3,660 / EUR 4,640 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/13652648/homepage/forauthors.html), read 2026-12-22) |
 
@@ -243,3 +243,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; the journal page's USD 5,540 now stands first. | @Zaious (AI-assisted) |

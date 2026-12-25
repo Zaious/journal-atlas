@@ -75,7 +75,7 @@
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.pdcnet.org/ppr/Submission-Guidelines
+> Source: no page that states the review type was found. The submission page at https://www.pdcnet.org/ppr/Submission-Guidelines (read 2026-12-25) does not mention it and is out of date.
 
 ### AI Policy
 
@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | No PPR-specific AI policy page could be retrieved (Wiley's journal-specific guide.htm at onlinelibrary.wiley.com/page/journal/19331592/homepage/guide.htm returned HTTP 402 to automated fetch, and no PPR-specific AI clause surfaced in search). What is documented is Wiley's PUBLISHER-WIDE policy, which PPR is presumed to inherit absent evidence of an override: generative AI/LLMs cannot be listed as author; any AI use in preparing a manuscript must be disclosed (tool name, version, purpose/extent) in the cover letter and/or manuscript; authors must not upload unpublished manuscripts/figures/data to public AI tools; AI-generated content must be reviewed and verified by the human author who takes full responsibility. This is disclosure-gated, not a flat ban, but restricts unverified/undisclosed generative use - rated toward the restrictive end (2/5). Confidence is low because the fact is inferred from publisher-level policy, not a page confirmed to be PPR's own. |
+| **Summary** | No PPR-specific AI policy page could be retrieved (Wiley's journal-specific guide.htm at onlinelibrary.wiley.com/page/journal/19331592/homepage/guide.htm returned HTTP 402 to automated fetch, and no PPR-specific AI clause surfaced in search). What is documented is Wiley's PUBLISHER-WIDE policy, which PPR is presumed to inherit absent evidence of an override: generative AI/LLMs cannot be listed as author; any AI use in preparing a manuscript must be disclosed (tool name, version, purpose/extent) in the cover letter and/or manuscript; reviewers and editors must not upload manuscripts under review to AI tools ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25); AI-generated content must be reviewed and verified by the human author who takes full responsibility. This is disclosure-gated, not a flat ban, but restricts unverified/undisclosed generative use - rated toward the restrictive end (2/5). Confidence is low because the fact is inferred from publisher-level policy, not a page confirmed to be PPR's own. |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 
 ### Preprint Policy
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/19331592/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/19331592/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/19331592/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -250,3 +250,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's rule on uploading manuscripts corrected: it binds reviewers and editors; source line of the peer review type corrected. | @Zaious (AI-assisted) |

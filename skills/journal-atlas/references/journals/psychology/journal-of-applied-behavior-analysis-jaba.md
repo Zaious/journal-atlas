@@ -83,7 +83,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
+| **Leniency (1-5)** | 3 |
 | **Summary** | Wiley's standard paragraph, printed on the journal's author page: AI tools cannot be listed as an author; if an author has used such a tool to develop any portion of the manuscript, its use must be described, transparently and in detail, in the Methods or Acknowledgements section ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley): spelling and grammar tools need no disclosure; AI must not generate or alter original research data or results (reading of 2026-07-13); AI-made or edited visuals are disclosed in the figure caption ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html |
 
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,600 / GBP 2,360 / EUR 3,010 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-23) |
+| **APC (if OA chosen)** | USD 3,600 / GBP 2,360 / EUR 3,010 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -215,11 +215,9 @@
 - https://www.wiley.com/en-us/publish/article/ai-guidelines/ (403 on direct fetch, corroborated via WebSearch summaries) and https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html (JABA author guidelines page, 402 on direct fetch)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type exact wording**: Direct fetch of the official author page onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html returned 402 Payment Required; only the relay at web search summary level can be relied on, and no verbatim original was obtained to confirm whether double-blind is mandatory or optional for authors
 - **experiential.review_time_months**: The SciRev page shows 0 user-submitted data for this journal, all time fields n/a; no first-hand forum time report was found
 - **experiential.desk_reject_pct**: SciRev has no data; the journal's own site publishes only a general '26% acceptance rate 2024' overall acceptance figure, not a desk rejection rate, and even that figure could only be quoted from a second-hand search summary, without verifying the original page
 - **experiential.reviewer_culture**: The four check channels 小木虫 (Muchong), fabiaoji, 知乎 (Zhihu) and Reddit r/AskAcademia all gave 0 results, with no first-hand description of reviewer style/culture to cite
-- **whether ai_policy is a JABA journal-specific version (relative to Wiley's publisher-wide version)**: wiley.com/en-us/publish/article/ai-guidelines/ returned 403 Forbidden and JABA forauthors.html returned 402 Payment Required; neither first-hand page could be read directly to confirm whether JABA has added journal-specific AI terms
 - **positioning recent (2024-2026) CFP / special issue**: The search found only the animal behavior special issue CFP of the sister journal Behavior Analysis in Practice, and no ongoing special issue call for JABA itself
 
 **Cross-language checks performed (mandatory per methodology):**
@@ -268,3 +266,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,140 to USD 3,600; open access model filled; peer review type checked and sourced; abstract limit filled; preprint rule filled; submission fee added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; AI leniency score brought in line with entries under the same rule; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |
