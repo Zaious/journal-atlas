@@ -265,7 +265,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal applies the publisher's Basic Data Sharing Policy: sharing is encouraged, not required, and a data availability statement is encouraged (instructions copy updated 2023-11-10) |
 | **OPSEC compatibility** | Double anonymous review per the live instructions, and a manuscript on a preprint server loses any anonymity guarantee (https://www.tandfonline.com/action/authorSubmission?journalCode=tqse20&page=instructions, read 2026-11-24). Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/) |
 | **AI use** | Disclosure statement required; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid Open Select; no submission, publication or page charges stated in the 2023 instructions copy; APC amount not read (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
+| **Open access and cost** | Hybrid Open Select; no submission, publication or page charges stated in the 2023 instructions copy; open access costs USD 3,743 plus taxes (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
 | **Originality screening** | Crossref similarity screening of all submissions (instructions copy) |
 | **Inclusive language** | Mandatory in all manuscripts (instructions copy) |
 
@@ -294,7 +294,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, all review-time stages, reviewer culture, reviewer competence, quantitative bias: no readable publisher figure and no first-hand source (SciRev 0 reviews, LetPub 0 reviews).
-- Founding year (stated), transferability, R+R rounds, APC amount, ethics approval: not found on any page read.
+- Founding year (stated), transferability, R+R rounds, ethics approval: not found on any page read.
 - First-person voice in article openings: no abstract source (Crossref 0 of 642; publisher article pages 403).
 - Impact factor, quartile, CiteScore, SJR: paywalled or licensed; a search-engine summary mentioned a publisher-displayed figure for 2025, which is not restated.
 
@@ -327,7 +327,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Time**: no review-time figure could be read for this journal (Review Cycle Time), so the total time to a decision is unknown.
 - **Anonymisation**: the live instructions say double anonymous review, and a preprint removes any anonymity guarantee (Peer Review, Practical Concerns; read 2026-11-24). The text read does not say how to prepare the manuscript.
 - **Format**: no keywords are wanted and the abstract is capped at 150 words; double quotation marks, double spacing and a 200-word biographical note per author are required (Format; Voice & Style).
-- **Open access cost**: green deposit of the accepted manuscript is subject to a typical 18-month embargo for social-science and humanities journals on the publisher page (Preprint Policy; not confirmed for this journal); gold open access carries an APC whose amount was not found (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript has the embargo given for this title under Preprint Policy; gold open access costs USD 3,743 plus taxes (Open Access).
 
 ### Best Suited For
 
@@ -371,3 +371,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |

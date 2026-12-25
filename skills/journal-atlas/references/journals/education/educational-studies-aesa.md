@@ -239,7 +239,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The live publisher instructions apply the Taylor & Francis Basic Data Sharing Policy: sharing is encouraged, not required, where this does not violate the protection of human subjects; a data availability statement is requested if a data set exists, and deposition in a recognised repository is advised if data are shared (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=heds20, read in a real browser on 2026-11-24). The association page is silent |
 | **OPSEC compatibility** | A blinded text is required (association page). The live publisher instructions say review is single anonymous (in the usual sense, authors' names are visible to reviewers; inference), and that anonymity cannot be guaranteed if an earlier version is on a preprint server (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=heds20, read in a real browser on 2026-11-24). Publisher policy lets authors share the original manuscript before submission without it counting as duplicate publication (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/) |
 | **AI use** | Disclosure statement required; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid via Open Select; APC not read; no APC if the open option is not chosen (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
+| **Open access and cost** | Hybrid via Open Select; USD 3,743 plus taxes if open access is chosen, see Open Access; no APC if the open option is not chosen (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -262,13 +262,13 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - Read live on 2026-11-24 in a real browser (it had returned 403 with no Wayback copy on 2026-11-23): https://www.tandfonline.com/journals/heds20/about-this-journal, which carries the publisher's metrics block, aims text and board list.
-- Read live on 2026-11-24 in a real browser (it had returned 403 with no Wayback copy): https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=heds20. Still unreadable: the interactive APC finder (it loads without results unless its form is used).
+- Read live on 2026-11-24 in a real browser (it had returned 403 with no Wayback copy): https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=heds20. The interactive APC finder, which loads without results unless its form is used, was read later, on 2026-12-23.
 - The association's journal page is undated and cites APA 6th edition, so its submission rules may be older than the publisher's current instructions.
 - A search-engine summary of a T&F page quoted an impact factor; it is not recorded here (secondary, unverified, JCR).
 
 **Fields deliberately left blank, and why:**
 - Desk rejection rate, time to acceptance, reviewer culture, reviewer competence variance, quantitative bias: no first-hand or publisher source attributable to this journal. The one SciRev page titled 'Educational Studies' (1 review) cannot be told apart from the UK journal of the same name, so it is not used. Acceptance rate and the first-decision and post-review figures are now recorded from the publisher's block.
-- Whether references count toward the association's suggested word limits, APC (interactive finder), accepted-manuscript embargo for this journal, figure and table limits: not stated on the pages read. Data-sharing rules are now recorded from the live publisher instructions.
+- Whether references count toward the association's suggested word limits, figure and table limits: not stated on the pages read. Data-sharing rules are now recorded from the live publisher instructions.
 - OpenAlex ID, i10-index: OpenAlex over its daily budget on 2026-11-23; no estimate given. OpenAlex topics: retrieved on 2026-11-25 (see Subject Density).
 - Impact factor, quartile: paywalled, not stated by policy.
 
@@ -299,7 +299,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: the publisher's block gives 29 days to first decision and 111 days to a first post-review decision, and a 15% acceptance rate, with no year printed (Metrics, Review Cycle Time); no submission-to-acceptance figure exists, and the unattributed SciRev page suggests several months, which cannot be relied on.
-- **Open access cost**: gold open access carries an APC whose amount was not found (Open Access); the accepted manuscript is subject to the publisher's typical 18-month embargo for repository posting of non-open-access articles (Preprint Policy; not confirmed for this journal).
+- **Open access cost**: green deposit of the accepted manuscript has the embargo given for this title under Preprint Policy; gold open access costs USD 3,743 plus taxes (Open Access).
 - **Length and style**: the two sources differ (Format): publisher instructions give 8000 words including references for a Research Article, a 150-word abstract and 4 to 6 keywords; the association page suggests 6000-8000 words, a 100-300-word abstract and APA 6th edition. Check the publisher's page at submission.
 
 ### Best Suited For
@@ -313,7 +313,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - Experimental or mixed-methods designs: "experiment" 2 and "mixed method" 1 of 204 abstracts (Methodological Preferences). The counts show these are rare here, not that they are rejected.
 - Analytic or normative philosophy of education without a social-foundations angle: "philosoph" in 8 of 204 (3.9%) and no editorial statement favouring it (Orientation). The aims do list philosophy among the foundations disciplines, so this is a frequency caution, not a scope bar.
-- Anyone needing an APC figure or a settled review model before choosing: the APC amount was not readable and the publisher page (single anonymous) and the association page (blind review with a blinded text) differ (Open Access, Peer Review).
+- Anyone needing a settled review model before choosing: the publisher page (single anonymous) and the association page (blind review with a blinded text) differ (Peer Review).
 
 ### Rejection Fallback Chain
 
@@ -341,3 +341,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |

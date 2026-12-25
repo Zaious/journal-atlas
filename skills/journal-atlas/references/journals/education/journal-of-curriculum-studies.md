@@ -246,7 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal applies the Taylor & Francis Basic Data Sharing Policy: data sharing is encouraged, not required; authors are asked at submission whether a data set exists and for its identifier; data sets are not peer reviewed (archived instructions, 2022-02-18) |
 | **OPSEC compatibility** | The live instructions say single anonymous review (reviewers anonymous) and warn that a preprint removes any anonymity guarantee (https://www.tandfonline.com/action/authorSubmission?journalCode=tcus20&page=instructions, read 2026-11-24); the 2022-02-18 copy called the review double blind and asked for name and affiliation on the cover page. Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/) |
 | **AI use** | Disclosure statement required; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid; no submission or page charges on the non-OA route (archived instructions, 2022-02-18); APC for open access not read (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
+| **Open access and cost** | Hybrid; no submission or page charges on the non-OA route (archived instructions, 2022-02-18); open access costs USD 4,536 plus taxes (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
 | **Originality screening** | All submissions are screened for unoriginal material with Crossref similarity checking (archived instructions, 2022-02-18) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -272,7 +272,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, review times, reviewer culture, reviewer competence variance, quantitative bias: no first-hand source exists; SciRev has no reviews and LetPub 0 reviews (LetPub's displayed 24 weeks and 7% have no stated provenance).
-- APC, ethics-approval rule: the cost finder was not read, and the live instructions state no ethics rule in the passages read.
+- Ethics-approval rule: the live instructions state no ethics rule in the passages read.
 - Impact factor, quartile: paywalled, not stated by policy. OpenAlex topic table: added on 2026-11-25 from one works-API request (see Subject Density).
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
@@ -301,7 +301,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - **Time**: no verified turnaround figure exists (Review Cycle Time); plan on an unknown first-decision time.
 - **Abstract format**: the live instructions ask for an unstructured 200-word abstract (Format); the 2022-02-18 copy asked for a structured one, so older advice on the abstract format no longer applies.
-- **Open access cost**: green deposit of the accepted manuscript is subject to a typical 18-month embargo for social-science and humanities journals on the publisher page (Preprint Policy; not confirmed for this journal); gold open access carries an APC whose amount was not found (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript has the embargo given for this title under Preprint Policy; gold open access costs USD 4,536 plus taxes (Open Access).
 - **Anonymisation**: the live instructions say single anonymous review and warn that a preprint removes any anonymity guarantee (Peer Review, Practical Concerns; read 2026-11-24).
 
 ### Best Suited For
@@ -342,3 +342,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |
