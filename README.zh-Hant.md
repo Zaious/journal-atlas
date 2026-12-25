@@ -23,12 +23,12 @@
 
 *生成式資訊應用（generative information access）的一個示範案例，且模型不碰排序：* AI 先把證據收進資料庫；硬性條件、評分與證據涵蓋率由程式碼計算；AI 再解釋留下來的候選，需要時也能比較。 [論文](https://doi.org/10.1145/3805696.3846515) · [線上示範](https://journal-atlas.chroniclecore.com/zh-hant/)
 
-> **狀態（2026-12）：Pre-release。** 共 <!--n:total-->872<!--/n--> 筆：<!--n:journals-->817<!--/n--> 種期刊，分屬 <!--n:journal_fields-->20<!--/n--> 個領域
+> **狀態（2026-12）：Pre-release。** 共 <!--n:total-->893<!--/n--> 筆：<!--n:journals-->838<!--/n--> 種期刊，分屬 <!--n:journal_fields-->20<!--/n--> 個領域
 > 資料夾；另有 <!--n:conferences-->55<!--/n--> 個會議，跨 4 個子領域（HCI / ML / NLP / Data Mining）。
 > 品質分層：**<!--n:sourced-->114<!--/n--> Sourced**（AI 研究，每項宣稱附來源）·
-> **<!--n:ai-->749<!--/n--> AI-Researched**（逐刊 AI 研究，附 `signal_quality`，查不到就留白）·
+> **<!--n:ai-->770<!--/n--> AI-Researched**（逐刊 AI 研究，附 `signal_quality`，查不到就留白）·
 > **<!--n:estimated-->0<!--/n--> Estimated**（依同類期刊推估，並非逐刊查證）· **<!--n:skeleton-->9<!--/n--> Skeleton**（只有結構欄位）。任何一層都不代表
-> 有人驗證過該筆內容；**第一手報告：<!--n:total-->872<!--/n--> 筆中有 <!--n:first_hand-->11<!--/n--> 筆**（見[版本與品質分層](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)）。
+> 有人驗證過該筆內容；**第一手報告：<!--n:total-->893<!--/n--> 筆中有 <!--n:first_hand-->11<!--/n--> 筆**（見[版本與品質分層](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)）。
 > JCDL 2026 論文描述的是 tag `jcdl2026` 當時的 399 筆。
 >
 > 2026-11-24 之前，前兩種分層叫 Tier 1（Sourced）與 Tier 2（Estimated）；JCDL 2026 論文（tag `jcdl2026`）沿用舊名。這些名稱不代表有人驗證過任何內容。
@@ -215,7 +215,7 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 
 ### 語料庫裡實際有什麼
 
-共 <!--n:total-->872<!--/n--> 筆。下表每個數字都由 `sync_counts.py` 從語料庫計算並在 CI 檢查，因此是現況
+共 <!--n:total-->893<!--/n--> 筆。下表每個數字都由 `sync_counts.py` 從語料庫計算並在 CI 檢查，因此是現況
 （JCDL 2026 論文描述的是 2026-07-30 的 399 筆，即 tag `jcdl2026` 的狀態）。某一列的筆數可能大於
 Sourced + Estimated + AI-Researched，差額是 Skeleton（共 <!--n:skeleton-->9<!--/n--> 筆）。這裡的「Sourced」指
 逐項附來源的研究，不是有人驗證過；見[分層名稱不代表什麼](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)。
@@ -227,7 +227,7 @@ Sourced + Estimated + AI-Researched，差額是 Skeleton（共 <!--n:skeleton-->
 | HCI（期刊） | <!--n:entries_hci-->65<!--/n--> | <!--n:sourced_hci-->5<!--/n--> | <!--n:estimated_hci-->0<!--/n--> | <!--n:ai_hci-->60<!--/n--> | <!--n:first_hand_hci-->1<!--/n--> |
 | 認知科學 | <!--n:entries_cognitive_science-->25<!--/n--> | <!--n:sourced_cognitive_science-->0<!--/n--> | <!--n:estimated_cognitive_science-->0<!--/n--> | <!--n:ai_cognitive_science-->25<!--/n--> | <!--n:first_hand_cognitive_science-->0<!--/n--> |
 | 生物學 | <!--n:entries_biology-->15<!--/n--> | <!--n:sourced_biology-->0<!--/n--> | <!--n:estimated_biology-->0<!--/n--> | <!--n:ai_biology-->15<!--/n--> | <!--n:first_hand_biology-->0<!--/n--> |
-| 教育*（2026-11 新增）* | <!--n:entries_education-->38<!--/n--> | <!--n:sourced_education-->23<!--/n--> | <!--n:estimated_education-->0<!--/n--> | <!--n:ai_education-->14<!--/n--> | <!--n:first_hand_education-->0<!--/n--> |
+| 教育*（2026-11 新增）* | <!--n:entries_education-->59<!--/n--> | <!--n:sourced_education-->23<!--/n--> | <!--n:estimated_education-->0<!--/n--> | <!--n:ai_education-->35<!--/n--> | <!--n:first_hand_education-->0<!--/n--> |
 | 經濟學*（2026-11 新增）* | <!--n:entries_economics-->34<!--/n--> | <!--n:sourced_economics-->6<!--/n--> | <!--n:estimated_economics-->0<!--/n--> | <!--n:ai_economics-->28<!--/n--> | <!--n:first_hand_economics-->0<!--/n--> |
 | 組織與管理*（2026-11 新增）* | <!--n:entries_management-->49<!--/n--> | <!--n:sourced_management-->6<!--/n--> | <!--n:estimated_management-->0<!--/n--> | <!--n:ai_management-->41<!--/n--> | <!--n:first_hand_management-->0<!--/n--> |
 | AI 與社會*（2026-11 新增）* | <!--n:entries_ai_society-->26<!--/n--> | <!--n:sourced_ai_society-->11<!--/n--> | <!--n:estimated_ai_society-->0<!--/n--> | <!--n:ai_ai_society-->13<!--/n--> | <!--n:first_hand_ai_society-->7<!--/n--> |
@@ -247,10 +247,10 @@ Sourced + Estimated + AI-Researched，差額是 Skeleton（共 <!--n:skeleton-->
 | 物理 | <!--n:entries_physics-->3<!--/n--> | <!--n:sourced_physics-->0<!--/n--> | <!--n:estimated_physics-->0<!--/n--> | <!--n:ai_physics-->3<!--/n--> | <!--n:first_hand_physics-->0<!--/n--> |
 | 資料探勘會議（KDD、WWW） | <!--n:entries_conferences_data_mining-->7<!--/n--> | <!--n:sourced_conferences_data_mining-->0<!--/n--> | <!--n:estimated_conferences_data_mining-->0<!--/n--> | <!--n:ai_conferences_data_mining-->7<!--/n--> | <!--n:first_hand_conferences_data_mining-->0<!--/n--> |
 
-**第一手報告：<!--n:total-->872<!--/n--> 筆中有 <!--n:first_hand-->11<!--/n--> 筆**，其中 <!--n:first_hand_public_log-->11<!--/n--> 筆引自作者本人公開的投稿紀錄。最後一欄計算的是含有投稿或審稿第一手敘述的條目：`### First-hand reports` 底下的一行，由當事人在這裡寫下的標 `via: contributor`，引自作者公開紀錄的標 `via: public log <網址>`；或較早的標記 `personal experience 年份`、`contributed by @帳號`、`confirmed by personal experience`。這裡沒有人核實過任何一種；`python skills/journal-atlas/scripts/coverage_by_tier.py` 會依分層印出同一個計數。
+**第一手報告：<!--n:total-->893<!--/n--> 筆中有 <!--n:first_hand-->11<!--/n--> 筆**，其中 <!--n:first_hand_public_log-->11<!--/n--> 筆引自作者本人公開的投稿紀錄。最後一欄計算的是含有投稿或審稿第一手敘述的條目：`### First-hand reports` 底下的一行，由當事人在這裡寫下的標 `via: contributor`，引自作者公開紀錄的標 `via: public log <網址>`；或較早的標記 `personal experience 年份`、`contributed by @帳號`、`confirmed by personal experience`。這裡沒有人核實過任何一種；`python skills/journal-atlas/scripts/coverage_by_tier.py` 會依分層印出同一個計數。
 
-四個彼此相鄰的領域 —— 心理學、哲學、HCI、認知科學 —— 佔了**語料庫的 <!--n:core_pct-->51<!--/n-->%
-（<!--n:total-->872<!--/n--> 筆中的 <!--n:core-->447<!--/n--> 筆）**。其次是組織與管理（<!--n:entries_management-->49<!--/n-->）、教育（<!--n:entries_education-->38<!--/n-->）、圖書資訊學（<!--n:entries_library_science-->35<!--/n-->）、
+四個彼此相鄰的領域 —— 心理學、哲學、HCI、認知科學 —— 佔了**語料庫的 <!--n:core_pct-->50<!--/n-->%
+（<!--n:total-->893<!--/n--> 筆中的 <!--n:core-->447<!--/n--> 筆）**。其次是組織與管理（<!--n:entries_management-->49<!--/n-->）、教育（<!--n:entries_education-->59<!--/n-->）、圖書資訊學（<!--n:entries_library_science-->35<!--/n-->）、
 語言學（<!--n:entries_linguistics-->35<!--/n-->）與經濟學（<!--n:entries_economics-->34<!--/n-->）。其餘都是刻意挑選的稀疏樣本，是上述領域的作者可能會考慮的去處：綜合型科學與
 綜合醫學期刊、各社會科學的少數幾種期刊、主要的 ML/NLP 會議。它們是地標，不是覆蓋。
 
@@ -279,9 +279,9 @@ Skeleton ──[依同類期刊常識書寫 Soft Metadata]──► Estimated
                                         （無 banner）
 ```
 
-當前分佈：**<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->749<!--/n--> AI-Researched · <!--n:skeleton-->9<!--/n--> Skeleton = 共 <!--n:total-->872<!--/n-->**（<!--n:journals-->817<!--/n--> 種期刊 + <!--n:conferences-->55<!--/n--> 個會議）。2026-11-23 與 2026-11-24，有 103 筆升為 Sourced：通過 `scripts/tier1_gate.py` 的門檻（7 個 Soft Metadata 小節至少 6 個各有兩行以上附來源），並經過獨立抽查宣稱與來源是否相符。抽查沒有發現與來源矛盾的配對，但有少數只獲得部分支持，已經修正。
+當前分佈：**<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->770<!--/n--> AI-Researched · <!--n:skeleton-->9<!--/n--> Skeleton = 共 <!--n:total-->893<!--/n-->**（<!--n:journals-->838<!--/n--> 種期刊 + <!--n:conferences-->55<!--/n--> 個會議）。2026-11-23 與 2026-11-24，有 103 筆升為 Sourced：通過 `scripts/tier1_gate.py` 的門檻（7 個 Soft Metadata 小節至少 6 個各有兩行以上附來源），並經過獨立抽查宣稱與來源是否相符。抽查沒有發現與來源矛盾的配對，但有少數只獲得部分支持，已經修正。
 
-**分層名稱不代表什麼。** 沒有任何一層要求第一手的人類報告：**<!--n:total-->872<!--/n--> 筆中有 <!--n:first_hand-->11<!--/n--> 筆**含有投稿或審稿的第一手敘述（`### First-hand reports` 的一行，或 `personal experience 年份`、`contributed by @帳號`）；其中 <!--n:first_hand_public_log-->11<!--/n--> 筆引自作者本人公開的投稿紀錄，而不是貢獻者寫入的。每一筆都由維護者與 AI 模型協作寫成；目前還沒有外部貢獻者。
+**分層名稱不代表什麼。** 沒有任何一層要求第一手的人類報告：**<!--n:total-->893<!--/n--> 筆中有 <!--n:first_hand-->11<!--/n--> 筆**含有投稿或審稿的第一手敘述（`### First-hand reports` 的一行，或 `personal experience 年份`、`contributed by @帳號`）；其中 <!--n:first_hand_public_log-->11<!--/n--> 筆引自作者本人公開的投稿紀錄，而不是貢獻者寫入的。每一筆都由維護者與 AI 模型協作寫成；目前還沒有外部貢獻者。
 
 - **Sourced** 是較深入的逐刊研究，由維護者指示、AI 執行：宣稱附有文章計數與來源 URL。沒有警告橫幅的條目就是這一層。升級不要求任何投過或審過該刊的人參與，也不表示有這樣的人。（舊名「Tier 1 (evidence-backed)」。）
 - **Estimated** 是依同類期刊推估：Soft Metadata 改寫自一群相似期刊的共通慣例，沒有逐刊來源。同樣沒有經人驗證。（舊名「Tier 2 (community estimate)」；「community」指的是這些常識的出處，不是有人審過該筆。）

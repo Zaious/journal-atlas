@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with optional open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://onlinelibrary.wiley.com/page/journal/13652575/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | US$5,250 / £3,490 / €4,430 for the open access option ([source](https://onlinelibrary.wiley.com/page/journal/13652575/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-23) |
+| **APC (if OA chosen)** | US$5,250 / £3,490 / €4,430 for the open access option ([source](https://onlinelibrary.wiley.com/page/journal/13652575/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/13652575/homepage/forauthors.html), read 2026-12-22) |
 
@@ -228,3 +228,4 @@
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

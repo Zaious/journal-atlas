@@ -101,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, or open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,010 / GBP 2,610 / EUR 3,370 ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,820 / GBP 2,490 / EUR 3,210 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,010 / GBP 2,610 / EUR 3,370 ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,820 / GBP 2,490 / EUR 3,210 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the submission guidelines ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22) |
 
@@ -237,3 +237,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

@@ -40,7 +40,7 @@
 | **h-index** | 233 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.86 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
+| **Acceptance Rate** | No rate found | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [1716/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,440 / GBP 2,240 / EUR 2,870 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its first sheet has USD 3,280 / GBP 2,140 / EUR 2,740 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,440 / GBP 2,240 / EUR 2,870 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -169,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** Special issue calls explicitly welcome quantitative, qualitative and mixed methods research and systematic reviews; theoretical/conceptual papers are accepted "to a limited degree" only when they can significantly advance understanding or treatment in the field — that is, the incremental contribution must be clearly argued, not a general theoretical article.
+- **Framing requirement noted by AI research:** One past special issue call, no longer on the society's site on 2026-12-25, welcomed quantitative, qualitative and mixed methods research and systematic reviews; theoretical/conceptual papers were accepted "to a limited degree" only when they can significantly advance understanding or treatment in the field — that is, the incremental contribution must be clearly argued, not a general theoretical article.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -204,26 +204,23 @@
 
 ### Practical Concerns
 
-**Reported about the process (not an acceptance rate):** LetPub's fields for review speed and acceptance are empty, and SciRev has no review of the journal.
-
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
 - http://www.letpub.com.cn/index.php?journalid=11436&page=journalapp&view=detail (欄位存在但無資料)
-- https://istss.org/education-research/journal-of-traumatic-stress/jts-special-topics-issue-on-trauma-and-posttraumatic-stress-among-2slgbtqia-individuals-and-communities/
+- https://istss.org/education-research/journal-of-traumatic-stress/jts-special-topics-issue-on-trauma-and-posttraumatic-stress-among-2slgbtqia-individuals-and-communities/ (on 2026-12-25 this address showed the journal's general page, without the call)
 - https://klxksci.com/zixun/5139.html (a marketing-type page claiming a short review time but with no checkable data, and the original text could not be re-verified)
 - https://onlinelibrary.wiley.com/page/journal/15736598/homepage/call-for-papers
 - https://scipubplus.com/hub/blog/comparing-ai-policies-for-academic-authors-elsevier-vs-wiley/ ; https://www.wiley.com/en-us/publish/book/resources/ai-guidelines/
 - https://scirev.org/journal/journal-of-traumatic-stress/ (0 reviews, all metrics n/a)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: Wiley's official forauthors.html and aims.htm pages returned HTTP 402 Payment Required, so the journal's description of its review system could not be read directly; the ISTSS website page mentions only "peer-reviewed" without specifying single/double-blind; web search found no source stating clearly which blinding method JTS uses.
+- **experiential.acceptance_note**: The Chinese forum (LetPub) page has fields for "網友分享經驗:平均審稿速度" (user-shared experience: average review speed) and "錄用比例" (acceptance rate), but the fields are currently all empty, with no actual data. Another Chinese page of a marketing nature (klxksci.com) claims "審稿週期短" (short review cycle), but it is promotional copy with no checkable number of days, and the page returned 403 so the original could not be verified directly; it is therefore not taken as fact. The SciRev page clearly states "尚無人提交評論" (no one has submitted a review yet), and all indicators (first-round review duration, total handling time, rejection decision time, average number of review rounds, last year's acceptance rate/immediate rejection rate) are n/a.
 - **experiential.review_time_months**: the SciRev page for this journal has 0 reviews and all time metrics are n/a; the corresponding field on the LetPub Chinese forum is empty; no first-hand discussion of review duration with specific months/weeks was found on 小木虫 (Muchong), 知乎 (Zhihu) or Reddit r/AskAcademia.
 - **experiential.desk_reject_pct**: the SciRev field "immediate rejection ratio last year" is n/a; no forum post providing a specific rejection rate figure was found.
 - **experiential.reviewer_culture**: no first-hand post from a specific, attributable source (Muchong/Zhihu/Reddit) describing reviewer style or culture was found; only klxksci.com mentions in passing that it is "not very friendly to Chinese authors, with Chinese authors at 5-10%", but that claim lacks a checkable description of specific review interactions, and the source itself is a marketing website, so it does not meet the threshold for adoption.
-- **peer_review.source_url**: same as peer_review.type: the official page returned 402 and could not be accessed, and there is no alternative first-hand source to confirm details of the review system (only that the journal is peer-reviewed can be confirmed; system details unknown).
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 (Muchong) muchong.com — matched indirectly via web search (a submission experience page on klxksci.com citing a Muchong-forum-style tone), but the original muchong.com thread could not be opened directly to obtain verbatim first-hand material; the klxksci.com page itself returned 403 and could not be verified
@@ -270,3 +267,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,830 to USD 3,440; open access model filled; peer review type filled; abstract limit filled; preprint rule filled; submission fee added; word limit filled. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; a special issue call that is no longer online described as past; notes that said a page could not be read removed where that page has since been read; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |

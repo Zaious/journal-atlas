@@ -81,9 +81,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
-| **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based for text; images by type under the publisher's policy: explanatory images such as flow charts allowed, disclosed in the caption and the declaration; data visualizations only when derived from the underlying data by reproducible methods, described in Methods; primary research images not allowed; general-purpose image tools not for graphical abstracts; cover art only with prior permission ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in the manuscript preparation process on submission ([source](https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors), read 2026-12-18). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in the manuscript preparation process on submission ([source](https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors), read 2026-12-18). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight but may not replace their own judgement, analysis or intellectual contribution; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors |
 ### Preprint Policy
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI image rule restated by image type from the publisher's current policy; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

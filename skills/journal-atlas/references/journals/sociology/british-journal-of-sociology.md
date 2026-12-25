@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. OpenAlex open-access status of the 641 works dated 2021-2026 (all types): hybrid 337, closed 185, bronze 77, green 42 (OpenAlex works API group_by open_access.oa_status, retrieved 2026-11-23). The guidelines offer CC BY, CC BY-NC and CC BY-NC-ND licences "if the open access option is selected" (copy dated 2022-08-02) |
-| **APC (if OA chosen)** | USD 4,230 / GBP 3,160 / EUR 3,570 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/fundedaccess), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 4,030 / GBP 3,010 / EUR 3,400 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,230 / GBP 3,160 / EUR 3,570 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/fundedaccess), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,030 / GBP 3,010 / EUR 3,400 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | Blank. The Wiley home copy dated 2025-06-06 links "OA Advantages" and "fundedaccess" pages, which were not read |
 
 ---
@@ -228,7 +228,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | Immigration | Present | "immigration" 24 (5.2%) |
 | Religion | Present | "religion" 21 (4.5%) |
 | Policing and criminal justice | Rare | "police/policing" 4 (0.9%) |
-| Politics, polarization, populism | Regularly published | "polarization/populism/authoritarian" 37 (7.9%); a special-issue call on propaganda is open (LSE page) |
+| Politics, polarization, populism | Regularly published | "polarization/populism/authoritarian" 37 (7.9%); a special-issue call on propaganda closed on 2026-10-30 (LSE page) |
 | War, Palestine, Israel | Present | "Palestine/Israel/war" 20 (4.3%); the regex includes the word "war" in any sense |
 | Climate | Rare | "climate" 5 (1.1%) |
 | AI and technology | Rare so far | "AI/LLM" 4 (0.9%); "computational/text/ML" 5 (1.1%) |
@@ -413,3 +413,4 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; time to first decision and acceptance rate updated to the 2025 figures. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked. | @Zaious (AI-assisted) |

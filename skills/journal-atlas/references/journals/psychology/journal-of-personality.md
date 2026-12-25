@@ -80,8 +80,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Has journal-specific AI policy?** | Yes: the journal's author page asks for an AI Use Declaration Statement at submission; the publisher's policy applies beside it (see the summary) |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Journal's own: generative AI use must be described, transparently and in detail, in the AI Use Declaration Statement during submission ([source](https://onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html), read 2026-12-18). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: listed in Wiley's hybrid open access APC list ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,890 / GBP 2,590 / EUR 3,240 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/14676494/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,780 / GBP 2,520 / EUR 3,150 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,890 / GBP 2,590 / EUR 3,240 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/14676494/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,780 / GBP 2,520 / EUR 3,150 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -216,7 +216,6 @@
 - **experiential.desk_reject_pct**: this field is marked n/a on the SciRev page, and there is no other public data source.
 - **experiential.acceptance_note**: SciRev shows only that the single latest outcome was Rejected, a sample too small to derive an acceptance_note, and no first-hand submission experience post mentioning this journal was found on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia.
 - **experiential.reviewer_culture**: no forum (Chinese or English) has specific first-hand discussion of this journal's reviewer style; there are only SciRev's quantitative scores (review report quality 4.0/5.0, overall handling 3.5/5.0, comment harshness 3.0/5.0) and no narrative content to relay, so it is left blank to avoid generating generic narrative.
-- **ai_policy (journal-specific page)**: the journal's own Author Guidelines page (including whether there are special clauses stricter than Wiley's general policy) could not be read because of the 402 paywall, so only the publisher-wide policy could be used in its place; ai_policy.summary notes that this is a presumption rather than evidence from the journal's own page.
 
 **Cross-language checks performed:**
 - 小木虫 (Muchong) muchong.com: searched keywords such as "Journal of Personality", "0022-3506", "review time" (in Chinese), 0 discussion results specific to this journal (only forum category pages and unrelated posts were matched)
@@ -267,3 +266,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,890; preprint rule sourced. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; AI policy row brought in line with its summary; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |

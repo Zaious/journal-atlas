@@ -2,7 +2,7 @@
 
 # NAACL (North American Chapter of the ACL)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -21,7 +21,7 @@
 | **Series ID** | ISBN 979-8-89176-189-6 (NAACL 2025 Volume 1: Long Papers) ([source](http://aclanthology.org/2025.naacl-long.0.bib), read 2026-12-19) |
 | **Founded** | 2000 |
 | **URL** | https://naacl.org/ |
-| **Author / Submission Guidelines** | https://2025.naacl.org/calls/papers/ |
+| **Author / Submission Guidelines** | https://2027.naacl.org/calls/main_conference_papers/ |
 | **Society / Association** | ACL's Nations of the Americas Chapter: renamed from the North American Chapter in a members' vote announced 24 October 2024 (77% in favour) ([source](https://naacl.org/), read 2026-12-19) |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -66,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind ARR review: reviewers do not see authors, authors do not see reviewers, and reviews on ARR are not made public (NAACL 2025) ([source](https://2025.naacl.org/calls/papers/), read 2026-12-19) |
+| **Type** | Double-blind, through ACL Rolling Review (NAACL 2027) ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Single decision |
@@ -201,10 +201,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | NAACL 2025: ARR October 2024 cycle, submission deadline 15 October 2024 ([source](https://2025.naacl.org/calls/papers/), read 2026-12-19) |
+| **Submission deadline pattern** | NAACL 2027: ARR submission by 12 October 2026, commitment by 23 December 2026 (23:59 AoE) ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
 | **Acceptance rate (recent year)** | About 22% main conference, program chairs' estimate (NAACL 2025) ([source](https://aclanthology.org/2025.naacl-short.0.pdf), read 2026-12-19) |
-| **Notification timeline** | ~10-12 weeks |
-| **Camera-ready deadline** | ~5-6 weeks |
+| **Notification timeline** | 10 February 2027, 7 weeks after the commitment date ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
+| **Camera-ready deadline** | 3 March 2027, 3 weeks after notification ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
 | **Rebuttal allowed?** | Yes: author response period 22–26 November 2024 (ARR October 2024 cycle, NAACL 2025) ([source](https://2025.naacl.org/calls/papers/), read 2026-12-19) |
 
 ### Program Committee
@@ -220,8 +220,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | Long papers 8 pages, short papers 4 pages (NAACL 2025) ([source](https://2025.naacl.org/calls/papers/), read 2026-12-19) |
-| **Page limit (camera-ready)** | 9 / 5 |
+| **Page limit (submission)** | Long papers 8 pages, short papers 4 pages (NAACL 2027) ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
+| **Page limit (camera-ready)** | Up to 9 pages for long papers, up to 5 for short papers (NAACL 2027) ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
 | **Format requirements** | ACL template |
 | **Supplementary material** | Allowed |
 | **Code / data sharing requirement** | Encouraged |
@@ -231,7 +231,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind (NAACL 2025, via ARR) ([source](https://2025.naacl.org/calls/papers/), read 2026-12-19) |
+| **Anonymization** | Double-blind (NAACL 2027, via ARR) ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
 | **Author response (rebuttal)** | Author response |
 | **Discussion phase** | Yes |
 | **Re-submission policy** | ARR / next NAACL |
@@ -243,7 +243,7 @@
 |------|---------------------|--------------|------------------|----------|
 | 2025 | 15 October 2024 (ARR October 2024 cycle) ([source](https://2025.naacl.org/calls/papers/), read 2026-12-19) |  | 29 April – 4 May 2025 ([source](https://2025.naacl.org/calls/workshops/), read 2026-12-19) | Albuquerque, New Mexico, USA ([source](https://2025.naacl.org/calls/workshops/), read 2026-12-19) |
 | 2026 |  |  | No NAACL 2026 edition: the chapter's conference list runs NAACL-HLT 2025, 2024, 2022 ([source](https://naacl.org/conferences/), read 2026-12-19) |  |
-| 2027 |  |  | 1–5 June 2027 ([source](https://2027.naacl.org/), read 2026-12-19) | San Francisco, California, USA ([source](https://2027.naacl.org/), read 2026-12-19) |
+| 2027 | ARR: 12 October 2026; commitment 23 December 2026 ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) | 10 February 2027 ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) | 1–5 June 2027 ([source](https://2027.naacl.org/), read 2026-12-19) | San Francisco, California, USA ([source](https://2027.naacl.org/), read 2026-12-19) |
 
 ---
 
@@ -283,3 +283,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; a template abstract length without a source removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 2,201 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the NAACL 2027 call: ARR and commitment dates, notification, camera-ready date, page limits. | @Zaious (AI-assisted) |

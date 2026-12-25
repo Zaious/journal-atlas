@@ -40,7 +40,7 @@
 | **h-index** | 71 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.43 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
+| **Acceptance Rate** | No rate found | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [184/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,700 / GBP 2,450 / EUR 3,060 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,520 / GBP 2,330 / EUR 2,910 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,700 / GBP 2,450 / EUR 3,060 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,520 / GBP 2,330 / EUR 2,910 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -189,8 +189,6 @@
 
 ### Practical Concerns
 
-**Reported about the process (not an acceptance rate):** SciRev's single reported case ended in rejection after first review round; reviewer rated review-report quality 5.0/5.0 but overall manuscript handling 4.0/5.0, commenting the process 'could be a little bit shorter.' This is one data point, not a stable base rate.
-
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -202,10 +200,10 @@
 - https://www.wiley.com/en-nl/publish/article/ai-guidelines/
 
 **Fields deliberately left blank, and why:**
+- **experiential.acceptance_note**: SciRev's single reported case ended in rejection after first review round; reviewer rated review-report quality 5.0/5.0 but overall manuscript handling 4.0/5.0, commenting the process 'could be a little bit shorter.' This is one data point, not a stable base rate.
 - **preprint.allowed**: No Sherpa/RoMEO (Open Policy Finder) entry or Wiley preprint policy page for this specific journal was retrievable; general Wiley preprint policy exists but journal-level confirmation not obtained.
 - **experiential.desk_reject_pct**: SciRev has only 1 submitted review for this journal and it does not report a desk-reject rate; no forum discussion found.
 - **experiential.reviewer_culture**: Zero results on 小木虫 (muchong), 知乎, fabiao.com.cn author-experience pages, and Reddit r/AskAcademia specifically discussing reviewer culture/tone for this journal -- only generic journal-metrics/scope pages surfaced.
-- **peer_review.type (confirmed wording)**: The claim of 'triple-blind' comes from a single secondary aggregator search snippet, not a direct read of Wiley's author-guidelines page (blocked by 402), so it is unverified first-hand.
 
 **Cross-language checks performed (mandatory per methodology):**
 - muchong.com (小木虫): 0 results for this journal in search
@@ -251,3 +249,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own bar on generative AI added; word limit added; review type now cited from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |

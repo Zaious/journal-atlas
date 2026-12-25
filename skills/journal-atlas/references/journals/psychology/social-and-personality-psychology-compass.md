@@ -81,7 +81,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Publisher-wide (Wiley): authors must disclose their use of AI technologies when submitting a manuscript ([source](https://authors.wiley.com/ethics-guidelines/index.html), read 2026-12-18) |
 | **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or OnlineOpen under a Creative Commons licence ([author guidelines](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291751-9004/homepage/ForAuthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,980 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,980 if open access is chosen, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -200,7 +200,7 @@
 
 **AI-research finding (policy):** No AI policy page specific to SPPC was found; what applies is Wiley's publisher-wide policy (no journal-level override was seen). Policy points (confirmed through second-hand summaries; the full text of the original PDF could not be read directly because of a 402 paywall): generative AI tools (such as ChatGPT) must not be listed as authors (reason: they cannot initiate original research without human direction, following the COPE position statement); if authors use AIGC tools to produce any part of the manuscript, the tools used, the reasons and the manner of human checking must be transparently disclosed in the Methods or Acknowledgements section. This is an "allowed but mandatory disclosure, authorship prohibited" type of policy, hence listed as a conditional gate with moderate leniency (3/5). Because it could not be confirmed whether there are SPPC journal-level supplementary rules, and the full original policy could not be read directly (relying only on a web search summary), signal quality is set at 2.
 
-**AI-research finding (positioning — what the journal accepts now):** Traditionally a journal of "peer-reviewed literature reviews/position overviews" (not publishing original empirical research), but recently (according to 2025-2026 search results) it has opened to "concise empirical reports" (concise submissions reporting research findings based on high quality datasets), including data-driven theory development, scientific innovation, replication studies, interim findings, etc., with a word limit of 5000 words (excluding abstract and references), usually in the range of 3000-4000 words. There is also a current Special Issue CFP "Policy Impacts on Social Psychology" (abstract deadline 2025-04-21, contact Debbie Ma), requiring papers to be readable for non-science audiences.
+**AI-research finding (positioning — what the journal accepts now):** Traditionally a journal of "peer-reviewed literature reviews/position overviews" (not publishing original empirical research), but recently (according to 2025-2026 search results) it has opened to "concise empirical reports" (concise submissions reporting research findings based on high quality datasets), including data-driven theory development, scientific innovation, replication studies, interim findings, etc., with a word limit of 5000 words (excluding abstract and references), usually in the range of 3000-4000 words. The special issue call "Policy Impacts on Social Psychology" is closed to new abstracts (they were due on 2025-04-21); it asked for papers that readers outside science can follow.
 
 **AI-research finding (experiential):** The only review on SciRev (n=1): the review comments were rated "Professional and helpful reviews that helped significantly improve the manuscript", with a review quality score of 5.0/5.0 and an overall journal handling score of 5.0/5.0, but the manuscript ultimately received a reject recommendation. The sample is extremely small (only 1 entry), not enough to represent the journal as a whole.
 
@@ -211,7 +211,6 @@
 - https://www.thesify.ai/blog/ai-policies-academic-publishing-2025 (secondary summary of Wiley general policy; primary Wiley PDF at https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf returned HTTP 402 on direct fetch)
 
 **Fields no evidence was found for:**
-- **peer_review.type**: no clear marking (single-blind/double-blind/open) was found on accessible pages; a direct direct page read of the Wiley journal page forauthors.html for this manuscript returned HTTP 402 (paywall), and web search summaries also mention no review system details
 - **preprint.allowed**: the original text of a journal-specific preprint policy could not be obtained; only the general submission statement (not previously published) was found, with no clear wording allowing/prohibiting prior posting on a preprint server (such as PsyArXiv)
 - **experiential.desk_reject_pct**: the SciRev immediate rejection rate field for this journal shows n/a (only 1 review, and the field was not filled in)
 - **experiential.reviewer_culture**: no specific discussion of review culture related to this journal was found on 小木虫 (Muchong) (muchong.com), 知乎 (Zhihu) or Reddit r/AskAcademia (see cross_language_checked, all 0 entries); the only usable first-hand material is the single SciRev review, not enough to describe review culture
@@ -262,3 +261,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked; publisher's AI image rule corrected; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |

@@ -101,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, or open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481425/about/open-access), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,140 ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481425/about/open-access), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,570 / GBP 2,380 / EUR 2,990 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,140 ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481425/about/open-access), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,570 / GBP 2,380 / EUR 2,990 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | $25 (US funds), nonrefundable, for authors who are not members of the American Ethnological Society; free for members ([source](https://americanethnologist.org/wp-content/uploads/2025/06/AE-Submission-Guidelines.pdf), read 2026-12-22) |
 
@@ -238,3 +238,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

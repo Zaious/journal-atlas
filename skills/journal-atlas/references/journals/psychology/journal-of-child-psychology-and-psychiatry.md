@@ -81,8 +81,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Has journal-specific AI policy?** | Yes: the journal's author page requires an AI statement in every article; the publisher's policy applies beside it (see the summary) |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Journal's own: every article published from July 2026 needs an AI statement beneath the conclusion, even when there is nothing to declare; Wiley's AI policy applies ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html |
@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: optional open access under a Creative Commons licence ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,760 / GBP 3,190 / EUR 3,950 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,530 / GBP 3,040 / EUR 3,760 if open access is chosen, on the publisher's price file of 23 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25); the file of 12 October 2026 had USD 4,760 (read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -290,3 +290,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission language added; word limit: two live author pages disagree, both now given. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee changed from USD 4,760 to USD 4,530, from the publisher's price file of 23 December 2026; publisher's AI image rule corrected; AI policy row brought in line with its summary. | @Zaious (AI-assisted) |

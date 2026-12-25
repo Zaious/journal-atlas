@@ -40,8 +40,8 @@
 | **h-index** | 142 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.94 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | A secondary source (1985-vintage, only found via a search-engine summary, not independently fetched/verified) claims ~95% of submissions were rejected at initial editorial screening before reaching external review; average number of reviewers per surveyed paper is 1.4 per the APA Journal Surveys Project. The October 2024 editorial change (new EIC Jason Brennan et al.) reportedly involved reconsidering some previously-rejected manuscripts under the new team's editorial vision, per Daily Nous -- a one-time transitional policy, not standing practice. | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | Overall acceptance rate 8.38% per APA Journal Surveys Project (167 surveys) -- i.e. ~91-92% overall rejection, not broken out by desk-reject vs. post-review rejection. A 2024 Crooked Timber blog-comment (commenter 'Harry', not journal staff, not verifiable as first-hand) separately claimed >95% rejection, said to be consistent with peer top philosophy journals (Mind, Nous, Ethics, J. Phil, Phil of Science). | AI research |
+| **Acceptance Rate** | 8.38% (APA Journal Surveys Project, 167 surveys) | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | No rate found: the survey does not count desk rejections apart from rejections after review | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,810 / GBP 2,560 / EUR 3,180 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,630 / GBP 2,440 / EUR 3,030 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,810 / GBP 2,560 / EUR 3,180 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,630 / GBP 2,440 / EUR 3,030 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -199,6 +199,7 @@
 - https://scirev.org/journal/philosophy-and-public-affairs/
 
 **Fields deliberately left blank, and why:**
+- **experiential.acceptance_note**: A second-hand source from about 1985, seen only in a search summary, says that about 95% of submissions were rejected at the first editorial screening; an unverified blog comment of 2024 also puts rejection above 95%. Neither was confirmed. The APA survey gives an average of 1.4 reviewers per paper. The editorial change of October 2024 reportedly led the new team to reconsider some rejected manuscripts, once (Daily Nous)
 - **preprint.allowed**: No public source (Wiley journal page inaccessible, no forum/blog discussion found) states P&PA's preprint-posting policy explicitly; left null rather than assuming standard Wiley green-OA defaults.
 - **experiential.reviewer_culture**: No first-hand SciRev reviews (0 on file), no muchong/zhihu results, no Reddit r/AskAcademia threads found discussing reviewer tone/culture at this journal specifically. Left null rather than inventing a generic 'rigorous but slow philosophy reviewers' narrative.
 - **positioning.accepts_now (recent article titles)**: Could not access the Wiley 'List of Issues' page (also behind the same 402 wall) to pull concrete 2024-2026 article titles; positioning is inferred from aims/scope statements and editorial-transition announcements rather than a sampled title list.
@@ -246,3 +247,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own bar on AI-written papers added; word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; the 8.38% acceptance rate moved to its own row, unconfirmed rejection claims to the research notes. | @Zaious (AI-assisted) |

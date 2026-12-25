@@ -2,7 +2,7 @@
 
 # ACL (Annual Meeting of the Association for Computational Linguistics)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -201,11 +201,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | ACL 2026: all papers are submitted to ARR; January 2026 cycle deadline 5 January 2026, commitment to ACL 2026 by 14 March 2026 ([source](https://2026.aclweb.org/calls/main_conference_papers/), read 2026-12-19) |
+| **Submission deadline pattern** | ACL 2027: all papers are submitted to ARR by 4 January 2027; commitment to ACL 2027 by 15 March 2027 (23:59 AoE) ([source](https://2027.aclweb.org/calls/main/), read 2026-12-25) |
 | **Acceptance rate (recent year)** | 18.9% main conference, 17.8% Findings (2,296 and 2,163 of 12,148, ACL 2026) ([source](https://aclanthology.org/2026.acl-long.0.pdf), read 2026-12-19) |
-| **Notification timeline** | ~8 weeks within ARR cycle + venue commitment phase |
-| **Camera-ready deadline** | ~6 weeks after venue acceptance |
-| **Rebuttal allowed?** | Yes, within ARR: author response 18–24 November 2025 (ARR October 2025 cycle) and 15–21 February 2026 (ARR January 2026 cycle), the two cycles feeding ACL 2026 ([ARR dates page, archived 9 February 2026](http://web.archive.org/web/20260209151422/https://aclrollingreview.org/dates), read 2026-12-19) |
+| **Notification timeline** | 7 May 2027, after the commitment date of 15 March; ARR reviews and meta-reviews are out on 9 March 2027 ([source](https://2027.aclweb.org/), read 2026-12-25) |
+| **Camera-ready deadline** | 21 May 2027, two weeks after notification ([source](https://2027.aclweb.org/calls/main/), read 2026-12-25) |
+| **Rebuttal allowed?** | Yes, within ARR: author response period 14–18 February 2027 (ACL 2027) ([source](https://2027.aclweb.org/), read 2026-12-25) |
 
 ### Program Committee
 
@@ -220,8 +220,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | Long papers up to 8 pages of content; short papers up to 4 pages of content (ARR call for papers) ([source](https://aclrollingreview.org/cfp), read 2026-12-19) |
-| **Page limit (camera-ready)** | 9 pages main (long); 5 pages main (short) |
+| **Page limit (submission)** | Long papers 8 pages, short papers 4 pages (ACL 2027) ([source](https://2027.aclweb.org/calls/main/), read 2026-12-25) |
+| **Page limit (camera-ready)** | Up to 9 pages for long papers, up to 5 for short papers (ACL 2027) ([source](https://2027.aclweb.org/calls/main/), read 2026-12-25) |
 | **Format requirements** | ACL LaTeX template |
 | **Supplementary material** | Allowed |
 | **Code / data sharing requirement** | Strongly encouraged; reproducibility checklist |
@@ -242,7 +242,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | ARR January 2026 cycle: 5 January 2026; commitment 14 March 2026 ([source](https://2026.aclweb.org/calls/main_conference_papers/), read 2026-12-19) |  | 2–7 July 2026 ([source](https://2026.aclweb.org/), read 2026-12-19) | San Diego, California, USA ([source](https://2026.aclweb.org/), read 2026-12-19) |
-| 2027 |  |  | 17–22 August 2027 ([source](https://2027.aclweb.org/), read 2026-12-19) | Kyoto, Japan ([source](https://2027.aclweb.org/), read 2026-12-19) |
+| 2027 | ARR: 4 January 2027; commitment 15 March 2027 ([source](https://2027.aclweb.org/calls/main/), read 2026-12-25) | 7 May 2027 ([source](https://2027.aclweb.org/calls/main/), read 2026-12-25) | 17–22 August 2027 (main conference 20–22 August) ([source](https://2027.aclweb.org/), read 2026-12-25) | Kyoto, Japan ([source](https://2027.aclweb.org/), read 2026-12-19) |
 
 ---
 
@@ -283,3 +283,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 5,133 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the ACL 2027 site: ARR and commitment dates, author response, notification, camera-ready date, page limits. | @Zaious (AI-assisted) |

@@ -22,7 +22,8 @@
 | **URL** | https://www.sciencedirect.com/journal/neuroimage |
 | **Author / Submission Guidelines** | https://www.elsevier.com/journals/neuroimage/1053-8119/guide-for-authors |
 | **Society / Association** | Organization for Human Brain Mapping (OHBM) affiliated |
-| **Editorial Board Location** | International (controversially relocated 2023 amid editorial board protest) |
+| **Editorial history** | The whole editorial board resigned on 17 April 2023 and announced a new journal, Imaging Neuroscience; the publisher said it would appoint a new editorial team ([source](https://www.thetransmitter.org/publishing/imaging-journal-editors-resign-over-extreme-open-access-fees/), read 2026-12-25) |
+| **Editorial Board Location** | International |
 
 ---
 
@@ -78,7 +79,7 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (Elsevier): a separate declaration of generative AI use is required at the end of the manuscript, immediately before the references ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
+| **Summary** | Publisher-wide (Elsevier): a separate declaration of generative AI use is required at the end of the manuscript, immediately before the references ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 
 ### Preprint Policy
@@ -259,3 +260,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | Editorial board change recorded from public sources; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

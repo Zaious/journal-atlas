@@ -82,7 +82,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Publisher-wide (Wiley): authors must disclose the use of AI technologies when submitting to a Wiley journal ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: optional open access ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/FundedAccess.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 if open access is chosen (journal page); the Wiley APC list updated 12 October 2026 gives USD 3,040 / GBP 2,020 / EUR 2,520 ([journal](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/FundedAccess.html); [Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/FundedAccess.html), read 2026-12-18); the publisher's price file of 23 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,520 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -201,9 +201,9 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** There is no journal-specific AI policy page; Wiley's publisher-wide policy applies: generative AI is allowed to assist with language polishing, restructuring, brainstorming and literature search, but it may not be listed as an author, may not be used to generate/alter images and raw data, and may not generate unverified content (such as abstracts/results/conclusions); disclosure of AI tool use is required at submission (cover letter + disclosure appendix).
+**AI-research finding (policy):** There is no journal-specific AI policy page; Wiley's publisher-wide policy applies: generative AI is allowed to assist with language polishing, restructuring, brainstorming and literature search, but it may not be listed as an author, may not be used to edit photographs, to make or alter evidential images ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) or to generate raw data, and may not generate unverified content (such as abstracts/results/conclusions); disclosure of AI tool use is required at submission (cover letter + disclosure appendix).
 
-**AI-research finding (positioning — what the journal accepts now):** The core is empirical psychological research on memory, learning, thinking, problem solving, language and consciousness in real-world/authentic contexts; it emphasizes linking laboratory theory with everyday application and adding practical implications. Topics published recently (2025) include memory conformity and training medical/dental personnel in information-gathering skills with AI chatbots (pilot study), among others. There is currently (as of the query) an open special issue call, "Cognitive Processes and Educational Outcomes: Bridging Theory and Practice", focusing on how attention, memory, language and perception affect learning, as well as metacognition and self-regulated learning.
+**AI-research finding (positioning — what the journal accepts now):** The core is empirical psychological research on memory, learning, thinking, problem solving, language and consciousness in real-world/authentic contexts; it emphasizes linking laboratory theory with everyday application and adding practical implications. Topics published recently (2025) include memory conformity and training medical/dental personnel in information-gathering skills with AI chatbots (pilot study), among others. A special issue call was listed on 2026-07-13, "Cognitive Processes and Educational Outcomes: Bridging Theory and Practice"; its deadline was not found, so check whether it is still open. It covered how attention, memory, language and perception affect learning, as well as metacognition and self-regulated learning.
 
 **AI-research finding (experiential):** The one SciRev review rated the process a "very good process", with review report quality 4.0/5.0 and overall handling score 4.0/5.0; the final outcome was acceptance (accepted). With only 1 review, it cannot represent the journal's overall acceptance or rejection rate.
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; a call without a known deadline no longer shown as open; publisher's AI image rule corrected. | @Zaious (AI-assisted) |

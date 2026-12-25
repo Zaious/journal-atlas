@@ -81,7 +81,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Publisher-wide (Wiley): the use of AI technologies must be disclosed when submitting ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Subscription journal with an open access option ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,200 / GBP 2,780 / EUR 3,470 if the open access option is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/fundedaccess.html), read 2026-12-18); the publisher's price file of 17 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-23) |
+| **APC (if OA chosen)** | USD 4,200 / GBP 2,780 / EUR 3,470 if the open access option is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/fundedaccess.html), read 2026-12-18); the publisher's price file of 23 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -272,3 +272,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced; submission fee added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected. | @Zaious (AI-assisted) |

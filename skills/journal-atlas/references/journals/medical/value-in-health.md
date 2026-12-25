@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | Yes, in the journal's own guide ([source](https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | A statement names the AI tool used for manuscript preparation, its purpose and the oversight, or says that none was used. Using AI to draft letters to the editor is prohibited ([source](https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
+| **Summary** | A statement names the AI tool used for manuscript preparation, its purpose and the oversight, or says that none was used. Using AI to draft letters to the editor is prohibited ([source](https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight but may not replace their own judgement, analysis or intellectual contribution; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,680 / GBP 2,450 / EUR 3,080 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its first sheet has USD 3,570 / GBP 2,380 / EUR 2,990 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,680 / GBP 2,450 / EUR 3,080 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -217,7 +217,6 @@
 - no 2024-2026 Family-Process-specific special-issue CFP was located
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5 (journal-specific confirmation)**: Family Process's own Wiley author-guidelines page (onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html) returned HTTP 402 Payment Required on direct fetch; leniency inferred from Wiley's general publisher-wide AI policy via secondary search summaries, not confirmed verbatim on the journal's own page.
 - **experiential.review_time_months**: SciRev page for Family Process (scirev.org/journal/family-process/) shows all fields as n/a: 'The editor has not yet provided this information', 'No reviews have yet been submitted for this journal.' A third-party aggregator (letpub.com.cn) cites review-cycle info elsewhere for other journals but the fetched Family Process letpub page did not surface quantitative review-time or desk-reject figures despite having 50 general ratings (7.1/10).
 - **experiential.desk_reject_pct**: No public first-hand source (SciRev, letpub, muchong, zhihu, reddit) reported a concrete desk-reject percentage for Family Process.
 - **experiential.reviewer_culture**: No concrete forum thread (muchong, zhihu, reddit r/AskAcademia) with first-hand reviewer-culture commentary about Family Process was found via search; only generic journal-overview/impact-factor listings surfaced, not experiential threads.
@@ -267,3 +266,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,090 to USD 3,680; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |

@@ -2,7 +2,7 @@
 
 # ACM KDD (Knowledge Discovery and Data Mining)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -67,7 +67,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind; at least three independent reviews per submission, overseen by an Area Chair (KDD 2026 research track) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| **Type** | Double-blind; at least three independent reviews per submission, overseen by an Area Chair (KDD 2027 research track) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Single decision |
@@ -113,7 +113,7 @@
 | **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
 | **Abstract limit** | *(pending)* |
-| **Reference limit** | None (unlimited references) |
+| **Reference limit** | None at submission; in the camera-ready version references and appendix together have 3 pages (KDD 2027 research track) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
 | **Supplementary material** | Allowed |
 | **Figure/Table limits** | *(no formal limit, count toward page budget)* |
 
@@ -202,11 +202,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | Two cycles (AoE). KDD 2026: Cycle 1 abstract 24 July 2025, paper 31 July 2025; Cycle 2 abstract 1 February 2026, paper 8 February 2026 ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| **Submission deadline pattern** | Two cycles a year (AoE). KDD 2027 second cycle: abstract 18 January 2027, paper 25 January 2027; first cycle: abstract 19 July 2026, paper 26 July 2026 ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
 | **Acceptance rate (recent year)** | 21.4% (computed from 1,413 of 6,610 across both cycles; 21% in each ACM DL line, KDD '26) ([source](https://dl.acm.org/doi/proceedings/10.1145/3770854), read 2026-12-19) |
-| **Notification timeline** | ~12-14 weeks (rebuttal April-May) |
-| **Camera-ready deadline** | ~5-6 weeks |
-| **Rebuttal allowed?** | Yes: author rebuttal 4–18 October 2025 (Cycle 1) and 4–17 April 2026 (Cycle 2), KDD 2026 research track ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| **Notification timeline** | 14 weeks: 25 January to 3 May 2027 (KDD 2027, second cycle) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
+| **Camera-ready deadline** | 17 May 2027, two weeks after notification (KDD 2027, second cycle) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
+| **Rebuttal allowed?** | Yes: author rebuttal 29 September – 13 October 2026 (first cycle) and 22 March – 4 April 2027 (second cycle), KDD 2027 research track ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
 
 ### Program Committee
 
@@ -214,16 +214,16 @@
 |--------|--------|
 | **PC Structure** | Research + Applied Data Science track separation; SACs + ACs + reviewers per track |
 | **Track / Subcommittee structure** | Research track topic areas + ADS track applications |
-| **Reviewer count per paper** | At least three independent reviews, overseen by an Area Chair (KDD 2026 research track) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| **Reviewer count per paper** | At least three independent reviews, overseen by an Area Chair (KDD 2027 research track) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
 | **Meta-review process** | AC meta-review |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 8 content pages, followed by references and an optional appendix with no page limit (KDD 2026 research track) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
-| **Page limit (camera-ready)** | 10 pages main |
-| **Format requirements** | ACM single-column |
+| **Page limit (submission)** | 8 content pages, followed by references and an optional appendix with no page limit (KDD 2027 research track) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
+| **Page limit (camera-ready)** | 12 pages, of which up to 9 are content pages; references and appendix together up to 3 pages (KDD 2027 research track) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
+| **Format requirements** | ACM template, double-column (KDD 2027 research track) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
 | **Supplementary material** | Allowed |
 | **Code / data sharing requirement** | Strongly encouraged for Research track |
 | **Anonymous submission** | Yes |
@@ -232,7 +232,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind (KDD 2026 research track) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| **Anonymization** | Double-blind (KDD 2027 research track) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
 | **Author response (rebuttal)** | Author response |
 | **Discussion phase** | Yes |
 | **Re-submission policy** | New submission |
@@ -243,7 +243,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | Cycle 1: 31 July 2025; Cycle 2: 8 February 2026 (papers) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |  | 9–13 August 2026 ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) | Jeju, Korea ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
-| 2027 |  |  | 1–5 August 2027 ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-19) | San Jose, California, USA ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| 2027 | Cycle 1: 26 July 2026; Cycle 2: 25 January 2027, abstract 18 January 2027 (papers) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) | Cycle 1: 14 November 2026; Cycle 2: 3 May 2027 ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) | 1–5 August 2027 ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-19) | San Jose, California, USA ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
 
 ---
 
@@ -286,3 +286,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 3,064 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the KDD 2027 research track call: deadlines of both cycles, rebuttal, notification, camera-ready date and length, format. | @Zaious (AI-assisted) |

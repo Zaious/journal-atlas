@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with an open access option ([source 1](https://onlinelibrary.wiley.com/page/journal/14679922/homepage/fundedaccess.html); [source 2](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,150 / GBP 2,810 / EUR 3,470 excl. tax, for the open access option ([source](https://onlinelibrary.wiley.com/page/journal/14679922/homepage/fundedaccess.html), read 2026-12-22). The publisher's price file names this journal twice; its second sheet has USD 3,950 / GBP 2,670 / EUR 3,300 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,150 / GBP 2,810 / EUR 3,470 excl. tax, for the open access option ([source](https://onlinelibrary.wiley.com/page/journal/14679922/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,950 / GBP 2,670 / EUR 3,300 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the guidelines ([source](https://onlinelibrary.wiley.com/page/journal/14679922/homepage/forauthors.html), read 2026-12-22) |
 
@@ -239,3 +239,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

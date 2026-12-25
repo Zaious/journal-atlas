@@ -2,7 +2,7 @@
 
 # ICLR (International Conference on Learning Representations)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -21,7 +21,7 @@
 | **Series ID** | openreview.net/group?id=ICLR.cc |
 | **Founded** | 2013 |
 | **URL** | https://iclr.cc/ |
-| **Author / Submission Guidelines** | https://iclr.cc/Conferences/2026/CallForPapers |
+| **Author / Submission Guidelines** | https://iclr.cc/Conferences/2027/AuthorGuidelines |
 | **Society / Association** | ICLR Foundation |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -76,11 +76,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
+| **Has journal-specific AI policy?** | Yes, a page of its own for authors (ICLR 2027) ([source](https://iclr.cc/Conferences/2027/AIPolicyForAuthors), read 2026-12-25) |
+| **Explicit permission gate?** | No permission needed; disclosure is required ([source](https://iclr.cc/Conferences/2027/AIPolicyForAuthors), read 2026-12-25) |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | ICLR 2026: LLMs may be used as a general-purpose assist tool; not disclosing significant LLM use can lead to desk rejection; LLMs are not eligible for authorship ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
-| **Source URL** | https://iclr.cc/Conferences/2026/AuthorGuide |
+| **Summary** | ICLR 2027, the conference's own rule: every paper must have a section on AI use, which does not count toward the page limit, and the submission form asks for the use too. The policy lists tasks: disclosure is required for work such as writing proofs, interpreting results, implementing methods or generating synthetic datasets, and recommended for drafting parts of the paper or editing it for readability. Authors answer for the whole content; a substantial falsehood, plagiarism or misrepresentation produced by an LLM can lead to desk rejection ([source 1](https://iclr.cc/Conferences/2027/AIPolicyForAuthors); [source 2](https://iclr.cc/Conferences/2027/AuthorGuidelines), read 2026-12-25) |
+| **Source URL** | https://iclr.cc/Conferences/2027/AIPolicyForAuthors |
 
 ### Preprint Policy
 
@@ -201,11 +201,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | ICLR 2026 cycle: abstract 19 September 2025; full paper 24 September 2025 (AoE) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
+| **Submission deadline pattern** | ICLR 2027: abstract 18 September 2026, full paper 25 September 2026 (AoE) ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-25) |
 | **Acceptance rate (recent year)** | 27.4% (5,355 of 19,525 valid submissions, ICLR 2026) ([source](https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/), read 2026-12-19) |
-| **Notification timeline** | ~14 weeks (rebuttal mid-November, notification January) |
+| **Notification timeline** | About 12 weeks: 25 September to 16 December 2026 (ICLR 2027) ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-25) |
 | **Camera-ready deadline** | ~6 weeks |
-| **Rebuttal allowed?** | Yes: public discussion period 11 November – 3 December 2025, authors respond to the reviews on OpenReview (ICLR 2026 cycle) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
+| **Rebuttal allowed?** | Yes: public discussion period 5–18 November 2026, authors respond to the reviews on OpenReview and may revise the paper (ICLR 2027) ([source](https://iclr.cc/Conferences/2027/AuthorGuidelines), read 2026-12-25) |
 
 ### Program Committee
 
@@ -220,8 +220,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | Main text 9 pages or fewer at submission; the references do not count (ICLR 2026) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
-| **Page limit (camera-ready)** | 10 pages main |
+| **Page limit (submission)** | Main text 9 pages or fewer at submission, 10 from the discussion phase on; references and appendices do not count (ICLR 2027) ([source](https://iclr.cc/Conferences/2027/AuthorGuidelines), read 2026-12-25) |
+| **Page limit (camera-ready)** | 10 pages (ICLR 2027) ([source](https://iclr.cc/Conferences/2027/AuthorGuidelines), read 2026-12-25) |
 | **Format requirements** | ICLR LaTeX template |
 | **Supplementary material** | Allowed |
 | **Code / data sharing requirement** | Strongly encouraged |
@@ -231,7 +231,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind: reviewers cannot see author names and authors cannot see reviewer names (ICLR 2026) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
+| **Anonymization** | Double-blind; a paper that reveals its authors is desk rejected (ICLR 2027) ([source](https://iclr.cc/Conferences/2027/AuthorGuidelines), read 2026-12-25) |
 | **Author response (rebuttal)** | OpenReview comment threads (extended dialogue possible) |
 | **Discussion phase** | Yes — extended OpenReview discussion |
 | **Re-submission policy** | New submission to next ICLR; rejected papers' reviews are public |
@@ -242,7 +242,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | Abstract 19 September 2025; full paper 24 September 2025 ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |  | 23–27 April 2026 ([source](https://iclr.cc/Conferences/2026), read 2026-12-19) | Riocentro, Rio de Janeiro, Brazil ([source](https://iclr.cc/Conferences/2026), read 2026-12-19) |
-| 2027 |  |  | Main conference 26–28 April 2027; workshops 29–30 April 2027 (location to be announced) ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-19) |  |
+| 2027 | Abstract 18 September 2026; full paper 25 September 2026 ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-25) | 16 December 2026 ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-25) | Main conference 26–28 April 2027; workshops 29–30 April 2027 (location to be announced) ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-19) |  |
 
 ---
 
@@ -282,3 +282,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 7,948 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the ICLR 2027 dates page, author guidelines and AI policy for authors: deadlines, discussion period, page limits, AI use section. | @Zaious (AI-assisted) |

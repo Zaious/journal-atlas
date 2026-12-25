@@ -2,7 +2,7 @@
 
 # ICML (International Conference on Machine Learning)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -21,7 +21,7 @@
 | **Series ID** | ISSN 2640-3498 (Proceedings of Machine Learning Research); the ICML 2026 proceedings are PMLR volume 306 ([source](https://proceedings.mlr.press/), read 2026-12-19) |
 | **Founded** | 1980 |
 | **URL** | https://icml.cc/ |
-| **Author / Submission Guidelines** | https://icml.cc/Conferences/2026/CallForPapers |
+| **Author / Submission Guidelines** | https://icml.cc/Conferences/2027/CallForPapers |
 | **Society / Association** | International Machine Learning Society (IMLS) |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -66,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind; three reviews per paper are aimed for, though the number may vary (ICML 2026) ([source](https://icml.cc/Conferences/2026/AuthorInstructions), read 2026-12-19) |
+| **Type** | Double-blind, in two stages: an area chair first decides whether a paper goes on to full review; papers that do normally get three reviews, though the number may vary (ICML 2027) ([source 1](https://icml.cc/Conferences/2027/CallForPapers); [source 2](https://icml.cc/Conferences/2027/AuthorInstructions), read 2026-12-25) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Single decision |
@@ -76,12 +76,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
+| **Has journal-specific AI policy?** | Yes, the ICML 2027 call has its own rule ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
+| **Explicit permission gate?** | No permission needed; disclosure is required ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | ICML 2026: generative AI tools such as LLMs may be used to assist in writing or research; LLMs are not eligible for authorship ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-19) |
-| **AI help with writing** | Allowed; the rule asks for no disclosure ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-24) |
-| **Source URL** | https://icml.cc/Conferences/2026/CallForPapers |
+| **Summary** | ICML 2027, the conference's own rule: every submission must include an AI Disclosure Statement, which stands before the references and does not count toward the page limit. Substantive use of generative AI in the research or in preparing the manuscript must be disclosed, with substantial drafting, code generation, ideation and mathematical reasoning among the examples; spelling, grammar, formatting and minor clarity edits need no disclosure. Authors answer for the whole content ([source 1](https://icml.cc/Conferences/2027/CallForPapers); [source 2](https://icml.cc/Conferences/2027/AuthorInstructions), read 2026-12-25) |
+| **Source URL** | https://icml.cc/Conferences/2027/CallForPapers |
 
 ### Preprint Policy
 
@@ -98,6 +97,7 @@
 |--------|--------|
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | No per-paper open access charge stated on the pages read ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-19) |
+| **Submission fee** | USD 20 for each submitted paper, by 28 January 2027 (AoE), or the paper is desk rejected; not refunded, also after a desk rejection. None when all authors are from institutions in low-income economies; reduced when all are in low- or lower-middle-income economies (ICML 2027) ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -202,9 +202,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | ICML 2026 cycle: abstract 23 January 2026; full paper 28 January 2026 (AoE) ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-19) |
+| **Submission deadline pattern** | ICML 2027: abstract 14 January 2027, full paper 22 January 2027 (23:59 AoE), no extensions ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
 | **Acceptance rate (recent year)** | 26.6% (6,552 of 24,661 submissions, ICML 2026) ([source](https://www.linkedin.com/posts/icmlconf_icml2026-icml2026-activity-7480284281848741888-a9np), read 2026-12-19) |
-| **Notification timeline** | ~14-16 weeks (rebuttal April, notification May) |
+| **Notification timeline** | First-stage rejections 23 February 2027, final decisions 3 May 2027 ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
 | **Camera-ready deadline** | ~5-6 weeks |
 | **Rebuttal allowed?** | Yes: author-reviewer discussion 24 March – 7 April 2026, in three rounds (rebuttal, reviewer follow-up, author follow-up) of up to 5,000 characters each (ICML 2026) ([source](https://icml.cc/Conferences/2026/ReviewerInstructions), read 2026-12-19) |
 
@@ -214,15 +214,15 @@
 |--------|--------|
 | **PC Structure** | Program Chairs + SACs + ACs + reviewers (NeurIPS-style 3-tier) |
 | **Track / Subcommittee structure** | Topic-area assignments at AC level |
-| **Reviewer count per paper** | Three reviews per paper aimed for; the precise number may vary (ICML 2026) ([source](https://icml.cc/Conferences/2026/AuthorInstructions), read 2026-12-19) |
+| **Reviewer count per paper** | Normally three reviews for papers that reach the second stage; the number may vary (ICML 2027) ([source](https://icml.cc/Conferences/2027/AuthorInstructions), read 2026-12-25) |
 | **Meta-review process** | AC meta-review; reviewer discussion phase |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | Main paper 8 pages; unlimited pages for references, the impact statement and appendices; final versions get one extra page (ICML 2026) ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-19) |
-| **Page limit (camera-ready)** | 9 pages main |
+| **Page limit (submission)** | Main paper 8 pages; unlimited pages for references, the impact statement and appendices (ICML 2027) ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
+| **Page limit (camera-ready)** | 9 pages for the main paper, one more than at submission (ICML 2027) ([source 1](https://icml.cc/Conferences/2027/CallForPapers); [source 2](https://icml.cc/Conferences/2027/AuthorInstructions), read 2026-12-25) |
 | **Format requirements** | ICML LaTeX template |
 | **Supplementary material** | Allowed |
 | **Code / data sharing requirement** | Strongly encouraged |
@@ -232,7 +232,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind: reviewers do not know the authors' identities and vice versa (ICML 2026) ([source](https://icml.cc/Conferences/2026/AuthorInstructions), read 2026-12-19) |
+| **Anonymization** | Double-blind: reviewers do not know the authors' identities and vice versa (ICML 2027) ([source](https://icml.cc/Conferences/2027/AuthorInstructions), read 2026-12-25) |
 | **Author response (rebuttal)** | Author response |
 | **Discussion phase** | Yes |
 | **Re-submission policy** | New submission |
@@ -243,7 +243,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | Abstract 23 January 2026; full paper 28 January 2026 ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-19) |  | 6–11 July 2026 ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-19) | Seoul, South Korea ([source](https://icml.cc/Conferences/2026/CallForPapers), read 2026-12-19) |
-| 2027 |  |  | 31 July – 6 August 2027 (main conference 2–4 August) ([source](https://icml.cc/), read 2026-12-19) | Riocentro, Rio de Janeiro, Brazil ([source](https://icml.cc/), read 2026-12-19) |
+| 2027 | Abstract 14 January 2027; full paper 22 January 2027 ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) | 3 May 2027 ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) | 31 July – 6 August 2027 (main conference 2–4 August) ([source](https://icml.cc/), read 2026-12-19) | Riocentro, Rio de Janeiro, Brazil ([source](https://icml.cc/), read 2026-12-19) |
 
 ---
 
@@ -284,3 +284,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 8,433 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the ICML 2027 call and author instructions: deadlines, the fee per submitted paper, the mandatory AI Disclosure Statement (the row on AI help with writing described the 2026 rule and is removed), review stages, page limits. | @Zaious (AI-assisted) |

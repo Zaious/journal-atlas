@@ -41,7 +41,7 @@
 | **h-index** | 105 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.31 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
+| **Acceptance Rate** | No rate found | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [231/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 5,020 / GBP 3,330 / EUR 4,200 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 4,780 / GBP 3,170 / EUR 4,000 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,020 / GBP 3,330 / EUR 4,200 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,780 / GBP 3,170 / EUR 4,000 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -190,8 +190,6 @@
 
 ### Practical Concerns
 
-**Reported about the process (not an acceptance rate):** fabiao.com.cn (a Chinese SCI-submission consulting/marketing site) describes the journal as maintaining "strict selection standards" (publication volume about 103 articles/year) and advises non-native English speakers to be cautious about language quality, but this is marketing-toned aggregator content, not a verified first-hand author account, so treated as low-confidence.
-
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -204,6 +202,7 @@
 - https://www.fabiao.com.cn/sci/02699702/48.html (aggregator/marketing site, low confidence, review time 6-12 weeks claim)
 
 **Fields deliberately left blank, and why:**
+- **experiential.acceptance_note**: fabiao.com.cn (a Chinese SCI-submission consulting/marketing site) describes the journal as maintaining "strict selection standards" (publication volume about 103 articles/year) and advises non-native English speakers to be cautious about language quality, but this is marketing-toned aggregator content, not a verified first-hand author account, so treated as low-confidence.
 - **experiential.desk_reject_pct**: No SciRev reviews exist for this journal (0 submitted reviews, field shows n/a) and no forum/Reddit/Zhihu/小木虫 thread with a concrete desk-reject figure was found.
 - **experiential.reviewer_culture**: No first-hand forum post (小木虫/知乎/PTT/Reddit AskAcademia) describing reviewer tone, political leaning, or review culture was found in searches; only generic marketing-site text and zero-data SciRev page exist.
 - **experiential.review_time_months**: Only source for a concrete number is a Chinese SCI-submission marketing/aggregator site (fabiao.com.cn) rather than a first-hand author report; SciRev itself has zero submitted reviews for this journal, so the 6-12 week figure could not be corroborated by a primary source.
@@ -255,3 +254,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |

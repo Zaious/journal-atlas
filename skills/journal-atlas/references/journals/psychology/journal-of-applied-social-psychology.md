@@ -81,7 +81,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
-| **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
+| **Explicit permission gate?** | No — disclosure-based. Publisher-wide (Wiley): figures and illustrations made with AI are allowed when the caption says so; AI-edited photographs, and evidential images made or altered with AI, are not permitted ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25) |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Publisher-wide (Wiley): authors must disclose the use of AI technologies when submitting to a Wiley journal ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or OnlineOpen under a Creative Commons licence ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,940 / GBP 2,630 / EUR 3,310 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,750 / GBP 2,500 / EUR 3,150 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,940 / GBP 2,630 / EUR 3,310 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,750 / GBP 2,500 / EUR 3,150 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -216,7 +216,7 @@
 
 **Fields no evidence was found for:**
 - **ai_policy.gate / leniency journal-specific detail**: Direct fetching of onlinelibrary.wiley.com returned HTTP 402 Payment Required, so whether JASP has journal-specific AI terms beyond Wiley's general policy could not be verified. Only the Wiley group-level policy can be cited as a proxy, as noted in the summary.
-- **first-hand verification of peer_review.type / preprint.allowed**: Same as above; the forauthors.html page itself could not be read directly (402), and the facts come from the web search engine's summary description of the page rather than from the original, so credibility is discounted.
+- **first-hand verification of preprint.allowed**: The preprint rows come from a web search engine's summary of the author page, not from the page itself, so credibility is discounted.
 - **experiential.desk_reject_pct**: This SciRev field shows n/a, and no forum (小木虫 (Muchong)/fabiaoji/知乎 (Zhihu)/Reddit r/AskAcademia) provides a specific rejection rate figure, so left blank.
 - **experiential.reviewer_culture**: No concrete, attributable description of reviewer culture (such as specific threads on political stance or reviewer style) was found. SciRev has only score figures and one short comment, not enough to form a 'reviewer culture' narrative; under this atlas's sourcing rule it must not be made up, so left blank. The content of related 知乎 (Zhihu) articles (zhuanlan.zhihu.com/p/245047433, p/372192664) could not be read because of 403, so whether they mention this journal could not be confirmed.
 - **complete list for positioning.methods_welcome**: The full text of Wiley's official aims&scope (402) or recent table of contents pages (scilit.com 403) could not be read directly; methodological tendencies can only be inferred from search snippets and a single 2026 article example, so the list may be incomplete.
@@ -270,3 +270,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,940. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |

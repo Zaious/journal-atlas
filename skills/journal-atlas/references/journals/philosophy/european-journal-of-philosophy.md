@@ -40,7 +40,7 @@
 | **h-index** | 86 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.80 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The APA Journal Survey Project puts the overall acceptance rate at 17.83% (sample of 230). Official journal rule: any author may submit only once within 12 months; and the journal is one of the few known to give authors no referee comments back even on a desk reject. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The APA Journal Survey Project puts the overall acceptance rate at 17.83% (sample of 230). Official journal rule: any author may submit only once within 12 months. The journal states that some submissions are desk rejected without comments. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [88/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -84,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No AI use policy page specific to the European Journal of Philosophy was found (the text of the journal's Author Guidelines page, onlinelibrary.wiley.com/page/journal/14680378/homepage/forauthors.html, could not be read directly to confirm because of a paywall). This is extrapolated from the general AI guidelines that the publisher Wiley issued in October 2025: AI may not be listed as an author and authors are fully responsible for the content; AI may assist with language polishing, restructuring, exploring ideas, literature classification and search, coding and so on, but disclosure is required (in the methods or acknowledgements section), and using AI to generate or tamper with research data and figures is expressly forbidden; referees are prohibited from uploading unpublished manuscripts to AI tools. Because this is publisher-level policy extrapolated to this journal, not confirmed on a page of the journal's own, signal_quality is set to 2. |
+| **Summary** | No AI use policy page specific to the European Journal of Philosophy was found (the text of the journal's Author Guidelines page, onlinelibrary.wiley.com/page/journal/14680378/homepage/forauthors.html, could not be read directly to confirm because of a paywall). This is extrapolated from the general AI guidelines that the publisher Wiley issued in October 2025: AI may not be listed as an author and authors are fully responsible for the content; AI may assist with language polishing, restructuring, exploring ideas, literature classification and search, coding and so on, but disclosure is required (in the methods or acknowledgements section), and using AI to generate or tamper with research data or evidential images is expressly forbidden ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-25); referees are prohibited from uploading unpublished manuscripts to AI tools. Because this is publisher-level policy extrapolated to this journal, not confirmed on a page of the journal's own, signal_quality is set to 2. |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): Allowed. It follows Wiley's standard Green OA policy for humanities and social sciences: authors may post the submitted version at any time (full citation of the journal article required); the accepted version may be self-archived after a 24-month embargo from formal online publication; the publisher's typeset PDF (Version of Record) may be shared only within private research groups, unless the article is Open Access. A Gold OA option is also offered, with an APC of USD 3,570.
+> AI-research note (not broken down per-stage): Allowed. It follows Wiley's standard Green OA policy for humanities and social sciences: authors may post the submitted version at any time (full citation of the journal article required); the accepted version may be self-archived after a 24-month embargo from formal online publication; the publisher's typeset PDF (Version of Record) may be shared only within private research groups, unless the article is Open Access. A Gold OA option is also offered, with an APC of USD 3,570 on the journal's page (see the Open Access table for the publisher's file).
 > Source: https://authorservices.wiley.com/author-resources/Journal-Authors/licensing-open-access/open-access/self-archiving.html
 
 | Stage | Allowed? | Notes |
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14680378/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,930 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680378/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 3,400 / GBP 2,270 / EUR 2,790 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,930 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680378/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,400 / GBP 2,270 / EUR 2,790 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -254,3 +254,4 @@ The only first-hand account found is one comment on Daily Nous (2024; [source](h
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the old price replaced where the entry repeats it; word limit added. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; unclear sentence on desk rejection rewritten; open access fee in the notes brought in line. | @Zaious (AI-assisted) |

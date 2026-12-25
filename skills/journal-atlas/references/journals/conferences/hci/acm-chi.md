@@ -2,7 +2,7 @@
 
 # ACM CHI (Conference on Human Factors in Computing Systems)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-25
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-18–2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -20,8 +20,8 @@
 | **ISSN (Online)** | *(N/A)* |
 | **Series ID** | ISBN 979-8-4007-2278-3 (CHI '26 proceedings) — third-party (a university lab page reproducing the ACM citation) ([source](https://imld.de/en/news/2026/04/acm-chi-2026-in-barcelona/), read 2026-12-19) |
 | **Founded** | 1982 |
-| **URL** | https://chi2026.acm.org/ |
-| **Author / Submission Guidelines** | https://chi2026.acm.org/authors/ |
+| **URL** | https://chi2027.acm.org/ |
+| **Author / Submission Guidelines** | https://chi2027.acm.org/authors/papers/ |
 | **Society / Association** | ACM SIGCHI |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -56,7 +56,7 @@
 |--------|--------|
 | **Schedule** | Annual (per conference cycle) |
 | **Articles per year (approx.)** | *(varies; check proceedings)* |
-| **Special issues?** | Workshop / Doctoral Symposium / Late-Breaking Work tracks adjacent |
+| **Special issues?** | Other CHI 2027 calls: posters, interactive demos, student research competition and dissertation research roundtable (21 January 2027) ([source](https://chi2027.acm.org/), read 2026-12-25) |
 
 ---
 
@@ -109,7 +109,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | Short papers 5,000 words or less; standard-length papers 5,000–12,000 words (about 7,000–8,000 on average) ([source](https://chi2026.acm.org/authors/papers), read 2026-12-18) |
+| **Word limit** | Short papers 5,000 words or less; 5,000–8,000 words are encouraged; papers above 12,000 words are desk rejected when the length is not justified (CHI 2027) ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-25) |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
@@ -204,11 +204,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | CHI 2026 cycle: abstract/metadata 4 September 2025; full paper 11 September 2025 ([source](https://chi2026.acm.org/), read 2026-12-18) |
+| **Submission deadline pattern** | CHI 2027: full paper 10 September 2026 (AoE), no abstract deadline ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-25) |
 | **Acceptance rate (recent year)** | 25.3% (1,705 of 6,730 completed submissions, CHI 2026 Papers track) ([source](https://chi2026.acm.org/2026/02/06/insights-into-the-papers-track-post-pc-meeting-outcomes/), read 2026-12-18) |
-| **Notification timeline** | ~14 weeks (mid-December rebuttal phase, January final notification) |
+| **Notification timeline** | 14 weeks: 10 September to 17 December 2026, with reviews on 5 November (CHI 2027) ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-25) |
 | **Camera-ready deadline** | ~6 weeks after notification |
-| **Rebuttal allowed?** | No separate rebuttal period: papers above the threshold have 5 weeks to revise and resubmit, rebutting comments in the author response ([source](https://chi2026.acm.org/papers-review-process/), read 2026-12-18) |
+| **Rebuttal allowed?** | No separate rebuttal period: papers above a threshold are revised and resubmitted, which in CHI 2027 took four weeks, 5 November to 3 December 2026 ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-25) |
 
 ### Program Committee
 
@@ -245,7 +245,7 @@
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
 | 2026 | Abstract/metadata 4 September 2025; full paper 11 September 2025 ([source](https://chi2026.acm.org/), read 2026-12-18) |  | 13–17 April 2026 — third-party (university lab news page) ([source](https://imld.de/en/news/2026/04/acm-chi-2026-in-barcelona/), read 2026-12-19) | Barcelona, Spain — third-party (university lab news page) ([source](https://imld.de/en/news/2026/04/acm-chi-2026-in-barcelona/), read 2026-12-19) |
-| 2027 |  |  | 10–14 May 2027 ([source](https://sigchi.org/conferences/upcoming/), read 2026-12-18) | Pittsburgh, Pennsylvania, USA ([source](https://sigchi.org/conferences/upcoming/), read 2026-12-18) |
+| 2027 | Full paper 10 September 2026; no abstract deadline ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-25) | 17 December 2026 ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-25) | 10–14 May 2027 ([source](https://chi2027.acm.org/), read 2026-12-25) | Pittsburgh, Pennsylvania, USA ([source](https://chi2027.acm.org/), read 2026-12-25) |
 
 ---
 
@@ -286,3 +286,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 4,574 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-25 | Read on the CHI 2027 site: paper deadline and review dates, word limit, and the other calls due on 21 January 2027. | @Zaious (AI-assisted) |
