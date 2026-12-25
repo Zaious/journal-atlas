@@ -1,6 +1,6 @@
 {
  "name": "ACM Transactions on Human-Robot Interaction (THRI)",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-transactions-on-human-robot-interaction.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/acm-transactions-on-human-robot-interaction.md",
  "conflicts": [
   {
    "field": "Policies > Peer Review > Type",

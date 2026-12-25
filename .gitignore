@@ -20,10 +20,7 @@ desktop.ini
 .env
 *.env
 
-# Workspace (external to repo)
-# These directories live in the parent workspace (P:\MyOpenSource\JournalMatchEvaluator\)
-# and contain internal strategic analysis, competitive research, and source material
-# that must never be committed to this public repo.
+# Local working folders
 .ark/
 ref/
 ref-research/

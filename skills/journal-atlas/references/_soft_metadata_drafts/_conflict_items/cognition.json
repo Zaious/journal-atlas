@@ -1,6 +1,6 @@
 {
  "name": "Cognition",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\cognition.md",
+ "md_path": "skills/journal-atlas/references/journals/cognitive-science/cognition.md",
  "conflicts": [
   {
    "field": "Policies > Peer Review > Type",

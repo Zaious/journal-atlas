@@ -110,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles (專論), notes and discussion (問題與討論), book reviews ([source](https://ccs.ncl.edu.tw/files/file_pool/1/0Q142365072528902866/2074722a-df5f-458e-a0ac-3f385470ce33.pdf), read 2026-12-22) |
-| **Word limit** | Articles 10,000–30,000 characters (字) in Chinese, up to 10,000 words in English, with notes and without the bibliography; book reviews up to 5,000 characters or 3,000 words ([source](https://ccs.ncl.edu.tw/files/file_pool/1/0Q142365072528902866/2074722a-df5f-458e-a0ac-3f385470ce33.pdf), read 2026-12-22) |
+| **Word limit** | Articles 10,000–30,000 characters (字) in Chinese, up to 10,000 words in English, with notes and, for Chinese papers, the Chinese abstract, and without the bibliography; book reviews up to 5,000 characters or 3,000 words ([source](https://ccs.ncl.edu.tw/files/file_pool/1/0Q142365072528902866/2074722a-df5f-458e-a0ac-3f385470ce33.pdf), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Up to 500 characters (字), in Chinese and English ([source](https://ccs.ncl.edu.tw/files/file_pool/1/0Q142365072528902866/2074722a-df5f-458e-a0ac-3f385470ce33.pdf), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -220,3 +220,4 @@
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit: the Chinese abstract counts towards it. | @Zaious (AI-assisted) |

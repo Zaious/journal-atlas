@@ -630,7 +630,7 @@
     "SciRev (scirev.org/journal/european-journal-of-personality/): 1 筆使用者評論,首輪審查約1.4個月,總處理時間約1.5個月,審稿品質評分5.0/5.0,審稿難度3.0/5.0(中等),結果為Accepted",
     "小木虫 muchong.com: 站內搜尋未找到 EJP 專屬投稿討論串(僅找到其他期刊如 European Journal of Operational Research 的投稿帖),0 個直接相關結果",
     "知乎 zhihu.com: WebSearch 未回傳知乎上關於此期刊的具體討論串,0 個直接相關結果",
-    "fabiao.com / sfabiao.com / haozazhi.com / fabiao.com.cn (中文期刊資料庫聚合站): 提供審稿週期粗略區間(首次決定6-9天、審稿44-64天、投稿到接受54-82天)及基本期刊資訊(創刊1987、SAGE出版、SCIE/SSCI收錄、IF 3.6),但無質性審稿文化描述,且未逐字核對原始頁面",
+    "fabiao.com / sfabiao.com / haozazhi.com / fabiao.com.cn (中文期刊資料庫聚合站): 提供審稿週期粗略區間(首次決定6-9天、審稿44-64天、投稿到接受54-82天)及基本期刊資訊(創刊1987、SAGE出版、SCIE/SSCI收錄),但無質性審稿文化描述,且未逐字核對原始頁面",
     "Reddit r/AskAcademia: site:reddit.com 搜尋 'European Journal of Personality' 回傳 0 個結果"
    ],
    "overall_signal_quality": 2,
@@ -873,7 +873,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com — 找到 1 則使用者投稿經驗（2015年案例：投稿→大修→接受約4個月，含具體時間軸與審稿風格描述，見 https://muchong.com/bbs/journal.php?view=detail&jid=1026）",
-    "知乎 zhihu — 找到條目提及 ISSN、中科院三區、JCR Q2、影響因子約3、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)",
+    "知乎 zhihu — 找到條目提及 ISSN、中科院三區、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)",
     "LetPub letpub.com.cn — 找到使用者標籤化統計：審稿週期「較慢，6-12週」，接受難度「較易」(https://www.letpub.com.cn/index.php?journalid=1015&page=journalapp&view=detail)",
     "fabiaoji — 搜尋主要命中的是 Robotics and Autonomous Systems（Elsevier姊妹刊，非本刊），未找到 Autonomous Robots 本刊的 fabiaoji 專頁內容，0 直接結果",
     "Reddit r/AskAcademia — site:reddit.com 搜尋 0 相關結果，未發現任何討論串"

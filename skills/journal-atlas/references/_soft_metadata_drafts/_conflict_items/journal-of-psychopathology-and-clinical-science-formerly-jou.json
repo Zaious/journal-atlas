@@ -1,6 +1,6 @@
 {
  "name": "Journal of Psychopathology and Clinical Science (formerly Journal of Abnormal Psychology)",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-psychopathology-and-clinical-science.md",
+ "md_path": "skills/journal-atlas/references/journals/psychology/journal-of-psychopathology-and-clinical-science.md",
  "conflicts": [
   {
    "field": "Policies > Peer Review > Type",

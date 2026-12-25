@@ -123,7 +123,7 @@
       "experiential": {
         "review_time_months": "SciRev(20 則評論彙整):首輪審稿平均 2.7 個月;接受稿總處理時間 5.3 個月;直接拒稿決定 33 天;平均 1.8 輪、2.1 份審稿報告。個別案例首輪自 1.6 週到 19.3 週不等。中文來源(LetPub/發表記/知乎):普遍 under review 3-4 個月,個案長達 16 個月(大修→大修→大修→小修→接受)。",
         "desk_reject_pct": null,
-        "acceptance_note": "無公開的官方接受率或 desk-reject 百分比(SciRev 該欄位為 n/a)。CiteScore 約 3.4-6.2、IF 約 2.5-2.7(2025-2026),中科院心理學 3 區(2023 年為 4 區)。中文社群反映:主編有預審、拒稿通知快、無版面費、對國人友善;desk reject 稀少(有作者稱『没有 desk reject』)。SciRev 個案顯示 immediate rejection 確實存在(如 10 天以『英文不達標』拒、60 天以附錄相似度拒)。",
+        "acceptance_note": "無公開的官方接受率或 desk-reject 百分比(SciRev 該欄位為 n/a)。CiteScore 約 3.4-6.2(2025-2026),中科院心理學 3 區(2023 年為 4 區)。中文社群反映:主編有預審、拒稿通知快、無版面費、對國人友善;desk reject 稀少(有作者稱『没有 desk reject』)。SciRev 個案顯示 immediate rejection 確實存在(如 10 天以『英文不達標』拒、60 天以附錄相似度拒)。",
         "reviewer_culture": "有具體來源支撐的一致觀察:(1) 速度慢是最主要抱怨——編輯處理與決定之間常有一個月延遲,審稿人『跑路/拒絕再審』導致拖延反覆出現(SciRev 多則 + 發表記中文評論『除了慢沒有任何缺點』重複三次;2026 年有多位早期研究者因 6-7 個月無決定而主動撤稿)。(2) 審稿品質參差——有審稿人『像是只略讀了文章』、方法學意見薄弱;偶有審稿人帶『隱藏議程』要求引用不相關文獻。(3) 編輯風格被中文社群描述為『相對溫和』『耐心負責』;編輯政策明訂在審稿人不可用或意見分歧時會增補新審稿人。",
         "sources": [
           "SciRev journal stats: https://scirev.org/journal/current-psychology/",
@@ -155,7 +155,7 @@
       ],
       "cross_language_checked": [
         "zh 小木虫/muchong: 直接站內結果 0 筆(搜尋可見但無獨立可引頁);相關訊息由 LetPub/發表记 聚合站補足",
-        "zh LetPub (letpub.com.cn): 命中 — IF 2.67、中科院心理學 3 區(2023=4 區)、SSCI、年約 1,406 篇、對國人投稿活躍;無逐案審稿時間",
+        "zh LetPub (letpub.com.cn): 命中 — 中科院心理學 3 區(2023=4 區)、SSCI、年約 1,406 篇、對國人投稿活躍;無逐案審稿時間",
         "zh 发表记 fabiaoji.com: 命中 — 逐案時間線:最快 4 個月接受、最長 16 個月多輪大修;審稿人『跑路』頻繁;編輯『相對溫和/耐心負責』;『除了慢沒缺點』重複三次",
         "zh 知乎 zhihu.com: 命中 — 定位為 SSCI 老牌綜合刊,主編預審快、無版面費、對國人友善",
         "en Reddit r/AskAcademia: 未取得 Current Psychology 專屬討論串(搜尋未回傳具體貼文);以 SciRev 英文逐案評論替代第一手英文經驗",
@@ -286,7 +286,7 @@
         "知乎 zhihu (Chinese): 0 results — 無此期刊投稿經驗貼文",
         "fabiaoji / 发表ji (Chinese): 0 results — 無此期刊條目或討論",
         "Reddit r/AskAcademia (English): 0 results — 無相關投稿經驗討論",
-        "第三方聚合站 (Editage/Researcher.Life/Resurchify): 有指標數據 (CiteScore 4.7, SNIP 1.64, IF≈4.4, Q1/Q2) 但無 first-hand 審稿經驗;所列『3-4 週審稿』為通用樣板文字非期刊專屬,故不採計"
+        "第三方聚合站 (Editage/Researcher.Life/Resurchify): 有指標數據 (CiteScore 4.7, SNIP 1.64) 但無 first-hand 審稿經驗;所列『3-4 週審稿』為通用樣板文字非期刊專屬,故不採計"
       ],
       "blanks": [
         {
@@ -547,7 +547,7 @@
       ],
       "cross_language_checked": [
         "小木虫 muchong.com:命中 1 筆完整審稿時間軸(2/24投稿→7/6拒)+評語『送審前周期太長,進審後很快』",
-        "fabiaoji/LetPub:存在 5 條投稿經驗但內文未能擷取,僅取得 IF 3.68 / CiteScore 7.10 / 心理學2區 Q1 等指標",
+        "fabiaoji/LetPub:存在 5 條投稿經驗但內文未能擷取,僅取得 CiteScore 7.10 / 心理學2區等指標",
         "知乎 zhihu:無直接主題串;經由中文彙整站得經濟學稿件 4 輪/15 月與『寫作把關嚴』之敘述",
         "Reddit r/AskAcademia:針對本刊 0 則相關討論(0 results)"
       ],
@@ -836,7 +836,7 @@
         "sources": [
           "SciRev(1 則, 2016): https://scirev.org/reviews/collabra/",
           "policy(desk reject / streamlined review): https://online.ucpress.edu/collabra/pages/journalpolicies",
-          "中文聚合站(16週自報+APC~975USD, CAS 3區, Q1, 非第一手): https://wdcsci.com/sci/detail/15198"
+          "中文聚合站(16週自報+APC~975USD, CAS 3區, 非第一手): https://wdcsci.com/sci/detail/15198"
         ],
         "signal_quality": 2
       },
@@ -845,7 +845,7 @@
         "知乎 zhihu.com:未見 Collabra 專屬串;僅命中泛用『哪些 SSCI 期刊好發』問題(386583438)。0 則專屬。",
         "fabiaoji:搜尋結果未出現可用條目,0 則。",
         "Reddit r/AskAcademia:0 則第一手投稿討論;唯一命中為一篇使用 Reddit 資料的 Collabra 論文,非論壇經驗貼。",
-        "中文期刊聚合站(wdcsci / iikx / haoqikan / 學術之家):非第一手,轉述期刊自報『平均 ~16 週出版』、APC ~975 USD、中科院 3 區、Q1、SCIE/SSCI 收錄。"
+        "中文期刊聚合站(wdcsci / iikx / haoqikan / 學術之家):非第一手,轉述期刊自報『平均 ~16 週出版』、APC ~975 USD、中科院 3 區、SCIE/SSCI 收錄。"
       ],
       "blanks": [
         {
@@ -944,7 +944,7 @@
       ],
       "cross_language_checked": [
         "小木虫 muchong.com:搜尋 JRP 投稿/審稿經驗,僅得論壇版面索引,0 則本刊第一手投稿討論串。",
-        "爱科学 iikx.com:期刊目錄頁,列 IF 3.4/中科院2區/ISSN,『投稿經驗分享』欄位為空,0 則經驗。",
+        "爱科学 iikx.com:期刊目錄頁,列中科院2區/ISSN,『投稿經驗分享』欄位為空,0 則經驗。",
         "fabiao.com.cn:期刊目錄頁,列年發文量約68、一年6期,無審稿週期/錄用率,0 則第一手經驗。",
         "知乎 zhihu:0 則 JRP 專屬投稿/審稿討論(結果多為 JPSP 等鄰近期刊)。",
         "Reddit r/AskAcademia:0 則 JRP 專屬投稿經驗(結果多指向 JPSP/Journal of Personality)。"

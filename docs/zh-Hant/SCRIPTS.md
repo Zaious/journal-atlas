@@ -57,7 +57,7 @@ ChatGPT 一個專案能放幾個檔案，視方案而定。Free 方案請在 `bu
 | `import_openalex.py` | 從 OpenAlex 產生新條目的草稿。需要 `pyalex` 與網路 | `--issn 0144-929X --field hci --dry-run` |
 | `update_metrics.py` | 從 OpenAlex 更新 h-index、兩年平均被引、i10-index 與作品數；沒有要求寫入時只顯示變更。更新日期記在「Metrics refreshed」，絕不改「Last verified」。需要 `pyalex` 與網路 | `--field psychology --apply` |
 | `validate_structure.py` | 檢查條目是否符合模板；沒有東西可檢查時會失敗。CI 會跑 | （無：檢查全部） |
-| `lint_content.py` | 結構以外的檢查：高分卻沒有引用、Sourced 條目裡的佔位符、缺 `signal_quality`。CI 會跑，與已知清單比對 | （無） |
+| `lint_content.py` | 結構以外的檢查：高分卻沒有引用、Sourced 條目裡的佔位符、缺 `signal_quality`；並檢查 git 追蹤的所有檔案裡有沒有個人電腦上的磁碟路徑。CI 會跑，與已知清單比對 | （無） |
 | `sync_counts.py` | 把目前的條目數寫進各文件 | `--check` |
 | `check_docs.py` | 檢查文件：連結、標題、條目數，以及中英文版是否一致。`--expired-calls` 列出已過截止日的徵稿；`--monthly-report` 再加上過舊的條目與失效連結。CI 會跑 | （無） |
 | `build_topic_words.py` | 重建 `references/topic_words.json`，它把一般的詞換成主題名稱。新增條目後執行。需要網路，或把存好的主題清單當作參數 | （無） |

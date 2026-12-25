@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | 8,000 words for all manuscript types — third-party (Scraiber, from the official guidelines) ([source](https://scraiber.com/journals/international-journal-of-indian-psychology), read 2026-12-18) |
+| **Word limit** | No hard limit: a typical manuscript is 3,000 to 8,000 words, without the abstract and the references; longer ones are accepted, and their review may take slightly longer ([source](https://ijip.in/submission-criteria/), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 500 words maximum ([source](https://ijip.in/guidelines-to-authors/), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit from the journal's own submission criteria: longer manuscripts are accepted. | @Zaious (AI-assisted) |

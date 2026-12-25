@@ -208,7 +208,7 @@ Scoring rule (this pass's own convention, not the journal's): hits divided by th
 ### Reviewer Pool Characteristics
 
 - Review model: double-blind, at least two subject experts, who may include editorial advisory board members (https://www.imprint.co.uk/peer-review-policy/, retrieved 2026-11-23).
-- Board counts (https://www.imprint.co.uk/product/jcs/, retrieved 2026-11-23): Editor-in-Chief, Managing Editor (publisher staff), Book Reviews Editor, Associate Editor, 5 Founding Editors (one deceased), and 27 Editorial Advisory Board members; of the 27, 15 list a US institution, 7 UK, 2 Canada, 1 France, 1 Finland/Sweden, 1 no country (own count).
+- Board counts (https://www.imprint.co.uk/product/jcs/, retrieved 2026-11-23; associate editors counted again 2026-12-25): Editor-in-Chief, Managing Editor (publisher staff), Book Reviews Editor, 2 Associate Editors, 5 Founding Editors (one deceased), and 27 Editorial Advisory Board members; of the 27, 15 list a US institution, 7 UK, 2 Canada, 1 France, 1 Finland/Sweden, 1 no country (own count).
 - Disciplines are not labelled on the page; the names include philosophers, neuroscientists and physicists (e.g. Chalmers, Friston, Penrose, Rovelli), which is a reading of the names, not a stated classification.
 - OpenAlex-derived topic mix of the journal's output (spine, 2026-07-13): Philosophy and Theoretical Science 139, Embodied and Extended Cognition 115, Paranormal Experiences and Beliefs 100, Quantum Mechanics and Applications 58 topic assignments.
 - Reviewer turnaround asked by the publisher: 5-6 weeks (peer-review policy URL above).
@@ -334,3 +334,4 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Board count: two associate editors. | @Zaious (AI-assisted) |
