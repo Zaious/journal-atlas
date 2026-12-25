@@ -359,7 +359,7 @@ Soft Metadata 會對真實、具名的期刊做主觀描述——審稿文化、
 
 一個實際走過的例子，從第一個問題到拒稿之後：
 
-- **[An Interview Study of a Scheduling App](use-cases/nurses-scheduling-app-interviews.md)**（EN）/ **[一篇排班 app 的訪談研究](use-cases/zh-Hant/nurses-scheduling-app-interviews.md)**（繁中）—— 以一篇虛構的論文走過推薦、新增的開放近用要求、拒稿、比較，以及沒有涵蓋的領域
+- **[An Interview Study of a Scheduling App](use-cases/nurses-scheduling-app-interviews.md)**（EN）/ **[一篇排班 app 的訪談研究](use-cases/zh-Hant/nurses-scheduling-app-interviews.md)**（繁中）—— 以一篇虛構的論文走過推薦、新增的開放近用要求、拒稿、比較，以及只有三本期刊的領域
 
 [`use-cases/`](use-cases/) 內含貢獻 case study 的 template 與投稿指引。
 

@@ -2,12 +2,12 @@
 
 > 🌐 **Languages**: [English](../nurses-scheduling-app-interviews.md) | 繁體中文
 >
-> **日期**：2026-12-22
+> **日期**：2026-12-25（條目與計分改變後重跑；初版 2026-12-22）
 > **領域**：hci（與醫療照護相鄰）
 > **論文的性質**：為本頁虛構。沒有人寫過或投過這篇論文。
-> **結果的性質**：取自當天的程式輸出與條目。這是一份走查，不是對話紀錄；條目更新後，結果會不同。
+> **結果的性質**：取自當天的程式輸出與條目，版本是 commit `195313fa`。這是一份逐步示範，不是對話紀錄；條目或計分更新後，結果會不同。
 
-作者有一篇篇幅不長的質性論文，沒有錢付出版費用。本頁依序走過三次變化：必須立即開放近用、第一本期刊拒稿、作者問起知識庫沒有涵蓋的領域。
+作者有一篇篇幅不長的質性論文，沒有錢付出版費用。本頁依序走過三次變化：必須立即開放近用、第一本期刊拒稿、作者問起一個知識庫只收了三本期刊的領域。
 
 ## 論文屬性
 
@@ -24,11 +24,11 @@
 
 - [x] **Soft Metadata 推薦**：候選期刊與背後的事實
 - [x] **條件改變的連鎖反應**：不花錢又要開放近用，會刪掉什麼
-- [x] **拒稿後的走法**：沒有登錄後備鏈條時怎麼辦
-- [x] **誠實面對沒有涵蓋的領域**：護理期刊
+- [x] **拒稿後的走法**：沒有登錄後備期刊時怎麼辦
+- [x] **誠實面對收得很少的領域**：護理期刊
 - [x] **比較**：三本期刊並列
 
-## 走查
+## 逐步示範
 
 ### 1. 第一個問題
 
@@ -42,61 +42,78 @@ python scripts/fit_score.py \
     --methodology qualitative --word-count 7000 --apc-budget 0
 ```
 
-排在前面的期刊裡，有三本主題符合、有一條不必付開放近用費用的途徑，而且已登錄的事實足以討論：
+872 筆條目裡有 730 筆通過，其中 42 筆主題符合，排在最前面。這裡挑出三本期刊，它們都有不必付開放近用費用的途徑，已登錄的事實也足以討論：
 
-| | Interacting with Computers | International Journal of Human-Computer Studies | Computer Supported Cooperative Work (CSCW) |
+| | Human-Computer Interaction | Interacting with Computers | International Journal of Human-Computer Studies |
 |---|---|---|---|
-| 符合的主題（文章數） | Usability 366、Human-Technology Interaction 266 | Human-Technology Interaction 301、Usability 259 | Usability 146、Human-Technology Interaction 111 |
-| 篇幅 | 長篇論文建議 7,000–12,000 字 | 未訂上限 | 未登錄 |
-| 不選開放近用的費用 | 未登錄任何費用 | 無 | 未登錄任何費用 |
-| 開放近用的費用 | GBP 3,142 | USD 3,000 | USD 3,390 |
-| 同儕審查 | 雙向匿名 | 單向匿名 | 單盲 |
-| 第一次答覆 | 三到五個月內回覆 | 25 天 | 17 天（中位數） |
+| 名次 | 5 | 10 | 18 |
+| 符合的主題（文章數） | Usability 228、Human-Technology Interaction 187（歷年） | Human-Technology Interaction 42、Usability 21（2021–2025 年共 235 篇） | Human-Technology Interaction 46、Usability 29（2021–2025 年共 625 篇） |
+| 篇幅 | 未訂上限 | 長篇論文建議 7,000–12,000 字 | 未訂上限 |
+| 不選開放近用的費用 | 無 | 未登錄任何費用 | 無 |
+| 開放近用的費用 | USD 4,536 | GBP 3,142 | USD 3,000 |
+| 同儕審查 | 單向匿名 | 雙向匿名 | 單向匿名 |
+| 第一次答覆 | 12 天（平均） | 三到五個月內回覆 | 25 天 |
 
-有些很容易想到的名字不在名單上，因為它們向每位作者收費，而預算是零：
+排在它們前面的，要先查證。第一名是 *International Journal of Mobile Human Computer Interaction*，條目記了開放近用的費用，但沒寫開放近用是不是可以不選，所以程式把費用標成「unknown」，並提醒要自己查。
 
-| 被排除 | 登錄的費用 |
-|---|---|
-| ACM Transactions on Computer-Human Interaction | USD 1,800 |
-| PACM HCI (CSCW) | USD 1,000 |
-| Journal of Medical Internet Research | USD 3,350 |
-| npj Digital Medicine | USD 4,290 |
+有四個知名的名字向每位作者收費，程式的處理分成兩種：
 
-這些是定價。作者的機構可能有涵蓋費用的協議，所以放棄其中任何一本之前，應該先問圖書館。
+| 名稱 | 登錄的費用 | 程式怎麼處理 |
+|---|---|---|
+| ACM Transactions on Computer-Human Interaction | USD 1,800 | 留在名單，第 3 名，附註記 |
+| PACM HCI (CSCW) | USD 1,000 | 留在名單，第 4 名，附註記 |
+| Journal of Medical Internet Research | USD 3,350 | 刪除：超出預算 |
+| npj Digital Medicine | USD 4,290 | 刪除：超出預算 |
 
-條目沒說的事同樣重要：第一張表的三本期刊，審稿人如何看待訪談研究，都還標著 `(pending)`。這裡的符合，依據是主題、篇幅與費用，不是關於方法的證據。
+兩本 ACM 期刊的註記說：除非作者的機構有 ACM Open 協議，否則要付這筆費用。所以對這兩本，第一件事是問圖書館。另外兩本的費用是定價，也值得問一下圖書館。
+
+條目沒說的事同樣重要：第一張表的三本期刊，對訪談研究的接受程度都還標著 `(pending)`。這裡的符合，依據是主題、篇幅與費用，不是關於方法的證據。
 
 ### 2. 補助單位要求立即開放近用
 
 > **作者**：「補助單位要求文章在刊出當天就開放。預算還是零。」
 
-同一個指令加上 `--require-oa`，會刪掉 *International Journal of Human-Computer Studies* 與 *Computer Supported Cooperative Work*：它們登錄的立即開放近用途徑只有付費一種。
+同一個指令加上 `--require-oa`，第一張表的三本期刊全部刪掉：它們登錄的立即開放近用途徑只有付費一種。幣別不影響結果，*Interacting with Computers* 被刪除的理由就是「APC GBP 3,142 exceeds budget $0」。
 
-有一本主題符合的期刊，登錄為作者與讀者都免費：**Journal of Human-Technology Relations**。它收最多 10,000 字的研究論文，採雙向匿名審查。它的主題表很小（符合的主題只有 9 篇），所以要先讀它的收稿範圍與最近幾期。
+主題符合的還剩 25 筆，其中只有一本登錄為作者與讀者都免費：**Journal of Human-Technology Relations**。它收最多 10,000 字的研究論文，採雙向匿名審查。它的規模很小：2021 到 2025 年共 35 篇，符合主題的 2 篇，所以要先讀它的收稿範圍與最近幾期。
 
-*Interacting with Computers* 仍留在名單上，但對這位作者來說是錯的：它的費用以英鎊登錄，而這項檢查只比較美元金額。費用欄出現其他幣別時，必須由人來讀。
+其餘是 ACM 的期刊與會議，以及 Frontiers 的一個分區，都附有「除非機構有協議，否則要付費」的註記；另有七筆程式不知道費用，例如 *Interaction design & architecture(s)*：「open access; fee not read, check it」。這些要由人去查。
 
 ### 3. 第一本期刊拒稿
 
 > **作者**：「第一本期刊以不符範圍為由拒稿。接下來呢？」
 
-三筆條目都還沒有後備鏈條，誠實的回答就是直說。另外有兩條路：
+三筆條目都還沒有登錄後備期刊，誠實的回答就是直說。另外有兩條路：
 
 - 回到第 1 步的名單。條件沒有變，另外兩本仍是候選。
-- 執行 `similar_journals.py`，但要小心解讀。以 *International Journal of Human-Computer Studies* 為目標，排第一的是 *Contemporary Educational Psychology*，因為出版社、開放近用模式與規模也計入。到第五名的 *Human-Computer Interaction*，才與這篇論文的主題相同。
+- 執行 `similar_journals.py`，但要小心解讀。以 *International Journal of Human-Computer Studies* 為目標，排第一的是 *Consciousness and Cognition*，因為研究方法、出版社、開放近用模式與規模也計入。第二名的 *Human-Computer Interaction* 才與這篇論文的主題相同。
 
-### 4. 沒有涵蓋的領域
+### 4. 只有三本期刊的領域
 
 > **作者**：「那護理期刊呢？」
 
-知識庫只有一本護理期刊，談心理社會與精神衛生護理；沒有綜合護理或護理資訊的期刊。它沒辦法為這個領域排名，而憑模型記憶列出的名單，背後沒有任何條目支持。這裡該問的是圖書館員或護理領域的同事。
+知識庫有三本護理期刊：*Journal of Advanced Nursing*、*International Journal of Nursing Studies*，以及一本談心理社會與精神衛生護理的期刊。沒有護理資訊的期刊。
+
+第一次的名單沒有帶出它們，因為描述論文時只用了科技與病歷系統的主題。再加上「Nursing Roles and Practices」與「Nursing education and management」兩個主題，前兩本就排到第 7 與第 9 名：
+
+| | Journal of Advanced Nursing | International Journal of Nursing Studies |
+|---|---|---|
+| 篇幅 | 8,000 字 | 2,000–7,000 字，不含參考文獻與表格 |
+| 投稿費 | 無 | 未登錄 |
+| 開放近用的費用 | USD 5,500 | USD 5,200 |
+| 同儕審查 | 雙向匿名 | 雙向匿名 |
+| 第一次答覆 | 5 天（中位數，2025 年） | 9 天 |
+| 訪談研究 | 接受 | 未登錄 |
+
+這是線索，不是這個領域的排名。兩本綜合護理期刊看不出還有哪些選擇，而憑模型記憶列出更長的名單，背後沒有任何條目支持。其餘的該問圖書館員或護理領域的同事。
 
 ## 重點
 
-- **預算比主題更能決定結果。** 還沒談到適不適合，零預算就已經刪掉最知名的幾個開放近用去處。
+- **預算很早就決定了結果。** 零預算刪掉 47 筆；最知名的兩本，要作者的機構有協議才留得住。
+- **用什麼主題詞，決定看得到什麼。** 加上兩個護理主題，就帶出第一次漏掉的兩本期刊。
 - **免費刊登與立即開放是兩個問題。** 訂閱制期刊可以滿足前者，卻過不了後者。
 - **空白也是資訊。** 沒有關於訪談研究的紀錄，表示作者該去看最近幾期，不表示這個方法受歡迎或不受歡迎。
-- **費用欄要自己讀。** 幣別、定價與機構協議，不是一個篩選條件能解決的。
+- **費用欄要自己讀。** 定價、機構協議與標成「unknown」的費用，不是一個篩選條件能解決的。
 
 ## 授權
 

@@ -379,7 +379,7 @@ Full policy — scope, resolution outcomes, response-time commitment — in
 
 A worked example of the skill from first question to rejection:
 
-- **[An Interview Study of a Scheduling App](use-cases/nurses-scheduling-app-interviews.md)** *(EN)* / **[繁體中文](use-cases/zh-Hant/nurses-scheduling-app-interviews.md)** — an invented paper followed through recommendation, a new open access requirement, a rejection, a comparison and a field that is not covered
+- **[An Interview Study of a Scheduling App](use-cases/nurses-scheduling-app-interviews.md)** *(EN)* / **[繁體中文](use-cases/zh-Hant/nurses-scheduling-app-interviews.md)** — an invented paper followed through recommendation, a new open access requirement, a rejection, a comparison and a field with only three journals
 
 See [`use-cases/`](use-cases/) for the contribution template and how to submit your own case study.
 
