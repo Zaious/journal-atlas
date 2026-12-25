@@ -2650,7 +2650,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com — 找到 1 則使用者投稿經驗（2015年案例：投稿→大修→接受約4個月，含具體時間軸與審稿風格描述，見 https://muchong.com/bbs/journal.php?view=detail&jid=1026）",
-    "知乎 zhihu — 找到條目提及 ISSN、中科院三區、JCR Q2、影響因子約3、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)",
+    "知乎 zhihu — 找到條目提及 ISSN、中科院三區、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)",
     "LetPub letpub.com.cn — 找到使用者標籤化統計：審稿週期「較慢，6-12週」，接受難度「較易」(https://www.letpub.com.cn/index.php?journalid=1015&page=journalapp&view=detail)",
     "fabiaoji — 搜尋主要命中的是 Robotics and Autonomous Systems（Elsevier姊妹刊，非本刊），未找到 Autonomous Robots 本刊的 fabiaoji 專頁內容，0 直接結果",
     "Reddit r/AskAcademia — site:reddit.com 搜尋 0 相關結果，未發現任何討論串"
@@ -2896,7 +2896,7 @@
    "experiential": {
     "review_time_months": "官方發布(2026上半年中位數)：首次決定約27.7天,錄用到出版約3.9天(出版社自報數據)。中文社群(小木蟲/知乎)報告分歧：知乎某頁面稱首次決定平均約28.7天、錄用後2.8天發表；另一則稱平均審核週期約2個月；小木蟲個案分享則有7天初審拒稿、也有投稿次日進審、40天收到含4位審稿人意見的案例。整體約1-2個月量級,但個案差異大。",
     "desk_reject_pct": null,
-    "acceptance_note": "小木蟲案例：一位投稿者2022年底投稿,7天內收到初審(desk)拒稿；另一案例投稿次日進入審稿流程，40天後收到修改意見(4位審稿人,意見積極,主要問題為參考文獻格式)。知乎/LetPub頁面提及該刊為JCR二區、中科院SSCI三區,2019年進SSCI,發文量從每年200篇以內於2022年激增至500+篇(反映刊物擴刊/接受量上升)。版面費(APC)小木蟲估計約人民幣1-2萬元,但未見官方確切數字來源核實。",
+    "acceptance_note": "小木蟲案例：一位投稿者2022年底投稿,7天內收到初審(desk)拒稿；另一案例投稿次日進入審稿流程，40天後收到修改意見(4位審稿人,意見積極,主要問題為參考文獻格式)。知乎/LetPub頁面提及該刊為中科院SSCI三區,2019年進SSCI,發文量從每年200篇以內於2022年激增至500+篇(反映刊物擴刊/接受量上升)。版面費(APC)小木蟲估計約人民幣1-2萬元,但未見官方確切數字來源核實。",
     "reviewer_culture": null,
     "signal_quality": 3,
     "sources": [
@@ -3048,7 +3048,7 @@
    "experiential": {
     "review_time_months": "來源不一致，區間約 1–6 個月（拒稿常較快，接受耗時較長）：LetPub 彙整平均 6.0 個月；小木虫(muchong.com)一則個案顯示初審2個月、經reject&resubmit流程後投稿到接受總計約11個月；fabiaoji.com 兩則個案：2024年案例初審近2個月後拒稿，2021年案例2天分配審稿人、1個月內拒稿。",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 聚合評分將接受難度標示為「容易」(5.1/10分)，但無具體百分比數據；fabiaoji.com 使用者評語稱其「是個好期刊」但因方向不符仍遭拒。",
+    "acceptance_note": "LetPub 聚合評分將接受難度標示為「容易」，但無具體百分比數據；fabiaoji.com 使用者評語稱其「是個好期刊」但因方向不符仍遭拒。",
     "reviewer_culture": "小木虫(muchong.com)單一投稿者描述編輯在reject & resubmit後提供具體回饋與個人化指導（\"Maybe I can help\"），並在多輪修改中密切配合直到接受——屬單一個案(n=1)，不足以代表整體審稿文化。",
     "signal_quality": 3,
     "sources": [
@@ -3319,7 +3319,7 @@
     "小木虫 muchong.com (BIOLOGICAL PSYCHIATRY 期刊點評頁 jid=1149)：僅含期刊基本資料與 2007-2009 年舊留言『審稿速度快』,無近期(2024-2026)具體經驗分享",
     "LetPub letpub.com.cn 期刊頁：提供『平均 1.0 個月』審稿速度、『28.1 週』線上發表時間、接受難度『較難』等中國作者投稿經驗彙整數據",
     "Editage 中文站 editage.cn：提供 60% 編輯部快速拒稿(5天內)、90% 總拒稿率、3位審稿人、4-5個月發表時程等具體數字",
-    "知乎 zhihu.com/p/666699992：頁面回傳 403 Forbidden,無法讀取內容,僅由搜尋結果標題得知『官方期刊,IF 10.6,1區,不要版面費』等概略資訊,未納入正式數據",
+    "知乎 zhihu.com/p/666699992：頁面回傳 403 Forbidden,無法讀取內容,僅由搜尋結果標題得知『官方期刊,…,1區,不要版面費』等概略資訊,未納入正式數據",
     "Reddit r/AskAcademia（含 site:reddit.com 搜尋）：0 筆與 Biological Psychiatry 審稿/拒稿經驗相關結果",
     "SciRev scirev.org：19 筆使用者提交的量化評論(審稿時長、輪數、報告數、滿意度評分)"
    ],
@@ -3532,7 +3532,7 @@
    },
    "cross_language_checked": [
     "小木虫 muchong.com — search surfaced only the generic submission subforum (muchong.com/f-125-1), no BJEP-specific thread found in this pass",
-    "刊鹿/deeredit.com (中文期刊經驗聚合平台) — pages for 審稿速度/接受難度/投稿經驗 exist but all quantitative fields are explicitly blank/'非官方無數據'; only confirmed facts were IF=3.6, ~67 articles/year, self-citation 2.8%, WOS Q1 / 中科院2-3區",
+    "刊鹿/deeredit.com (中文期刊經驗聚合平台) — pages for 審稿速度/接受難度/投稿經驗 exist but all quantitative fields are explicitly blank/'非官方無數據'; only confirmed facts were ~67 articles/year, self-citation 2.8%, 中科院2-3區",
     "知乎 zhihu.com — no BJEP-specific question/answer thread found; search returned only unrelated journal threads (Educational Research Review)",
     "Reddit r/AskAcademia (site:reddit.com) — 0 results for this exact journal name"
    ],
@@ -3859,7 +3859,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com — 搜尋「Business Ethics Quarterly 小木虫 投稿」僅返回SCI分區資訊網站(deeredit.com等)及一則不相關的2013年財經類期刊諮詢帖，未見BEQ專屬投稿討論串，實質0結果",
     "知乎 zhihu.com — 搜尋「Business Ethics Quarterly 审稿 知乎」未返回任何知乎專欄或問答直接討論BEQ審稿經驗，僅一則討論Journal of Business Ethics(不同期刊)的知乎專欄，BEQ本身0結果",
-    "fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字(2024:3.4, 2025:3.1, 2026:4.3)及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容",
+    "fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容",
     "LetPub letpub.com.cn — 期刊詳情頁明確顯示「同領域作者分享投稿經驗：共0條」，屬誠實0結果",
     "Reddit r/AskAcademia — 搜尋未找到任何具名討論BEQ審稿或投稿經驗的貼文，搜尋引擎僅返回維基百科及Cambridge官方頁面，0結果"
    ],
@@ -4049,7 +4049,7 @@
     ]
    },
    "experiential": {
-    "review_time_months": "SciRev aggregate (n=14 reviews): first review round averages ~2.8 months (12 weeks); total handling time to decision averages ~3.5 months; average 1.9 review rounds with 2.4 reviewer reports per round. Most recent single SciRev entry reported a faster 6-week first round. A Zhihu article surfaced in search (title '影响因子4＋，多学科，对国人友好，低预警', zhuanlan.zhihu.com/p/678173092 -- page itself returned HTTP 403 on direct fetch, so this is relayed only via the search-engine snippet, not independently verified) similarly characterized the review cycle as roughly 3-6 months.",
+    "review_time_months": "SciRev aggregate (n=14 reviews): first review round averages ~2.8 months (12 weeks); total handling time to decision averages ~3.5 months; average 1.9 review rounds with 2.4 reviewer reports per round. Most recent single SciRev entry reported a faster 6-week first round. A Zhihu article surfaced in search (title '…，多学科，对国人友好，低预警', zhuanlan.zhihu.com/p/678173092 -- page itself returned HTTP 403 on direct fetch, so this is relayed only via the search-engine snippet, not independently verified) similarly characterized the review cycle as roughly 3-6 months.",
     "desk_reject_pct": null,
     "acceptance_note": "No numeric acceptance rate is published or reported on SciRev (listed as n/a). No forum-sourced acceptance/rejection percentage found.",
     "reviewer_culture": "One SciRev reviewer comment (accepted manuscript, most recent entry) characterized the editorial team as 'excellent, responding very quickly to author inquiries' with reviewers given about one month to submit and editors issuing decisions ~2 weeks after all reviews are in. This is a single first-hand data point, not a pattern across multiple reviewers.",
@@ -4079,7 +4079,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com -- site-restricted search for 'Child Abuse Neglect 投稿' returned 0 relevant threads; forum has no discernible thread about this journal",
-    "知乎 zhihu.com -- site-restricted search returned general SSCI-journal-list articles mentioning the journal's impact factor/CAS ranking category, and one general 'friendly to Chinese authors, IF4+' style listicle (zhuanlan.zhihu.com/p/678173092) that per the search snippet cites a ~3-6 month review cycle; direct fetch of that page returned HTTP 403 so content is unverified beyond the snippet",
+    "知乎 zhihu.com -- site-restricted search returned general SSCI-journal-list articles mentioning the journal's impact factor/CAS ranking category, and one general 'friendly to Chinese authors' style listicle (zhuanlan.zhihu.com/p/678173092) that per the search snippet cites a ~3-6 month review cycle; direct fetch of that page returned HTTP 403 so content is unverified beyond the snippet",
     "fabiaoji -- no dedicated results surfaced organically in any of the queries run; treat as 0 results",
     "Reddit r/AskAcademia -- search for 'reddit AskAcademia Child Abuse & Neglect journal review' returned 0 on-topic threads"
    ],
@@ -4282,12 +4282,12 @@
    "experiential": {
     "review_time_months": "SciRev(n=3 reviews): 首輪審查平均 2.4 個月（10.3 週），總處理時間（含接受）平均 3.8 個月，即拒約 2 天，平均 2.0 輪審查。知乎文章泛稱『審稿週期約 4-5 個月』(無法追溯到具體個人投稿經驗貼，屬概括性描述非首手證言)。",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 顯示 50 位使用者評分 8.8/10，但『網友分享經驗』的審稿速度與接受率欄位為空白，無具體文字內容可摘錄。",
+    "acceptance_note": "LetPub 顯示 50 位使用者評分，但『網友分享經驗』的審稿速度與接受率欄位為空白，無具體文字內容可摘錄。",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
      "https://scirev.org/journal/clinical-psychology-review/ (SciRev, n=3 reviews)",
-     "http://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11340 (LetPub, score 8.8/10 from 50 raters, no free-text experience)",
+     "http://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11340 (LetPub, score from 50 raters, no free-text experience)",
      "https://zhuanlan.zhihu.com/p/2045498522552856909 (知乎 general listicle mentioning ~4-5 month cycle, not a first-hand submission account)"
     ]
    },
@@ -4314,7 +4314,7 @@
     "fabiaoji — 僅在搜尋結果中出現 fabiao.com 期刊資料頁連結，未含使用者投稿經驗文字，视为 0 first-hand results",
     "知乎 zhihu — 找到 1 篇泛用聽刊列表文章籠統提及『審稿週期約4-5個月』，非個人投稿第一手貼文，弱信號",
     "Reddit r/AskAcademia — site:reddit.com 搜尋 0 相關結果",
-    "LetPub — 找到期刊評分頁 (8.8/10, 50人評分) 但『網友分享經驗』審稿速度/接受率欄位為空，0 條具體文字經驗"
+    "LetPub — 找到期刊評分頁 (50人評分) 但『網友分享經驗』審稿速度/接受率欄位為空，0 條具體文字經驗"
    ],
    "issn": "0272-7358",
    "name": "Clinical Psychology Review",
@@ -4842,7 +4842,7 @@
     "sources": [
      "SciRev(1 則, 2016): https://scirev.org/reviews/collabra/",
      "policy(desk reject / streamlined review): https://online.ucpress.edu/collabra/pages/journalpolicies",
-     "中文聚合站(16週自報+APC~975USD, CAS 3區, Q1, 非第一手): https://wdcsci.com/sci/detail/15198"
+     "中文聚合站(16週自報+APC~975USD, CAS 3區, 非第一手): https://wdcsci.com/sci/detail/15198"
     ],
     "signal_quality": 2
    },
@@ -4851,7 +4851,7 @@
     "知乎 zhihu.com:未見 Collabra 專屬串;僅命中泛用『哪些 SSCI 期刊好發』問題(386583438)。0 則專屬。",
     "fabiaoji:搜尋結果未出現可用條目,0 則。",
     "Reddit r/AskAcademia:0 則第一手投稿討論;唯一命中為一篇使用 Reddit 資料的 Collabra 論文,非論壇經驗貼。",
-    "中文期刊聚合站(wdcsci / iikx / haoqikan / 學術之家):非第一手,轉述期刊自報『平均 ~16 週出版』、APC ~975 USD、中科院 3 區、Q1、SCIE/SSCI 收錄。"
+    "中文期刊聚合站(wdcsci / iikx / haoqikan / 學術之家):非第一手,轉述期刊自報『平均 ~16 週出版』、APC ~975 USD、中科院 3 區、SCIE/SSCI 收錄。"
    ],
    "blanks": [
     {
@@ -5365,7 +5365,7 @@
    "experiential": {
     "review_time_months": "SciRev aggregate (based on only 3 submitted reviews total, small sample): average total handling time ~1.7-1.9 months; average review time (first round) ~1.7-1.9 months (the two SciRev-derived pulls in this session gave slightly inconsistent 1.7/1.9 labeling for handling vs review time, both from the same page — treat as approximate, not precise); average first review round ~10.9 weeks per one query; average 1.7 review rounds; average ~2.0 reports per round.",
     "desk_reject_pct": null,
-    "acceptance_note": "No acceptance-rate or desk-reject figures found on SciRev, 科研通(ablesci), or ifabiao — those fields showed blank/\"--\" placeholders where user-submitted data would go. One Chinese aggregator note (via search snippet, unverified original source) mentioned the journal has slipped from JCR Tier 1 to Tier 2 in recent years and that editors reportedly give constructive feedback even on rejected manuscripts, but this could not be traced to a specific first-hand post to quote/verify.",
+    "acceptance_note": "No acceptance-rate or desk-reject figures found on SciRev, 科研通(ablesci), or ifabiao — those fields showed blank/\"--\" placeholders where user-submitted data would go. One Chinese aggregator note (via search snippet, unverified original source) mentioned the journal has slipped a JCR tier in recent years and that editors reportedly give constructive feedback even on rejected manuscripts, but this could not be traced to a specific first-hand post to quote/verify.",
     "reviewer_culture": null,
     "sources": [
      "https://scirev.org/journal/consciousness-and-cognition/",
@@ -5377,7 +5377,7 @@
    },
    "cross_language_checked": [
     "小木虫 muchong.com: no dedicated thread located for this journal in this pass (search surfaced only the general submission subforum, not journal-specific posts) — 0 usable results",
-    "知乎 zhihu.com: found one relevant question thread (zhihu.com/question/50893581) asking about journal tier/quartile, but WebFetch returned HTTP 403 and content could not be retrieved directly; a search-snippet paraphrase suggested the journal moved from JCR Tier 1 to Tier 2 and that editors give feedback even on rejections, but this is unverified/second-hand and not quoted as fact",
+    "知乎 zhihu.com: found one relevant question thread (zhihu.com/question/50893581) asking about journal tier/quartile, but WebFetch returned HTTP 403 and content could not be retrieved directly; a search-snippet paraphrase suggested the journal moved down a JCR tier and that editors give feedback even on rejections, but this is unverified/second-hand and not quoted as fact",
     "科研通 ablesci.com: journal page exists but the user-experience fields for review time and acceptance rate were explicitly blank (no submitted data) — 0 results",
     "ifabiao.com (Chinese SCI aggregator, used in place of/alongside fabiaoji): journal page exists but '平均审稿速度' (avg review speed) field showed '--' i.e. no data — 0 results",
     "Reddit r/AskAcademia: search did not surface any thread specifically discussing this journal — 0 results"
@@ -6009,7 +6009,7 @@
    "experiential": {
     "review_time_months": "SciRev(20 則評論彙整):首輪審稿平均 2.7 個月;接受稿總處理時間 5.3 個月;直接拒稿決定 33 天;平均 1.8 輪、2.1 份審稿報告。個別案例首輪自 1.6 週到 19.3 週不等。中文來源(LetPub/發表記/知乎):普遍 under review 3-4 個月,個案長達 16 個月(大修→大修→大修→小修→接受)。",
     "desk_reject_pct": null,
-    "acceptance_note": "無公開的官方接受率或 desk-reject 百分比(SciRev 該欄位為 n/a)。CiteScore 約 3.4-6.2、IF 約 2.5-2.7(2025-2026),中科院心理學 3 區(2023 年為 4 區)。中文社群反映:主編有預審、拒稿通知快、無版面費、對國人友善;desk reject 稀少(有作者稱『没有 desk reject』)。SciRev 個案顯示 immediate rejection 確實存在(如 10 天以『英文不達標』拒、60 天以附錄相似度拒)。",
+    "acceptance_note": "無公開的官方接受率或 desk-reject 百分比(SciRev 該欄位為 n/a)。CiteScore 約 3.4-6.2(2025-2026),中科院心理學 3 區(2023 年為 4 區)。中文社群反映:主編有預審、拒稿通知快、無版面費、對國人友善;desk reject 稀少(有作者稱『没有 desk reject』)。SciRev 個案顯示 immediate rejection 確實存在(如 10 天以『英文不達標』拒、60 天以附錄相似度拒)。",
     "reviewer_culture": "有具體來源支撐的一致觀察:(1) 速度慢是最主要抱怨——編輯處理與決定之間常有一個月延遲,審稿人『跑路/拒絕再審』導致拖延反覆出現(SciRev 多則 + 發表記中文評論『除了慢沒有任何缺點』重複三次;2026 年有多位早期研究者因 6-7 個月無決定而主動撤稿)。(2) 審稿品質參差——有審稿人『像是只略讀了文章』、方法學意見薄弱;偶有審稿人帶『隱藏議程』要求引用不相關文獻。(3) 編輯風格被中文社群描述為『相對溫和』『耐心負責』;編輯政策明訂在審稿人不可用或意見分歧時會增補新審稿人。",
     "sources": [
      "SciRev journal stats: https://scirev.org/journal/current-psychology/",
@@ -6041,7 +6041,7 @@
    ],
    "cross_language_checked": [
     "zh 小木虫/muchong: 直接站內結果 0 筆(搜尋可見但無獨立可引頁);相關訊息由 LetPub/發表记 聚合站補足",
-    "zh LetPub (letpub.com.cn): 命中 — IF 2.67、中科院心理學 3 區(2023=4 區)、SSCI、年約 1,406 篇、對國人投稿活躍;無逐案審稿時間",
+    "zh LetPub (letpub.com.cn): 命中 — 中科院心理學 3 區(2023=4 區)、SSCI、年約 1,406 篇、對國人投稿活躍;無逐案審稿時間",
     "zh 发表记 fabiaoji.com: 命中 — 逐案時間線:最快 4 個月接受、最長 16 個月多輪大修;審稿人『跑路』頻繁;編輯『相對溫和/耐心負責』;『除了慢沒缺點』重複三次",
     "zh 知乎 zhihu.com: 命中 — 定位為 SSCI 老牌綜合刊,主編預審快、無版面費、對國人友善",
     "en Reddit r/AskAcademia: 未取得 Current Psychology 專屬討論串(搜尋未回傳具體貼文);以 SciRev 英文逐案評論替代第一手英文經驗",
@@ -6103,7 +6103,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com -- 0 results found via targeted search (site:muchong.com \"Death Studies\" and general Chinese-language queries); no accessible forum threads discussing this journal specifically",
     "知乎 zhihu.com -- 0 first-hand experience posts found; only tangential mentions in aggregator list-articles (e.g. an SSCI psychology-journal roundup zhuanlan.zhihu.com/p/565115337) with no reviewer-culture or review-time detail",
-    "fabiaoji-type Chinese submission-advice sites (sfabiao.com, LetPub letpub.com.cn, peipusci.com) -- found aggregate/paid-service pages, not first-hand peer accounts. LetPub shows a crowd score (5.2/10 overall from 50 raters; speed 7.0/10, reputation 6.3/10, influence 3.9/10) but explicitly '同领域作者分享投稿经验：共0条' (0 written submission-experience entries). peipusci.com repeats the same official '58-day review cycle' figure with no independent first-hand account -- appears to be marketing content for a paid manuscript-service, treated as low-trust/no new signal.",
+    "fabiaoji-type Chinese submission-advice sites (sfabiao.com, LetPub letpub.com.cn, peipusci.com) -- found aggregate/paid-service pages, not first-hand peer accounts. LetPub shows a crowd score (50 raters) but explicitly '同领域作者分享投稿经验：共0条' (0 written submission-experience entries). peipusci.com repeats the same official '58-day review cycle' figure with no independent first-hand account -- appears to be marketing content for a paid manuscript-service, treated as low-trust/no new signal.",
     "Reddit r/AskAcademia -- 0 results found for Death Studies-specific submission/review discussion"
    ],
    "blanks": [
@@ -7457,7 +7457,7 @@
     "review_time_months": "官方審稿政策：無外審逕拒約 2 週內；送外審者編輯需於 6 週內做出建議（決審流程本身約 1.5 個月）。但 DOAJ 統計「投稿到刊出」平均為 26 週（約 6 個月），且 Daily Nous 留言（2021 前後）有作者反映「已接受一年多仍未刊出」的出版排隊延遲。兩者不矛盾：審稿快，但接受後排版/出刊有 backlog。",
     "desk_reject_pct": "約 2/3（期刊自述：約三分之二投稿在學門編輯內部審查階段即遭拒，未送外審）",
     "acceptance_note": "第三方指標網站 PJIP 標示 acceptance rate 9.06%、review speed 11 天，但方法論不透明、非期刊一手揭露，未直接採信為硬事實（見 blanks）。期刊一手資料僅揭露「送外審比例約 1/3」，未給出最終接受率數字。",
-    "reviewer_culture": "Daily Nous「Notably Good Experiences with Philosophy Journals」貼文留言區多位哲學學者稱 Ergo 為「the model journal」，讚賞其分散式學門編輯制度（審稿人具備該領域專業）、狀態全透明儀表板、投稿流程精簡；亦有人指出 3 天內收到逕拒決定的實例。同一討論串亦有人抱怨接受後出刊排隊過久。LetPub（中文學術社群）評分 3.7/5（50 人評分），但『同領域作者分享投稿經驗』欄位為 0 條，顯示中文圈缺乏第一手投稿敘事。",
+    "reviewer_culture": "Daily Nous「Notably Good Experiences with Philosophy Journals」貼文留言區多位哲學學者稱 Ergo 為「the model journal」，讚賞其分散式學門編輯制度（審稿人具備該領域專業）、狀態全透明儀表板、投稿流程精簡；亦有人指出 3 天內收到逕拒決定的實例。同一討論串亦有人抱怨接受後出刊排隊過久。LetPub（中文學術社群）有 50 人評分，但『同領域作者分享投稿經驗』欄位為 0 條，顯示中文圈缺乏第一手投稿敘事。",
     "signal_quality": 4,
     "sources": [
      "https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/",
@@ -7490,7 +7490,7 @@
    ],
    "cross_language_checked": [
     "muchong.com（小木虫）— 以「Ergo 哲学期刊 投稿 经验」檢索，僅得論壇分類頁與無關投稿經驗帖，0 筆 Ergo 專屬結果",
-    "letpub.com.cn（中文學術社群聚合站，補充小木虫類數據）— 有期刊條目（評分 3.7/5，50 人評分；審稿週期 26 週），但『同領域作者分享投稿經驗』欄位 0 條",
+    "letpub.com.cn（中文學術社群聚合站，補充小木虫類數據）— 有期刊條目（50 人評分；審稿週期 26 週），但『同領域作者分享投稿經驗』欄位 0 條",
     "zhihu.com（知乎）— 以「知乎 Ergo 哲学期刊 投稿」檢索，僅得哲學期刊總覽/清單類文章提及 Ergo 為 OA 期刊，無第一手投稿經驗回答",
     "reddit.com r/AskAcademia — 以 site:reddit.com 及一般關鍵字搜尋 Ergo 期刊投稿/審稿經驗，0 筆結果",
     "dailynous.com（英文哲學學界部落格，非題目原列但屬同類第一手英文論壇證據）— 找到多則第一手投稿經驗留言，補足英文圈證據"
@@ -7541,7 +7541,7 @@
    "experiential": {
     "review_time_months": "約 1-2 個月（4-8 週，中國作者社群回報「偏慢」但實際數字屬中等速度）",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 平台（62 筆中國作者評價匯總）標示接受難度「較易 (relatively easy)」，Speed 評分 8.3/10，Reputation 評分 7.6/10，Impact 評分 5.7/10，總分 6.7/10。SciRev 目前無任何審稿人提交評論（0 reviews, n/a）。",
+    "acceptance_note": "LetPub 平台（62 筆中國作者評價匯總）標示接受難度「較易 (relatively easy)」。SciRev 目前無任何審稿人提交評論（0 reviews, n/a）。",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -8055,7 +8055,7 @@
     "SciRev (scirev.org/journal/european-journal-of-personality/): 1 筆使用者評論,首輪審查約1.4個月,總處理時間約1.5個月,審稿品質評分5.0/5.0,審稿難度3.0/5.0(中等),結果為Accepted",
     "小木虫 muchong.com: 站內搜尋未找到 EJP 專屬投稿討論串(僅找到其他期刊如 European Journal of Operational Research 的投稿帖),0 個直接相關結果",
     "知乎 zhihu.com: WebSearch 未回傳知乎上關於此期刊的具體討論串,0 個直接相關結果",
-    "fabiao.com / sfabiao.com / haozazhi.com / fabiao.com.cn (中文期刊資料庫聚合站): 提供審稿週期粗略區間(首次決定6-9天、審稿44-64天、投稿到接受54-82天)及基本期刊資訊(創刊1987、SAGE出版、SCIE/SSCI收錄、IF 3.6),但無質性審稿文化描述,且未逐字核對原始頁面",
+    "fabiao.com / sfabiao.com / haozazhi.com / fabiao.com.cn (中文期刊資料庫聚合站): 提供審稿週期粗略區間(首次決定6-9天、審稿44-64天、投稿到接受54-82天)及基本期刊資訊(創刊1987、SAGE出版、SCIE/SSCI收錄),但無質性審稿文化描述,且未逐字核對原始頁面",
     "Reddit r/AskAcademia: site:reddit.com 搜尋 'European Journal of Personality' 回傳 0 個結果"
    ],
    "overall_signal_quality": 2,
@@ -8318,7 +8318,7 @@
     },
     {
      "field": "experiential.review_time_months",
-     "why": "SciRev page for Family Process (scirev.org/journal/family-process/) shows all fields as n/a: 'The editor has not yet provided this information', 'No reviews have yet been submitted for this journal.' A third-party aggregator (letpub.com.cn) cites review-cycle info elsewhere for other journals but the fetched Family Process letpub page did not surface quantitative review-time or desk-reject figures despite having 50 general ratings (7.1/10)."
+     "why": "SciRev page for Family Process (scirev.org/journal/family-process/) shows all fields as n/a: 'The editor has not yet provided this information', 'No reviews have yet been submitted for this journal.' A third-party aggregator (letpub.com.cn) cites review-cycle info elsewhere for other journals but the fetched Family Process letpub page did not surface quantitative review-time or desk-reject figures despite having 50 general ratings."
     },
     {
      "field": "experiential.desk_reject_pct",
@@ -8336,7 +8336,7 @@
    "cross_language_checked": [
     "muchong.com (小木虫) journal.php?jid=284 — page fetched but contained only generic portal/navigation elements, no Family Process-specific review-experience thread found",
     "zhihu.com (知乎) — search surfaced only a general SSCI family-journals list article (zhuanlan.zhihu.com/p/565849033), no dedicated discussion thread on Family Process submission experience found",
-    "letpub.com.cn (Chinese author submission-experience aggregator) — page fetched: shows Impact Factor 2.16 (2025-2026), CiteScore 4.90, LetPub rating 7.1/10 from 50 evaluations, and lists recent Chinese-author publications (e.g. diabetes distress/parent-child dyads study); no quantitative review-time or desk-reject figures were rendered in the fetched content",
+    "letpub.com.cn (Chinese author submission-experience aggregator) — page fetched: shows CiteScore 4.90, a LetPub rating from 50 evaluations, and lists recent Chinese-author publications (e.g. diabetes distress/parent-child dyads study); no quantitative review-time or desk-reject figures were rendered in the fetched content",
     "reddit.com r/AskAcademia — targeted search for \"Family Process journal reddit AskAcademia review experience\" returned 0 results"
    ],
    "experiential": {
@@ -8347,7 +8347,7 @@
     "signal_quality": 1,
     "sources": [
      "https://scirev.org/journal/family-process/ (all fields n/a, 0 reviews submitted)",
-     "https://letpub.com.cn/index.php?journalid=11850&page=journalapp&view=detail&xuanxiangk_id=2 (only aggregate rating 7.1/10 from 50 evaluations + IF/CiteScore; no timing/desk-reject numbers surfaced)"
+     "https://letpub.com.cn/index.php?journalid=11850&page=journalapp&view=detail&xuanxiangk_id=2 (only aggregate rating from 50 evaluations + IF/CiteScore; no timing/desk-reject numbers surfaced)"
     ]
    },
    "issn": "0014-7370",
@@ -8577,7 +8577,7 @@
    "experiential": {
     "review_time_months": "約 13 週（約 3 個月），來源：Frontiers 官方頁面聲稱值，經 LetPub 頁面（中國作者投稿數據彙整站，52 位評分者）交叉印證同為「13 Weeks」。SciRev 上本刊 0 筆評論，無法交叉驗證獨立第一手數字，故此數字仍以出版社/彙整站自報為主，非純第一手審稿人爆料。",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub 評分 4.1/5（52 位評分者）、速度評分 7.1/10；頁面提及「同領域作者分享投稿經驗共2條」但實際文字內容未顯示，故無法引用具體個人經驗敘述。SciRev 上「% accepted last year」「% immediately rejected last year」均顯示 n/a，無數據。",
+    "acceptance_note": "LetPub 有 52 位評分者；頁面提及「同領域作者分享投稿經驗共2條」但實際文字內容未顯示，故無法引用具體個人經驗敘述。SciRev 上「% accepted last year」「% immediately rejected last year」均顯示 n/a，無數據。",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -8607,7 +8607,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com：搜尋『Frontiers in Computer Science 审稿 期刊』，結果混入《Frontiers of Computer Science》(Higher Education Press/Springer, 不同刊物, ISSN 1673-7350) 之投稿經驗文章，與本刊（ISSN 2624-9898, Frontiers Media）無關，予以排除，未採用其內容。",
     "知乎 zhihu.com：搜尋『Frontiers in Computer Science frontiersin 期刊 审稿 经验』，主要命中 LetPub、科研通(ablesci)、iikx 等期刊資料彙整站而非知乎討論串本身；未找到知乎用戶第一手審稿經驗貼文，0 筆可用第一手內容。",
-    "LetPub（中文投稿經驗彙整站，非純論壇但含中國作者眾包評分）：確認為本刊（journalid=32287, Frontiers in Computer Science）專屬頁面，提供審稿週期13週、評分4.1/5(52人)、速度7.1/10，但頁面聲稱『2條』投稿經驗留言未實際顯示文字內容。",
+    "LetPub（中文投稿經驗彙整站，非純論壇但含中國作者眾包評分）：確認為本刊（journalid=32287, Frontiers in Computer Science）專屬頁面，提供審稿週期13週、52人評分，但頁面聲稱『2條』投稿經驗留言未實際顯示文字內容。",
     "Reddit r/AskAcademia：搜尋未返回任何本刊專屬討論串，0 results。",
     "fabiaoji：未查得任何本刊專屬中文討論內容，0 results（搜尋結果被 LetPub/xueshu 等資料站取代，非論壇原生帖）。"
    ],
@@ -10981,7 +10981,7 @@
     "sources": [
      "https://scirev.org/journal/international-journal-of-design/ (SciRev：0 reviews，各項數據皆 n/a)",
      "https://letpub.com.cn/index.php?journalid=8555&page=journalapp&view=detail (LetPub：審稿週期 >12週或約稿；錄取難度「容易」；僅1條投稿經驗分享，內文未能取得)",
-     "WebSearch 摘要 of https://zhuanlan.zhihu.com/p/103687413 及 https://www.zhihu.com/question/325329988 （原頁 403 無法直接核實，僅搜尋引擎二手摘要：稱審稿認真、速度快，IF約1.1-1.9、JCR Q3）"
+     "WebSearch 摘要 of https://zhuanlan.zhihu.com/p/103687413 及 https://www.zhihu.com/question/325329988 （原頁 403 無法直接核實，僅搜尋引擎二手摘要：稱審稿認真、速度快）"
     ]
    },
    "peer_review": {
@@ -11309,7 +11309,7 @@
    "experiential": {
     "review_time_months": "1.5-3 months (6-12 weeks) per LetPub aggregate Chinese-author reports ('较慢,6-12周'); one 小木虫 (muchong) forum post described an initial editorial decision at approximately 3 months, though that thread's content read as biomedical/informatics-flavored and may not cleanly match this journal's typical experience (lower confidence, flagged). SciRev shows zero submitted reviews for this journal (all fields n/a), so no independent Western-source corroboration exists.",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub aggregate rating (97 evaluations, overall 6.7/10; reputation 7.2, influence 5.9, speed 7.3) tags acceptance difficulty as '容易' (easy), but this is a crowd-aggregated single-word label, not a first-hand percentage. A 小木虫 forum post (uncertain topical match) described a rejection citing the journal prioritizing 'novel data and outcomes of high scientific importance' over confirmatory/incremental findings, suggesting rising selectivity amid submission growth — could not confirm this thread is specifically about IJHCI given topic mismatch.",
+    "acceptance_note": "LetPub aggregate rating (97 evaluations) tags acceptance difficulty as '容易' (easy), but this is a crowd-aggregated single-word label, not a first-hand percentage. A 小木虫 forum post (uncertain topical match) described a rejection citing the journal prioritizing 'novel data and outcomes of high scientific importance' over confirmatory/incremental findings, suggesting rising selectivity amid submission growth — could not confirm this thread is specifically about IJHCI given topic mismatch.",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -11342,7 +11342,7 @@
    ],
    "cross_language_checked": [
     "小木虫 (muchong.com) journal detail page: found one forum thread with review-time (~3 months) and a rejection rationale quote, but the thread content had a biomedical-informatics flavor that raises doubt about clean topical match to this HCI journal — flagged as lower-confidence rather than discarded",
-    "LetPub (letpub.com.cn, Chinese aggregator treated as SciRev-equivalent cross-language source): review cycle '6-12周' (slow), acceptance labeled '容易' (easy), 97 aggregated ratings, avg 6.7/10",
+    "LetPub (letpub.com.cn, Chinese aggregator treated as SciRev-equivalent cross-language source): review cycle '6-12周' (slow), acceptance labeled '容易' (easy), 97 aggregated ratings",
     "知乎 (zhihu.com): search snippets suggest China-friendly submission mix; a candidate article specifically about IJHCI (zhuanlan.zhihu.com/p/1896312573927854489) returned HTTP 403 on direct fetch, so content could not be verified beyond the search snippet",
     "fabiaoji: no results returned by search for this journal",
     "Reddit r/AskAcademia: 0 results — both a targeted site:reddit.com search and a general AskAcademia search returned no discussion threads about this journal",
@@ -12631,7 +12631,7 @@
     "小木虫 muchong.com — searched for JPCS/Journal of Abnormal Psychology submission threads: 0 specific results, only general submission subforum surfaced",
     "知乎 zhihu.com — searched for JPCS/Journal of Abnormal Psychology submission discussion: 0 specific results",
     "Reddit r/AskAcademia (site:reddit.com) — searched for JPCS review discussion: 0 results",
-    "LetPub (letpub.com.cn) — Chinese-author aggregator, journalid=44427: journal metrics (IF 3.900, CiteScore 4.50, 85 articles/yr, 50 ratings) present but '平均审稿速度' (average review speed) field was empty — no contributed author reports",
+    "LetPub (letpub.com.cn) — Chinese-author aggregator, journalid=44427: journal metrics (CiteScore 4.50, 85 articles/yr, 50 ratings) present but '平均审稿速度' (average review speed) field was empty — no contributed author reports",
     "SciRev — scirev.org/journal/journal-of-abnormal-psychology: 3 reviews found with review-time and difficulty ratings, but acceptance/rejection-rate fields marked n/a by editor"
    ],
    "overall_signal_quality": 2,
@@ -12674,7 +12674,7 @@
     ]
    },
    "experiential": {
-    "review_time_months": "SciRev(僅 4 筆評論,樣本極小)：第一輪審稿約 1.9 個月；獲接受稿件之總處理時間約 2.8 個月；即拒(desk reject)決定約 6 天。LetPub(56 位使用者評分)：『Speed』細項評分 9.4/10(相對偏快),但未提供具體週數/月數數字。",
+    "review_time_months": "SciRev(僅 4 筆評論,樣本極小)：第一輪審稿約 1.9 個月；獲接受稿件之總處理時間約 2.8 個月；即拒(desk reject)決定約 6 天。LetPub(56 位使用者評分)：『Speed』細項評分相對偏快,但未提供具體週數/月數數字。",
     "desk_reject_pct": null,
     "acceptance_note": "SciRev 與 LetPub 均未公開具體接受率數字(SciRev 頁面『% accepted last year』與『% immediately rejected last year』皆標示 n/a；LetPub『平均錄用比例』欄位僅顯示『網友分享經驗』但無實際數字)。SciRev 唯一質化回饋提到:編輯在拒稿時有說明具體原因與建設性批評,審稿流程被標記為『Excellent process』。",
     "reviewer_culture": null,
@@ -12691,7 +12691,7 @@
     },
     {
      "field": "experiential.desk_reject_pct",
-     "why": "SciRev 頁面該欄位顯示 n/a；LetPub 頁面未提供具體百分比,僅有質化的『Speed 9.4』評分,無法轉換為拒稿率數字。"
+     "why": "SciRev 頁面該欄位顯示 n/a；LetPub 頁面未提供具體百分比,僅有質化的『Speed』評分,無法轉換為拒稿率數字。"
     },
     {
      "field": "experiential.reviewer_culture",
@@ -12843,7 +12843,7 @@
     "signal_quality": 2,
     "sources": [
      "https://scirev.org/journal/journal-of-anxiety-disorders/ (僅 3 筆回報:首輪 2.0 個月、總處理 2.7 個月、審稿報告品質 4.3/5、整體處理評分 4.3/5、審稿意見難度 3.0/5、平均 1.7 輪;無接受率/退稿率數字)",
-     "https://www.letpub.com.cn/index.php?journalid=11453&page=journalapp&view=detail (LetPub 綜合評分 7.6/10,50 人評分;IF 4.84,Q1;中國作者發文量可觀,但審稿週期/退稿率欄位無具體數值填寫)"
+     "https://www.letpub.com.cn/index.php?journalid=11453&page=journalapp&view=detail (LetPub 50 人評分;中國作者發文量可觀,但審稿週期/退稿率欄位無具體數值填寫)"
     ]
    },
    "blanks": [
@@ -12865,7 +12865,7 @@
     "知乎 zhihu — 搜尋 \"知乎 Journal of Anxiety Disorders 投稿\" 僅回傳期刊介紹類文章(SSCI 期刊清單、影響因子變化),未見針對本刊審稿經驗的知乎專欄或問答帖。",
     "fabiaoji — 未執行到有效搜尋(工具搜尋未回傳 fabiaoji.net 專屬結果,列為 0 results)。",
     "Reddit r/AskAcademia — 搜尋 \"reddit AskAcademia Journal of Anxiety Disorders review\" 僅回傳 Wikipedia 與臨床研究論文連結,0 筆 Reddit 討論結果。",
-    "LetPub — 有效取得:綜合評分 7.6/10(50人評分)、IF 4.84 Q1、中國作者發文量顯著,但審稿速度/錄用比例欄位本身未填具體數字(視為部分信號)。",
+    "LetPub — 有效取得:綜合評分(50人評分)、中國作者發文量顯著,但審稿速度/錄用比例欄位本身未填具體數字(視為部分信號)。",
     "SciRev — 有效取得:n=3 篇審稿人回報,首輪 2.0 個月、總處理 2.7 個月、品質評分 4.3/5,含 1 則質化留言。"
    ],
    "sensitive_topics_note": "本刊主題(焦慮症、創傷後壓力症、強迫症等）屬臨床/心理衛生領域,審稿與發表過程本身不涉及需要「嚴肅語氣」處理的政治或災難敏感內容,故本報告未特別調整敘事語氣;唯提醒使用者:期刊內容涉及精神健康臨床族群,若後續產出面向作者/讀者的文案,應留意避免污名化用語。",
@@ -13183,7 +13183,7 @@
    ],
    "cross_language_checked": [
     "SciRev (scirev.org): 抓到具體數字 — n=5 reviews, 第一輪審稿4.6個月, 總處理5.3個月, 品質評分2.8/5, 整體體驗2.2/5, 難度3.7/5",
-    "小木虫/fabiaoji/letpub (letpub.com.cn): 找到期刊基本資料(IF 2.3, JCR Q3, 中科院心理學3區)但『平均審稿速度』『平均錄用比例』欄位使用者未填寫任何數字 — 0 條具體審稿經驗分享",
+    "小木虫/fabiaoji/letpub (letpub.com.cn): 找到期刊基本資料(中科院心理學3區)但『平均審稿速度』『平均錄用比例』欄位使用者未填寫任何數字 — 0 條具體審稿經驗分享",
     "知乎 (zhihu.com): 搜尋到疑似相關文章(SSCI期刊清單、好發期刊清單)但兩篇候選文章 zhuanlan.zhihu.com/p/245047433 與 p/372192664 皆回傳 HTTP 403,無法確認是否提及本刊或讀取內容 — 0 可用結果",
     "Reddit r/AskAcademia: 站內搜尋「Journal of Applied Social Psychology」review 無任何結果 — 0 results",
     "PTT: 未搜尋(此刊非台灣本地/中文社群常見討論主題,且已有小木虫/知乎管道涵蓋中文圈,判斷邊際效益低,故未執行)"
@@ -13720,7 +13720,7 @@
     ]
    },
    "experiential": {
-    "acceptance_note": "LetPub 網友評分(50人):聲譽 7.6、影響力 5.3、速度 9.4(滿分10,速度偏快)。網友分享『平均錄取比例』標示為『較難』;唯一可見具體留言(2016年,近期更新於2024)稱『比較容易，審稿也挺快的，不錯！』。SciRev 僅2筆評論,其一為『編輯與3位審稿人中2位表現優異』但1位審稿人拖延且審查草率後退出,最終『Accepted』,整體流程評4/5→3/5(good process)。",
+    "acceptance_note": "LetPub 網友評分(50人):速度偏快。網友分享『平均錄取比例』標示為『較難』;唯一可見具體留言(2016年,近期更新於2024)稱『比較容易，審稿也挺快的，不錯！』。SciRev 僅2筆評論,其一為『編輯與3位審稿人中2位表現優異』但1位審稿人拖延且審查草率後退出,最終『Accepted』,整體流程評4/5→3/5(good process)。",
     "desk_reject_pct": null,
     "review_time_months": "來源不一:SciRev(僅2筆)顯示首輪審查約3.8個月、總處理時間約7.1個月(最新一筆為23.4週);LetPub 網友經驗匯總則稱『一般3-8週』。兩者差距大且樣本量都極小,故不宜取單一數字。",
     "reviewer_culture": null,
@@ -13750,7 +13750,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com: 搜尋 ISSN 0898-929X 及刊名關鍵字未命中本刊專屬點評頁(命中的 jid=8372 頁面經核實為同名而不同刊的英國期刊 Cognitive Neuroscience, ISSN 1758-8928, 0人參與點評, 已排除不採用)",
-    "LetPub letpub.com.cn: 命中本刊專屬頁面,有50人評分(聲譽7.6/影響力5.3/速度9.4)、16則投稿經驗留言(僅1則可見全文,其餘需登入)、審稿速度『一般3-8週』、錄取比例『較難』、近期中國學者發文4篇列表",
+    "LetPub letpub.com.cn: 命中本刊專屬頁面,有50人評分、16則投稿經驗留言(僅1則可見全文,其餘需登入)、審稿速度『一般3-8週』、錄取比例『較難』、近期中國學者發文4篇列表",
     "知乎 zhihu.com: 搜尋『Journal of Cognitive Neuroscience 知乎 投稿』僅得刊物介紹類文章與期刊分區列表,無具體審稿/投稿經驗貼文 (0 first-hand results)",
     "Reddit r/AskAcademia: 搜尋未返回任何相關討論串 (0 results)",
     "eshukan.com 萬維書刊網: 命中頁面但遭滑動拼圖驗證碼阻擋,無法讀取內容 (blocked, not accessed)"
@@ -15082,7 +15082,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com:命中 1 筆完整審稿時間軸(2/24投稿→7/6拒)+評語『送審前周期太長,進審後很快』",
-    "fabiaoji/LetPub:存在 5 條投稿經驗但內文未能擷取,僅取得 IF 3.68 / CiteScore 7.10 / 心理學2區 Q1 等指標",
+    "fabiaoji/LetPub:存在 5 條投稿經驗但內文未能擷取,僅取得 CiteScore 7.10 / 心理學2區等指標",
     "知乎 zhihu:無直接主題串;經由中文彙整站得經濟學稿件 4 輪/15 月與『寫作把關嚴』之敘述",
     "Reddit r/AskAcademia:針對本刊 0 則相關討論(0 results)"
    ],
@@ -16203,7 +16203,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com:搜尋 JRP 投稿/審稿經驗,僅得論壇版面索引,0 則本刊第一手投稿討論串。",
-    "爱科学 iikx.com:期刊目錄頁,列 IF 3.4/中科院2區/ISSN,『投稿經驗分享』欄位為空,0 則經驗。",
+    "爱科学 iikx.com:期刊目錄頁,列中科院2區/ISSN,『投稿經驗分享』欄位為空,0 則經驗。",
     "fabiao.com.cn:期刊目錄頁,列年發文量約68、一年6期,無審稿週期/錄用率,0 則第一手經驗。",
     "知乎 zhihu:0 則 JRP 專屬投稿/審稿討論(結果多為 JPSP 等鄰近期刊)。",
     "Reddit r/AskAcademia:0 則 JRP 專屬投稿經驗(結果多指向 JPSP/Journal of Personality)。"
@@ -18131,7 +18131,7 @@
    "cross_language_checked": [
     "小木蟲 muchong.com: 搜尋 'Mindfulness 期刊 正念' 未找到該期刊專屬討論串,0 直接命中",
     "知乎 zhihu: 搜尋 'Mindfulness 期刊 投稿 審稿週期' 未找到該期刊專屬文章,僅一般性審稿週期文章,0 直接命中",
-    "fabiaoji/sfabiao.com: 找到期刊頁面 (sfabiao.com/sci/18688527/) 但僅含期刊基本資料(影響因子4.1、年刊12期),無審稿時間/退稿率/審稿人評語等一手經驗資料",
+    "fabiaoji/sfabiao.com: 找到期刊頁面 (sfabiao.com/sci/18688527/) 但僅含期刊基本資料(年刊12期),無審稿時間/退稿率/審稿人評語等一手經驗資料",
     "Reddit r/AskAcademia: 搜尋 'site:reddit.com Mindfulness journal Springer submitted review' 0 直接命中,僅返回學術文獻資料庫結果"
    ],
    "overall_signal_quality": 3,
@@ -18191,7 +18191,7 @@
    },
    "cross_language_checked": [
     "小木虫 muchong.com: 有多筆相關討論串(t-3357264, t-5654182, 期刊點評頁jid=6040),涵蓋審稿速度分歧、桌拒個案、編輯溝通延遲、'不建議忙碌者投稿'評語",
-    "知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區/JCR Q3/影響因子2.1+),及LaTeX模板討論串,未見詳細審稿經驗長文",
+    "知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區),及LaTeX模板討論串,未見詳細審稿經驗長文",
     "fabiaoji: 未執行獨立查詢(WebSearch未返回該站專屬結果,受限於搜尋引擎覆蓋),此來源留白",
     "Reddit r/AskAcademia: site:reddit.com 搜尋 0 筆相關結果,確認無可用討論"
    ],
@@ -19686,7 +19686,7 @@
     ]
    },
    "experiential": {
-    "review_time_months": "SciRev(僅3筆評論，樣本極小): 第一輪審稿平均 6.9 週(約1.6個月)，總處理時間(含接受案例) 2.1個月，平均審稿輪數 1.0輪，平均2.0份審稿報告。LetPub(中國作者社群評分)：速度評分 7.0/10（50人評分），未附具體週數。兩來源方向一致（偏快），但樣本量都很小。",
+    "review_time_months": "SciRev(僅3筆評論，樣本極小): 第一輪審稿平均 6.9 週(約1.6個月)，總處理時間(含接受案例) 2.1個月，平均審稿輪數 1.0輪，平均2.0份審稿報告。LetPub(中國作者社群評分)：速度評分（50人評分），未附具體週數。兩來源方向一致（偏快），但樣本量都很小。",
     "desk_reject_pct": null,
     "acceptance_note": "SciRev 樣本(3筆)中至少1筆最終被拒（「審稿意見具攻擊性但編輯優秀」的評論）；未找到可靠的整體接受率或退稿率數字。曾見網路二手來源聲稱「4%接受率」，但無法在原始頁面(Editage/manusights)驗證出處，故不採用、視為不可信。",
     "reviewer_culture": "SciRev 單一評論提及：Associate Editor 表現優異，但審稿人意見「aggressive without constructive suggestions」（積極/嚴厲但缺乏建設性）——樣本僅1筆，不足以代表整體文化。小木虫、知乎、Reddit r/AskAcademia 均未搜到針對本刊的專門討論串。",
@@ -19723,7 +19723,7 @@
     "小木虫 muchong.com：搜尋未命中本刊專屬討論串，僅命中通用「論文投稿」板塊入口，0筆針對Personnel Psychology的第一手心得",
     "fabiaoji.com：出現 Journal of Personnel Psychology（易與本刊 Personnel Psychology 混淆的姊妹/相似名稱期刊，Hogrefe出版）頁面，非本刊，未採用",
     "知乎 zhihu.com：搜尋未命中針對本刊的專屬投稿經驗文章，僅有心理學期刊總論文章提及列表",
-    "LetPub (中國學術社群，功能類似小木虫)：命中本刊專屬頁面，取得 7.2/10 總評分(50人)、聲譽8.7、速度7.0，以及近期中國學者發表清單，視為有效中文社群信號",
+    "LetPub (中國學術社群，功能類似小木虫)：命中本刊專屬頁面，取得50人的評分，以及近期中國學者發表清單，視為有效中文社群信號",
     "Reddit r/AskAcademia：搜尋未命中任何討論本刊的貼文，0 results"
    ],
    "overall_signal_quality": 2,
@@ -19924,7 +19924,7 @@
     "reviewer_culture": null,
     "signal_quality": 0,
     "sources": [
-     "https://scirev.org/journal/philosophical-investigations/ — CHECKED BUT MISMATCHED: this SciRev page title reads 'Philosophical Investigations' but its 'About' text describes a different journal (Journal of Philosophical Investigations, University of Tabriz, Iran, est. 2007) — NOT the Wiley/British Wittgenstein Society journal (ISSN 0190-0536). Its numeric stats (88% accepted, 77% immediately rejected, IF 77.00) belong to that other journal and are discarded as not applicable. It also explicitly states 'No reviews have yet been submitted for this journal.'"
+     "https://scirev.org/journal/philosophical-investigations/ — CHECKED BUT MISMATCHED: this SciRev page title reads 'Philosophical Investigations' but its 'About' text describes a different journal (Journal of Philosophical Investigations, University of Tabriz, Iran, est. 2007) — NOT the Wiley/British Wittgenstein Society journal (ISSN 0190-0536). Its numeric stats (88% accepted, 77% immediately rejected) belong to that other journal and are discarded as not applicable. It also explicitly states 'No reviews have yet been submitted for this journal.'"
     ]
    },
    "cross_language_checked": [
@@ -20018,7 +20018,7 @@
     },
     {
      "field": "experiential.review_time_months",
-     "why": "SciRev 頁面存在但 0 則評論提交，所有指標顯示 'n/a'；Reddit r/AskAcademia 搜尋 0 筆相關結果；小木虫 muchong.com 搜尋無期刊專屬討論；知乎搜尋僅得中文核心期刊（《哲学研究》《哲学进展》）的通用投稿建議，與本刊無關；fabiaoji/fabiao.com.cn 找到一篇本 ISSN 專屬頁面，但內容評估為高度模板化 SEO 文章（選題、文獻回顧、寫作要求等通用建議），且不同片段對 impact factor 的數字互相矛盾（0.5 vs 3.6），無具體審稿時長數據，判定不可信。"
+     "why": "SciRev 頁面存在但 0 則評論提交，所有指標顯示 'n/a'；Reddit r/AskAcademia 搜尋 0 筆相關結果；小木虫 muchong.com 搜尋無期刊專屬討論；知乎搜尋僅得中文核心期刊（《哲学研究》《哲学进展》）的通用投稿建議，與本刊無關；fabiaoji/fabiao.com.cn 找到一篇本 ISSN 專屬頁面，但內容評估為高度模板化 SEO 文章（選題、文獻回顧、寫作要求等通用建議），且不同片段對 impact factor 的數字互相矛盾，無具體審稿時長數據，判定不可信。"
     },
     {
      "field": "experiential.desk_reject_pct",
@@ -20036,7 +20036,7 @@
    "cross_language_checked": [
     "SciRev (scirev.org/journal/philosophical-papers/) — 0 則評論提交；所有量化欄位（首輪審稿時長、總處理時間、立即拒絕決定時間、接受率、平均審稿報告數）皆為 'n/a'；平台註明編輯尚未填寫期刊 aims/scope 資訊",
     "小木虫 muchong.com — WebSearch 查詢『\"Philosophical Papers\" 期刊 投稿 審稿 小木虫』回傳 0 筆與本刊相關結果（僅出現英文/中文其他哲學期刊投稿指南，未涉及 muchong.com 實際內容）",
-    "fabiaoji/fabiao.com.cn — 找到一篇專屬本 ISSN 的頁面 (fabiao.com.cn/sci/05568641/48.html)；評估為高度模板化 SEO 投稿建議文（選題、文獻回顧、寫作要求等），impact factor 數字自相矛盾（0.5 對 3.6），無具體審稿時長/接受率/退稿率數據，判定對 experiential 事實不可信",
+    "fabiaoji/fabiao.com.cn — 找到一篇專屬本 ISSN 的頁面 (fabiao.com.cn/sci/05568641/48.html)；評估為高度模板化 SEO 投稿建議文（選題、文獻回顧、寫作要求等），impact factor 數字自相矛盾，無具體審稿時長/接受率/退稿率數據，判定對 experiential 事實不可信",
     "知乎 zhihu.com — WebSearch 查詢『期刊名 + 知乎 + 投稿』僅回傳中文核心期刊（《哲学研究》《哲学进展》）通用討論與期刊列表整理文，未見任何針對本刊（T&F Philosophical Papers）的第一手貼文",
     "Reddit r/AskAcademia — WebSearch 查詢『期刊名 + reddit + AskAcademia + review time/acceptance』回傳 0 筆結果"
    ],
@@ -21704,7 +21704,7 @@
    "cross_language_checked": [
     "小木虫(muchong.com): 搜尋「Professional Psychology Research and Practice 审稿」未返回本刊相關討論串",
     "知乎(zhihu): 搜尋「Professional Psychology Research and Practice 投稿」與「知乎 投稿」查詢僅返回期刊基本資料頁與其他期刊(如Frontiers in Psychology)投稿攻略,無本刊第一手投稿心得",
-    "LetPub(letpub.com.cn) 投稿經驗分享區: 該刊「同領域作者分享投稿經驗」欄位顯示0條(共0条),僅提供期刊速度評分7.0/10、去年發文52篇,無審稿週期/退稿率細節",
+    "LetPub(letpub.com.cn) 投稿經驗分享區: 該刊「同領域作者分享投稿經驗」欄位顯示0條(共0条),僅提供期刊速度評分、去年發文52篇,無審稿週期/退稿率細節",
     "Reddit r/AskAcademia: 搜尋「Professional Psychology: Research and Practice review」無返回結果",
     "SciRev: 僅1筆評論,提供審查時長與流程評分(見 experiential 欄位)"
    ],
@@ -21897,7 +21897,7 @@
     ]
    },
    "experiential": {
-    "review_time_months": "~3-8 weeks (approx. 0.7-2 months) per Chinese author self-reports aggregated on LetPub, rated 'fast' 9.7/10 by respondents",
+    "review_time_months": "~3-8 weeks (approx. 0.7-2 months) per Chinese author self-reports aggregated on LetPub, rated 'fast' by respondents",
     "desk_reject_pct": null,
     "acceptance_note": "LetPub Chinese-author aggregate describes acceptance as '容易' (relatively easy/favorable), but this is a small, self-selected sample with no numeric acceptance rate given and no listed recent Chinese-author publications in the same database entry, so treat as low-confidence directional signal only.",
     "reviewer_culture": null,
@@ -21909,7 +21909,7 @@
    },
    "cross_language_checked": [
     "小木虫 muchong.com — searched '\"Psychiatric Services\" 小木虫 投稿 审稿'; no dedicated muchong thread surfaced in results, only a LetPub listing page and generic muchong forum index pages — effectively 0 usable results from muchong itself",
-    "LetPub (letpub.com.cn, Chinese SCI-submission aggregator) — YIELDED DATA: IF 3.09, 2区, review cycle '3-8 weeks' rated fast 9.7/10, acceptance described as '容易' (easy), ~147 articles/year, no OA",
+    "LetPub (letpub.com.cn, Chinese SCI-submission aggregator) — YIELDED DATA: 2区, review cycle '3-8 weeks' rated fast, acceptance described as '容易' (easy), ~147 articles/year, no OA",
     "知乎 zhihu — not separately queried beyond general searches; no zhihu-specific result appeared in any search performed, 0 results",
     "fabiaoji (ifabiao.com) — appeared only as an unrelated journal listing (Journal of Psychosocial Nursing) in search results, 0 results specific to Psychiatric Services",
     "Reddit r/AskAcademia — searched directly; 'No links found' / no relevant Reddit thread surfaced, 0 results",
@@ -22482,7 +22482,7 @@
    "cross_language_checked": [
     "小木蟲 muchong.com — 站內搜尋(透過WebSearch)未取得任何本刊相關討論串,0 results",
     "知乎 zhihu — 搜尋未直接取得知乎內容,僅取得中文期刊資訊聚合站(好投稿/首發表等)之期刊基本指標頁,無投審稿經驗文",
-    "好投稿 haotougao.com 本刊頁面 — 僅含 Impact Factor(2.8)、CiteScore(7.5)、分區(中科院三區、JCR Q2)等量化指標,查無審稿時間/接受率/審稿人評論",
+    "好投稿 haotougao.com 本刊頁面 — 僅含 CiteScore(7.5)、Impact Factor、分區(中科院三區)等量化指標,查無審稿時間/接受率/審稿人評論",
     "Reddit r/AskAcademia — 搜尋未取得任何針對本刊的討論串,0 results"
    ],
    "overall_signal_quality": 2,
@@ -22671,7 +22671,7 @@
     }
    ],
    "cross_language_checked": [
-    "小木虫/学术之家/爱科学/haofabiao aggregator search: no dedicated 小木虫论坛 forum thread found, but Chinese SCI-aggregator sites (xueshu.com, iikx.com, haofabiao.com) yielded consistent metadata: bimonthly, IF~3.1-3.4, JCR Q1, CAS 分区2, review speed '4-8周(约9周)', not on any warning list.",
+    "小木虫/学术之家/爱科学/haofabiao aggregator search: no dedicated 小木虫论坛 forum thread found, but Chinese SCI-aggregator sites (xueshu.com, iikx.com, haofabiao.com) yielded consistent metadata: bimonthly, CAS 分区2, review speed '4-8周(约9周)', not on any warning list.",
     "知乎 (Zhihu): targeted search returned no direct Zhihu discussion thread specifically about this journal's review process; only the same Chinese aggregator sites resurfaced.",
     "LetPub (fabiao/期刊投稿经验分享, closest Chinese analog to 小木虫 experience-sharing): journalid=7005 page fetched directly — crowd tag '偏慢,4-8周' for speed, '较易' (relatively easy) for average acceptance ratio; page states 6 peer experience-share comments exist but individual comment text was not rendered in the fetch, so no verbatim quotes captured; submission tracker showed 7 users 'considering' but 0 confirmed submitted/published at time of check.",
     "Reddit r/AskAcademia: WebSearch for site-specific query returned 0 relevant results — no thread mentioning this journal by name."
@@ -22896,7 +22896,7 @@
     "source_url": "https://journals.sagepub.com/doi/10.1177/25152459211019948"
    },
    "positioning": {
-    "accepts_now": "季刊(每年3月起四期),APA Division 29(心理治療促進學會)官方期刊。近期徵稿方向為:理論紮根且與臨床實務相關的投稿、以實證資料支持的實務相關文章、涵蓋多元方法論的實徵研究、新興/創新概念、具爭議性或臨床相關議題的討論,強調須與既有研究對話並支持證據本位論述。開放各種理論與臨床取向(不限單一學派)。Impact factor 3.3(五年期3.9),Clinical Psychology類排名38/184。",
+    "accepts_now": "季刊(每年3月起四期),APA Division 29(心理治療促進學會)官方期刊。近期徵稿方向為:理論紮根且與臨床實務相關的投稿、以實證資料支持的實務相關文章、涵蓋多元方法論的實徵研究、新興/創新概念、具爭議性或臨床相關議題的討論,強調須與既有研究對話並支持證據本位論述。開放各種理論與臨床取向(不限單一學派)。",
     "framing_required": "投稿須以實證證據支撐(empirical evidence),即使是理論性投稿也須與現有研究文獻對話,而非純意見/未經檢驗的臨床主張。",
     "methods_welcome": [
      "理論紮根之實務導向論述(theoretically grounded-practice oriented contributions)",
@@ -23251,7 +23251,7 @@
     "知乎 zhihu (Chinese): 0 results — 無此期刊投稿經驗貼文",
     "fabiaoji / 发表ji (Chinese): 0 results — 無此期刊條目或討論",
     "Reddit r/AskAcademia (English): 0 results — 無相關投稿經驗討論",
-    "第三方聚合站 (Editage/Researcher.Life/Resurchify): 有指標數據 (CiteScore 4.7, SNIP 1.64, IF≈4.4, Q1/Q2) 但無 first-hand 審稿經驗;所列『3-4 週審稿』為通用樣板文字非期刊專屬,故不採計"
+    "第三方聚合站 (Editage/Researcher.Life/Resurchify): 有指標數據 (CiteScore 4.7, SNIP 1.64) 但無 first-hand 審稿經驗;所列『3-4 週審稿』為通用樣板文字非期刊專屬,故不採計"
    ],
    "blanks": [
     {
@@ -24014,7 +24014,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com: 站內搜尋未命中SCAN期刊專屬投審稿討論串,僅命中站內其他期刊(如Nature Communications審稿人心得)的無關結果 — 0 relevant results",
-    "知乎 zhihu.com: 命中一篇《怎樣發表學術論文:SOCIAL COGNITIVE AND AFFECTIVE NEUROSCIENCE》(zhuanlan.zhihu.com/p/643130626),但WebFetch被知乎回傳HTTP 403無法取得原文內容,僅能從Google摘要得知該文存在及IF=3.5等基本資訊,未能提取具體審稿時效/desk-reject等一手數據",
+    "知乎 zhihu.com: 命中一篇《怎樣發表學術論文:SOCIAL COGNITIVE AND AFFECTIVE NEUROSCIENCE》(zhuanlan.zhihu.com/p/643130626),但WebFetch被知乎回傳HTTP 403無法取得原文內容,僅能從Google摘要得知該文存在及基本資訊,未能提取具體審稿時效/desk-reject等一手數據",
     "fabiaoji (发表吧): 未執行獨立查詢(綜合搜尋詞未命中任何fabiaoji網域結果,判定與小木虫查詢結果重疊為0 results)",
     "Reddit r/AskAcademia: WebSearch 0 results — 查無任何Reddit討論串提及此期刊"
    ],
@@ -24204,7 +24204,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com — 站內搜尋(site:muchong.com Social Psychology Quarterly)0 相關結果,僅返回不相關的一般心理學文獻",
-    "知乎 zhihu — 找到 SSCI 期刊清單提及 SPQ 分區資訊(Q3,近三年 IF 約 2.1-2.7,資料年份不詳可能已過時),但無投稿/審稿經驗第一手貼文",
+    "知乎 zhihu — 找到 SSCI 期刊清單提及 SPQ 分區資訊(資料年份不詳可能已過時),但無投稿/審稿經驗第一手貼文",
     "fabiaoji.com — 站內未見 SPQ 專屬頁面(僅檢索到同類期刊如 Asian Journal of Social Psychology 的頁面),0 相關結果",
     "wdcsci.com — 找到 SPQ 投稿經驗分享頁面標題,但未能取得頁面具體量化內容",
     "editage.cn — 有 SPQ 投稿指南概覽文章,但為約2015年資料,缺乏審稿時長/拒稿率量化數據,僅重複官網基本資訊",
@@ -24747,7 +24747,7 @@
    "experiential": {
     "review_time_months": "~1.5-3 months (6-12 weeks per LetPub Chinese-author aggregation, 50 user reviews); SciRev has 0 reviews (no data)",
     "desk_reject_pct": null,
-    "acceptance_note": "LetPub Chinese-author aggregate (50 ratings) describes acceptance as \"容易\" (easy); overall LetPub composite score 4.9/10 with sub-scores Reputation 6.1, Influence 3.4, Speed 7.0. This is a soft/aggregate crowd rating, not a stated numeric acceptance or desk-reject rate.",
+    "acceptance_note": "LetPub Chinese-author aggregate (50 ratings) describes acceptance as \"容易\" (easy); LetPub also shows a composite score. This is a soft/aggregate crowd rating, not a stated numeric acceptance or desk-reject rate.",
     "reviewer_culture": null,
     "signal_quality": 2,
     "sources": [
@@ -24780,7 +24780,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com (jid=393): only one stale user entry from 2012, no substantive review-time/acceptance data - effectively 0 usable results",
-    "LetPub (Chinese, letpub.com.cn): usable data found - 50 aggregated user submissions giving review speed '6-12周' (6-12 weeks, rated 'slow'), acceptance rated '容易' (easy), composite score 4.9/10",
+    "LetPub (Chinese, letpub.com.cn): usable data found - 50 aggregated user submissions giving review speed '6-12周' (6-12 weeks, rated 'slow'), acceptance rated '容易' (easy)",
     "知乎 zhihu: not separately queried beyond general web search; no zhihu-specific thread on this journal surfaced in results",
     "Reddit r/AskAcademia: general web search returned no threads mentioning 'American Biology Teacher' journal - 0 results",
     "SciRev (not Chinese, but query-time crowd source per work order): 0 reviews submitted, all fields n/a"
@@ -24857,7 +24857,7 @@
     "SciRev (scirev.org/journal/american-journal-of-psychology/) — 0 reviews submitted, all metrics n/a",
     "小木虫 muchong.com — 搜尋『\"American Journal of Psychology\" 小木虫』未命中任何該論壇專文討論",
     "知乎 zhihu.com — 搜尋『\"American Journal of Psychology\" 知乎 投稿』僅命中該刊出現於SSCI期刊彙總清單、中科院分區問答頁，無具體投稿經驗分享文章",
-    "fabiaoji.com / hfabiao.com / fabiao.com.cn（中文期刊資訊鏡像站）— 僅提供影響因子、分區(中科院4區/JCR Q4)等制式資料，無審稿週期、拒稿率或投稿心得內容",
+    "fabiaoji.com / hfabiao.com / fabiao.com.cn（中文期刊資訊鏡像站）— 僅提供影響因子、分區(中科院4區)等制式資料，無審稿週期、拒稿率或投稿心得內容",
     "Reddit r/AskAcademia — 搜尋『\"American Journal of Psychology\" reddit r/AskAcademia review』無任何結果"
    ],
    "overall_signal_quality": 1,
@@ -24936,7 +24936,7 @@
     "muchong.com (小木蟲): search surfaced only the general '论文投稿' board listing page, no BJPS-specific thread found - 0 first-hand results",
     "zhihu.com (知乎): search surfaced only generic 'how to submit to philosophy journals' articles and journal-directory list posts; one hit contained a mismatched/incorrect ISSN and submission URL for what appears to be a different journal and was discarded - 0 usable first-hand results",
     "reddit.com r/AskAcademia: search returned no journal-specific threads - 0 results",
-    "letpub.com.cn (Chinese SCI-journal aggregator, cross-checked as closest Chinese first-hand-experience proxy beyond the mandated list): returned quantitative review-speed (>12 weeks) and a rating (7.1/10) but explicitly disclosed 0 shared author submission experiences underlying its qualitative 'easy acceptance' label",
+    "letpub.com.cn (Chinese SCI-journal aggregator, cross-checked as closest Chinese first-hand-experience proxy beyond the mandated list): returned quantitative review-speed (>12 weeks) and a rating but explicitly disclosed 0 shared author submission experiences underlying its qualitative 'easy acceptance' label",
     "SciRev: yielded quantitative first-round (~3.1 mo) and total (~4.7 mo) review times and avg. 2.5 review reports, though two separate extractions of the same page gave slightly inconsistent first-round figures (3.1 mo vs. ~4.1 mo/18 weeks)"
    ],
    "overall_signal_quality": 2,
@@ -25685,7 +25685,7 @@
     },
     {
      "field": "experiential.review_time_months, desk_reject_pct, acceptance_note, reviewer_culture",
-     "why": "SciRev 查無此刊條目（0 reviews）；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 跨語言搜尋均無任何第一手投稿經驗討論——此為小眾人文哲學季刊（IF 0.21, SJR 0.149, 每年僅出四期少量文章），投稿人基數小，論壇討論量近乎不存在，非查證疏漏。"
+     "why": "SciRev 查無此刊條目（0 reviews）；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 跨語言搜尋均無任何第一手投稿經驗討論——此為小眾人文哲學季刊（SJR 0.149, 每年僅出四期少量文章），投稿人基數小，論壇討論量近乎不存在，非查證疏漏。"
     }
    ],
    "overall_signal_quality": 1,
@@ -26545,7 +26545,7 @@
     "知乎 zhihu.com — searched \"知乎 Psychological Record 期刊 审稿 行为分析\"; 0 relevant results (only articles about Psychological Review, Psychological Bulletin, Annual Review of Psychology, etc. surfaced)",
     "Reddit r/AskAcademia — site:reddit.com search for \"Psychological Record\" journal; 0 results",
     "SciRev (English, query-time review-experience aggregator) — direct page fetch confirms 'No reviews have yet been submitted for this journal', 0 data points",
-    "iikx.com 爱科学 (Chinese SCI-journal database) — page has a submission-experience-sharing section but it is empty; only citation metrics (IF 1.1/Q3, 分区 心理学4区) were present, no review-time/acceptance data"
+    "iikx.com 爱科学 (Chinese SCI-journal database) — page has a submission-experience-sharing section but it is empty; only citation metrics (分区 心理学4区) were present, no review-time/acceptance data"
    ],
    "sensitive_topics_note": null,
    "overall_signal_quality": 1,
@@ -26746,7 +26746,7 @@
     "sources": [
      "https://apasurvey.philx.org/journals/1031 (APA Journal Survey Project, crowdsourced first-hand submission data, n=99)",
      "https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/ (first-hand author comments, English-language academic community)",
-     "https://onlinelibrary.wiley.com/journal/20416962 (publisher-reported official metrics: 12% acceptance rate, 69-day median first decision, CiteScore 1.4, Journal Impact Factor 0.6)"
+     "https://onlinelibrary.wiley.com/journal/20416962 (publisher-reported official metrics: 12% acceptance rate, 69-day median first decision, CiteScore 1.4)"
     ]
    },
    "blanks": [
@@ -27342,7 +27342,7 @@
    "cross_language_checked": [
     "小木虫 muchong.com — 未直接搜到小木虫論壇原生討論串(搜尋結果導向科研通/LetPub/知乎等其他中文平台,視為同層級中文社群來源替代)",
     "科研通 ablesci.com — 有結果:審稿速度『較慢,6-12週』、『多是約稿』",
-    "LetPub — 有結果:速度評分7.0/10,綜合評分9.3/10,審稿週期6-12週,聲譽10.0",
+    "LetPub — 有結果:有評分,審稿週期6-12週",
     "知乎 zhihu — 有結果(zhuanlan.zhihu.com/p/572652434):期刊介紹+審稿速度6-12週+多為邀稿,無具體審稿人風格描述",
     "Reddit r/AskAcademia — 0 results,未找到任何相關討論串"
    ],
@@ -27661,7 +27661,7 @@
     },
     {
      "field": "reviewer_culture",
-     "why": "No first-hand forum post (小木虫/知乎/Reddit r/AskAcademia) describing actual reviewer tone, comment style, or revision-round count was found. Zhihu surfaced two article titles that looked possibly relevant ('Springer旗下綜合類期刊！國人友好...1個月可錄', '影響因子為4+，中科院3區，國人發文佔比較高') but WebFetch was blocked with HTTP 403 both times and journal identity could not be confirmed from title alone, so these were excluded rather than guessed at. 小木虫 (muchong.com) targeted search returned no on-site thread, only third-party mirrors of LetPub/gwyoo data. Reddit r/AskAcademia search returned zero relevant threads."
+     "why": "No first-hand forum post (小木虫/知乎/Reddit r/AskAcademia) describing actual reviewer tone, comment style, or revision-round count was found. Zhihu surfaced two article titles that looked possibly relevant ('Springer旗下綜合類期刊！國人友好...1個月可錄', '中科院3區，國人發文佔比較高') but WebFetch was blocked with HTTP 403 both times and journal identity could not be confirmed from title alone, so these were excluded rather than guessed at. 小木虫 (muchong.com) targeted search returned no on-site thread, only third-party mirrors of LetPub/gwyoo data. Reddit r/AskAcademia search returned zero relevant threads."
     },
     {
      "field": "ai_policy journal-specific override",

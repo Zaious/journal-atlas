@@ -35,7 +35,7 @@
     ]
    },
    "experiential": {
-    "review_time_months": "SciRev aggregate (n=14 reviews): first review round averages ~2.8 months (12 weeks); total handling time to decision averages ~3.5 months; average 1.9 review rounds with 2.4 reviewer reports per round. Most recent single SciRev entry reported a faster 6-week first round. A Zhihu article surfaced in search (title '影响因子4＋，多学科，对国人友好，低预警', zhuanlan.zhihu.com/p/678173092 -- page itself returned HTTP 403 on direct fetch, so this is relayed only via the search-engine snippet, not independently verified) similarly characterized the review cycle as roughly 3-6 months.",
+    "review_time_months": "SciRev aggregate (n=14 reviews): first review round averages ~2.8 months (12 weeks); total handling time to decision averages ~3.5 months; average 1.9 review rounds with 2.4 reviewer reports per round. Most recent single SciRev entry reported a faster 6-week first round. A Zhihu article surfaced in search (title '…，多学科，对国人友好，低预警', zhuanlan.zhihu.com/p/678173092 -- page itself returned HTTP 403 on direct fetch, so this is relayed only via the search-engine snippet, not independently verified) similarly characterized the review cycle as roughly 3-6 months.",
     "desk_reject_pct": null,
     "acceptance_note": "No numeric acceptance rate is published or reported on SciRev (listed as n/a). No forum-sourced acceptance/rejection percentage found.",
     "reviewer_culture": "One SciRev reviewer comment (accepted manuscript, most recent entry) characterized the editorial team as 'excellent, responding very quickly to author inquiries' with reviewers given about one month to submit and editors issuing decisions ~2 weeks after all reviews are in. This is a single first-hand data point, not a pattern across multiple reviewers.",
@@ -65,7 +65,7 @@
    ],
    "cross_language_checked": [
     "小木虫 muchong.com -- site-restricted search for 'Child Abuse Neglect 投稿' returned 0 relevant threads; forum has no discernible thread about this journal",
-    "知乎 zhihu.com -- site-restricted search returned general SSCI-journal-list articles mentioning the journal's impact factor/CAS ranking category, and one general 'friendly to Chinese authors, IF4+' style listicle (zhuanlan.zhihu.com/p/678173092) that per the search snippet cites a ~3-6 month review cycle; direct fetch of that page returned HTTP 403 so content is unverified beyond the snippet",
+    "知乎 zhihu.com -- site-restricted search returned general SSCI-journal-list articles mentioning the journal's impact factor/CAS ranking category, and one general 'friendly to Chinese authors' style listicle (zhuanlan.zhihu.com/p/678173092) that per the search snippet cites a ~3-6 month review cycle; direct fetch of that page returned HTTP 403 so content is unverified beyond the snippet",
     "fabiaoji -- no dedicated results surfaced organically in any of the queries run; treat as 0 results",
     "Reddit r/AskAcademia -- search for 'reddit AskAcademia Child Abuse & Neglect journal review' returned 0 on-topic threads"
    ],
@@ -373,7 +373,7 @@
     "小木虫 muchong.com — searched for JPCS/Journal of Abnormal Psychology submission threads: 0 specific results, only general submission subforum surfaced",
     "知乎 zhihu.com — searched for JPCS/Journal of Abnormal Psychology submission discussion: 0 specific results",
     "Reddit r/AskAcademia (site:reddit.com) — searched for JPCS review discussion: 0 results",
-    "LetPub (letpub.com.cn) — Chinese-author aggregator, journalid=44427: journal metrics (IF 3.900, CiteScore 4.50, 85 articles/yr, 50 ratings) present but '平均审稿速度' (average review speed) field was empty — no contributed author reports",
+    "LetPub (letpub.com.cn) — Chinese-author aggregator, journalid=44427: journal metrics (CiteScore 4.50, 85 articles/yr, 50 ratings) present but '平均审稿速度' (average review speed) field was empty — no contributed author reports",
     "SciRev — scirev.org/journal/journal-of-abnormal-psychology: 3 reviews found with review-time and difficulty ratings, but acceptance/rejection-rate fields marked n/a by editor"
    ],
    "overall_signal_quality": 2

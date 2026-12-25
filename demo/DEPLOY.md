@@ -207,7 +207,7 @@ The only test that matters, run against the deployed URL rather than localhost:
 ```sh
 curl -N -sS https://api.journal-atlas.chroniclecore.com/api/recommend \
   -H 'Content-Type: application/json' \
-  -d '{"paper_description":"A qualitative autoethnographic study of embodied cognition, about 9000 words, no funding for publication fees."}'
+  -d '{"paper_description":"An interview study of how nurses use a scheduling app, about 7000 words, no funding for publication fees."}'
 ```
 
 `-N` disables curl's own buffering. Events must appear **progressively over

@@ -1,6 +1,6 @@
 {
  "name": "Nature Machine Intelligence",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\nature-machine-intelligence.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/nature-machine-intelligence.md",
  "conflicts": [
   {
    "field": "positioning.methods_welcome (touches Methodological Preferences / Best Suited For — out of scope subjective sections)",

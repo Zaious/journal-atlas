@@ -527,6 +527,17 @@
       "deadline": "2027-01-15",
       "deadline_was": "2027-01-10",
       "why": "https://2027.ieee-isit.org/ read on 2026-12-23: 10 January is struck out and 15 January 2027 (23:59 AoE) stands beside it."
+    },
+    {
+      "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml#2027",
+      "deadline": "2027-01-10",
+      "deadline_was": "2026-12-30",
+      "why": "https://2027.ieeeicme.org/ read on 2026-12-25: the regular paper submission deadline is 10 January 2027. The page does not mention 30 December."
+    },
+    {
+      "url": "https://github.com/hci-deadlines/conf-database/blob/main/conferences/imwut.yml#2027",
+      "venue": "acm-ubicomp",
+      "why": "IMWUT papers are the main track of UbiComp/ISWC, which has an entry; the list's own title names both, and its edition is the conference of 3-7 October 2027 in Seoul."
     }
   ],
   "same_call": [

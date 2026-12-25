@@ -1,0 +1,226 @@
+<!-- schema: v1.3 -->
+
+# Journal of Computer Assisted Learning
+
+> **Last verified**: 2026-12-25
+> **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's AI policy and price list; pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+---
+
+## Identity
+
+| Field | Value |
+|-------|-------|
+| **Abbreviation** | *(pending)* |
+| **Venue type** | Journal |
+| **Publisher** | Wiley |
+| **ISSN (Print)** | 0266-4909 |
+| **ISSN (Online)** | 1365-2729 |
+| **Founded** | *(pending)* |
+| **URL** | https://onlinelibrary.wiley.com/journal/13652729 |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
+| **Editorial Board Location** | GB |
+| **Submission Languages** | *(pending)* |
+| **OpenAlex ID** | https://openalex.org/S5743915 |
+
+---
+
+## Metrics
+
+> Source: OpenAlex 2-year mean citedness. Retrieved 2026-12-25.
+
+| Metric | Value | Date |
+|--------|-------|------|
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
+| **h-index** | 194 | 2026-12-25 |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.85 | 2026-12-25 |
+| **i10-index** | 1814 | 2026-12-25 |
+| **Total Works** | 2679 | 2026-12-25 |
+
+### Review Cycle Time
+
+| Stage | Typical Time | Notes |
+|-------|-------------|-------|
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
+
+### Publication Frequency
+
+| Aspect | Detail |
+|--------|--------|
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | *(pending: the page with the journal's calls refuses automated reading, 2026-12-25)* |
+
+---
+
+## Policies
+
+### Peer Review
+
+| Aspect | Detail |
+|--------|--------|
+| **Type** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
+
+### AI Policy
+
+| Aspect | Detail |
+|--------|--------|
+| **Has journal-specific AI policy?** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | Publisher-wide (Wiley), beside any rule of the journal's own: AI may be an additional tool in the authors' writing, not a replacement for their judgement; authors disclose AI use when they submit, and describe in the manuscript any use to substantially edit, develop or translate it; tools used solely for spelling, grammar and general editing are outside that requirement; AI cannot be an author, and the journal's editor has the final decision on whether a use is permissible ([source](https://authorservices.wiley.com/ethics-guidelines/index.html), read 2026-12-25) |
+| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/index.html |
+
+### Preprint Policy
+
+| Stage | Allowed? | Notes |
+|-------|----------|-------|
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* |  |
+| Version of Record | *(pending)* | |
+
+### Open Access
+
+| Aspect | Detail |
+|--------|--------|
+| **Model** | Hybrid (subscription with an open access option) ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,360 / GBP 2,920 / EUR 3,650 if open access is chosen, list of 17 December 2026 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
+
+---
+
+## Format
+
+| Aspect | Detail |
+|--------|--------|
+| **Article types accepted** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Word limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
+
+---
+
+## Subject Density
+
+> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+
+### Top Topics (last 5 years)
+
+| Topic | Article Count |
+|-------|--------------|
+| Innovative Teaching and Learning Methods | 576 |
+| Online and Blended Learning | 532 |
+| Intelligent Tutoring Systems and Adaptive Learning | 461 |
+| Visual and Cognitive Learning Processes | 381 |
+| Educational Technology and E-Learning | 311 |
+| Educational Technology in Learning | 309 |
+| Education and Technology Integration | 274 |
+| Online Learning and Analytics | 244 |
+| Teaching and Learning Programming | 185 |
+| Educational Games and Gamification | 167 |
+
+### Orientation
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
+
+---
+
+## Soft Metadata
+
+> [!NOTE]
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy and price list, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+### Epistemological & Political Leanings
+
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
+
+### Framing Requirements
+
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
+
+### Methodological Preferences
+
+| Method | Receptiveness (0-5) | Evidence |
+|--------|---------------------|----------|
+| Quantitative experimental | *(pending)* |  |
+| Qualitative interviews | *(pending)* |  |
+| Autoethnography | *(pending)* |  |
+| Theoretical / Conceptual | *(pending)* |  |
+| Mixed methods | *(pending)* |  |
+| Meta-analysis | *(pending)* |  |
+
+### Voice & Style
+
+*(pending — no evidentiary basis collected)*
+
+### Reviewer Pool Characteristics
+
+*(pending — no per-journal source)*
+
+### Sensitive Topics
+
+| Topic Category | Receptiveness | Evidence |
+|----------------|---------------|----------|
+|  | *(pending)* | |
+
+### Practical Concerns
+
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+
+---
+
+## Strategic Notes
+
+> These notes restate what the journal or its society publishes; nothing here comes from submission experience. The rest stay pending until a public source or someone with submission experience fills them in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
+### Hard Blockers
+
+*(pending)*
+
+### Soft Tax
+
+*(pending)*
+
+### Best Suited For
+
+*(pending)*
+
+### Not Recommended For
+
+*(pending)*
+
+### Rejection Fallback Chain
+
+*(pending — no fallback-chain research performed)*
+
+---
+
+## Changelog
+
+| Date | Change | By |
+|------|--------|----|
+| 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |

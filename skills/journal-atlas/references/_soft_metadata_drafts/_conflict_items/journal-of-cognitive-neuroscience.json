@@ -1,6 +1,6 @@
 {
  "name": "Journal of Cognitive Neuroscience",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\journal-of-cognitive-neuroscience.md",
+ "md_path": "skills/journal-atlas/references/journals/cognitive-science/journal-of-cognitive-neuroscience.md",
  "conflicts": [
   {
    "field": "Policies > AI Policy (Has journal-specific AI policy? / Leniency)",

@@ -1,6 +1,6 @@
 {
  "name": "IEEE Transactions on Affective Computing",
- "md_path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ieee-transactions-on-affective-computing.md",
+ "md_path": "skills/journal-atlas/references/journals/hci/ieee-transactions-on-affective-computing.md",
  "conflicts": [
   {
    "field": "Policies > AI Policy (Explicit permission gate? / Leniency)",

@@ -80,7 +80,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 4 |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | Publisher-wide (Taylor & Francis): manuscripts must include a statement disclosing whether and how generative AI has been used in the research and manuscript preparation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20 |
 
@@ -227,7 +227,7 @@
 - **experiential.desk_reject_pct**: SciRev shows 0 submitted reviews (all metrics n/a); no Chinese or English forum post gave a concrete desk-reject percentage.
 - **experiential.reviewer_culture**: No concrete first-hand account of reviewer tone/culture found on 小木虫, 知乎, fabiaoji, or Reddit r/AskAcademia; only a generic aggregated LetPub numeric rating exists, which is not a narrative source and was excluded per the no-generic-narrative rule.
 - **ai_policy (journal-specific override)**: hihc20 author instructions PDF (files.taylorandfrancis.com/hihcauth.pdf) and the tandfonline about-page both returned 403; the reported policy is the T&F group-wide default, not verified as unmodified for this specific journal.
-- **positioning.accepts_now (special issue currency)**: One search snippet indicated the journal is 'not currently accepting new Special Issue proposals' journal-wide, which may conflict with the still-open 'Age of AI Agents' CFP; could not reconcile the two signals with one authoritative source.
+- **positioning.accepts_now (special issue currency)**: One search snippet indicated the journal is 'not currently accepting new Special Issue proposals' journal-wide, which may conflict with the 'Age of AI Agents' CFP announced in August 2025 (whether that call is still open is not known); could not reconcile the two signals with one authoritative source.
 
 **Cross-language checks performed:**
 - 小木虫 (muchong.com) journal detail page: found one forum thread with review-time (~3 months) and a rejection rationale quote, but the thread content had a biomedical-informatics flavor that raises doubt about clean topical match to this HCI journal — flagged as lower-confidence rather than discarded
@@ -280,3 +280,5 @@
 | 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: a call of August 2025 is no longer described as open. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |

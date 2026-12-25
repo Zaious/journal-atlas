@@ -84,7 +84,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22). The journal-specific Instructions for Authors page could not be fetched directly (403), so this is the Taylor & Francis group generic AI policy, presumed to apply to this journal (the T&F newsroom states it applies to all its journals; for any stricter rules at individual journals, that journal's Instructions for Authors must be checked). Policy points: generative AI is allowed for supporting uses such as language polishing, literature classification, programming assistance and LLM-enhanced literature search; listing AI as an author is prohibited; the full name of the tool used, its purpose and the reason must be disclosed in Methods or Acknowledgments; authors bear full responsibility for the originality and correctness of the content. No stricter additional rule for this journal was seen. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
@@ -257,3 +257,4 @@ Only a single Daily Nous reader comment is available as first-hand support, noti
 | 2026-12-22 | Word limit added; abstract limit added; recorded that there is no submission fee; number of reviewers corrected to the journal's own page; the journal's request for an AI statement added. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript; open access model. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |

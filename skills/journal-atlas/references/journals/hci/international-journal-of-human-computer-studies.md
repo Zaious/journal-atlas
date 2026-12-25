@@ -80,7 +80,7 @@
 | **Has journal-specific AI policy?** | Follows Elsevier publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based for text; image restriction applies |
 | **Leniency (1-5)** | 3 (text disclosure-based; images prohibited unless AI is research method) |
-| **Summary** | Publisher-wide (Elsevier): authors must include a declaration in the manuscript describing their use of AI tools during manuscript preparation ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
+| **Summary** | Publisher-wide (Elsevier): authors must include a declaration in the manuscript describing their use of AI tools during manuscript preparation ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18). Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 
 ### Preprint Policy
@@ -278,3 +278,4 @@
 | 2026-12-22 | Data audit: Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | An unsourced publisher estimate moved out of the value cell. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |

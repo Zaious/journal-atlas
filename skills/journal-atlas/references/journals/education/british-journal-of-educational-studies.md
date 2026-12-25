@@ -85,8 +85,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Partly. The live instructions' checklist has a 'Declaration of generative AI use' item: a statement saying whether and how generative AI was used, and, if not used, saying so (suggested wording given), with a pointer to the publisher's AI guidance (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20, read in a real browser on 2026-11-24). The permitted-use rules themselves are the Taylor & Francis publisher-wide policy |
-| **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
-| **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
+| **Explicit permission gate?** | No gate found. Publisher-wide rule (Taylor & Francis), in two parts: generative AI may not be used to draft any part of the manuscript, not even a first draft; language editing, translation and other supporting uses are allowed with a mandatory disclosure statement ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use, naming the tool and version, how it was used and why, in a specific AI-usage statement. AI-generated text or code submitted without rigorous revision is prohibited, as is AI creation or alteration of research outputs such as results or images. Copyediting, language improvement and translation are named as supported uses. Reviewers and editors may not upload unpublished manuscripts into AI tools. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20 (journal declaration item); https://taylorandfrancis.com/our-policies/ai-policy/ (publisher policy) |
 
@@ -234,7 +234,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | No journal-specific data-sharing policy or data-availability item was found in the live instructions text (searched for 'data availability' and 'data sharing': not present; https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20, read in a real browser on 2026-11-24). Publisher-wide: journals have their own data sharing policies, and custom code must be available to editors and reviewers on request (https://authorservices.taylorandfrancis.com/editorial-policies/, retrieved 2026-11-23) |
 | **OPSEC compatibility** | Review is double anonymous (live instructions, https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20, read in a real browser on 2026-11-24), with names and affiliations on the cover page; a manuscript on a preprint server has no anonymity guarantee. Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/) |
 | **AI use** | Journal checklist requires a generative-AI declaration statement, including when no AI was used (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20, read in a real browser on 2026-11-24); AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid Open Select; no submission, publication or page charges; the APC applies only if open access is chosen and its amount was not readable (https://www.tandfonline.com/journals/rbje20/about-this-journal, https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20, read in a real browser on 2026-11-24) |
+| **Open access and cost** | Hybrid Open Select; no submission, publication or page charges; the APC applies only if open access is chosen and is USD 3,743 plus taxes, see Open Access (https://www.tandfonline.com/journals/rbje20/about-this-journal, https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20, read in a real browser on 2026-11-24) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -256,13 +256,13 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - https://scirev.org/reviews/british-journal-of-educational-studies/
 
 **Unreadable pages (never filled from memory):**
-- Read live on 2026-11-24 in a real browser (it had returned 403 with no Wayback snapshot on 2026-11-23): https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20. Still unreadable: the interactive APC finder (it loads without results unless its form is used).
+- Read live on 2026-11-24 in a real browser (it had returned 403 with no Wayback snapshot on 2026-11-23): https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbje20. The interactive APC finder, which loads without results unless its form is used, was read later, on 2026-12-23.
 - Read live on 2026-11-24 in a real browser (it had returned 403 on 2026-11-23): https://www.tandfonline.com/journals/rbje20/about-this-journal.
 - No Sherpa Romeo or SJR page was read.
 - Resolved on 2026-11-24: the phrase 'We do not accept any unsolicited manuscripts' is on the live T&F instructions page, in the Book Review article-type text, although it was not in the Society page's raw HTML; it is recorded as a fact about book reviews on the T&F page only.
 
 **Fields deliberately left blank, and why:**
-- Word-limit negotiability and whether tables, notes and the abstract count in the 7000 words; reference style (linked, not named in the page text); APC amount (interactive finder not readable); issue count not re-confirmed live.
+- Word-limit negotiability and whether tables, notes and the abstract count in the 7000 words; reference style (linked, not named in the page text); issue count not re-confirmed live.
 - Desk rejection rate, time to acceptance, reviewer culture, reviewer competence variance, quantitative bias: no first-hand source exists. SciRev lists no reviews for this journal.
 - First-person voice: Crossref holds no abstracts and article pages were not sampled; the live instructions say nothing on voice.
 - Impact factor, quartile: paywalled, not stated by policy.
@@ -290,7 +290,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Selectivity**: the publisher reports a 5% acceptance rate for the previous calendar year and a 77-day median to the first post-review decision (Metrics, Review Cycle Time; snapshot 2026-10-17). Expect a long wait if the manuscript goes to referees; the 2-day figure includes desk rejections and says little about reviewed papers.
-- **Open access cost**: green deposit of the accepted manuscript is subject to the publisher's 18-month embargo for humanities and social sciences (Preprint Policy; not confirmed for this journal); gold open access carries an APC whose amount was not read (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript has the embargo given for this title under Preprint Policy; gold open access costs USD 3,743 plus taxes (Open Access).
 - **Formatting**: 7000-word ceiling including references, unstructured 200-word abstract, 3 to 6 keywords, a generative-AI declaration statement and, for research on people, an ethics statement (Format; Practical Concerns); the reference style is not named in the page text, so check the linked guide.
 
 ### Best Suited For
@@ -332,3 +332,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |

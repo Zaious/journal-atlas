@@ -64,7 +64,7 @@
 |--------|--------|
 | **Schedule** | 8 issues per year (journal information page, Wayback copy 2025-11-19). The home-page copy of 2025-12-15 shows volume 30 issue 8 (2025) as the current issue |
 | **Articles per year (approx.)** | Crossref journal-article records by published year, window 2021-11-23 to 2026-11-23 (https://api.crossref.org/works?filter=issn:1470-1294,from-pub-date:2021-11-23; 440 records, all typed journal-article, so comments and Points of Departure pieces are included): 2021 = 12 (December only), 2022 = 81, 2023 = 63, 2024 = 68, 2025 = 104, 2026 = 112 (partial year). The 2020 editor blog post says "around 50" published per year plus special issues. Retrieved 2026-11-23 |
-| **Special issues?** | Yes. The journal states it runs special issues and "virtual" special issues of past articles (journal information page, Wayback copy 2025-11-19). Calls listed on that copy: Plural Values in Humanities Education, https://web.archive.org/web/20260302104900/https://think.taylorandfrancis.com/special_issues/plural-values-in-humanities-education/ ; and Teaching and Marginalised Communities: Participatory Approaches, Pedagogies and Power (call page gone, 2026-12-22) (call pages themselves not read; whether they are still open is not known) |
+| **Special issues?** | Yes. The journal states it runs special issues and "virtual" special issues of past articles (journal information page, Wayback copy 2025-11-19). Calls listed on that copy: Plural Values in Humanities Education, https://web.archive.org/web/20260302104900/https://think.taylorandfrancis.com/special_issues/plural-values-in-humanities-education/ (call page not read, deadline not known); and Teaching and Marginalised Communities: Participatory Approaches, Pedagogies and Power, closed: abstracts were due 5 January 2026 and full papers 26 June 2026 ([source](https://teachinginhighereducation.wordpress.com/2025/10/17/special-issue-call-for-papers-14/), read 2026-12-25). A newer call, The politics of assessment, is closed to new authors: abstracts were due 2 November 2026, full papers are due 24 May 2027 ([source](https://teachinginhighereducation.wordpress.com/2026/08/18/special-issue-call-for-papers-16/), read 2026-12-25) |
 
 ---
 
@@ -85,8 +85,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Partly. The live instructions page (read in a real browser 2026-11-24) asks every submission to include a "Declaration of generative AI use": a statement disclosing whether and how generative AI was used in the research and manuscript preparation (https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&page=instructions). The 2022 copies predate this. The publisher-wide policy applies and says some journals may allow AI use only for language improvement, so authors should check the instructions page |
-| **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
-| **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
+| **Explicit permission gate?** | No gate found. Publisher-wide rule (Taylor & Francis), in two parts: generative AI may not be used to draft any part of the manuscript, not even a first draft; language editing, translation and other supporting uses are allowed with a mandatory disclosure statement ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25) |
+| **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
 | **Summary** | AI tools cannot be listed as authors. Authors must acknowledge any generative AI use with the tool name and version, how it was used and why, in a specific disclosure statement. Permitted: idea generation, copyediting and language improvement, translation, literature classification, coding assistance. Not accepted: text or code generation without rigorous revision, synthetic data to replace missing data, inaccurate generated content including abstracts. Creating or manipulating research outputs or images is prohibited. Editors and reviewers may not upload unpublished manuscripts into AI tools. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
@@ -262,7 +262,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal applies the publisher's Basic Data Sharing Policy: sharing is encouraged, not required, and a data availability statement is encouraged (instructions copy 2022) |
 | **OPSEC compatibility** | Double anonymous review per the live instructions, and a manuscript on a preprint server loses any anonymity guarantee (https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&page=instructions, read 2026-11-24). Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/) |
 | **AI use** | Disclosure statement required; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid Open Select; no submission or page charges on the non-OA route in the 2022 instructions copy; APC amount not read (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
+| **Open access and cost** | Hybrid Open Select; no submission or page charges on the non-OA route in the 2022 instructions copy; open access costs USD 4,137 plus taxes (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/) |
 | **Originality screening** | Crossref similarity screening of all submissions (instructions copy 2022) |
 | **Submission volume** | More than 500 submissions a year according to an editor's 2020 blog post, against about 8% acceptance reported for 2024 (journal information page copy 2025-11-19): the two figures are from different years |
 
@@ -290,7 +290,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Desk rejection rate (as a rate), total time to acceptance, reviewer culture, reviewer competence, quantitative bias: no first-hand source (SciRev 0 reviews, LetPub 0 reviews).
-- Abbreviation, transferability, R+R rounds, whether references count in the word limit, APC amount: not found on any page read.
+- Abbreviation, transferability, R+R rounds: not found on any page read.
 - First-person voice in article openings: no abstract source (Crossref 0 of 440; publisher article pages 403).
 - Impact factor, quartile, CiteScore, SJR: paywalled or licensed; the publisher's page displays them but they are not restated.
 
@@ -324,7 +324,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Time**: for manuscripts sent to review, the median to first post-review decision is 98 days (Review Cycle Time; publisher-reported).
 - **Positioning**: the editors expect engagement with earlier articles in the journal and a theorised, problem-oriented stance rather than solutions (Framing Requirements).
 - **Anonymisation**: review is anonymised but a title page with author names is part of the submission; a preprint removes any anonymity guarantee (Practical Concerns).
-- **Open access cost**: green deposit of the accepted manuscript is subject to a typical 18-month embargo for social-science and humanities journals on the publisher page (Preprint Policy; not confirmed for this journal); gold open access carries an APC whose amount was not found (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript has the embargo given for this title under Preprint Policy; gold open access costs USD 4,137 plus taxes (Open Access).
 
 ### Best Suited For
 
@@ -369,3 +369,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-25 | Special issues: deadlines of two calls read on the journal's blog; both are closed to new authors. | @Zaious (AI-assisted) |
+| 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-25 | Word limit: a note that the treatment of references was not found removed; the Format section states it (excluded). | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |

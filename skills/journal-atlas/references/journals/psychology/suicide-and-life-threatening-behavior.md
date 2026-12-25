@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,070 / GBP 2,750 / EUR 3,380 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,880 / GBP 2,620 / EUR 3,220 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,070 / GBP 2,750 / EUR 3,380 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,880 / GBP 2,620 / EUR 3,220 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -169,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** The current Call for Papers (Suicidal Ambivalence and the Process Leading to a Suicide Decision, editors-in-chief Thomas Forkmann and Tobias Teismann) explicitly welcomes diverse methodologies, including quantitative (EMA, network analysis) and qualitative research, with no mandatory specific framing, but the topic must tie to "the suicide decision process/ambivalence".
+- **Framing requirement noted by AI research:** A call for papers seen on 2026-07-13 (Suicidal Ambivalence and the Process Leading to a Suicide Decision; its deadline was not found, so check whether it is still open) explicitly welcomes diverse methodologies, including quantitative (EMA, network analysis) and qualitative research, with no mandatory specific framing, but the topic must tie to "the suicide decision process/ambivalence".
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -221,7 +221,6 @@
 - **experiential.desk_reject_pct**: no public rejection rate data was found; several journal metrics sites (Editage, Resurchify, etc.) state explicitly that the acceptance/rejection rate is not disclosed
 - **experiential.reviewer_culture**: there is no specific first-hand description of this journal's reviewer style/culture on any forum or review site; inventing a generic narrative is declined
 - **experiential.acceptance_note**: same as above, no specific first-hand description relating to acceptance shared by any submitter was found
-- **ai_policy.source_url (journal-specific)**: no dedicated AI rules page on the SLTB journal pages separate from Wiley's site-wide policy was found (forauthors.html could not be fetched in full because of 402 to check for supplementary clauses; cross-confirmation was possible only through the Wiley group policy + search engine summaries)
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 (Muchong) muchong.com — on-site searches for "SLTB journal" and "Suicide and Life-Threatening Behavior review" (in Chinese) found no relevant thread, 0 results
@@ -268,3 +267,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,350 to USD 4,070; open access model filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page; word and abstract limits filled. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; a call without a known deadline no longer shown as open; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |

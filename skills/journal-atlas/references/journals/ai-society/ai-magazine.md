@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA (diamond): AAAI pays the publishing costs; CC BY, CC BY-NC or CC BY-NC-ND ([source 1](https://onlinelibrary.wiley.com/page/journal/23719621/homepage/open-access); [source 2](https://onlinelibrary.wiley.com/page/journal/23719621/homepage/author-guidelines), read 2026-12-22) |
-| **APC (if OA chosen)** | None for authors ($0) ([source](https://onlinelibrary.wiley.com/page/journal/23719621/homepage/open-access), read 2026-12-22) |
+| **APC (if OA chosen)** | None for authors ($0) ([source](https://onlinelibrary.wiley.com/page/journal/23719621/homepage/open-access), read 2026-12-22); the publisher's price file for open access journals of 23 December 2026 lists USD 2,400 / GBP 1,900 / EUR 2,150 and does not say who pays ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/23719621/homepage/author-guidelines), read 2026-12-22) |
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

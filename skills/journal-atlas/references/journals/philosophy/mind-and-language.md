@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: standard copyright agreement or OnlineOpen under CC BY, CC BY-NC or CC BY-NC-ND (guidelines, snapshot 2022-02-20). Crossref records dated 2024-01 onward carry 83 CC licences (54 CC BY, 23 CC BY-NC-ND, 6 CC BY-NC) next to 149 article records for 2024-2026 in my fetch (the licence facet counts all record types), https://api.crossref.org/works?filter=issn:0268-1064,from-pub-date:2024-01&rows=0&facet=license:*, retrieved 2026-11-23 |
-| **APC (if OA chosen)** | USD 4,580 / GBP 3,070 / EUR 3,830 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680017/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 4,360 / GBP 2,920 / EUR 3,650 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,580 / GBP 3,070 / EUR 3,830 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680017/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,360 / GBP 2,920 / EUR 3,650 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | Not stated on the pages read |
 
 ---
@@ -323,3 +323,4 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

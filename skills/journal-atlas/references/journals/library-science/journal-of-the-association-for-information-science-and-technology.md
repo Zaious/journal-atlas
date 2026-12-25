@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the guidelines call it "a subscription journal that offers an Open Access option", chosen after acceptance and subject to an APC unless a waiver applies (Wayback copy 2025-01-13). OpenAlex open-access status of the 416 articles in the window: hybrid 218, closed 115, bronze 53, green 30 (OpenAlex works API, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | USD 3,650 / GBP 2,430 / EUR 3,040 excl. tax ([source](https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/fundedaccess), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,480 / GBP 2,320 / EUR 2,900 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,650 / GBP 2,430 / EUR 3,040 excl. tax ([source](https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/fundedaccess), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 3,480 / GBP 2,320 / EUR 2,900 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | Blank. Wiley says institutional or funder accounts may cover all or part of an APC (same Wiley page); no list read |
 
 ---
@@ -382,3 +382,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

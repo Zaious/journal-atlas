@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: authors may choose open access and sign a Creative Commons agreement (CC BY, CC BY-NC or CC BY-NC-ND); otherwise they sign a copyright transfer (Wiley guidelines, snapshot 2024-09-26). The same page says accepted papers become the copyright of the Society for Applied Philosophy unless agreed otherwise |
-| **APC (if OA chosen)** | USD 4,390 / GBP 2,940 / EUR 3,640 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 4,180 / GBP 2,800 / EUR 3,470 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,390 / GBP 2,940 / EUR 3,640 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,180 / GBP 2,800 / EUR 3,470 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | Not stated on the pages read |
 
 ---
@@ -335,3 +335,4 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; the journal's own bar on generative AI added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |

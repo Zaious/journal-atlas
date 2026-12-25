@@ -1,6 +1,6 @@
 [
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\biology\\elife.md",
+    "path": "skills/journal-atlas/references/journals/biology/elife.md",
     "name": "eLife",
     "issn": "2050-084X",
     "topics": [
@@ -48,7 +48,7 @@
     "works_count": 30914
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\biology\\genome-research.md",
+    "path": "skills/journal-atlas/references/journals/biology/genome-research.md",
     "name": "Genome Research",
     "issn": "1088-9051",
     "topics": [
@@ -96,7 +96,7 @@
     "works_count": 6422
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\biology\\nucleic-acids-research.md",
+    "path": "skills/journal-atlas/references/journals/biology/nucleic-acids-research.md",
     "name": "Nucleic Acids Research",
     "issn": "0305-1048",
     "topics": [
@@ -144,7 +144,7 @@
     "works_count": 56230
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\cerebral-cortex.md",
+    "path": "skills/journal-atlas/references/journals/cognitive-science/cerebral-cortex.md",
     "name": "Cerebral Cortex",
     "issn": "1047-3211",
     "topics": [
@@ -192,7 +192,7 @@
     "works_count": 9417
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\clinical-neuropsychologist.md",
+    "path": "skills/journal-atlas/references/journals/cognitive-science/clinical-neuropsychologist.md",
     "name": "The Clinical Neuropsychologist",
     "issn": "1385-4046",
     "topics": [
@@ -240,7 +240,7 @@
     "works_count": 2619
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\neuroimage.md",
+    "path": "skills/journal-atlas/references/journals/cognitive-science/neuroimage.md",
     "name": "NeuroImage",
     "issn": "1053-8119",
     "topics": [
@@ -288,7 +288,7 @@
     "works_count": 28575
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\neuroscience-of-consciousness.md",
+    "path": "skills/journal-atlas/references/journals/cognitive-science/neuroscience-of-consciousness.md",
     "name": "Neuroscience of Consciousness",
     "issn": "2057-2107",
     "topics": [
@@ -336,7 +336,7 @@
     "works_count": 358
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\cognitive-science\\transactions-of-acl.md",
+    "path": "skills/journal-atlas/references/journals/cognitive-science/transactions-of-acl.md",
     "name": "Transactions of the Association for Computational Linguistics",
     "issn": "2307-387X",
     "topics": [
@@ -384,107 +384,107 @@
     "works_count": 895
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\data-mining\\kdd.md",
+    "path": "skills/journal-atlas/references/journals/conferences/data-mining/kdd.md",
     "name": "ACM KDD (Knowledge Discovery and Data Mining)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\data-mining\\www.md",
+    "path": "skills/journal-atlas/references/journals/conferences/data-mining/www.md",
     "name": "ACM TheWebConf / WWW (International World Wide Web Conference)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acii.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acii.md",
     "name": "ACII (International Conference on Affective Computing and Intelligent Interaction)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acm-assets.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acm-assets.md",
     "name": "ACM ASSETS (Conference on Computers and Accessibility)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acm-chi-play.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acm-chi-play.md",
     "name": "ACM CHI Play (Computer-Human Interaction in Play)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acm-chi.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acm-chi.md",
     "name": "ACM CHI (Conference on Human Factors in Computing Systems)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acm-cscw.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acm-cscw.md",
     "name": "ACM CSCW (Computer-Supported Cooperative Work and Social Computing)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acm-dis.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acm-dis.md",
     "name": "ACM DIS (Designing Interactive Systems)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acm-idc.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acm-idc.md",
     "name": "ACM IDC (Interaction Design and Children)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acm-iui.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acm-iui.md",
     "name": "ACM IUI (Intelligent User Interfaces)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\acm-uist.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/acm-uist.md",
     "name": "ACM UIST (User Interface Software and Technology Symposium)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\hci\\ieee-hri.md",
+    "path": "skills/journal-atlas/references/journals/conferences/hci/ieee-hri.md",
     "name": "IEEE/ACM HRI (Human-Robot Interaction)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\ml\\aaai.md",
+    "path": "skills/journal-atlas/references/journals/conferences/ml/aaai.md",
     "name": "AAAI Conference on Artificial Intelligence",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\ml\\cvpr.md",
+    "path": "skills/journal-atlas/references/journals/conferences/ml/cvpr.md",
     "name": "CVPR (Conference on Computer Vision and Pattern Recognition)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\ml\\iclr.md",
+    "path": "skills/journal-atlas/references/journals/conferences/ml/iclr.md",
     "name": "ICLR (International Conference on Learning Representations)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\ml\\icml.md",
+    "path": "skills/journal-atlas/references/journals/conferences/ml/icml.md",
     "name": "ICML (International Conference on Machine Learning)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\ml\\neurips.md",
+    "path": "skills/journal-atlas/references/journals/conferences/ml/neurips.md",
     "name": "NeurIPS (Neural Information Processing Systems)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\nlp\\acl.md",
+    "path": "skills/journal-atlas/references/journals/conferences/nlp/acl.md",
     "name": "ACL (Annual Meeting of the Association for Computational Linguistics)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\nlp\\emnlp.md",
+    "path": "skills/journal-atlas/references/journals/conferences/nlp/emnlp.md",
     "name": "EMNLP (Empirical Methods in Natural Language Processing)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\conferences\\nlp\\naacl.md",
+    "path": "skills/journal-atlas/references/journals/conferences/nlp/naacl.md",
     "name": "NAACL (North American Chapter of the ACL)",
     "skip_reason": "no ISSN (likely a conference — needs a different fix, not OpenAlex-per-ISSN)"
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-pacm-cscw.md",
+    "path": "skills/journal-atlas/references/journals/hci/acm-pacm-cscw.md",
     "name": "Proceedings of the ACM on Human-Computer Interaction — CSCW (PACM CSCW)",
     "issn": "2573-0142",
     "topics": [
@@ -532,7 +532,7 @@
     "works_count": 3793
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-pacm-imwut.md",
+    "path": "skills/journal-atlas/references/journals/hci/acm-pacm-imwut.md",
     "name": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)",
     "issn": "2474-9567",
     "topics": [
@@ -580,7 +580,7 @@
     "works_count": 1872
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-transactions-on-accessible-computing.md",
+    "path": "skills/journal-atlas/references/journals/hci/acm-transactions-on-accessible-computing.md",
     "name": "ACM Transactions on Accessible Computing",
     "issn": "1936-7228",
     "topics": [
@@ -628,7 +628,7 @@
     "works_count": 400
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\acm-transactions-on-human-robot-interaction.md",
+    "path": "skills/journal-atlas/references/journals/hci/acm-transactions-on-human-robot-interaction.md",
     "name": "ACM Transactions on Human-Robot Interaction",
     "issn": "2573-9522",
     "topics": [
@@ -676,7 +676,7 @@
     "works_count": 465
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\ieee-pervasive-computing.md",
+    "path": "skills/journal-atlas/references/journals/hci/ieee-pervasive-computing.md",
     "name": "IEEE Pervasive Computing",
     "issn": "1536-1268",
     "topics": [
@@ -724,7 +724,7 @@
     "works_count": 1994
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\international-journal-of-design.md",
+    "path": "skills/journal-atlas/references/journals/hci/international-journal-of-design.md",
     "name": "International Journal of Design",
     "issn": "1991-3761",
     "topics": [
@@ -772,7 +772,7 @@
     "works_count": 50
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\hci\\journal-of-design-history.md",
+    "path": "skills/journal-atlas/references/journals/hci/journal-of-design-history.md",
     "name": "Journal of Design History",
     "issn": "0952-4649",
     "topics": [
@@ -820,7 +820,7 @@
     "works_count": 2008
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\multidisciplinary\\scientific-reports.md",
+    "path": "skills/journal-atlas/references/journals/multidisciplinary/scientific-reports.md",
     "name": "Scientific Reports",
     "issn": "2045-2322",
     "topics": [
@@ -868,7 +868,7 @@
     "works_count": 304905
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\philosophy\\pacific-philosophical-quarterly.md",
+    "path": "skills/journal-atlas/references/journals/philosophy/pacific-philosophical-quarterly.md",
     "name": "Pacific Philosophical Quarterly",
     "issn": "0031-5621",
     "topics": [
@@ -916,7 +916,7 @@
     "works_count": 1624
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\physics\\nature-physics.md",
+    "path": "skills/journal-atlas/references/journals/physics/nature-physics.md",
     "name": "Nature Physics",
     "issn": "1745-2473",
     "topics": [
@@ -964,7 +964,7 @@
     "works_count": 7477
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\physics\\physical-review-research.md",
+    "path": "skills/journal-atlas/references/journals/physics/physical-review-research.md",
     "name": "Physical Review Research",
     "issn": "2643-1564",
     "topics": [
@@ -1012,7 +1012,7 @@
     "works_count": 10308
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\alzheimers-and-dementia.md",
+    "path": "skills/journal-atlas/references/journals/psychology/alzheimers-and-dementia.md",
     "name": "Alzheimer's & Dementia",
     "issn": "1552-5260",
     "topics": [
@@ -1060,7 +1060,7 @@
     "works_count": 66066
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\assessment.md",
+    "path": "skills/journal-atlas/references/journals/psychology/assessment.md",
     "name": "Assessment",
     "issn": "1073-1911",
     "topics": [
@@ -1108,7 +1108,7 @@
     "works_count": 2571
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\counselling-psychology-quarterly.md",
+    "path": "skills/journal-atlas/references/journals/psychology/counselling-psychology-quarterly.md",
     "name": "Counselling Psychology Quarterly",
     "issn": "0951-5070",
     "topics": [
@@ -1156,7 +1156,7 @@
     "works_count": 1454
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\culture-and-psychology.md",
+    "path": "skills/journal-atlas/references/journals/psychology/culture-and-psychology.md",
     "name": "Culture & Psychology",
     "issn": "1354-067X",
     "topics": [
@@ -1204,7 +1204,7 @@
     "works_count": 1202
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\environment-and-behavior.md",
+    "path": "skills/journal-atlas/references/journals/psychology/environment-and-behavior.md",
     "name": "Environment and Behavior",
     "issn": "0013-9165",
     "topics": [
@@ -1252,7 +1252,7 @@
     "works_count": 2344
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journal-of-vocational-behavior.md",
+    "path": "skills/journal-atlas/references/journals/psychology/journal-of-vocational-behavior.md",
     "name": "Journal of Vocational Behavior",
     "issn": "0001-8791",
     "topics": [
@@ -1300,7 +1300,7 @@
     "works_count": 4045
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\journals-of-gerontology-b-psychological-sciences.md",
+    "path": "skills/journal-atlas/references/journals/psychology/journals-of-gerontology-b-psychological-sciences.md",
     "name": "The Journals of Gerontology: Series B (Psychological Sciences)",
     "issn": "1079-5014",
     "topics": [
@@ -1348,7 +1348,7 @@
     "works_count": 4662
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\memory-and-cognition.md",
+    "path": "skills/journal-atlas/references/journals/psychology/memory-and-cognition.md",
     "name": "Memory & Cognition",
     "issn": "0090-502X",
     "topics": [
@@ -1396,7 +1396,7 @@
     "works_count": 5642
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\new-ideas-in-psychology.md",
+    "path": "skills/journal-atlas/references/journals/psychology/new-ideas-in-psychology.md",
     "name": "New Ideas in Psychology",
     "issn": "0732-118X",
     "topics": [
@@ -1444,7 +1444,7 @@
     "works_count": 1752
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\phenomenology-and-the-cognitive-sciences.md",
+    "path": "skills/journal-atlas/references/journals/psychology/phenomenology-and-the-cognitive-sciences.md",
     "name": "Phenomenology and the Cognitive Sciences",
     "issn": "1568-7759",
     "topics": [
@@ -1492,7 +1492,7 @@
     "works_count": 1286
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\psychology\\review-of-general-psychology.md",
+    "path": "skills/journal-atlas/references/journals/psychology/review-of-general-psychology.md",
     "name": "Review of General Psychology",
     "issn": "1089-2680",
     "topics": [
@@ -1540,7 +1540,7 @@
     "works_count": 967
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\college-composition-and-communication.md",
+    "path": "skills/journal-atlas/references/journals/qualitative-methods/college-composition-and-communication.md",
     "name": "College Composition and Communication",
     "issn": "0010-096X",
     "topics": [
@@ -1588,7 +1588,7 @@
     "works_count": 8414
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\cultural-studies-critical-methodologies.md",
+    "path": "skills/journal-atlas/references/journals/qualitative-methods/cultural-studies-critical-methodologies.md",
     "name": "Cultural Studies ↔ Critical Methodologies",
     "issn": "1532-7086",
     "topics": [
@@ -1636,7 +1636,7 @@
     "works_count": 1440
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\qualitative-inquiry.md",
+    "path": "skills/journal-atlas/references/journals/qualitative-methods/qualitative-inquiry.md",
     "name": "Qualitative Inquiry",
     "issn": "1077-8004",
     "topics": [
@@ -1684,7 +1684,7 @@
     "works_count": 2844
   },
   {
-    "path": "P:\\MyOpenSource\\JournalMatchEvaluator\\journal-atlas\\skills\\journal-atlas\\references\\journals\\qualitative-methods\\qualitative-research-in-psychology.md",
+    "path": "skills/journal-atlas/references/journals/qualitative-methods/qualitative-research-in-psychology.md",
     "name": "Qualitative Research in Psychology",
     "issn": "1478-0887",
     "topics": [
