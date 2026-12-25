@@ -40,7 +40,7 @@
 | **h-index** | 343 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.55 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | One of the two SciRev reviews (rated 1/5 overall) reported the manuscript was rejected outright despite 'relatively positive reviews,' with the reviewer stating the editor 'claimed to have read the manuscript, but showed no signs of having knowledge of its content in the decision letter,' and flagging a possible conflict of interest (a reviewer from the author's own department) plus unresponsive editor communication. This is a single first-hand account, not a pattern. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | One of the two SciRev reviews (rated 1/5 overall) reports a rejection after relatively positive reviews and slow replies from the editorial office. One report, not a pattern. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [42/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 

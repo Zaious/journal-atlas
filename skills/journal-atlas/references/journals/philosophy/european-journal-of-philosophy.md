@@ -40,7 +40,7 @@
 | **h-index** | 86 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.80 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The APA Journal Survey Project puts the overall acceptance rate at 17.83% (sample of 230). Official journal rule: any author may submit only once within 12 months; and the journal is one of the few known to give authors no referee comments back even on a desk reject (which has upset some submitters; see the reader letter on Daily Nous). | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The APA Journal Survey Project puts the overall acceptance rate at 17.83% (sample of 230). Official journal rule: any author may submit only once within 12 months; and the journal is one of the few known to give authors no referee comments back even on a desk reject. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [88/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-The only specific, attributable first-hand account comes from a reader letter on Daily Nous (2024): a submitter said they had received desk reject letters with exactly the same content three times in a row, and therefore suspected the editors had not actually read the manuscripts; in the same piece the submitter contrasts this with a positive experience at another journal (European Journal of Political Theory), where the editors took the manuscript seriously. This is only one letter's opinion, not a large sample, and should not be generalised into a conclusion about the journal's overall referee culture.
+The only first-hand account found is one comment on Daily Nous (2024; [source](https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/), read 2026-12-25), which reports three desk rejections with the same email text. One report cannot show the journal's review culture.
 
 ### Sensitive Topics
 

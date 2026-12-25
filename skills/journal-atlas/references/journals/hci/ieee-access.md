@@ -212,7 +212,7 @@
 
 **AI-research finding (positioning — what the journal accepts now):** IEEE Access is a multidisciplinary, online open access gold OA journal covering all IEEE technical fields, emphasizing application-oriented and interdisciplinary research; in recent years it has incorporated discipline-specific sections divided by IEEE technical societies. As of the time of query (2026-07), the official Special Sections page shows no open special issue calls (no Special Sections open for submission at this time), so no recent (2024-2026) specific special issue CFP can be cited as support.
 
-**AI-research finding (experiential):** SciRev does not disclose %accepted last year (n/a). Chinese forums (Muchong, Zhihu) generally report that IEEE Access's acceptance bar has risen in recent years and it no longer 'takes almost everything' as in early years; common reasons for rejection are out of scope and outdated comparison baselines rather than fatal methodological flaws. In a Muchong thread (muchong.com/t-13608696-1), the first-hand poster describes some of the review comments received as 'sloppy' and questions whether the journal gatekeeps novelty/English quality strictly enough, but other users note that review is fast and reviewers are asked to complete review within one week. SciRev quantitative ratings: review report quality 3.4/5.0, overall manuscript handling 3.4/5.0, difficulty of review comments 3.0/5.0 (medium). No related discussion was found on Reddit r/AskAcademia (search 0 results).
+**AI-research finding (experiential):** SciRev does not disclose %accepted last year (n/a). Chinese forums (Muchong, Zhihu) generally report that IEEE Access's acceptance bar has risen in recent years and it no longer 'takes almost everything' as in early years; common reasons for rejection are out of scope and outdated comparison baselines rather than fatal methodological flaws. In a Muchong thread (muchong.com/t-13608696-1), one poster (one report) found the review comments uneven in quality; other users note that review is fast and reviewers are asked to complete review within one week. SciRev quantitative ratings: review report quality 3.4/5.0, overall manuscript handling 3.4/5.0, difficulty of review comments 3.0/5.0 (medium). No related discussion was found on Reddit r/AskAcademia (search 0 results).
 
 **Sources cited in this pass:**
 - http://muchong.com/t-13608696-1
@@ -229,7 +229,7 @@
 - **experiential Reddit r/AskAcademia**: the web search query 'IEEE Access reddit AskAcademia review experience' returned 0 results, so cross-validation from the English forum side is missing.
 
 **Cross-language checks performed:**
-- Muchong (小木虫) muchong.com: found thread t-13608696-1, where the first-hand poster shares remarks on about 25 days from submission to decision, uneven quality of review comments, and lax gatekeeping on novelty
+- Muchong (小木虫) muchong.com: found thread t-13608696-1, where the first-hand poster shares remarks on about 25 days from submission to decision, and uneven quality of review comments
 - Zhihu (知乎) zhihu: several articles discuss IEEE Access's fast review, an acceptance rate that has fallen in recent years from about 50% to about 30%, and its being called a 'low-bar journal' and a 'miracle journal for graduation'
 - fabiaoji.com Fabiaoji (发表记): the search hit shows the page exists, but first-hand comments were not extracted one by one (listed only as a search result title)
 - Reddit r/AskAcademia: the search had 0 results, no related discussion found

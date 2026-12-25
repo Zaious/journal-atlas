@@ -212,7 +212,7 @@
 - https://authors.wiley.com/ethics-guidelines/index.html
 - https://onlinelibrary.wiley.com/journal/3637 (official description of the field scope, excerpted via web search)
 - https://onlinelibrary.wiley.com/page/journal/3637/homepage/productinformation.html
-- https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/ — specifically records the 2023-2025 large-scale paper mill retraction events at this journal's parent group (Hindawi/Wiley); PMC shows that several articles from this journal itself were retracted as a result (such as PMC10356437, PMC10700863, PMC10533236), a specific, verifiable fact directly relevant to assessing audit credibility
+- https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/ — reports that Hindawi, then this journal's publisher, had retracted over 8,000 articles in 2023; it does not name this journal (read 2026-12-25)
 - https://scirev.org/journal/advances-in-human-computer-interaction/ — 0 reviews submitted, all time/acceptance rate fields n/a
 - https://www.iikx.com/sci/technology/27063.html — the average review speed/acceptance ratio fields are both blank, and the submission experience section has no content
 

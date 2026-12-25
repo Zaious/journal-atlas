@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-A single recent SciRev review reflects a negative experience: one reviewer's report was described by the submitter as very poorly written and showing zero expertise in the field, and the submitter speculated they were possibly a graduate student; SciRev's overall "review report quality" score is only 1.5/5.0, "difficulty of review comments" is rated 5.0/5.0 (extremely difficult), and "overall handling satisfaction" 2.0/5.0. However, this is only a single (or very few) self-reported review on SciRev, not a statistically significant sample, and should not be treated as a conclusion about the journal's general culture.
+A single recent SciRev review gives low ratings: "review report quality" 1.5/5.0, "difficulty of review comments" 5.0/5.0 (extremely difficult) and "overall handling satisfaction" 2.0/5.0. It is one self-reported review and says nothing certain about the journal's general culture.
 
 ### Sensitive Topics
 

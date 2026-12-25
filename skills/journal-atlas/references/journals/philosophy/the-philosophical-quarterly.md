@@ -40,7 +40,7 @@
 | **h-index** | 127 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.49 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev provides no usable acceptance/rejection rate figures (the field is marked Not available). One SciRev comment says that the referee gave very positive comments but the editor still decided to reject (apparently just not to her taste), that this had happened at the journal more than once, and that it made the commenter not want to referee for them again: if the editor will overturn the referees' advice anyway, what is the point of reviewing? (SciRev, a single commenter's view, not a general conclusion; this reports the gist, not a verbatim copy) | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev provides no usable acceptance/rejection rate figures (the field is marked Not available). One SciRev review (n=1) says the editor rejected a paper after favourable referee comments. One report, not a general conclusion. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [32/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
