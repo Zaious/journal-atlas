@@ -169,7 +169,8 @@ read each word.
    say so first, call the venues leads, and name no top pick. When it says that the
    paper's limits ruled out the venues on the subject, name the limit and ask
    whether it can change. When the first place matches few of the topics, name the
-   venues that match more of them beside it. A topic that finds two
+   venues that match more of them beside it. When nobody has checked whether the
+   venues take the paper's language, say so with each one you name. A topic that finds two
    venues, or half of all, needs another word.
 6. Tell the user which topic names were used.
 

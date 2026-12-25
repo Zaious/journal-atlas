@@ -42,8 +42,9 @@ def test_a_venue_known_to_take_chinese_comes_before_one_nobody_checked():
     unchecked = scored("unchecked", 90, 80, None)
     known = scored("known", 60, 55, ("Chinese", "English"))
     assert order(CHINESE, unchecked, known) == ["known", "unchecked"]
-    # Also before one on the subject: that is no use in a language it refuses.
-    assert order(CHINESE, unchecked, scored("off topic", 0, 20, ("Chinese",))) == ["off topic", "unchecked"]
+    # Subject first: known and matching, unchecked and matching, then the rest.
+    others = [scored("off topic", 0, 90, ("Chinese",)), scored("no topics", None, 95, ("Chinese",))]
+    assert order(CHINESE, *others, unchecked, known) == ["known", "unchecked", "no topics", "off topic"]
 
 
 @pytest.mark.parametrize("languages", [["English"], ["Chinese", "English"]])
@@ -61,10 +62,12 @@ def test_unchecked_languages_are_counted_in_a_warning():
     assert line.endswith("1 of them match the subject, the best being u.")
 
 
-def test_only_venues_known_to_take_the_language_count_as_left():
-    first, second = warned(CHINESE, scored("x", 0, 50, ("Chinese",)), *(scored(f"u{i}", 90, 80, None) for i in range(3)))
-    assert "ruled out 3 of the 3 venues that publish much on it (language not checked: 3)" in first
-    assert "nobody has checked" in second
+def test_it_is_said_when_no_venue_on_the_subject_is_known_to_take_the_language():
+    unchecked = [scored(f"u{i}", 90, 80, None) for i in range(3)]
+    (line,) = warned(CHINESE, scored("off topic", 0, 50, ("Chinese",)), *unchecked)
+    assert line.endswith("No venue on the subject is known to take the paper's language.")
+    (line,) = warned(CHINESE, scored("known", 60, 50, ("Chinese",)), *unchecked)
+    assert "is known to take" not in line
 
 
 def test_a_dormant_venue_is_not_first_and_covers_nothing():

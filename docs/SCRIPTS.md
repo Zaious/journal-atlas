@@ -34,6 +34,9 @@ python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords 
   has checked whether a venue takes the paper's language. The first places are
   then leads and not recommendations. A separate line says when the subject is
   covered but your own limits ruled out the venues on it, and which limits did.
+- **Order**: venues on the subject come first; among them, those known to take the
+  paper's language, then those that fit the budget. With three topics or more, a
+  venue that matches only one of them comes after those that match more.
 - **AI use**: `--ai-usage` takes `none` (the default), `editing` (AI only polished
   the author's own wording) or `drafting` (AI wrote some of the text).
 - **Read what `fit_score.py` prints under each venue.** Hard blockers are not

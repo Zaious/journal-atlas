@@ -69,6 +69,7 @@ from __future__ import annotations
 import argparse
 import difflib
 import json
+import math
 import re
 import sys
 from collections import Counter
@@ -192,6 +193,8 @@ class Paper:
     # word stands in some topic names: related, but not the subject itself, so
     # they count LOOSE_MATCH of a full match. Set by expand_topics().
     loose_aliases: dict[str, list[str]] = field(default_factory=dict)
+    # How rare each listed topic is among the venues searched, set by expand_topics().
+    topic_rarity: dict[str, float] = field(default_factory=dict)
     # What to do with venues that take English and other languages. Only the
     # user's own statement may change it from "include".
     multilingual_venues: str = "include"  # include / last / exclude
@@ -254,6 +257,7 @@ class JournalScore:
     charges: tuple["Charge", ...] = ()  # owed beside the open access fee
     submission_fee_status: Optional[str] = None  # "charged" / "none" / None: not recorded
     needs_waiver: bool = False  # above the budget unless somebody else pays, see needs_waiver()
+    narrow_match: int = 0       # see narrow_match()
     # Languages the venue accepts manuscripts in; None = not verified.
     submission_languages: Optional[list[str]] = None
     # Why it was left out for language ("language" / "preference"), else None.
@@ -282,12 +286,13 @@ class JournalScore:
 
     def set_length(self, paper: Paper, journal: dict[str, Any]) -> None:
         """Record what could not be decided from the entry: length, cost,
-        ethics approval, AI text. The name is older than the last three, and
-        demo/backend/main.py calls it."""
+        ethics approval, AI text, and what ranking_key() needs of the entry. The
+        name is older than all but the first, and demo/backend/main.py calls it."""
         self.apc_other = journal.get("apc_other")
         self.charges = tuple(journal.get("charges") or ())
         self.submission_fee_status = journal.get("submission_fee_status")
         self.needs_waiver = needs_waiver(paper, journal)
+        self.narrow_match = narrow_match(paper, journal)
         self.warnings.extend(constraint_notes(paper, journal))
 
     def cost_note(self) -> str:
@@ -2293,7 +2298,34 @@ def language_unconfirmed(paper: "Paper", js: "JournalScore") -> bool:
             and "English" not in {base_language(name) for name in paper.manuscript_languages})
 
 
-def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, bool, bool, float, bool]:
+# A topic listed by fewer venues than this counts as if so many listed it.
+RAREST_COUNTED = 5
+# One matched topic below this share of the paper's topics, weighted by rarity, is
+# a broad word beside narrow ones: "women" beside "maternal health" and "midwifery".
+BROAD_SHARE = 0.2
+
+
+def narrow_match(paper: "Paper", journal: dict[str, Any]) -> int:
+    """0, or for a paper with three listed topics or more 1 when the venue matches
+    one of them, and 2 when that one is a broad word (BROAD_SHARE).
+
+    The topic score is a mean and a quarter of the total, so journals about
+    education and organizations led for maternal health through "women" alone.
+    Tested on 2026-12-25 with 25 queries of several topics and 24 more written
+    before the rule was tried on them, each with the fields that answer it: the
+    share of the first five in those fields rose from 75% to 81% and from 64% to
+    71%. Weighting the mean by rarity instead gave 75% on the first 25."""
+    if len(paper.topic_rarity) < 3:
+        return 0
+    matched = [topic for topic, strength in topic_strengths(paper, journal).items()
+               if strength > 0 and topic in paper.topic_rarity]
+    if len(matched) != 1:
+        return 0
+    whole = sum(paper.topic_rarity.values())
+    return 2 if paper.topic_rarity[matched[0]] < BROAD_SHARE * whole else 1
+
+
+def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, bool, bool, int, float, bool]:
     """Sort key for passing venues: score, with these exceptions.
 
     multilingual_venues "last" moves venues taking English and other languages
@@ -2304,17 +2336,20 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, b
     stay among those without a match, by score. A venue about which nothing is
     known has the neutral 50 and comes after the others that have it. Within each
     of these groups a venue that may be dormant comes after the active ones.
-    Before all of that, a venue of language_unconfirmed() comes after those known
-    to take the paper: a subject that fits is no use in a language it refuses.
-    Among the venues that match, and among those that do not, one that fits the
-    budget only with a waiver, an agreement or an exemption comes last.
+    Among the venues that match, and among those that do not, a venue of
+    language_unconfirmed() comes after those known to take the paper, and one that
+    fits the budget only with a waiver, an agreement or an exemption after those
+    that fit it. For part of 2026-12-25 the language came before the subject, and
+    a paper in Chinese on human-computer interaction was sent to a sports journal.
+    Within all of these, a narrow_match() comes after a venue that matches more.
     Scores are not changed.
     """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
-            language_unconfirmed(paper, js),
             topic_basis(paper, js) != TOPIC_MATCH,
+            language_unconfirmed(paper, js),
             js.needs_waiver,
             js.publication_status == DORMANT,
+            js.narrow_match,
             -js.score,
             not dimensions_with_data(js.dimension_scores))
 
@@ -2348,7 +2383,7 @@ def ranking_warnings(paper: "Paper", results: list["JournalScore"], strengths: d
             lines.append("WARNING: no topic was given, so this ranking says nothing about subject fit.")
     elif topic_found:
         active = [js for js in results if js.publication_status not in NOT_A_TARGET | {DORMANT}]
-        left = [js for js in active if not js.eliminated and not language_unconfirmed(paper, js)]
+        left = [js for js in active if not js.eliminated]
 
         # A topic that no entry lists has its own warning, in topic_messages().
         listed = [t for t in paper.topics if any(strengths[js.path][t] > 0 for js in results)]
@@ -2364,8 +2399,7 @@ def ranking_warnings(paper: "Paper", results: list["JournalScore"], strengths: d
         named = ", ".join(f'"{t}" ({covering(t, active)})' for t in thin)
         strong = [js for js in active if max(strengths[js.path].values()) >= COVERED]
         lost = [js for js in strong if js not in left]
-        kinds = Counter(elimination_kind(js.elimination_reason or "") if js.eliminated else "language not checked"
-                        for js in lost)
+        kinds = Counter(elimination_kind(js.elimination_reason or "") for js in lost)
         why = f"{len(lost)} of the {len(strong)} venues that publish much on it (" + "; ".join(
             f"{kind}: {n}" for kind, n in kinds.most_common()) + ")"
         if not covers(active):
@@ -2380,8 +2414,7 @@ def ranking_warnings(paper: "Paper", results: list["JournalScore"], strengths: d
             if 2 * len(lost) > len(strong):
                 lines.append(f"Note: the paper's limits ruled out {why}.")
 
-        # The mean over the topics lets a venue lead on one of three. Reordering by
-        # the number of topics made some covered subjects worse, so it is said.
+        # The venues that match more may come later for their language or cost.
         def matched(js: "JournalScore") -> int:
             return sum(strengths[js.path][t] > 0 for t in listed)
 
@@ -2396,9 +2429,13 @@ def ranking_warnings(paper: "Paper", results: list["JournalScore"], strengths: d
         on_subject = [js.name for js in unconfirmed if topic_basis(paper, js) == TOPIC_MATCH]
         lines.append(f"WARNING: nobody has checked whether {len(unconfirmed)} of the {len(passing)} venues take "
                      f"manuscripts in {' or '.join(paper.manuscript_languages)}, and many of them publish in English "
-                     "only. They come after the venues known to take the paper; check the journal's own page first."
+                     "only. On the same subject they come after the venues known to take the paper; check the "
+                     "journal's own page first."
                      + (f" {len(on_subject)} of them match the subject, the best being {'; '.join(on_subject[:3])}."
-                        if on_subject else ""))
+                        if on_subject else "")
+                     + (" No venue on the subject is known to take the paper's language."
+                        if on_subject and not any(topic_basis(paper, js) == TOPIC_MATCH and js not in unconfirmed
+                                                  for js in passing) else ""))
     return lines
 
 
@@ -3109,8 +3146,11 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
                 return (len(set(wanted) & about),
                         difflib.SequenceMatcher(None, topic.lower(), name.lower()).ratio())
             nearest = sorted(names, key=closeness, reverse=True)[:3]
+        listed_by = venues(direct + read_as)
+        if listed_by:
+            paper.topic_rarity[topic] = math.log(len(journals) / max(listed_by, RAREST_COUNTED))
         report[topic] = {"read_as": read_as, "loose": loose, "nearest": nearest, "matches": bool(direct or read_as),
-                         "venues": venues(direct + read_as)}
+                         "venues": listed_by}
     return report
 
 
@@ -3240,7 +3280,7 @@ FLAG_ATTRIBUTES = {
     "fields": "fields", "manuscript_languages": "manuscript_languages",
     "multilingual_venues": "multilingual_venues",
 }
-_SET_BY_THE_SCORER = {"topic_aliases", "loose_aliases"}
+_SET_BY_THE_SCORER = {"topic_aliases", "loose_aliases", "topic_rarity"}
 
 
 def build_paper(args: argparse.Namespace) -> Paper:
@@ -3366,6 +3406,8 @@ def main() -> int:
                   + ("" if r.submission_fee_status else " (whether there is a submission fee is not recorded)"))
             share = parsed[r.path].get("english_share") if not r.submission_languages else None
             print(f"     Submission languages: {describe_languages(r.submission_languages)}"
+                  + (f"; ask whether it takes {' or '.join(paper.manuscript_languages)}"
+                     if language_unconfirmed(paper, r) else "")
                   + (f" (research articles in English: {share})" if share else ""))
             limit = describe_length_limit(parsed[r.path])
             if limit:
