@@ -185,6 +185,7 @@ class Listing:
     held: str | None = None          # why the field is not to be used; `deadline` is then None
     stated: list[dt.date] = field(default_factory=list)  # the dates that the text of a held call names
     read: dt.date | None = None      # the day the page was read, where that is not the day of the run
+    checked: bool = True             # False: the call's own page was not read this time, so the field was not compared with the text
 
 
 # ---------- records ----------
@@ -344,7 +345,8 @@ class Dataset:
             record["sources"].append(source)
         source["read"] = max(day, source["first_seen"])
         before = source["deadline"]
-        if listing.deadline or listing.held:
+        seen_before = not listing.checked and before and before == _iso(listing.deadline)     # nothing new: what was read then stands
+        if (listing.deadline or listing.held) and not seen_before:
             source["deadline"] = _iso(listing.gives or listing.deadline)
             source.pop("read_as", None)
             if listing.held:
@@ -352,14 +354,16 @@ class Dataset:
                 source["read_as"] = record["deadline"] if record["deadline"] in [_iso(d) for d in listing.stated] else None
             elif source["deadline"] != _iso(listing.deadline):
                 source["read_as"] = _iso(listing.deadline)
+        fixed = self.corrections.get(source["url"], {})
+        moved = source["deadline"] != before and (source["deadline"], before) != (fixed.get("deadline_was"), fixed.get("gives"))
         correction = self._correct(source)
 
         best = min(_rank(s["role"]) for s in record["sources"])
         leads = _rank(listing.role) <= best  # this listing is as authoritative as any the record has
 
-        top = self._settle(record, today, listing.dates, moved=before != source["deadline"])
+        top = self._settle(record, today, listing.dates, moved=moved)
         on_hold = top is None and listing.held
-        if top is source or on_hold:
+        if (top is source or on_hold) and not seen_before:
             record.pop("note", None)
             if on_hold or listing.note:
                 record["note"] = listing.held if on_hold else listing.note

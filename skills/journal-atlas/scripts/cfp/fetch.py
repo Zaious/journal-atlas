@@ -121,6 +121,7 @@ class Fetcher:
         self.transport, self.sleep, self.clock, self.now = transport, sleep, clock, now
         self.requests = 0      # network requests made
         self.from_cache = 0    # pages served from the cache
+        self.list_read: dt.date | None = None  # the day the first page given out was read: a site's list. collect_calls.py resets it for each site
         self._last: float | None = None
         self._robots: dict[str, urllib.robotparser.RobotFileParser] = {}
         self._crawl_delay: dict[str, float] = {}
@@ -143,8 +144,19 @@ class Fetcher:
         except (ValueError, KeyError):
             return None
         if self.offline or max_age_days is None or age <= dt.timedelta(days=max_age_days):
+            self._note(dt.datetime.fromisoformat(saved["fetched"]))
             return saved["text"]
         return None
+
+    def _note(self, moment: dt.datetime) -> None:
+        self.list_read = self.list_read or moment.astimezone().date()
+
+    def read_on(self, url: str) -> dt.date | None:
+        """The day a page in the cache was read."""
+        path = self._cache_file(url)
+        if path is None or not path.is_file():
+            return None
+        return dt.datetime.fromisoformat(json.loads(path.read_text(encoding="utf-8"))["fetched"]).astimezone().date()
 
     def _store(self, url: str, text: str) -> None:
         path = self._cache_file(url)
@@ -171,6 +183,9 @@ class Fetcher:
             self.requests += 1
         if not (root / ".git").is_dir():
             raise FetchError(f"{repository}: not in the cache")
+        stamp = root / ".git" / "shallow"
+        if self.offline and stamp.is_file():
+            self._note(dt.datetime.fromtimestamp(stamp.stat().st_mtime, dt.timezone.utc))
         head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True)
         return root, head.stdout.strip()
 

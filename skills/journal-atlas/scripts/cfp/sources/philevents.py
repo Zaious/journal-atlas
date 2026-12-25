@@ -15,9 +15,15 @@ deadline with its year, the dates and place of the event, and the address the
 organizer gave for it. The site has no field for the journal of a publication
 call; cfp/match.py reads it from the title.
 
+The field "Submission deadline" is typed in by the organizer and is often left
+on the first day of the event. So the text of the call is read for its own
+deadline and for what is due (cfp/wording.py), and a call where the two do not
+agree is held until somebody has looked. A listing that registers people who
+attend is no call and is set aside.
+
 The site's terms say announcements belong to those who submitted them and may
 not be reproduced without permission. So nothing of an announcement's text is
-taken: only the fields above. The call's page also names the person who
+kept: only the fields above and dates. The call's page also names the person who
 entered it; that is never read.
 """
 from __future__ import annotations
@@ -28,6 +34,7 @@ import re
 from typing import Iterator
 from urllib.parse import urljoin
 
+from .. import wording
 from ..fetch import FetchError, Fetcher
 from ..model import Listing
 
@@ -43,6 +50,7 @@ Q = r"""['"]"""
 _EVENT = re.compile(rf"<div class={Q}event{Q}")
 _MONTHS = {m: i + 1 for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+_NOT_A_CALL = re.compile(r"^\W*(?:(?:attendees?|participants?|audience)\s+)?registration\b", re.I)
 _LONG_DATE = r"([A-Z][a-z]+)\s+(\d{1,2}),\s+(\d{4})"
 
 
@@ -101,7 +109,8 @@ def parse_list(page: str, listing: str, today: dt.date) -> tuple[list[Listing], 
 def parse_detail(page: str) -> dict:
     """The fields of a call's page: deadline, event dates, city, country, the call's own address."""
     out: dict = {}
-    m = re.search(r"Submission deadline:\s*" + _LONG_DATE, page)
+    # In its own block: the head of the page repeats the text of the call, which may have a "Submission deadline:" too.
+    m = re.search(rf"class={Q}timeInfo{Q}.*?Submission deadline:\s*" + _LONG_DATE, page, re.S)
     if m:
         out["deadline"] = _date(*m.groups())
     m = re.search(r"Conference date\(s\):\s*(?:<br\s*/?>)?\s*" + _LONG_DATE + r"(?:\s*-\s*" + _LONG_DATE + ")?", page)
@@ -121,6 +130,12 @@ def parse_detail(page: str) -> dict:
     return out
 
 
+def call_text(page: str) -> str:
+    """The announcement. Read for its dates, never kept."""
+    m = re.search(r'itemprop="description"[^>]*>(.*?)<h2>Supporting material', page, re.S)
+    return wording.plain(m.group(1)) if m else ""
+
+
 def read(fetcher: Fetcher, today: dt.date, details: bool = True,
          known: dict[str, str | None] | None = None, report: dict | None = None) -> Iterator[Listing]:
     """Every call on the two lists. `known` maps the address of a call already
@@ -137,10 +152,16 @@ def read(fetcher: Fetcher, today: dt.date, details: bool = True,
         rows = list({row.url: row for row in rows}.values())
         report[listing] = {"listed": total, "read": len(rows), "pages_not_read": 0}
         for row in rows:
+            if _NOT_A_CALL.search(row.title):
+                report[listing]["set_aside"] = report[listing].get("set_aside", 0) + 1
+                continue
+            row.checked = False
+            page = None
             if details:
                 changed = row.url in known and known[row.url] != (row.deadline.isoformat() if row.deadline else None)
                 try:
-                    detail = parse_detail(fetcher.get(row.url, max_age_days=0 if changed else DETAIL_MAX_AGE_DAYS))
+                    page = fetcher.get(row.url, max_age_days=0 if changed else DETAIL_MAX_AGE_DAYS)
+                    detail = parse_detail(page)
                 except FetchError:  # one page missing does not lose the row; a refusal still stops the site
                     report[listing]["pages_not_read"] += 1
                     detail = {}
@@ -149,4 +170,7 @@ def read(fetcher: Fetcher, today: dt.date, details: bool = True,
                 for name in ("event_start", "event_end", "city", "country", "official_url"):
                     if detail.get(name):
                         setattr(row, name, detail[name])
+                if page is not None:
+                    row.checked = True
+                    wording.apply(row, call_text(page))
             yield row

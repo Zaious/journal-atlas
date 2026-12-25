@@ -244,6 +244,20 @@ def test_read_without_details_asks_only_for_the_lists():
     assert not any("/event/show/" in url for url in web.asked)
 
 
+def test_a_run_from_the_cache_keeps_the_day_each_page_was_read(tmp_path):
+    lists, page = dt.datetime(2026, 12, 20, 12, tzinfo=dt.timezone.utc), dt.datetime(2026, 12, 21, 12, tzinfo=dt.timezone.utc)
+    now = [lists]
+    first, _, _ = reader(tmp_path=tmp_path, now=lambda: now[0])
+    for url in SITE:
+        now[0] = page if "/event/show/" in url else lists
+        first.get(url)
+    offline, web, _ = reader(tmp_path=tmp_path, offline=True, now=lambda: page + dt.timedelta(days=5))
+    data = model.Dataset()
+    (row,) = collect_calls.read_sites(data, ["philevents"], offline, dt.date(2026, 12, 26), True, [])
+    assert row["read"] == "2026-12-20" and web.asked == []
+    assert {s["read"] for r in data.records for s in r["sources"]} == {"2026-12-21"}
+
+
 def test_one_missing_page_keeps_the_row_and_a_refusal_stops_the_site():
     pages = {k: v for k, v in SITE.items() if not k.endswith("/103")}
     report: dict = {}
@@ -347,6 +361,9 @@ def test_a_reviewed_date_applies_to_the_file_and_to_every_later_read(more, gives
         assert (record["deadline"], record["submit"], record["extended"]) == ("2027-01-04", "paper", False)
         assert (record["sources"][0]["deadline"], record["sources"][0]["read_as"]) == (gives, read_as)
         assert "previous_deadlines" not in record      # the source did not move: it was misread
+    ds = model.Dataset([], corrections=[{**FIX, **more}])
+    ds.add(L(deadline=dt.date(2027, 5, 21)), TODAY)
+    assert "previous_deadlines" not in ds.records[0]
     again.add(L(deadline=dt.date(2027, 6, 1)), TODAY)  # the source changes its date: the correction has ended
     assert again.records[0]["deadline"] == "2027-06-01" and "read_as" not in again.records[0]["sources"][0]
 

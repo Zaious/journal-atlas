@@ -75,8 +75,11 @@ def read_sites(dataset: model.Dataset, names: list[str], fetcher: fetch.Fetcher,
         row |= {k: v for k, v in (("name", getattr(source, "LABEL", None)), ("licence", getattr(source, "LICENCE", None))) if v}
         report: dict = {}
         count = 0
+        fetcher.list_read = None
         try:
             for listing in source.read(fetcher, today, details=details, known=known, report=report):
+                if fetcher.offline:      # nothing was read today: the day the page was
+                    listing.read = fetcher.read_on(listing.url) or fetcher.list_read
                 if listing.url not in removed:  # taken out on request: not added back by a later read
                     dataset.add(listing, today)
                 count += 1
@@ -86,6 +89,8 @@ def read_sites(dataset: model.Dataset, names: list[str], fetcher: fetch.Fetcher,
         except fetch.FetchError as exc:
             row.update(status="failed", reason=str(exc))
         row["listings"] = count
+        if fetcher.offline and fetcher.list_read:
+            row["read"] = fetcher.list_read.isoformat()
         if report:
             row["lists"] = report
         rows.append(row)
@@ -283,8 +288,6 @@ def main(argv: list[str] | None = None) -> int:
               f"; dates differ: the entry has {', '.join(entry)}, {record['sources'][0]['site']} has {record['deadline']}"))
         records.remove(record)
     for record in records:
-        if not record["deadline"] and record.get("note"):
-            print(f"on hold: {record['id']} {record['title']}: the field gives {record['sources'][0]['deadline']}. {record['note']} {record['sources'][0]['url']}")
         given = {s["site"]: model.date_used(s) for s in record["sources"] if s["site"] in model.CURATED}
         if len(set(given.values())) > 1:
             print(f"lists differ: {record['title']}: " + ", ".join(f"{k} {v}" for k, v in given.items()) + f"; {record['deadline']} is used; {record['official_url']}")
@@ -313,6 +316,10 @@ def main(argv: list[str] | None = None) -> int:
             sites = sorted([s for s in sites if s["site"] != site] + [
                 {"site": site, "role": SOURCES[site].ROLE, "home": SOURCES[site].HOME,
                  "read": before.get("read", today.isoformat()), "status": "not-used", "reason": reason}], key=lambda s: s["site"])
+    for record in records:
+        if not record["deadline"] and record.get("note") and publish.written(record):
+            print(f"on hold, read it and give the date in {OVERRIDES}: {record['id']} {record['title']}, field {record['sources'][0]['deadline']}, "
+                  f"{record['sources'][0]['url']} ({record['note']})")
     cands = candidates(records, entries)
 
     for line in summary(records, dataset.stats, sites, cands, fetcher):

@@ -14,6 +14,7 @@
       "deadline": "2026-02-01",
       "extended": false,
       "status": "expired",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "Philosophy of Law",
@@ -58,7 +59,7 @@
           "listing": "event",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2026-02-01"
         }
       ]
@@ -75,6 +76,7 @@
       "deadline": "2026-04-01",
       "extended": false,
       "status": "expired",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -110,7 +112,7 @@
           "listing": "event",
           "deadline": "2027-04-01",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2026-04-01"
         }
       ]
@@ -171,7 +173,7 @@
           "listing": "event",
           "deadline": "2027-06-01",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2026-06-01"
         }
       ]
@@ -227,7 +229,7 @@
           "listing": "publication",
           "deadline": "2027-02-28",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Crossings: Journal of Migration & Culture",
           "read_as": "2026-09-30"
         }
@@ -245,6 +247,7 @@
       "deadline": "2026-10-13",
       "extended": false,
       "status": "expired",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "Philosophy of Religion"
@@ -276,7 +279,7 @@
           "listing": "event",
           "deadline": "2027-01-07",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2026-10-13"
         }
       ]
@@ -334,7 +337,7 @@
           "listing": "publication",
           "deadline": "2027-02-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "read_as": "2026-10-31"
         }
       ]
@@ -387,7 +390,7 @@
           "listing": "event",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2026-11-20"
         }
       ]
@@ -438,7 +441,7 @@
           "listing": "event",
           "deadline": "2027-04-02",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2026-12-01"
         }
       ]
@@ -455,6 +458,7 @@
       "deadline": "2026-12-18",
       "extended": false,
       "status": "expired",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "Asian Philosophy"
@@ -488,7 +492,7 @@
           "listing": "event",
           "deadline": "2027-04-13",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2026-12-18"
         }
       ]
@@ -751,6 +755,14 @@
       "deadline": "2026-12-25",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -802,7 +814,7 @@
           "listing": "publication",
           "deadline": "2026-12-25",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -818,6 +830,14 @@
       "deadline": "2026-12-30",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Anthropological Linguistics",
@@ -885,6 +905,14 @@
       "deadline": "2026-12-30",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -940,6 +968,14 @@
       "deadline": "2026-12-30",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -989,6 +1025,14 @@
       "deadline": "2026-12-30",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -1038,6 +1082,14 @@
       "deadline": "2026-12-30",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -1089,6 +1141,14 @@
       "deadline": "2026-12-30",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -1173,7 +1233,7 @@
           "listing": "publication",
           "deadline": "2027-06-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "read_as": "2026-12-30"
         }
       ]
@@ -1370,6 +1430,14 @@
       "deadline": "2026-12-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -1428,6 +1496,14 @@
       "deadline": "2026-12-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Social Science"
@@ -1536,6 +1612,14 @@
       "deadline": "2026-12-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -1597,6 +1681,14 @@
       "deadline": "2026-12-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics"
@@ -1703,6 +1795,14 @@
       "deadline": "2026-12-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -1764,6 +1864,14 @@
       "deadline": "2026-12-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -1803,7 +1911,7 @@
           "listing": "publication",
           "deadline": "2026-12-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -1820,6 +1928,19 @@
       "deadline": "2026-12-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-09-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "american",
@@ -1859,7 +1980,7 @@
           "listing": "publication",
           "deadline": "2026-12-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Polish Journal for American Studies"
         }
       ]
@@ -1877,6 +1998,14 @@
       "deadline": "2026-12-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "fan studies and fandom",
@@ -1918,7 +2047,7 @@
           "listing": "publication",
           "deadline": "2026-12-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Journal of Gaming & Virtual Worlds"
         }
       ]
@@ -1935,6 +2064,14 @@
       "deadline": "2027-01-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -1992,6 +2129,14 @@
       "deadline": "2027-01-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -2039,6 +2184,14 @@
       "deadline": "2027-01-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -2088,6 +2241,14 @@
       "deadline": "2027-01-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -2136,6 +2297,14 @@
       "deadline": "2027-01-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -2184,6 +2353,14 @@
       "deadline": "2027-01-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Social and Political Philosophy"
@@ -2377,6 +2554,14 @@
       "deadline": "2027-01-04",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Linguistics",
@@ -2464,43 +2649,8 @@
           "listing": "event",
           "deadline": "2027-05-21",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2027-01-04"
-        }
-      ]
-    },
-    {
-      "id": "philevents-149937",
-      "title": "Feminist Accountability and Transformative Justice - Special Issue of Feminist Philosophy Quarterly",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "feminist-philosophy-quarterly",
-      "venue_rule": "marker",
-      "venue_name": "Feminist Philosophy Quarterly",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-01-04",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Normative Ethics",
-        "Philosophy of Gender, Race, and Sexuality",
-        "Social and Political Philosophy"
-      ],
-      "official_url": null,
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/149937",
-          "listing": "publication",
-          "deadline": "2027-01-04",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
         }
       ]
     },
@@ -2516,6 +2666,14 @@
       "deadline": "2027-01-04",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -2565,6 +2723,14 @@
       "deadline": "2027-01-04",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy, Miscellaneous",
@@ -2621,6 +2787,14 @@
       "deadline": "2027-01-04",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -2889,6 +3063,14 @@
       "deadline": "2027-01-05",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Ancient Greek and Roman Philosophy",
@@ -2938,7 +3120,7 @@
           "listing": "event",
           "deadline": "2027-01-05",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -2954,6 +3136,14 @@
       "deadline": "2027-01-05",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "M&E, Miscellaneous",
@@ -3015,6 +3205,14 @@
       "deadline": "2027-01-05",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -3049,7 +3247,7 @@
           "listing": "event",
           "deadline": "2027-01-05",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -3185,6 +3383,14 @@
       "deadline": "2027-01-06",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-06",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -3358,6 +3564,14 @@
       "deadline": "2027-01-07",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-07",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophical Traditions",
@@ -3398,7 +3612,7 @@
           "listing": "publication",
           "deadline": "2027-01-07",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         },
         {
           "site": "upenn",
@@ -3407,7 +3621,7 @@
           "listing": "publication",
           "deadline": "2027-01-07",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -3424,6 +3638,14 @@
       "deadline": "2027-01-07",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-07",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "american",
@@ -3465,7 +3687,7 @@
           "listing": "publication",
           "deadline": "2027-01-07",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -3734,6 +3956,14 @@
       "deadline": "2027-01-08",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -3781,6 +4011,14 @@
       "deadline": "2027-01-08",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -3832,6 +4070,14 @@
       "deadline": "2027-01-08",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Mind",
@@ -3867,7 +4113,7 @@
           "listing": "event",
           "deadline": "2027-01-08",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -3883,6 +4129,14 @@
       "deadline": "2027-01-08",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -3930,6 +4184,14 @@
       "deadline": "2027-01-08",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Philosophy of Science",
@@ -3981,6 +4243,14 @@
       "deadline": "2027-01-08",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -4077,7 +4347,7 @@
           "listing": "event",
           "deadline": "2027-05-14",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2027-01-08"
         }
       ]
@@ -4094,6 +4364,14 @@
       "deadline": "2027-01-09",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -4143,6 +4421,14 @@
       "deadline": "2027-01-09",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -4452,6 +4738,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Linguistics",
@@ -4510,6 +4804,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Discourse Analysis",
@@ -4562,6 +4864,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Linguistic Theories",
@@ -4621,6 +4931,19 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-06-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -4639,7 +4962,7 @@
           "listing": "publication",
           "deadline": "2027-01-10",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -4655,6 +4978,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Religion",
@@ -4705,6 +5036,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "19th Century Philosophy",
@@ -4759,7 +5098,7 @@
           "listing": "event",
           "deadline": "2027-01-10",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -4776,6 +5115,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -4824,6 +5171,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -4873,6 +5228,7 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -4917,7 +5273,7 @@
           "listing": "event",
           "deadline": "2027-01-10",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -4933,6 +5289,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -4983,6 +5347,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -5047,6 +5419,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -5106,6 +5486,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Continental Philosophy",
@@ -5151,7 +5539,7 @@
           "listing": "publication",
           "deadline": "2027-01-10",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -5167,6 +5555,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -5216,6 +5612,14 @@
       "deadline": "2027-01-10",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -5308,7 +5712,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2027-01-10"
         }
       ]
@@ -5867,6 +6271,14 @@
       "deadline": "2027-01-11",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-11",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Mind",
@@ -5928,6 +6340,14 @@
       "deadline": "2027-01-11",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-11",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -5987,6 +6407,14 @@
       "deadline": "2027-01-11",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-11",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "19th Century Philosophy",
@@ -6095,6 +6523,7 @@
       "deadline": "2027-01-11",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "General Philosophy of Science",
@@ -6138,9 +6567,10 @@
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157069",
           "listing": "event",
-          "deadline": "2027-01-11",
+          "deadline": "2027-01-04",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25",
+          "read_as": "2027-01-11"
         }
       ]
     },
@@ -6156,6 +6586,14 @@
       "deadline": "2027-01-11",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-11",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Social Science",
@@ -6481,6 +6919,14 @@
       "deadline": "2027-01-12",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-12",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Mind",
@@ -7992,6 +8438,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Morphology",
@@ -8051,6 +8505,19 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-05-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Discourse Analysis"
@@ -8103,6 +8570,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Linguistics"
@@ -8158,6 +8633,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics",
@@ -8176,6 +8659,55 @@
           "deadline": "2027-01-15",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "philevents-149937",
+      "title": "Feminist Accountability and Transformative Justice - Special Issue of Feminist Philosophy Quarterly",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "feminist-philosophy-quarterly",
+      "venue_rule": "marker",
+      "venue_name": "Feminist Philosophy Quarterly",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "previous_deadlines": [
+        {
+          "deadline": "2027-01-04",
+          "replaced": "2026-12-25"
+        }
+      ],
+      "extended": true,
+      "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
+      "area": "humanities-social",
+      "topics": [
+        "Normative Ethics",
+        "Philosophy of Gender, Race, and Sexuality",
+        "Social and Political Philosophy"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/149937",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25"
         }
       ]
     },
@@ -8213,7 +8745,7 @@
     {
       "id": "philevents-152145",
       "title": "Notre Dame Summer Seminars in Philosophy of Religion",
-      "kind": "conference",
+      "kind": "summer-school",
       "class": "standalone",
       "venue": null,
       "venue_name": null,
@@ -8267,7 +8799,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -8347,6 +8879,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Social and Political Philosophy"
@@ -8396,6 +8936,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Philosophy of Science",
@@ -8447,6 +8995,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Meta-Ethics"
@@ -8495,6 +9051,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -8546,6 +9110,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -8597,6 +9169,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Religion",
@@ -8648,6 +9228,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy, Miscellaneous",
@@ -8698,6 +9286,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Religion",
@@ -8743,7 +9339,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -8759,6 +9355,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphilosophy",
@@ -8810,6 +9414,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy"
@@ -8859,6 +9471,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Social Science",
@@ -8894,7 +9514,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -8910,6 +9530,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Meta-Ethics",
@@ -8974,6 +9602,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -9036,6 +9672,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Philosophy of Science",
@@ -9121,7 +9765,7 @@
           "listing": "event",
           "deadline": "2027-01-16",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22",
+          "read": "2026-12-25",
           "read_as": "2027-01-15"
         }
       ]
@@ -9138,6 +9782,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -9200,6 +9852,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -9257,6 +9917,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -9354,6 +10022,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Science, Miscellaneous",
@@ -9463,6 +10139,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophical Traditions, Miscellaneous",
@@ -9522,6 +10206,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Social and Political Philosophy"
@@ -9580,6 +10272,14 @@
       "deadline": "2027-01-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "american",
@@ -9618,7 +10318,7 @@
           "listing": "publication",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -9640,6 +10340,14 @@
       ],
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Asian Philosophy",
@@ -9685,7 +10393,7 @@
           "listing": "event",
           "deadline": "2027-01-17",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -9701,6 +10409,14 @@
       "deadline": "2027-01-17",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy, Miscellaneous",
@@ -9752,6 +10468,14 @@
       "deadline": "2027-01-17",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Biology"
@@ -9809,6 +10533,14 @@
       "deadline": "2027-01-17",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Social and Political Philosophy"
@@ -9858,6 +10590,14 @@
       "deadline": "2027-01-17",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "20th Century Philosophy",
@@ -10081,6 +10821,14 @@
       "deadline": "2027-01-18",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-18",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -10130,6 +10878,14 @@
       "deadline": "2027-01-18",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-18",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "M&E, Miscellaneous",
@@ -10181,6 +10937,14 @@
       "deadline": "2027-01-18",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-18",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Continental Philosophy",
@@ -10228,7 +10992,7 @@
           "listing": "event",
           "deadline": "2027-01-18",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -10673,6 +11437,14 @@
       "deadline": "2027-01-19",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-19",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Computational Linguistics",
@@ -11068,6 +11840,14 @@
       "deadline": "2027-01-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Language"
@@ -11130,6 +11910,14 @@
       "deadline": "2027-01-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -11166,55 +11954,6 @@
       ]
     },
     {
-      "id": "philevents-156717",
-      "title": "Midlands Conference in Critical Thought",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Birmingham City University",
-      "series": null,
-      "deadline": "2027-01-20",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "General"
-      ],
-      "event": {
-        "start": "2027-05-20",
-        "end": "2027-05-21",
-        "city": "Birmingham",
-        "country": "United Kingdom",
-        "mode": "in-person"
-      },
-      "official_url": "https://mcct.site/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "00t67pt25",
-            "name": "Birmingham City University",
-            "listed_as": "Birmingham City University",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/156717",
-          "listing": "event",
-          "deadline": "2027-01-20",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "philevents-156809",
       "title": "Classifying the Mind: Ontological, Epistemological, and Methodological Issues in the Sciences of the Mind",
       "kind": "conference",
@@ -11226,6 +11965,14 @@
       "deadline": "2027-01-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -11278,7 +12025,7 @@
     {
       "id": "philevents-156849",
       "title": "Metaphysical Mayhem 2027",
-      "kind": "conference",
+      "kind": "summer-school",
       "class": "standalone",
       "venue": null,
       "venue_name": null,
@@ -11346,6 +12093,14 @@
       "deadline": "2027-01-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy, Miscellaneous",
@@ -11396,6 +12151,14 @@
       "deadline": "2027-01-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -11447,6 +12210,14 @@
       "deadline": "2027-01-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Computing and Information",
@@ -11510,6 +12281,14 @@
       "deadline": "2027-01-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -11679,6 +12458,14 @@
       "deadline": "2027-01-21",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-21",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -11729,6 +12516,14 @@
       "deadline": "2027-01-21",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-21",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Philosophy of Science",
@@ -11780,6 +12575,14 @@
       "deadline": "2027-01-21",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-21",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -12144,6 +12947,14 @@
       "deadline": "2027-01-22",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Mind",
@@ -12376,6 +13187,14 @@
       "deadline": "2027-01-24",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-24",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -12433,7 +13252,7 @@
           "listing": "publication",
           "deadline": "2027-01-24",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Mudd Undergraduate Journal of Ethics"
         },
         {
@@ -12443,7 +13262,7 @@
           "listing": "publication",
           "deadline": "2027-01-24",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -12681,6 +13500,14 @@
       "deadline": "2027-01-25",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-25",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Phonology"
@@ -12735,6 +13562,14 @@
       "deadline": "2027-01-25",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-25",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Value Theory"
@@ -13247,6 +14082,64 @@
       ]
     },
     {
+      "id": "philevents-156717",
+      "title": "Midlands Conference in Critical Thought",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Birmingham City University",
+      "series": null,
+      "deadline": "2027-01-27",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-27",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
+      "area": "humanities-social",
+      "topics": [
+        "General"
+      ],
+      "event": {
+        "start": "2027-05-20",
+        "end": "2027-05-21",
+        "city": "Birmingham",
+        "country": "United Kingdom",
+        "mode": "in-person"
+      },
+      "official_url": "https://mcct.site/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00t67pt25",
+            "name": "Birmingham City University",
+            "listed_as": "Birmingham City University",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/156717",
+          "listing": "event",
+          "deadline": "2027-01-20",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25",
+          "read_as": "2027-01-27"
+        }
+      ]
+    },
+    {
       "id": "ccfddl-sc-csfw-2027",
       "title": "CSFW 2027",
       "kind": "conference",
@@ -13382,6 +14275,14 @@
       "deadline": "2027-01-29",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-29",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Language",
@@ -13422,6 +14323,108 @@
       ]
     },
     {
+      "id": "philevents-155145",
+      "title": "Second Annual Interdisciplinary Philosophy Conference at Providence College",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Providence College",
+      "series": null,
+      "deadline": "2027-01-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": "humanities-social",
+      "topics": [
+        "History of Western Philosophy",
+        "Philosophical Traditions"
+      ],
+      "event": {
+        "start": "2027-04-03",
+        "city": "Providence",
+        "country": "United States",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00rxpqe74",
+            "name": "Providence College",
+            "listed_as": "Providence College",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/155145",
+          "listing": "event",
+          "deadline": "2027-04-03",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25",
+          "read_as": "2027-01-30"
+        }
+      ]
+    },
+    {
+      "id": "philevents-155297",
+      "title": "Illustrations of the Logic of Science: A Sesquicentennial Celebration",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Department of Philosophy, University of Calgary",
+      "series": null,
+      "deadline": "2027-01-30",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "General"
+      ],
+      "event": {
+        "start": "2027-06-16",
+        "end": "2027-06-18",
+        "city": "Calgary",
+        "country": "Canada",
+        "mode": "in-person"
+      },
+      "official_url": "https://peircesociety.org/2027-general-meeting/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03yjb2x39",
+            "name": "University of Calgary",
+            "listed_as": "University of Calgary",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/155297",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25",
+          "read_as": "2027-01-30"
+        }
+      ]
+    },
+    {
       "id": "philevents-155461",
       "title": "Rethinking Successful AI",
       "kind": "conference",
@@ -13433,6 +14436,14 @@
       "deadline": "2027-01-30",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-30",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Value Theory, Miscellaneous"
@@ -14088,6 +15099,7 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "General Linguistics",
@@ -14152,6 +15164,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Linguistics",
@@ -14205,6 +15225,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Cognitive Science",
@@ -14258,6 +15286,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Linguistics"
@@ -14313,6 +15349,19 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-12-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Psycholinguistics"
@@ -14372,6 +15421,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Anthropological Linguistics",
@@ -14430,6 +15487,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -14480,6 +15545,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "20th Century Philosophy",
@@ -14530,6 +15603,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Normative Ethics"
@@ -14731,6 +15812,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Meta-Ethics"
@@ -14789,6 +15878,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -14836,6 +15933,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics",
@@ -14899,6 +16004,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Meta-Ethics"
@@ -14948,6 +16061,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -14996,6 +16117,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -15055,6 +16184,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -15110,6 +16247,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics",
@@ -15175,6 +16320,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Value Theory",
@@ -15216,7 +16369,60 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "philevents-156893",
+      "title": "Moral Metaphysics at Maryland Workshop (MaMM 2027)",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Department of Philosophy, University of Maryland, College Park",
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "Metaphysics",
+        "Meta-Ethics",
+        "Normative Ethics"
+      ],
+      "event": {
+        "start": "2027-05-21",
+        "end": "2027-05-22",
+        "city": "College Park",
+        "country": "United States",
+        "mode": "in-person"
+      },
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "047s2c258",
+            "name": "University of Maryland, College Park",
+            "listed_as": "University of Maryland, College Park",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/156893",
+          "listing": "event",
+          "deadline": "2027-05-21",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25",
+          "read_as": "2027-01-31"
         }
       ]
     },
@@ -15233,6 +16439,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -15273,6 +16487,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Social and Political Philosophy"
@@ -15322,6 +16544,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -15369,6 +16599,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Value Theory"
@@ -15419,6 +16657,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "african-american",
@@ -15460,7 +16706,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Hungarian Journal of English and American Studies"
         },
         {
@@ -15470,7 +16716,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Hungarian Journal of English and American Studies"
         },
         {
@@ -15480,7 +16726,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Hungarian Journal of English and American Studies"
         },
         {
@@ -15490,7 +16736,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Hungarian Journal of English and American Studies"
         }
       ]
@@ -15508,6 +16754,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -15547,7 +16801,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -15564,6 +16818,14 @@
       "deadline": "2027-01-31",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "interdisciplinary",
@@ -15607,7 +16869,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Journal of Beckett Studies"
         }
       ]
@@ -16461,6 +17723,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Anthropological Linguistics",
@@ -16515,6 +17785,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "official_url": null,
@@ -16569,6 +17847,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "official_url": "https://www.filosoficas.unam.mx/sitio/critica-the-vindication-of-epistemic-norms#.",
@@ -16677,6 +17963,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -16726,6 +18020,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -16775,6 +18077,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Language",
@@ -16826,6 +18136,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Continental Philosophy",
@@ -16875,6 +18193,19 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-02-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -16925,6 +18256,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Value Theory"
@@ -16980,6 +18319,7 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -17012,9 +18352,10 @@
           "role": "aggregator",
           "url": "https://philevents.org/event/show/156113",
           "listing": "event",
-          "deadline": "2027-02-01",
+          "deadline": "2027-02-02",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25",
+          "read_as": "2027-02-01"
         }
       ]
     },
@@ -17030,6 +18371,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "17th/18th Century Philosophy"
@@ -17079,6 +18428,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "20th Century Philosophy",
@@ -17180,6 +18537,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Gender, Race, and Sexuality",
@@ -17231,6 +18596,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Meta-Ethics",
@@ -17282,6 +18655,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Law",
@@ -17331,6 +18712,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "17th/18th Century Philosophy",
@@ -17381,6 +18770,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy"
@@ -17430,6 +18827,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy, Miscellaneous",
@@ -17494,6 +18899,14 @@
       "deadline": "2027-02-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "journals and collections of essays"
@@ -17529,7 +18942,7 @@
           "listing": "publication",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Journal of Illustration"
         }
       ]
@@ -17599,6 +19012,14 @@
       "deadline": "2027-02-03",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-03",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -17797,55 +19218,6 @@
       ]
     },
     {
-      "id": "philevents-157617",
-      "title": "The 17th European Workshop on Ecological Psychology",
-      "kind": "workshop",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Department of Culture and Language, University of Southern Denmark",
-      "series": "European Workshop on Ecological Psychology",
-      "deadline": "2027-02-04",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Philosophy of Cognitive Science"
-      ],
-      "event": {
-        "start": "2027-06-22",
-        "end": "2027-06-25",
-        "city": "Nyborg",
-        "country": "Denmark",
-        "mode": "in-person"
-      },
-      "official_url": "https://ewep2027.github.io/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "03yrrjy16",
-            "name": "University of Southern Denmark",
-            "listed_as": "University of Southern Denmark",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/157617",
-          "listing": "event",
-          "deadline": "2027-02-04",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "ccfddl-ct-ccc-2027",
       "title": "CCC 2027",
       "kind": "conference",
@@ -18017,6 +19389,14 @@
       "deadline": "2027-02-05",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-05",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -18055,6 +19435,61 @@
       ]
     },
     {
+      "id": "philevents-157617",
+      "title": "The 17th European Workshop on Ecological Psychology",
+      "kind": "workshop",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Department of Culture and Language, University of Southern Denmark",
+      "series": "European Workshop on Ecological Psychology",
+      "deadline": "2027-02-05",
+      "previous_deadlines": [
+        {
+          "deadline": "2027-02-04",
+          "replaced": "2026-12-25"
+        }
+      ],
+      "extended": true,
+      "status": "open",
+      "area": "humanities-social",
+      "topics": [
+        "Philosophy of Cognitive Science"
+      ],
+      "event": {
+        "start": "2027-06-22",
+        "end": "2027-06-25",
+        "city": "Nyborg",
+        "country": "Denmark",
+        "mode": "in-person"
+      },
+      "official_url": "https://ewep2027.github.io/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03yrrjy16",
+            "name": "University of Southern Denmark",
+            "listed_as": "University of Southern Denmark",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/157617",
+          "listing": "event",
+          "deadline": "2027-02-05",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": "philevents-157321",
       "title": "Valencia Philosophy Lab Summer School: Experiences and Knowledge",
       "kind": "summer-school",
@@ -18066,6 +19501,14 @@
       "deadline": "2027-02-07",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-07",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -18171,6 +19614,14 @@
       "deadline": "2027-02-08",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-08",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "interdisciplinary",
@@ -18212,7 +19663,7 @@
           "listing": "publication",
           "deadline": "2027-02-08",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Journal of Dance & Somatic Practices"
         }
       ]
@@ -18344,6 +19795,14 @@
       "deadline": "2027-02-10",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-10",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -18913,6 +20372,14 @@
       "deadline": "2027-02-12",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-12",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -18961,6 +20428,14 @@
       "deadline": "2027-02-14",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-14",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Computing and Information"
@@ -19010,6 +20485,14 @@
       "deadline": "2027-02-14",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-14",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Science, Logic, and Mathematics"
@@ -19338,6 +20821,14 @@
       "deadline": "2027-02-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Anthropological Linguistics"
@@ -19394,6 +20885,14 @@
       "deadline": "2027-02-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Anthropological Linguistics",
@@ -19448,6 +20947,14 @@
       "deadline": "2027-02-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -19536,6 +21043,14 @@
       "deadline": "2027-02-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Ancient Greek and Roman Philosophy",
@@ -19585,6 +21100,14 @@
       "deadline": "2027-02-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -19632,6 +21155,14 @@
       "deadline": "2027-02-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Religion",
@@ -19682,6 +21213,14 @@
       "deadline": "2027-02-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Meta-Ethics"
@@ -19731,6 +21270,14 @@
       "deadline": "2027-02-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Physical Science"
@@ -19991,6 +21538,14 @@
       "deadline": "2027-02-16",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-16",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -20040,6 +21595,14 @@
       "deadline": "2027-02-16",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-16",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -20267,6 +21830,14 @@
       "deadline": "2027-02-18",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-18",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -20657,6 +22228,14 @@
       "deadline": "2027-02-19",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-19",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -20707,6 +22286,14 @@
       "deadline": "2027-02-19",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-19",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -20742,6 +22329,65 @@
       ]
     },
     {
+      "id": "upenn-109776",
+      "title": "'Theorizing Fashion Beyond Sustainability'",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "International Journal of Fashion Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-19",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "journals and collections of essays"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2051-7106",
+        "name": "International Journal of Fashion Studies",
+        "publisher": "Intellect",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109776",
+          "listing": "publication",
+          "deadline": "2027-08-01",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-25",
+          "venue_name": "International Journal of Fashion Studies",
+          "read_as": "2027-02-19"
+        }
+      ]
+    },
+    {
       "id": "philevents-155377",
       "title": "15th Principia International Symposium",
       "kind": "conference",
@@ -20753,6 +22399,14 @@
       "deadline": "2027-02-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -20846,6 +22500,16 @@
           "deadline": "2027-02-20",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        },
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/156077",
+          "listing": "event",
+          "deadline": "2027-06-16",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25",
+          "read_as": "2027-02-20"
         }
       ]
     },
@@ -20918,6 +22582,14 @@
       "deadline": "2027-02-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Normative Ethics",
@@ -20969,6 +22641,14 @@
       "deadline": "2027-02-21",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-21",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -21421,6 +23101,14 @@
       "deadline": "2027-02-25",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-25",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -21851,6 +23539,14 @@
       "deadline": "2027-02-28",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-02-28",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Ancient Greek and Roman Philosophy"
@@ -21949,6 +23645,7 @@
       "deadline": "2027-02-28",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -21989,9 +23686,10 @@
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157037",
           "listing": "event",
-          "deadline": "2027-02-28",
+          "deadline": "2027-06-17",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-22",
+          "read_as": "2027-02-28"
         }
       ]
     },
@@ -22007,6 +23705,14 @@
       "deadline": "2027-02-28",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-28",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -22055,6 +23761,14 @@
       "deadline": "2027-02-28",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-28",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General"
@@ -22104,6 +23818,19 @@
       "deadline": "2027-02-28",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-02-28",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-05-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "interdisciplinary",
@@ -22147,7 +23874,7 @@
           "listing": "publication",
           "deadline": "2027-02-28",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "Translation Review"
         }
       ]
@@ -22821,6 +24548,14 @@
       "deadline": "2027-03-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -22863,6 +24598,14 @@
       "deadline": "2027-03-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -22897,6 +24640,14 @@
       "deadline": "2027-03-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Social Science"
@@ -22946,6 +24697,14 @@
       "deadline": "2027-03-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Social Science",
@@ -22988,7 +24747,7 @@
     {
       "id": "philevents-157585",
       "title": "2027 Hamilton College Summer Program in Philosophy (HCSPiP)",
-      "kind": "conference",
+      "kind": "summer-school",
       "class": "standalone",
       "venue": null,
       "venue_name": null,
@@ -23043,7 +24802,7 @@
           "listing": "event",
           "deadline": "2027-03-01",
           "first_seen": "2026-12-22",
-          "read": "2026-12-22"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -23059,6 +24818,14 @@
       "deadline": "2027-03-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Mind",
@@ -23099,6 +24866,68 @@
       ]
     },
     {
+      "id": "upenn-109488",
+      "title": "Digital Gothic: Hoax Horror, Collaborative Storytelling, Internet Folklore, and the Contemporary Gothic Online Special Issue of Gothic Studies",
+      "kind": "special-issue",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "marker",
+      "venue_name": "Gothic Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-01",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "cultural studies and historical approaches",
+        "film and television",
+        "interdisciplinary",
+        "popular culture",
+        "twentieth century and beyond"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1362-7937",
+        "name": "Gothic Studies",
+        "publisher": "Edinburgh University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/109488",
+          "listing": "publication",
+          "deadline": "2027-03-06",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-25",
+          "read_as": "2027-03-01"
+        }
+      ]
+    },
+    {
       "id": "upenn-110790",
       "title": "AO3 Shutdown (Deadline March 1, 2027)",
       "kind": "journal-call",
@@ -23111,6 +24940,14 @@
       "deadline": "2027-03-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -23153,7 +24990,7 @@
           "listing": "publication",
           "deadline": "2027-03-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -23355,6 +25192,14 @@
       "deadline": "2027-03-05",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-05",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -23406,6 +25251,14 @@
       "deadline": "2027-03-05",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-05",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "event": {
@@ -23452,6 +25305,14 @@
       "deadline": "2027-03-06",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-06",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -23491,66 +25352,6 @@
       ]
     },
     {
-      "id": "upenn-109488",
-      "title": "Digital Gothic: Hoax Horror, Collaborative Storytelling, Internet Folklore, and the Contemporary Gothic Online Special Issue of Gothic Studies",
-      "kind": "special-issue",
-      "class": "standalone",
-      "venue": null,
-      "venue_rule": "marker",
-      "venue_name": "Gothic Studies",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-03-06",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "cultural studies and historical approaches",
-        "film and television",
-        "interdisciplinary",
-        "popular culture",
-        "twentieth century and beyond"
-      ],
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "matched_by": "name",
-        "issn_l": "1362-7937",
-        "name": "Gothic Studies",
-        "publisher": "Edinburgh University Press",
-        "signals": [
-          {
-            "source": "openalex",
-            "type": "journal"
-          },
-          {
-            "source": "jufo",
-            "level": "1"
-          },
-          {
-            "source": "norwegian-register",
-            "level": "1"
-          },
-          {
-            "source": "cas",
-            "zone": "3"
-          }
-        ],
-        "as_of": "2026-07-13"
-      },
-      "sources": [
-        {
-          "site": "upenn",
-          "role": "aggregator",
-          "url": "https://call-for-papers.sas.upenn.edu/node/109488",
-          "listing": "publication",
-          "deadline": "2027-03-06",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
-    },
-    {
       "id": "philevents-156597",
       "title": "New Directions in Nordic Epistemology: 5th meeting of the Nordic Epistemology Network",
       "kind": "conference",
@@ -23562,6 +25363,14 @@
       "deadline": "2027-03-07",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-07",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology"
@@ -24345,6 +26154,14 @@
       "deadline": "2027-03-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Applied Ethics",
@@ -24406,6 +26223,14 @@
       "deadline": "2027-03-15",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Action",
@@ -25050,6 +26875,14 @@
       "deadline": "2027-03-26",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-26",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Language",
@@ -25649,6 +27482,66 @@
       ]
     },
     {
+      "id": "philevents-155437",
+      "title": "Navigating the Flow of Information in the Age of Distrust",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Philosophical Department, University of Hradec Králové",
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "Metaphysics and Epistemology",
+        "Science, Logic, and Mathematics"
+      ],
+      "event": {
+        "start": "2027-10-12",
+        "end": "2027-10-13",
+        "city": "Hradec Králové",
+        "country": "Czech Republic",
+        "mode": "in-person"
+      },
+      "official_url": "https://ff.uhk.cz/navigating/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05k238v14",
+            "name": "University of Hradec Králové",
+            "domain": "uhk.cz",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05k238v14",
+            "name": "University of Hradec Králové",
+            "listed_as": "University of Hradec Králové",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/155437",
+          "listing": "event",
+          "deadline": "2027-10-12",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25",
+          "read_as": "2027-03-31"
+        }
+      ]
+    },
+    {
       "id": "conference-map-life-evolution-2027",
       "title": "Evolution Meeting 2027",
       "kind": "conference",
@@ -25842,6 +27735,14 @@
       "deadline": "2027-04-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-04-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "General Linguistics",
@@ -25896,6 +27797,14 @@
       "deadline": "2027-04-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics and Epistemology",
@@ -26141,55 +28050,6 @@
       ]
     },
     {
-      "id": "philevents-155145",
-      "title": "Second Annual Interdisciplinary Philosophy Conference at Providence College",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Providence College",
-      "series": null,
-      "deadline": "2027-04-03",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "History of Western Philosophy",
-        "Philosophical Traditions"
-      ],
-      "event": {
-        "start": "2027-04-03",
-        "city": "Providence",
-        "country": "United States",
-        "mode": "in-person"
-      },
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "00rxpqe74",
-            "name": "Providence College",
-            "listed_as": "Providence College",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/155145",
-          "listing": "event",
-          "deadline": "2027-04-03",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "ccfddl-db-sstd-2027",
       "title": "SSTD 2027",
       "kind": "conference",
@@ -26430,66 +28290,6 @@
       ]
     },
     {
-      "id": "philevents-154073",
-      "title": "The Mathematisation of Nature in the Middle Ages and the Middle Sciences",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Munich Center for Mathematical Philosophy, Ludwig-Maximilians-Universität München",
-      "series": null,
-      "deadline": "2027-04-05",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "History of Western Philosophy",
-        "Metaphysics and Epistemology",
-        "Philosophical Traditions"
-      ],
-      "event": {
-        "start": "2027-04-05",
-        "end": "2027-04-07",
-        "city": "Munich",
-        "country": "Germany",
-        "mode": "in-person"
-      },
-      "official_url": "https://www.mcmp.philosophie.uni-muenchen.de/contact/index.html",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "address",
-            "id": "05591te55",
-            "name": "Ludwig-Maximilians-Universität München",
-            "domain": "uni-muenchen.de",
-            "host_from": "reviewer",
-            "as_of": "2026-12-14"
-          },
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "05591te55",
-            "name": "Ludwig-Maximilians-Universität München",
-            "listed_as": "Ludwig-Maximilians-Universität München",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/154073",
-          "listing": "event",
-          "deadline": "2027-04-05",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "ccfddl-se-oopsla-2027",
       "title": "OOPSLA 2027",
       "kind": "conference",
@@ -26560,6 +28360,14 @@
       "deadline": "2027-04-07",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-04-07",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of the Americas",
@@ -26732,6 +28540,14 @@
       "deadline": "2027-04-09",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-09",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Philosophy of Gender, Race, and Sexuality",
@@ -26813,7 +28629,7 @@
           "listing": "publication",
           "deadline": "2027-04-09",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -26918,6 +28734,14 @@
       "deadline": "2027-04-15",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "gender studies and sexuality",
@@ -26964,7 +28788,7 @@
           "listing": "publication",
           "deadline": "2027-04-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         },
         {
           "site": "upenn",
@@ -26973,7 +28797,7 @@
           "listing": "publication",
           "deadline": "2027-04-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -27035,6 +28859,68 @@
           "deadline": "2027-04-16",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "upenn-111205",
+      "title": "M/C journal issue on the theme of ‘surface’",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "M/C journal",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-16",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": "humanities-social",
+      "topics": [
+        "film and television",
+        "humanities computing and the internet",
+        "interdisciplinary",
+        "journals and collections of essays",
+        "popular culture"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1441-2616",
+        "name": "M/C Journal",
+        "publisher": "Queensland University of Technology",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/111205",
+          "listing": "publication",
+          "deadline": "2027-06-16",
+          "first_seen": "2026-12-23",
+          "read": "2026-12-25",
+          "venue_name": "M/C journal",
+          "read_as": "2027-04-16"
         }
       ]
     },
@@ -27223,6 +29109,14 @@
       "deadline": "2027-04-20",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-04-20",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Metaphysics",
@@ -27395,6 +29289,14 @@
       "deadline": "2027-04-26",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-26",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Value Theory"
@@ -27492,6 +29394,14 @@
       "deadline": "2027-04-30",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -27546,6 +29456,14 @@
       "deadline": "2027-04-30",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [],
       "official_url": null,
@@ -27577,6 +29495,14 @@
       "deadline": "2027-04-30",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "20th Century Philosophy",
@@ -27612,6 +29538,14 @@
       "deadline": "2027-04-30",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-04-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -27649,7 +29583,7 @@
           "listing": "publication",
           "deadline": "2027-04-30",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "International Journal of Sustainable Fashion & Textiles"
         }
       ]
@@ -27721,6 +29655,14 @@
       "deadline": "2027-05-01",
       "extended": false,
       "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-05-01",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "History of Western Philosophy",
@@ -28027,57 +29969,6 @@
           "deadline": "2027-05-18",
           "first_seen": "2026-12-23",
           "read": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "philevents-156893",
-      "title": "Moral Metaphysics at Maryland Workshop (MaMM 2027)",
-      "kind": "workshop",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Department of Philosophy, University of Maryland, College Park",
-      "series": null,
-      "deadline": "2027-05-21",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Metaphysics",
-        "Meta-Ethics",
-        "Normative Ethics"
-      ],
-      "event": {
-        "start": "2027-05-21",
-        "end": "2027-05-22",
-        "city": "College Park",
-        "country": "United States",
-        "mode": "in-person"
-      },
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "047s2c258",
-            "name": "University of Maryland, College Park",
-            "listed_as": "University of Maryland, College Park",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/156893",
-          "listing": "event",
-          "deadline": "2027-05-21",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
         }
       ]
     },
@@ -28474,6 +30365,14 @@
       "deadline": "2027-05-30",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-05-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "Epistemology",
@@ -28690,7 +30589,7 @@
           "listing": "publication",
           "deadline": "2027-05-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23",
+          "read": "2026-12-25",
           "venue_name": "International Journal of Community Music"
         }
       ]
@@ -28708,6 +30607,14 @@
       "deadline": "2027-06-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-06-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -28749,7 +30656,7 @@
           "listing": "publication",
           "deadline": "2027-06-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -28934,6 +30841,14 @@
       "deadline": "2027-06-15",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-06-15",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "american",
@@ -28977,165 +30892,7 @@
           "listing": "publication",
           "deadline": "2027-06-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "philevents-155297",
-      "title": "Illustrations of the Logic of Science: A Sesquicentennial Celebration",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Department of Philosophy, University of Calgary",
-      "series": null,
-      "deadline": "2027-06-16",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "General"
-      ],
-      "event": {
-        "start": "2027-06-16",
-        "end": "2027-06-18",
-        "city": "Calgary",
-        "country": "Canada",
-        "mode": "in-person"
-      },
-      "official_url": "https://peircesociety.org/2027-general-meeting/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "03yjb2x39",
-            "name": "University of Calgary",
-            "listed_as": "University of Calgary",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/155297",
-          "listing": "event",
-          "deadline": "2027-06-16",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "philevents-156077",
-      "title": "EACAP 2027: East Asian Graduate Conference in Analytic Philosophy",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Seoul National University",
-      "series": null,
-      "deadline": "2027-06-16",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "General"
-      ],
-      "event": {
-        "start": "2027-06-16",
-        "end": "2027-06-18",
-        "city": "Seoul",
-        "country": "South Korea",
-        "mode": "in-person"
-      },
-      "official_url": "https://eacap.github.io/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "04h9pn542",
-            "name": "Seoul National University",
-            "listed_as": "Seoul National University",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/156077",
-          "listing": "event",
-          "deadline": "2027-06-16",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "upenn-111205",
-      "title": "M/C journal issue on the theme of ‘surface’",
-      "kind": "journal-call",
-      "class": "standalone",
-      "venue": null,
-      "venue_rule": "field",
-      "venue_name": "M/C journal",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-06-16",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "film and television",
-        "humanities computing and the internet",
-        "interdisciplinary",
-        "journals and collections of essays",
-        "popular culture"
-      ],
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "matched_by": "name",
-        "issn_l": "1441-2616",
-        "name": "M/C Journal",
-        "publisher": "Queensland University of Technology",
-        "signals": [
-          {
-            "source": "openalex",
-            "type": "journal"
-          },
-          {
-            "source": "doaj"
-          },
-          {
-            "source": "jufo",
-            "level": "1"
-          },
-          {
-            "source": "norwegian-register",
-            "level": "1"
-          }
-        ],
-        "as_of": "2026-07-13"
-      },
-      "sources": [
-        {
-          "site": "upenn",
-          "role": "aggregator",
-          "url": "https://call-for-papers.sas.upenn.edu/node/111205",
-          "listing": "publication",
-          "deadline": "2027-06-16",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23",
-          "venue_name": "M/C journal"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -29222,63 +30979,6 @@
           "deadline": "2027-07-31",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "upenn-109776",
-      "title": "'Theorizing Fashion Beyond Sustainability'",
-      "kind": "journal-call",
-      "class": "standalone",
-      "venue": null,
-      "venue_rule": "field",
-      "venue_name": "International Journal of Fashion Studies",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-08-01",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "journals and collections of essays"
-      ],
-      "official_url": null,
-      "verification": {
-        "status": "evidence",
-        "matched_by": "name",
-        "issn_l": "2051-7106",
-        "name": "International Journal of Fashion Studies",
-        "publisher": "Intellect",
-        "signals": [
-          {
-            "source": "openalex",
-            "type": "journal"
-          },
-          {
-            "source": "jufo",
-            "level": "1"
-          },
-          {
-            "source": "norwegian-register",
-            "level": "1"
-          },
-          {
-            "source": "cas",
-            "zone": "4"
-          }
-        ],
-        "as_of": "2026-07-13"
-      },
-      "sources": [
-        {
-          "site": "upenn",
-          "role": "aggregator",
-          "url": "https://call-for-papers.sas.upenn.edu/node/109776",
-          "listing": "publication",
-          "deadline": "2027-08-01",
-          "first_seen": "2026-12-23",
-          "read": "2026-12-23",
-          "venue_name": "International Journal of Fashion Studies"
         }
       ]
     },
@@ -29546,64 +31246,6 @@
       ]
     },
     {
-      "id": "philevents-155437",
-      "title": "Navigating the Flow of Information in the Age of Distrust",
-      "kind": "conference",
-      "class": "standalone",
-      "venue": null,
-      "venue_name": null,
-      "organizer": "Philosophical Department, University of Hradec Králové",
-      "series": null,
-      "deadline": "2027-10-12",
-      "extended": false,
-      "status": "open",
-      "area": "humanities-social",
-      "topics": [
-        "Metaphysics and Epistemology",
-        "Science, Logic, and Mathematics"
-      ],
-      "event": {
-        "start": "2027-10-12",
-        "end": "2027-10-13",
-        "city": "Hradec Králové",
-        "country": "Czech Republic",
-        "mode": "in-person"
-      },
-      "official_url": "https://ff.uhk.cz/navigating/",
-      "verification": {
-        "status": "evidence",
-        "signals": [
-          {
-            "source": "ror",
-            "basis": "address",
-            "id": "05k238v14",
-            "name": "University of Hradec Králové",
-            "domain": "uhk.cz",
-            "as_of": "2026-12-14"
-          },
-          {
-            "source": "ror",
-            "basis": "listed-host",
-            "id": "05k238v14",
-            "name": "University of Hradec Králové",
-            "listed_as": "University of Hradec Králové",
-            "as_of": "2026-12-14"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "site": "philevents",
-          "role": "aggregator",
-          "url": "https://philevents.org/event/show/155437",
-          "listing": "event",
-          "deadline": "2027-10-12",
-          "first_seen": "2026-12-22",
-          "read": "2026-12-22"
-        }
-      ]
-    },
-    {
       "id": "conference-map-life-ice-2028",
       "title": "ICE 2028",
       "kind": "conference",
@@ -29839,6 +31481,14 @@
       "deadline": "2027-12-31",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-12-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "fan studies and fandom",
@@ -29880,7 +31530,7 @@
           "listing": "publication",
           "deadline": "2027-12-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -30223,7 +31873,7 @@
           "listing": "publication",
           "deadline": "2028-03-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -30402,6 +32052,14 @@
       "deadline": "2028-07-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2028-07-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -30443,7 +32101,7 @@
           "listing": "publication",
           "deadline": "2028-07-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
     },
@@ -30460,6 +32118,14 @@
       "deadline": "2028-08-01",
       "extended": false,
       "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2028-08-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
       "area": "humanities-social",
       "topics": [
         "cultural studies and historical approaches",
@@ -30500,9 +32166,71 @@
           "listing": "publication",
           "deadline": "2028-08-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-23"
+          "read": "2026-12-25"
         }
       ]
+    },
+    {
+      "id": "philevents-154073",
+      "title": "The Mathematisation of Nature in the Middle Ages and the Middle Sciences",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": "Munich Center for Mathematical Philosophy, Ludwig-Maximilians-Universität München",
+      "series": null,
+      "deadline": null,
+      "extended": false,
+      "status": "undated",
+      "area": "humanities-social",
+      "topics": [
+        "History of Western Philosophy",
+        "Metaphysics and Epistemology",
+        "Philosophical Traditions"
+      ],
+      "event": {
+        "start": "2027-04-05",
+        "end": "2027-04-07",
+        "city": "Munich",
+        "country": "Germany",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.mcmp.philosophie.uni-muenchen.de/contact/index.html",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05591te55",
+            "name": "Ludwig-Maximilians-Universität München",
+            "domain": "uni-muenchen.de",
+            "host_from": "reviewer",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05591te55",
+            "name": "Ludwig-Maximilians-Universität München",
+            "listed_as": "Ludwig-Maximilians-Universität München",
+            "as_of": "2026-12-14"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "site": "philevents",
+          "role": "aggregator",
+          "url": "https://philevents.org/event/show/154073",
+          "listing": "event",
+          "deadline": "2027-04-05",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-25",
+          "read_as": null
+        }
+      ],
+      "note": "On hold: the deadline field shows a day on or after the start of the event, and the text of the call does not confirm it."
     }
   ]
 }

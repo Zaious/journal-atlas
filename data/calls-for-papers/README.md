@@ -82,8 +82,8 @@ cannot be cut without guessing is shown as the entry has it.
 | `deadline` | The first date an author has to meet. Where the site gives an earlier deadline for abstracts in a field of its own, that one; else the submission deadline. `null` when the site gives none, or while the call is on hold (`note` says why). |
 | `previous_deadlines`, `extended` | Deadlines this call had before, with the date the change was read. `extended` is true when the deadline moved later, or the title says it was extended. |
 | `status` | `open`, `expired` or `undated`, on the date in `as_of`. An expired call is kept, not deleted. |
-| `submit` | Conferences from the three lists: `abstract`, `paper` or `late`; `null` where the list does not say. See [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md). |
-| `dates` | The same conferences: every date of the edition, with what is due (`for`), whether it is the main round (`track`), the time zone in the list's words (`unstated` stays `unstated`) and the conference's page that states it. |
+| `submit` | What is due: `abstract`, `paper` (with or without an abstract due before it) or `late`; absent or `null` where the source does not say. For conferences from the three lists see [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md); for the other sites it is read from the text of the call. |
+| `dates` | For conferences from the three lists every date of the edition, for other calls the deadline and, where the text gives one, the date of the paper after it: with what is due (`for`), whether it is the main round (`track`), the time zone in the list's words (`unstated` stays `unstated`) and the conference's page that states it. |
 | `area` | `biomed`, `engineering` (with the natural sciences and mathematics), `computing`, `humanities-social`, `business-economics`, `education` or `multidisciplinary`; from the source, not from the title. |
 | `topics` | Topic areas in the site's own words. |
 | `event` | For events: `start`, `end`, `city`, `country`, `mode` (`in-person`, `online`, `hybrid`). Present only where the site gives them. |
@@ -438,10 +438,9 @@ event) and all 347 were read, with 345 requests five seconds apart and no page
 refused. They became 343 calls: one was listed twice under the same title and
 three more pairs were joined by a reviewer in `overrides.json`. 230 of them meet
 the rule above. 13 are linked to 10 entries. PhilEvents has one field,
-"Submission deadline", and none for abstracts: an earlier date for abstracts
-that stands only in the announcement's text is not read, so for such a call the
-stored date can be too late (3 such calls were seen in the 347 pages). Check the
-call's own page before relying on a deadline.
+"Submission deadline", and none for abstracts. Organizers type into it, and for
+some calls it holds the first day of the event, a later step or the wrong year.
+Check the call's own page before relying on a deadline.
 
 Pennsylvania, first read 2026-12-23: 290 list pages, one a minute, none refused.
 Of 1,608 posts, 509 had a deadline that had not passed, and 8 of those call for
@@ -450,6 +449,8 @@ survey). The site gives no address for a call, so what can show who is behind
 one is the journal it names: 28 calls of journals at level 1 or above were
 added, and 9 calls already here gained a second address. The other posts,
 calls for anthologies of fiction and poetry among them, are not in the dataset.
+A post's own page is read where the post names a journal or is in the dataset;
+the other pages are not, because of the minute between requests.
 The name field of a post holds a person as often as an institution: only a part
 that is plainly an institution, a society or a journal is kept.
 
@@ -462,6 +463,25 @@ an entry. A first sample of twenty, drawn at random from the open calls before
 the rule was applied, matched its issue page in title, deadline, dates and town;
 on the organizer's own page the deadline was the same for 9 and was not seen for
 6, one site refused, and 4 have no address.
+
+**The deadline field is compared with the text.** On PhilEvents and the
+Pennsylvania site the text of the call is read for the dates it calls a deadline
+(`skills/journal-atlas/scripts/cfp/wording.py`; nothing of the text is kept). A
+call is put on hold, without a deadline and not shown, when
+
+- the field shows a day on or after the start of the event and the text does not
+  give that same day as the deadline;
+- the text gives deadlines and the field's date is not one of them (the same day
+  with another year counts as a slip in the text); or
+- the text has abstracts due first and the field has the date of the paper.
+
+A text in which no deadline was found does not put a call on hold by itself. A
+date that was right before stays when only the field changes and the text still
+names it. The run prints every call on hold; a reviewer reads it and gives the
+date in `overrides.json`. On 2026-12-25 the rules held 29 of the calls in the
+dataset, 23 from PhilEvents and 6 from the Pennsylvania site. All were read by
+hand: 28 have a date from the call or the organizer's page, and 1, whose text
+gives no deadline, stays on hold.
 
 The reader (`skills/journal-atlas/scripts/cfp/fetch.py`) asks `robots.txt`
 first, waits at least 3 seconds between requests (5 by default, longer when
