@@ -1185,6 +1185,22 @@ _NOT_THIS_ROWS_CHARGE = re.compile(
     r"fees? (?:of [^.;]{1,12})?is separate\b", re.IGNORECASE)
 
 
+# "Neither Submission Charges nor Article Processing Charges are required": said
+# in the rows on open access. "No submission charge is stated" is no such statement.
+_FREE_TO_SUBMIT = re.compile(
+    r"\b(?:no|neither|without)\b[^.;|]{0,60}\b(?:submission|submit)\b|"
+    r"\b(?:does not|do not|doesn't) charge\b[^.;|]{0,40}\bsubmission\b", re.IGNORECASE)
+_ABOUT_MONEY = re.compile(r"\b(?:fees?|charges?|cost|payment)\b", re.IGNORECASE)
+_NOT_FOUND_ONLY = re.compile(
+    r"\b(?:is|was|are|were) (?:stated|mentioned|found|named|read|recorded)\b|\bdoes not (?:name|mention|say|state)\b|"
+    r"\blists no\b|\bnone stated\b|\bstatement was\b", re.IGNORECASE)
+
+
+def _states_free_submission(section: str) -> bool:
+    return any(_FREE_TO_SUBMIT.search(clause) and _ABOUT_MONEY.search(clause) and not _NOT_FOUND_ONLY.search(clause)
+               for clause in re.split(r"[.;|]", section))
+
+
 def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, ...], Optional[str]]:
     """(charges, submission fee status). The status is "charged", "none", or
     None when the entry does not record whether a submission fee is asked for.
@@ -1249,6 +1265,8 @@ def read_charges(content: str, model: str = OA_UNKNOWN) -> tuple[tuple[Charge, .
                 r"\b(?:pages?|words|editing|translation)\b", sentence, re.IGNORECASE) and not re.search(
                 r"\bpublication fee\b|article types?", sentence, re.IGNORECASE):
             charges.append(_charge("other charge", sentence, CHARGE_CONDITIONAL))
+    if status is None and _states_free_submission(_extract_subsection(content, "Open Access")):
+        status = "none"
     return tuple(charges), status
 
 

@@ -243,3 +243,18 @@ def test_the_row_over_length_page_charge_is_a_note(cell, note):
 def test_a_voluntary_charge_is_not_owed():
     assert fit_score.read_charges("### Open Access\n\n| **Page charge** | USD 110 per printed page, voluntary |\n")[0] == ()
     assert fit_score.read_charges("### Open Access\n\n| **Optional page charge** | USD 830 for a Letter |\n")[0] == ()
+
+
+@pytest.mark.parametrize("said,status", [
+    ('$0 USD: "Neither Submission Charges nor Article Processing Charges (APCs) are required from authors"', "none"),
+    ("The instructions state no submission fees, publication fees or page charges", "none"),
+    ("No fee is payable to submit or publish otherwise", "none"),
+    ("The journal does not charge authors for submission or publication", "none"),
+    ("No submission charge is stated on the guidelines page", None),
+    ("The page read does not name a submission fee", None),
+    ("The submission portal page lists no submission fee", None),
+    ("Authors who cannot afford the fee can ask for a full waiver during submission", None)])
+def test_free_submission_stated_in_the_open_access_rows(said, status):
+    rows = f"### Open Access\n\n| **Model** | Hybrid |\n| **Subscription submission cost** | {said} |\n"
+    assert fit_score.read_charges(rows) == ((), status)
+    assert fit_score.read_charges(rows + "| **Submission fee** | USD 25 |\n")[1] == "charged"
