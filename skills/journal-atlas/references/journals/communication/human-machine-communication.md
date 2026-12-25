@@ -58,7 +58,7 @@
 |--------|--------|
 | **Schedule** | 3 issues a year: January, June, October ([source](https://stars.library.ucf.edu/hmc/about.html), read 2026-12-22) |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | No special-issue call. Regular intakes close on 2 January and 2 July; the next is 2 January 2027 ([source](https://stars.library.ucf.edu/hmc/callforpapers.html), read 2026-12-22) |
+| **Special issues?** | No special-issue call. Regular intakes close every year on 2 January and 2 July ([source](https://stars.library.ucf.edu/hmc/callforpapers.html), read 2026-12-22) |
 
 ---
 
@@ -225,3 +225,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-25 | Intake dates given as the yearly dates they are. | @Zaious (AI-assisted) |
