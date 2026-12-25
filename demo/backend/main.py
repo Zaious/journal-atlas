@@ -1245,7 +1245,7 @@ FIELD_LABELS = {
 # (ABSENT_ZH in locales/home.tsx); tests/test_coverage.py checks both.
 ABSENT = {
     # the name shown: words that would be in the directory's name if it had one
-    "Chemistry, mathematics and the earth sciences": ("chemistry", "mathematics", "earth", "geoscience", "geology"),
+    "Chemistry, the earth sciences, and mathematics beyond mathematics education": ("chemistry", "mathematics", "earth", "geoscience", "geology"),
     "Law beyond one law-and-technology journal": ("law", "legal"),
     "Engineering beyond robotics and industrial engineering": ("engineering",),
 }
