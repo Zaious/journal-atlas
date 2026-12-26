@@ -59,7 +59,7 @@ Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.p
 
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->794<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->795<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See

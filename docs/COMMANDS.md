@@ -17,7 +17,7 @@ It
 - checks the fallback venues of a recommendation against the same constraints
 - says how each claim is sourced, and leaves unknown what the entry does not state
 
-The knowledge base has <!--n:total-->917<!--/n--> entries, too many to read at
+The knowledge base has <!--n:total-->918<!--/n--> entries, too many to read at
 once, so the skill always ranks or filters first. The entries name their topics
 as OpenAlex does. You can use ordinary words: the skill turns them into these
 names and tells you which ones it used.

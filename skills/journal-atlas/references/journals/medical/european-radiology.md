@@ -82,9 +82,8 @@
 | **Has journal-specific AI policy?** | Yes: the journal's page on editorial policies has a section on large language models that sends authors to the publisher's policy and to a joint statement of the society's editors ([source](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending — the journal refers authors to the publisher's policy and to a statement by the editors; neither page opened on 2026-12-25)* |
-| **Source URL** | https://journals.myesr.org/eur-radiol/for-authors/general-information/ |
-| **AI help with writing** | Not known; part of the rules could not be read ([source](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
+| **Summary** | Publisher-wide (Springer): language polishing, structure and data cleaning with AI are permitted; drafting of summaries, extensive editing and analysis suggestions are permitted with human checking and disclosure. Not permitted: passing off hypotheses, analyses or conclusions made by AI as human work, invented data or citations, core reasoning by AI without disclosure, AI as an author, photorealistic AI images ([source](https://link.springer.com/brands/springer/journal-policies), read 2026-12-22). The journal's own page refers authors to the publisher's policy and to a joint statement of the society's editors; that statement did not open on 2026-12-25 ([source](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
+| **Source URL** | https://journals.myesr.org/eur-radiol/for-authors/general-information/ ; https://link.springer.com/brands/springer/journal-policies |
 
 ### Preprint Policy
 
@@ -100,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with optional open access; the choice is made after acceptance ([source 1](https://journals.myesr.org/eur-radiol/for-authors/springer-open-choice/); [source 2](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
-| **APC (if OA chosen)** | Amount not read: the journal's page refers to the publisher's site, which was out of service on 2026-12-25 ([source](https://journals.myesr.org/eur-radiol/for-authors/springer-open-choice/), read 2026-12-25). OpenAlex lists USD 4,590, a figure not checked against the publisher |
+| **APC (if OA chosen)** | USD 4,590 / EUR 3,890 / GBP 2,990 if open access is chosen, 2026 list of hybrid journals, prices as of April 2026 ([source 1](https://www.springernature.com/gp/open-research/journals-books/journals); [source 2](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27820862/data/v3), read 2026-12-22); USD 4,890 / EUR 4,090 / GBP 3,190 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -257,3 +256,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (medical informatics and imaging): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-26 | Open access price added from the publisher's price lists for 2026 and 2027; the publisher's rule on AI added and labelled as the publisher's, from its journal-policies page. Both were read on 2026-12-22. | @Zaious (AI-assisted) |
