@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized; typically at least two reviewers after an editor screen ([source](https://www.sciencedirect.com/journal/the-journal-of-strategic-information-systems/publish/guide-for-authors), read 2026-12-22) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -227,3 +227,4 @@
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

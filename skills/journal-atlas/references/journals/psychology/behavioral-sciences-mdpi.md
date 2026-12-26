@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized (single-blind), minimum two independent reviewers, decision by Editor-in-Chief/academic editor; optional open peer review available (author/reviewer opt-in) — MDPI publisher-wide standard, not confirmed journal-specific |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors are asked at submission for up to three alternative MDPI journals, and a paper found out of scope is transferred to them automatically, in that order; later offers come by e-mail and are the author's choice ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -270,3 +270,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data); passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,515 to CHF 2,400; open access model sourced. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

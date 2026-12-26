@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymous. The live author page says manuscripts are sent out for anonymous review, that 'reviewers do not know the identity of authors, and authors do not know the identity of reviewers', and that authors should avoid self-identification in the text and in the references (https://onlinelibrary.wiley.com/page/journal/17415446/homepage/forauthors.html, read in a real browser on 2026-11-24). This replaces the earlier secondary, unverified status |
-| **Transferable / Cascade?** | Not stated on the live author page (https://onlinelibrary.wiley.com/page/journal/17415446/homepage/forauthors.html, read in a real browser on 2026-11-24). Secondary, unverified: the old reviewer page lists a 'Resubmit elsewhere' recommendation option |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed. Not stated on the live author page (https://onlinelibrary.wiley.com/page/journal/17415446/homepage/forauthors.html, read in a real browser on 2026-11-24). Secondary, unverified: the old reviewer page lists a 'Resubmit elsewhere' recommendation option |
 | **Reviewer reports published?** | Not stated on the live author page (read in a real browser on 2026-11-24) |
 | **Typical R+R rounds** | Not stated on the live author page or the metrics page (read in a real browser on 2026-11-24) |
 | **Reviewer recommendations** | Secondary, unverified: options Accept, Revisions Required, Resubmit for Review, Resubmit elsewhere, Decline (search-result summary of the old reviewer page) |
@@ -316,3 +316,4 @@ Counts of articles mentioning each topic in titles/abstracts, 348 articles 2021-
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead addresses of old author pages no longer linked; the current page is the Wiley one. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

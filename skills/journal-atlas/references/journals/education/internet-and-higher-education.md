@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -224,3 +224,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Anonymised. The live instructions say that once the editor has assessed suitability the paper is "double blind peer reviewed by independent, anonymous expert referees", and warn that a preprint removes any anonymity guarantee (https://www.tandfonline.com/action/authorSubmission?journalCode=core20&page=instructions, read 2026-11-24). The live about page says: "All research articles in this journal have undergone rigorous peer review, based on initial editor screening and anonymised refereeing by at least two anonymous referees" (https://www.tandfonline.com/journals/core20/about-this-journal). The same instructions also ask for full name and affiliation on the cover page (2022-08-09 copy; not re-checked on the live page). Retrieved 2026-11-24 |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. No statement found in the pages read |
 | **Typical R+R rounds** | Blank. No source found; SciRev's single review reports 1.0 review round and 1.0 review report (https://scirev.org/journal/oxford-review-of-education/), which is n=1 |
 | **Reviewer recommendations** | Blank. No source found |
@@ -345,3 +345,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

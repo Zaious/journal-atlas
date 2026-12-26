@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind: the guidelines say the journal "uses a single-blind, multi-step review process" (https://web.archive.org/web/20250113213859/https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/forauthors). Steps: format screening, assessment of fit and quality by the editor-in-chief, assignment to a review editor, then at least two and typically three or more referees |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Not stated on the guidelines page. Authors receive copies of the referees' comments (same page) |
 | **Typical R+R rounds** | The guidelines say the journal seeks final decisions after no more than two major revision cycles (same page). SciRev (n=4) reports an average of 1.7 rounds (https://scirev.org/journal/journal-of-the-association-for-information-science-and-technology/). The guidelines add: there is no formal appeals process, and concerns go to the editor-in-chief |
 | **Reviewer recommendations** | Authors are encouraged to name up to three preferred reviewers; separately, authors must declare conflicts of interest during submission, including relationships with possible reviewers, by naming those individuals so they are not selected (same guidelines page). The editor-in-chief's editorial note adds that authors may optionally suggest board members as review editors (https://informationmatters.org/?p=27733) |
@@ -383,3 +383,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

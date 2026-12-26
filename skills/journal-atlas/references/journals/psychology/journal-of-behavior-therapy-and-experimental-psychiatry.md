@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry/publish/guide-for-authors), read 2026-12-22) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -266,3 +266,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,120 to USD 3,610; open access model filled; peer review type corrected; abstract limit filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

@@ -66,7 +66,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single blind review ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/author-guidelines), read 2026-12-18) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
@@ -265,3 +265,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; open access fees of the cheaper article types added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

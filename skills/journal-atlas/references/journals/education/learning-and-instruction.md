@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymous; typically at least two reviewers ([source](https://www.sciencedirect.com/journal/learning-and-instruction/publish/guide-for-authors), read 2026-12-24) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -225,3 +225,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

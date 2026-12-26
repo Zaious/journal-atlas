@@ -68,7 +68,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single anonymized ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies/publish/guide-for-authors), read 2026-12-18) |
-| **Transferable / Cascade?** | *(Elsevier operates cross-journal transfer)* |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -279,3 +279,4 @@
 | 2026-12-22 | An unsourced publisher estimate moved out of the value cell. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row, which had no source, now states the publisher's scheme with its page. | @Zaious (AI-assisted) |

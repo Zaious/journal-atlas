@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized during review; 2–4 external experts; reviewers are named on the published article ([source](https://www.jmir.org/author-information/peer-review-process), read 2026-12-22) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Yes: the manuscript and its reviews may be transferred to another JMIR Publications journal if the paper is found unsuitable here ([source](https://www.jmir.org/author-information/instructions-for-authors), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Required: at least 2 suggested reviewers without a conflict of interest ([source](https://www.jmir.org/author-information/peer-review-process), read 2026-12-22) |
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

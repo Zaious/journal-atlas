@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2589-7500), read 2026-12-25) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -243,3 +243,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from the publisher's price list and AI policy, the journal's editorials and DOAJ, each cited; the journal's own site refuses automated reading; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

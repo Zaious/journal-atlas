@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized; an editor-in-chief reads every paper first, and an associate editor may also reject it before review ([source](https://onlinelibrary.wiley.com/page/journal/14679221/homepage/forauthors.html), read 2026-12-22) |
-| **Transferable / Cascade?** | Yes: a transfer to another Wiley journal may be recommended through the Refer & Transfer program ([source](https://onlinelibrary.wiley.com/page/journal/14679221/homepage/forauthors.html), read 2026-12-22) |
+| **Transferable / Cascade?** | Reviews from the American Political Science Review: its list of journals taking part in review transfers names this one; authors rejected there after review have 4 weeks to ask ([source](https://www.cambridge.org/core/journals/american-political-science-review/information/peer-review-information/review-process), read 2026-12-26). Yes: a transfer to another Wiley journal may be recommended through the Refer & Transfer program ([source](https://onlinelibrary.wiley.com/page/journal/14679221/homepage/forauthors.html), read 2026-12-22) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | Usually one: associate editors aim to invite a revision only when they foresee success after one round, with 1–3 months to revise ([source](https://onlinelibrary.wiley.com/page/journal/14679221/homepage/forauthors.html), read 2026-12-22) |
 | **Reviewer recommendations** | Optional: up to 3 proposed and 3 opposed reviewers in the cover letter ([source](https://onlinelibrary.wiley.com/page/journal/14679221/homepage/forauthors.html), read 2026-12-22) |
@@ -243,3 +243,4 @@
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: review transfers from the American Political Science Review added from that journal's page. | @Zaious (AI-assisted) |

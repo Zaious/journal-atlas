@@ -67,7 +67,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | The journal's pages disagree: its instructions say double anonymous, by two independent reviewers ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=psai20), read 2026-12-22); its home page says single anonymized. Home page: Single anonymized: "All peer review is single anonymized"; research articles, including those in special issues, "have undergone rigorous peer review, based on initial Editor screening and refereeing by at least two independent, expert referees"; submissions via ScholarOne Manuscripts. Source: journal home page, Wayback snapshot 2025-11-24: https://web.archive.org/web/20251124190910/https://www.tandfonline.com/journals/psai20 |
-| **Transferable / Cascade?** | Not stated on the page read. |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not stated on the page read; the earlier "typically not published" was a publisher-default guess and is dropped. |
 | **Typical R+R rounds** | No figure found (SciRev has no reviews). |
 | **Reviewer recommendations** | Not stated on the page read beyond "at least two independent, expert referees". |
@@ -335,3 +335,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

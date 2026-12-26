@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized (single-blind): reviewers know author identity, authors do not know reviewer identity. Minimum two review reports per manuscript that proceeds to review; reviewers given 7-10 days (extensions common). Preceded by a two-stage pre-check (Editorial Office technical/ethics pre-check + Academic Editor editorial pre-check). |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors are asked at submission for up to three alternative MDPI journals, and a paper found out of scope is transferred to them automatically, in that order; later offers come by e-mail and are the author's choice ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; publisher and home page corrected to MDPI. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 13 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

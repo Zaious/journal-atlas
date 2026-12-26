@@ -77,7 +77,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymized: author identities are concealed from reviewers and vice versa. All contributions are first assessed by the editor; papers judged suitable typically go to a minimum of two independent expert reviewers; the editor's decision is final (guide for authors, Wayback copy dated 2024-02-27, https://web.archive.org/web/20240227133414/https://www.sciencedirect.com/journal/studies-in-history-and-philosophy-of-science/publish/guide-for-authors). Retrieved 2026-11-23 |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. No source read stating that reports are published |
 | **Typical R+R rounds** | Blank for a stated figure. Survey, "Part A" title: of 26 reports, first verdicts were 15 revise-and-resubmit, 6 rejection, 5 conditional acceptance, then 18 acceptances at the second verdict (https://apasurvey.philx.org/surveys/export_csv); average number of reviewers 2.0 (https://apasurvey.philx.org/journals/export_csv) |
 | **Reviewer recommendations** | Blank. The guide's submission checklist mentions "referee suggestions and contact details" based on journal requirements; the requirement itself was not extracted |
@@ -349,3 +349,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

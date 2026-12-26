@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: author names, affiliations, acknowledgements and explicit mentions of the author's institution go on a separate page; normally two independent reviewers |
-| **Transferable / Cascade?** | Not stated on the guidelines page read |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | No; reviewers' comments are generally sent to authors unedited unless offensive or confidential, and reviewers see the full set of reports and the decision (guidelines) |
 | **Typical R+R rounds** | Not stated by the journal. SciRev n=1: 3.0 rounds |
 | **Reviewer recommendations** | Editors state the referees' advice is important but they may reach a different view; rejected submissions receive no correspondence (guidelines) |
@@ -324,3 +324,4 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

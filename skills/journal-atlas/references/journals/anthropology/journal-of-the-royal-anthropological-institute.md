@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: since 10 May 2021 the reviewer is unaware of the author's identity and the author of the reviewer's (https://jrai.net/article-review-policy/, retrieved 2026-11-23). Papers must be fully anonymised, with an anonymised title for the document file; the response-to-reviewers letter must be anonymised too because reviewers see it (https://jrai.net/author-guidelines/) |
-| **Transferable / Cascade?** | Blank. Not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Blank. Not stated. The editorial letter that accompanies reviews is described as listing what revisions must address (https://jrai.net/editorial-process/) |
 | **Typical R+R rounds** | Not a number. The page says stages of review, decision and resubmission may repeat until a final decision, and that revised papers go back to further review unless revisions are very minor, commonly to at least one of the initial reviewers (https://jrai.net/editorial-process/, retrieved 2026-11-23). The author guidelines say most published papers were substantially revised after review (https://jrai.net/author-guidelines/) |
 | **Reviewer recommendations** | Outcomes after review are: rejected, revise and resubmit, accepted subject to minor revisions, or accepted; the page says the latter is very rare after initial reviews and that revise and resubmit or reject are most common. The editorial team sends the title and abstract of every paper to all editorial-board members, who comment on fit and propose reviewers; the team aims for 2 to 4 reviews and may pick at most one reviewer from the author's suggestions (https://jrai.net/editorial-process/) |
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-25 | Open access fee changed from USD 4,330 to USD 4,120, from the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

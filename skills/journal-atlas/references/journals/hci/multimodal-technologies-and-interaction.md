@@ -72,7 +72,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized (single-blind): reviewers are aware of the authors' identities ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-18) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors are asked at submission for up to three alternative MDPI journals, and a paper found out of scope is transferred to them automatically, in that order; later offers come by e-mail and are the author's choice ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-26) |
 | **Reviewer reports published?** | No (MDPI default) |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Allowed |
@@ -272,3 +272,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Source line for the review time read on the page itself. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 9 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymized, stated in the live guide (https://www.sciencedirect.com/journal/technology-in-society/publish/guide-for-authors, read in a real browser on 2026-11-24): the journal 'follows a double anonymized review process'; the editors first assess the submission and, if suitable, it is typically sent to a minimum of two reviewers; the editors decide and are not involved in decisions on their own papers, family members' or colleagues' papers, or papers on products or services in which they have an interest. The older archive (2024-03-17) said the same. |
-| **Transferable / Cascade?** | not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not mentioned on the pages read. |
 | **Typical R+R rounds** | not stated on the pages read; SciRev n=3 reports 1.0 rounds on average. |
 | **Reviewer recommendations** | The editor's decision is final (live guide, read in a real browser on 2026-11-24); the 2024 archive's checklist asked for referee suggestions 'based on journal requirements', which was not re-read live. |
@@ -347,3 +347,4 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Year-end deadline worded with the date the page was read. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

@@ -18,7 +18,7 @@ that matter when you read a recommendation:
   Anthropology: <!--n:entries_anthropology-->26<!--/n-->**, mostly general journals; anthropology has three medical ones
   and no visual anthropology journal.
 
-The older small fields are landmarks only: biology (<!--n:entries_biology-->15<!--/n-->) is cell and molecular biology
+The older small fields are landmarks only: biology (<!--n:entries_biology-->17<!--/n-->) is cell and molecular biology
 and bioinformatics, medicine (<!--n:entries_medical-->57<!--/n-->) is general medicine, public health,
 psychiatry, nursing, digital health, medical informatics and radiology, with one or two
 journals each in a few other specialties, and physics has
@@ -59,7 +59,7 @@ Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.p
 
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->795<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->797<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See

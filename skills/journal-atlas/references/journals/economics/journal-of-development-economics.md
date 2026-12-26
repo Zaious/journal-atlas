@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized; an editor screen, then typically at least two reviewers ([source](https://www.sciencedirect.com/journal/journal-of-development-economics/publish/guide-for-authors), read 2026-12-22) |
-| **Transferable / Cascade?** | Publisher-wide: an unsuitable paper may be offered a transfer to another Elsevier journal ([source](https://www.sciencedirect.com/journal/journal-of-development-economics/publish/guide-for-authors), read 2026-12-22) |
+| **Transferable / Cascade?** | Reviews from the American Political Science Review: its list of journals taking part in review transfers names this one; authors rejected there after review have 4 weeks to ask ([source](https://www.cambridge.org/core/journals/american-political-science-review/information/peer-review-information/review-process), read 2026-12-26). Publisher-wide: an unsuitable paper may be offered a transfer to another Elsevier journal ([source](https://www.sciencedirect.com/journal/journal-of-development-economics/publish/guide-for-authors), read 2026-12-22) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -236,3 +236,4 @@
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Year-end deadline worded with the date the page was read. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: review transfers from the American Political Science Review added from that journal's page. | @Zaious (AI-assisted) |

@@ -72,7 +72,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single blind by default; reviewers stay anonymous unless they sign their review ([source](https://journals.plos.org/plosbiology/s/editorial-and-peer-review-process), read 2026-12-19) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Yes: to another PLOS journal at the author's request, with the reviewer reports ([source](https://journals.plos.org/plosbiology/s/editorial-and-peer-review-process), read 2026-12-26). The same page says the journal has partnered with the Neuroscience Peer Review Consortium |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -248,3 +248,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee: nothing to pay when the corresponding author's institution is a member; discount for members among the coauthors. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

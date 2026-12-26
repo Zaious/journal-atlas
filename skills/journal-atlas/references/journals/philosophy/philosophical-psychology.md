@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymized: the live about page says "All peer review is double anonymized and original articles are typically reviewed by two expert referees" (https://www.tandfonline.com/journals/cphp20/about-this-journal, read 2026-11-24; same wording in the 2025-06-27 copy). The live instructions say that once the editor has judged suitability the paper is double blind peer reviewed by independent, anonymous expert referees (https://www.tandfonline.com/action/authorSubmission?journalCode=cphp20&page=instructions, read 2026-11-24). The 2022-01-20 instructions copy stated that book reviews and review essays are not peer reviewed by policy (not re-checked on the live page). The editor's 2022 post says original research papers get at least two independent expert reviews |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. No source read |
 | **Typical R+R rounds** | SciRev (n=3): 1.7 review rounds on average and 2.7 review reports on average (https://scirev.org/journal/philosophical-psychology/). Survey respondents (APA Journal Survey Project, n=65, https://apasurvey.philx.org/journals/794): of 65 initial verdicts, 3 acceptances, 20 rejections, 38 revise-and-resubmit and 4 conditional acceptances; of 37 later verdicts, 29 acceptances, 4 rejections and 4 withdrawals; average 1.9 reviewers. The page's own "overall acceptance rate" is 49.23%, a survey-defined figure |
 | **Reviewer recommendations** | Blank. No source found |
@@ -362,3 +362,4 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-25 | Special issues: all four calls on the 2025 home page copy are past their deadlines; two deadlines read on PhilEvents. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
