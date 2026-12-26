@@ -83,9 +83,8 @@
 | **Has journal-specific AI policy?** | Blank: the publisher's site was down on 2026-12-25 |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Blank: the publisher's site was down on 2026-12-25, so neither the journal's guidelines nor the publisher's AI policy could be read |
-| **AI help with writing** | Not known; part of the rules could not be read |
-| **Source URL** | *(pending)* |
+| **Summary** | Publisher-wide (BMC): language polishing, structure and data cleaning with AI are permitted; drafting of summaries, extensive editing and analysis suggestions are permitted with human checking and disclosure. Not permitted: passing off hypotheses, analyses or conclusions made by AI as human work, invented data or citations, core reasoning by AI without disclosure, AI as an author, photorealistic AI images ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22). The journal's own guidelines could not be read: the publisher's site was down on 2026-12-25 |
+| **Source URL** | https://link.springer.com/brands/bmc/editorial-policies |
 
 ### Preprint Policy
 
@@ -157,7 +156,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry were read from an editorial by the journal's editors, DOAJ, Europe PMC and OpenAlex, and each cites its source; the publisher's site was down on the day of reading, so limits, the AI rule and current policies are blank and can be filled once it answers; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats what the journal and its editors state and counts what was published, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry were read from an editorial by the journal's editors, DOAJ, Europe PMC and OpenAlex, and each cites its source; the publisher's site was down on the day of reading, so limits, the journal's own AI rule and current policies are blank and can be filled once it answers; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats what the journal and its editors state and counts what was published, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -247,3 +246,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from an editorial by the journal's editors and DOAJ, each cited; the publisher's site was down that day; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-26 | The publisher's rule on AI added from BMC's editorial policies, which cover its journals, and labelled as the publisher's; read on 2026-12-22. | @Zaious (AI-assisted) |

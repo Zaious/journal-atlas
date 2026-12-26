@@ -42,7 +42,7 @@
 2026-12-22 以 `python skills/journal-atlas/scripts/coverage_by_tier.py` 量測（各條目的中位數，括號內為範圍）：
 
 - **<!--n:sourced-->114<!--/n--> 筆 Sourced：60%（40–75）。** 宣稱附有來源；找不到來源的欄位就留白。
-- **<!--n:ai-->794<!--/n--> 筆 AI-Researched：25%（0–60）。** 多數缺的是同樣四項 —— 方法論契合度、
+- **<!--n:ai-->795<!--/n--> 筆 AI-Researched：25%（0–60）。** 多數缺的是同樣四項 —— 方法論契合度、
   審稿人結構、書寫聲音相容性、策略註記 —— 因為 AI-research pipeline 從設計上就
   不允許在沒有來源的情況下推測這些。它們需要真實的投稿或審稿經驗才填得起來。
   見 [SEED_DATA_QUALITY.md](../../SEED_DATA_QUALITY.md)。

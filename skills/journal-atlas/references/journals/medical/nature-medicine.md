@@ -101,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: 300 of 789 records of 2026 in Europe PMC are open access ([query](https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=ISSN%3A1078-8956%20AND%20PUB_YEAR%3A2026%20AND%20OPEN_ACCESS%3Ay), read 2026-12-25); the options open to authors could not be read |
-| **APC (if OA chosen)** | Not found: the publisher's site was down on 2026-12-25 |
+| **APC (if OA chosen)** | USD 12,850 / EUR 10,850 / GBP 9,390 if open access is chosen, 2026 list of hybrid journals, prices as of April 2026 ([source 1](https://www.springernature.com/gp/open-research/journals-books/journals); [source 2](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27820862/data/v3), read 2026-12-22); USD 13,350 / EUR 11,250 / GBP 9,750 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -154,7 +154,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the few facts in this entry were read from the statements the journal prints on a recent article, Europe PMC and OpenAlex, and each cites its source; the publisher's site was down on the day of reading, so scope, limits, fees and policies are blank and can be filled once it answers; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats what the journal and its editors state and counts what was published, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the few facts in this entry were read from the statements the journal prints on a recent article, the publisher's price lists, Europe PMC and OpenAlex, and each cites its source; the publisher's site was down on the day of reading, so scope, limits and policies are blank and can be filled once it answers; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats what the journal and its editors state and counts what was published, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -235,3 +235,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from a recent article in the journal and open bibliographic data, each cited; the publisher's site was down that day; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-26 | Open access price added from the publisher's price lists for 2026 and 2027, read on 2026-12-22. | @Zaious (AI-assisted) |
