@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind (double-anonymous): the author stays anonymous to reviewers; the author is responsible for anonymising the manuscript and files; a separate title page carries names and affiliations; authors should avoid citing themselves in a way that reveals identity (https://link.springer.com/journal/10988/submission-guidelines; the ethics page agrees, https://link.springer.com/journal/10988/ethics-and-disclosures; retrieved 2026-11-23). Manuscripts reporting primary research or secondary analysis of it have at least two referees; final accept or reject decisions can be made by an editor-in-chief or an associate editor (same guidelines page) |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. The pages read say nothing about publishing reports |
 | **Typical R+R rounds** | SciRev, n = 2: an average of 2.0 review rounds (https://scirev.org/journal/linguistics-and-philosophy/, retrieved 2026-11-23). No journal statement |
 | **Reviewer recommendations** | Blank. No reviewer-guidance page was found for this journal on the Springer pages read |
@@ -345,3 +345,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; pages recorded as unread were read afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

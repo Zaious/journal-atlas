@@ -161,19 +161,21 @@ OpenAlex 是免費開放的書目資料庫。它的 `2yr_mean_citedness` 是期�
 
 ### 退稿後的轉投
 
-收到轉投邀請不等於錄取，新期刊會自己決定。多數制度只在同一家出版社內轉，所以邀請裡只看得到那一家的期刊。下表整理自各出版社自己的說明頁，2026-12-26 讀取。同一家出版社不是每本期刊都參加；某一篇稿件適不適用，以退稿信為準。
+收到轉投邀請不等於錄取，新期刊會自己決定。多數制度只在同一家出版社內轉，所以邀請裡只看得到那一家的期刊。下表整理自各出版社自己的說明頁，除另外註明外都是 2026-12-26 讀取。同一家出版社不是每本期刊都參加；某一篇稿件適不適用，以退稿信為準。
 
 | 出版社或組織 | 怎麼開始 | 轉什麼、期限多久 |
 |---|---|---|
 | [Wiley](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html) | 編輯在退稿信裡轉介，或一天內來信，最多列 8 本期刊 | 稿件檔案，有審查意見就一起轉。轉介連結 120 天內有效 |
 | [Taylor & Francis](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/) | 來信建議一本或多本期刊 | 檔案與投稿資料。新期刊不會被告知這是轉投稿 |
 | [Elsevier](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service) | 來信列出期刊，送審前後都可能 | 作者選一本，修改後送出。有些邀請附帶有條件接受，或保證送審 |
+| [Springer Nature](https://www.springernature.com/gp/policies/editorial-policies) | 退稿後推薦集團內的其他期刊給作者 | 多半會協助重新投稿。頁面沒有寫期限，也沒有寫審查意見會不會一起轉（2026-11-23 讀取） |
+| [BMC](https://link.springer.com/brands/bmc/editorial-policies)（屬於 Springer Nature） | 稿件本身可靠、適合另一本 BMC 期刊時，會提議轉投 | 稿件與審查意見一起轉，審稿人反對時除外。編輯可能先把稿件給其他 BMC 期刊看，不同意可以寫在投稿信裡（2026-12-22 讀取） |
 | [BMJ](https://authors.bmj.com/after-submitting/bmj-transfer-service/) | 作者投稿時先選備選期刊，或由編輯建議 | 檔案、編輯註記與審查意見。草稿保留 90 天。申訴和轉投不能同時進行 |
 | [PLOS](https://journals.plos.org/plosone/s/editorial-and-peer-review-process) | 由作者提出 | 稿件與審查意見，須經作者同意 |
 | [MDPI](https://www.mdpi.com/journal/mti/instructions) | 投稿時請作者選最多三本備選期刊 | 第一本認為範疇不合，就依序自動轉到備選期刊。其他邀請以電子郵件寄出 |
 | [American Political Science Review](https://www.cambridge.org/core/journals/american-political-science-review/information/peer-review-information/review-process) 與它列出的期刊 | 送審後退稿，由作者提出 | 稿件與匿名審查意見，可轉到名單上任何出版社的期刊，限 4 週內 |
 
-Springer Nature、ASM、牛津大學出版社、APA 和 Sage 不在表內，是因為還沒有讀到它們的頁面，不代表沒有這種制度。
+ASM、牛津大學出版社、APA 和 Sage 不在表內，是因為還沒有讀到它們的頁面，不代表沒有這種制度。
 
 ---
 

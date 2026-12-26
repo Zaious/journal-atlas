@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: authors must put their names and affiliations on a separate page, and referees are likewise anonymous to authors. |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -252,3 +252,4 @@ The Philosophers' Cocoon blog (2025-05) has two anonymous comments: one says tha
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

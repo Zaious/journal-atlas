@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: authors stay anonymous to reviewers; the author must anonymise the manuscript and associated files, and a separate title page carries names and affiliations. Authors should avoid citing their own work in a way that reveals identity. https://web.archive.org/web/20251205033213/https://link.springer.com/journal/43681/submission-guidelines |
-| **Transferable / Cascade?** | not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not mentioned; reviewers are anonymous. |
 | **Typical R+R rounds** | Not stated as a number. The guidelines say suggested major revisions are commonly re-evaluated by the original referees while minor revisions are often handled by the Associate Editor and Editors-in-Chief alone (same page). |
 | **Reviewer recommendations** | Manuscripts are usually reviewed by two referees plus one Associate Editor; no article is accepted without two complete and final reviews; Associate Editors are chosen by the Editors-in-Chief, referees are invited by the Associate Editors, and only the Editors-in-Chief can make the final accept or reject decision (same page). Editorial-board members may submit, with the handling editor and referees kept confidential. |
@@ -338,3 +338,4 @@
 | 2026-12-17 | Revision per Claude review on PR #26: transfer date corrected — the log gives a submission date and no transfer date; stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

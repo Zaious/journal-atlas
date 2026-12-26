@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymised: the journal's NISO/STM peer-review taxonomy summary reads "Identity transparency: Double anonymized; Reviewer interacts with: Editor; Review information published: None" (submission guidelines, archive 2026-02-28: https://web.archive.org/web/20260228022158/https://link.springer.com/journal/13347/submission-guidelines). The aims page also says all submissions are subject to double-blind review. |
-| **Transferable / Cascade?** | not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | No: "Review information published: None" (same page). |
 | **Typical R+R rounds** | not stated on the pages read |
 | **Reviewer recommendations** | Original research within scope is sent for double-blind review; commentary "should only be submitted upon invitation" and is reviewed by the Editor-in-Chief, possibly with Executive Editors; the Editor-in-Chief publishes no original research in the journal, and submissions by Executive Editors or board members go to double-blind review and are not handled by the submitting author (updates page, archive 2026-02-28: https://web.archive.org/web/20260228003456/https://link.springer.com/journal/13347/updates). Authors may suggest or exclude reviewers (guidelines, archive 2026-02-28). |
@@ -360,3 +360,4 @@
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: first-hand line corrected to 4 submissions; stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

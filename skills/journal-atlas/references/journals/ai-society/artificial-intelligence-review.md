@@ -68,7 +68,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymous (double-blind) peer review — via JournalCompass citing the publisher website, read 2026-12-16 |
-| **Transferable / Cascade?** | *(pending — not verified 2026-12-16)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending — not stated on the pages read 2026-12-16)* |
 | **Typical R+R rounds** | *(pending — not stated 2026-12-16)* |
 | **Reviewer recommendations** | *(pending — not stated 2026-12-16)* |
@@ -293,3 +293,4 @@ Double-anonymous peer review (via JournalCompass citing the publisher website, r
 | 2026-12-17 | Revision per Claude review on PR #26: Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

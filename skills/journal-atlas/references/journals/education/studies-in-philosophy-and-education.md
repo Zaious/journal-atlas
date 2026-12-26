@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind. The guidelines put anonymisation on the author, with a separate title page and no self-citation that reveals identity; special issues follow the same review process, and a guest editor who authors a paper in their own issue does not handle its review. Source: https://link.springer.com/journal/11217/submission-guidelines, retrieved 2026-11-23 |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. The guidelines read say nothing about publishing review reports |
 | **Typical R+R rounds** | Blank. No source found |
 | **Reviewer recommendations** | Blank. No source found |
@@ -333,3 +333,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Publisher's 2027 open access price added; dead link replaced by plain text; embargo for the accepted manuscript added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

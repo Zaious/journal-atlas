@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind for research papers ([source](https://link.springer.com/journal/44206), read 2026-12-22). "We strive to secure two peer reviewers for every submission"; where that is not possible, authors receive comments from the editors (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Commentaries, Brief Communications and Review Papers should be discussed with the Editor in Chief before submission (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
@@ -256,3 +256,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | The rule on reviewers' use of AI added; review type now cited from the journal or publisher page; abstract limit added; word limit for research papers added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

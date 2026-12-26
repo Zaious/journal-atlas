@@ -66,7 +66,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Reviewers anonymous: identities of reviewers are not released; manuscripts are typically sent to two or three reviewers (Nature Portfolio-wide policy) ([source](https://www.nature.com/nature-portfolio/editorial-policies/peer-review), read 2026-12-19). Authors may choose double-anonymized review ([source](https://www.nature.com/nphys/submission-guidelines), read 2026-12-22) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | *(pending)* |
@@ -229,3 +229,4 @@
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: optional double-anonymized review added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

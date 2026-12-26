@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Open peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25). At least two independent reviewers; editors on the staff work with members of the editorial board, and the Chief Editor checks every final decision ([source](https://europepmc.org/article/PMC/PMC9489265), read 2026-12-25) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide (BMC): a sound paper that misses the interest criteria here may be offered a transfer to another BMC journal together with the reviewer reports; editors may share a paper with other BMC journals first unless the cover letter objects, and a transfer is not an acceptance ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -247,3 +247,4 @@
 |------|--------|----|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from an editorial by the journal's editors and DOAJ, each cited; the publisher's site was down that day; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | The publisher's rule on AI added from BMC's editorial policies, which cover its journals, and labelled as the publisher's; read on 2026-12-22. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

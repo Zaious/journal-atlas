@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymous peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
-| **Transferable / Cascade?** | Blank: the publisher's site did not answer (HTTP 503, tried on 2026-12-26). The publisher has a page on its transfer service: https://www.springernature.com/gp/authors/transferdesk |
+| **Transferable / Cascade?** | Publisher-wide (BMC): a sound paper that misses the interest criteria here may be offered a transfer to another BMC journal together with the reviewer reports; editors may share a paper with other BMC journals first unless the cover letter objects, and a transfer is not an acceptance ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -240,3 +240,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-26 | New entry: facts from the DOAJ record, abbreviation from Europe PMC, topic counts and metrics from OpenAlex, each cited; the publisher's site did not answer (HTTP 503, tried on 2026-12-26); the rest is pending. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: author identities are withheld from reviewers; authors must anonymise the manuscript and files, send a separate title page, and avoid self-citation that reveals identity (https://link.springer.com/journal/11712/submission-guidelines; retrieved 2026-11-23). The journal's older site, Wayback copy 2017-05-03, says all submissions are blind-reviewed by at least two specialists in addition to the editor |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. Nothing read says reports are published |
 | **Typical R+R rounds** | APA Journal Survey: 5 of the 15 first verdicts were revise-and-resubmit, and all 5 revised or conditional verdicts that followed were acceptances (https://apasurvey.philx.org/journals/271); self-reported, tiny sample, and the page does not say how many rounds each author went through |
 | **Reviewer recommendations** | Blank. No source found |
@@ -357,3 +357,4 @@ Open special issues as of 2026-12-16: none found — no calls-for-papers section
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added; dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

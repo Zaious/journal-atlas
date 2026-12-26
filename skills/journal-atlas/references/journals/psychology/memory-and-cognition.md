@@ -66,7 +66,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Unconfirmed — leans double-blind per secondary sources (journal-comparison sites; Springer's own search-indexed submission-guidelines snippet references blinding data-authorship "when submitting to Memory & Cognition"), but the primary page (springer.com/journal/13421/submission-guidelines) redirects to a Springer IdP institutional-login gate and could not be fetched directly — The prior AI-research pass and an independent re-check (2026-07-20) both hit this same blocker. Do not treat as confirmed; verify with institutional access before submission. |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
@@ -260,3 +260,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

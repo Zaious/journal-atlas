@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Blank: the publisher's site was down on 2026-12-25. Articles name an editor of the staff as primary handling editor, and thank the reviewers, some by name and some as anonymous ([source](https://europepmc.org/article/PMC/PMC13668653), read 2026-12-25) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -236,3 +236,4 @@
 |------|--------|----|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from a recent article in the journal and open bibliographic data, each cited; the publisher's site was down that day; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Open access price added from the publisher's price lists for 2026 and 2027, read on 2026-12-22. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

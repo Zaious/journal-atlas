@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind: "This journal follows a single-blind reviewing procedure" (https://link.springer.com/journal/799/submission-guidelines, read 2026-11-23). Author names and affiliations go on the title page |
-| **Transferable / Cascade?** | Blank. No source on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Not stated on the guidelines page. Springer's preprint policy page describes an optional "In Review" service where some journals' authors can share peer-review information publicly; whether this journal takes part was not stated (https://www.springer.com/gp/editorial-policies/preprint-sharing, read 2026-11-23) |
 | **Typical R+R rounds** | Blank. SciRev, 1 review: 2.0 rounds (https://scirev.org/journal/international-journal-on-digital-libraries/) |
 | **Reviewer recommendations** | Authors are welcome to suggest suitable reviewers and ask to exclude some; authors should make sure suggested reviewers are totally independent, a mix of countries and institutions is recommended, and the corresponding author must provide an institutional e-mail address for each suggested reviewer or another means of verifying identity; the journal may not use the suggestions (guidelines page, read 2026-11-23) |
@@ -388,3 +388,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

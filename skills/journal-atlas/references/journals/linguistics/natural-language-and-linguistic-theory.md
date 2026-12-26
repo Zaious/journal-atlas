@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: authors anonymise the manuscript and supply a separate title page; authors avoid citing their own work in a way that reveals them (submission guidelines, "Editorial procedure", https://link.springer.com/journal/11049/submission-guidelines; retrieved 2026-11-23). "Manuscripts reporting primary research or secondary analysis of primary research will have at least two referees per manuscript", and final accept or reject decisions can be made by the editor-in-chief (same page). The guidelines say the journal recently changed submission and peer-review systems |
-| **Transferable / Cascade?** | Blank: the pages read mention no transfer scheme for this journal |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Blank: the pages read say nothing about publishing reviewer reports |
 | **Typical R+R rounds** | SciRev, n = 5: an average of 2.5 review rounds and 3.0 review reports per manuscript (https://scirev.org/journal/natural-language-and-linguistic-theory/, retrieved 2026-11-23); no journal statement |
 | **Reviewer recommendations** | Blank: no reviewer-guidance page was read |
@@ -343,3 +343,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a citation tie and a quote corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
