@@ -214,6 +214,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | WSDM 2027: abstract 17 August 2026, full paper 24 August 2026; short papers 17 November 2026 (23:59 AoE) ([source 1](https://www.wsdm-conference.org/2027/cffp.html); [source 2](https://www.wsdm-conference.org/2027/cfsp.html), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://www.wsdm-conference.org/2027/cffp.html), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 10 weeks: 24 August to 2 November 2026 (full papers) ([source](https://www.wsdm-conference.org/2027/cffp.html), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |
@@ -290,3 +291,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

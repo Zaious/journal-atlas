@@ -205,6 +205,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Late October / early November. 2027 edition, both passed: abstract 27 October 2026, paper 3 November 2026 (Anywhere on Earth) ([source](https://facctconference.org/2027/cfp.html), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library; Abstracts: non-archival papers, by the authors' choice ([source](https://facctconference.org/2027/cfp.html), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 33% (325 of 985 submissions, FAccT 2026) ([source](https://facct-blog.github.io/2026-06-22/review-process), read 2026-12-22) |
 | **Notification timeline** | 2027 edition: first-round decisions 22 December 2026; revision and rebuttal due 28 January 2027; final notification 23 March 2027 ([source](https://facctconference.org/2027/cfp.html), read 2026-12-22) |
 | **Camera-ready deadline** | 2027 edition: not yet set ([source](https://facctconference.org/2027/cfp.html), read 2026-12-22) |
@@ -287,3 +288,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 791 papers of the 2021 to 2025 editions by OpenAlex primary topic; replaces the counts of a source matched by name only. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

@@ -35,6 +35,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import fit_score  # noqa: E402
+from cfp import outcome  # noqa: E402
 
 MONTHS = {name: i for i, name in enumerate(
     "January February March April May June July August September October November December".split(), 1)}
@@ -301,7 +302,7 @@ def _read_all(root: Path) -> tuple[list[dict], list[dict]]:
         if journal.get("publication_status") in fit_score.NOT_A_TARGET:
             continue
         is_event = any(row != "Special issues?" for row, _ in rows)
-        base = {"venue": journal["name"], "entry": path.stem}
+        base = {"venue": journal["name"], "entry": path.stem, "outcome": outcome.of_entry(content) if is_event else None}
         for row, cell in rows:
             links = re.findall(r"\[([^\]]*)\]\((https?://(?:[^()\s]|\([^()\s]*\))+)\)", cell)
             urls = list(dict.fromkeys([u for _, u in links] or re.findall(r"https?://[^\s(),;]+", cell)))
@@ -347,14 +348,14 @@ def open_calls(today: dt.date, root: Path | None = None) -> tuple[list[dict], li
         calls.append({
             "id": f"{item['entry']}--{_slug(item['title'])}" if item["title"] != item["venue"] else item["entry"],
             "title": item["title"], "venue": item["venue"], "entry": item["entry"], "kind": item["kind"],
-            "deadline": first["date"].isoformat(), "days_left": (first["date"] - today).days, "deadline_for": first["for"],
+            "outcome": item["outcome"], "deadline": first["date"].isoformat(), "days_left": (first["date"] - today).days, "deadline_for": first["for"],
             "later": [{"date": s["date"].isoformat(), "for": s["for"]} for s in item["stages"][1:]],
             "urls": item["urls"], "read": item["read"], "text": item["text"], **item["conditions"]})
     rows = []
     for row in whole:
         ahead = sorted(d for d in row["dates"] if d >= today)
         if ahead and not row["why"].startswith("the row says that no"):
-            rows.append({"venue": row["venue"], "entry": row["entry"], "kind": row["kind"], "next_date": ahead[0].isoformat(),
+            rows.append({"venue": row["venue"], "entry": row["entry"], "kind": row["kind"], "outcome": row["outcome"], "next_date": ahead[0].isoformat(),
                          "days_left": (ahead[0] - today).days, "text": row["text"], "urls": row["urls"], "read": row["read"],
                          "why_whole": row["why"], **row["conditions"]})
     return calls, sorted(rows, key=lambda r: (r["next_date"], r["entry"]))

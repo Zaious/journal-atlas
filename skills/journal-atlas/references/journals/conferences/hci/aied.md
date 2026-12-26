@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | AIED 2027: abstract 22 January, paper 1 February 2027 (23:59 AoE) ([source](https://www.aied-conference.org/2027/call-for-papers/main-track), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: Springer LNAI ([source](https://www.aied-conference.org/2027/call-for-papers/main-track), read 2026-12-22) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 8 weeks: 1 February to 31 March 2027 ([source](https://www.aied-conference.org/2027/call-for-papers/main-track), read 2026-12-22) |
 | **Camera-ready deadline** | 21 April 2027, 3 weeks after notification ([source](https://www.aied-conference.org/2027/call-for-papers/main-track), read 2026-12-22) |
@@ -289,3 +290,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, from the page read on 2026-12-22. | @Zaious (AI-assisted) |

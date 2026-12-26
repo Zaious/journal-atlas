@@ -48,6 +48,7 @@ from typing import Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fit_score  # noqa: E402 - the one reader of Submission Languages
+from cfp import outcome  # noqa: E402 - the one reader of its row
 
 SKILL_ROOT = Path(__file__).resolve().parents[1]
 
@@ -192,6 +193,12 @@ def validate_file(path: Path, expected_schema: Optional[str]) -> FileResult:
                     f"Missing required H2 section: '{required}' "
                     "(required for entries under conferences/)"
                 )
+        # What becomes of an accepted paper: read by the call search and by the site
+        try:
+            if outcome.of_entry(content) is None and f"**{outcome.ROW}**" not in content:
+                result.warnings.append(f"No row '{outcome.ROW}' under Submission Cycle (see TEMPLATE.md)")
+        except ValueError as exc:
+            result.errors.append(f"Row '{outcome.ROW}': {exc}")
         # Also check H3 under Conference Specifics
         _check_h3_under_h2(
             content,

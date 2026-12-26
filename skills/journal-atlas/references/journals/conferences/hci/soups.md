@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | SOUPS 2027: mandatory registration 18 February, paper 25 February 2027 (23:59 AoE), no extensions ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: USENIX ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 2025: 30 of 157 submissions, 19.1% ([source](https://files.usenix.org/s3fs-public/soups2025_message.pdf), read 2026-12-22); 2024: 33 of 156, 21.2% ([source](https://files.usenix.org/s3fs-public/soups2024-message.pdf), read 2026-12-22) |
 | **Notification timeline** | About 11 weeks: 25 February to 11 May 2027; early rejection 30 March ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-22) |
 | **Camera-ready deadline** | 17 June 2027, about 5 weeks after notification ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-22) |
@@ -288,3 +289,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

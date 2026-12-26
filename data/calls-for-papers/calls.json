@@ -599,6 +599,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the VLDB Endowment (PVLDB)"
+          }
+        ],
+        "pages": [
+          "https://www.vldb.org/2027/call-for-research-track.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-03-25",
@@ -2458,6 +2470,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Measurement and Analysis of Computing Systems (POMACS)"
+          }
+        ],
+        "pages": [
+          "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-07-03",
@@ -3264,6 +3288,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Xplore"
+          }
+        ],
+        "pages": [
+          "https://icdcs2027.icdcs.org/calls/call-for-research-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-06",
@@ -3705,6 +3741,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "https://www.esorics2027.org/call-for/papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-08",
@@ -3764,6 +3812,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Software Engineering (PACMSE)"
+          }
+        ],
+        "pages": [
+          "https://conf.researchr.org/track/issta-2027/issta-2027-research-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-08",
@@ -4494,6 +4554,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Xplore"
+          }
+        ],
+        "pages": [
+          "https://2027.ieeeicme.org/authors/initial-author-instructions"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-10",
@@ -4547,6 +4619,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Management of Data (PACMMOD)"
+          }
+        ],
+        "pages": [
+          "https://2028.sigmod.org/calls/sigmod-research/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-10",
@@ -4642,6 +4726,17 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "unstated"
+          }
+        ],
+        "pages": [
+          "https://www.fccm.org/call-for-papers-2027/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-10",
@@ -5760,6 +5855,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM"
+          }
+        ],
+        "pages": [
+          "https://hpdc.sci.utah.edu/2027/calls-cfp.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-11",
@@ -5819,6 +5926,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM Digital Library"
+          }
+        ],
+        "pages": [
+          "https://nossdav.org/2027/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-11",
@@ -6248,6 +6367,18 @@
       "extended": false,
       "status": "open",
       "submit": null,
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IJCAI proceedings"
+          }
+        ],
+        "pages": [
+          "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-arts-and-creativity/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-11",
@@ -7253,6 +7384,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "LIPIcs"
+          }
+        ],
+        "pages": [
+          "https://lics.siglog.org/lics27/cfp.php"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-14",
@@ -7312,6 +7455,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Bioinformatics"
+          }
+        ],
+        "pages": [
+          "https://www.iscb.org/ismbeccb2027/call-for-submissions/proceedings"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-14",
@@ -7608,6 +7763,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "selected",
+            "where": "journals the organizers choose"
+          }
+        ],
+        "pages": [
+          "https://networking.ifip.org/2027/index.php/author-info/call-for-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-15",
@@ -7667,6 +7834,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "IACR Transactions on Cryptographic Hardware and Embedded Systems (TCHES)"
+          }
+        ],
+        "pages": [
+          "https://ches.iacr.org/2027/callforpapers.php"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-07-15",
@@ -7738,6 +7917,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM (ICPS)"
+          },
+          {
+            "type": "selected",
+            "where": "Empirical Software Engineering (special issue)"
+          }
+        ],
+        "pages": [
+          "https://conf.researchr.org/track/ease-2027/ease-2027-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-15",
@@ -10702,6 +10897,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM Digital Library"
+          }
+        ],
+        "pages": [
+          "https://gecco-2027.sigevo.org/Call+for+Papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-18",
@@ -10761,6 +10968,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM Digital Library"
+          }
+        ],
+        "pages": [
+          "https://www.computingfrontiers.org/2027/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-18",
@@ -11122,6 +11341,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM"
+          },
+          {
+            "type": "selected",
+            "where": "ACM Transactions on Computer Systems and others"
+          }
+        ],
+        "pages": [
+          "https://atc.sigops.org/2027/call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-19",
@@ -11175,6 +11410,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "USENIX"
+          }
+        ],
+        "pages": [
+          "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-08-18",
@@ -11611,6 +11858,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          },
+          {
+            "type": "selected",
+            "where": "Formal Methods in System Design, Journal of the ACM"
+          }
+        ],
+        "pages": [
+          "https://conferences.i-cav.org/2027/cfp/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-20",
@@ -12453,6 +12716,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "https://acns2027.isg.rhul.ac.uk/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-09-24",
@@ -12512,6 +12787,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "the conference's own website"
+          }
+        ],
+        "pages": [
+          "https://haic.cc"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-21",
@@ -12746,6 +13033,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM Digital Library"
+          }
+        ],
+        "pages": [
+          "https://spaa.acm.org/spaa-2027-call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-09-18",
@@ -13184,6 +13483,17 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "unstated"
+          }
+        ],
+        "pages": [
+          "https://iwqos2027.ieee-iwqos.org/call-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-24",
@@ -13395,6 +13705,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Xplore"
+          }
+        ],
+        "pages": [
+          "https://mdm2027.github.io/callsResearch"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-25",
@@ -14269,6 +14591,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Computer Society Press"
+          }
+        ],
+        "pages": [
+          "https://www.ieee-security.org/TC/CSF2027/cfp.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-08-03",
@@ -14625,6 +14959,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Xplore"
+          }
+        ],
+        "pages": [
+          "https://ijcnn.org/2027/authors/initial-author-instructions"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-31",
@@ -14678,6 +15024,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM (ICPS)"
+          }
+        ],
+        "pages": [
+          "https://www.icmr2027.org/cfc"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-31",
@@ -14730,6 +15088,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Computer-Aided Design (special issue)"
+          }
+        ],
+        "pages": [
+          "https://spmconf2027.github.io/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-01-31",
@@ -14788,6 +15158,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer CCIS"
+          }
+        ],
+        "pages": [
+          "https://blocksys.info/2027/call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-11-30",
@@ -17032,6 +17414,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNICST"
+          },
+          {
+            "type": "selected",
+            "where": "Wireless Networks, Mobile Networks and Applications"
+          }
+        ],
+        "pages": [
+          "https://securecomm.eai-conferences.org/2027/call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-01",
@@ -17091,6 +17489,17 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "unstated"
+          }
+        ],
+        "pages": [
+          "https://sigops.org/s/conferences/hotos/2027/cfp.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-01",
@@ -17807,6 +18216,18 @@
       "extended": false,
       "status": "open",
       "submit": null,
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)"
+          }
+        ],
+        "pages": [
+          "https://www.ubicomp.org/ubicomp-iswc-2026/imwut-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-11-01",
@@ -19112,6 +19533,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Networking (PACMNET)"
+          }
+        ],
+        "pages": [
+          "https://conferences.sigcomm.org/sigcomm/2027/cfp/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-02",
@@ -19382,6 +19815,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "LIPIcs"
+          },
+          {
+            "type": "selected",
+            "where": "ACM Transactions on Computation Theory (special issue)"
+          }
+        ],
+        "pages": [
+          "https://computationalcomplexity.org/Archive/2027/cfp.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-05",
@@ -19435,6 +19884,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM Digital Library"
+          }
+        ],
+        "pages": [
+          "https://conferences.graphicsinterface.org/2027/submissions/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-05",
@@ -20005,6 +20466,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "https://conferences.miccai.org/2027/en/PAPER-SUBMISSION-GUIDELINES.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-11",
@@ -20064,6 +20537,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "LIPIcs"
+          },
+          {
+            "type": "selected",
+            "where": "ACM TOPLAS"
+          }
+        ],
+        "pages": [
+          "https://2027.ecoop.org/track/ecoop-2027-technical-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-11-19",
@@ -20238,6 +20727,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Xplore"
+          }
+        ],
+        "pages": [
+          "https://www.icccn.org/ICCCN27/call-for-papers/index.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-12",
@@ -20297,6 +20798,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "SACMAT proceedings"
+          }
+        ],
+        "pages": [
+          "https://www.sacmat.org/2027/call-for-papers.php"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-11-04",
@@ -20695,6 +21208,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "LIPIcs"
+          }
+        ],
+        "pages": [
+          "https://fscd-cade.science.ru.nl/calls/papers-cade"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-15",
@@ -20754,6 +21279,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "LIPIcs"
+          }
+        ],
+        "pages": [
+          "https://satisfiability.org/SAT27/pages/cfp.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-15",
@@ -22046,6 +22583,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Xplore"
+          }
+        ],
+        "pages": [
+          "https://conf.researchr.org/track/icsme-2027/icsme-2027-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-19",
@@ -22327,6 +22876,18 @@
       "extended": false,
       "status": "open",
       "submit": null,
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Human-Computer Interaction (PACM HCI)"
+          }
+        ],
+        "pages": [
+          "https://eics.acm.org/2027/contributions/full-papers.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-19",
@@ -22872,6 +23433,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Digital Library"
+          }
+        ],
+        "pages": [
+          "https://conf.researchr.org/track/RE-2027/RE-2027-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-22",
@@ -23100,6 +23673,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Programming Languages (PACMPL)"
+          }
+        ],
+        "pages": [
+          "https://icfp27.sigplan.org/track/icfp-2027-icfp-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-25",
@@ -23320,6 +23905,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "https://icdar2027.org/call-for-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-11-15",
@@ -23439,6 +24036,23 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "CEC proceedings"
+          },
+          {
+            "type": "selected",
+            "where": "IEEE Transactions on Evolutionary Computation"
+          }
+        ],
+        "pages": [
+          "https://ieeecec.org/2027/c2j-track",
+          "https://ieeecec.org/2027/call-for-short-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-02-28",
@@ -23492,6 +24106,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings on Privacy Enhancing Technologies (PoPETs)"
+          }
+        ],
+        "pages": [
+          "https://petsymposium.org/cfp27.php"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-05-31",
@@ -24058,6 +24684,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "https://www.icpr2027.com/web/submitpaper"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-01",
@@ -24168,6 +24806,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "https://acisp.org/cfp.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-11-30",
@@ -25248,6 +25898,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Digital Library"
+          }
+        ],
+        "pages": [
+          "https://conf.researchr.org/track/ase-2027/ase-2027-research-track"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-04",
@@ -25594,6 +26256,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Computers & Graphics (special issue)"
+          }
+        ],
+        "pages": [
+          "https://smiconf.github.io/2027/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-08",
@@ -25707,6 +26381,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          },
+          {
+            "type": "selected",
+            "where": "World Wide Web (special issues)"
+          }
+        ],
+        "pages": [
+          "https://conferences.sigappfr.org/apweb2027/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-09",
@@ -25945,6 +26635,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE"
+          }
+        ],
+        "pages": [
+          "https://conf.researchr.org/track/models-2027/models-2027-research-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-12",
@@ -26052,6 +26754,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "http://ic-icc.cn/2027/index.php"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-15",
@@ -26457,6 +27171,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "https://e-nns.org/icann2027/call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-16",
@@ -26510,6 +27236,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "USENIX"
+          }
+        ],
+        "pages": [
+          "https://www.usenix.org/conference/fast28/call-for-papers"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-16",
@@ -26854,6 +27592,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM Digital Library and IEEE Xplore"
+          }
+        ],
+        "pages": [
+          "https://sc27.supercomputing.org/program/papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-25",
@@ -27220,6 +27970,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Xplore"
+          },
+          {
+            "type": "selected",
+            "where": "journals of the IEEE Signal Processing Society"
+          }
+        ],
+        "pages": [
+          "https://2027.ieeeicip.org/call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-03-31",
@@ -27272,6 +28038,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM Digital Library"
+          }
+        ],
+        "pages": [
+          "https://conferences.sigcomm.org/imc/2027/cfp/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-11-10",
@@ -28176,6 +28954,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM"
+          },
+          {
+            "type": "selected",
+            "where": "GeoInformatica and an ACM Transactions journal"
+          }
+        ],
+        "pages": [
+          "https://sstdconf27.github.io/calls.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-12-13",
@@ -28416,6 +29210,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Programming Languages (PACMPL)"
+          }
+        ],
+        "pages": [
+          "https://2027.splashcon.org/track/splashoopsla2027"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-10-14",
@@ -28547,6 +29353,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "IEEE Xplore"
+          }
+        ],
+        "pages": [
+          "https://ijcb2027.ieee-biometrics.org/call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-04-09",
@@ -28600,6 +29418,18 @@
       "extended": false,
       "status": "open",
       "submit": null,
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer LNCS"
+          }
+        ],
+        "pages": [
+          "https://chitaly2027.unibs.it/contributions-call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-04-09",
@@ -29058,6 +29888,22 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "LIPIcs"
+          },
+          {
+            "type": "selected",
+            "where": "Logical Methods in Computer Science (special issue)"
+          }
+        ],
+        "pages": [
+          "https://fscd-cade.science.ru.nl/calls/papers-fscd"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-04-19",
@@ -30170,6 +31016,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "journal",
+            "where": "Proceedings of the ACM on Management of Data (PACMMOD)"
+          }
+        ],
+        "pages": [
+          "https://2028.sigmod.org/calls/pods-research/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-05-26",
@@ -30310,6 +31168,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "ACM Digital Library"
+          }
+        ],
+        "pages": [
+          "https://middleware-conf.github.io/2027/call-for-papers/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2026-11-27",
@@ -30865,6 +31735,17 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "unstated"
+          }
+        ],
+        "pages": [
+          "https://icdm2027-website.onrender.com/cfp/"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-06-06",
@@ -30919,6 +31800,18 @@
       "extended": false,
       "status": "open",
       "submit": "paper",
+      "outcome": {
+        "results": [
+          {
+            "type": "proceedings",
+            "where": "Springer"
+          }
+        ],
+        "pages": [
+          "https://www.prcv.cn/en/pages/papers.html"
+        ],
+        "read": "2026-12-26"
+      },
       "dates": [
         {
           "date": "2027-06-10",

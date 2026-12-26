@@ -205,6 +205,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | CHI 2027: full paper 10 September 2026 (AoE), no abstract deadline ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 25.3% (1,705 of 6,730 completed submissions, CHI 2026 Papers track) ([source](https://chi2026.acm.org/2026/02/06/insights-into-the-papers-track-post-pc-meeting-outcomes/), read 2026-12-18) |
 | **Notification timeline** | 14 weeks: 10 September to 17 December 2026, with reviews on 5 November (CHI 2027) ([source](https://chi2027.acm.org/authors/papers/), read 2026-12-25) |
 | **Camera-ready deadline** | ~6 weeks after notification |
@@ -287,3 +288,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the CHI 2027 site: paper deadline and review dates, word limit, and the other calls due on 21 January 2027. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

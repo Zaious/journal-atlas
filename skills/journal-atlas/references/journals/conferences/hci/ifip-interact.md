@@ -204,6 +204,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2027 full papers: metadata 25 January 2027, paper 1 February 2027 (AoE); short papers and other tracks 3 May 2027 ([source](https://interact2027.org/full-papers/), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: Springer LNCS ([source](https://interact2027.org/full-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 31% full papers (69 accepted), INTERACT 2025 ([source](https://link.springer.com/content/pdf/bfm:978-3-032-04999-5/1), read 2026-12-19) |
 | **Notification timeline** | Reviews to authors 8 March 2027 (full papers) ([source](https://interact2027.org/full-papers/), read 2026-12-19) |
 | **Camera-ready deadline** | *(pending)* |
@@ -281,3 +282,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 649 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

@@ -204,6 +204,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | TEI 2026 cycle: abstract 31 July 2025, full paper 7 August 2025 (AoE); the TEI '27 site shows no call ([source](https://tei.acm.org/2026/participate/papers/); [source](https://tei.acm.org/2027/), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://tei.acm.org/2026/participate/papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 23.20% (42 of 181, TEI 2026 Paper Track) ([source](https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3731459), read 2026-12-19) |
 | **Notification timeline** | *(pending)* |
 | **Camera-ready deadline** | *(pending)* |
@@ -282,3 +283,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 508 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

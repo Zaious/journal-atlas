@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Abstract 14 January 2027, full paper 21 January 2027; short papers: abstract 30 January, paper 4 February 2027 (23:59 AoE) ([source 1](https://sigir2027.org/pages/submit-full.html); [source 2](https://sigir2027.org/pages/submit-tracks.html), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://sigir2027.org/pages/policies.html), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 10 weeks: 21 January to 5 April 2027 (full papers) ([source](https://sigir2027.org/pages/submit-full.html), read 2026-12-22) |
 | **Camera-ready deadline** | 30 April 2027, about 4 weeks after notification ([source](https://sigir2027.org/pages/submit-full.html), read 2026-12-22) |
@@ -289,3 +290,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

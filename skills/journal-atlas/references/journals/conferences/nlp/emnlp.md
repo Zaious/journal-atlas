@@ -202,6 +202,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | EMNLP 2026: ARR May 2026 cycle, submission deadline 25 May 2026 (long and short papers) ([source](https://2026.emnlp.org/), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: ACL Anthology ([source](https://2026.emnlp.org/calls/main_conference_papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 15.31% main conference, 14.03% Findings (2,704 and 2,478 of 17,661, EMNLP 2026) ([source](https://aclanthology.org/2026.emnlp-main.0.pdf), read 2026-12-19) |
 | **Notification timeline** | ~10-12 weeks |
 | **Camera-ready deadline** | ~5-6 weeks |
@@ -283,3 +284,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the conference's own AI rule added. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 5,800 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

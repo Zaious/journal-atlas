@@ -202,6 +202,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | CVPR 2027 cycle: full paper 16 November 2026 (AoE, UTC-12) ([source](https://cvpr.thecvf.com/Conferences/2027/CallForPapers), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: CVPR proceedings ([source](https://cvpr.thecvf.com/Conferences/2027/ReviewerGuidelines), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 25.4% (computed from 4,089 of 16,092 submissions, CVPR 2026) ([source](https://cvpr.thecvf.com/Conferences/2026/News/Technical_Program), read 2026-12-19) |
 | **Notification timeline** | ~12-14 weeks (rebuttal late January, notification February) |
 | **Camera-ready deadline** | ~5-6 weeks |
@@ -282,3 +283,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; a template abstract length without a source removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 11,703 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

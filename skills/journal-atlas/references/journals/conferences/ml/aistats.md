@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | AISTATS 2027: abstract 29 September 2026, paper 6 October 2026 (23:59 AoE) ([source](https://virtual.aistats.org/Conferences/2027/CallForPapers), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: PMLR ([source](https://virtual.aistats.org/Conferences/2027/CallForPapers), read 2026-12-26) |
 | **Acceptance rate (recent year)** | Around 25%, as the organizers describe it, with no year or counts ([source](https://virtual.aistats.org/Conferences/2027/CallForPapers), read 2026-12-22) |
 | **Notification timeline** | About 15 weeks: 6 October 2026 to 20 January 2027 ([source](https://virtual.aistats.org/Conferences/2027/CallForPapers), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |
@@ -289,3 +290,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

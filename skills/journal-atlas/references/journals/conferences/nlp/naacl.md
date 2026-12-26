@@ -202,6 +202,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | NAACL 2027: ARR submission by 12 October 2026, commitment by 23 December 2026 (23:59 AoE) ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: ACL Anthology ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | About 22% main conference, program chairs' estimate (NAACL 2025) ([source](https://aclanthology.org/2025.naacl-short.0.pdf), read 2026-12-19) |
 | **Notification timeline** | 10 February 2027, 7 weeks after the commitment date ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
 | **Camera-ready deadline** | 3 March 2027, 3 weeks after notification ([source](https://2027.naacl.org/calls/main_conference_papers/), read 2026-12-25) |
@@ -284,3 +285,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; a template abstract length without a source removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 2,201 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the NAACL 2027 call: ARR and commitment dates, notification, camera-ready date, page limits. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

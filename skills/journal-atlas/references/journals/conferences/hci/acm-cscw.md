@@ -206,6 +206,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Rolling: PACM HCI/CSCW accepts submissions at any time (CSCW 2027 onwards); the last fixed cycle, CSCW 2026, took new submissions on 14 May 2025 ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw); [source](https://cscw.acm.org/2026/papers.html), read 2026-12-18) |
+| **Where accepted papers appear** | Journal: Proceedings of the ACM on Human-Computer Interaction (PACM HCI) ([source](https://cscw.acm.org/2026/papers.html), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(see the PACM HCI — CSCW journal entry)* |
 | **Notification timeline** | *(pending)* |
 | **Camera-ready deadline** | *(pending)* |
@@ -288,3 +289,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 1,949 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price set to that of the main entry (PACM HCI, CSCW): the row had the ACM rate for conference proceedings, which does not apply to papers in PACM HCI. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

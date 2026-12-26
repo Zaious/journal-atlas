@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | EACL 2027: ARR submission by 3 August 2026, commitment by 11 October 2026 (23:59 AoE) ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ACL Anthology ([source](https://2027.eacl.org/calls/papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | EACL 2027: 397 main and 721 Findings papers. Over the 1,761 papers committed to EACL: main 22%, Findings 41%; over the 2,932 submissions that named EACL as preferred venue: main 13%, Findings 25% ([source](https://2027.eacl.org/news/acceptance-rates/), read 2026-12-22) |
 | **Notification timeline** | About 14 weeks from the ARR deadline: 3 August to 12 November 2026 ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
 | **Camera-ready deadline** | 26 November 2026, two weeks after notification ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
@@ -289,3 +290,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

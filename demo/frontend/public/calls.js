@@ -58,7 +58,7 @@
   if (!form) return;
   var el = function (id) { return document.getElementById(id); };
   var tabs = el("calls-tabs"), sections = { journals: el("journals"), conferences: el("conferences") };
-  var FIELDS = ["q", "within", "publisher", "submit"], CHECKS = ["nofee", "noban"], tab = "journals", area = "";
+  var FIELDS = ["q", "within", "publisher", "submit", "outcome"], CHECKS = ["nofee", "noban"], tab = "journals", area = "";
   // Every call is in the page; this many of those that fit are shown at first.
   var FIRST = 20, STEP = 40, limit = FIRST;
   // Of one journal two calls are shown in a list; the rest unfold under them.
@@ -127,7 +127,7 @@
     return reached;
   }
   function apply() {
-    var words = plain(value("q")).split(/\s+/).filter(Boolean), house = value("publisher"), submit = value("submit");
+    var words = plain(value("q")).split(/\s+/).filter(Boolean), house = value("publisher"), submit = value("submit"), outcome = value("outcome");
     var free = value("nofee"), noban = value("noban"), within = Number(value("within")), last = "9999";
     if (within) {
       var d = new Date();
@@ -137,7 +137,7 @@
     var inTab = { journals: 0, conferences: 0 }, inArea = { "": 0 };
     rows.forEach(function (r) {
       var d = r.li.dataset, ok = words.every(function (w) { return r.text.indexOf(w) >= 0; }) && d.d <= last;
-      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!free || d.pay === "free") && (!noban || !("noai" in d));
+      if (ok && r.tab === tab) ok = (!house || d.p === house) && (!submit || d.s === submit) && (!outcome || (d.o || "").split(" ").indexOf(outcome) >= 0) && (!free || d.pay === "free") && (!noban || !("noai" in d));
       if (ok && r.tab === tab) {
         inArea[""]++;
         inArea[d.a] = (inArea[d.a] || 0) + (d.a ? 1 : 0);

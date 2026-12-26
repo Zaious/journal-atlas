@@ -203,6 +203,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Two cycles a year (AoE). KDD 2027 second cycle: abstract 18 January 2027, paper 25 January 2027; first cycle: abstract 19 July 2026, paper 26 July 2026 ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 21.4% (computed from 1,413 of 6,610 across both cycles; 21% in each ACM DL line, KDD '26) ([source](https://dl.acm.org/doi/proceedings/10.1145/3770854), read 2026-12-19) |
 | **Notification timeline** | 14 weeks: 25 January to 3 May 2027 (KDD 2027, second cycle) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
 | **Camera-ready deadline** | 17 May 2027, two weeks after notification (KDD 2027, second cycle) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-25) |
@@ -287,3 +288,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the KDD 2027 research track call: deadlines of both cycles, rebuttal, notification, camera-ready date and length, format. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

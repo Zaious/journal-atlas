@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Three rounds a year for full papers: 15 May 2026, 15 September 2026 and 15 January 2027 (23:59 AoE); posters, demos and dataset papers only in January ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: AAAI ([source](https://www.icwsm.org/2027/submit/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | Approximately 20 to 30% for full-length papers, as the conference describes it, with no year or counts ([source](https://www.icwsm.org/2027/), read 2026-12-22) |
 | **Notification timeline** | About 8 weeks: 15 January to 15 March 2027 ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |
@@ -290,3 +291,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

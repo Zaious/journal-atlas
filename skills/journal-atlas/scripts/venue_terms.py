@@ -120,7 +120,7 @@ def entry_calls(day: dt.date, words: list[str] = ()) -> list[dict]:
     out = []
     for row in rows:
         source = row.pop("source")
-        out.append({**row, **{k: source[k] for k in ("venue", "entry", "kind", "text", "urls", "read")}, "terms": terms(source["entry"])})
+        out.append({**row, **{k: source[k] for k in ("venue", "entry", "kind", "text", "urls", "read", "outcome")}, "terms": terms(source["entry"])})
     return out
 
 

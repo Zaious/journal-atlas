@@ -214,6 +214,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | SIGCSE TS 2027: abstract 26 June, paper 3 July 2026 (23:59 AoE) ([source](https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ACM ([source](https://2027.sigcse-ts.acm.org/info/accessibility-tips-for-authors), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 10 weeks: 3 July to 14 September 2026 (tentative) ([source](https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |
@@ -291,3 +292,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

@@ -203,6 +203,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | AAAI-27 cycle: abstracts 21 July 2026, full papers 28 July 2026 (11:59 PM UTC-12) ([source](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: AAAI proceedings ([source](https://aaai.org/proceeding/aaai-40-2026/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | About 17.5% overall, main track (AAAI-26) ([source](https://aaai.org/wp-content/uploads/2026/01/The-AAAI-2026-AI-Assisted-Peer-Review-Pilot-Program.pdf), read 2026-12-19) |
 | **Notification timeline** | ~12-16 weeks |
 | **Camera-ready deadline** | ~6 weeks |
@@ -284,3 +285,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 10,629 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

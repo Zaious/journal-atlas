@@ -1,4 +1,4 @@
-import type { Area, Call, EntryCall, Submit, Terms } from "../calls";
+import type { Area, Call, EntryCall, Outcome, Submit, Terms } from "../calls";
 import { areaOf, REFUSES_DRAFTS, siteName } from "../calls";
 import { LENGTH_NOTES_ZH } from "../locales/length-notes";
 import { localePath, useLang } from "../i18n";
@@ -85,11 +85,42 @@ function WhatToSend({ submit }: { submit: Submit | null }) {
   );
 }
 
+/** Where an accepted paper ends up. No line where nobody has looked; the note over the list says so. */
+function Accepted({ outcome }: { outcome: Outcome | null }) {
+  const lang = useLang();
+  const t = CALLS[lang];
+  if (!outcome) return null;
+  const [and, colon] = lang === "en" ? ["; ", ": "] : ["；", "："];
+  return (
+    <p>
+      <strong>{t.outcomeLabel}</strong>{" "}
+      {outcome.results.map((r, i) => (
+        <span key={r.type}>
+          {i > 0 && and}
+          {t.outcome[r.type]}
+          {r.where && (
+            <>
+              {colon}
+              <span lang="en">{r.where}</span>
+            </>
+          )}
+        </span>
+      ))}{" "}
+      (
+      <a href={outcome.pages[0]} target="_blank" rel="noreferrer">
+        {t.readOn(outcome.read)}
+      </a>
+      )
+    </p>
+  );
+}
+
 /** What public/calls.js filters by, and the journal whose calls it folds together. */
-const filterData = (terms: Terms | null | undefined, area: Area | null, submit?: Submit | null, journal?: string | null) => ({
+const filterData = (terms: Terms | null | undefined, area: Area | null, submit?: Submit | null, journal?: string | null, outcome?: Outcome | null) => ({
   "data-j": journal ?? undefined,
   "data-a": area ?? "",
   "data-s": submit ?? "",
+  "data-o": outcome?.results.map((r) => r.type).join(" "),
   "data-p": terms?.publisher ?? "",
   "data-pay": terms?.fee.answer ?? "unknown",
   "data-noai": terms?.ai_text && REFUSES_DRAFTS[terms.ai_text] ? "1" : undefined,
@@ -139,7 +170,7 @@ export function CallItem({ call }: { call: Call }) {
   const event = [call.organizer, call.place, call.mode && t.modes[call.mode], dates].filter(Boolean).join(" · ");
   const venue = call.venueName && !call.title.includes(call.venueName) ? call.venueName : null;
   return (
-    <li className="call" data-d={call.deadline} {...filterData(call.terms, call.area, call.submit, call.kind === "journal" ? call.venueName : null)}>
+    <li className="call" data-d={call.deadline} {...filterData(call.terms, call.area, call.submit, call.kind === "journal" ? call.venueName : null, call.outcome)}>
       <p className="call-title">
         <span className="entry-tier">{t.kinds[call.kind]}</span> <strong lang="en">{call.title}</strong>
       </p>
@@ -161,7 +192,10 @@ export function CallItem({ call }: { call: Call }) {
       {call.kind === "journal" ? (
         call.terms && <CallTerms terms={call.terms} />
       ) : (
-        <WhatToSend submit={call.submit} />
+        <>
+          <WhatToSend submit={call.submit} />
+          <Accepted outcome={call.outcome} />
+        </>
       )}
       {call.topics.length > 0 && (
         <p>
@@ -229,7 +263,7 @@ export function EntryCallItem({ call }: { call: EntryCall }) {
   const submit = [call.due, ...call.later.map((d) => d.for)].includes("manuscript") ? "paper" : null;
   const text = call.text.length > TEXT_CHARS ? `${call.text.slice(0, TEXT_CHARS).replace(/\s+\S*$/, "")} …` : call.text;
   return (
-    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms), submit)} data-entry="">
+    <li className="call" data-d={call.next_date} {...filterData(call.terms, areaOf(call.terms), submit, null, call.outcome)} data-entry="">
       <p className="call-title">
         <span className="entry-tier">{call.kind === "conference" ? t.kinds.conference : t.specialIssue}</span>{" "}
         <strong lang="en">{call.venue}</strong>
@@ -237,6 +271,7 @@ export function EntryCallItem({ call }: { call: EntryCall }) {
       <Dates call={call} />
       <p lang="en">{text}</p>
       {call.kind === "special-issue" ? <CallTerms terms={call.terms} /> : <WhatToSend submit={submit} />}
+      <Accepted outcome={call.outcome} />
       <p className="call-links">
         <span>
           {t.source}{" "}

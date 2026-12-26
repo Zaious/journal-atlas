@@ -205,6 +205,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | IUI 2027 cycle: abstract 13 August 2026; full paper 20 August 2026 (AoE) ([source](https://iui.acm.org/2027/call-for-papers/), read 2026-12-18) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://iui.acm.org/2027/call-for-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | Not available: the ACM Digital Library lists the IUI '26 paper acceptance rate as Not Available ([source](https://dl.acm.org/doi/proceedings/10.1145/3742413), read 2026-12-19) |
 | **Notification timeline** | ~12 weeks |
 | **Camera-ready deadline** | ~5 weeks |
@@ -286,3 +287,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 358 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

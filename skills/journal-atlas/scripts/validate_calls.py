@@ -49,7 +49,7 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
-from cfp import conferences, match, model, publish, verify  # noqa: E402
+from cfp import conferences, match, model, outcome, publish, verify  # noqa: E402
 from cfp.sources import SOURCES  # noqa: E402
 
 REPO = SCRIPTS.parents[2]
@@ -58,6 +58,7 @@ JOURNALS = SCRIPTS.parent / "references" / "journals"
 
 MAX_TITLE = 300
 MAX_NOTE = 160
+EVENT_KINDS = ("conference", "workshop")
 STALE_DAYS = 35
 VENUE_RULES = {"marker", "title", "series", "override", "field", "journal-word", "issue-number"}
 SITE_STATUS = {"read", "refused", "failed", "not-used"}
@@ -68,7 +69,7 @@ FORBIDDEN = {"email", "e-mail", "mail", "contact", "contacts", "person", "people
 # field: required?
 CALL = {"id": True, "title": True, "kind": True, "class": True, "venue": True, "venue_rule": False,
         "venue_name": True, "organizer": True, "series": True, "deadline": True, "previous_deadlines": False,
-        "extended": True, "status": True, "submit": False, "dates": False, "area": False, "topics": True, "event": False, "official_url": True,
+        "extended": True, "status": True, "submit": False, "outcome": False, "dates": False, "area": False, "topics": True, "event": False, "official_url": True,
         "verification": True, "sources": True, "note": False}
 VERIFICATION = {"status": True, "reason": False, "matched_by": False, "issn_l": False, "name": False,
                 "publisher": False, "spine": False, "signals": False, "as_of": False}
@@ -322,6 +323,10 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
             errors.append(f"{where}: area '{call['area']}' is not one of {list(conferences.AREAS)}")
         if call.get("submit") not in (None, *conferences.SUBMITS):
             errors.append(f"{where}: submit '{call['submit']}' is not one of {list(conferences.SUBMITS)}")
+        if "outcome" in call:
+            errors.extend(f"{where}: outcome {text}" for text in outcome.problems(call["outcome"]))
+            if call.get("kind") not in EVENT_KINDS:
+                errors.append(f"{where}: outcome is for a conference or a workshop, not for '{call.get('kind')}'")
         for k, item in enumerate(call.get("dates", [])):
             at = f"{where}.dates[{k}]"
             if not _fields(item, CALL_DATE, at, errors):
@@ -446,6 +451,30 @@ def validate_sites(data) -> list[str]:
     return errors
 
 
+def validate_outcomes(data, calls: list[dict]) -> tuple[list[str], list[str]]:
+    """outcomes.json, kept by hand, and whether calls.json has what it says."""
+    errors: list[str] = []
+    _walk(data, "$", errors)
+    if not _fields(data, {"calls": True}, "$", errors):
+        return errors, []
+    records, seen, gone = {c.get("id"): c for c in calls if isinstance(c, dict)}, {}, []
+    for n, item in enumerate(data["calls"]):
+        where = f"$.calls[{n}]"
+        if not _fields(item, {"id": True, "results": True, "pages": True, "read": True}, where, errors):
+            continue
+        if item.get("id") in seen:
+            errors.append(f"{where}: '{item['id']}' is there twice")
+        said = {k: v for k, v in item.items() if k != "id"}
+        seen[item.get("id")] = said
+        errors.extend(f"{where} ({item.get('id')}): {text}" for text in outcome.problems(said))
+        if item.get("id") not in records:
+            gone.append(str(item.get("id")))
+    for key, record in records.items():
+        if record.get("outcome") != seen.get(key):
+            errors.append(f"{key}: calls.json and outcomes.json differ; run collect_calls.py --no-read")
+    return errors, [f"not in calls.json any more, delete them: {', '.join(gone)}"] if gone else []
+
+
 def validate_overrides(data, slugs: set[str]) -> list[str]:
     errors: list[str] = []
     _walk(data, "$", errors)
@@ -525,7 +554,8 @@ def validate(data_dir: Path = DATA, journals: Path = JOURNALS, today: dt.date | 
     lines: list[str] = []
     failures = 0
     loaded: dict[str, object] = {}
-    for name, required in (("calls.json", True), ("venue-candidates.json", True), ("sources.json", True), ("overrides.json", False)):
+    for name, required in (("calls.json", True), ("venue-candidates.json", True), ("sources.json", True), ("overrides.json", False),
+                           ("outcomes.json", False)):
         path = data_dir / name
         if not path.is_file():
             if required:
@@ -549,6 +579,10 @@ def validate(data_dir: Path = DATA, journals: Path = JOURNALS, today: dt.date | 
         results["sources.json"] = (validate_sites(loaded["sources.json"]), [])
     if "overrides.json" in loaded:
         results["overrides.json"] = (validate_overrides(loaded["overrides.json"], slugs), [])
+    if isinstance(listed := loaded.get("calls.json"), dict) and isinstance(listed.get("calls"), list):
+        said, old = validate_outcomes(loaded.get("outcomes.json", {"calls": []}), listed["calls"])
+        if "outcomes.json" in loaded or said:
+            results["outcomes.json"] = (said, old)
     for name, (errors, warnings) in results.items():
         for e in errors:
             lines.append(f"FAIL {name}: {e}")

@@ -214,6 +214,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ICCV 2027: paper enrollment 4 March 2027, submission 11 March 2027 (AoE) ([source](https://iccv.thecvf.com/Conferences/2027/Dates), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ICCV proceedings ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 13 weeks: 11 March to 9 June 2027; reviews are released 5 May ([source](https://iccv.thecvf.com/Conferences/2027/Dates), read 2026-12-22) |
 | **Camera-ready deadline** | 9 July 2027, about 4 weeks after the decision ([source](https://iccv.thecvf.com/Conferences/2027/Dates), read 2026-12-22) |
@@ -290,3 +291,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

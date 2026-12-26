@@ -206,6 +206,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2027: conference papers 24 February 2027; exploratory papers 3 March 2027; journal papers rolling, acceptance cut-off 1 April 2027 for the 2027 programme ([source](https://ecscw.eusset.eu/), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: EUSSET Digital Library; Journal: Computer Supported Cooperative Work (CSCW), for the journal track ([source](https://ecscw.eusset.eu/2027/submissions/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | Between 20 and 25% for papers, as the EUSSET Digital Library describes the series, with no year or counts ([source](https://dl.eusset.eu/handle/20.500.12015/1448), read 2026-12-22) |
 | **Notification timeline** | *(pending)* |
 | **Camera-ready deadline** | *(pending)* |
@@ -285,3 +286,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 127 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Acceptance rate filled from the EUSSET Digital Library's page on the series; anonymity rule filled from the 2027 call on EasyChair. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

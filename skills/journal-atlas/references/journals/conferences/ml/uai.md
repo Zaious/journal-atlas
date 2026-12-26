@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | UAI 2027: 26 February 2027 with supplementary material (23:59 AoE); submission opens 25 January ([source 1](https://www.auai.org/uai2027/important_dates); [source 2](https://www.auai.org/uai2027/call_for_papers), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: PMLR ([source](https://www.auai.org/uai2027/call_for_papers), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 2025: 30.7% (230 of 750), from a compiled third-party list, not from UAI itself ([source](https://github.com/lixin4ever/Conference-Acceptance-Rate), read 2026-12-22) |
 | **Notification timeline** | About 14 weeks: 26 February to 1 June 2027 ([source](https://www.auai.org/uai2027/important_dates), read 2026-12-22) |
 | **Camera-ready deadline** | 8 July 2027, about 5 weeks after notification ([source](https://www.auai.org/uai2027/important_dates), read 2026-12-22) |
@@ -288,3 +289,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

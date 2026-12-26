@@ -203,6 +203,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ICML 2027: abstract 14 January 2027, full paper 22 January 2027 (23:59 AoE), no extensions ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: PMLR ([source](https://icml.cc/Conferences/2027/AuthorInstructions), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 26.6% (6,552 of 24,661 submissions, ICML 2026) ([source](https://www.linkedin.com/posts/icmlconf_icml2026-icml2026-activity-7480284281848741888-a9np), read 2026-12-19) |
 | **Notification timeline** | First-stage rejections 23 February 2027, final decisions 3 May 2027 ([source](https://icml.cc/Conferences/2027/CallForPapers), read 2026-12-25) |
 | **Camera-ready deadline** | ~5-6 weeks |
@@ -285,3 +286,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 8,433 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the ICML 2027 call and author instructions: deadlines, the fee per submitted paper, the mandatory AI Disclosure Statement (the row on AI help with writing described the 2026 rule and is removed), review stages, page limits. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

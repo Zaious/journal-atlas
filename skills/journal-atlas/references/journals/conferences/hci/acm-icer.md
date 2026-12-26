@@ -214,6 +214,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ICER 2027: titles, abstracts and authors 2 April 2027; full paper 9 April 2027 (23:59 AoE) ([source](https://2027.icer.acm.org/track/icer-2027-papers), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://2027.icer.acm.org/track/icer-2027-papers), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 7 weeks: 9 April to 28 May 2027 ([source](https://2027.icer.acm.org/track/icer-2027-papers), read 2026-12-22) |
 | **Camera-ready deadline** | 2 July 2027, 5 weeks after the decision; conditional accept revisions due 11 June ([source](https://2027.icer.acm.org/track/icer-2027-papers), read 2026-12-22) |
@@ -290,3 +291,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

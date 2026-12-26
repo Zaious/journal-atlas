@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | CIKM 2026: full papers abstract 16 May, paper 23 May 2026; short papers abstract 30 May, paper 6 June 2026 (23:59 AoE) ([source](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22). CIKM 2027: not announced ([source](https://cikm2027.org/), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 11 weeks: 23 May to 7 August 2026 ([source](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22) |
 | **Camera-ready deadline** | 23 August 2026, about 2 weeks after notification ([source](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22) |
@@ -290,3 +291,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

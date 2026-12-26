@@ -206,6 +206,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2027 cycle: abstract (mandatory) 21 March 2027, paper 31 March 2027, supplementary material 7 April 2027 (AoE) ([source](https://ieeevis.org/year/2027/info/call-participation/call-for-participation), read 2026-12-19) |
+| **Where accepted papers appear** | Journal: IEEE Transactions on Visualization and Computer Graphics (special issue), full papers; Proceedings: IEEE Xplore, short papers ([source 1](https://ieeevis.org/year/2027/info/call-participation/call-for-participation/); [source 2](https://ieeevis.org/year/2027/info/call-participation/shortpapers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 24.4% (131 of 537, VIS 2025) ([source](https://ieeexplore.ieee.org/document/11382181), read 2026-12-19) |
 | **Notification timeline** | First notification 6 June 2027; revision due 1 July 2027 ([source](https://ieeevis.org/year/2027/info/call-participation/call-for-participation), read 2026-12-19) |
 | **Camera-ready deadline** | *(pending)* |
@@ -284,3 +285,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 682 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

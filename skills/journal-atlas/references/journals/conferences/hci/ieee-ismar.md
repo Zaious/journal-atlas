@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ISMAR 2027, tentative dates: abstract 8 March 2027, paper 15 March 2027 (23:59 AoE) ([source](https://www.ieeeismar.net/2027/call-for-papers/), read 2026-12-25) |
+| **Where accepted papers appear** | Journal: IEEE Transactions on Visualization and Computer Graphics (special issue); Proceedings: IEEE Xplore ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | ISMAR 2025: 763 submissions; 60 accepted as journal papers and 157 as conference papers (28% together, computed from these counts) ([source](https://ismar.net/posts/ismar2025/), read 2026-12-22) |
 | **Notification timeline** | About 14 weeks: 16 March to 22 June 2026 ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
 | **Camera-ready deadline** | 21 July 2026, about 4 weeks after notification ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
@@ -290,3 +291,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the ISMAR 2027 call: deadlines, which the page calls tentative, and page limit. Facts marked ISMAR 2026 were not in the 2027 call or were not read again. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

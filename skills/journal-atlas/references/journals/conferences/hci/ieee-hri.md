@@ -204,6 +204,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | HRI 2027 cycle: abstract 11 September 2026; full paper 18 September 2026 (23:59 AoE) ([source](https://humanrobotinteraction.org/2027/submissions/), read 2026-12-18) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | Not available: the ACM Digital Library lists the HRI '26 paper acceptance rate as Not Available ([source](https://dl.acm.org/doi/proceedings/10.1145/3757279), read 2026-12-19) |
 | **Notification timeline** | ~12-14 weeks |
 | **Camera-ready deadline** | ~6 weeks |
@@ -285,3 +286,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 787 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |
