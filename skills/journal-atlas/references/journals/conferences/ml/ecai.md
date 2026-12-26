@@ -214,6 +214,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ECAI 2027: abstract 26 April 2027, paper 30 April 2027 (23:59 AoE) ([source 1](https://ecai2027.org); [source 2](https://ecai2027.org/calls/main-track.html), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: open access, publisher not announced; Selected papers: Artificial Intelligence, Journal of Artificial Intelligence Research ([source](https://ecai2027.org/calls/main-track.html), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | Phase 1 on 11 June 2027; final decision 16 July 2027, about 11 weeks after the deadline ([source](https://ecai2027.org), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |
@@ -290,3 +291,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

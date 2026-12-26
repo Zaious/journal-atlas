@@ -214,6 +214,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ECCV 2026: registration 26 February, paper 5 March 2026 (23:00 CET) ([source](https://eccv.ecva.net/Conferences/2026/CallForPapers), read 2026-12-22). The next edition is due in 2028; no dates were found |
+| **Where accepted papers appear** | Proceedings: Springer ([source](https://eccv.ecva.net), read 2026-12-26) |
 | **Acceptance rate (recent year)** | ECCV 2026: 2,883 of 10,473 submissions, about 27.5%, as reported by a research program, not by ECCV itself ([source](https://wasp-sweden.org/wasp-researchers-contribute-to-eccv-2026/), read 2026-12-22) |
 | **Notification timeline** | About 15 weeks: 5 March to 17 June 2026 ([source](https://eccv.ecva.net/Conferences/2026/Dates), read 2026-12-22) |
 | **Camera-ready deadline** | 30 June 2026, about 2 weeks after the decision ([source](https://eccv.ecva.net/Conferences/2026/Dates), read 2026-12-22) |
@@ -291,3 +292,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

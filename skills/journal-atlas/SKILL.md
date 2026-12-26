@@ -505,6 +505,13 @@ python "${CLAUDE_SKILL_DIR}/scripts/query_calls.py" --words "generative AI,large
   life sciences most take an abstract and not a paper: say so when the user
   wants a paper out of it, and to check the conference's page. "Late-breaking or side formats only" means that the
   main deadline has passed.
+- A conference has a line `Accepted papers`: published in a journal, in
+  proceedings, as abstracts only, some invited to a journal afterwards, or not
+  at all. "Invited" is no promise: those papers are reviewed again. "Not
+  recorded here" means that nobody has looked, so say that and send the user to
+  the call. When the user needs a journal article, or needs to keep the full
+  paper unpublished, add `--outcome journal` (or `proceedings`, `selected`,
+  `abstracts`, `none`) and say how many it left out as not known.
 - For each call of the second list give the deadline, the `Checked` line, the call's own page and the
   source site with its link. Say on which date the data was read: a copy installed
   weeks ago does not know newer calls.

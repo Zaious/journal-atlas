@@ -203,6 +203,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2027 research tracks: long papers abstract 18 October 2026, paper 25 October 2026; short papers abstract 9 November 2026, paper 16 November 2026 (AoE) ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 20% (676 of 3,370 submissions, WWW '26) ([source](https://dl.acm.org/doi/10.1145/3774904), read 2026-12-19) |
 | **Notification timeline** | 10 weeks for long papers: 25 October 2026 to 4 January 2027 ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
 | **Camera-ready deadline** | 31 January 2027, about 4 weeks after notification ([source](https://www2027.thewebconf.org/research-track-papers/), read 2026-12-25) |
@@ -287,3 +288,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the site of The Web Conference 2027: deadlines, rebuttal, notification, page limits, open access price. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

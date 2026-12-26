@@ -1,5 +1,5 @@
 /** Every word about open calls for papers, on the list page and in the home page's results. */
-import type { Area, Basis, CallKind, Due, Submit, Terms } from "../calls";
+import type { Area, Basis, CallKind, Due, OutcomeType, Submit, Terms } from "../calls";
 import type { Lang } from "../i18n";
 
 export interface CallsText {
@@ -68,6 +68,10 @@ export interface CallsText {
   submitLabel: string;
   submit: Record<Submit, string>;
   submitUnknown: string;
+  outcomeLabel: string;
+  outcome: Record<OutcomeType, string>;
+  /** Over the conferences: for how many somebody has looked. */
+  outcomeNote: (known: number, all: number) => string;
   fromVenues: string;
   /** Over the special issues: whose rules the three lines are. */
   termsNote: string;
@@ -226,6 +230,17 @@ export const CALLS: Record<Lang, CallsText> = {
     submitLabel: "What you send:",
     submit: { abstract: "an abstract", paper: "a paper", late: "late contributions only; the main deadline has passed" },
     submitUnknown: "the source does not say whether an abstract or a paper",
+    outcomeLabel: "Accepted papers:",
+    outcome: {
+      journal: "published in a journal",
+      proceedings: "published in proceedings",
+      selected: "some are invited to a journal or volume and reviewed again",
+      abstracts: "an abstract is published, not the paper",
+      none: "not published",
+      unstated: "the official page read does not say where they are published",
+    },
+    outcomeNote: (known, all) =>
+      `What becomes of accepted papers has been looked up for ${known} of these ${all} calls so far, most of them in computing. The others have no line about it, which does not mean that they publish nothing, and that filter leaves them out.`,
     fromVenues: "Conference deadlines read on official pages",
     termsNote:
       "Fee, length and AI rule are the journal's general ones; a special issue can set its own. The journal's page on this site has the details.",
@@ -368,6 +383,16 @@ export const CALLS: Record<Lang, CallsText> = {
     submitLabel: "要投什麼：",
     submit: { abstract: "投摘要", paper: "投全文", late: "只剩補投，主要截止日已過" },
     submitUnknown: "來源沒寫投摘要還是全文",
+    outcomeLabel: "錄取的論文：",
+    outcome: {
+      journal: "登在期刊",
+      proceedings: "收進會議論文集",
+      selected: "挑選部分論文推薦到期刊或專書，要再審一次",
+      abstracts: "只刊登摘要，不刊全文",
+      none: "不出版",
+      unstated: "查過的官方頁沒寫登在哪裡",
+    },
+    outcomeNote: (known, all) => `錄取的論文登在哪裡，這 ${all} 筆裡目前查了 ${known} 筆，大多是資訊領域。還沒查的不會有這一行，不代表不出版；用這項篩選時也不會列出來。`,
     fromVenues: "從官方頁讀到的研討會截止日",
     termsNote: "費用、篇幅和 AI 規定是期刊的一般規定，特刊可能另有規定。細節在本站的期刊介紹頁。",
     basis: (b) => {

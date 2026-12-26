@@ -10,6 +10,7 @@ posted: it is not scored, and nothing here judges the event or the journal.
     python scripts/query_calls.py --words "generative AI,large language models,knowledge work"
     python scripts/query_calls.py --words "ethics" --within-days 60 --kind special-issue
     python scripts/query_calls.py --words "ethics" --no-fee --ai-drafting
+    python scripts/query_calls.py --words "programming languages" --outcome journal
     python scripts/query_calls.py --venue synthese
 
 Two places are searched. The entries record special issues and submission
@@ -25,6 +26,12 @@ or page charge. A venue whose cost is not known is left out and counted.
 that do not accept such text. A venue whose entry records no ban and no limit is
 kept and says so, with the entry's words on the policy: most ask for
 disclosure. That is not a permission.
+
+--outcome keeps the conferences whose accepted papers go where you want them:
+journal, proceedings, abstracts, selected (some papers are invited to a journal
+afterwards and reviewed again) or none (nothing is published); cfp/outcome.py
+says what each means. For most conferences nobody has read it yet: those are
+left out and counted, which does not mean that they publish nothing.
 
 A term matches when every word of it stands in the call's title, topics, venue
 or series. A word of four letters or more also matches the start of a longer
@@ -54,7 +61,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fit_score  # noqa: E402
 import ai_notice  # noqa: E402
 import author_fees  # noqa: E402
-from cfp import official, publish  # noqa: E402
+from cfp import official, outcome, publish  # noqa: E402
 from cfp.official import dates_in  # noqa: E402,F401  (demo/backend and the tests read it here)
 
 DATA = Path(__file__).resolve().parent / "../../../data/calls-for-papers"
@@ -107,9 +114,10 @@ def _read_here(path: Path) -> dict:
 
 
 def search(calls: list[dict], today: dt.date, terms: list[str] = (), within_days: int | None = None,
-           kinds: list[str] = (), venue: str | None = None, no_fee: bool = False, ai_drafting: bool = False) -> tuple[list[dict], dict]:
+           kinds: list[str] = (), venue: str | None = None, no_fee: bool = False, ai_drafting: bool = False,
+           outcomes: list[str] = ()) -> tuple[list[dict], dict]:
     """(matching calls, how many matching ones were left out and why)."""
-    found, left_out = [], {"passed": 0, "no_deadline": 0, "nothing_found": 0, "ai": 0, "fee": 0, "fee_unknown": 0}
+    found, left_out = [], {"passed": 0, "no_deadline": 0, "nothing_found": 0, "ai": 0, "fee": 0, "fee_unknown": 0, "outcome": 0, "outcome_unknown": 0}
     for call in calls:
         event = call.get("event") or {}
         words = words_of(" ".join([call.get("title") or "", *(call.get("topics") or []), call.get("venue_name") or "",
@@ -131,13 +139,13 @@ def search(calls: list[dict], today: dt.date, terms: list[str] = (), within_days
             left_out["nothing_found"] += 1
             continue
         terms_of = entry_conditions(call["venue"]) if call.get("venue") else None  # only an entry says what a venue asks
-        if why := fits(terms_of or {}, no_fee, ai_drafting):
+        if why := fits(terms_of or {}, no_fee, ai_drafting) or outcome_fits(call.get("outcome"), outcomes):
             left_out[why] += 1
             continue
         found.append({
             "title": call["title"], "kind": call.get("kind"), "deadline": call["deadline"], "days_left": days,
             "matched": hits, "entry": call.get("venue"), "venue_name": call.get("venue_name"),
-            "organizer": call.get("organizer"), "submit": call.get("submit"), "dates": call.get("dates") or [],
+            "organizer": call.get("organizer"), "submit": call.get("submit"), "outcome": call.get("outcome"), "dates": call.get("dates") or [],
             "area": call.get("area"), "note": call.get("note"),
             "place": ", ".join(p for p in (event.get("city"), event.get("country")) if p) or event.get("mode"),
             "conditions": terms_of, "checked": level, "checked_means": CHECKED.get(level, level), "official_url": call.get("official_url"),
@@ -254,10 +262,19 @@ def fits(call: dict, no_fee: bool, ai_drafting: bool) -> str | None:
     return None
 
 
+def outcome_fits(found: dict | None, wanted: list[str]) -> str | None:
+    """Why --outcome leaves this call out, or None when it stays."""
+    types = outcome.types_of(found)
+    if not wanted or set(types) & set(wanted):
+        return None
+    return "outcome" if types and types != ["unstated"] else "outcome_unknown"
+
+
 def search_official(today: dt.date, terms: list[str] = (), within_days: int | None = None, kinds: list[str] = (),
-                    venue: str | None = None, no_fee: bool = False, ai_drafting: bool = False) -> tuple[list[dict], list[dict], dict]:
+                    venue: str | None = None, no_fee: bool = False, ai_drafting: bool = False,
+                    outcomes: list[str] = ()) -> tuple[list[dict], list[dict], dict]:
     """(single calls, rows kept whole, how many matching ones a filter left out)."""
-    left_out = {"ai": 0, "fee": 0, "fee_unknown": 0}
+    left_out = {"ai": 0, "fee": 0, "fee_unknown": 0, "outcome": 0, "outcome_unknown": 0}
     topics = {p.stem: p for p in fit_score.entry_files(fit_score.JOURNALS_ROOT)} if terms else {}
 
     def pick(items: list[dict]) -> list[dict]:
@@ -272,7 +289,7 @@ def search_official(today: dt.date, terms: list[str] = (), within_days: int | No
                 hits = topics_met(terms, fit_score.parse_journal_file(topics[item["entry"]]), hits)
             if terms and not hits:
                 continue
-            why = fits(item, no_fee, ai_drafting)
+            why = fits(item, no_fee, ai_drafting) or outcome_fits(item.get("outcome"), outcomes)
             if why:
                 left_out[why] += 1
                 continue
@@ -291,6 +308,11 @@ def _conditions_text(c: dict) -> list[str]:
     return [f"  Fee: {fee_line(c)}", f"  Length limit: {limit}", f"  AI: {ai_line(c)}"]
 
 
+def outcome_left_out(left_out: dict) -> list[str]:
+    return [text for n, text in ((left_out["outcome"], f"{left_out['outcome']} whose accepted papers go elsewhere"),
+                                 (left_out["outcome_unknown"], f"{left_out['outcome_unknown']} where it is not known what becomes of the papers")) if n]
+
+
 def official_as_text(calls: list[dict], whole: list[dict], left_out: dict, limit: int) -> str:
     due = {"abstract": "abstract", "proposal": "proposal", "manuscript": "full paper"}
     lines = [f"{len(calls)} open calls read on the venues' own pages match" + (f", first {limit} shown" if len(calls) > limit else "") + "."]
@@ -300,6 +322,8 @@ def official_as_text(calls: list[dict], whole: list[dict], left_out: dict, limit
         if c["title"] != c["venue"]:
             lines.append(f"  Venue: {c['venue']}")
         lines.append(f"  Deadline: {c['deadline']} ({c['days_left']} days left{', ' + due[c['deadline_for']] if c['deadline_for'] else ''}){later}")
+        if c["kind"] == "conference":
+            lines.append(f"  Accepted papers: {outcome.in_words(c['outcome'])}")
         lines += _conditions_text(c)
         lines.append(f"  Entry: {c['entry']}" + (f"; page read {c['read']}" if c["read"] else ""))
         lines += [f"  Page: {url}" for url in c["urls"][:3]]
@@ -314,7 +338,8 @@ def official_as_text(calls: list[dict], whole: list[dict], left_out: dict, limit
         lines += ["", "Left out by the filters: " + ", ".join(text for text in (
             f"{left_out['ai']} at venues that do not accept text written with AI" if left_out["ai"] else "",
             f"{left_out['fee']} at venues that charge" if left_out["fee"] else "",
-            f"{left_out['fee_unknown']} at venues whose cost is not known" if left_out["fee_unknown"] else "") if text) + "."]
+            f"{left_out['fee_unknown']} at venues whose cost is not known" if left_out["fee_unknown"] else "",
+            *outcome_left_out(left_out)) if text) + "."]
     return "\n".join(lines)
 
 
@@ -338,6 +363,8 @@ def as_text(found: list[dict], left_out: dict, as_of: str, limit: int) -> str:
         lines += ["", f"- {c['title']}  [{c['kind']}]", f"  Deadline: {c['deadline']} ({c['days_left']} days left)"]
         if c["dates"]:
             lines.append(f"  To submit: {SUBMIT[c['submit']]}" + dates_after(c))
+        if c["kind"] in ("conference", "workshop"):
+            lines.append(f"  Accepted papers: {outcome.in_words(c['outcome'])}")
         if c["note"]:
             lines.append(f"  Note: {c['note']}")
         for label, value in (("Journal", c["venue_name"]), ("Entry", c["entry"]), ("Organizer", c["organizer"]),
@@ -349,7 +376,8 @@ def as_text(found: list[dict], left_out: dict, as_of: str, limit: int) -> str:
         lines.append("  Source: " + "; ".join(f"{s['name']} {s['url']}" for s in c["sources"]))
     lines += ["", f"Left out: {left_out['passed']} past their deadline, {left_out['no_deadline']} without a deadline"
                   + (f", {left_out['ai']} at venues that do not accept text written with AI" if left_out["ai"] else "")
-                  + (f", {left_out['fee'] + left_out['fee_unknown']} that charge or whose cost is not known" if left_out["fee"] + left_out["fee_unknown"] else "") + ".",
+                  + (f", {left_out['fee'] + left_out['fee_unknown']} that charge or whose cost is not known" if left_out["fee"] + left_out["fee_unknown"] else "")
+                  + "".join(f", {text}" for text in outcome_left_out(left_out)) + ".",
               "Dates are as the source site gives them and can be wrong or changed; some calls also have an earlier "
               "abstract deadline. Confirm every date on the call's own page before planning around it."]
     return "\n".join(lines)
@@ -364,6 +392,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--no-fee", action="store_true", help="only venues whose entry shows that nothing has to be paid to publish")
     ap.add_argument("--ai-drafting", action="store_true",
                     help="the paper has text written with AI: leave out venues that do not accept it")
+    ap.add_argument("--outcome", default="", help="what becomes of accepted papers, separated by commas: "
+                    + ", ".join(t for t in outcome.TYPES if t != "unstated") + "; conferences and workshops only")
     ap.add_argument("--limit", type=int, default=15)
     ap.add_argument("--today", type=dt.date.fromisoformat, default=None, help="search as on this date (YYYY-MM-DD)")
     ap.add_argument("--json", action="store_true")
@@ -375,8 +405,15 @@ def main(argv: list[str] | None = None) -> int:
     kinds = [k.strip() for k in args.kind.split(",") if k.strip()]
     if unknown := [k for k in kinds if k not in KINDS]:
         ap.error(f"unknown kind: {', '.join(unknown)}; choose from {', '.join(KINDS)}")
+    outcomes = [o.strip() for o in args.outcome.split(",") if o.strip()]
+    if unknown := [o for o in outcomes if o not in outcome.TYPES or o == "unstated"]:
+        ap.error(f"unknown outcome: {', '.join(unknown)}; choose from {', '.join(t for t in outcome.TYPES if t != 'unstated')}")
+    if outcomes:  # a question about conferences; a special issue is a journal's own
+        kinds = [k for k in kinds or KINDS if k in ("conference", "workshop")]
+        if not kinds:
+            ap.error("--outcome is about conferences and workshops; leave out --kind or name one of them")
     recorded = [c for c in search_entries(today, terms, args.within_days, args.venue) if not kinds or c["kind"] in kinds]
-    calls, whole, by_filter = search_official(today, terms, args.within_days, kinds, args.venue, args.no_fee, args.ai_drafting)
+    calls, whole, by_filter = search_official(today, terms, args.within_days, kinds, args.venue, args.no_fee, args.ai_drafting, outcomes)
     own = {"matches": len(calls), "calls": calls[:args.limit], "whole_rows": whole[:args.limit], "left_out": by_filter}
     path = DATA / "calls.json"
     if not path.is_file():
@@ -386,7 +423,7 @@ def main(argv: list[str] | None = None) -> int:
               if args.json else official_as_text(calls, whole, by_filter, args.limit) + "\n\n" + note)
         return 0
     data = json.loads(path.read_text(encoding="utf-8"))
-    found, left_out = search(data["calls"], today, terms, args.within_days, kinds, args.venue, args.no_fee, args.ai_drafting)
+    found, left_out = search(data["calls"], today, terms, args.within_days, kinds, args.venue, args.no_fee, args.ai_drafting, outcomes)
     if args.json:
         print(json.dumps({"official": own, "from_entries": recorded[:args.limit], "as_of": data["as_of"], "matches": len(found), "left_out": left_out,
                           "calls": found[:args.limit]}, ensure_ascii=False, indent=2))

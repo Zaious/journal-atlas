@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | LAK27: abstract 21 September (recommended, not mandatory), paper 28 September 2026 (23:59 AoE) ([source 1](https://www.solaresearch.org/events/lak/lak27/general-call/); [source 2](https://www.solaresearch.org/events/lak/lak27/submission-guidelines/), read 2026-12-22) |
+| **Where accepted papers appear** | Journal: Journal of Learning Analytics (special issues, a trial for LAK27) ([source](https://www.solaresearch.org/events/lak/lak27/proceedings-update/), read 2026-12-22) |
 | **Acceptance rate (recent year)** | LAK26: 107 papers accepted (67 full, 40 short) of 372 research submissions, 29% ([source](https://www.solaresearch.org/core/lak26-companion-proceedings/), read 2026-12-22) |
 | **Notification timeline** | About 8 weeks: 28 September to 24 November 2026 ([source](https://www.solaresearch.org/events/lak/lak27/general-call/), read 2026-12-22) |
 | **Camera-ready deadline** | 7 December 2026, about 2 weeks after notification ([source](https://www.solaresearch.org/events/lak/lak27/general-call/), read 2026-12-22) |
@@ -288,3 +289,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, from the page read on 2026-12-22. | @Zaious (AI-assisted) |

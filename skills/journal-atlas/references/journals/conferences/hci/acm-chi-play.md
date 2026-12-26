@@ -205,6 +205,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Full papers: 18 February 2026 (2026 cycle) ([source](https://chiplay.acm.org/2026/full-papers), read 2026-12-18) |
+| **Where accepted papers appear** | *(pending — the conference's site refuses automated reading)* |
 | **Acceptance rate (recent year)** | 29.0% (computed from 80 accepted of 276 complete submissions, CHI PLAY 2026) ([source](https://chiplay.acm.org/2026/blog/), read 2026-12-19) |
 | **Notification timeline** | ~12-14 weeks |
 | **Camera-ready deadline** | ~5-6 weeks |
@@ -286,3 +287,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 261 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear; left blank, the conference's site refuses automated reading. | @Zaious (AI-assisted) |

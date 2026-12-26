@@ -203,6 +203,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | NeurIPS 2026 main track: abstract 4 May 2026; full paper 6 May 2026 (AoE) ([source](https://neurips.cc/Conferences/2026/Dates), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: NeurIPS Proceedings ([source](https://proceedings.neurips.cc/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 25.7% (7,899 of 30,709 valid submissions, NeurIPS 2026 main track) ([source](https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/), read 2026-12-19) |
 | **Notification timeline** | ~14-16 weeks (rebuttal late July, decision early September) |
 | **Camera-ready deadline** | ~6 weeks after notification |
@@ -284,3 +285,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 18,997 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the handbook: the sentence on preparing and writing the paper was missing. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

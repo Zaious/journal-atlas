@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Interspeech 2027: 9 February 2027, updates until 16 February ([source](https://interspeech2027.org), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: ISCA Archive ([source](https://interspeech2027.org/for_authors/submission-policy/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 16 weeks: 9 February to 2 June 2027 ([source](https://interspeech2027.org), read 2026-12-22) |
 | **Camera-ready deadline** | 9 June 2027, one week after notification ([source](https://interspeech2027.org), read 2026-12-22) |
@@ -290,3 +291,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

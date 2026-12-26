@@ -204,6 +204,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | IDC 2027: abstract/metadata 18 January 2027; paper 25 January 2027 (late January) ([source](https://idc.acm.org/2027/calls/full-and-short-papers/), read 2026-12-18) |
+| **Where accepted papers appear** | *(pending — the conference's site refuses automated reading)* |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | ~10-12 weeks |
 | **Camera-ready deadline** | ~5 weeks |
@@ -283,3 +284,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 579 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear; left blank, the conference's site refuses automated reading. | @Zaious (AI-assisted) |

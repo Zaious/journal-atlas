@@ -201,6 +201,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Technical papers: 22 April 2026 (2026 cycle) ([source](https://assets26.sigaccess.org/technical_papers.html), read 2026-12-18) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://assets26.sigaccess.org/technical_papers.html), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 30% (184 of 622 submissions, ASSETS '26) ([source](https://dl.acm.org/doi/proceedings/10.1145/3797867), read 2026-12-18) |
 | **Notification timeline** | ~12 weeks |
 | **Camera-ready deadline** | ~6 weeks after notification |
@@ -283,3 +284,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 659 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

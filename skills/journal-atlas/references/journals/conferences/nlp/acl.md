@@ -202,6 +202,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ACL 2027: all papers are submitted to ARR by 4 January 2027; commitment to ACL 2027 by 15 March 2027 (23:59 AoE) ([source](https://2027.aclweb.org/calls/main/), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: ACL Anthology ([source](https://2027.aclweb.org/calls/main/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 18.9% main conference, 17.8% Findings (2,296 and 2,163 of 12,148, ACL 2026) ([source](https://aclanthology.org/2026.acl-long.0.pdf), read 2026-12-19) |
 | **Notification timeline** | 7 May 2027, after the commitment date of 15 March; ARR reviews and meta-reviews are out on 9 March 2027 ([source](https://2027.aclweb.org/), read 2026-12-25) |
 | **Camera-ready deadline** | 21 May 2027, two weeks after notification ([source](https://2027.aclweb.org/calls/main/), read 2026-12-25) |
@@ -284,3 +285,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 5,133 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the ACL 2027 site: ARR and commitment dates, author response, notification, camera-ready date, page limits. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

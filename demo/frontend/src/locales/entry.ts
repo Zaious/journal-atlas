@@ -149,6 +149,7 @@ const LABELS: Record<string, string> = {
   "Open access and cost": "開放近用與費用",
   "Fees and OA": "費用與開放近用",
   // Format
+  "Where accepted papers appear": "錄取的論文登在哪裡",
   "Article types accepted": "收稿類型",
   "Article types not taken": "不收的類型",
   "Word limit": "字數上限",

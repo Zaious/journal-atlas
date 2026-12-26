@@ -504,7 +504,7 @@ class Dataset:
 
 
 FIELD_ORDER = ("id", "title", "kind", "class", "venue", "venue_rule", "venue_name", "organizer", "series",
-               "deadline", "previous_deadlines", "extended", "status", "submit", "dates", "area", "topics", "event", "official_url",
+               "deadline", "previous_deadlines", "extended", "status", "submit", "outcome", "dates", "area", "topics", "event", "official_url",
                "verification", "sources", "note")
 
 

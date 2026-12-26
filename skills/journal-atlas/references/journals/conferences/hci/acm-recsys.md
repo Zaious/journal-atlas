@@ -204,6 +204,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2027 cycle: abstracts 1 April 2027, papers 8 April 2027 (AoE); 2026 cycle: abstracts 14 April, papers 21 April 2026 ([source](https://recsys.acm.org/recsys27/call/), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://recsys.acm.org/recsys27/call/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 17.7% long (64 of 361), 18.4% short (28 of 152), RecSys 2026 ([source](https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3773078), read 2026-12-19) |
 | **Notification timeline** | *(pending)* |
 | **Camera-ready deadline** | *(pending)* |
@@ -282,3 +283,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 923 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

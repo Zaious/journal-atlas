@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | COLT 2027: 29 January 2027 (AoE) ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: PMLR; Abstracts: one page, when the authors choose it ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-26) |
 | **Acceptance rate (recent year)** | COLT 2026: 191 papers of 657 submissions (29%, computed from these counts) ([source](https://raw.githubusercontent.com/mlresearch/v336/main/assets/hanneke26a/hanneke26a.pdf), read 2026-12-22) |
 | **Notification timeline** | On or before 3 May 2027, about 13 weeks after the deadline ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |
@@ -289,3 +290,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | The LLM policy of the 2027 call is out (it said "Coming soon" on 2026-12-22): use must be declared in an "AI usage" section. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

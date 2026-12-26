@@ -5,7 +5,7 @@
  */
 import type { ReactNode } from "react";
 import { renderToString } from "react-dom/server";
-import { AREAS, siteName, spread, type CallsData, type Submit, type EntryCall, type SourceInfo } from "./calls";
+import { AREAS, OUTCOMES, siteName, spread, type CallsData, type Submit, type EntryCall, type SourceInfo } from "./calls";
 import { CallItem, EntryCallItem } from "./components/CallItem";
 import { Layout } from "./components/Layout";
 import { MissingLine } from "./components/MissingLine";
@@ -174,6 +174,8 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
   const described = entries.filter((c) => isIssue(c) && !c.title).sort((a, b) => day(a).localeCompare(day(b)));
   const listed = data.calls.filter((c) => c.kind === "journal");
   const conferences = [...entries.filter((c) => !isIssue(c)), ...data.calls.filter((c) => c.kind !== "journal")].sort((a, b) => day(a).localeCompare(day(b)));
+  const known = conferences.filter((c) => c.outcome);
+  const outcomes = OUTCOMES.filter((type) => type !== "unstated" && known.some((c) => c.outcome!.results.some((r) => r.type === type)));
   const row = (c: (typeof conferences)[number]) => ("deadline" in c ? <CallItem key={c.id} call={c} /> : <EntryCallItem key={c.id} call={c} />);
   const read = [...issues, ...described].map((c) => c.read).filter((d): d is string => !!d).sort();
   // Publishers with one special issue are found by the search box.
@@ -237,6 +239,17 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
                   ))}
                 </select>
               </label>
+              <label data-only="conferences">
+                {t.outcomeLabel}{" "}
+                <select id="calls-outcome">
+                  <option value="">{w.all}</option>
+                  {outcomes.map((k) => (
+                    <option key={k} value={k}>
+                      {t.outcome[k]}
+                    </option>
+                  ))}
+                </select>
+              </label>
               <label data-only="journals">
                 {w.publisher}{" "}
                 <select id="calls-publisher">
@@ -283,6 +296,7 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
             <section id="conferences">
               <h2>{t.conferences}</h2>
               <p>{t.conferencesNote}</p>
+              <p>{t.outcomeNote(known.length, conferences.length)}</p>
               <ul className="call-list">{conferences.map(row)}</ul>
             </section>
           </div>

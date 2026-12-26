@@ -202,6 +202,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ICLR 2027: abstract 18 September 2026, full paper 25 September 2026 (AoE) ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: ICLR Proceedings ([source](https://proceedings.iclr.cc/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 27.4% (5,355 of 19,525 valid submissions, ICLR 2026) ([source](https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/), read 2026-12-19) |
 | **Notification timeline** | About 12 weeks: 25 September to 16 December 2026 (ICLR 2027) ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-25) |
 | **Camera-ready deadline** | ~6 weeks |
@@ -283,3 +284,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 7,948 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the ICLR 2027 dates page, author guidelines and AI policy for authors: deadlines, discussion period, page limits, AI use section. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

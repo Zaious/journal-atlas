@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | IJCAI 2027: abstract 4 January 2027, paper with appendix 11 January 2027 (23:59 AoE) ([source](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: IJCAI proceedings; Selected papers: Artificial Intelligence, Journal of Artificial Intelligence Research ([source](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | IJCAI-ECAI 2026: 858 of 6,342 full submissions over the main conference and associated tracks, 13.53%, as reported by a research group, not by IJCAI itself ([source](https://iml.dfki.de/news/several-iml-contributions-at-ijcai-conference/), read 2026-12-22) |
 | **Notification timeline** | Summary reject 25 February 2027; decision 21 April 2027, about 14 weeks after the deadline ([source](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/), read 2026-12-22) |
 | **Camera-ready deadline** | 7 May 2027, about 2 weeks after notification ([source](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/), read 2026-12-22) |
@@ -289,3 +290,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

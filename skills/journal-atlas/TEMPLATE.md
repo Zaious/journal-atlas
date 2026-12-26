@@ -292,6 +292,7 @@ raise the experiential score.
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | e.g., "Annual September abstracts + October full papers" / "Biannual May + November" |
+| **Where accepted papers appear** | For papers of the main round, not posters or workshops. One or more of `Journal: <name>` (every accepted paper of that route is an article of a journal), `Proceedings: <publisher or series>`, `Abstracts: <where>` (only abstracts are published), `Selected papers: <journal or volume>` (some papers are invited afterwards and reviewed again), separated by `; `, or alone `Not published` or `Not stated` (you read the page and it does not say). Then the source and the date read. E.g. `Proceedings: Springer LNCS; Selected papers: Journal X, special issue ([source](URL), read YYYY-MM-DD)`. `*(pending)*` when nobody has looked |
 | **Acceptance rate (recent year)** | % (cite year) |
 | **Notification timeline** | Weeks from submission to first decision |
 | **Camera-ready deadline** | Weeks after notification |

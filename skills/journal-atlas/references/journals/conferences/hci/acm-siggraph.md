@@ -213,6 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | SIGGRAPH 2027: submission form 21 January, paper 28 January, upload and conflicts 29 January 2027 (22:00 UTC) ([source](https://s2027.siggraph.org/program/technical-papers/), read 2026-12-22) |
+| **Where accepted papers appear** | Journal: ACM Transactions on Graphics; Proceedings: SIGGRAPH Conference Proceedings ([source](https://s2027.siggraph.org/program/technical-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | Stable at around 20 to 30%, as the organizers describe it, with no year or counts ([source](https://s2027.siggraph.org/program/technical-papers/), read 2026-12-22) |
 | **Notification timeline** | About 10 weeks: 28 January to 5 April 2027 ([source](https://s2027.siggraph.org/program/technical-papers/), read 2026-12-22) |
 | **Camera-ready deadline** | Revised paper 4 May, final version 11 May 2027 ([source](https://s2027.siggraph.org/program/technical-papers/), read 2026-12-22) |
@@ -289,3 +290,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

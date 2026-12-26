@@ -214,6 +214,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | AAMAS 2027: author registration in OpenReview 17 September, abstract 1 October, paper 8 October 2026 (23:59 AoE) ([source](https://lists.robocup.org/archives/list/robocup-worldwide@lists.robocup.org/message/5JPTVEEGHH7WOH5NELMIZBFARKOFCUVF/), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: AAMAS proceedings ([source](https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 11 weeks: 8 October to 21 December 2026 ([source](https://lists.robocup.org/archives/list/robocup-worldwide@lists.robocup.org/message/5JPTVEEGHH7WOH5NELMIZBFARKOFCUVF/), read 2026-12-22) |
 | **Camera-ready deadline** | 25 January 2027, 5 weeks after notification ([source](https://lists.robocup.org/archives/list/robocup-worldwide@lists.robocup.org/message/5JPTVEEGHH7WOH5NELMIZBFARKOFCUVF/), read 2026-12-22) |
@@ -290,3 +291,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

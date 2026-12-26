@@ -204,6 +204,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2026 cycle: abstract and metadata 16 April 2026, full paper 23 April 2026 (AoE); no call for the next edition posted yet ([source](https://sites.uwasa.fi/nordichi2026/submit/papers/); [source](https://sites.uwasa.fi/nordichi2026/submit/), read 2026-12-19) |
+| **Where accepted papers appear** | Proceedings: ACM (ICPS) ([source](https://sites.uwasa.fi/nordichi2026/submit/submission-guidelines/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 21.8% (110 of 504, NordiCHI 2026 research papers) ([source](https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3829807), read 2026-12-19) |
 | **Notification timeline** | *(pending)* |
 | **Camera-ready deadline** | *(pending)* |
@@ -280,3 +281,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Subject Density: Top Topics counted from 186 papers of the 2022 to 2024 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

@@ -205,6 +205,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | DIS 2027: title and abstract 11 January 2027; papers and pictorials 18 January 2027 (AoE) ([source 1](https://dis.acm.org/2027/call-for-papers/); [source 2](https://dis.acm.org/2027/pictorials/), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 21% (248 of 1,154, DIS 2026) — third-party (university news page) ([source](https://www.vis.uni-stuttgart.de/en/news/news/DIS-2026-Honorable-Mention-Award-00001/), read 2026-12-18) |
 | **Notification timeline** | 19 March 2027, two months after the paper deadline (DIS 2027) ([source](https://dis.acm.org/2027/call-for-papers/), read 2026-12-25) |
 | **Camera-ready deadline** | ~5 weeks |
@@ -287,3 +288,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the DIS 2027 calls for papers and pictorials: deadlines, link to the call, length, reviews, notification, open access price. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

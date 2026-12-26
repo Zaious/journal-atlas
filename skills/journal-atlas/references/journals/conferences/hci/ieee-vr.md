@@ -206,6 +206,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2027 cycle (closed): abstracts 24 August 2026, papers 31 August 2026 (AoE) ([source](https://ieeevr.org/2027/contribute/papers/), read 2026-12-19) |
+| **Where accepted papers appear** | Journal: IEEE Transactions on Visualization and Computer Graphics (special issue); Proceedings: IEEE Xplore ([source](https://ieeevr.org/2027/contribute/papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 20.6% (160 of 775, IEEE VR 2026 TVCG journal track) ([source](https://ieeexplore.ieee.org/document/11526858), read 2026-12-19) |
 | **Notification timeline** | *(pending)* |
 | **Camera-ready deadline** | *(pending)* |
@@ -283,3 +284,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 897 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

@@ -124,6 +124,18 @@ const onHciList = (raw: { sources: { site: string; url: string }[] }) =>
 /** What a conference takes: an abstract alone, a paper, or only late contributions. */
 export type Submit = "abstract" | "paper" | "late";
 
+/**
+ * What becomes of an accepted paper (cfp/outcome.py, which says what each means).
+ * "selected": some papers are invited to a journal or volume afterwards and reviewed again.
+ */
+export const OUTCOMES = ["journal", "proceedings", "selected", "abstracts", "none", "unstated"] as const;
+export type OutcomeType = (typeof OUTCOMES)[number];
+export interface Outcome {
+  results: { type: OutcomeType; where?: string }[];
+  pages: string[];
+  read: string;
+}
+
 export interface CallSource {
   site: string;
   url: string;
@@ -150,6 +162,8 @@ export interface Call {
   sources: CallSource[];
   area: Area | null;
   submit: Submit | null;
+  /** null: nobody has looked yet, which is not "nothing is published". */
+  outcome: Outcome | null;
   /** The full name of a conference whose title is an acronym. */
   series: string | null;
   /** What is due on the deadline, and the day the paper follows an abstract. */
@@ -185,6 +199,7 @@ export interface EntryCall {
   text: string;
   urls: string[];
   read: string | null;
+  outcome: Outcome | null;
   terms: Terms | null;
 }
 
@@ -290,6 +305,7 @@ export function publicCalls(file: any, terms: Record<string, Terms>): CallsData 
           basis: basisOf(c),
           area: onHciList(c) ? "hci" : areaOf(terms[c.venue]) ?? c.area ?? null,
           submit: c.submit ?? null,
+          outcome: c.outcome ?? null,
           series: c.dates && c.series && !c.title.includes(c.series) ? c.series : null,
           ...dueOn(c, file.as_of),
           provisional: /\bprovisional\b/i.test(c.note ?? ""),

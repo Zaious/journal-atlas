@@ -206,6 +206,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2027 cycle: abstract 10 February 2027, paper 17 February 2027 (AoE); 2026 cycle: paper 29 January 2026 ([source](https://mobilehci.acm.org/2027/submission/), read 2026-12-19) |
+| **Where accepted papers appear** | Journal: Proceedings of the ACM on Human-Computer Interaction (PACM HCI), special issue ([source](https://mobilehci.acm.org/2027/submission/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | 37.8% (70 of 185, MobileHCI 2026 full papers) ([source](https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3821581), read 2026-12-19) |
 | **Notification timeline** | 2027: notification 15 April, revised submission 13 May, final notification 17 June 2027 ([source](https://mobilehci.acm.org/2027/submission/), read 2026-12-19) |
 | **Camera-ready deadline** | *(pending)* |
@@ -283,3 +284,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Subject Density: Top Topics counted from 222 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

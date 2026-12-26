@@ -214,6 +214,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ECIR 2027: full papers abstract 21 September 2026, paper 5 October 2026; short papers abstract 5 October, paper 12 October 2026 (23:59 AoE) ([source 1](https://www.ecir2027.co.uk/call-for-full-papers); [source 2](https://www.ecir2027.co.uk/calls), read 2026-12-22) |
+| **Where accepted papers appear** | Proceedings: Springer LNCS ([source](https://www.ecir2027.co.uk/call-for-full-papers), read 2026-12-26) |
 | **Acceptance rate (recent year)** | ECIR 2026: full papers 46 of 200 (23.0%), with 10 more as findings; short papers 37 of 108 (34.3%) ([source](https://sigir.org/wp-content/uploads/2026/07/p08.pdf), read 2026-12-22) |
 | **Notification timeline** | About 9 weeks: 5 October to 7 December 2026 ([source](https://www.ecir2027.co.uk/call-for-full-papers), read 2026-12-22) |
 | **Camera-ready deadline** | 10 January 2027, about 5 weeks after notification ([source](https://www.ecir2027.co.uk/calls), read 2026-12-22) |
@@ -291,3 +292,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told: the call cites both ACM and Springer. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |

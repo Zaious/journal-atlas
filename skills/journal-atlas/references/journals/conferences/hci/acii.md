@@ -200,6 +200,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | ACII 2027 main track: abstract 1 March 2027, paper 7 March 2027 (AoE) ([source](https://acii-conf.net/2027/index.php/important-dates/), read 2026-12-25) |
+| **Where accepted papers appear** | Proceedings: ACII proceedings ([source](https://acii-conf.net/2027/index.php/camera-ready-submission-instructions/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | 15 June 2027, about 14 weeks after the paper deadline ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-25) |
 | **Camera-ready deadline** | 15 July 2027, about 4 weeks after notification ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-25) |
@@ -281,3 +282,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 200 papers of the 2021 to 2024 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the ACII 2027 call, dates and submission guidelines: deadlines, rebuttal, notification, page limit, AI statement. | @Zaious (AI-assisted) |
+| 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |
