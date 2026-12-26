@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind (https://link.springer.com/journal/10805/submission-guidelines, read 2026-12-15). The aims page says primary research or secondary analysis of primary research needs a minimum of two peer reviewers (https://link.springer.com/journal/10805/aims-and-scope). How opinion articles are reviewed is not stated |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -274,3 +274,4 @@ Experiential signal_quality 0/5 on the evidence checked 2026-12-16: zero first-h
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4 — 13 Feb 2026 editorial plus 2022 anniversary editorial); rewrote ### AI Policy as journal page silent, publisher policy only, with the caveat that the submission-guidelines page was not located via search; noted the 2026 editorial's "disclosure is not enough" position and the Kendall (2025) opinion article as not policy. EIC recorded as since c. 2021 only. No experiential score, overall signal_quality, or other PR #17 content changed | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: restored the journal guidelines page's AI template wording (read 2026-12-15, re-confirmed 2026-12-16) beside current Springer Nature guidance, marked conflict, unresolved; dropped the "guidelines page not located" caveat; Has-policy label set to No (journal page carries only the publisher's template text) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

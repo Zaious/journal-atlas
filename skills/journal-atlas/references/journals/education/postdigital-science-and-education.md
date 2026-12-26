@@ -75,7 +75,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: authors stay anonymous to reviewers, and the author is responsible for anonymising the manuscript and associated files (https://link.springer.com/journal/42438/submission-guidelines, read 2026-11-23). The guidelines say the journal recently moved to a different submission and review system in which some author details are entered in the system interface rather than a title page |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. No source read |
 | **Typical R+R rounds** | SciRev, n = 1: 2.0 review rounds on average, 1.0 review reports (https://scirev.org/journal/postdigital-science-and-education/, retrieved 2026-11-23). One review is not a distribution |
 | **Reviewer recommendations** | Blank in the guidelines read. At least two reviewers are invited for Research Articles and Q&A/Debate Articles. Per a note in the editor's 2020 commentary page, the way reviewer disagreement is resolved is fully at the editor's discretion (https://link.springer.com/article/10.1007/s42438-020-00202-8, notes section) |
@@ -325,3 +325,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-18 | Removed the First-hand reports line: it records a transfer in followed by the author retiring the paper two days later, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

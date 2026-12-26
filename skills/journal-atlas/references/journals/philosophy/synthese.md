@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymised: the author stays anonymous to reviewers throughout; the journal's peer-review taxonomy lists identity transparency "Double anonymized", reviewer interacts with "Editor" and review information published "None"; reviewer and author identities are not disclosed to each other even if both consent (guidelines, archive 2026-04-11). |
-| **Transferable / Cascade?** | not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | No: "Review information published: None" (guidelines, archive 2026-04-11). |
 | **Typical R+R rounds** | SciRev, n=6: average 2.0 review rounds. The journal tells authors that acceptance usually follows revisions, with an "accept but incomplete" decision as a pre-warning, after which authors de-anonymise the paper. |
 | **Reviewer recommendations** | Resubmission of a rejected manuscript is not allowed, "even if in heavily modified and revised version"; survey articles, response papers and brief discussion notes are not considered (guidelines, archive 2026-04-11: https://web.archive.org/web/20260411073015/https://link.springer.com/journal/11229/submission-guidelines). |
@@ -354,3 +354,4 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 8 rows — undated journal-level AI note, 2016 editors' statement, guidelines exclusion list, aims-and-scope fit bar, 4 topical collections in progress with no deadline stated); updated ### AI Policy (journal-level AI note vs older guidelines text: conflict, unresolved; publisher rules written separately); added one first-hand report line (2026, 2 submissions, both desk-rejected, public log, unverified) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

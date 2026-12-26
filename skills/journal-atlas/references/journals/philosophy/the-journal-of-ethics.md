@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind, in several stages; at least two reviewers after the editors' own reading ([source](https://link.springer.com/journal/10892/submission-guidelines), read 2026-12-22) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -234,3 +234,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P6: philosophy and history of science): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

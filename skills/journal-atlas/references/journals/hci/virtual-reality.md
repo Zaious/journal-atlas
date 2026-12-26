@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind (reviewer identities withheld from authors; author identities visible to reviewers). Submissions are first screened for completeness/scope by an editor before being sent for external peer review. |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -269,3 +269,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 3 open calls read on the publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

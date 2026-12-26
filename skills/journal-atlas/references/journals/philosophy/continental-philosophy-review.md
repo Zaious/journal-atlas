@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: the guidelines say the author stays anonymous to reviewers, the author must anonymise the manuscript and files, and a separate title page carries author details |
-| **Transferable / Cascade?** | Not stated on the guidelines page |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not stated on the guidelines page |
 | **Typical R+R rounds** | Not stated. APA survey (https://apasurvey.philx.org/journals/248): 2 revised verdicts, both ended in acceptance (n=2) |
 | **Reviewer recommendations** | Not stated; the same survey shows comments in 38.89% of submissions (self-reported) |
@@ -328,3 +328,4 @@ Counts of articles mentioning each topic in titles/abstracts, 88 records with ab
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

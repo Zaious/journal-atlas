@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: authors anonymise the manuscript and supply the identifying details separately; authors avoid citing their own work in a way that reveals them (submission guidelines, "Editorial procedure", https://link.springer.com/journal/10539/submission-guidelines; retrieved 2026-11-23). The aims page adds: manuscripts that are not blinded "will be returned to the author" (https://link.springer.com/journal/10539/aims-and-scope). The guidelines say the journal recently changed submission and peer-review systems and that some details are entered in the system instead of on a title page |
-| **Transferable / Cascade?** | Blank: the pages read mention no transfer scheme for this journal |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Blank: the pages read say nothing about publishing reviewer reports |
 | **Typical R+R rounds** | SciRev, n = 1: 2.0 review rounds (https://scirev.org/journal/biology-and-philosophy/); no journal statement |
 | **Reviewer recommendations** | The update notice says associate editors were "given a more prominent role in the review process" (https://link.springer.com/journal/10539/updates). No reviewer-guidance page was read |
@@ -345,3 +345,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

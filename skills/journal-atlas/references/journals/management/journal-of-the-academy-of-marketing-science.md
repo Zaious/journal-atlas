@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymous; at least two reviewers ([source](https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/11747_Instructions%20for%20Authors%20-%20Aug2025.pdf), read 2026-12-22) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Optional: authors may suggest reviewers, and should say who has seen earlier drafts ([source](https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/11747_Instructions%20for%20Authors%20-%20Aug2025.pdf), read 2026-12-22) |
@@ -238,3 +238,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

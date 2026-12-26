@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: "This journal follows a double-blind reviewing procedure" and the author remains anonymous to reviewers; the author must anonymise the manuscript and any files, submit a separate title page, and avoid self-identifying citations (https://link.springer.com/journal/11406/submission-guidelines and https://link.springer.com/journal/11406/aims-and-scope, retrieved 2026-11-23). A guest editor who authors an article in their own special issue does not handle its peer review. Survey respondents report an average of 1.8 reviewers (n=29 record) and 1.0 (n=76 record) per submission |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. No source read |
 | **Typical R+R rounds** | Survey respondents: for the n=29 record, 17 later verdicts (15 acceptances, 2 rejections); for the n=76 record, 29 later verdicts (28 acceptances, 1 rejection) (https://apasurvey.philx.org/journals/772 ; https://apasurvey.philx.org/journals/21680, all years, retrieved 2026-11-23) |
 | **Reviewer recommendations** | Blank. No source found |
@@ -356,3 +356,4 @@ Evidence for this score: the 2023 inaugural editorial, the 2022 outgoing-editor 
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

@@ -69,7 +69,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind peer review (Springer Nature default for this journal category); could not confirm journal-specific single- vs double-blind statement due to submission-guidelines page being behind auth wall |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -264,3 +264,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; online ISSN corrected (the old number fails its check digit). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,390 to USD 3,590; open access model filled. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

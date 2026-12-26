@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized since January 2023 ([source 1](https://journals.myesr.org/eur-radiol/highlights/esr-journal-family-uses-single-blinded-peer-review-from-january-2023-onwards/); [source 2](https://journals.myesr.org/eur-radiol/for-reviewers/), read 2026-12-25) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -257,3 +257,4 @@
 |------|--------|----|
 | 2026-12-25 | New entry (medical informatics and imaging): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Open access price added from the publisher's price lists for 2026 and 2027; the publisher's rule on AI added and labelled as the publisher's, from its journal-policies page. Both were read on 2026-12-22. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

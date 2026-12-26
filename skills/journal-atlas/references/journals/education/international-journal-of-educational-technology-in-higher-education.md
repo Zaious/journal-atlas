@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: reviewers do not know authors' names or affiliations, and the reviewer reports given to authors are anonymous. https://web.archive.org/web/20250930185538/https://educationaltechnologyjournal.springeropen.com/submission-guidelines/peer-review-policy |
-| **Transferable / Cascade?** | not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Publication of reports is not mentioned; reports reach authors anonymously. |
 | **Typical R+R rounds** | not stated on the pages read |
 | **Reviewer recommendations** | Manuscripts are generally reviewed by two to three experts asked to judge soundness, duplication and clarity, and also how interesting and significant the research is; the editors decide and may consult the editorial board (same page). Authors wishing to appeal a rejection follow the BMC editorial-policy procedure (About page, archive 2025-11-14). |
@@ -331,3 +331,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

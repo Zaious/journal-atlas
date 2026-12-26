@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: "the author will remain anonymous to the reviewers throughout peer review", and the author is responsible for anonymising the manuscript and associated files; Original Research and Review papers follow "Double-blind peer review" (submission guidelines, archive 2026-07-02: https://web.archive.org/web/20260702043736/https://link.springer.com/journal/10676/submission-guidelines). The page says the journal recently switched submission and peer-review system and that some author statements are now entered in the system interface instead of on a title page. |
-| **Transferable / Cascade?** | not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | not stated on the pages read |
 | **Typical R+R rounds** | not stated on the pages read; the APA Journal Survey sample (n=13) records 5 initial revise-and-resubmit verdicts, 1 conditional acceptance, 4 rejections, 3 withdrawals and no initial acceptances. |
 | **Reviewer recommendations** | Authors may suggest or exclude reviewers, who must be independent of the work (guidelines, archive 2026-07-02). Book reviews are by invitation with editorial review only. |
@@ -356,3 +356,4 @@
 | 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Removed the First-hand reports line: it records a withdrawal by the author, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

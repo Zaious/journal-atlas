@@ -68,7 +68,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: "the author will remain anonymous to the reviewers throughout peer review"; authors must anonymize the manuscript and any associated files, submit a separate Title Page with names, affiliations, acknowledgements and funding, and avoid citing their own work in a way that reveals identity. Source: https://link.springer.com/journal/11097/submission-guidelines (read live 2026-11-23) |
-| **Transferable / Cascade?** | Not stated on the guide page read. |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not stated on the guide page read; the earlier "typically not published" was a publisher-default guess and is dropped. |
 | **Typical R+R rounds** | 1.5 rounds, 2.0 review reports on average (SciRev, n=2 reviews: https://scirev.org/journal/phenomenology-and-the-cognitive-sciences/ ). |
 | **Reviewer recommendations** | The guide says authors may suggest reviewers and ask for the exclusion of named individuals, should suggest "a mix of reviewers from different countries and different institutions", and must give institutional email addresses for suggested reviewers (guide URL above). |
@@ -337,3 +337,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

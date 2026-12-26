@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: all types of papers are original primary articles reviewed in a double-blind process; the author is responsible for anonymising the manuscript and associated files, with a separate title page; a guest editor who authors a paper in their own issue does not handle its review (https://link.springer.com/journal/11423/submission-guidelines, retrieved 2026-11-23) |
-| **Transferable / Cascade?** | Blank. No source found |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Not as described on any page read |
 | **Typical R+R rounds** | Blank. No source found. SciRev's single review reports 2 review reports in the first round (n=1) |
 | **Reviewer recommendations** | Authors supply a manuscript synopsis and up to three recommended reviewers with institution and country at submission; the guidelines add that the journal "may not use" suggestions, and authors may also request exclusion of individuals (guidelines page above) |
@@ -364,3 +364,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

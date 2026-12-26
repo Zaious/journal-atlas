@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: "All submissions will be subject to double-blind, peer-review" (aims and scope, https://web.archive.org/web/20250930135348/https://link.springer.com/journal/11023/aims-and-scope); the author remains anonymous to reviewers and is responsible for anonymising the manuscript and associated files (submission guidelines, archive 2024-03-13: https://web.archive.org/web/20240313191252/https://link.springer.com/journal/11023/submission-guidelines). |
-| **Transferable / Cascade?** | not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | not stated on the pages read |
 | **Typical R+R rounds** | not stated on the pages read; Crossref records 7 articles of 239 with a "revised" date assertion, which is too sparse to infer a round count |
 | **Reviewer recommendations** | Authors are asked to suggest up to six reviewers when submitting in Editorial Manager, independent of the work and preferably from different countries and institutions (submission guidelines, archive 2024-03-13). |
@@ -355,3 +355,4 @@
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); split the combined 2017 editor-letters row into two rows with individual DOIs — "Data Philanthropy and Individual Rights" 10.1007/s11023-017-9429-2 and "Cyber Conflicts and Political Power in Information Societies" 10.1007/s11023-017-9436-3; the DOI previously cited on that row, 10.1007/s11023-017-9450-5, is the "Trusting Digital Technologies Correctly" letter and is now cited on that row | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

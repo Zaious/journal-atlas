@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind: authors anonymise the manuscript and supply a separate title page; authors avoid citing their own work in a way that reveals them (submission guidelines, "Editorial procedure", https://link.springer.com/journal/11024/submission-guidelines; retrieved 2026-11-23). Special-issue papers go through the same process; a guest editor who authors a paper does not handle its review (same page) |
-| **Transferable / Cascade?** | Blank: the pages read mention no transfer scheme for this journal |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Blank: the pages read say nothing about publishing reviewer reports |
 | **Typical R+R rounds** | Blank: SciRev n = 2 has no revision round (both rejected); no journal statement |
 | **Reviewer recommendations** | Blank: no reviewer-guidance page was read |
@@ -342,3 +342,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

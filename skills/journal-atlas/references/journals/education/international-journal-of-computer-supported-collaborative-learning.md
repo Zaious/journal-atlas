@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymous: reviewers do not learn the authors' names or affiliations, and authors do not learn who reviews ([source](https://www.isls.org/journals/ijcscl/instructions-for-authors/), read 2026-12-25) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -225,3 +225,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-26 | New entry: identity, metrics and topics from OpenAlex; facts read from the instructions for authors and the journal's page on the society's site (read 2026-12-25), and the publisher's price lists and journal policies (read 2026-12-22), each cited. The publisher's site did not answer, so what only it states is pending. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |

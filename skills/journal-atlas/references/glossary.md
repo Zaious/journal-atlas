@@ -161,19 +161,21 @@ Open access means readers can read an article without paying. The table lists th
 
 ### Transfers after a rejection
 
-An offer to transfer is not an acceptance: the receiving journal decides for itself. Most schemes stay within one publisher, so an offer shows only that publisher's journals. The table restates the publishers' own pages, read on 2026-12-26. Not every journal of a publisher takes part, and the decision letter says whether an offer applies to a paper.
+An offer to transfer is not an acceptance: the receiving journal decides for itself. Most schemes stay within one publisher, so an offer shows only that publisher's journals. The table restates the publishers' own pages, read on 2026-12-26 unless a row gives another date. Not every journal of a publisher takes part, and the decision letter says whether an offer applies to a paper.
 
 | Publisher or group | How it starts | What moves, and by when |
 |---|---|---|
 | [Wiley](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html) | The editor refers the paper in the decision letter, or an e-mail within a day offers up to 8 journals | Files and any reviewer reports. A referral link lasts 120 days |
 | [Taylor & Francis](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/) | An e-mail suggests one or more journals | Files and details. The new journal is not told that the paper is a transfer |
 | [Elsevier](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service) | An e-mail offers journals, before or after review | The author picks one, revises and submits. Some offers carry a conditional acceptance or a guaranteed review |
+| [Springer Nature](https://www.springernature.com/gp/policies/editorial-policies) | The authors of a declined paper are recommended other journals of the group | Often help to resubmit. The page, read on 2026-11-23, gives no deadline and does not say whether reviews move |
+| [BMC](https://link.springer.com/brands/bmc/editorial-policies), part of Springer Nature | An offer, for a sound paper that suits another BMC journal | The manuscript and the reviewer reports, unless a reviewer objects. Editors may share a paper with other BMC journals first; the cover letter can refuse this. Read on 2026-12-22 |
 | [BMJ](https://authors.bmj.com/after-submitting/bmj-transfer-service/) | The author names an alternative at submission, or the editor suggests one | Files, editor notes and reviews. The draft waits 90 days. An appeal and a transfer cannot run together |
 | [PLOS](https://journals.plos.org/plosone/s/editorial-and-peer-review-process) | The author asks | The submission and its reviewer reports, only with the author's consent |
 | [MDPI](https://www.mdpi.com/journal/mti/instructions) | Up to three alternative journals are asked for at submission | A paper out of scope for the first journal moves to them automatically, in that order. Other offers come by e-mail |
 | [American Political Science Review](https://www.cambridge.org/core/journals/american-political-science-review/information/peer-review-information/review-process) and the journals it lists | The author asks after a rejection with reviews | The manuscript and the anonymised reviews go to a journal of any publisher on the list, within 4 weeks |
 
-Springer Nature, ASM, Oxford University Press, APA and Sage are not in the table because their pages have not been read. That does not mean they have no scheme.
+ASM, Oxford University Press, APA and Sage are not in the table because their pages have not been read. That does not mean they have no scheme.
 
 ---
 
