@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Open: reviewers are asked about soundness, not about importance ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: a declined paper can move to another BMJ journal, chosen by the author at submission or suggested by the editor, with its files, editor notes and reviews; the draft waits 90 days for the author to confirm ([source](https://authors.bmj.com/after-submitting/bmj-transfer-service/), read 2026-12-26) |
 | **Reviewer reports published?** | Yes, always: reviews, replies and all earlier versions go online with the article ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -238,3 +238,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

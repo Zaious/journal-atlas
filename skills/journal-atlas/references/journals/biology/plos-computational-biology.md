@@ -72,7 +72,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized; reviewers stay anonymous unless they sign their review ([source](https://journals.plos.org/ploscompbiol/s/editorial-and-peer-review-process), read 2026-12-19) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Yes: to another PLOS journal at the author's request, with the reviewer reports ([source](https://journals.plos.org/ploscompbiol/s/editorial-and-peer-review-process), read 2026-12-26). A paper that is sound but not novel enough for this journal may also be offered a transfer |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -248,3 +248,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

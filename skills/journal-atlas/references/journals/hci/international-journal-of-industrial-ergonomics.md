@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single anonymized ([source](https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors), read 2026-12-22); at least two independent reviewers |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -269,3 +269,4 @@ First-hand SciRev review (only 1 piece of concrete written feedback, n=2 on the 
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; AI rule and review type corrected from the guide; an acceptance rate without a traceable source removed; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

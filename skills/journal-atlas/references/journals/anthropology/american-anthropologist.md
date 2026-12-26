@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Author-anonymised: the journal says reviewers do not know the name of the author; the author must upload a Main Document without identifying information and a separate Title Page, and anonymise citations of their own work (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23). Whether reviewers are anonymous to authors is not stated on that page |
-| **Transferable / Cascade?** | Blank. Not stated on the journal's own pages |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Blank. Not stated |
 | **Typical R+R rounds** | Blank as a number. The journal says manuscripts are generally evaluated by the editor-in-chief and/or by referees, associate editors may take part, and authors may suggest reviewers without binding the editor (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23). A secondary summary of an editor's post says the editor aims for three reviewers per paper (https://campanthropology.org/elizabeth-chin-aa-editor-on-the-reviewing-process/, read through a summarising fetch; post date not shown) |
 | **Reviewer recommendations** | The same editor's post, as summarised, lists reviewer recommendations of revise-and-resubmit, accept or reject, and says the editor does not tally scores (https://campanthropology.org/elizabeth-chin-aa-editor-on-the-reviewing-process/; secondary reading, post date not shown) |
@@ -346,3 +346,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access price from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee changed from USD 3,750 to USD 3,570, from the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

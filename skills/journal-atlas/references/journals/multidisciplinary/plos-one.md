@@ -72,7 +72,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized; reviewers stay anonymous unless they sign their review ([source](https://journals.plos.org/plosone/s/editorial-and-peer-review-process), read 2026-12-19) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Yes: to another PLOS journal at the author's request, with the reviewer reports ([source](https://journals.plos.org/plosone/s/editorial-and-peer-review-process), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -235,3 +235,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule corrected: the page also asks for disclosure of AI use, which this entry had left out. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

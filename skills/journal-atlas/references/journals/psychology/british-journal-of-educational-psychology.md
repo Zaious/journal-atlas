@@ -72,7 +72,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymous peer review ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/forauthors.html), read 2026-12-18) |
-| **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -272,3 +272,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,920. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row, which had no source, now states the publisher's scheme with its page. | @Zaious (AI-assisted) |

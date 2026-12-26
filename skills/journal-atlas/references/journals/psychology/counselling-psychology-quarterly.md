@@ -66,7 +66,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | The journal's pages disagree: its instructions say single anonymous, by one independent reviewer ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ccpq20), read 2026-12-22); its home page says double anonymized ([source](https://www.tandfonline.com/journals/ccpq20), read 2026-12-18) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | 1-2 |
 | **Reviewer recommendations** | Optional |
@@ -264,3 +264,4 @@
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limit: what the count includes completed from the cited source (references and notes count); the unsourced claim that the limit is soft withdrawn. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

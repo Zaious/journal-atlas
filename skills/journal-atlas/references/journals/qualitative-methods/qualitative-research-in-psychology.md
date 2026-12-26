@@ -68,7 +68,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Unsettled: two publisher pages disagree. The about page says "initial editor screening and anonymous double-anonymized review" (Wayback 2025-01-04 URL above). The instructions for authors say a paper assessed as suitable by the editor "will then be single anonymous peer reviewed by two independent, anonymous expert referees, each delivering at least one report" (Wayback snapshot 2023-06-27 of https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20 ). The old PDF asks authors to send a blinded and an unblinded version (https://files.taylorandfrancis.com/uqrpauth.pdf ). The earlier entry's "double-anonymized" matches only the about page. Ask the editorial office. |
-| **Transferable / Cascade?** | No cascade or transfer statement in the instructions text read (snapshot 2023-06-27). Not stated either way. |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not stated in the instructions or about page read. The earlier "typically not published" came from a publisher default that was not re-checked. |
 | **Typical R+R rounds** | No figure found (SciRev "Average number of review rounds: n/a", retrieved 2026-11-23). |
 | **Reviewer recommendations** | Two independent referees, each delivering at least one report (instructions snapshot 2023-06-27, URL above). The older PDF says papers are refereed by "at least two authorities in the topic". |
@@ -352,3 +352,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-25 | Special issues: a call whose page is gone is no longer described as current. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

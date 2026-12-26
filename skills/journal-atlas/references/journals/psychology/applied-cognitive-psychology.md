@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind peer review ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html), read 2026-12-18) |
-| **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -269,3 +269,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; a call without a known deadline no longer shown as open; publisher's AI image rule corrected. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row, which had no source, now states the publisher's scheme with its page. | @Zaious (AI-assisted) |

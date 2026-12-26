@@ -75,7 +75,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Anonymised refereeing after editor screening. The live instructions say that once the editor has assessed suitability the paper is "double anonymous peer reviewed by two independent, anonymous experts", and warn that anonymity cannot be guaranteed for a manuscript shared on a preprint server (https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&page=instructions, read 2026-11-24). The live about page says refereeing is by "at least two anonymous referees from the journal's international Editorial Board" (https://www.tandfonline.com/journals/cthe20/about-this-journal). Older, kept as older: the 2022 instructions copy (updated 2022-08-16) said "double blind" (https://web.archive.org/web/20221006133515/https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&show=instructions&). Retrieved 2026-11-24 |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Not as described on any page read |
 | **Typical R+R rounds** | Blank. No source found |
 | **Reviewer recommendations** | Blank. No source found |
@@ -373,3 +373,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limit: a note that the treatment of references was not found removed; the Format section states it (excluded). | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

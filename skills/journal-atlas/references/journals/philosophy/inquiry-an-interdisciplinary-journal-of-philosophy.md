@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymised, after an initial appraisal by the Editor; submission through ScholarOne (https://www.tandfonline.com/journals/sinq20/about-this-journal, snapshot 2026-10-17) |
-| **Transferable / Cascade?** | Not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not stated on the pages read |
 | **Typical R+R rounds** | Not stated. APA survey (https://apasurvey.philx.org/journals/420): of 20 revised or conditional verdicts, 17 ended in acceptance and 3 in rejection (n=20, self-reported) |
 | **Reviewer recommendations** | Not stated; the same survey shows an average of 1.5 reviewers and comments in 57.83% of submissions (self-reported) |
@@ -318,3 +318,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the reason for the leniency number is worded as in the other entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

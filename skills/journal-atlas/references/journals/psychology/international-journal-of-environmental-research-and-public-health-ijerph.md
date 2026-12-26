@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single anonymized: reviewers know who the authors are ([source](https://www.mdpi.com/journal/ijerph/instructions), read 2026-12-22) |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors are asked at submission for up to three alternative MDPI journals, and a paper found out of scope is transferred to them automatically, in that order; later offers come by e-mail and are the author's choice ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -269,3 +269,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,707 to CHF 2,500; open access model sourced; peer review type checked and sourced. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

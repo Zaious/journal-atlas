@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Triple-masked: "neither editor nor referee know the identity of the author, and vice versa"; the Author Guidelines page (Wayback snapshot 2024-09-26) writes that the journal "follows the British Philosophy Association's Good Practice Scheme" (the aims page, snapshot 2024-10-07, writes "British Philosophical Association's"; the two pages differ in spelling and the organisation's name is not otherwise checked here) |
-| **Transferable / Cascade?** | Not stated |
+| **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not stated |
 | **Typical R+R rounds** | Not stated |
 | **Reviewer recommendations** | Not stated |
@@ -336,3 +336,4 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; the journal's own bar on generative AI added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

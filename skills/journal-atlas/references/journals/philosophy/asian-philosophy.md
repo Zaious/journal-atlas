@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double blind: the live instructions say that once the editor has assessed suitability the paper is "double blind peer reviewed by independent, anonymous expert referees", and warn that anonymity cannot be guaranteed for a manuscript already on a preprint server (https://www.tandfonline.com/action/authorSubmission?journalCode=casp20&page=instructions, read 2026-11-24). The live about page says all research articles have undergone peer review "based on initial editor screening and anonymized refereeing by at least two anonymous referees" (https://www.tandfonline.com/journals/casp20/about-this-journal, read 2026-11-24). Both statements also appear in the 2022-12 copies. Retrieved 2026-11-24 |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. Nothing read says reports are published |
 | **Typical R+R rounds** | Blank. No source found |
 | **Reviewer recommendations** | Blank. No source found |
@@ -352,3 +352,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

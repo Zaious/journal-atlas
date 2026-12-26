@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind (author identity known to reviewers), minimum 2 independent reviewers, decision by Editor-in-Chief/academic editor; optional open peer review available at author's choice |
-| **Transferable / Cascade?** | *(pending)* |
+| **Transferable / Cascade?** | Publisher-wide: authors are asked at submission for up to three alternative MDPI journals, and a paper found out of scope is transferred to them automatically, in that order; later offers come by e-mail and are the author's choice ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -270,3 +270,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 4 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

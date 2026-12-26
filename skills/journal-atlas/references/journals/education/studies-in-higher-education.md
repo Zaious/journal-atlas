@@ -76,7 +76,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Doubly anonymised refereeing by at least two referees after initial editor screening (aims text, archived journal home copy of 2025-11-18, http://web.archive.org/web/20251118174302/https://www.tandfonline.com/journals/cshe20). The archived instructions of 2022-12-20 carry the publisher's generic wording "single or double blind"; the later, journal-specific aims text is used here, but the live pages were not readable to confirm |
-| **Transferable / Cascade?** | Blank. Not stated in the archived instructions |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Blank. Not stated in the archived instructions |
 | **Typical R+R rounds** | 1.4 review rounds on average as printed on the SciRev journal page (n = 10 reviews; https://scirev.org/journal/studies-in-higher-education/, retrieved 2026-11-23), with 2 or 3 review reports per reviewed paper (2 reports in 6 of the 7 reviewed papers, 3 reports in 1) |
 | **Reviewer recommendations** | Blank. The archived instructions describe the editors selecting reviewers from their database and give no instruction on suggesting reviewers |
@@ -367,3 +367,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Word limit corrected from 7,000 to 8,000; year-end pause in decisions. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |

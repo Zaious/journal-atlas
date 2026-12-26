@@ -73,7 +73,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single anonymous, by one independent expert, after screening by the editor ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rcui20), read 2026-12-22). Internal editorial screening first, then anonymous external peer review. The journal's own page says every submission is reviewed internally by the editorial team, which may send it for external review, ask for revisions first, or reject it, and that every published manuscript is anonymously peer reviewed by external experts; editors rely heavily on reviewers but are not bound by them (https://curriculum-inquiry.squarespace.com/editorial-review-process; retrieved 2026-11-23). An older copy of the publisher's instructions (2022-04-18, https://web.archive.org/web/20220418231644id_/https://www.tandfonline.com/action/authorSubmission?journalCode=rcui20&show=instructions&) called it double blind |
-| **Transferable / Cascade?** | Blank. No source read |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. No statement found in the pages read |
 | **Typical R+R rounds** | Blank. No source found. The journal's page lists "request that the author make revisions before being considered for peer review" as one possible editor outcome |
 | **Reviewer recommendations** | Blank. No source found |
@@ -346,3 +346,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

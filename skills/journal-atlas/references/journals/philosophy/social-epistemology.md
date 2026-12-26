@@ -76,7 +76,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymous: the live instructions say that once the editor has assessed suitability the paper is "double anonymous peer reviewed by two independent, anonymous expert" referees, and warn that anonymity cannot be guaranteed for a manuscript shared on a preprint server (https://www.tandfonline.com/action/authorSubmission?journalCode=tsep20&page=instructions, read 2026-11-24). The live about page adds: "All research articles published in this journal have undergone peer review, based on initial editor screening and anonymized refereeing by at least two referees" (https://www.tandfonline.com/journals/tsep20/about-this-journal). The 2022-08-10 instructions copy said double blind; the 2022-06-15 aims copy said the same as the live about page. Retrieved 2026-11-24 |
-| **Transferable / Cascade?** | Blank. No journal-specific source read |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | Blank. No source read stating that reports are published |
 | **Typical R+R rounds** | SciRev reports an average of 1.5 review rounds and 2.0 review reports per manuscript from 2 reviews (https://scirev.org/journal/social-epistemology/). The 7 APA-survey reports show 3 revise-and-resubmit, 4 rejection and 0 direct acceptance as first verdict, and 3 acceptances after revision (https://apasurvey.philx.org/surveys/export_csv) |
 | **Reviewer recommendations** | Blank. No source read |
@@ -350,3 +350,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

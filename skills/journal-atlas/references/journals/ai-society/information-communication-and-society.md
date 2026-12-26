@@ -74,7 +74,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymous, on both live pages (read in a real browser on 2026-11-24): the aims block says published articles undergo 'initial editorial screening and double anonymized refereeing by at least two referees' (https://www.tandfonline.com/journals/rics20/about-this-journal), and the instructions say that after the editor's suitability check the paper is 'double anonymous peer reviewed by two independent, anonymous expert[s]' (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20). |
-| **Transferable / Cascade?** | not stated on the pages read |
+| **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not mentioned on the pages read. |
 | **Typical R+R rounds** | not stated on the pages read |
 | **Reviewer recommendations** | At least two referees; the editor assesses suitability first (live instructions, https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). |
@@ -333,3 +333,4 @@
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |
+| 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
