@@ -106,3 +106,43 @@ for each row, instead of a ledger of submissions. The nine tables delivered
 in December 2026 are kept in [`facts-tables/`](facts-tables/README.md) as
 delivered, with the result of the row-by-row check that came before they
 were written into the entries. `check_inbox.py` does not read them.
+
+## Accounts of submission and review
+
+A research pass can also hand over what authors and editors have said in
+public about a journal: one row per account, with the link, the date, the
+role of the speaker, a restatement and a few words of the original. The file
+stays as delivered. The first one is
+[`soft-traces-20.md`](soft-traces-20.md), a trial on 20 journals delivered on
+2026-12-28 to see how much of this can be found at all.
+
+Before anything was written into an entry, another AI agent opened the page
+of each row and compared the row with it:
+
+| Result | Rows |
+|---|---|
+| The page says what the row says | 18 |
+| Partly right | 4 |
+| Page could not be read by the checking agent | 7 |
+| All | 29 |
+
+* **Partly right.** *Philosophia Mathematica*: the page has no question about
+  why a revision was offered. *eLife*, row of 2023-08-31: three of the four
+  rounds were at another journal and one at eLife. *Journal of Librarianship
+  and Information Science*: the seven papers answered an invitation after a
+  conference, which the row leaves out. 問題與研究, row of 2023-04-24: the page
+  does not say that both quantitative and qualitative methods are accepted,
+  and the remark on scope was made by an editor of another journal.
+* **Could not be read.** *Academy of Management Journal*, *Surveillance &
+  Society* and *Discourse Studies*, one row each; the second row of *TESOL
+  Quarterly*; the third row of *American Ethnologist*; the two Facebook rows
+  of 問題與研究. None of them was used.
+* **Used in the entries.** 19 rows, in 11 entries: what editors said is under
+  `### Editorial Statements`, what authors said is under `### Reviewer Pool
+  Characteristics`. An account the journal chose and published itself is
+  labelled so.
+* **Read and not used.** Three rows that cannot inform the choice of a venue:
+  a testimonial on the *PLOS ONE* site, an account in *TESOL Quarterly* that
+  was already old in 2005, and the row on the seven invited papers.
+* 問題與研究 (*Wenti yu Yanjiu*) and *Issues & Studies* are two journals of one
+  institute. The file gives them as one name; the rows are about the first.
