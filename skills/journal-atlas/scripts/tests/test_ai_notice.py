@@ -77,7 +77,7 @@ def test_a_row_never_contradicts_the_rest_of_its_entry():
 def test_the_corpus():
     found = {p.stem: (fit_score._extract_ai_text_rule(t), ai_notice.notice(t)) for p in fit_score.entry_files(fit_score.JOURNALS_ROOT) for t in [p.read_text(encoding="utf-8")]}
     assert not [slug for slug, (limit, said) in found.items() if limit and said], "a limit on AI text comes first"
-    for slug, said in {"ecai": "authorship_research", "aamas": "polishing", "neurips": "allowed", "acm-chi": "no_disclosure", "mis-quarterly": "unread", "ecir": "two_rules"}.items():
+    for slug, said in {"ecai": "authorship_research", "aamas": "polishing", "neurips": "allowed", "acm-chi": "no_disclosure", "taiwan-journal-of-sociology-of-education": "unread", "ecir": "two_rules"}.items():
         assert found[slug] == (None, {"kind": "unknown" if said in ("unread", "two_rules") else "writing", "by": said}), slug
     assert not [slug for slug, answers in found.items() if answers == (None, None)], "every entry answers something, if only why the rule is not known"
     for slug in ("neuroscience-and-biobehavioral-reviews", "journal-of-communication", "npj-digital-medicine", "immunity"):
