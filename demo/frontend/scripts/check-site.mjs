@@ -579,7 +579,10 @@ async function checkEntries({ LANGS }, generated) {
     }
   }
   if (Object.values(metricsSeen).includes(0)) fail("/journals/", `the check of the metrics tables proves little: ${JSON.stringify(metricsSeen)}`);
-  if (Object.keys(seen).length !== 38) fail("/journals/", `the cards show ${Object.keys(seen).length} of 38 answers on AI; the check above proves little`);
+  // Every answer the entries record must be on some card. The floor catches terms that were not read.
+  const recorded = new Set(slugs.filter((slug) => terms[slug].ai_text || terms[slug].ai_notice).flatMap((slug) => LANGS.map((lang) => answer(lang, terms[slug]).card)));
+  const absent = [...recorded].filter((text) => !seen[text]);
+  if (absent.length || recorded.size < 30) fail("/journals/", `the cards show ${recorded.size - absent.length} of ${recorded.size} answers on AI; the check above proves little`);
   if (!conditions) fail("/journals/", "no card says that its fee has conditions; the check above proves nothing");
   if (Object.keys(costs).length !== 3) fail("/journals/", `the cards show ${Object.keys(costs).length} of the 3 answers on fees`);
   for (const lang of LANGS) {

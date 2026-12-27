@@ -82,7 +82,7 @@
 | **Has journal-specific AI policy?** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-24)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (Taylor & Francis): generative AI may not be used to draft the manuscript or any part of it, not even as a first draft, nor to create or conclude the argument. Copyediting, checked translation and reference suggestions are allowed; an AI tool cannot be an author; the article must carry a statement naming the tool and version, how it was used and why ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25) |
+| **Summary** | Publisher-wide (Taylor & Francis): generative AI may not be used to draft the manuscript or any part of it, not even as a first draft, nor to create or conclude the argument. Copyediting, checked translation and reference suggestions are allowed; an AI tool cannot be an author; the article must carry a statement naming the tool and version, how it was used and why ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25). Authors who used no generative AI are asked to say so clearly too ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-27) |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/ |
 
 ### Preprint Policy
@@ -225,3 +225,4 @@
 |------|--------|----|
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal (read 2026-12-24) and the publisher's AI policy, each cited. Pages on tandfonline.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |

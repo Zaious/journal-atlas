@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, shared by all Science journals ([source](https://www.science.org/cms/asset/cea1081d-3aa4-42a2-96b7-72290067116a/sept26_science_journals_guidelines_ai_use.pdf), read 2026-12-27) |
+| **Explicit permission gate?** | No: disclosure, with some uses barred (see Summary) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Science-family policy: AI-assisted technologies used in the research or in writing the manuscript must be noted in the cover letter and in the methods or acknowledgments section; AI tools may not be listed as authors or coauthors ([source](https://www.science.org/content/page/science-journals-editorial-policies), read 2026-12-19) |
-| **Source URL** | https://www.science.org/content/page/science-journals-editorial-policies |
+| **Summary** | One set of rules for all Science journals. No declaration is needed for editing the language, searching the literature, gathering references or formatting data. Drafting and translating with AI are allowed: the journal asks authors to declare both in the acknowledgments, with the model and version; code that changes what a program does, and data generation or analysis, are described the same way in the methods section. Not allowed: images, diagrams or figures made or edited with AI for illustration only (exceptions are agreed with the editor), entering all or part of the manuscript into an AI tool while revising it, and generating or extending the reply to reviewers with AI; polishing the language of the reply is allowed if the tool keeps no input and is named ([source](https://www.science.org/cms/asset/cea1081d-3aa4-42a2-96b7-72290067116a/sept26_science_journals_guidelines_ai_use.pdf), read 2026-12-27). AI use is noted in the cover letter as well, and AI tools may not be listed as authors or coauthors ([source](https://www.science.org/content/page/science-journals-editorial-policies), read 2026-12-19) |
+| **Source URL** | https://www.science.org/cms/asset/cea1081d-3aa4-42a2-96b7-72290067116a/sept26_science_journals_guidelines_ai_use.pdf |
 
 ### Preprint Policy
 
@@ -232,3 +232,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-27 | AI policy: rewritten from the Science journals' guidelines for AI use, which say what needs a declaration and what is not allowed. | @Zaious (AI-assisted) |
