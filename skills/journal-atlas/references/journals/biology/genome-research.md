@@ -78,8 +78,7 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | CSHL Press journals: AI tools and LLMs may not be listed as authors ([source](https://genome.cshlp.org/ifora_Artificial), read 2026-12-19) |
-| **AI help with writing** | Not covered; the rule is about authorship ([source](https://genome.cshlp.org/ifora_Artificial), read 2026-12-19) |
+| **Summary** | The journal's own rule, for all Cold Spring Harbor Laboratory Press journals: authors must document in the Methods section any use of AI tools or LLMs to generate article content, with the tool, its version and a complete description of how it was used. Grammar and spelling checkers and reference managers need no mention. AI tools and LLMs may not be listed as authors ([source](https://genome.cshlp.org/ifora_Artificial), as saved on 2026-10-15 by [manuscript-skills](https://github.com/dna-seq/manuscript-skills/blob/ca68a23258538f40dd375530dd22e3c0739d6e4b/skills/manuscript-integrity-check/references/policy-snapshots/genome-cshlp-org-ifora-artificial-0f932835.txt); the page asked for a sign-in on 2026-12-27) |
 | **Source URL** | https://genome.cshlp.org/ifora_Artificial |
 
 ### Preprint Policy
@@ -229,3 +228,4 @@
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the site now sends automated readers to a login page. | @Zaious (AI-assisted) |
+| 2026-12-27 | AI policy corrected: the rule also covers text made with AI, not authorship alone. Wording from a copy of the journal's page saved by the manuscript-skills project (MIT). | @Zaious (AI-assisted) |

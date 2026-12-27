@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | No journal rule of its own was seen in the instructions, which carry the publisher's text ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=thpl20&page=instructions), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | A declaration on generative AI is required, also when none was used ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=thpl20&page=instructions), read 2026-12-22). Publisher-wide (Taylor & Francis): generative AI may not be used to draft the manuscript or any part of it, not even as a first draft, nor to create or conclude the argument. Copyediting, checked translation and reference suggestions are allowed; an AI tool cannot be an author ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Summary** | A declaration on generative AI is required, also when none was used ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=thpl20&page=instructions), read 2026-12-22). Publisher-wide (Taylor & Francis): generative AI may not be used to draft the manuscript or any part of it, not even as a first draft, nor to create or conclude the argument. Copyediting, checked translation and reference suggestions are allowed; an AI tool cannot be an author ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22). Authors who used no generative AI are asked to say so clearly too ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-27) |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/ |
 
 ### Preprint Policy
@@ -238,3 +238,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P6: philosophy and history of science): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |

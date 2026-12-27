@@ -80,7 +80,7 @@
 | **Has journal-specific AI policy?** | Not read: the journal's instructions could not be opened; the publisher's rule applies |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft. It may improve spelling, grammar and flow, and translate, if the authors check the result. A statement says whether and how generative AI was used, also when none was; AI cannot be an author ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-23) |
+| **Summary** | Publisher-wide (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft. It may improve spelling, grammar and flow, and translate, if the authors check the result. A statement says whether and how generative AI was used, also when none was; AI cannot be an author ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-23). Authors who used no generative AI are asked to say so clearly too ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-27) |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/ |
 
 ### Preprint Policy
@@ -227,3 +227,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: AI rule of the publisher. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript; open access model. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |

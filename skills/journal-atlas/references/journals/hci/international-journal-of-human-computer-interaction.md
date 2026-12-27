@@ -81,7 +81,7 @@
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure) |
-| **Summary** | Publisher-wide (Taylor & Francis): manuscripts must include a statement disclosing whether and how generative AI has been used in the research and manuscript preparation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
+| **Summary** | Publisher-wide (Taylor & Francis): manuscripts must include a statement disclosing whether and how generative AI has been used in the research and manuscript preparation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22). Authors who used no generative AI are asked to say so clearly too ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-27) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20 |
 
 ### Preprint Policy
@@ -282,3 +282,4 @@
 | 2026-12-25 | Special issues: a call of August 2025 is no longer described as open. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |

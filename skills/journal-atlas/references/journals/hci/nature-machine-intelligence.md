@@ -81,10 +81,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No NMI-specific policy page could be verified (blocked by cookie/SSO redirect loop); journal follows the Nature Portfolio group-wide AI policy |
-| **Explicit permission gate?** | Conditional — disclosure required if AI/LLM used to generate manuscript content (in Methods or relevant section); AI/LLM cannot be listed as author; disclosure NOT required for AI-assisted copyediting/polishing only. Not a strict pre-approval gate. |
+| **Explicit permission gate?** | No: disclosure, with some uses barred (see Summary) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Springer Nature): the use of generative AI tools should be declared in the manuscript ([source](https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144), read 2026-12-18) |
-| **Source URL** | https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 |
+| **Summary** | Publisher-wide (Springer Nature): AI use is sorted by risk. Help with grammar, language and translation is low risk and is described; outlines and drafting from the author's own input need care, are labelled and described; AI writing results or discussion on its own, making claims or interpretations, or producing data or figures as if empirical is not permitted, and AI cannot be an author. An AI Use Declaration goes at the end of the paper ([source](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation), read 2026-12-16) |
+| **Source URL** | https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation |
 
 ### Preprint Policy
 
@@ -203,7 +203,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** This is the generic Nature Portfolio AI policy (not an NMI-specific page; the NMI editorial-policies page could not be read directly because of a cookie/SSO redirect loop): LLMs/generative AI must not be listed as authors (they cannot bear accountability); if used to generate content in writing the paper, this must be disclosed in Methods or another suitable section; use only for "AI-assisted text polishing/copy editing" (improving readability and style, not generating new content) needs no disclosure. The editorial office itself occasionally uses AI to assist with summarising/searching, but decisions are still made by human editors. It is a 'may be used but must be disclosed' model rather than mandatory prior permission, so it is classed as a conditional gate with medium leniency (3/5).
+**AI-research finding (policy):** The journal's own AI page could not be read (a cookie and sign-in redirect loop), so the rules above are the publisher's, for all its journals. An earlier version of this entry said that AI-assisted copy editing needs no disclosure; the publisher's current rules ask for language help to be described as well. The editorial office itself occasionally uses AI to help summarise and search, but human editors make the decisions.
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-27 | AI policy: the publisher's current rules, sorted by risk, replace a one-line summary of its older guidance page. Corrected: help with language is described too. | @Zaious (AI-assisted) |
