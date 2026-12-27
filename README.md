@@ -217,7 +217,7 @@ Each command starts with the plugin's name, `/journal-atlas:`. Add details after
 
 Examples and what each command returns: [docs/COMMANDS.md](docs/COMMANDS.md#slash-commands).
 
-Two things need no command, only a question: a direction without a paper ("where does work on generative AI and knowledge work get published?") and open calls ("which special issues on AI ethics close in the next three months?"). Calls come from the entries and from [PhilEvents, the LINGUIST List and the University of Pennsylvania's list](data/calls-for-papers/README.md) and [three lists of conferences](data/calls-for-papers/CONFERENCE-LISTS.md), each with its source; those from the entries also show the fee, the length limit and the AI rule, and `--no-fee` and `--ai-drafting` filter on them. In the claude.ai and ChatGPT versions only the entries are searched.
+Three things need no command, only a question: a direction without a paper ("where does work on generative AI and knowledge work get published?"), open calls ("which special issues on AI ethics close in the next three months?"), and a close reading of one call or one journal ("read this call with me"), which goes step by step and does not suggest what you could write. Calls come from the entries and from [PhilEvents, the LINGUIST List and the University of Pennsylvania's list](data/calls-for-papers/README.md) and [three lists of conferences](data/calls-for-papers/CONFERENCE-LISTS.md), each with its source; those from the entries also show the fee, the length limit and the AI rule, and `--no-fee` and `--ai-drafting` filter on them. In the claude.ai and ChatGPT versions only the entries are searched.
 
 ---
 
@@ -232,6 +232,7 @@ End-to-end examples, each with the conversation and the typical output, are in [
 5. [Find similar journals (lateral discovery)](docs/WORKFLOWS.md#workflow-5-find-similar-journals-lateral-discovery) — `/journal-atlas:ja-similar`
 6. [Cover-letter preparation](docs/WORKFLOWS.md#workflow-6-cover-letter-preparation) — `/journal-atlas:ja-related`
 7. [Contribute your submission experience](docs/WORKFLOWS.md#workflow-7-contribute-your-submission-experience) — `/journal-atlas:ja-validate`
+8. [Read one call or one journal closely](docs/WORKFLOWS.md#workflow-8-read-one-call-or-one-journal-closely) — no command, just ask
 
 ---
 

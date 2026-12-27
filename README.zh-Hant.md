@@ -211,7 +211,7 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 
 範例與每個命令會回傳什麼，見 [docs/zh-Hant/COMMANDS.md](docs/zh-Hant/COMMANDS.md#slash-commands)。
 
-有兩件事不用命令，直接問就好：只有方向、還沒有論文（「生成式 AI 與知識工作的研究都投去哪？」），以及開放中的徵稿（「三個月內截止的 AI 倫理特刊有哪些？」）。徵稿來自條目本身，以及 [PhilEvents、LINGUIST List 與賓州大學英文系的徵稿站](data/calls-for-papers/README.md)、[三份研討會清單](data/calls-for-papers/CONFERENCE-LISTS.zh-Hant.md)，每筆都附來源；來自條目的還會列出收費、字數上限與 AI 規則，可用 `--no-fee`、`--ai-drafting` 篩選。claude.ai 與 ChatGPT 版只查條目。
+有三件事不用命令，直接問就好：只有方向、還沒有論文（「生成式 AI 與知識工作的研究都投去哪？」）；開放中的徵稿（「三個月內截止的 AI 倫理特刊有哪些？」）；細讀一則徵稿或一本期刊（「陪我讀這則徵稿」），一次走一步，也不會替你想題目。徵稿來自條目本身，以及 [PhilEvents、LINGUIST List 與賓州大學英文系的徵稿站](data/calls-for-papers/README.md)、[三份研討會清單](data/calls-for-papers/CONFERENCE-LISTS.zh-Hant.md)，每筆都附來源；來自條目的還會列出收費、字數上限與 AI 規則，可用 `--no-fee`、`--ai-drafting` 篩選。claude.ai 與 ChatGPT 版只查條目。
 
 ---
 
@@ -226,6 +226,7 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 5. [找相似期刊（橫向探索）](docs/zh-Hant/WORKFLOWS.md#workflow-5找相似期刊橫向探索) —— `/journal-atlas:ja-similar`
 6. [cover letter 準備](docs/zh-Hant/WORKFLOWS.md#workflow-6cover-letter-準備) —— `/journal-atlas:ja-related`
 7. [貢獻你的投稿經驗](docs/zh-Hant/WORKFLOWS.md#workflow-7貢獻你的投稿經驗) —— `/journal-atlas:ja-validate`
+8. [細讀一則徵稿或一本期刊](docs/zh-Hant/WORKFLOWS.md#workflow-8細讀一則徵稿或一本期刊) —— 沒有命令，直接說
 
 ---
 

@@ -147,3 +147,25 @@ a GitHub account.
 <   1. You paste this text into https://journal-atlas.chroniclecore.com/contribute/
 <   2. Or you open a pull request on GitHub, and I guide you
 ```
+
+## Workflow 8: Read one call or one journal closely
+
+**Scenario**: A call for papers caught your eye, and you want to know what it is
+after before you think about deadlines. There is no command for this; just ask.
+
+```
+> Read this call with me: "Good Enough", Imaginary Journal of Repair. [link or
+> pasted text]
+
+< Which sentence made you stop?
+
+> The one about people who keep an old machine running.
+
+< From the text: it sets itself against writing that treats repair as a step on
+< the way back to normal. Is that how you read it?
+```
+
+It goes on one step at a time: what the call takes for granted, who is asking,
+whether the subject is usual in that journal, and what you think of it. It does
+not suggest what you could write, and "not for me" is a good place to stop. The
+steps are in [close_reading.md](../skills/journal-atlas/references/close_reading.md).

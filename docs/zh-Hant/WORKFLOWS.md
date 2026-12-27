@@ -135,3 +135,21 @@ skill 從條目取得的值。不要把這裡的任何內容當成某本期刊�
 <   1. 你把這段文字貼到 https://journal-atlas.chroniclecore.com/zh-hant/contribute/
 <   2. 或你在 GitHub 開 pull request，我帶你做
 ```
+
+## Workflow 8：細讀一則徵稿或一本期刊
+
+**情境**：有一則徵稿吸引了你，你想先弄懂它在想什麼，再去管截稿日。這件事沒有命令，直接說就好。
+
+```
+> 陪我讀這則徵稿：Imaginary Journal of Repair 的「Good Enough」。[連結或貼上原文]
+
+< 哪一句讓你停下來？
+
+> 講有人一直讓老機器繼續運轉的那句。
+
+< 原文的意思是：它反對把修理只當成恢復正常的一個步驟。你也是這樣讀的嗎？
+```
+
+接下來一次走一步：這則徵稿把什麼當成理所當然、是誰在問、這個題目在那本期刊裡常不常見，以及你怎麼看。
+它不會替你想題目；覺得「不適合我」就停在那裡，也很好。步驟寫在
+[close_reading.md](../../skills/journal-atlas/references/close_reading.md)（英文）。
