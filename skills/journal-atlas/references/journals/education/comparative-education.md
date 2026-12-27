@@ -2,9 +2,9 @@
 
 # Comparative Education
 
-> **Last verified**: 2026-12-25
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's AI policy; pages on tandfonline.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's AI policy, and from the journal's own page for authors, opened by hand and read on 2026-12-26; other pages on tandfonline.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -19,7 +19,7 @@
 | **ISSN (Online)** | 1360-0486 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/journals/cced20 |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cced20 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **Submission Languages** | *(pending)* |
@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending: the page with the journal's calls refuses automated reading, 2026-12-24)* |
+| **Special issues?** | No open call is named in the instructions for authors, which link guidance for proposing a special issue ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cced20), read 2026-12-26) |
 
 ---
 
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-24)* |
+| **Type** | Triple-anonymous, by three members of the editorial board and sometimes invited reviewers, after an editor's check ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cced20), read 2026-12-26) |
 | **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -79,10 +79,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-24)* |
+| **Has journal-specific AI policy?** | The journal's instructions ask for a statement on whether and how generative AI was used, also when it was not ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cced20), read 2026-12-26) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (Taylor & Francis): generative AI may not be used to draft the manuscript or any part of it, not even as a first draft, nor to create or conclude the argument. Copyediting, checked translation and reference suggestions are allowed; an AI tool cannot be an author; the article must carry a statement naming the tool and version, how it was used and why ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25). Authors who used no generative AI are asked to say so clearly too ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-27) |
+| **Summary** | The journal asks for a statement that says whether and how generative AI was used in the research and in preparing the manuscript; authors who used none say so ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cced20), read 2026-12-26). Publisher-wide (Taylor & Francis): generative AI may not be used to draft the manuscript or any part of it, not even as a first draft, nor to create or conclude the argument. Copyediting, checked translation and reference suggestions are allowed; an AI tool cannot be an author; the article must carry a statement naming the tool and version, how it was used and why ([source 1](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-25). Authors who used no generative AI are asked to say so clearly too ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-27) |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/ |
 
 ### Preprint Policy
@@ -108,10 +108,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-24)* |
-| **Word limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-24)* |
+| **Article types accepted** | Research articles ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cced20), read 2026-12-26) |
+| **Word limit** | At most 9,000 words with abstract, tables, references and captions; a full page of figures or tables counts as 550 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cced20), read 2026-12-26) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-24)* |
+| **Abstract limit** | 150 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cced20), read 2026-12-26) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -150,7 +150,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -223,6 +223,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-26 and filled in: review, article types, length, abstract and the AI statement. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy, each cited. Pages on tandfonline.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |

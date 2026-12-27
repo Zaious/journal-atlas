@@ -2,7 +2,7 @@
 
 # ACM CHI Play (Computer-Human Interaction in Play)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-18–2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -205,7 +205,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Full papers: 18 February 2026 (2026 cycle) ([source](https://chiplay.acm.org/2026/full-papers), read 2026-12-18) |
-| **Where accepted papers appear** | *(pending — the conference's site refuses automated reading)* |
+| **Where accepted papers appear** | Journal: full papers in Proceedings of the ACM on Human-Computer Interaction (PACM HCI), GAMES track ([source](https://chiplay.acm.org/2026/full-papers/), read 2026-12-27) |
 | **Acceptance rate (recent year)** | 29.0% (computed from 80 accepted of 276 complete submissions, CHI PLAY 2026) ([source](https://chiplay.acm.org/2026/blog/), read 2026-12-19) |
 | **Notification timeline** | ~12-14 weeks |
 | **Camera-ready deadline** | ~5-6 weeks |
@@ -280,6 +280,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-27 and filled in: where accepted full papers appear. | @Zaious (AI-assisted) |
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |

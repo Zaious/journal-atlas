@@ -4,7 +4,7 @@
 
 # Analytic Philosophy
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | peer review; submissions prepared for blind review (exact single- vs double-blind not confirmed) |
+| **Type** | Submissions are prepared for blind review; whether reviewers are also hidden from authors is not stated ([source](https://onlinelibrary.wiley.com/page/journal/2153960X/homepage/forauthors.html), read 2026-12-26) |
 | **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the journal's page for authors; the publisher's rule applies ([source](https://onlinelibrary.wiley.com/page/journal/2153960X/homepage/forauthors.html), read 2026-12-26) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No Analytic Philosophy journal-specific AI policy page was found (onlinelibrary.wiley.com and wiley.com consistently returned 402/403 to WebFetch, so the original pages could not be read directly). The following is Wiley's generic publisher policy, cross-referenced through a second-hand compilation site (Enago), not journal-specific confirmation: authors are allowed to use generative AI to assist writing, but must disclose the specific use in Methods/Acknowledgements; AI may not be listed as an author (following the COPE position); using generative AI to fabricate or falsify research data/results is prohibited; grammar/spelling check tools are exempt from disclosure. It could not be confirmed whether this journal has a specific clause stricter or looser than the Wiley generic policy. |
-| **Source URL** | https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/wiley-ai-guidelines |
+| **Summary** | Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
+| **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 
 ### Preprint Policy
 
@@ -113,10 +113,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Submissions in any area of philosophy; the page lists no types ([source](https://onlinelibrary.wiley.com/page/journal/2153960X/homepage/forauthors.html), read 2026-12-26) |
+| **Word limit** | No length limit is set for a submission ([source](https://onlinelibrary.wiley.com/page/journal/2153960X/homepage/forauthors.html), read 2026-12-26) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | An abstract is asked for; its length is not stated ([source](https://onlinelibrary.wiley.com/page/journal/2153960X/homepage/forauthors.html), read 2026-12-26) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -201,9 +201,9 @@
 - https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/wiley-ai-guidelines
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific)**: Wiley's official pages (onlinelibrary.wiley.com, wiley.com) always returned 402/403 to a direct page read, and the original text of a journal-specific AI policy could not be read; only Wiley's generic policy as described by a second-hand aggregator site (Enago) can be cited, with no confirmation specific to Analytic Philosophy
+- **ai_policy (journal-specific)**: Wiley's official pages (onlinelibrary.wiley.com, wiley.com) always returned 402/403 to a direct page read, and the original text of a journal-specific AI policy could not be read; only Wiley's generic policy as described by a second-hand aggregator site (Enago) can be cited, with no confirmation specific to Analytic Philosophy Read since, by hand: see the tables above and the Changelog.
 - **preprint.allowed**: The full content of the journal's for-authors page could not be obtained (402 error), and no second-hand source explicitly mentions this journal's preprint/green OA policy
-- **peer_review.type exact (single vs double blind)**: Only a search fragment mentions 'submissions should be prepared for blind review'; whether it is single-blind or double-blind could not be confirmed
+- **peer_review.type exact (single vs double blind)**: Only a search fragment mentions 'submissions should be prepared for blind review'; whether it is single-blind or double-blind could not be confirmed Read since, by hand: see the tables above and the Changelog.
 - **experiential.desk_reject_pct**: The SciRev page for this journal shows 0 reviews and 'n/a'; the APA Survey page lists no desk-reject field
 - **experiential.reviewer_culture**: Searches of 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, and Reddit r/AskAcademia found no discussion specific to this journal (see cross_language_checked)
 - **positioning.framing_required**: No recent CFP or editorial office statement listing a preferred framework/stance requirement was found
@@ -246,6 +246,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-26 and filled in: the length rule and the absence of an AI rule of its own; the publisher's rule is now cited from its own page. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

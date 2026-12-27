@@ -2,9 +2,9 @@
 
 # Journal of Teacher Education
 
-> **Last verified**: 2026-12-25
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the society's page for the journal; pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the society's page for the journal, and from the journal's own page for authors, opened by hand and read on 2026-12-25; other pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -70,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Type** | Anonymized: names, institutions and other clues to the authors are left out of the manuscript ([source](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-journal-of-teacher-education_-sage-journals.pdf), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,7 +80,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Has journal-specific AI policy?** | None found in the journal's guidelines; the publisher's rule applies ([source](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-journal-of-teacher-education_-sage-journals.pdf), read 2026-12-25) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Sage): spelling, grammar and formatting help normally needs no disclosure; translation, coding, data analysis, literature synthesis and images made with AI should be disclosed on the title page and in the manuscript, with the tool, its purpose and the human checks; AI cannot be an author and must not fabricate data, sources or primary research images ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-22) |
@@ -109,10 +109,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
-| **Word limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Article types accepted** | General articles and research manuscripts. Not published: program evaluations, book reviews, and articles that only describe programs, courses or personal experiences ([source](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-journal-of-teacher-education_-sage-journals.pdf), read 2026-12-25) |
+| **Word limit** | 8,000 to 10,000 words with references, tables and figures; a paper outside this range may not be sent for review ([source](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-journal-of-teacher-education_-sage-journals.pdf), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Abstract limit** | 150 words ([source](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-journal-of-teacher-education_-sage-journals.pdf), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the society's page for the journal, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the society's page for the journal, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -224,4 +224,5 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: review, article types, length and abstract. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal, each cited. Pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |

@@ -2,9 +2,9 @@
 
 # Journal of Computer Assisted Learning
 
-> **Last verified**: 2026-12-25
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's AI policy and price list; pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's AI policy and price list, and from the journal's own page for authors, opened by hand and read on 2026-12-26; other pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending: the page with the journal's calls refuses automated reading, 2026-12-25)* |
+| **Special issues?** | No open call on the journal's home page ([source](https://onlinelibrary.wiley.com/journal/13652729), read 2026-12-26) |
 
 ---
 
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Type** | Double-anonymous; at least two reviewers and an associate editor ([source](https://onlinelibrary.wiley.com/page/journal/13652729/homepage/forauthors.html), read 2026-12-26) |
 | **Transferable / Cascade?** | Publisher-wide: the editor may refer a declined paper, or the publisher may e-mail offers from participating Wiley journals; the files and any reviewer reports move along, and the receiving editor decides ([source](https://authors.wiley.com/author-resources/Journal-Authors/submission-peer-review/manuscript-transfer.html), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -79,7 +79,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Has journal-specific AI policy?** | The journal's guidelines carry the publisher's rule: a tool that developed any portion of the manuscript must be described in it ([source](https://onlinelibrary.wiley.com/page/journal/13652729/homepage/forauthors.html), read 2026-12-26) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Wiley), beside any rule of the journal's own: AI may be an additional tool in the authors' writing, not a replacement for their judgement; authors disclose AI use when they submit, and describe in the manuscript any use to substantially edit, develop or translate it; tools used solely for spelling, grammar and general editing are outside that requirement; AI cannot be an author, and the journal's editor has the final decision on whether a use is permissible ([source](https://authorservices.wiley.com/ethics-guidelines/index.html), read 2026-12-25) |
@@ -108,10 +108,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
-| **Word limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Article types accepted** | Empirical reports; reviews and meta-analyses; studies of the design and use of technology-based systems; studies of educational policy; replications; registered reports; studies without statistically significant results ([source](https://onlinelibrary.wiley.com/page/journal/13652729/homepage/forauthors.html), read 2026-12-26) |
+| **Word limit** | Research articles under 10,000 words; review articles under 12,000 ([source](https://onlinelibrary.wiley.com/page/journal/13652729/homepage/forauthors.html), read 2026-12-26) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Abstract limit** | 200 to 250 words, structured (background, objectives, methods, results and conclusions) ([source](https://onlinelibrary.wiley.com/page/journal/13652729/homepage/forauthors.html), read 2026-12-26) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -150,7 +150,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy and price list, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy and price list, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -223,5 +223,6 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-26 and filled in: review, article types, length, abstract and the AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

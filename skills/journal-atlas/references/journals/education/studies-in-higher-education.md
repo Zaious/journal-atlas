@@ -4,7 +4,7 @@
 
 # Studies in Higher Education
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -86,10 +86,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Not found. The only author-instruction copy read is from 2022-12-20, before the publisher's AI policy; it has no AI item (page text searched for "artificial", "generative" and "AI"). The live instructions could not be read. The publisher-wide policy applies: https://taylorandfrancis.com/our-policies/ai-policy/ (read live 2026-11-23) |
+| **Has journal-specific AI policy?** | The journal's instructions carry the publisher's AI policy and ask for a statement on whether and how generative AI was used, also when it was not ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cshe20), read 2026-12-26) |
 | **Explicit permission gate?** | No gate found at publisher level. The policy says some journals may not allow use beyond language improvement and tells authors to check the instructions for authors |
 | **Leniency (1-5)** | 2 (publisher's rule, Taylor & Francis: no AI drafting; language editing and other supporting uses allowed with disclosure; journal-specific limits unknown) |
-| **Summary** | Publisher policy, paraphrased: authors remain accountable for originality, validity and references; AI tools cannot be listed as authors; any use must be acknowledged in the article with the tool's name and version, how it was used and why, and article submissions need a specific disclosure statement; authors should not use AI to replace core researcher and author responsibilities. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22). Authors who used no generative AI are asked to say so clearly too ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-27) |
+| **Summary** | The journal's instructions follow the publisher's policy: any use of generative AI is acknowledged in the methods or acknowledgments section, with the tool, its version, how and why it was used ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cshe20), read 2026-12-26). Publisher policy, paraphrased: authors remain accountable for originality, validity and references; AI tools cannot be listed as authors; any use must be acknowledged in the article with the tool's name and version, how it was used and why, and article submissions need a specific disclosure statement; authors should not use AI to replace core researcher and author responsibilities. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22). Authors who used no generative AI are asked to say so clearly too ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-27) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -285,7 +285,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Independent scholar friendliness** | Blank. The archived instructions define author affiliation as where the research was conducted and state no rule for authors without an institution; no count of independent-scholar authors was made |
 | **Data transparency requirement** | None found: the archived instructions contain no data-availability or data-sharing section (page text searched for "data availability", "data sharing" and "data policy": no match); supplemental material goes to Figshare |
 | **OPSEC compatibility** | Doubly anonymised per the aims text, but the archived instructions ask all authors to put full name and affiliation on the cover page, and warn that anonymity cannot be guaranteed once a manuscript is on a preprint server (archived 2022-12-20). Pre-submission preprints are allowed by the publisher (https://authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/, read live 2026-11-23). How the live submission portal handles anonymisation was not read |
-| **AI use** | Disclosure statement required at publisher level; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/, read live 2026-11-23). Journal-specific wording unknown |
+| **AI use** | A statement on AI use is asked for, in the methods or acknowledgments section; authors who used none say so ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cshe20), read 2026-12-26) |
 | **Open access and cost** | Hybrid (Open Select); no submission, publication or page charges for the non-OA route per the 2022 copy; OA APC not readable; SRHE members have reduced APCs per the 2022 copy; 423 of 936 recent articles are hybrid open access in OpenAlex |
 | **Resubmission after desk rejection** | The archived instructions say resubmitting the same manuscript after desk rejection is not an option |
 | **Year-end pause** | No editorial decisions from 21 December 2026 to 8 January 2027; submissions can still be sent ([source](https://www.tandfonline.com/journals/cshe20), read 2026-12-22) |
@@ -358,6 +358,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | The journal's current instructions, opened by hand on 2026-12-26, follow the publisher's AI policy and ask for a statement on AI use; until now only a copy of 2022 had been read. | @Zaious (AI-assisted) |
 | 2026-11-23 | Initial entry (structural fields from OpenAlex and Crossref; scaffold script rate-limited) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (about-page metrics read: CiteScore, acceptance rate, publisher timings) | @Zaious |

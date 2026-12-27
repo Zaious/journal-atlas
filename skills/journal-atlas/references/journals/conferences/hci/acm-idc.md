@@ -2,7 +2,7 @@
 
 # ACM IDC (Interaction Design and Children)
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-18–2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -204,7 +204,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | IDC 2027: abstract/metadata 18 January 2027; paper 25 January 2027 (late January) ([source](https://idc.acm.org/2027/calls/full-and-short-papers/), read 2026-12-18) |
-| **Where accepted papers appear** | *(pending — the conference's site refuses automated reading)* |
+| **Where accepted papers appear** | Proceedings: ACM Digital Library, archival, for full and short papers ([source](https://idc.acm.org/2027/calls/full-and-short-papers/), read 2026-12-26) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | ~10-12 weeks |
 | **Camera-ready deadline** | ~5 weeks |
@@ -278,6 +278,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-26 and filled in: where accepted papers appear. | @Zaious (AI-assisted) |
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |

@@ -2,7 +2,7 @@
 
 # IEEE PerCom (International Conference on Pervasive Computing and Communications)
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the conference's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -213,7 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Annual: registration, then the paper a week later. For 2027, 11 and 18 September 2026 (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
-| **Where accepted papers appear** | *(pending — the conference's site refuses automated reading)* |
+| **Where accepted papers appear** | Proceedings: IEEE Xplore ([source](https://percom.org/camera-ready-preparation/), read 2026-12-27) |
 | **Acceptance rate (recent year)** | 16.5% (32 of 194) in 2017, the latest year found — third-party (conference listing site that names no source) ([source](https://www.myhuiban.com/conference/214.md), read 2026-12-22) |
 | **Notification timeline** | Two stages. For 2027, early rejection or rebuttal invitation on 20 November 2026 and the decision on 18 December 2026, about 13 weeks after the deadline (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 | **Camera-ready deadline** | February 2027 for the 2027 edition, exact date to be announced (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
@@ -288,6 +288,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-27 and filled in: where accepted papers appear. | @Zaious (AI-assisted) |
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Page limit, review model, rebuttal, dates, submission and attendance rules filled from the 2026 and 2027 calls as reproduced by the IEEE Security and Privacy calendar, because percom.org refuses automated reading; acceptance rate for 2017 from a listing site. No AI rule was found. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: AI rule of the publisher. | @Zaious (AI-assisted) |

@@ -164,5 +164,5 @@ def test_the_entries_of_the_repository():
     assert of("journal-of-the-american-society-of-nephrology")["conditions"] and of("korean-journal-of-radiology")["conditions"]
     assert not of("lancet-digital-health")["conditions"] and not of("synthese")["conditions"]
     assert [slug for slug in PATHS if of(slug)["page"]] == [slug for slug in PATHS if slug in {
-        "american-economic-journal-applied-economics", "american-economic-journal-economic-policy", "american-economic-review",
+        "american-economic-journal-applied-economics", "american-economic-journal-economic-policy", "american-economic-review", "journal-of-research-in-science-teaching",
         "journal-of-the-american-society-of-nephrology", "molecular-psychiatry", "the-american-biology-teacher"}], "a new page charge: read the cell, it may be a charge for colour or length"

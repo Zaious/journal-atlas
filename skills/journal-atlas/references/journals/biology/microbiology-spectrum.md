@@ -2,9 +2,9 @@
 
 # Microbiology Spectrum
 
-> **Last verified**: 2026-12-26
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — facts read on 2026-12-26 from the DOAJ record, because the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26), with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — facts from the DOAJ record and from the publisher's pages, opened by hand and read on 2026-12-26 and 2026-12-27, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
 
 ---
@@ -23,7 +23,7 @@
 | **Author Guidelines** | https://journals.asm.org/submitting?journal=spectrum |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | *(pending)* |
-| **Stated scope** | Blank: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26) |
+| **Stated scope** | All basic, applied and clinical microbial sciences. Papers are judged on technical quality and use to the community, not on estimated impact; replications, negative results, contradicting datasets, descriptive datasets, methods and re-analyses are also considered ([source](https://journals.asm.org/journal/spectrum/scope), read 2026-12-26) |
 | **OpenAlex ID** | https://openalex.org/S2764766708 |
 
 ---
@@ -71,7 +71,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymous peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2165-0497), read 2026-12-26) |
-| **Transferable / Cascade?** | Blank: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26). The publisher has a page on transfers between its journals: https://journals.asm.org/transferring |
+| **Transferable / Cascade?** | Yes, into this journal: a research manuscript rejected by another ASM journal can move here through the link in the decision letter, and earlier reviews can speed up the decision. What happens to a paper that this journal rejects is not stated ([source](https://journals.asm.org/transferring), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
@@ -80,18 +80,17 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Blank: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26) |
+| **Has journal-specific AI policy?** | The publisher's rule for all ASM journals applies; no rule of the journal's own was found ([source](https://journals.asm.org/generative-ai), read 2026-12-27) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Blank: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26), so neither the journal's guidelines nor the publisher's AI policy could be read |
-| **AI help with writing** | Not known; the site refuses automated reading |
+| **Summary** | Publisher-wide (ASM): AI tools may be used only to improve the language, accessibility or quality of text that people wrote; content made entirely by an AI tool, without significant human contribution, is not allowed. AI use must be disclosed in the cover letter at submission. AI tools are not to be used for images, cover art, videos or schematics, and cannot be authors ([source](https://journals.asm.org/generative-ai), read 2026-12-27) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* |  |
+| Pre-submission | Yes | On recognized preprint archives; authors tell the journal at submission ([source](https://journals.asm.org/preprint-policy), read 2026-12-27) |
 | Under review | *(pending)* |  |
 | Post-acceptance (AAM) | Yes | Open access journal — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2165-0497), read 2026-12-26) |
 | Version of Record | Yes | Under CC BY — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2165-0497), read 2026-12-26) |
@@ -101,9 +100,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA, CC BY — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2165-0497), read 2026-12-26) |
-| **APC (if OA chosen)** | USD 2,500 — third-party (DOAJ, record updated 2026-09-17) ([source](https://doaj.org/api/search/journals/issn%3A2165-0497), read 2026-12-26) |
+| **APC (if OA chosen)** | USD 3,774, or USD 2,831 for members (2027 rates); brief reports USD 2,652, or USD 1,989 for members; none for commentaries, editorials, letters and Matters Arising ([source](https://journals.asm.org/publication-fees), read 2026-12-27) |
+| **Submission fee** | None ([source](https://journals.asm.org/journal/spectrum/faq), read 2026-12-27) |
 | **Read & Publish agreements** | *(pending)* |
-| **Other charges** | None — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2165-0497), read 2026-12-26) |
+| **Other charges** | Only for supplemental material, a flat USD 400, or USD 300 for members (2027 rates) ([source](https://journals.asm.org/publication-fees), read 2026-12-27) |
 | **Waiver / Discount** | A waiver policy exists: https://journals.asm.org/waivers — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2165-0497), read 2026-12-26) |
 
 ---
@@ -112,14 +112,14 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Blank: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26) |
-| **Word limit** | Not found: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26) |
+| **Article types accepted** | Research articles; resource reports; methods and protocols; brief reports; commentaries; editorials; letters to the editor; Matters Arising ([source](https://journals.asm.org/journal/spectrum/article-types), read 2026-12-27) |
+| **Word limit** | Research articles, resource reports, and methods and protocols 5,000 words, without materials and methods, references, tables and figure legends; brief reports 1,500; Matters Arising 1,200; commentaries 1,000; editorials and letters 500 ([source](https://journals.asm.org/journal/spectrum/article-types), read 2026-12-27) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | Not found: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26) |
+| **Abstract limit** | 250 words, plus an Importance section of 150 words; commentaries and editorials 150 words ([source](https://journals.asm.org/journal/spectrum/article-types), read 2026-12-27) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
-| **Data, materials and code** | Blank: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26) |
+| **Figure/Table limits** | Brief reports at most 2 figures; Matters Arising at most 2 tables; no number read for other types ([source](https://journals.asm.org/journal/spectrum/article-types), read 2026-12-27) |
+| **Data, materials and code** | New nucleotide and amino acid sequences and structures must be deposited in a suitable repository; a data availability paragraph is asked for at the end of the materials and methods ([source](https://journals.asm.org/availability-materials-and-data), read 2026-12-27) |
 | **Trial and review registration** | Blank: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26) |
 | **Reporting rules** | Blank: the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26) |
 
@@ -157,7 +157,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-26)** — the facts in this entry were read from DOAJ, Europe PMC and OpenAlex, and each cites its source; the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26), so limits, the AI rule and current policies of the journal itself are blank; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-26)** — the facts in this entry were read from DOAJ, Europe PMC and OpenAlex, and each cites its source; and from the publisher's pages, which refuse automated reading and were opened by hand; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -199,7 +199,7 @@
 | **IRB requirement strictness** | *(pending)* |
 | **Single-author acceptance** | *(pending)* |
 | **Independent scholar friendliness** | *(pending)* |
-| **Data transparency requirement** | *(pending)* |
+| **Data transparency requirement** | Required for new sequences and structures; a data availability paragraph is asked for in every manuscript ([source](https://journals.asm.org/availability-materials-and-data), read 2026-12-27) |
 | **OPSEC compatibility** | *(pending)* |
 
 ### Editorial Statements
@@ -240,4 +240,5 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | The publisher's pages, opened by hand on 2026-12-26 and 2026-12-27: scope, transfers, AI rule, preprints, 2027 fees, article types, length, abstract and data rules. The fee had been DOAJ's figure of USD 2,500. | @Zaious (AI-assisted) |
 | 2026-12-26 | New entry: facts from the DOAJ record, abbreviation from Europe PMC, topic counts and metrics from OpenAlex, each cited; the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26); the rest is pending. | @Zaious (AI-assisted) |

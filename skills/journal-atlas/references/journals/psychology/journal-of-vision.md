@@ -4,7 +4,7 @@
 
 # Journal of Vision
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Generally two reviewers; the pages for authors do not say whether names are hidden ([source](https://jov.arvojournals.org/page/for-authors), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes: the journal's pages for authors carry the society's AI policy for manuscripts ([source](https://jov.arvojournals.org/page/for-authors), read 2026-12-25) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Only a generative AI policy for ARVO annual meeting abstract submissions was found (it explicitly prohibits listing AI as an author and requires disclosure of AI-generated/edited text or image content, stating tool name/version/source and date of use), and this policy explicitly covers ARVO annual meeting abstracts; JOV's "ForAuthors" page lists a separate "ARVO Artificial Intelligence Policy" item, showing that the policy also applies to/is linked from the journal submission process, but that page (jov.arvojournals.org/ss/forauthors.aspx) returned 403 to WebFetch and the full journal-specific wording could not be read directly, so it could not be confirmed whether there are extra/different details at the JOV manuscript level. |
-| **Source URL** | https://www.arvo.org/uploads/files/general/Annual-Meeting/Abstracts/2026/2026-Abstract-Submission-Policies-Procedures.pdf |
+| **Summary** | Journal's own page: authors must disclose any text or imagery that generative AI produced or edited, in the acknowledgments or methods, with the tool's name, version, model and source and the date; an AI tool cannot be an author ([source](https://jov.arvojournals.org/page/for-authors), read 2026-12-25) |
+| **Source URL** | https://jov.arvojournals.org/page/for-authors |
 
 ### Preprint Policy
 
@@ -104,7 +104,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | USD 1,850 — third-party (OpenAlex; no figure was read on a page of the journal) |
+| **APC (if OA chosen)** | USD 1,950 for an accepted manuscript; USD 350 less when the corresponding author is a member of ARVO at acceptance; none for letters to the editor and replies to them ([source](https://jov.arvojournals.org/page/for-authors), read 2026-12-25) |
+| **Submission fee** | None ([source](https://jov.arvojournals.org/page/for-authors), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No page limit; two special formats are short: Point/CounterPoint 2 to 3 pages, Emerging Trends in Vision Science within 6 printed pages ([source](https://jov.arvojournals.org/page/for-authors), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | About 200 words ([source](https://jov.arvojournals.org/page/for-authors), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -215,10 +216,10 @@
 - https://www.arvo.org/uploads/files/general/Annual-Meeting/Abstracts/2026/2026-Abstract-Submission-Policies-Procedures.pdf
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: the Instructions for Authors / Terms and Conditions pages on jov.arvojournals.org could not be accessed (direct page read returned 403), and search engines also found no third-party source stating clearly whether JOV uses single-blind/double-blind/open review.
+- **peer_review.type**: the Instructions for Authors / Terms and Conditions pages on jov.arvojournals.org could not be accessed (direct page read returned 403), and search engines also found no third-party source stating clearly whether JOV uses single-blind/double-blind/open review. Read since, by hand: see the tables above and the Changelog.
 - **experiential.reviewer_culture**: the SciRev sample is extremely small (only about 2 reviews), the Muchong entry page has no review comments, no thread was found on Zhihu/fabiaoji, and a Reddit r/AskAcademia search for 'Journal of Vision' had no results — there is not enough specific, attributable first-hand description to support a subjective judgment on reviewer culture.
 - **positioning.framing_required**: the journal's recent (2024-2026) calls for papers (CFP) or special issue topic pages could not be obtained; searches returned only special issue information for other vision-related journals (IJCV, Vision, etc.), so it could not be confirmed whether JOV requires a specific narrative framing or has methods/topics it does not cover.
-- **ai_policy.summary (JOV-specific manuscript-level detail)**: both jov.arvojournals.org/ss/forauthors.aspx and the arvo.org publication ethics page returned 403 Forbidden to a direct page read, so it could only be confirmed that a generative AI policy at the ARVO annual meeting abstract level exists and is cited by JOV's ForAuthors page; the original manuscript-level policy text could not be read directly to verify whether it fully matches the abstract policy.
+- **ai_policy.summary (JOV-specific manuscript-level detail)**: both jov.arvojournals.org/ss/forauthors.aspx and the arvo.org publication ethics page returned 403 Forbidden to a direct page read, so it could only be confirmed that a generative AI policy at the ARVO annual meeting abstract level exists and is cited by JOV's ForAuthors page; the original manuscript-level policy text could not be read directly to verify whether it fully matches the abstract policy. Read since, by hand: see the tables above and the Changelog.
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 (Muchong) muchong.com — a journal entry page for Journal of Vision exists, but it has only basic publication information (ISSN, publication frequency, indexing databases), with no measured data such as review speed/acceptance rate/reviewer comments (0 relevant comments)
@@ -258,6 +259,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: fee, review, length, abstract and the AI rule for manuscripts; the fee had been a third party's figure. | @Zaious (AI-assisted) |
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

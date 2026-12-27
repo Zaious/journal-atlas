@@ -3,7 +3,7 @@
 
 # PLoS Biology
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -102,6 +102,7 @@
 |--------|--------|
 | **Model** | Full OA, CC BY licence, paid for by member institutions (Community Action Publishing) ([source 1](https://journals.plos.org/plosbiology/s/journal-information), read 2026-12-19; [source 2](https://journals.plos.org/plosbiology/s/submission-guidelines), read 2026-12-25) |
 | **APC (if OA chosen)** | USD 5,500 for a research article if the corresponding author's institution is not a member ([source](https://plos.org/publish/fees/), read 2026-12-19); nothing if it is, since the institution's membership covers the fee, and 25% off the non-member fee if coauthors' institutions are members ([source](https://journals.plos.org/plosbiology/s/submission-guidelines), read 2026-12-25) |
+| **Waiver / Discount** | Free for authors at institutions in Research4Life Group A and Group B countries who have no external funding; authors who can show financial need may apply for fee assistance, only at submission ([source](https://plos.org/fees/), read 2026-12-27) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -238,6 +239,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-27 and filled in: fee waivers. | @Zaious (AI-assisted) |
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from publisher (PLOS editorial process) + scirev (web search 2026-05) | @Zaious |
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > PLOS Biology et al. (MIT) | @cardinal |

@@ -2,9 +2,9 @@
 
 # Review of Research in Education
 
-> **Last verified**: 2026-12-25
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the society's page for the journal and its publications FAQ; pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the society's page for the journal and its publications FAQ, and from the journal's own page for authors, opened by hand and read on 2026-12-26; other pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | Annual volume, each on one topic ([source](https://www.aera.net/Publications/Journals/Review-of-Research-in-Education), read 2026-12-25) |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending: the page with the journal's calls refuses automated reading, 2026-12-25)* |
+| **Special issues?** | The page for authors links a call for papers for 2026, whose proposals were due on 30 September 2025; no later call is named there ([source](https://journals.sagepub.com/author-instructions/RRE), read 2026-12-26) |
 
 ---
 
@@ -80,7 +80,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Has journal-specific AI policy?** | None found on the journal's page for authors; the publisher's rule applies ([source](https://journals.sagepub.com/author-instructions/RRE), read 2026-12-26) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Sage): spelling, grammar and formatting help normally needs no disclosure; translation, coding, data analysis, literature synthesis and images made with AI should be disclosed on the title page and in the manuscript, with the tool, its purpose and the human checks; AI cannot be an author and must not fabricate data, sources or primary research images ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-22) |
@@ -101,6 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid (subscription with an open access option) ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **APC (if OA chosen)** | USD 3,640 if open access is chosen, 2026 price list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no charge for publishing by subscription ([source](https://www.aera.net/Publications/Publications-FAQs), read 2026-12-25) |
+| **Submission fee** | None: no fees to submit or publish ([source](https://journals.sagepub.com/author-instructions/RRE), read 2026-12-26) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -110,9 +111,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Analytic research reviews ([source](https://www.aera.net/Publications/Journals/Review-of-Research-in-Education), read 2026-12-25) |
-| **Word limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Word limit** | Not stated on the page for authors ([source](https://journals.sagepub.com/author-instructions/RRE), read 2026-12-26) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Abstract limit** | Not stated on the page for authors ([source](https://journals.sagepub.com/author-instructions/RRE), read 2026-12-26) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -151,7 +152,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the society's page for the journal and its publications FAQ, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the society's page for the journal and its publications FAQ, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -224,4 +225,5 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-26 and filled in: fees and the last call for proposals; the page states no length, abstract length or AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal and its publications FAQ, each cited. Pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |

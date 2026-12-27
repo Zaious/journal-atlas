@@ -3,7 +3,7 @@
 
 # PLoS ONE
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -101,7 +101,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Fully open access, CC BY licence ([source](https://journals.plos.org/plosone/s/journal-information), read 2026-12-19) |
-| **APC (if OA chosen)** | USD 2,477 (research articles and other types not priced separately; no year stated) ([source](https://plos.org/publish/fees/), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 2,477 for research articles and study protocols; lab protocols USD 1,536; registered report protocols USD 1,852 and the articles that follow USD 1,088 ([source](https://plos.org/fees/), read 2026-12-27) |
+| **Waiver / Discount** | Free for authors at institutions in Research4Life Group A countries who have no external funding; USD 940 for those in Group B; authors who can show financial need may apply for fee assistance, only at submission ([source](https://plos.org/fees/), read 2026-12-27) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -225,6 +226,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-27 and filled in: fee waivers and the fees of the other article types. | @Zaious (AI-assisted) |
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > PLOS ONE (MIT) | @cardinal |
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + venue_writing_styles.md + nature_science_style.md (MIT) | @cardinal |

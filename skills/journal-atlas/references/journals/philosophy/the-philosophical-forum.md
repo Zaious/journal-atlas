@@ -4,7 +4,7 @@
 
 # The Philosophical Forum
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the journal's page for authors; the publisher's rule applies ([source](https://onlinelibrary.wiley.com/page/journal/14679191/homepage/forauthors.html), read 2026-12-26) |
 | **Explicit permission gate?** | conditional (disclosure required; not journal-specific) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No Philosophical Forum-specific AI policy page could be located (its own forauthors.html could not be fetched directly, HTTP 402 on Wiley Online Library). Journal follows Wiley's publisher-wide Generative AI Guidelines: GenAI tools may not be listed as authors; any GenAI use in developing manuscript content must be disclosed transparently (Methods/disclosure/Acknowledgements); GenAI use to create/alter/manipulate original research data is prohibited; grammar/spelling tools are excluded from disclosure requirement. This is a publisher default, not confirmed as journal-tailored. Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
-| **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Summary** | Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
+| **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 
 ### Preprint Policy
 
@@ -114,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not stated on the page for authors ([source](https://onlinelibrary.wiley.com/page/journal/14679191/homepage/forauthors.html), read 2026-12-26) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not stated on the page for authors ([source](https://onlinelibrary.wiley.com/page/journal/14679191/homepage/forauthors.html), read 2026-12-26) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -200,7 +200,7 @@
 - https://www.wiley.com/en-us/The+Philosophical+Forum-p-14679191
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific page)**: Journal's own forauthors.html page could not be fetched directly (Wiley Online Library returned HTTP 402 Payment Required); only search-snippet-level confirmation of double-blind review was obtainable, and no journal-tailored AI addendum (vs. Wiley's generic publisher policy) was found.
+- **ai_policy (journal-specific page)**: Journal's own forauthors.html page could not be fetched directly (Wiley Online Library returned HTTP 402 Payment Required); only search-snippet-level confirmation of double-blind review was obtainable, and no journal-tailored AI addendum (vs. Wiley's generic publisher policy) was found. Read since, by hand: see the tables above and the Changelog.
 - **experiential.reviewer_culture**: No first-hand account in English or Chinese sources (SciRev, muchong, zhihu, Reddit) discussing this specific journal's reviewer tone/culture was found - left null rather than inferring from generic philosophy-journal stereotypes.
 - **experiential.review_time_months / desk_reject_pct / acceptance_note**: Only source is a single undated secondary guidebook page (Smith College) with no visible publication date, not corroborated by SciRev (0 reviews) or any forum discussion in either language; numbers may predate the 2022 editorial change and should be treated as low-confidence.
 - **positioning.accepts_now (concrete recent titles)**: Wiley's table-of-contents/list-of-issues page (onlinelibrary.wiley.com/loi/14679191) and journal homepage returned HTTP 402/403 on direct fetch, so no verified list of actual 2024-2026 published article titles or an active special-issue CFP could be confirmed - positioning is based on aims-and-scope/editor statements only.
@@ -243,6 +243,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-26 and filled in: the page states no length, abstract length or AI rule; the publisher's rule is now cited from its own page. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

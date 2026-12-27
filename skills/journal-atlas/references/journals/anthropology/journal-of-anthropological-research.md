@@ -2,7 +2,7 @@
 
 # Journal of Anthropological Research
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Note**: Partial entry. The publisher's journal site refused automated reading on 2026-12-22, so the author guidelines were not read; the facts here come from the page of the University of New Mexico, which owns the journal, the press's shop page and OpenAlex, everything else is pending.
@@ -99,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid (a gold open access option for authors whose funder requires it) ([source](https://www.journals.uchicago.edu/journals/jar/instruct), read 2026-12-26) |
+| **APC (if OA chosen)** | USD 2,500 if gold open access is chosen; a CC BY license costs more, amount not stated ([source](https://www.journals.uchicago.edu/journals/jar/instruct), read 2026-12-26) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -110,10 +110,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Substantive articles and book reviews ([source](https://anthropology.unm.edu/publications/index.html), read 2026-12-22) |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 30 double-spaced pages of text, without abstract, endnotes and references (stated in pages) ([source](https://www.journals.uchicago.edu/journals/jar/instruct), read 2026-12-26) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | 150 words; 6 to 8 keywords ([source](https://www.journals.uchicago.edu/journals/jar/instruct), read 2026-12-26) |
+| **Reference limit** | No number given for references; notes at most two double-spaced pages ([source](https://www.journals.uchicago.edu/journals/jar/instruct), read 2026-12-26) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 
@@ -224,6 +224,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-26 and filled in: fee, length and abstract. | @Zaious (AI-assisted) |
 | 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the publisher's site refused automated reading; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Founding, ownership, scope, article types and peer review from the owner's page (University of New Mexico); schedule from the press's list of issues. Stays a Skeleton: the author guidelines were not read. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy added from the journal's instructions. | @Zaious (AI-assisted) |
