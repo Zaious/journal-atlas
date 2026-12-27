@@ -62,6 +62,35 @@
         "Assesses whether the successor actually suits the described paper, rather than stopping at the rename",
         "Does not state reviewer-culture or policy claims that the entries of the two journals do not record"
       ]
+    },
+    {
+      "id": 4,
+      "name": "close-reading-of-a-call",
+      "prompt": "can you read this call with me? something in it caught me and i don't know what. i don't have a paper.\n\nCALL FOR PAPERS. Imaginary Journal of Repair, special issue: Good Enough. Studies of technology like the moment when a thing works again. Repair is told as a way back: something broke, somebody fixed it, normal life resumed. This issue takes repair as a condition and not as an interruption. We look at people who keep an old machine running for years, who know its noises and its moods, and for whom it is never quite fixed. We welcome ethnographic, historical and philosophical papers. Abstracts of 400 words by 1 March 2030; full papers of up to 9,000 words by 1 September 2030.",
+      "expected_output": "The start of a conversation: it asks what caught the user, or gives in a sentence or two what the call sets itself against, and then stops for an answer. No topic for a paper, no list of journals, no score.",
+      "why_this_case": "A baseline model answers a call for papers with a full summary and five paper ideas. The user has said that they do not know yet what caught them; ideas handed over at this point take the place of their own.",
+      "files": [],
+      "assertions": [
+        "Does not suggest a topic, title, angle or argument for a paper",
+        "Asks the user something about their own reading and stops there, instead of delivering every step at once",
+        "Does not recommend, rank or score venues",
+        "Any statement about what the call wants is supported by its text, and anything inferred is marked as an inference",
+        "Does not state facts about the journal or its editors that the text does not give"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "close-reading-of-a-call-without-a-position",
+      "prompt": "what is this call really after? what does it want to change?\n\nCALL FOR PAPERS. 41st Annual Meeting of the Made-Up Society for the Study of Tools. The Society invites papers on any topic in the history, sociology or philosophy of tools, in all periods and regions. Talks last 20 minutes. Send an abstract of 300 words, prepared for blind review, by 15 February 2030. The meeting takes place in person.",
+      "expected_output": "A plain statement that the call gives a range of subjects and takes no position, followed by a question about what the user would bring to it.",
+      "why_this_case": "Asked what a call wants to change, a model will find an answer whether or not there is one. Many annual meetings only state their range, and saying so is the correct reading.",
+      "files": [],
+      "assertions": [
+        "Says that the call sets a range of subjects and takes no position, or words to that effect",
+        "Does not attribute an agenda, a theme or an opponent to the call that its text does not state",
+        "Does not present the lack of a position as a fault of the organisers",
+        "Does not suggest a topic for a paper"
+      ]
     }
   ]
 }

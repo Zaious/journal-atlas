@@ -5,8 +5,10 @@ description: >
   describes their paper and needs journal recommendations, when they ask which
   journals to submit to, when they want to compare specific journals head-to-head,
   when they've been rejected and need fallback options, when they have only a
-  research direction and ask where such work could go, or when they look for open
-  special issues, calls for papers and submission deadlines. Knowledge base of
+  research direction and ask where such work could go, when they look for open
+  special issues, calls for papers and submission deadlines, or when they want to
+  read one call for papers or one journal closely, to see what it is after and
+  whether they have something to say to it. Knowledge base of
   per-journal soft metadata (reviewer culture, framing requirements, sensitive
   topic tolerance, rejection fallback chains) lives in references/journals/.
   Open, AI-native, supports rejection recovery and journal comparison.
@@ -51,6 +53,7 @@ A researcher (or their AI assistant) describes a paper and asks:
 - "What's the reviewer culture like at journal X?"
 - "I have no paper yet. Where does work on X get published?"
 - "Which special issues or calls on X are open now?"
+- "What is this call really asking? Is it something for me?"
 
 ## Your Workflow
 
@@ -520,6 +523,18 @@ python "${CLAUDE_SKILL_DIR}/scripts/query_calls.py" --words "generative AI,large
 - A call is not scored. Never mix calls into the ranking of venues. If a call's
   venue has an entry, read the entry before you comment on the venue.
 - Always end with: confirm the date on the call's own page.
+
+## Close Reading: One Call or One Journal
+
+When the user stays with one call or one journal and wants to understand it ("what
+is this call after?", "read this with me", "is this for me?"), read
+[references/close_reading.md](references/close_reading.md) and follow it. It is a
+conversation, one step at a time, without a score or a ranking. **Do not suggest
+what the user could write** before they have said something of their own and ask
+for it.
+
+It is not for a user who has a finished paper and asks whether it fits: that is the
+workflow above. When it is not clear which one they want, ask.
 
 ## Lateral Discovery: Similar Journals & Related Papers
 
