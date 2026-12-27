@@ -147,7 +147,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Reviewer Pool Characteristics (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -176,7 +176,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source)*
+- Four interviews with authors, chosen and published by the journal itself, so they show the good cases. One team waited about two months for the first reviews and six months to the final version ([source](https://elifesciences.org/inside-elife/036d99a7/publishing-with-elife-an-open-conversation-without-the-threat-of-rejection), read 2026-12-28). Another liked that the reviewers agreed on their comments among themselves and that experiments out of its reach were not required, and found the rating terms hard to understand at first ([source](https://elifesciences.org/inside-elife/eba5f10f/publishing-with-elife-more-a-process-of-a-collaboration-than-an-exam-you-need-to-pass), read 2026-12-28). A third found the review as strict as elsewhere, over several rounds, without pressure to add data beyond the scope of the study ([source](https://elifesciences.org/inside-elife/021e080c/publishing-with-elife-the-future-of-science-lies-in-greater-transparency), read 2026-12-28). A fourth, who came after three rounds at another journal, found the editors quick to answer ([source](https://elifesciences.org/inside-elife/96648f88/publishing-with-elife-exactly-what-our-study-needed), read 2026-12-28).
 
 ### Sensitive Topics
 
@@ -230,3 +230,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA". | @Zaious (AI-assisted) |
 | 2026-12-25 | Fee waiver added from the author instructions. | @Zaious (AI-assisted) |
+| 2026-12-28 | Authors' public accounts of the review added, each with its year and source. | @Zaious (AI-assisted) |

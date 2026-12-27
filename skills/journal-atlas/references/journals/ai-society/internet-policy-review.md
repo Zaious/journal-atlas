@@ -155,7 +155,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -202,6 +202,14 @@
 | **Data transparency requirement** | *(pending)* |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-12-23 | The editorial team (the journal's account) | Editorial | In a year-end post: some authors are still waiting for reviews, the next editorial step or an answer to an email. The team hopes to bring the editorial process back to normal in 2027 and is back at work on 4 January 2027. | https://bsky.app/profile/policyr.bsky.social/post/3n5dd5g3m5c22 (read 2026-12-28) | Current |
+
 ---
 
 ## Strategic Notes
@@ -238,3 +246,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | The pause for op-eds is given with both its dates. | @Zaious (AI-assisted) |
+| 2026-12-28 | Public statements of the editors added, each with its date, status and source. | @Zaious (AI-assisted) |

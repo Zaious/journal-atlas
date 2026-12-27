@@ -153,7 +153,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Reviewer Pool Characteristics (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -182,7 +182,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source)*
+- One author's account from 2014 (social psychology): one editor and one reviewer, two rounds of revision, comments the author calls fair, mostly asking for more literature and some more statistics; less than 50 days from acceptance to publication ([source](https://berkeleysciencereview.com/article/2014/01/29/i-went-open-access-the-story-so-far), read 2026-12-28).
 
 ### Sensitive Topics
 
@@ -238,3 +238,4 @@
 | 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule corrected: the page also asks for disclosure of AI use, which this entry had left out. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Authors' public accounts of the review added, each with its year and source. | @Zaious (AI-assisted) |

@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages, its page on Taiwan's open access platform TOAJ) and the official HSSRC lists of core journals, and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages, its page on Taiwan's open access platform TOAJ) and the official HSSRC lists of core journals, and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -192,6 +192,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2023-04-19 | The editor-in-chief at the time | Interview | At a meeting of journal editors with doctoral students, as the university reports it: the editors send the paper out for double-anonymous review, and if both reviewers pass it, the editorial board meets to decide whether it is published. | https://www.nccu.edu.tw/p/406-1000-14046,r17.php?Lang=zh-tw (read 2026-12-28) | Current (whether the editor has changed since was not checked) |
+
 ---
 
 ## Strategic Notes
@@ -228,3 +236,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | Corrected: the submission rules have not been read, so the entry no longer says that the pages do not mention AI. | @Zaious (AI-assisted) |
 | 2026-12-25 | Article processing charge: the journal's page on TOAJ states that none is taken; before, the entry said only that none was described. | @Zaious (AI-assisted) |
+| 2026-12-28 | Public statements of the editors added, each with its date, status and source. | @Zaious (AI-assisted) |
