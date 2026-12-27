@@ -2,7 +2,7 @@
 
 # Psychological Methods
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Every filled row is OpenAlex, Crossref, submission-system or library-consortium data; the journal's and the publisher's pages on apa.org answered only with a security check on 2026-12-22, so they were not read and every other row is pending.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Masked review is optional; authors who want it must ask for it when they submit ([source](https://www.apa.org/pubs/journals/met/submit), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -101,7 +101,7 @@
 | **Model** | Hybrid — third-party (title list of the Jisc and Chest offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | Australia and New Zealand: under the CAUL agreement, corresponding authors at participating institutions pay nothing in APA's hybrid journals for articles accepted after 1 January 2027 — third-party (CAUL library guide; its title list was not opened) ([source](https://caul.libguides.com/read-and-publish/APA), read 2026-12-22). UK: the Jisc agreement listed this journal and ran to 31 July 2026; whether it was renewed was not found — third-party (offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
-| **Submission fee** | *(pending)* |
+| **Submission fee** | None ([source](https://www.apa.org/pubs/journals/met/submit), read 2026-12-25) |
 
 ---
 
@@ -110,12 +110,12 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Generally at most 50 double-spaced pages with references, tables, figures and appendixes (stated in pages); longer papers only for an exceptional contribution ([source](https://www.apa.org/pubs/journals/met/submit), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 250 words; the journal asks for two abstracts ([source](https://www.apa.org/pubs/journals/met/submit), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
+| **Figure/Table limits** | No number given; color figures are charged: USD 900 for the first, USD 600 for the second, USD 450 for each further one ([source](https://www.apa.org/pubs/journals/met/submit), read 2026-12-25) |
 
 ---
 
@@ -224,6 +224,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: review, submission fee, length, abstract and color figures. | @Zaious (AI-assisted) |
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): structural data from OpenAlex only; the APA pages answered with a security check and were not read, so submission facts are pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024); open access model from the same document. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy added from the journal's submission page. | @Zaious (AI-assisted) |

@@ -2,9 +2,9 @@
 
 # Computers and Education: Artificial Intelligence
 
-> **Last verified**: 2026-12-25
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's AI policy and price list; pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's AI policy and price list, and from the journal's own page for authors, opened by hand and read on 2026-12-25; other pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending: the page with the journal's calls refuses automated reading, 2026-12-25)* |
+| **Special issues?** | 1 open call: Visible AI in Education: Designing Traceable, Legible, and Accountable AI Participation in Learning (papers due 31 March 2027) ([source](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence), read 2026-12-25) |
 
 ---
 
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Type** | Double-anonymized; an editor screen, then typically at least two reviewers ([source](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence/publish/guide-for-authors), read 2026-12-25) |
 | **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -79,7 +79,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Has journal-specific AI policy?** | Yes: the guide lets authors use AI tools in support, never in place of their own critical thinking, and asks for a declaration at the end of the manuscript when it is first submitted ([source](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence/publish/guide-for-authors), read 2026-12-25) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
@@ -108,10 +108,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
-| **Word limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Article types accepted** | Research papers; review papers; position papers, which argue an opinion, idea or framework and need no data ([source](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence/publish/guide-for-authors), read 2026-12-25) |
+| **Word limit** | Not stated in the guide ([source](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence/publish/guide-for-authors), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Abstract limit** | 250 words; highlights of 3 to 5 points, at most 85 characters each ([source](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence/publish/guide-for-authors), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -150,7 +150,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy and price list, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy and price list, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -223,5 +223,6 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: review, article types, abstract, calls and the AI declaration; the guide gives no word limit. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |

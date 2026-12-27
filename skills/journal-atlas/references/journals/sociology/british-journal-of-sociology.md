@@ -4,7 +4,7 @@
 
 # The British Journal of Sociology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -82,10 +82,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No journal-specific text found. The guidelines copy dated 2022-08-02 predates generative-AI policies and has no AI wording (the only "AI" hits are appendix labels). The live guidelines page could not be read. The Wiley publisher-wide guidance applies |
+| **Has journal-specific AI policy?** | Yes: the journal's guidelines have a paragraph on disclosing AI ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html), read 2026-12-26) |
 | **Explicit permission gate?** | No gate found. Disclosure is required |
 | **Leniency (1-5)** | 3 (allowed with disclosure; same rubric as other entries in this corpus) |
-| **Summary** | Wiley guidance (copy dated 2026-05-18): Wiley "welcomes the thoughtful use" of AI technology; authors must disclose AI use when submitting to a Wiley journal and keep documentation of the purpose and how they verified the output; authors stay accountable; reviewers and editors must not upload submitted manuscripts into AI tools; authors with human-subject data should consult their IRB before putting participant data into third-party AI services |
+| **Summary** | Journal's own: authors who used AI tools to develop any portion of the manuscript must describe that use in detail in the methods section ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html), read 2026-12-26). Wiley guidance (copy dated 2026-05-18): Wiley "welcomes the thoughtful use" of AI technology; authors must disclose AI use when submitting to a Wiley journal and keep documentation of the purpose and how they verified the output; authors stay accountable; reviewers and editors must not upload submitted manuscripts into AI tools; authors with human-subject data should consult their IRB before putting participant data into third-party AI services |
 | **Source URL** | https://web.archive.org/web/20260518152858/https://www.wiley.com/en-us/publish/article/ai-guidelines/ (Wiley guidance, copy dated 2026-05-18) |
 
 ### Preprint Policy
@@ -245,7 +245,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Independent scholar friendliness** | Blank. The title page asks for authors' affiliations and email addresses; no independent-scholar rule found (guidelines copy dated 2022-08-02). Authors must name at least three potential assessors with positions, which may be harder without an institutional network (same copy; an inference, not a stated barrier) |
 | **Data transparency requirement** | The journal has adopted Wiley's "Expect" data-sharing policy: authors reporting original data are expected to archive it in a public repository where appropriate, must give a data availability statement, and are not required to share data to publish (guidelines copy dated 2022-08-02, https://web.archive.org/web/20220802160239/https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html) |
 | **OPSEC compatibility** | Double-blind: authors anonymise the manuscript and supply a separate title page (guidelines copy dated 2022-08-02). Preprint posting is allowed, yet the same page asks that submitted papers not appear on websites (see Preprint Policy) |
-| **AI use** | See AI Policy: Wiley guidance requires disclosure of AI use at submission (copy dated 2026-05-18); no journal-specific text found |
+| **AI use** | Tools that developed any portion of the manuscript must be described in the methods section ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html), read 2026-12-26) |
 | **Open access and cost** | Hybrid; no submission fee stated; APC USD 4,230; see Open Access |
 | **Authorship** | Authors must meet substantial-contribution, drafting and final-approval criteria and agree to be accountable; others go in the acknowledgments (guidelines copy dated 2022-08-02) |
 
@@ -405,6 +405,7 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | The journal's current guidelines, opened by hand on 2026-12-26, have a rule on AI; until now only a copy of 2022 had been read. | @Zaious (AI-assisted) |
 | 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (first-person count scope stated as abstract-only) | @Zaious |

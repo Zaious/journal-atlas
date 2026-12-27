@@ -4,7 +4,7 @@
 
 # Journal of Psychosocial Nursing and Mental Health Services
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -103,8 +103,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid: no charge for publishing by subscription, a charge for open access ([source](https://journals.healio.com/journal/jpn/information-for-authors), read 2026-12-27) |
+| **APC (if OA chosen)** | USD 2,000 if open access is chosen ([source](https://journals.healio.com/journal/jpn/information-for-authors), read 2026-12-27) |
+| **Submission fee** | None ([source](https://journals.healio.com/journal/jpn/information-for-authors), read 2026-12-27) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,10 +114,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Research articles; review articles; psychopharmacology; policy; brief reports; guest editorials and commentaries; letters ([source](https://journals.healio.com/journal/jpn/information-for-authors), read 2026-12-27) |
+| **Word limit** | Research articles 3,500 words; review articles 4,000; policy 3,000; brief reports 2,500; psychopharmacology 1,250; guest editorials and commentaries 1,000; letters 500; title page, abstract, references and captions are not counted ([source](https://journals.healio.com/journal/jpn/information-for-authors), read 2026-12-27) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words, structured (purpose, method, results, conclusions or implications) ([source](https://journals.healio.com/journal/jpn/information-for-authors), read 2026-12-27) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -263,6 +264,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-27 and filled in: fees, article types, length and abstract. | @Zaious (AI-assisted) |
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

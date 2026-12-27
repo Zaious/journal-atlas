@@ -2,7 +2,7 @@
 
 # PLOS Medicine
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -100,10 +100,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA, CC BY, paid for by member institutions (Community Action Publishing) ([source 1](https://journals.plos.org/plosmedicine/s/licenses-and-copyright); [source 2](https://journals.plos.org/plosmedicine/s/submission-guidelines), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 5,500 for a research article if the corresponding author's institution is not a member; nothing if it is ([source 1](https://plos.org/fees/); [source 2](https://journals.plos.org/plosmedicine/s/submission-guidelines), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 6,460 for a research article if the corresponding author's institution is not a member ([source](https://plos.org/fees/), read 2026-12-27); nothing if it is ([source](https://journals.plos.org/plosmedicine/s/submission-guidelines), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
-| **Waiver / Discount** | Free for authors in the qualifying countries of Research4Life who have no external funding; fee assistance can be requested ([source](https://plos.org/fees/), read 2026-12-22) |
+| **Waiver / Discount** | Free for authors at institutions in Research4Life Group A and Group B countries who have no external funding; authors who can show financial need may apply for fee assistance, only at submission ([source](https://plos.org/fees/), read 2026-12-27) |
 
 ---
 
@@ -237,4 +237,5 @@ Concise, without jargon, and understandable outside the specialty; an author sum
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | The fee for a research article is USD 6,460 on the fees page read on 2026-12-27; the entry had USD 5,500. Fee waivers by country group filled in. | @Zaious (AI-assisted) |
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

@@ -4,7 +4,7 @@
 
 # Technology, Mind, and Behavior
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | peer-reviewed; neither the official page nor the journal's own page clearly states a double-blind or open review system, so the specific level of anonymity cannot be confirmed |
+| **Type** | Double-anonymous: reviewers do not know who the authors are, and authors do not learn who reviewed ([source](https://www.apa.org/pubs/journals/tmb/submit), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -113,10 +113,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Feature articles; brief reports; rapid communications; registered reports; commentaries; replies; methodological innovations ([source](https://www.apa.org/pubs/journals/tmb/submit), read 2026-12-25) |
+| **Word limit** | Research articles, called feature articles, 4,000 to 8,000 words; methodological innovations 5,000 to 10,000; brief reports 3,000 to 5,000; registered reports 1,500 to 8,000; rapid communications, commentaries and replies 1,500 to 2,500; title page, abstract, references, tables and captions are not counted ([source](https://www.apa.org/pubs/journals/tmb/submit), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 250 words ([source](https://www.apa.org/pubs/journals/tmb/submit), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -217,7 +217,7 @@ Founding editor Danielle McNamara, in her outgoing editorial (Winter 2026 issue,
 - https://www.apa.org/pubs/journals/tmb/special-collections
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: The official journal page and the apaopen.org submission guidelines page could not be accessed directly because of 403, and the search results gave no explicit double-blind/open label; it is known only that the process is 'led by an action editor, reviewers comment, authors revise back and forth'
+- **peer_review.type**: The official journal page and the apaopen.org submission guidelines page could not be accessed directly because of 403, and the search results gave no explicit double-blind/open label; it is known only that the process is 'led by an action editor, reviewers comment, authors revise back and forth' Read since, by hand: see the tables above and the Changelog.
 - **preprint.allowed**: No explicit preprint policy page from the journal or APA for this journal was found (the apaopen.org submission page returned 403 and could not be read), and the search results do not mention it
 - **experiential.review_time_months**: Third-party aggregator sites (journalseeker/askbisht) give 'an average of 30 weeks' from submission to publication, but this is aggregator data, not a first-hand source from the journal/SciRev/forums, so it is not accepted and is left blank; no separate SciRev page for this journal was found
 - **experiential.desk_reject_pct**: No first-hand or forum source mentions a rejection rate or the proportion of outright rejections
@@ -261,6 +261,7 @@ Founding editor Danielle McNamara, in her outgoing editorial (Winter 2026 issue,
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: review, article types, length and abstract. | @Zaious (AI-assisted) |
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

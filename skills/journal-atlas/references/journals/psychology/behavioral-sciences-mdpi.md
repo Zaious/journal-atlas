@@ -4,7 +4,7 @@
 
 # Behavioral Sciences (MDPI)
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | The journal's instructions carry the publisher's rule on generative AI ([source](https://www.mdpi.com/journal/behavsci/instructions), read 2026-12-25) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is MDPI's general publisher-level policy, not a page specific to the journal Behavioral Sciences (the journal's Instructions for Authors page could not be fetched directly because of a 403, so applicability is presumed from the publisher announcement). Facts: LLMs/GenAI may not be listed as authors; if used to generate text, data, figures or study design, or for data collection/analysis/interpretation, this must be declared at submission, with the tool disclosed in Acknowledgments and the use detailed in Materials and Methods; basic language polishing (grammar/punctuation/formatting) is exempt from disclosure. Use is allowed but transparent disclosure is required = a conditional gate, neither a total ban nor fully open, hence rated 3/5. |
-| **Source URL** | https://www.mdpi.com/about/announcements/5687 |
+| **Summary** | The journal's instructions carry the publisher's rule (MDPI): authors must disclose generative AI used to create text, data or graphics, or to help with study design or with collecting, analysing or interpreting data, naming the tool, its version and the purpose. Superficial editing of grammar, spelling, punctuation and formatting needs no declaration; AI tools cannot be authors ([source](https://www.mdpi.com/journal/behavsci/instructions), read 2026-12-25) |
+| **Source URL** | https://www.mdpi.com/journal/behavsci/instructions |
 
 ### Preprint Policy
 
@@ -113,10 +113,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Articles; reviews, scoping reviews included ([source](https://www.mdpi.com/journal/behavsci/instructions), read 2026-12-25) |
+| **Word limit** | No length limit is set, provided the text is concise and complete ([source](https://www.mdpi.com/journal/behavsci/instructions), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | About 200 words, one paragraph that follows background, methods, results and conclusion without headings ([source](https://www.mdpi.com/journal/behavsci/instructions), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -221,8 +221,8 @@
 - https://zhuanlan.zhihu.com/p/1952317985395042160
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: Only MDPI's publisher-level general statement (single-blind + optional open review) was obtained; the journal Behavioral Sciences' own Instructions for Authors page could not be fetched directly to confirm whether the journal has an exception (mdpi.com returned 403 to a direct page read).
-- **ai_policy**: Likewise, because mdpi.com/ethics and mdpi.com/journal/behavsci/instructions both returned 403 and the journal-specific page could not be fetched directly, the policy can only be presumed from MDPI's 2024 publisher announcement (announcements/5687), not confirmed journal by journal.
+- **peer_review.type**: Only MDPI's publisher-level general statement (single-blind + optional open review) was obtained; the journal Behavioral Sciences' own Instructions for Authors page could not be fetched directly to confirm whether the journal has an exception (mdpi.com returned 403 to a direct page read). Read since, by hand: see the tables above and the Changelog.
+- **ai_policy**: Likewise, because mdpi.com/ethics and mdpi.com/journal/behavsci/instructions both returned 403 and the journal-specific page could not be fetched directly, the policy can only be presumed from MDPI's 2024 publisher announcement (announcements/5687), not confirmed journal by journal. Read since, by hand: see the tables above and the Changelog.
 - **experiential.desk_reject_pct**: No entry specific to Behavioral Sciences (MDPI, ISSN 2076-328X) was found on SciRev (only similarly named but different journals such as Behavioral Sciences and the Law and Behavioral Neuroscience, not this one), so no quantitative desk-reject percentage can be given; there is only anecdotal evidence from individual cases on 小木蟲 (Muchong).
 - **experiential.reviewer_culture**: No concrete first-hand description of this journal's reviewer style (strictness/friendliness/political leaning, etc.) was found on 小木蟲 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia; the Reddit search (reddit AskAcademia "Behavioral Sciences" MDPI) had zero results, so left blank to avoid fabrication.
 
@@ -264,6 +264,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: article types, length, abstract and the AI rule in the journal's own instructions. | @Zaious (AI-assisted) |
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

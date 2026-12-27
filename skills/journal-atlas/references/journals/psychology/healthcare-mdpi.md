@@ -4,7 +4,7 @@
 
 # Healthcare (MDPI)
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | The journal's instructions carry the publisher's rule on generative AI ([source](https://www.mdpi.com/journal/healthcare/instructions), read 2026-12-25) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No Healthcare-journal-specific AI page was reachable this session (instructions page returned 403), so this reflects MDPI's publisher-wide policy applied by inference. FACT: MDPI's updated guidelines state LLM tools (e.g. ChatGPT) do not meet authorship criteria and cannot be listed as authors. FACT: if generative AI is used to generate any part of the manuscript, authors must disclose this in Acknowledgments and give a detailed explanation in Materials & Methods. FACT: authors remain fully responsible for originality/validity/integrity of AI-assisted content. Use is permitted subject to mandatory disclosure (not banned, not unrestricted), hence 'conditional' gate and mid-range leniency. |
-| **Source URL** | https://www.mdpi.com/about/announcements/5687 |
+| **Summary** | The journal's instructions carry the publisher's rule (MDPI): authors must disclose generative AI used to create text, data or graphics, or to help with study design or with collecting, analysing or interpreting data, naming the tool, its version and the purpose. Superficial editing of grammar, spelling, punctuation and formatting needs no declaration; AI tools cannot be authors ([source](https://www.mdpi.com/journal/healthcare/instructions), read 2026-12-25) |
+| **Source URL** | https://www.mdpi.com/journal/healthcare/instructions |
 
 ### Preprint Policy
 
@@ -113,10 +113,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Articles; reviews: narrative, scoping, systematic, umbrella and mixed-methods ([source](https://www.mdpi.com/journal/healthcare/instructions), read 2026-12-25) |
+| **Word limit** | Not stated in the instructions ([source](https://www.mdpi.com/journal/healthcare/instructions), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | About 250 words, structured (background and objectives, methods, results, conclusions), for research articles and systematic reviews ([source](https://www.mdpi.com/journal/healthcare/instructions), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -218,10 +218,10 @@ Sparse, mixed, low-confidence. fabiaoji.com aggregator describes reviewers givin
 - https://zhuanlan.zhihu.com/p/671079290 (第一次尝试MDPI的经历, first-hand Zhihu account)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate/source**: No Healthcare-journal-specific AI-use page was reachable (mdpi.com/journal/healthcare/instructions returned HTTP 403 to WebFetch and the browser tool was unavailable this session); answer given is MDPI publisher-wide policy applied by inference, not a journal-verified page.
+- **ai_policy.gate/source**: No Healthcare-journal-specific AI-use page was reachable (mdpi.com/journal/healthcare/instructions returned HTTP 403 to WebFetch and the browser tool was unavailable this session); answer given is MDPI publisher-wide policy applied by inference, not a journal-verified page. Read since, by hand: see the tables above and the Changelog.
 - **experiential.desk_reject_pct**: No SciRev entry exists for 'Healthcare' (MDPI) (direct scirev.org URL attempt returned 404, no search hits), and no forum post gave a numeric desk-reject percentage specific to this journal — only anecdotal individual outcomes were found.
 - **experiential.review_time_months (precise current figure)**: The most journal-specific number (20 days to first decision) is from a 2018 MDPI self-published editorial note, now 7+ years old; the more recent Zhihu-cited figures (20.3 days, 27-36 days to acceptance) are secondhand/aggregator claims without a traceable primary source, so no current, verified figure could be confirmed.
-- **peer_review.type (Healthcare-specific confirmation)**: Confirmed only via general MDPI editorial-process page and secondary summaries; Healthcare's own instructions-for-authors page (which would state this explicitly for the journal) was not directly fetchable (403 error), and the Browser tool was unavailable this session to work around it.
+- **peer_review.type (Healthcare-specific confirmation)**: Confirmed only via general MDPI editorial-process page and secondary summaries; Healthcare's own instructions-for-authors page (which would state this explicitly for the journal) was not directly fetchable (403 error), and the Browser tool was unavailable this session to work around it. Read since, by hand: see the tables above and the Changelog.
 - **cross_language: Reddit r/AskAcademia**: No relevant thread found via WebSearch (site:reddit.com query returned zero relevant results) — genuinely 0 results, not an omission.
 
 **Cross-language checks performed (mandatory per methodology):**
@@ -262,6 +262,7 @@ Sparse, mixed, low-confidence. fabiaoji.com aggregator describes reviewers givin
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: article types, abstract and the AI rule in the journal's own instructions, which state no length. | @Zaious (AI-assisted) |
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

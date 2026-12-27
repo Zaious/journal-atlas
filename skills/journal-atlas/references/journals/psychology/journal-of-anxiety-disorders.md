@@ -4,7 +4,7 @@
 
 # Journal of Anxiety Disorders
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -113,13 +113,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Original research; reviews, meta-analyses and theoretical papers ([source](https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/publish/guide-for-authors), read 2026-12-25) |
+| **Word limit** | Original research 6,000 words of main text; reviews, meta-analyses and theoretical papers 8,000; cover page, abstract and references are not counted; longer papers only with a strong reason that the editors approve beforehand ([source](https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/publish/guide-for-authors), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 250 words ([source](https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/publish/guide-for-authors), read 2026-12-25) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
+| **Figure/Table limits** | At most 5 tables and 5 figures ([source](https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/publish/guide-for-authors), read 2026-12-25) |
 
 ---
 
@@ -259,6 +259,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: article types, length, abstract, tables and figures. | @Zaious (AI-assisted) |
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

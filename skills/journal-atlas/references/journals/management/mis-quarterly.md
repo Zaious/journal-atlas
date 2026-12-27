@@ -2,7 +2,7 @@
 
 # MIS Quarterly
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -80,11 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | None found on the pages read ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-27) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Not verified in full: the guidelines, policies, review-process and FAQ pages carry no author rule on AI, but the Research Transparency template that authors must upload could not be opened (403), so whether it asks about AI is unknown. This is not a finding that the journal has no AI rule ([source 1](https://misq.umn.edu/pages/publication_policies); [source 2](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
-| **AI help with writing** | Not known; part of the rules could not be read ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
+| **Summary** | The journal's guidelines, policies, review-process and FAQ pages do not mention AI use by authors ([source 1](https://misq.umn.edu/pages/publication_policies); [source 2](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22), and neither does the research transparency form that authors upload, in its version of 6 September 2023 ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-27). This is not a finding that AI use is allowed |
 | **Source URL** | https://misq.umn.edu/pages/publication_policies |
 
 ### Preprint Policy
@@ -234,6 +233,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | The research transparency form was opened by hand on 2026-12-27: one page, version of 6 September 2023, no question about AI. | @Zaious (AI-assisted) |
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Research transparency requirement and supplementary material filled from the June 2021 editorial that introduced the policy (University of Warwick repository copy). | AI-assisted (maintainer-directed) |

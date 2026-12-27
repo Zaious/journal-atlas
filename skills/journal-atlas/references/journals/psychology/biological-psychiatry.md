@@ -4,7 +4,7 @@
 
 # Biological Psychiatry
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Not known: the journal's own author page refuses automated reading; the publisher's policy applies ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
+| **Has journal-specific AI policy?** | Yes: the guide for authors has a section on AI technologies ([source](https://www.biologicalpsychiatryjournal.com/content/authorinfo), read 2026-12-27) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Elsevier): AI tools may help to summarise literature, organise content and improve language; their output must be reviewed and edited, and generating manuscript sections without genuine intellectual contribution from the author is named as inappropriate. Use is declared in a section before the reference list; basic grammar, spelling and reference tools need no declaration. AI may help with explanatory images, but may not create or alter images that show research results ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25). The journal's own guide could not be read, so a stricter rule of its own is possible |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Journal's own: the guide calls it not appropriate to generate a paper with AI, in whole or in part, so generative AI may not be used to generate any part of the text. Authors must disclose the AI tools they used and how, in the methods or acknowledgments; an AI tool cannot be an author ([source](https://www.biologicalpsychiatryjournal.com/content/authorinfo), read 2026-12-27). Publisher-wide (Elsevier): basic grammar, spelling and reference tools need no declaration; AI may help with explanatory images, but may not create or alter images that show research results ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
+| **Source URL** | https://www.biologicalpsychiatryjournal.com/content/authorinfo |
 
 ### Preprint Policy
 
@@ -113,10 +113,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Archival reports; priority communications; reviews; techniques and methods; correspondence; commentaries and editorials ([source](https://www.biologicalpsychiatryjournal.com/content/authorinfo), read 2026-12-27) |
+| **Word limit** | Archival reports, priority communications and reviews 4,000 words of main text; techniques and methods 3,000; commentaries 1,500; correspondence 1,000; abstract, references, legends, acknowledgments and disclosures are not counted ([source](https://www.biologicalpsychiatryjournal.com/content/authorinfo), read 2026-12-27) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 250 words, structured (background, methods, results, conclusions); reviews 250 and techniques and methods 150, unstructured; none for commentaries and correspondence ([source](https://www.biologicalpsychiatryjournal.com/content/authorinfo), read 2026-12-27) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -260,6 +260,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-27 and filled in: article types, length, abstract and the journal's own AI rule, which is stricter than the publisher's. | @Zaious (AI-assisted) |
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

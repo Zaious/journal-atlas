@@ -2,9 +2,9 @@
 
 # Journal for Research in Mathematics Education
 
-> **Last verified**: 2026-12-25
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher society's pages for authors; pages on pubs.nctm.org refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher society's pages for authors, and from the journal's own page for authors, opened by hand and read on 2026-12-25; other pages on pubs.nctm.org refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -80,12 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes: the journal publishes an AI policy as a PDF ([address](https://pubs.nctm.org/fileasset/JRME%20AI%20Policy.pdf)); that site refuses automated reading, so what it says is not recorded here ([source](https://www.nctm.org/Publications/Get-Published/Write/Journal-for-Research-in-Mathematics-Education/), read 2026-12-25) |
+| **Has journal-specific AI policy?** | Yes: the journal's AI policy, three pages, last updated in April 2024 ([source](https://pubs.nctm.org/fileasset/JRME%20AI%20Policy.pdf), read 2026-12-25) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | Journal's own: AI is treated as a tool to be described and cited; it cannot be an author. When AI generated, changed or helped to create content, authors must acknowledge it and tell human from AI contributions; help with writing must be acknowledged with the role AI played and the parts it touched. AI used to analyse data goes in the methodology, and a figure or table made with AI says so. The policy says that disclosure should not decide whether a paper is published ([source](https://pubs.nctm.org/fileasset/JRME%20AI%20Policy.pdf), read 2026-12-25) |
 | **Source URL** | https://pubs.nctm.org/fileasset/JRME%20AI%20Policy.pdf |
-| **AI help with writing** | Not known; the site refuses automated reading |
 
 ### Preprint Policy
 
@@ -152,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher society's pages for authors, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher society's pages for authors, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -225,4 +224,5 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: the AI policy, which until now was recorded only as a link. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher society's pages for authors, each cited. Pages on pubs.nctm.org refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |

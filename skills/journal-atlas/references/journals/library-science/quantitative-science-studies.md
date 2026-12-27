@@ -4,7 +4,7 @@
 
 # Quantitative Science Studies
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,12 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | A publisher policy exists; its text was not read. The MIT Press authors page says "Information on MIT Press policies on the use of generative AI in scholarly publishing" is at https://direct.mit.edu/journals/pages/ai_guidelines (authors page, Wayback copy 2026-11-15, https://web.archive.org/web/20261115113327id_/https://direct.mit.edu/journals/pages/authors); that page has no archived copy and the live page returns 403. The journal's guidelines copy (2026-07-30) carries no AI policy text of its own, only a site-wide notice that content may not be used to train AI systems without MIT Press permission |
+| **Has journal-specific AI policy?** | The publisher's guidelines apply; no rule of the journal's own was found ([source](https://direct.mit.edu/journals/pages/ai_guidelines), read 2026-12-27) |
 | **Explicit permission gate?** | Blank |
 | **Leniency (1-5)** | Not scored (no journal rule read) |
-| **Summary** | None read. Needs real-browser read: https://direct.mit.edu/journals/pages/ai_guidelines |
-| **AI help with writing** | Not known; the site refuses automated reading ([publisher's page](https://direct.mit.edu/journals/pages/ai_guidelines), refused 2026-12-24) |
-| **Source URL** | https://web.archive.org/web/20261115113327id_/https://direct.mit.edu/journals/pages/authors (pointer to the publisher policy) |
+| **Summary** | Publisher-wide (MIT Press): generative AI may be used for language editing, summaries, translation, coding, data analysis, images and drafting text. Authors must disclose material use, with the tool and exact version, the purpose and the extent, and must keep records of the prompts to share on request; basic spelling, grammar and formatting help needs no declaration. Permitted use that is disclosed is not a ground for rejection; use that is not disclosed can lead to rejection or retraction. Not allowed: citations or quotations made by AI without checking them, images that misrepresent findings, AI as an author ([source](https://direct.mit.edu/journals/pages/ai_guidelines), read 2026-12-27) |
+| **Source URL** | https://direct.mit.edu/journals/pages/ai_guidelines |
 
 ### Preprint Policy
 
@@ -247,7 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Independent scholar friendliness** | Blank. No rule found; authors give names, affiliations and funding information at submission (guidelines copy) |
 | **Data transparency requirement** | Required: all data essential to the key findings in a public repository with a persistent identifier; a data availability statement; code strongly recommended (guidelines copy) |
 | **OPSEC compatibility** | Not blind to reviewers: author names are disclosed to reviewers and the first page carries names and affiliations; preprints are encouraged (guidelines copy) |
-| **AI use** | A publisher policy exists; its text was unread (see AI Policy) |
+| **AI use** | Must be disclosed, with the tool, version, purpose and extent; prompts are kept and shared on request ([source](https://direct.mit.edu/journals/pages/ai_guidelines), read 2026-12-27) |
 | **Open access and cost** | No submission fee; an APC for accepted articles, $750 for ISSI members and $1200 for non-members, with a waiver programme (open-access page copy 2026-11-15, https://web.archive.org/web/20261115144725id_/https://direct.mit.edu/journals/pages/open-access); CC BY required (guidelines copy) |
 | **Funding and permissions** | Competing interests declared for all authors; funding information collected; all authors approve the manuscript; reprinted figures or text must be compatible with CC BY (guidelines copy) |
 | **Prior and parallel publication** | Original work with no significant overlap with manuscripts under consideration or in press elsewhere; related submissions must be reported to the editor (guidelines copy) |
@@ -270,7 +269,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - Q15 `\b(climate|environmental|ecolog\w*)\b` ; Q16 `\b(inequalit\w*|social justice|precarity|racism|class)\b` ; Q17 `\b(open science|reproducib\w*|replicat\w*|preprints?|open access)\b` ; Q18 (case-sensitive) `\b(I|[Ww]e|[Oo]ur|[Mm]y)\b` ; Q19 `\b(populis\w*|authoritarian\w*|polari[sz]ation|election\w*|democra\w*)\b` ; Q20 `\b(war|genocide|Gaza|Ukraine|Palestin\w*|violence)\b`
 
 **Unreadable pages (never filled from memory):**
-- Needs real-browser read: https://direct.mit.edu/journals/pages/ai_guidelines (the MIT Press generative-AI policy named on the authors page; live 403, no archived copy)
 - Needs real-browser read: the journal's scope statement on https://direct.mit.edu/qss (not read)
 - The live direct.mit.edu pages return 403 to curl; the Wayback copies cited above can be out of date. Wayback fetches returned HTTP 429 now and then; retries succeeded.
 
@@ -327,6 +325,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-27 and filled in: the publisher's AI guidelines, which could not be read before. | @Zaious (AI-assisted) |
 | 2026-11-23 | Initial entry (spine and Crossref scaffold) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Corrections after independent verification (society, editorial board and country counts, APC amounts, schedule, AI-policy pointer, submission-site wording) | @Zaious |

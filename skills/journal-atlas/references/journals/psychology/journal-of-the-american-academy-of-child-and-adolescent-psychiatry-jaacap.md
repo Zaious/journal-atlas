@@ -4,7 +4,7 @@
 
 # Journal of the American Academy of Child & Adolescent Psychiatry (JAACAP)
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-27
 > **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes: the guide for authors (July 2026) has its own section on AI ([source](https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors), read 2026-12-25) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No JAACAP journal-specific AI policy page was found; JAACAP is published by Elsevier, and Elsevier's generic generative AI policy applies (corporate-wide statement level, not journal-level evidence). Policy points: AI tools may not be listed as author/co-author; use of generative AI to assist writing must be disclosed at submission in the methods or a declaration section (except grammar/language polishing, which needs no statement); AI may support some explanatory images, but not create or alter primary research images, unless it is part of the research method and described in the methods section ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22); reviewers' use of AI is governed by Elsevier's review process policy (see https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process ). Because only the Elsevier group statement was found, and the JAACAP guide-for-authors page itself was not seen to list an AI section (the ScienceDirect guide-for-authors page returned 403, so whether there is a journal-specific clause could not be verified directly), the leniency score is a reasonable estimate from the group policy (3=conditionally open, disclosure required, writing assistance allowed, AI authorship and AI-made research images not allowed), and signal_quality is on the low side. Publisher-wide (Elsevier): AI tools may not replace the authors' own judgement, analysis or intellectual contribution ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-25) |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **Summary** | Journal's own: submitting content created by AI is discouraged unless it is part of the research design or methods, and is not permitted without a clear description of that content; AI may be used only to improve readability and language, not for interpreting data or drawing conclusions. Authors must disclose AI use in the work or in preparing the manuscript when asked at submission; basic grammar, spelling and reference tools need no disclosure ([source](https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors), read 2026-12-25). Publisher-wide (Elsevier): AI tools cannot be authors; AI may support some explanatory images, but not create or alter primary research images unless that is part of the research method ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors |
 
 ### Preprint Policy
 
@@ -113,13 +113,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | New research; reviews; meta-analyses; quality improvement; translations and clinical perspectives; editorials and commentaries; reflections; media forum; letters ([source](https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors), read 2026-12-25) |
+| **Word limit** | New research 4,500 words of main text; reviews and meta-analyses 5,000; quality improvement 3,000; translations and clinical perspectives 1,500; editorials, commentaries and media forum up to 1,200; reflections 800; letters 750; abstract, tables, figures and references are not counted ([source](https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | 250 words, structured (objective, method, results, conclusion) ([source](https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors), read 2026-12-25) |
+| **Reference limit** | New research 50; reviews and meta-analyses 100; quality improvement 40; short types 5 to 9 ([source](https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors), read 2026-12-25) |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
+| **Figure/Table limits** | At most 5 tables and figures together for research, reviews and quality improvement; 1 for short types ([source](https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors), read 2026-12-25) |
 
 ---
 
@@ -216,7 +216,7 @@
 - https://www.sciencedirect.com/journal/jaacap-open/publish/guide-for-authors
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency/gate**: JAACAP's guide-for-authors page on ScienceDirect itself could not be accessed (returned 403 Forbidden), so it could not be confirmed whether there is a journal-level (rather than Elsevier group boilerplate) special AI clause; the current conclusion is based only on extrapolation from Elsevier's general policy.
+- **ai_policy.leniency/gate**: JAACAP's guide-for-authors page on ScienceDirect itself could not be accessed (returned 403 Forbidden), so it could not be confirmed whether there is a journal-level (rather than Elsevier group boilerplate) special AI clause; the current conclusion is based only on extrapolation from Elsevier's general policy. Read since, by hand: see the tables above and the Changelog.
 - **experiential.desk_reject_pct**: SciRev has only 6 reviews and does not break out a desk-reject ratio; no forum (Muchong/Zhihu/Reddit) provides a specific figure, so it is left blank.
 - **experiential.acceptance_note**: no specific first-hand account from any submitter of acceptance reasons/polite rejections/revision comment style was found.
 - **experiential.reviewer_culture**: no specific, attributable source (forum post, qualitative SciRev review) describing reviewer style or culture was found; under this atlas's sourcing rule a narrative must not be invented without a source, so it is left blank.
@@ -259,6 +259,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-25 and filled in: article types, length, abstract, references, figures and the journal's own AI rule. | @Zaious (AI-assisted) |
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

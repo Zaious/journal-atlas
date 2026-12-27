@@ -2,9 +2,9 @@
 
 # American Journal of Education
 
-> **Last verified**: 2026-12-25
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's rule as another entry records it; pages on journals.uchicago.edu refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's rule as another entry records it, and from the journal's own page for authors, opened by hand and read on 2026-12-26; other pages on journals.uchicago.edu refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Type** | Anonymous: editors read every submission first, and those that fit go to reviewers without names ([source](https://www.journals.uchicago.edu/journals/aje/instruct), read 2026-12-26) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Has journal-specific AI policy?** | Yes: the page for authors lists the kinds of AI tools that may be used ([source](https://www.journals.uchicago.edu/journals/aje/instruct), read 2026-12-26) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (University of Chicago Press), as quoted on another of its journals' pages: its view of authorship prohibits using AI tools "to perform core authorial functions such as writing or rewriting text and generating arguments"; under it, AI must not generate text ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22) |
-| **Source URL** | https://www.journals.uchicago.edu/journals/jop/instruct |
+| **Summary** | Journal's own: AI tools for translation, transcription, literature review, editing, argumentation, writing and coding are permitted when cited: the journal requires authors to acknowledge the tools they used by citing them. Authors answer for errors that AI caused; AI help with citations is not recommended ([source](https://www.journals.uchicago.edu/journals/aje/instruct), read 2026-12-26). The publisher's general statement, as another of its journals quotes it, is narrower ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22); this journal's own page is followed here |
+| **Source URL** | https://www.journals.uchicago.edu/journals/aje/instruct |
 
 ### Preprint Policy
 
@@ -98,8 +98,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid (a gold open access option for authors whose funder requires it) ([source](https://www.journals.uchicago.edu/journals/aje/instruct), read 2026-12-26) |
+| **APC (if OA chosen)** | USD 2,500 if gold open access is chosen; a CC BY license costs more, amount not stated ([source](https://www.journals.uchicago.edu/journals/aje/instruct), read 2026-12-26) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -108,10 +108,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
-| **Word limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Article types accepted** | *(pending)* |
+| **Word limit** | 10,000 words with notes, references, tables and figures, except in rare and justified cases ([source](https://www.journals.uchicago.edu/journals/aje/instruct), read 2026-12-26) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending: the page with the journal's author guidelines refuses automated reading, 2026-12-25)* |
+| **Abstract limit** | 250 words, structured (purpose, research methods or approach, findings, implications) ([source](https://www.journals.uchicago.edu/journals/aje/instruct), read 2026-12-26) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -150,7 +150,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's rule as another entry records it, and each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's rule as another entry records it, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -223,4 +223,5 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | The journal's own page, opened by hand on 2026-12-26, permits AI writing tools when they are cited. The entry had carried a stricter rule taken from another journal of the same publisher; it is corrected. Review, fee, length and abstract filled in. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's rule as another entry records it, each cited. Pages on journals.uchicago.edu refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |

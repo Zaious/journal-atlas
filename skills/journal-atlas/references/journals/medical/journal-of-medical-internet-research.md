@@ -2,7 +2,7 @@
 
 # Journal of Medical Internet Research
 
-> **Last verified**: 2026-12-22
+> **Last verified**: 2026-12-27
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -70,7 +70,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized during review; 2–4 external experts; reviewers are named on the published article ([source](https://www.jmir.org/author-information/peer-review-process), read 2026-12-22) |
-| **Transferable / Cascade?** | Yes: the manuscript and its reviews may be transferred to another JMIR Publications journal if the paper is found unsuitable here ([source](https://www.jmir.org/author-information/instructions-for-authors), read 2026-12-26) |
+| **Transferable / Cascade?** | Yes: the manuscript and its reviews can move to another JMIR Publications journal, without a new submission; editors may start this themselves unless the authors opt out, and the receiving journal's editor must approve ([source](https://support.jmir.org/hc/en-us/articles/115001714547), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Required: at least 2 suggested reviewers without a conflict of interest ([source](https://www.jmir.org/author-information/peer-review-process), read 2026-12-22) |
@@ -224,6 +224,7 @@
 
 | Date | Change | By |
 |------|--------|----|
+| 2026-12-27 | Read by hand on 2026-12-26 and filled in: how a transfer works. | @Zaious (AI-assisted) |
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
