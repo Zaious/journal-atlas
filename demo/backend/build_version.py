@@ -80,7 +80,8 @@ def main() -> int:
     data = {
         "corpus_commit": commit,
         "corpus_committed": (git("log", "-1", "--format=%cI") or "")[:10] or None,
-        "corpus_describe": git("describe", "--tags", "--always", "--dirty"),
+        # Counted from the tag of the paper; snapshot tags are not versions.
+        "corpus_describe": git("describe", "--tags", "--match", "jcdl*", "--always", "--dirty"),
         # True means the tree had uncommitted changes when this was built, so
         # corpus_commit does not fully describe what shipped.
         "built_from_dirty_tree": dirty,
