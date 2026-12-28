@@ -116,7 +116,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated in the instructions for authors (revised 10 November 2025) ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/PHRO.pdf), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 100 words, in English, with 2 to 6 keywords ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/PHRO.pdf), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -254,3 +254,4 @@ No first-hand narrative source found. Only available data point: Endoxa.blog 201
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added; publisher name updated. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

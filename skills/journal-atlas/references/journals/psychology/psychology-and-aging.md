@@ -100,6 +100,7 @@
 | **Model** | Hybrid: self-archiving (green) and APC (gold) open access options ([source](https://web.archive.org/web/20261014104001/https://www.apa.org/pubs/journals/pag/submit), archived copy of 14 October 2026) |
 | **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | Australia and New Zealand: under the CAUL agreement, corresponding authors at participating institutions pay nothing in APA's hybrid journals for articles accepted after 1 January 2027 — third-party (CAUL library guide; its title list was not opened) ([source](https://caul.libguides.com/read-and-publish/APA), read 2026-12-22). UK: the Jisc agreement listed this journal and ran to 31 July 2026; whether it was renewed was not found — third-party (offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
+| **Submission fee** | None: the publisher states that submitting a manuscript for peer review is free of charge (all APA journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-28) |
 
 ---
 
@@ -277,3 +278,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

@@ -547,6 +547,14 @@
       "why": "https://2027.ieeeicme.org/ read on 2026-12-25: the regular paper submission deadline is 10 January 2027. The page does not mention 30 December."
     },
     {
+      "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml#2027",
+      "deadline": "2027-01-25",
+      "deadline_was": "2027-01-24",
+      "submit": "paper",
+      "paper": "2027-02-01",
+      "why": "https://iwqos2027.ieee-iwqos.org/authors read on 2026-12-28: abstracts by 25 January 2027, full papers by 1 February 2027. The page gives no time zone; the list has each date one day earlier."
+    },
+    {
       "url": "https://github.com/hci-deadlines/conf-database/blob/main/conferences/imwut.yml#2027",
       "venue": "acm-ubicomp",
       "why": "IMWUT papers are the main track of UbiComp/ISWC, which has an entry; the list's own title names both, and its edition is the conference of 3-7 October 2027 in Seoul."

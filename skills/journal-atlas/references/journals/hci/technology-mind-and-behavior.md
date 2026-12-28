@@ -106,6 +106,7 @@
 | **Model** | Full OA |
 | **APC (if OA chosen)** | USD 1,800 ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None: the publisher states that submitting a manuscript for peer review is free of charge (all APA journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-28) |
 
 ---
 
@@ -269,3 +270,4 @@ Founding editor Danielle McNamara, in her outgoing editorial (Winter 2026 issue,
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

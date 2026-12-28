@@ -70,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Peer-reviewed; the review type is not stated on the journal page ([source](https://www.pdcnet.org/fichte/Fichte-Studien), read 2026-12-18) |
+| **Type** | Double-anonymous ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/FIS.pdf), read 2026-12-28) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -115,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 55,000 characters, spaces included; no limit is given in words ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/FIS.pdf), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -253,3 +253,4 @@
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length, review type. | @Zaious (AI-assisted) |

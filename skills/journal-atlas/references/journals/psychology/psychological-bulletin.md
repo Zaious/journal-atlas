@@ -106,6 +106,7 @@
 | **Model** | Hybrid ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,500 for the open access option (APA price for all its subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | Australia and New Zealand: under the CAUL agreement, corresponding authors at participating institutions pay nothing in APA's hybrid journals for articles accepted after 1 January 2027 — third-party (CAUL library guide; its title list was not opened) ([source](https://caul.libguides.com/read-and-publish/APA), read 2026-12-22). UK: the Jisc agreement listed this journal and ran to 31 July 2026; whether it was renewed was not found — third-party (offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
+| **Submission fee** | None: the publisher states that submitting a manuscript for peer review is free of charge (all APA journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-28) |
 
 ---
 
@@ -114,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated on the submission page for reviews and meta-analyses; an invited commentary may not exceed half the length of the original article ([source](https://www.apa.org/pubs/journals/bul/submit), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2025-11-28](https://web.archive.org/web/20251128134928/https://www.apa.org/pubs/journals/bul), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -268,3 +269,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; peer review type corrected; abstract limit filled; preprint rule filled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length; submission fee. | @Zaious (AI-assisted) |

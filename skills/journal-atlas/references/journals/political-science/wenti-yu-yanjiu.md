@@ -67,7 +67,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double-anonymous: the executive editor removes names and affiliations, the editorial board decides whether the paper goes out, and two outside reviewers read it; a third is asked when one of them recommends rejection and the other does not object. Procedure in force since February 2026 ([source](http://wenti.nccu.edu.tw/upload/f92dbbf5-fde0-416c-a2df-0141a14c7be7.pdf), read 2026-12-28) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -77,11 +77,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)*: the journal's page on the open access platform carries no AI wording ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62f0039), read 2026-12-24); the journal's own site, with its submission rules, refuses automated reading, so whether it has a rule is unknown |
+| **Has journal-specific AI policy?** | None found: the journal's submission page and ethics page do not mention AI ([source 1](http://wenti.nccu.edu.tw/contribution.aspx); [source 2](http://wenti.nccu.edu.tw/ethics.aspx), read 2026-12-28) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | *(pending)* |
-| **AI help with writing** | Not known; part of the rules could not be read ([journal's site](http://wenti.nccu.edu.tw/), refused 2026-12-24) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -108,14 +107,14 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Two types, which the author names on submission: research papers built mainly on theory, and International Relations Forum papers (國關論壇論文), original commentary on practice. No translations ([source](http://wenti.nccu.edu.tw/contribution.aspx), read 2026-12-28) |
+| **Word limit** | 10,000 to 30,000字 ([source](http://wenti.nccu.edu.tw/contribution.aspx), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 500字 in Chinese and in English, with five keywords ([source](http://wenti.nccu.edu.tw/contribution.aspx), read 2026-12-28) |
 | **Reference limit** | Chinese papers: the journal's own style sheet; English papers: APA style, 7th edition (style sheet at Airiti) ([source](https://www.airitilibrary.com/jnltitledo/05912539-n.pdf), read 2026-12-22) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
-| **Data and preregistration** | *(pending)* |
+| **Data and preregistration** | During review the board may ask for the data set and the code and pass them to a third party for checking ([source](http://wenti.nccu.edu.tw/contribution.aspx), read 2026-12-28) |
 
 ---
 
@@ -237,3 +236,4 @@
 | 2026-12-24 | Corrected: the submission rules have not been read, so the entry no longer says that the pages do not mention AI. | @Zaious (AI-assisted) |
 | 2026-12-25 | Article processing charge: the journal's page on TOAJ states that none is taken; before, the entry said only that none was described. | @Zaious (AI-assisted) |
 | 2026-12-28 | Public statements of the editors added, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: the journal's own site could be read: length, abstract, article types, review procedure. | @Zaious (AI-assisted) |

@@ -50,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Target: decision within 3 months of submission ([source](https://www.degruyterbrill.com/publication/journal_key/AGPH/downloadAsset/AGPH_AGPh_Instructions_for_Authors.pdf), read 2026-12-28) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind ([source](https://www.degruyterbrill.com/publication/journal_key/AGPH/downloadAsset/AGPH_AGPh_Instructions_for_Authors.pdf), read 2026-12-22) |
+| **Type** | Double-blind; at least two independent reviewers chosen by the editors, who may also reject without review ([source](https://www.degruyterbrill.com/publication/journal_key/AGPH/downloadAsset/AGPH_AGPh_Instructions_for_Authors.pdf), read 2026-12-28) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -116,7 +116,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated in the instructions for authors (updated 15 June 2023) ([source](https://www.degruyterbrill.com/publication/journal_key/AGPH/downloadAsset/AGPH_AGPh_Instructions_for_Authors.pdf), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -260,3 +260,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | The journal's own bar on AI-generated papers added; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length, reviewers, time to a decision. | @Zaious (AI-assisted) |

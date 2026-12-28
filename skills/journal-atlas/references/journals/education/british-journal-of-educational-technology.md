@@ -74,7 +74,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous (double-blind). The guidelines say BJET moved from single-blind to double-blind in early 2023; authors anonymise the manuscript and upload a separate title page. https://web.archive.org/web/20241126212856/https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html |
+| **Type** | Double-anonymous (double-blind) since early 2023; authors anonymise the manuscript and upload a separate title page ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html), read 2026-12-28) |
 | **Transferable / Cascade?** | Yes, within Wiley: the journal is part of the Wiley Education publishing network and the Refer and Transfer programme; editors may recommend referral to another network journal and previous reviewer reports travel with the paper (same page). |
 | **Reviewer reports published?** | not stated on the pages read |
 | **Typical R+R rounds** | not stated on the pages read |
@@ -84,10 +84,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes — a dedicated "Artificial Intelligence Generated Content" section in the author guidelines (archive 2024-11-26), in addition to the Wiley-wide policy. |
+| **Has journal-specific AI policy?** | Yes: a section "Artificial Intelligence Generated Content" in the author guidelines, beside the Wiley-wide policy ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html), read 2026-12-28) |
 | **Explicit permission gate?** | conditional — use is allowed but must be disclosed; the final decision on whether use is acceptable rests with the editor. |
 | **Leniency (1-5)** | 3 |
-| **Summary** | AI tools cannot be authors (the section cites the COPE position). Any use of such a tool to develop part of a manuscript must be described in the Methods or Acknowledgements, and authors are responsible for accuracy and references; tools used only for spelling, grammar and general editing are out of scope. Wiley's own policy page adds that reviewers must not upload manuscripts into AI tools (https://www.wiley.com/en-us/publish/article/ai-guidelines/, retrieved 2026-11-23). |
+| **Summary** | Journal rule: every paper must include an AI Use Declaration Statement at its end, beside the conflict of interest and data statements; it names the tool and the purpose (for example study design, analysis, literature review, writing assistance, images or translation), and where no AI was used it says so. AI tools cannot be authors, and authors are responsible for all content, including parts a tool produced ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html), read 2026-12-28) |
 | **Source URL** | https://web.archive.org/web/20241126212856/https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html |
 
 ### Preprint Policy
@@ -118,8 +118,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Review Article, Original Article, Registered Reports, Correspondence, Obituary, Editorial, and Invited Commentary (invited by an Editor-in-Chief or guest editor only). |
-| **Word limit** | Original Articles, Review Articles and Registered Reports normally 5,000 to 6,000 words, excluding references, abstracts, practitioner notes, appendices and supplementary files; the count includes tables, figures and footnotes. Submissions under 4,000 words are desk-rejected. |
-| **Word limit negotiability** | Above 6,000 words is possible by prior discussion with the editorial office and a justification in the cover letter; the page says editors "allow leeway" for detailed qualitative data or in-depth reviews. |
+| **Word limit** | Original articles and review articles normally 5,000 to 6,000 words, excluding references, abstracts, practitioner notes, appendices and supplementary files; tables, figures and footnotes count. Submissions under 4,000 words are desk-rejected ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html), read 2026-12-28) |
+| **Word limit negotiability** | Leeway is allowed above 6,000 words, for example for detailed qualitative data or in-depth reviews; authors may write to the editor first, and the cover letter must justify the length ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html), read 2026-12-28) |
 | **Abstract limit** | About 100 to 200 words in the layout section; up to seven keywords; a structured set of practitioner notes ("What is already known", "What this paper adds", "Implications for practice and/or policy") is a required component. |
 | **Reference limit** | No numeric limit; the page says there is "no merit in lengthy reference lists per se". Free Format submission accepts any consistent reference style at first submission; the desk-return list names non-conformity with APA style. |
 | **Supplementary material** | Allowed for instruments, data and technical detail; information needed to understand methods and findings must be in the main text. |
@@ -329,3 +329,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: live author guidelines read in place of the 2024 archived copy: length, review type, AI statement. | @Zaious (AI-assisted) |
