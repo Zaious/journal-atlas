@@ -136,7 +136,8 @@ of each row and compared the row with it:
 * **Could not be read.** *Academy of Management Journal*, *Surveillance &
   Society* and *Discourse Studies*, one row each; the second row of *TESOL
   Quarterly*; the third row of *American Ethnologist*; the two Facebook rows
-  of 問題與研究. None of them was used.
+  of 問題與研究. None of them was used at first; see "Pages the checking
+  agent could not read" below.
 * **Used in the entries.** 19 rows, in 11 entries: what editors said is under
   `### Editorial Statements`, what authors said is under `### Reviewer Pool
   Characteristics`. An account the journal chose and published itself is
@@ -174,10 +175,51 @@ goes to the DOI of the article. The rows were checked the same way:
   *Strategic Management Journal*, *Journal of Management*, *Journal of
   International Business Studies*, *Political Communication*, 新聞學研究,
   *Educational Evaluation and Policy Analysis*, *Journal of Informetrics*,
-  *Mind* and *Hypatia*, one row each. None of them was used.
+  *Mind* and *Hypatia*, one row each. None of them was used at first; see
+  the next section.
 * **Used in the entries.** 50 rows, in 26 entries, in the same two sections as
   before. Of the rows that are partly right, only what the page says was used.
   Statements by editors who have left are marked "Superseded", other
   statements older than five years "Older".
 * **Read and not used.** 16 rows: the entry already had the same or a newer
   fact, or the row does not help an author to choose a venue.
+
+### Pages the checking agent could not read
+
+Some pages refuse the checking agent but open for the collecting agent. For
+these the collecting agent copies the passage that a row rests on, two to five
+sentences, into a separate file. The checking agent then compares the row with
+the passage instead of the page. The file with the passages is not published
+here: this repository holds facts and links, not other people's text.
+
+This is a weaker check than opening the page, so it is named wherever it was
+used: the source in the entry reads "read 2026-12-28, from a transcribed
+passage", and the changelog says that the page was not opened again.
+
+The first such file came on 2026-12-28, for the 34 rows of the two files above
+that could not be read:
+
+| Result | Rows |
+|---|---|
+| The passage supports the row, and it was used | 25 |
+| Passage delivered, not used | 5 |
+| No passage: the page did not open, or the text is not on it | 4 |
+| All | 34 |
+
+* **How far the copying can be trusted.** Two rows whose pages the checking
+  agent can open were mixed in, without saying which. Both passages match the
+  page word for word.
+* **Used.** 25 rows, in 19 entries. Only what the passage itself says was
+  used, also where the row says more.
+* **Not used.** *Discourse Studies*: the passage is about a rejection by
+  another journal. *Journal of Informetrics*: the entry already had the
+  resignation of the board, and the passage does not confirm the rest of the
+  row. *Communication Theory* (interview with the first editor), *Journal of
+  Teacher Education* (2011) and *Hypatia* (2013): nothing that helps an author
+  to choose a venue.
+* **No passage.** The two Facebook rows of 問題與研究, the Facebook video of
+  *Journal of Research in Science Teaching*, and *Educational Evaluation and
+  Policy Analysis*.
+
+Later files come with a passage for every row, so that no row waits for a
+second delivery.

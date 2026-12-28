@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-21)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages) and the official HSSRC lists of core journals and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-21)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages) and the official HSSRC lists of core journals and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -192,6 +192,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2017 | The speaker for the journal at a round table of editors | Interview | From 2006 to 2015 the share of papers rejected in a year was between 52.27% and 91.66%. Submissions rose to a peak in 2008, held that level in 2011 and fell from 2012; in 2015 they were slightly below 2008. | http://www.cschinese.com/word/10587212017.pdf (read 2026-12-28, from a transcribed passage) | Older |
+
 ---
 
 ## Strategic Notes
@@ -227,3 +235,4 @@
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |

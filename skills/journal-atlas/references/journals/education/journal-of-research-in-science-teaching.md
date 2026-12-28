@@ -194,11 +194,12 @@
 
 ### Editorial Statements
 
-**signal_quality (0-4)**: 2/4 (one dated statement)
+**signal_quality (0-4)**: 3/4 (two dated statements)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
 | 2026-04-20 | The outgoing editors (January 2020 to December 2025) | Editorial | 3,416 manuscripts and 350 published articles in six years. The editors set no target for the acceptance rate and did not push authors to cite the journal. Each paper needs two reviews; when reviewers were short, editors stepped in so that authors did not wait. A programme for early-career reviewers drew more than 300 people, and those who finished it joined the pool. | https://paperbuffet.org/works/advancing-science-education-research-together-2020-2025-a-final-jrst-editorial-w7154974320 (read 2026-12-28) | Superseded |
+| 2020-12-20 | The outgoing editors at the time (2015 to 2020) | Editorial | From the second half of 2015 the first decision came after 42 days on average. 77% of first decisions came within 60 days, 95% within 90 and 98% within 120. | https://www.researchgate.net/profile/Dana-Zeidler/publication/348074821_Editors'_report_Reflections_for_the_Journal_of_Research_in_Science_Teaching_2015-2020/links/6068993ba6fdccad3f6e3163/Editors-report-Reflections-for-the-Journal-of-Research-in-Science-Teaching-2015-2020.pdf (read 2026-12-28, from a transcribed passage) | Superseded |
 
 ---
 
@@ -236,3 +237,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: acceptance rate. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |

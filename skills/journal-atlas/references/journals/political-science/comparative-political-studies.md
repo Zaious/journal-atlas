@@ -205,10 +205,11 @@
 
 ### Editorial Statements
 
-**signal_quality (0-4)**: 3/4 (two dated statements)
+**signal_quality (0-4)**: 3/4 (three dated statements)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
+| 2021-01 | The editors at the time | Editorial | The editors defend rejection without review as a better use of the time of authors, reviewers and editors when submissions rise every year. To support this they followed every paper of their first 16 months, comparing where accepted, desk-rejected and reviewed-and-rejected papers appeared and how often they were cited. | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3742867 (read 2026-12-28, from a transcribed passage) | Older |
 | 2019, figures of 2017 | An editor at the time (since 2013) | Editorial | Teaching slides with the journal's 2017 figures: 49.6% of the year's submissions were turned down without review, normally within ten days. For papers on one country the share was 73.1% for qualitative and 47.5% for quantitative work; for papers on several countries, 67.2% and 44.9%. Reviewed papers waited 82 days on average, and six people had to be asked for three reviews. | https://benwansell.github.io/wp-content/uploads/2019/09/publishing-ht19.pdf (read 2026-12-28) | Older |
 | 2018-10 | The editors at the time | Editorial | A study of the journal's own decisions on 2,134 submissions (January 2013 to September 2016). Papers are first read inside the journal without the author's name; the editors learn name, rank and affiliation after that. 25% of qualitative papers went out to review against about 55% of quantitative ones. Papers by one author went out less often than coauthored ones, and among reviewed papers the author's rank predicted success. Gender did not. | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/586191579689B67B5A1408BE9CDEFD9A/S1049096518000616a.pdf/gender-and-editorial-outcomes-at-comparative-political-studies.pdf (read 2026-12-28) | Older |
 
@@ -247,3 +248,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |

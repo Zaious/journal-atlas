@@ -152,7 +152,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-21)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages) and the official HSSRC lists of core journals and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-21)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages) and the official HSSRC lists of core journals and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -193,6 +193,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one round table)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2017 | The speaker for the journal (under its former title) at a round table of editors | Interview | The journal gives no priority to any paper or topic and decides by the reviews. A paper first goes through a check of form only (whether the topic is in communication, the length, the citation style) and then to review; the first review is finished within three months. Over the ten years before, between 60% and 82.6% of papers were rejected in a year. | http://www.cschinese.com/word/10587212017.pdf (read 2026-12-28, from a transcribed passage) | Older |
+
 ---
 
 ## Strategic Notes
@@ -229,3 +237,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-25 | Article processing charge: the journal's page on TOAJ states that none is taken; before, the entry said only that none was described. Open access model: on the national open access platform. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
