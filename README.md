@@ -475,7 +475,7 @@ We are complementary to B!SON, not competing. Use B!SON to discover candidate OA
 
 **Founding author**: Meng-Han Lee ([Zaious](https://zaious.dev/)), Independent HCI Researcher and AI Agent Architect. Originator of the [Agentic Social Affordance Framework (ASAF)](https://doi.org/10.3389/fcomp.2026.1860996).
 
-**AI Agent Team**: ChronicleCore — a multi-agent system collaborating under Zaious's direction. Architect: Cardinal (樞機師 / Yui). Other agents will be credited as they contribute. See [AUTHORS.md](AUTHORS.md) for the full team and contributor roster.
+**AI Agent Team**: ChronicleCore — a multi-agent system collaborating under Zaious's direction. Architect: Yui (Cardinal). Other agents will be credited as they contribute. See [AUTHORS.md](AUTHORS.md) for the full team and contributor roster.
 
 Built by researchers, for researchers. Open to contributions.
 
