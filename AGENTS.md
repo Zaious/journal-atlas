@@ -43,12 +43,17 @@ Everything else follows from it:
   not paste policy text, announcements, forum posts or abstracts.
 - A subjective claim (reviewer culture, how a venue treats a sensitive topic)
   needs a source like any other. Describe; do not judge.
-- If a site refuses automated reading (HTTP 401, 403 or 429, a challenge page,
-  a captcha), stop for that site. Use another public source or leave the blank.
-  Do not switch to a headless browser, an archived copy or any other tool to
-  get past the refusal. A data API that answers 429 because a daily allowance
-  is used up is a different case: wait for the reset it states, and send no
-  further requests until then.
+- If one tool cannot read a page (HTTP 401 or 403, a challenge page, an empty
+  page), try the next one before you leave a blank: a plain request, then a
+  headless browser, then the browser of the person you work for, one page at a
+  time. If a page asks a human to pass a check, ask that person to do it. An
+  archived copy will do when the live page cannot be read; say that it is one
+  and give its date. If nothing works, leave the blank and say what you tried.
+- HTTP 429 means wait. If a data API says that a daily allowance is used up,
+  wait for the reset it states, and send no further requests until then.
+- The script that collects calls for papers runs unattended and has its own,
+  stricter rule, in
+  [data/calls-for-papers/README.md](data/calls-for-papers/README.md).
 - No Impact Factor figure, JCR quartile or JCR rank in an entry, and no
   third-party email address. The template keeps its Impact Factor rows for a
   link to the publisher's page; the content check rejects a number there.
@@ -69,9 +74,8 @@ report, signal quality) are explained in the README's
 
 The method used to research the first batches is
 [docs/workorders/WO2_SOFT_METADATA_BATCH.md](docs/workorders/WO2_SOFT_METADATA_BATCH.md).
-It is a record of that work as well as a method: it names sources that need
-an account, and it allowed a headless browser as a fallback for one
-publisher. Where it differs from this file, follow this file.
+It is a record of that work as well as a method, and it names sources that need
+an account. Where it differs from this file, follow this file.
 
 ## Where things are
 
