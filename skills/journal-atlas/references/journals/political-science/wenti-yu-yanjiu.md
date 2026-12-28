@@ -77,7 +77,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None found: neither the submission page nor the ethics page of the journal mentions AI ([source 1](http://wenti.nccu.edu.tw/contribution.aspx); [source 2](http://wenti.nccu.edu.tw/ethics.aspx), read 2026-12-28) |
+| **Has journal-specific AI policy?** | None found: the journal's submission page and ethics page do not mention AI ([source 1](http://wenti.nccu.edu.tw/contribution.aspx); [source 2](http://wenti.nccu.edu.tw/ethics.aspx), read 2026-12-28) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | *(pending)* |
