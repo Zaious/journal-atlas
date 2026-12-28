@@ -115,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated in the author guidelines ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Unstructured, 200 words or less ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,940 to USD 3,480; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

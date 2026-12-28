@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None: the journal charges no publication fee ([source](https://tidsskriftet.no/annet/retningslinjer-og-tips-til-forfattere), read 2026-12-28) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: publication fee. | @Zaious (AI-assisted) |

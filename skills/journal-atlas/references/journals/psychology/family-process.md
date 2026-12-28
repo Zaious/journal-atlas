@@ -115,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Quantitative articles, clinical or theoretical articles and case studies: 7,000 words; qualitative articles, mixed-method articles and reviews: 9,000 words. The title page, abstract, text, references, tables and figures all count ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | About 150-250 words ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,090 to USD 3,680; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
