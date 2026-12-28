@@ -227,6 +227,14 @@
 - Reddit r/AskAcademia — searching "Psychological Review reddit AskAcademia submission reject" and "Psychological Review journal reddit review time months": no relevant post returned — 0 results
 - LetPub letpub.com.cn — a Chinese submission experience page found additionally: it is labeled "mostly invited manuscripts, variable timeline" and shows "4 entries" of peer sharing, but the actual comment content could not be obtained from the page summary — partial signal, comments not extractable
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2016 | The incoming editor at the time | Editorial | The journal wants articles that connect findings into new and testable theory. Formal models are frequent, but in younger areas a less formal theory can be a major contribution. Work across disciplines is welcome if its core contribution is to psychology. Papers that are mainly empirical do not fit, and reviews only when they settle theoretical questions; new data that test the theory help. Papers should be readable for scientists outside the narrow field. | https://sites.lifesci.ucla.edu/psych-reasoninglab/wp-content/uploads/sites/273/2021/04/Holyoak.PReditorial.2016.pdf (read 2026-12-28) | Older |
+
 ---
 
 ## Strategic Notes
@@ -266,3 +274,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

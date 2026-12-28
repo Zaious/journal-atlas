@@ -148,7 +148,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages, its page on Taiwan's open access platform TOAJ) and the official HSSRC lists of core journals, and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages, its page on Taiwan's open access platform TOAJ) and the official HSSRC lists of core journals, and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Reviewer Pool Characteristics (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -177,7 +177,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source)*
+- The journal says how it controls the quality of reviews: before a report goes to the author, the editors check that it is detailed and concrete, that it deals with the structure of the paper and not with technical details, and that its wording is not harsh; otherwise another reviewer is invited ([source](https://www.tpsr.tw/zh-hant/page/tai-wan-zheng-zhi-xue-kan-jian-jie), read 2026-12-28).
 
 ### Sensitive Topics
 
@@ -230,3 +230,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: a public account of the review, with its source. | @Zaious (AI-assisted) |

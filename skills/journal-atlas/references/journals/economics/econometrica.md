@@ -155,7 +155,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, submission and fee pages, journal statistics, publisher price lists and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, submission and fee pages, journal statistics, publisher price lists and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -202,6 +202,14 @@
 | **Data transparency requirement** | Data and code must allow the results to be reproduced ([source](https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies), read 2026-12-22) |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (one long essay)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2020-01-24 | The outgoing editor of the journal | Editorial | About one third of submissions are turned down without review, typically in less than two weeks, with a form letter or a short comment. It means that the paper does not fit the journal, and the editor advises against an appeal. Practically no paper is accepted after a single round; an author asked to revise a second time can be confident of publication. In the last two years of the term the editor stopped using the decision to reject and allow a resubmission, because most of those papers were turned down in the end. | https://econweb.ucsd.edu/~jsobel/Papers/20200124-Editor%20Musing.pdf (read 2026-12-28) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -241,3 +249,4 @@
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

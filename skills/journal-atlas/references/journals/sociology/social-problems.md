@@ -156,7 +156,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -203,6 +203,15 @@
 | **Data transparency requirement** | See the data row under Format |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2013 | The editor at the time | Editorial | In the society's newsletter: two members of the editorial board read each paper first, and about 70% go to review, always with at least three outside reviewers. Of the 328 submissions of June 2012 to May 2013, 29.8% were turned back without review, after 33 days on average. The editor calls peer review conservative by nature, favouring established people and conventional ways of doing research, and had the journal's own process examined for differences by gender and rank. | https://www.sssp1.org/index.cfm/pageid/1504/fuseAction/contentpage.main/detailID/2761 (read 2026-12-28) | Older |
+| 2013-07-12 | The editor at the time | Editorial | Annual report: a paper gets one revision and then a final decision, with no second invitation to revise. The editor notes that other leading journals do allow more, and that some authors and reviewers were unhappy with the rule. An invitation to revise took 163 days on average and a rejection after review 135. | https://www.sssp1.org/file/2013/2013%20AM/2013_Reports/2013%20Social%20Problems%20Editor's%20Report.pdf (read 2026-12-28) | Older |
+
 ---
 
 ## Strategic Notes
@@ -238,3 +247,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

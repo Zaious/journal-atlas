@@ -155,7 +155,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, submission and fee pages, journal statistics, publisher price lists and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, submission and fee pages, journal statistics, publisher price lists and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -197,6 +197,15 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2020-04 | The editor at the time (since July 2016) | Editorial | Report for 2019: 34% of new submissions were turned down without review, to spare authors a long wait for a predictable no; the median turnaround was 48 days. Of the papers accepted that year, 50% had at most one revision and 97% at most two. The decision to reject and allow a resubmission was abolished in July 2016. | https://law-journals-books.vlex.com/vid/report-of-the-editor-855682282 (read 2026-12-28) | Older |
+| Undated, about 2012 | The editor from 2006 to 2012 | Editorial | The editor aimed to turn down 30% of submissions without review, because many authors sent papers without a chance only to get a report; papers by new PhDs were usually sent to referees all the same. Most of the work was asked for in the first report. Referees were told that the key question is whether the contribution is big enough for the top journal of the field, and that rewriting the paper is not their job. | https://people.duke.edu/~charvey/Research/Working_Papers/W111_Reflections_on_editing.pdf (read 2026-12-28) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -235,3 +244,4 @@
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

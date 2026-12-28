@@ -40,7 +40,7 @@
 | **h-index** | 267 | 2026-12-22 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Only 5 to 8 percent of submissions will eventually be accepted, as the journal puts it ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22) | 2026-12-22 |
-| **Desk Rejection Rate** | *(pending)* |  |
+| **Desk Rejection Rate** | 41.4% of the decisions of 2025 ([source](https://www.journals.uchicago.edu/pb-assets/docs/journals/jop_annual_report_2025-1768935807467.pdf), read 2026-12-28) | 2026-12-28 |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.19 | 2026-12-22 |
 | **i10-index** | 3506 | 2026-12-22 |
@@ -50,10 +50,10 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Allow three months for a decision; some come sooner ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22) | |
+| **Time to first decision** | Allow three months for a decision; some come sooner ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22). In 2025 the first decision came after 45.1 days, papers turned down without review included ([source](https://www.journals.uchicago.edu/pb-assets/docs/journals/jop_annual_report_2025-1768935807467.pdf), read 2026-12-28) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | |
-| **Time to publication (after acceptance)** | *(pending)* | |
+| **Time to publication (after acceptance)** | About 21 months to the printed issue, as of December 2025 ([source](https://www.journals.uchicago.edu/pb-assets/docs/journals/jop_annual_report_2025-1768935807467.pdf), read 2026-12-28) | |
 
 ### Publication Frequency
 
@@ -156,7 +156,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -203,6 +203,14 @@
 | **Data transparency requirement** | See the data row under Format |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated report)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-01 | The two editors-in-chief (since January 2025, for four years) | Editorial | Annual report for 2025. Papers that are too narrow, or too weak in their theoretical, empirical or substantive contribution to survive review, are turned down without review: 548 in 2025, over 41% of the decisions, and the editors plan to stay between 40% and 50% to spare reviewers. Reviewers disagree about short articles: some see a limited research note, others expect the contribution of a full article. The editors hold them to the standards of full articles, with allowance for the length, and a committee is to spell out what is expected. | https://www.journals.uchicago.edu/pb-assets/docs/journals/jop_annual_report_2025-1768935807467.pdf (read 2026-12-28) | Current |
+
 ---
 
 ## Strategic Notes
@@ -238,3 +246,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: desk rejection rate, time to first decision, time to publication (after acceptance). | @Zaious (AI-assisted) |

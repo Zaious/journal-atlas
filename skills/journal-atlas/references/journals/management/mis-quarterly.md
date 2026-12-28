@@ -152,7 +152,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -199,6 +199,14 @@
 | **Data transparency requirement** | Required for submissions since January 2022. At first submission authors declare broadly what transparency materials they will supply; at minor revision the senior editor says which are needed, and the paper is accepted only once they are complete and clear. They go to a repository with permanent archiving and persistent identifiers (June 2021 editorial, repository copy; the current policy page refused automated reading) ([source](https://wrap.warwick.ac.uk/153908/), read 2026-12-22) |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2020-12 | The outgoing editor-in-chief (2016 to 2020) | Editorial | Senior and associate editors work together from the first screening to the choice of reviewers. 54% of the 285 articles of 2016 to 2020 were by authors new to the journal. For special issues, full rounds of review were limited to two, with the aim of finishing in 15 to 18 months. | https://static1.squarespace.com/static/57d860b2ff7c5058ba601cb7/t/5fd2f1b0d16683056e474d24/1607659952448/edcommentsv44_4_Achieving+the+MISQ+Trifecta+Vision+-+Reflections+on+the+2016%E2%80%932020+Journey.pdf (read 2026-12-28) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -238,3 +246,4 @@
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Research transparency requirement and supplementary material filled from the June 2021 editorial that introduced the policy (University of Warwick repository copy). | AI-assisted (maintainer-directed) |
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told: the transparency template could not be opened. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

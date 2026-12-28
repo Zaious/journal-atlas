@@ -156,7 +156,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, submission and fee pages, journal statistics, publisher price lists and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, submission and fee pages, journal statistics, publisher price lists and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -198,6 +198,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (one long interview)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2012-05-06 | The editor-in-chief at the time (since October 2009) | Interview | The journal starts from the question, not from the method or the field: experiments, structural estimation, instrumental variables, natural experiments and theory are all welcome. The most common mistake is to assume that data from a developing country make a paper suitable; a paper has to tell the general reader why it matters and has to be more than obvious. Delays come mostly from referees who are over-committed and from reports that conflict. | https://blogs.worldbank.org/en/impactevaluations/qa-with-maitreesh-ghatak-editor-of-the-journal-of-development-economics (read 2026-12-28) | Older |
+
 ---
 
 ## Strategic Notes
@@ -237,3 +245,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Year-end deadline worded with the date the page was read. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: review transfers from the American Political Science Review added from that journal's page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

@@ -38,8 +38,8 @@
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 208 | 2026-12-16 |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(pending)* | |
+| **Acceptance Rate** | 4–6% over the few years before September 2022, says an editor ([source](http://blogs.worldbank.org/en/impactevaluations/qa-editor-aisha-bradshaw-about-publishing-journal-nature-human-behaviour), read 2026-12-28) | 2026-12-28 |
+| **Desk Rejection Rate** | About 85–90%: some 10–15% of papers were sent to review, says an editor in September 2022 ([source](http://blogs.worldbank.org/en/impactevaluations/qa-editor-aisha-bradshaw-about-publishing-journal-nature-human-behaviour), read 2026-12-28) | 2026-12-28 |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 18.42 | 2026-12-16 |
 | **i10-index** | 1511 | 2026-12-15 |
@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -191,6 +191,15 @@
 ### Practical Concerns
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2022-09-19 | An editor (since 2018) | Interview | The journal looks for important questions of broad interest and a significant advance. Claims that go beyond the results are frowned on, and authors have to take out every explicit claim of novelty before acceptance. Editors do not count the votes of reviewers but weigh each point, so a short report with only a verdict is of little use to them. | http://blogs.worldbank.org/en/impactevaluations/qa-editor-aisha-bradshaw-about-publishing-journal-nature-human-behaviour (read 2026-12-28) | Current (whether the editor has changed since was not checked) |
+| 2022-05-13 | The chief editor | Interview | Notes of a discussion: the journal publishes mainly quantitative studies. By then it had printed one mixed-methods paper with ethnographic methods and one ethnography with a network analysis, and qualitative material in psychology papers is usually only the starting point. The editor wants more qualitative studies, judged by whether the question is important, relevant beyond the discipline and substantive, and whether the paper is an advance in concepts or for policy. | https://thefpr.org/learn-more-about-stavroula-kousta-editor-of-nature-human-behaviour/ (read 2026-12-28) | Current (whether the editor has changed since was not checked) |
 
 ---
 
@@ -234,3 +243,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: acceptance rate, desk rejection rate. | @Zaious (AI-assisted) |

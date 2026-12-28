@@ -188,7 +188,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no first-hand reviewer-culture source found; see AI-Research Notes below for what was checked, including cross-language forums.)*
+- One account of writing a commentary (2019): a short proposal is reviewed first and can be turned down, then the commentary itself, at most 1,000 words, is reviewed again; the author calls the process fairly onerous. The author had written to the editor with doubts about quotations in the target article, was told that a retraction was not warranted, and was encouraged to send a commentary instead. It appeared about a year after the target article went online ([source](https://skepticalinquirer.org/2019/11/__trashed/), read 2026-12-28).
 
 ### Sensitive Topics
 
@@ -227,6 +227,14 @@
 - ifabiao.com/fabiaoji-style aggregators: generic submission-requirement summaries only, no first-hand review-time or reviewer-culture reports
 - Reddit r/AskAcademia: site:reddit.com search returned 0 relevant results specifically about Behavioral and Brain Sciences
 - LetPub (letpub.com.cn, crowdsourced Chinese SCI-submission data aggregator): yielded qualitative tags 'very difficult' / 'cycle undefined', no numeric data, no first-hand quoted comments
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2017-05-09 | The editor at the time | Interview | On a panel of editors: the journal prints new and often controversial findings with 20 to 40 commentaries from several fields and the authors' response. If an article falls short of the standards of one field, the angry answers from that field come at once, so the format corrects itself to some extent. | https://www.psychologicalscience.org/observer/hello-from-the-other-side-editors-answer-researchers-questions-about-publishing-integrative-science (read 2026-12-28) | Older |
 
 ---
 
@@ -268,3 +276,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to none; the journal's own AI rule added; peer review type checked and sourced. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule corrected: the ban on AI-generated arguments and text covers commentaries and commentary proposals, not target articles; word limits added. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source; a public account of the review, with its source. | @Zaious (AI-assisted) |

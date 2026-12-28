@@ -205,7 +205,7 @@
 - https://www.cambridge.org/core/journals/hypatia/latest-issue
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: The SciRev page for this journal shows 0 user reports, with the '% immediately rejected' field n/a; the official site does describe the review process but publishes no specific desk-reject percentage, only the process and that 'rejection requires the agreement of two editors', so it is left blank.
+- **experiential.desk_reject_pct**: The SciRev page for this journal shows 0 user reports, with the '% immediately rejected' field n/a; the official site does describe the review process but publishes no specific desk-reject percentage, only the process and that 'rejection requires the agreement of two editors', so it is left blank. On 2026-12-28 a percentage for 2009 to 2016 was found on the journal's statistics page; see Editorial Statements.
 - **experiential.reviewer_culture**: No first-hand community discussion was found (no related Reddit r/AskAcademia thread, and no actual first-hand submitter experience on 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji — the Chinese-site search results were all journal information aggregator sites such as fabiao.com.cn/haotougao.com, not accounts by real submitters on forums). SciRev also has no user comments to cite. Without a specific source, no reviewer culture narrative is invented.
 - **experiential.review_time_months (SciRev cross-check)**: The SciRev page itself shows 0 community reports for this journal (contradicting the 40/44/52-day medians that appeared in an earlier web summary search result); a direct direct page read of the page confirmed n/a, so the unverified median day counts are not used, and only the 12-13 weeks stated on the journal's own site is accepted.
 - **peer_review.type journal-specific note**: Confirmed as a first-hand description on Hypatia's own review process page (hypatiaphilosophy.org), not a generic CUP template, so confidence in this field is higher and it is not listed as blank; the verification path is only noted here.
@@ -216,6 +216,15 @@
 - fabiaoji / journal information aggregator sites (fabiao.com.cn, haotougao.com, 21ks.net, xueshu.com, hfabiao.com, yunzazhi.com) — all are auto-generated journal information aggregation pages (impact factor, ranking tier, etc.) with no first-hand submitter experience; low information value, and their review-related content was not used
 - reddit.com r/AskAcademia — site:reddit.com 搜尋 'Hypatia journal feminist philosophy' 回傳 0 筆結果
 - SciRev.org — page checked directly: 0 user-submitted comments, all quantitative fields (review duration, rejection rate, acceptance rate, review quality) are n/a
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (one editorial and one page of statistics)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2019 | The incoming editors at the time | Editorial | The editors commit to engaging with dissent, and to changing because of it, instead of shutting it down; to close attention to social context; to questioning any claim to political neutrality; and to continual self-criticism. Special issues have been used to make room for marginalised work. | https://doi.org/10.1111/hypa.12490 (read 2026-12-28) | Older |
+| Undated, figures of 2009 to 2016 | The journal (statistics page) | Guidelines | About 9.5% of papers were turned down by the editors without outside review, and over 250 a year went to review. 28% of open submissions and 42% of papers for special issues were accepted. First decisions took 60 days on average for open submissions and 119 for special issues. The rates under Metrics are newer. | https://hypatiaphilosophy.org/about/hypatia-statistics/ (read 2026-12-28) | Older |
 
 ---
 
@@ -257,3 +266,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; publication status added: closed to submissions until 2027-01-18. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open special issue with its deadline added; the closed call marked as closed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limits added; AI rule corrected: polishing of wording is not among the exempt uses on the page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
