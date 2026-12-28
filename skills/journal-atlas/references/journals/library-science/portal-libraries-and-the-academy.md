@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Follows the JHU Press Generative AI policy: substantive generative-AI use (in the methodology or significant content creation) must be disclosed and fully described in the manuscript text ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
+| **Summary** | Journal rule: substantive use of generative AI, in the methodology or to create significant content, must be disclosed and fully described in the manuscript text; the journal follows the publisher's policy ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19). Publisher-wide (Johns Hopkins University Press, for all its publications): work substantially written by generative AI is not accepted; authors must disclose AI use in a general statement at the beginning of the article, and cite generated text, images, graphs or tables as they would any external source; AI cannot be an author. A journal may have a more specific rule ([archived copy of 2026-12-04](https://web.archive.org/web/20261204134032/https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf), read 2026-12-29) |
 | **Source URL** | https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines |
 
 ### Preprint Policy
@@ -232,3 +232,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: AI rule, from the publisher's document. | @Zaious (AI-assisted) |

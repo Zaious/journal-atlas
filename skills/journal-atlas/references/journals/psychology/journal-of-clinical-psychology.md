@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 30 double-spaced pages, with the title page, abstract, references and tables included. The limit is given in pages, not words ([source](https://onlinelibrary.wiley.com/page/journal/10974679/homepage/forauthors.html), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 250 words or less ([source](https://onlinelibrary.wiley.com/page/journal/10974679/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,450 to USD 3,850; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; acceptance rate added. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

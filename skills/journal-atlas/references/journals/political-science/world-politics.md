@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | The guidelines, dated July 2022, do not mention AI ([source](https://www.press.jhu.edu/journals/world-politics), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The journal's guidelines, dated July 2022, have no AI rule of their own ([source](https://www.press.jhu.edu/journals/world-politics), read 2026-12-22). Publisher-wide (Johns Hopkins University Press), as printed in the guidelines of another of its journals: substantive use of generative AI, in the methodology or to create significant content, must be disclosed and fully described in the manuscript ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
-| **Source URL** | https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines |
+| **Summary** | The journal's guidelines, dated July 2022, have no AI rule of their own ([source](https://www.press.jhu.edu/journals/world-politics), read 2026-12-22). Publisher-wide (Johns Hopkins University Press, for all its publications): work substantially written by generative AI is not accepted; authors must disclose AI use in a general statement at the beginning of the article, and cite generated text, images, graphs or tables as they would any external source; AI cannot be an author. A journal may have a more specific rule ([archived copy of 2026-12-04](https://web.archive.org/web/20261204134032/https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf), read 2026-12-29) |
+| **Source URL** | https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf |
 
 ### Preprint Policy
 
@@ -236,3 +236,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI rule added from the publisher's policy, as another entry of this publisher records it; the site refuses automated reading today, so it was not opened again. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: AI rule, from the publisher's document. | @Zaious (AI-assisted) |

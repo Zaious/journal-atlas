@@ -106,6 +106,7 @@
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22) |
 | **APC (if OA chosen)** | USD 4,370 / GBP 2,910 / EUR 3,640 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 23 December 2026 has USD 4,300 / GBP 2,860 / EUR 3,580 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/1098108x/homepage/forauthors.html), read 2026-12-29) |
 
 ---
 
@@ -114,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original articles and Forum articles: 4,500 words; systematic reviews and meta-analyses: 7,500 words; brief reports and Spotlight articles: 2,000 words. The abstract, references, tables and figures are not counted ([source](https://onlinelibrary.wiley.com/page/journal/1098108x/homepage/forauthors.html), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, structured, for articles, reviews and brief reports ([source](https://onlinelibrary.wiley.com/page/journal/1098108x/homepage/forauthors.html), read 2026-12-29) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -267,3 +268,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; AI policy row brought in line with its summary; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: length, abstract, submission fee. | @Zaious (AI-assisted) |

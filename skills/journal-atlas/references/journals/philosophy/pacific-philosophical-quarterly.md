@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending: the figure given further down in this entry was not confirmed; the author guidelines returned HTTP 403 on 2026-12-25)* |
+| **Word limit** | No limit stated in the author guidelines; the manuscript must state its word count ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Approx. 150 words ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -200,7 +200,7 @@
 - https://www.thephilosophypaperboy.com/journal/125
 
 **Fields deliberately left blank, and why:**
-- **format.word_limit**: an earlier note gave 8,000-10,000 words without a source, so the word limit row stays blank until the figure is read on a page.
+- **format.word_limit**: an earlier note gave a figure without a source; the author guidelines, read on 2026-12-29, state no limit.
 - **experiential.review_time_months**: SciRev page for this journal shows 'n/a' on all metrics with explicit note 'No reviews have yet been submitted for this journal'; no Reddit r/AskAcademia thread found (site:reddit.com search returned zero results); no 小木虫/fabiaoji/知乎 thread found naming this journal specifically (zhihu results were generic philosophy-journal discussions, none mentioning PPQ by name).
 - **experiential.desk_reject_pct**: Same as above — SciRev n/a, no first-hand forum data found in English or Chinese.
 - **experiential.acceptance_note**: No first-hand author account found; only generic aggregator claims (e.g. Editage-style pages citing '15-20% acceptance, 3-4 months to decision') which are unsourced/derivative, not first-hand, so excluded per no-invented-numbers rule.
@@ -255,3 +255,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee changed from USD 3,040 to USD 2,900, from the publisher's price file of 23 December 2026; a length given without a source moved out of the framing note. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

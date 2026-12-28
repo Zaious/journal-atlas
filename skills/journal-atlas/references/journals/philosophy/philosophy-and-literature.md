@@ -86,7 +86,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No AI policy page specific to Philosophy and Literature at journal level could be found (WebFetch was blocked by press.jhu.edu with a 403; information could only be obtained from search engine summaries). But the publisher, Johns Hopkins University Press, has a general Generative AI Policy for Authors, issued in 2023, that applies to its journals: AI/LLM tools may not be listed as authors; manuscripts substantively written by AI/LLM are not accepted; authors must disclose their use of AI/LLM; authors bear full responsibility for the whole content. This is conditional permission (usable for polishing/assistance, but disclosure required and no substantive ghostwriting), corresponding to leniency 3. Because it could not be confirmed whether this policy has a note or exception specific to Philosophy and Literature, the strength of evidence is medium. |
+| **Summary** | Publisher-wide (Johns Hopkins University Press, for all its publications): work substantially written by generative AI is not accepted; authors must disclose AI use in a general statement at the beginning of the article, and cite generated text, images, graphs or tables as they would any external source; AI cannot be an author. A journal may have a more specific rule ([archived copy of 2026-12-04](https://web.archive.org/web/20261204134032/https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf), read 2026-12-29). The journal's own author guidelines have no rule on AI ([source](https://www.press.jhu.edu/journals/philosophy-and-literature/author-guidelines), read 2026-12-29) |
 | **Source URL** | https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf |
 
 ### Preprint Policy
@@ -253,3 +253,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission fee added; text about the closure moved out of the acceptance-rate row; publication status added: closed to submissions until 2027-05-15; word limit added; abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: AI rule, from the publisher's document. | @Zaious (AI-assisted) |

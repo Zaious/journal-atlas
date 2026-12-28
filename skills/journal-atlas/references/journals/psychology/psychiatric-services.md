@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | Yes |
 | **Explicit permission gate?** | No: disclosure, with some uses barred |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Journal's own instructions: AI may not be used to draft opinion pieces or letters to the editor, or in peer review ([source](https://psychiatryonline.org/ps/ps_ifora), read 2026-12-22). Also, per the reading of 2026-07-13: full disclosure of generative AI use in the manuscript and the cover letter; AI cannot be an author; no AI-generated images; AI output may not be cited as a primary source |
+| **Summary** | Journal's own instructions, a policy of the American Psychiatric Association: any use of generative AI to create, revise or format the content must be disclosed in the manuscript and in the cover letter, with the tool, version, maker, dates of use, what it was used for and the relevant output, and with a confirmation that the authors take responsibility; spelling and grammar checks need no disclosure. No images made with generative AI; AI output may not be cited as a primary source ([source](https://psychiatryonline.org/ps/ps_ifora), read 2026-12-29). AI may not be used to draft opinion pieces or letters to the editor, or in peer review ([source](https://psychiatryonline.org/ps/ps_ifora), read 2026-12-22) |
 | **Source URL** | https://psychiatryonline.org/ps/ps_ifora |
 
 ### Preprint Policy
@@ -114,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Regular articles: at most 3,000 words; brief reports: at most 1,800 words. The abstract, references, tables and figures are not counted ([source](https://psychiatryonline.org/ps/ps_ifora), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Structured: 250 words for regular articles, 150 words for brief reports ([source](https://psychiatryonline.org/ps/ps_ifora), read 2026-12-29) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: length, abstract, AI rule. | @Zaious (AI-assisted) |

@@ -48,7 +48,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Target: comments from the reviewers within four months of submission ([source](https://direct.mit.edu/pvar/pages/submission-guidelines), read 2026-12-29) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None at present: the journal says it does not currently charge article processing or page fees ([source](https://direct.mit.edu/pvar/pages/submission-guidelines), read 2026-12-29) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated in the submission guidelines ([source](https://direct.mit.edu/pvar/pages/submission-guidelines), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150 to 200 words, one paragraph ([source](https://direct.mit.edu/pvar/pages/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: length, charges, time to a decision. | @Zaious (AI-assisted) |
