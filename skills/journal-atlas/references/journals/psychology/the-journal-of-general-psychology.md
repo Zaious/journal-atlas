@@ -115,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit; the paper must state its word count ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -278,3 +278,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

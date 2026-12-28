@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated in the guide for authors ([source](https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -266,3 +266,4 @@ SciRev quantitative indicators: overall manuscript handling rating 3.8/5 ("Very 
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,500 to USD 2,650; open access model sourced; abstract limit filled; peer review type checked and sourced; preprint rule filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

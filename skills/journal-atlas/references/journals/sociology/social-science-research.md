@@ -112,7 +112,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Quantitative empirical articles; methodological papers that significantly advance quantitative methods; review articles only if they use meta-analysis ([source](https://www.sciencedirect.com/journal/social-science-research/publish/guide-for-authors), read 2026-12-22) |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit; the editors may ask for cuts when a paper is too long for what it contributes ([source](https://www.sciencedirect.com/journal/social-science-research/publish/guide-for-authors), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/social-science-research/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -242,3 +242,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

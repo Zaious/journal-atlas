@@ -114,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No strict limit any more; as a guideline, a research article should not exceed 35 pages in all, a review article 45 pages, a commentary 10 to 15 pages. The guidance is given in pages, not words ([source](https://onlinelibrary.wiley.com/page/journal/10982345/homepage/forauthors.html), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words ([source](https://onlinelibrary.wiley.com/page/journal/10982345/homepage/forauthors.html), read 2026-12-28) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -270,3 +270,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked; AI policy row brought in line with its summary; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length guidance, abstract. | @Zaious (AI-assisted) |

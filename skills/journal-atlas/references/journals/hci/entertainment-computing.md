@@ -108,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit ([source](https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -273,3 +273,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI image rule restated by image type from the publisher's current policy; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row, which had no source, now states the publisher's scheme with its page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

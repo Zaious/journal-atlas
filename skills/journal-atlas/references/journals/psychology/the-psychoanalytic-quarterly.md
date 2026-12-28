@@ -115,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated in the instructions for authors ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 100 words or less; not needed for Brief Communications ([source](https://www.thepsychoanalyticquarterly.org/submission-information), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -274,3 +274,4 @@
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

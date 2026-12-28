@@ -48,7 +48,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Target: the journal says every effort is made to decide on all submissions within 6 weeks of receipt ([source](https://www.journals.uchicago.edu/journals/bjps/instruct), read 2026-12-28) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | First review round: ~3.1 months (SciRev-reported average; a separate WebSearch summary of the same SciRev page cited '18.0 weeks' ~4.1 months for first round - the two extractions of the same source disagree, so treat as approximate). Total time in review to decision: ~4.7 months (SciRev). Average number of review reports received: 2.5. Chinese aggregator LetPub independently reports 'average review speed >12 weeks' (~2.8+ months), roughly consistent. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | USD 2,500 (CC BY-NC licence); without it, the accepted or published version may go into a repository after 12 months at no cost ([source](https://www.journals.uchicago.edu/journals/bjps/instruct), read 2026-12-28) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,8 +114,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | 24 pages, stated as non-negotiable; footnotes, appendices and figures count, the title, abstract and reference list do not. The limit is given in pages, not words ([source](https://www.thebsps.org/faq/faq-authors/), read 2026-12-25) |
-| **Word limit negotiability** | *(pending)* |
+| **Word limit** | A strict limit of 24 pages (Times New Roman 12 point, 1.5 line spacing, margins of 1 inch); footnotes and appendices count, the title, abstract and reference list do not. The limit is given in pages, not words ([source](https://www.journals.uchicago.edu/journals/bjps/instruct), read 2026-12-28) |
+| **Word limit negotiability** | None: the journal calls the limit strict ([source](https://www.journals.uchicago.edu/journals/bjps/instruct), read 2026-12-28) |
 | **Abstract limit** | At most 300 words ([source](https://www.journals.uchicago.edu/journals/bjps/instruct), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
@@ -250,3 +250,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; publisher corrected (it is no longer Oxford); rows that described the old publisher's rules set to pending; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | The journal's own AI policy read and added; abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: open access fee, page limit, time to a decision. | @Zaious (AI-assisted) |

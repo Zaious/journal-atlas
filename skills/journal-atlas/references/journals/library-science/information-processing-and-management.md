@@ -90,7 +90,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* | |
+| Pre-submission | Not before a final decision | The guide asks that submissions not be published as a preprint before the final decision, because review is double anonymized; its general part says that preprints do not count as prior publication ([source](https://www.sciencedirect.com/journal/information-processing-and-management/publish/guide-for-authors), read 2026-12-28) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
 | Version of Record | *(pending)* | |
@@ -110,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated in the guide for authors ([source](https://www.sciencedirect.com/journal/information-processing-and-management/publish/guide-for-authors), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/information-processing-and-management/publish/guide-for-authors), read 2026-12-19) |
 | **Reference limit** | *(pending)* |
@@ -230,3 +230,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Year-end deadline worded with the date the page was read; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length; preprint rule. | @Zaious (AI-assisted) |

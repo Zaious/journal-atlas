@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | The type specific to JME could not be confirmed (the BMJ group's official page explains that four models coexist: open / single-anonymised / double-anonymised / triple-anonymised, and states that journals use different types and the journal's website must be checked; JME's instructions-for-authors page links to the editorial policies several times, but the content that could be fetched does not say which one is used); the BMJ group's default for most journals is single-anonymised (reviewer anonymous to author), but this is an inference, not a confirmed fact about JME |
+| **Type** | Double-anonymised: authors upload an anonymous main document and a second version with their details ([source](https://jme.bmj.com/pages/authors), read 2026-12-28) |
 | **Transferable / Cascade?** | Publisher-wide: a declined paper can move to another BMJ journal, chosen by the author at submission or suggested by the editor, with its files, editor notes and reviews; the draft waits 90 days for the author to confirm ([source](https://authors.bmj.com/after-submitting/bmj-transfer-service/), read 2026-12-26) |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -115,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
-| **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Word limit** | Standard original research article: up to 3,500 words; extended essay: up to 7,000 words. The title page, abstract, tables, acknowledgements, contributions and references are not counted ([source](https://jme.bmj.com/pages/authors), read 2026-12-28) |
+| **Word limit negotiability** | The extended essay is the longer route, and the journal says its acceptance rate is very low; it recommends the standard length unless the extra words are clearly justified ([source](https://jme.bmj.com/pages/authors), read 2026-12-28) |
+| **Abstract limit** | Up to 250 words ([source](https://jme.bmj.com/pages/authors), read 2026-12-28) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -252,3 +252,4 @@
 | 2026-12-22 | Acceptance rate added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: review type, length, abstract. | @Zaious (AI-assisted) |

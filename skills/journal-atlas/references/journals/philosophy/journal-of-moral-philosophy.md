@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Peer-reviewed ([source](https://brill.com/view/journals/jmp/jmp-overview.xml), read 2026-12-18) |
+| **Type** | Double-anonymous ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/JMP.pdf), read 2026-12-28) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -114,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 10,000 words, double spaced; the instructions do not say whether references count ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/JMP.pdf), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -251,3 +251,4 @@
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length, review type. | @Zaious (AI-assisted) |

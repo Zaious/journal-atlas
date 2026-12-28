@@ -111,7 +111,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Theoretical and substantive papers; critical reviews of theoretical or methodological approaches; book reviews ([source](https://www.sciencedirect.com/journal/social-networks/publish/guide-for-authors), read 2026-12-22) |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated in the guide for authors ([source](https://www.sciencedirect.com/journal/social-networks/publish/guide-for-authors), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/social-networks/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
@@ -236,3 +236,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

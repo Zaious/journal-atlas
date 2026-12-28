@@ -41,14 +41,14 @@
 | **2-Year Mean Citedness** | 1.68 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | The third-party metrics site PJIP shows an acceptance rate of 9.06% and review speed of 11 days, but the methodology is opaque and it is not a first-hand disclosure by the journal, so it was not directly adopted as hard fact (see blanks). First-hand journal material only discloses that that about 1/3 are sent for external review, without giving a final acceptance rate figure. | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | About 2/3 (journal self-report: about two thirds of submissions are rejected at the area editor's internal review stage, without external review) | AI research |
+| **Desk Rejection Rate** | About two thirds of submissions are rejected without external review (the journal's own policy page) ([source](https://journals.publishing.umich.edu/ergo/site/peer-review), read 2026-12-28) | |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [272/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Target: within 3 weeks of submission when the paper is not sent out, within 6 weeks when it is ([source](https://journals.publishing.umich.edu/ergo/site/peer-review), read 2026-12-28) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | Not reported as a total. Detail: Official review policy: rejection without external review within about 2 weeks; for those sent to external review, editors must make a recommendation within 6 weeks (the decision process itself about 1.5 months). But DOAJ statistics give an average of 26 weeks (about 6 months) from submission to publication, and a Daily Nous comment (around 2021) has an author reporting a publication queue delay of accepted over a year ago and still not published. The two do not conflict: review is fast, but there is a backlog in typesetting/publication after acceptance. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -115,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit; longer submissions should bring correspondingly more that is new ([source](https://journals.publishing.umich.edu/ergo/site/submit/), read 2026-12-28) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://journals.publishing.umich.edu/ergo/site/submit/), read 2026-12-28) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -252,3 +252,4 @@ In the comments on the Daily Nous post "Notably Good Experiences with Philosophy
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; AI rule. | @Zaious (AI-assisted) |
+| 2026-12-28 | Read on the journal's or publisher's own pages: length, abstract, share rejected without outside review, time to a decision. | @Zaious (AI-assisted) |
