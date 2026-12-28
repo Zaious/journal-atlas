@@ -156,7 +156,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -203,6 +203,15 @@
 | **Data transparency requirement** | See the data row under Format |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2019, figures of 2017 | An editor at the time (since 2013) | Editorial | Teaching slides with the journal's 2017 figures: 49.6% of the year's submissions were turned down without review, normally within ten days. For papers on one country the share was 73.1% for qualitative and 47.5% for quantitative work; for papers on several countries, 67.2% and 44.9%. Reviewed papers waited 82 days on average, and six people had to be asked for three reviews. | https://benwansell.github.io/wp-content/uploads/2019/09/publishing-ht19.pdf (read 2026-12-28) | Older |
+| 2018-10 | The editors at the time | Editorial | A study of the journal's own decisions on 2,134 submissions (January 2013 to September 2016). Papers are first read inside the journal without the author's name; the editors learn name, rank and affiliation after that. 25% of qualitative papers went out to review against about 55% of quantitative ones. Papers by one author went out less often than coauthored ones, and among reviewed papers the author's rank predicted success. Gender did not. | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/586191579689B67B5A1408BE9CDEFD9A/S1049096518000616a.pdf/gender-and-editorial-outcomes-at-comparative-political-studies.pdf (read 2026-12-28) | Older |
+
 ---
 
 ## Strategic Notes
@@ -237,3 +246,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

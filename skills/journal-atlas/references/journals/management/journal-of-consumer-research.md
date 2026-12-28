@@ -158,7 +158,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -205,6 +205,16 @@
 | **Data transparency requirement** | See the data row under Format |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (three dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2022 | The editors from 2021 to 2024 | Editorial | Calling people consumers does not make a paper consumer research: a consumer construct has to be tested, and one more online study with an advertisement is thin. Interesting is not the same as important, so a paper should link its topic to decisions that people really have to make. New methods and data (field studies, language processing, machine learning) are worth the extra effort over simple online experiments. | https://ora.ox.ac.uk/objects/uuid:b70f9aa3-0385-42c8-b89c-f7ae76520388/files/s3b591964j (read 2026-12-28) | Superseded |
+| 2021-01-21 | The editors from 2021 to 2024 | Guidelines | Slides for the editorial board. Reviewers are asked for a report within 25 days and in at most three pages, and not to ask for a change of direction in the second or third round. The ideal timing (a target, not a measured average) is six weeks for each of the first two rounds and three weeks for the third. A great paper makes one big contribution and has four or five great studies, not eight or ten small ones. | https://consumerresearcher.com/erb-meeting-january-2021-final (read 2026-12-28) | Superseded |
+| 2021-01-01 | The editors from 2021 to 2024 | Editorial | First editorial: no single template for a good article. A large majority of the associate editors surveyed wanted shorter papers, shorter reviews and fewer rounds, and the editors say they will act on it. | https://consumerresearcher.com/january-2021-editorial (read 2026-12-28) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -241,3 +251,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

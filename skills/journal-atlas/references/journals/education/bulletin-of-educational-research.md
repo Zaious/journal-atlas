@@ -150,7 +150,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-21)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages) and the official HSSRC lists of core journals and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-21)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages) and the official HSSRC lists of core journals and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -191,6 +191,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2018-06 | The editor-in-chief at the time | Editorial | Over the year before, first review comments came after 2.7 months on average and the final decision after 5.76 months; accepted papers took 8.4 months. The delays came from reviewers who could not be found, declined, or answered late, and from authors who asked for more time to revise. | https://ber.ed.ntnu.edu.tw/upload/2026/02/642-181-full-text.pdf (read 2026-12-28) | Older |
+
 ---
 
 ## Strategic Notes
@@ -226,3 +234,4 @@
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: disclosure rule added from the contributor information form. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |

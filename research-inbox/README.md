@@ -146,3 +146,38 @@ of each row and compared the row with it:
   was already old in 2005, and the row on the seven invited papers.
 * 問題與研究 (*Wenti yu Yanjiu*) and *Issues & Studies* are two journals of one
   institute. The file gives them as one name; the rows are about the first.
+
+### Second file: 40 journals
+
+[`soft-traces-40.md`](soft-traces-40.md), delivered on 2026-12-28, covers 40
+journals in ten fields. It stays as delivered except for one link, which now
+goes to the DOI of the article. The rows were checked the same way:
+
+| Result | Rows |
+|---|---|
+| The page says what the row says | 63 |
+| Partly right | 3 |
+| Page could not be read by the checking agent | 27 |
+| All | 93 |
+
+* **Partly right.** 台灣政治學刊: the page describes how the editors check review
+  reports, but not reports of four to five pages, nor that the board settles
+  disputes. *Journal of International Business Studies*, the figures by round:
+  they are for the first, second and third revision, not for the first review
+  of a new paper. *Journal of Informetrics*: the page confirms the resignation
+  of the board, but not that the editor-in-chief stayed on for papers under
+  review.
+* **Could not be read.** *Management Science*, four rows; *MIS Quarterly*,
+  *Sociological Theory*, *Communication Theory*, 臺灣傳播學刊, *Journal of
+  Research in Science Teaching* and *Journal of Teacher Education*, two rows
+  each; *Comparative Political Studies*, *Journal of Political Economy*,
+  *Strategic Management Journal*, *Journal of Management*, *Journal of
+  International Business Studies*, *Political Communication*, 新聞學研究,
+  *Educational Evaluation and Policy Analysis*, *Journal of Informetrics*,
+  *Mind* and *Hypatia*, one row each. None of them was used.
+* **Used in the entries.** 50 rows, in 26 entries, in the same two sections as
+  before. Of the rows that are partly right, only what the page says was used.
+  Statements by editors who have left are marked "Superseded", other
+  statements older than five years "Older".
+* **Read and not used.** 16 rows: the entry already had the same or a newer
+  fact, or the row does not help an author to choose a venue.

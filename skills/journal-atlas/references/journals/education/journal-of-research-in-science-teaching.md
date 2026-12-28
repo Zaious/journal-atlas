@@ -37,7 +37,7 @@
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 288 | 2026-12-25 |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | |
+| **Acceptance Rate** | From 6% in the last year of the 2020–2025 editors to 19.6% in 2022, by the publisher's figures ([copy of the editorial](https://paperbuffet.org/works/advancing-science-education-research-together-2020-2025-a-final-jrst-editorial-w7154974320), read 2026-12-28) | 2026-12-28 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.81 | 2026-12-25 |
@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy and price list, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy and price list, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -192,6 +192,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-04-20 | The outgoing editors (January 2020 to December 2025) | Editorial | 3,416 manuscripts and 350 published articles in six years. The editors set no target for the acceptance rate and did not push authors to cite the journal. Each paper needs two reviews; when reviewers were short, editors stepped in so that authors did not wait. A programme for early-career reviewers drew more than 300 people, and those who finished it joined the pool. | https://paperbuffet.org/works/advancing-science-education-research-together-2020-2025-a-final-jrst-editorial-w7154974320 (read 2026-12-28) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -227,3 +235,4 @@
 | 2026-12-27 | Read by hand on 2026-12-26 and filled in: review, article types, length, abstract, the page charge for non-members and the journal's own AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: acceptance rate. | @Zaious (AI-assisted) |

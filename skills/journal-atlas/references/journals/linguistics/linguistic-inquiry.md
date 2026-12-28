@@ -40,7 +40,7 @@
 | **h-index** | 202 | 2026-12-22 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)*: not given on the pages read ([source 1](https://direct.mit.edu/ling); [source 2](https://direct.mit.edu/ling/pages/submission-guidelines), read 2026-12-22) | 2026-12-22 |
-| **Desk Rejection Rate** | *(pending)* | |
+| **Desk Rejection Rate** | About 15–20% at the main desk and 10–15% at the Europe desk, the editors' own estimates, October 2026 ([source](https://profling.beehiiv.com/p/how-linguistic-inquiry-works), read 2026-12-28) | 2026-12-28 |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.86 | 2026-12-22 |
 | **i10-index** | 1068 | 2026-12-22 |
@@ -51,7 +51,7 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
-| **Time to first review** | *(pending)* | |
+| **Time to first review** | Reviews take about 8 weeks on average at the main desk, which asks for them within 4 ([source](https://profling.beehiiv.com/p/how-linguistic-inquiry-works), read 2026-12-28) | |
 | **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
@@ -75,7 +75,7 @@
 | **Type** | Double-anonymous for all submissions ([source](https://direct.mit.edu/ling/pages/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
-| **Typical R+R rounds** | *(pending)* |
+| **Typical R+R rounds** | Squibs: at most three rounds. Main desk and Europe desk: no fixed limit ([source](https://profling.beehiiv.com/p/how-linguistic-inquiry-works), read 2026-12-28) |
 | **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
@@ -150,7 +150,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -197,6 +197,16 @@
 | **Data transparency requirement** | See the data row under Format |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (one long account of the three desks)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-10-20 | The editor-in-chief (since 1970) and the main desk, to a linguist who blogs | Interview | Papers come by email, not through a submission system. The editor judges whether a paper suits the journal; an adviser then recommends a rejection or names reviewers. When the two reviewers disagree, in about 10% of cases, the adviser or another person reads the paper and both reviews and decides. There is no fixed limit on rounds, and acceptance in the first round is extremely rare. | https://profling.beehiiv.com/p/how-linguistic-inquiry-works (read 2026-12-28) | Current |
+| 2026-10-20 | An editor of the squibs desk, in the same post | Interview | The whole team reads each squib and turns one down without review only a few times a year. An invitation to revise means that the team thinks the paper can be published with enough work. After the third round there is only acceptance or rejection. | https://profling.beehiiv.com/p/how-linguistic-inquiry-works (read 2026-12-28) | Current |
+| 2026-10-20 | The editor of the Europe desk (since 1995), in the same post | Interview | The editor reads each paper and asks two reviewers for reports within two months; three rounds are not unusual. Advice to authors: read a few issues first. A complex pattern in a little-known language is not enough, the paper has to say what is to be learned from it. | https://profling.beehiiv.com/p/how-linguistic-inquiry-works (read 2026-12-28) | Current |
+
 ---
 
 ## Strategic Notes
@@ -232,3 +242,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: desk rejection rate, time to first review, rounds of revision. | @Zaious (AI-assisted) |

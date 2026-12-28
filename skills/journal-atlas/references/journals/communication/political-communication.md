@@ -156,7 +156,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements and Reviewer Pool Characteristics (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -186,7 +186,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source)*
+- One author's account: a paper submitted in January 2018 was invited to be revised in May, went through three more invitations from June to August, and was accepted in September 2018 ([source](https://www.petiakostadinova.net/blog/archives/03-2019), read 2026-12-28).
 
 ### Sensitive Topics
 
@@ -203,6 +203,15 @@
 | **Independent scholar friendliness** | *(pending)* |
 | **Data transparency requirement** | See the data row under Format |
 | **OPSEC compatibility** | Access for the data review can be limited for a time to the data editor; if data cannot be open, the statement must say why ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upcp20), read 2026-12-22) |
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2025-09-12 | The editor | Editorial | Report to the section's business meeting: submissions are rising, and many are turned down without review for low quality. The example given is a rule that authors overlook: the journal does not publish articles with a single study. | https://www.thomasjbillard.com/s/2025-APSA-Pol-Com-Business-Mtng-Minutes-and-Treasurers-Report.pdf (read 2026-12-28) | Current (a search for the next editor was about to start) |
+| 2023 | The editorial team | Editorial | Surveys, experiments and content analysis were the most frequent methods in six years of articles; more than one fifth used computational methods, and qualitative work was far outnumbered. The team warns of studies with little theory and of data chosen because a platform makes them easy to get. With very large samples, authors should discuss effect sizes, since statistical significance says little there. | https://politicalcommunication.org/article/new-methods-old-methods-emerging-trends-and-challenges-in-political-communication-research/ (read 2026-12-28) | Current |
 
 ---
 
@@ -243,3 +252,4 @@
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source; a public account of the review, with its source. | @Zaious (AI-assisted) |

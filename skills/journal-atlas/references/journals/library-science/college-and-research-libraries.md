@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements and Reviewer Pool Characteristics (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -180,7 +180,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source)*
+- An account the journal published itself in 2018: two early-career librarians, stuck on their literature review after nine months, wrote to the editor, who offered an open review as a trial. They talked with both reviewers in a video call, and doubt that the article would have been published otherwise. The editor expects that only a small share of papers suits this kind of review ([source](https://crl.acrl.org/index.php/crl/article/view/17262/18992), read 2026-12-28).
 
 ### Sensitive Topics
 
@@ -197,6 +197,15 @@
 | **Independent scholar friendliness** | *(pending)* |
 | **Data transparency requirement** | Flexible: the editorial board decided not to adopt a data sharing policy; authors are encouraged to share data and add a data availability statement ([source](https://acrl.libguides.com/CRLguide/sharing-data), read 2026-12-22) |
 | **OPSEC compatibility** | *(pending)* |
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2025-07 | The outgoing editor (2022 to 2025) | Editorial | The editor decides whether a paper goes to review and picks at least two reviewers from a pool of more than 100. The editor makes the decision, strongly influenced by the reviews. Reviewers may not use AI of any kind for a review, and the journal does not either. | http://cord.distantreader.org/stacks/journals/crl/crl-26854.pdf (read 2026-12-28) | Superseded |
+| 2016-09 | The incoming editor at the time | Editorial | The staff screen for relevance, originality, rigour, the guidelines and engaging writing, usually in two to four weeks; a paper that stops there may get less feedback. Reviewers have 28 days. When they disagree widely, the editor reads the paper again and decides or asks a third. Many comments are a good sign: a reviewer who saw no potential would not have spent the time. | https://crl.acrl.org/index.php/crl/article/download/16536/17982 (read 2026-12-28) | Superseded |
 
 ---
 
@@ -234,3 +243,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI policy filled from the editorial board's May 2025 editorial (University of Chicago repository copy); preprint and self-archiving rules, article types, length flexibility and data rule from the journal's guide for authors; schedule and submission-to-publication time from third parties, labelled. | AI-assisted (maintainer-directed) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source; a public account of the review, with its source. | @Zaious (AI-assisted) |

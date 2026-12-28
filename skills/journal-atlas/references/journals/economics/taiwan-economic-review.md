@@ -72,7 +72,7 @@
 | **Type** | Double-blind; at most two major revisions as a rule ([source](https://econ.ntu.edu.tw/ter/new/index.html?page=submission-guidelines&l=_c), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
-| **Typical R+R rounds** | *(pending)* |
+| **Typical R+R rounds** | The goal is a decision within two rounds; a third is possible ([source](https://econ.ntu.edu.tw/ter/new/data/new/Referee%20Guidelines/Referee%20Guidelines.pdf), read 2026-12-28) |
 | **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
@@ -148,7 +148,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages, its page on Taiwan's open access platform TOAJ) and the official HSSRC lists of core journals, and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's own pages (author guidelines, about and review pages, calls, contents pages, its page on Taiwan's open access platform TOAJ) and the official HSSRC lists of core journals, and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -189,6 +189,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one document)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2022-12 | The journal (guidelines for its referees) | Guidelines | The goal is a decision to accept or reject within two rounds. Referees are asked to recommend a rejection only if the idea is not interesting and the paper is far below the standard of a B+-level journal, to argue it with the literature, and not to reject a paper because it challenges their own work. For a revision they separate major from minor concerns and list the changes with reasons. New concerns in the second round that could have been raised in the first are likely to be ignored. | https://econ.ntu.edu.tw/ter/new/data/new/Referee%20Guidelines/Referee%20Guidelines.pdf (read 2026-12-28) | Current (the date is that of the file) |
+
 ---
 
 ## Strategic Notes
@@ -223,3 +231,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: rounds of revision. | @Zaious (AI-assisted) |
