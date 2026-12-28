@@ -210,11 +210,12 @@
 
 ### Editorial Statements
 
-**signal_quality (0-4)**: 2/4 (one dated statement)
+**signal_quality (0-4)**: 3/4 (two dated statements)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
 | 2026-11-09 | The editor-in-chief (since 2023) | Interview | In a lecture, as the host university reports it: the journal had received more than 600 manuscripts in 2026 by then. AI makes papers easier to produce without making the research better. Authors should use it as a sparring partner that tests their assumptions, not to turn out text quickly, and should be open about how the research was done. | https://www.nccu.edu.tw/p/404-1000-24449.php?Lang=en (read 2026-12-28) | Current |
+| 2013 | The editor at the time (2012 to 2015) | Editorial | The journal cannot accept more than 10% of the papers it receives and has to be very selective. | https://www.scribd.com/document/418214756/communication-theory (read 2026-12-28, from a transcribed passage) | Superseded |
 
 ---
 
@@ -251,3 +252,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |

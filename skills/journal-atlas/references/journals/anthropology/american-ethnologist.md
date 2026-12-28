@@ -205,10 +205,11 @@
 
 ### Editorial Statements
 
-**signal_quality (0-4)**: 3/4 (one long interview and one editorial)
+**signal_quality (0-4)**: 3/4 (one long interview and two editorials)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
+| 2025-08 | The journal (article on how to write for it) | Editorial | Two common mistakes in a revision: changing too much in order to satisfy every reviewer, and answering the reviews too lightly. A rejected author still leaves with feedback that helps to revise the paper for another journal. | https://researchers.mq.edu.au/en/publications/how-to-write-for-iamerican-ethnologisti-a-glimpse-into-the-black-/ (read 2026-12-28, from a transcribed passage) | Current (whether the editor has changed since was not checked) |
 | 2022-02-23 | One of the two editors at the time | Interview | 250 to 300 submissions a year for 35 to 40 articles; 10% to 15% accepted over the years. A paper is turned down without review when it is far from the journal in format, content, topic or style. Good fieldwork read with existing concepts is not enough: the paper has to change the terrain or open a new question. Reviewers are looked for first in the paper's own reference list; almost always at least one person suggested by the author is asked, and never one the author opposes. The decision letter took 4 to 5 months on average, most papers went through two rounds, and submission to publication took about two years. The editor advises against sending a dissertation chapter before the defence. | https://waunet.org/wcaa/dejalu/issue10/interviews-with-journal-editors/american-ethnologist-interview/ (read 2026-12-28) | Superseded |
 | 2019-11 | The outgoing editor (July 2015 to 2019) | Editorial | About 1,100 papers came in over the term and the editor read each one at least once. About 12,000 invitations to review were sent and 4,000 accepted; most reports were useful and some were detailed. Rejected authors also wrote to thank the journal for the care taken. | https://pure.uva.nl/ws/files/42955057/From_the_editor_What_I_have_learned.pdf (read 2026-12-28) | Superseded |
 
@@ -249,3 +250,4 @@
 | 2026-12-22 | New entry (batch P10: anthropology): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-28 | Public statements of the editors added, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |

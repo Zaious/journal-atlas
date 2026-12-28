@@ -201,10 +201,12 @@
 
 ### Editorial Statements
 
-**signal_quality (0-4)**: 2/4 (one dated statement)
+**signal_quality (0-4)**: 3/4 (three dated statements)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
+| 2024-06-01 | The editor-in-chief (since 2024) | Editorial | To reviewers: be honest in a way that helps the authors, and write only a review that you would be willing to share with them face to face. | https://misq.umn.edu/misq/article/48/2/iii/3493/Editor-s-CommentsCommunity-Building-through (read 2026-12-28, from a transcribed passage) | Current (whether the editor has changed since was not checked) |
+| 2021-03-01 | The incoming editor-in-chief at the time | Editorial | Over the two years before, the average time from submission to decision was 59 days across all submissions. Cutting these times is a topic at every meeting of the editorial board. | https://misq.umn.edu/misq/article/45/1/iii/3601/Editor-s-CommentsContinuing-and-Extending-the-MIS (read 2026-12-28, from a transcribed passage) | Superseded |
 | 2020-12 | The outgoing editor-in-chief (2016 to 2020) | Editorial | Senior and associate editors work together from the first screening to the choice of reviewers. 54% of the 285 articles of 2016 to 2020 were by authors new to the journal. For special issues, full rounds of review were limited to two, with the aim of finishing in 15 to 18 months. | https://static1.squarespace.com/static/57d860b2ff7c5058ba601cb7/t/5fd2f1b0d16683056e474d24/1607659952448/edcommentsv44_4_Achieving+the+MISQ+Trifecta+Vision+-+Reflections+on+the+2016%E2%80%932020+Journey.pdf (read 2026-12-28) | Superseded |
 
 ---
@@ -247,3 +249,4 @@
 | 2026-12-22 | Research transparency requirement and supplementary material filled from the June 2021 editorial that introduced the policy (University of Warwick repository copy). | AI-assisted (maintainer-directed) |
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told: the transparency template could not be opened. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |

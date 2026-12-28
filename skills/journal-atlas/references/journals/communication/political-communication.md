@@ -206,11 +206,12 @@
 
 ### Editorial Statements
 
-**signal_quality (0-4)**: 3/4 (two dated statements)
+**signal_quality (0-4)**: 3/4 (three dated statements)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
 | 2025-09-12 | The editor | Editorial | Report to the section's business meeting: submissions are rising, and many are turned down without review for low quality. The example given is a rule that authors overlook: the journal does not publish articles with a single study. | https://www.thomasjbillard.com/s/2025-APSA-Pol-Com-Business-Mtng-Minutes-and-Treasurers-Report.pdf (read 2026-12-28) | Current (a search for the next editor was about to start) |
+| 2024-01-02 | The editor (second term from 2024) | Editorial | The editors try to give substantive feedback on papers about under-studied contexts even when they turn them down without review, and sometimes offer such a paper a rejection with the opportunity to resubmit, if it could become publishable with substantial input. They call this a slow and incremental process. | https://www.tandfonline.com/doi/full/10.1080/10584609.2023.2286570 (read 2026-12-28, from a transcribed passage) | Current (whether the editor has changed since was not checked) |
 | 2023 | The editorial team | Editorial | Surveys, experiments and content analysis were the most frequent methods in six years of articles; more than one fifth used computational methods, and qualitative work was far outnumbered. The team warns of studies with little theory and of data chosen because a platform makes them easy to get. With very large samples, authors should discuss effect sizes, since statistical significance says little there. | https://politicalcommunication.org/article/new-methods-old-methods-emerging-trends-and-challenges-in-political-communication-research/ (read 2026-12-28) | Current |
 
 ---
@@ -253,3 +254,4 @@
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source; a public account of the review, with its source. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |

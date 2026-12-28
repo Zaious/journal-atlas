@@ -39,7 +39,7 @@
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 535 | 2026-12-22 |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | 2026-12-22 |
+| **Acceptance Rate** | 9.2% in 2018, lower in some departments (finance 7.5%) ([source](https://www.informs.org/Blogs/ManSci-Blogs/From-the-Editor/From-the-Editor-January-2019), read 2026-12-28, from a transcribed passage) | 2026-12-28 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.63 | 2026-12-22 |
@@ -157,7 +157,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-28). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -204,6 +204,17 @@
 | **Data transparency requirement** | See the data row under Format |
 | **OPSEC compatibility** | *(pending)* |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (four dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2024-01-01 | The incoming editor-in-chief at the time | Editorial | The editor wants a leaner and sharper review process, hopes for shorter review times from it, and says that response documents of 50 pages help neither reviewers nor authors. | https://www.informs.org/Blogs/ManSci-Blogs/From-the-Editor/From-the-Management-Science-Editor-Hello-and-Introduction-to-Myself (read 2026-12-28, from a transcribed passage) | Current (whether the editor has changed since was not checked) |
+| 2021-11-01 | A new department editor for accounting, to the university's news page | Interview | About 4,000 new submissions a year, about 500 of them for the accounting department. | https://broad.msu.edu/news/broad-accounting-professor-named-department-editor-of-leading-academic-journal/ (read 2026-12-28, from a transcribed passage) | Older |
+| 2019-01 | The editor-in-chief at the time | Editorial | About 2,900 submissions in 2018, almost 240 of them in the short Fast Track format. The first decision took 70 days on average for regular papers and 26 for Fast Track papers. 9.2% were accepted, and fewer in some departments (finance 7.5%). | https://www.informs.org/Blogs/ManSci-Blogs/From-the-Editor/From-the-Editor-January-2019 (read 2026-12-28, from a transcribed passage) | Superseded |
+| 2009-01-01 | The incoming editor-in-chief at the time | Editorial | The norms set for each stage: five weeks for reviewers, ten days for the associate editor, five days for the department editor, 65 days in all. The editor expects at least 90% of reviews to be completed within 90 days. | https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.1080.0984 (read 2026-12-28, from a transcribed passage) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -240,3 +251,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source; acceptance rate from a public page. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |

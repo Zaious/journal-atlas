@@ -217,6 +217,14 @@
 - Reddit r/AskAcademia and r/askphilosophy: searched multiple queries — 0 relevant threads specifically about Mind (philosophy journal) surfaced
 - SciRev (English, but a query-time experiential data source): found — 5 reviews, 6.3-month first round, 14.4-month total handling, 3.4/5 review-report quality, 2.6/5 overall handling score
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one undated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| Undated | The editors, on the journal's About page | Guidelines | The editors choose the papers that are most likely to lead to further productive philosophy. They look for three things: surprise (earlier work did not anticipate the argument), rigour (the contribution is secured and its place in the literature is clear) and significance (it changes how other important questions are thought about). They say that this is not the same as collecting citations. | https://academic.oup.com/mind/pages/About (read 2026-12-28, from a transcribed passage) | Current |
+
 ---
 
 ## Strategic Notes
@@ -255,3 +263,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy re-read on the journal's page; date and source added. | @Zaious (AI-assisted) |
+| 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
