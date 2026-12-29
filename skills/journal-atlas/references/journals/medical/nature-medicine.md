@@ -23,7 +23,7 @@
 | **Author Guidelines** | https://www.nature.com/nm/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | *(pending)* |
-| **Stated scope** | Blank: the publisher's site was down on 2026-12-25 |
+| **Stated scope** | New studies in any area of translational or clinical medicine ([archived copy of 2026-09-23](https://web.archive.org/web/20260923155405/https://www.nature.com/nm/content), read 2026-12-29) |
 | **OpenAlex ID** | https://openalex.org/S203256638 |
 
 ---
@@ -49,9 +49,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Blank: the publisher's site was down on 2026-12-25 | |
+| **Time to first decision** | 4 days, median, submission to first editorial decision ([source](https://www.nature.com/nm/journal-impact), read 2026-12-29, from a transcribed passage) | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | *(pending)* | |
+| **Time to acceptance (total)** | 117 days, median, submission to acceptance ([source](https://www.nature.com/nm/journal-impact), read 2026-12-29, from a transcribed passage) | |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 497 (OpenAlex, mean 2021-2025, read 2026-12-25) |
-| **Special issues?** | Blank: the publisher's site was down on 2026-12-25 |
+| **Special issues?** | Two collections take papers, with no deadline given: Cancer Prevention and Control; Clinical Research in Respiratory Medicine ([source](https://www.nature.com/nm/collections), read 2026-12-29, from a transcribed passage) |
 
 ---
 
@@ -70,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Blank: the publisher's site was down on 2026-12-25. Articles name an editor of the staff as primary handling editor, and thank the reviewers, some by name and some as anonymous ([source](https://europepmc.org/article/PMC/PMC13668653), read 2026-12-25) |
+| **Type** | Authors can choose double-anonymized review ([source](https://www.nature.com/nm/submission-guidelines), read 2026-12-29, from a transcribed passage). Articles name an editor of the staff as primary handling editor, and thank the reviewers, some by name and some as anonymous ([source](https://europepmc.org/article/PMC/PMC13668653), read 2026-12-25) |
 | **Transferable / Cascade?** | Publisher-wide: authors of a declined paper may be recommended other Springer Nature journals, often with help to resubmit ([source](https://www.springernature.com/gp/policies/editorial-policies), read 2026-11-23). Participation of this journal is not confirmed |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,12 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Blank: the publisher's site was down on 2026-12-25 |
+| **Has journal-specific AI policy?** | Not known: the journal's own page on AI was not read; the publisher's rule applies |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Blank: the publisher's site was down on 2026-12-25, so neither the journal's guidelines nor the publisher's AI policy could be read |
-| **AI help with writing** | Not known; part of the rules could not be read |
-| **Source URL** | *(pending)* |
+| **Summary** | Publisher-wide (Springer Nature): AI use is sorted by risk. Help with grammar, language and translation is low risk and is described; outlines and drafting from the author's own input need care, are labelled and described; AI writing results or discussion on its own, making claims or interpretations, or producing data or figures as if empirical is not permitted, and AI cannot be an author. An AI Use Declaration goes at the end of the paper ([source](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation), read 2026-12-16) |
+| **Source URL** | https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation |
 
 ### Preprint Policy
 
@@ -110,13 +109,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Blank: the publisher's site was down on 2026-12-25 |
-| **Word limit** | Not found: the publisher's site was down on 2026-12-25 |
+| **Article types accepted** | Article; brief communication; resource, a large data set of wide use; analysis, new work on existing data, meta-analyses of clinical studies included; correspondence, review, perspective and comment, which carry no original findings and are published by subscription only; Matters Arising ([archived copy of 2026-09-23](https://web.archive.org/web/20260923155405/https://www.nature.com/nm/content), read 2026-12-29) |
+| **Word limit** | Article, resource and analysis 4,000 words, without abstract, Methods, references and figure legends; brief communication 2,000 words, with abstract, references and figure legends ([archived copy of 2026-09-23](https://web.archive.org/web/20260923155405/https://www.nature.com/nm/content), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | Not found: the publisher's site was down on 2026-12-25 |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | 150 words, without references ([archived copy of 2026-09-23](https://web.archive.org/web/20260923155405/https://www.nature.com/nm/content), read 2026-12-29) |
+| **Reference limit** | As a guideline, 60 for an article, resource or analysis, and 20 for a brief communication ([archived copy of 2026-09-23](https://web.archive.org/web/20260923155405/https://www.nature.com/nm/content), read 2026-12-29) |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
+| **Figure/Table limits** | 6 figures and tables together for an article, resource or analysis; 2 for a brief communication ([archived copy of 2026-09-23](https://web.archive.org/web/20260923155405/https://www.nature.com/nm/content), read 2026-12-29) |
 | **Reporting rules** | Research articles carry the Nature Portfolio Reporting Summary, a form on research design ([source](https://europepmc.org/article/PMC/PMC13668653), read 2026-12-25) |
 | **Data, materials and code** | Research articles carry statements on data and code availability; the rule itself could not be read ([source](https://europepmc.org/article/PMC/PMC13668653), read 2026-12-25) |
 
@@ -237,3 +236,4 @@
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from a recent article in the journal and open bibliographic data, each cited; the publisher's site was down that day; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Open access price added from the publisher's price lists for 2026 and 2027, read on 2026-12-22. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-29 | Filled from the journal's pages on content types, metrics, aims and guidelines: article types and lengths, first decision, time to acceptance, review; and the publisher's rule on AI, labelled as the publisher's. The live pages were not opened: the facts come from transcribed passages of them and from archived copies, as each cell says. | @Zaious (AI-assisted) |

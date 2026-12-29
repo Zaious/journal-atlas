@@ -48,7 +48,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* |  |
+| **Time to first decision** | 18 days, median, submission to first decision ([archived copy of 2026-03-03](https://web.archive.org/web/20260303103154/https://link.springer.com/journal/330), read 2026-12-29) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* |  |
 | **Time to publication (after acceptance)** | *(pending)* |  |
@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 788, the yearly mean of articles and reviews in 2021-2025 ([OpenAlex query](https://api.openalex.org/works?filter=primary_location.source.id:S4819472,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-25) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | No call with a deadline. Three standing collections: ESR Innovation in Focus; AI in Breast Cancer Screening; ESR Essentials ([archived copy of 2026-03-03](https://web.archive.org/web/20260303103154/https://link.springer.com/journal/330), read 2026-12-29) |
 
 ---
 
@@ -82,8 +82,9 @@
 | **Has journal-specific AI policy?** | Yes: the journal's page on editorial policies has a section on large language models that sends authors to the publisher's policy and to a joint statement of the society's editors ([source](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (Springer): language polishing, structure and data cleaning with AI are permitted; drafting of summaries, extensive editing and analysis suggestions are permitted with human checking and disclosure. Not permitted: passing off hypotheses, analyses or conclusions made by AI as human work, invented data or citations, core reasoning by AI without disclosure, AI as an author, photorealistic AI images ([source](https://link.springer.com/brands/springer/journal-policies), read 2026-12-22). The journal's own page refers authors to the publisher's policy and to a joint statement of the society's editors; that statement did not open on 2026-12-25 ([source](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
-| **Source URL** | https://journals.myesr.org/eur-radiol/for-authors/general-information/ ; https://link.springer.com/brands/springer/journal-policies |
+| **Summary** | Journal's own rule, a joint statement of the society's three Editors-in-Chief of January 2024: authors must disclose at submission whether they used AI for writing or editing the manuscript, and report it in the Acknowledgment with the tool, its version and its maker; AI that produced results is described in the Methods; images made by AI are discouraged, and not permitted without a label; AI cannot be an author ([archived copy of 2024-08-21](https://web.archive.org/web/20240821144500/https://link.springer.com/article/10.1007/s00330-023-10511-8), read 2026-12-29). Publisher-wide (Springer): language polishing, structure and data cleaning with AI are permitted; drafting of summaries, extensive editing and analysis suggestions are permitted with human checking and disclosure. Not permitted: passing off hypotheses, analyses or conclusions made by AI as human work, invented data or citations, core reasoning by AI without disclosure, AI as an author, photorealistic AI images ([source](https://link.springer.com/brands/springer/journal-policies), read 2026-12-22). The journal's own page refers authors to the publisher's policy and to a joint statement of the society's editors; that statement did not open on 2026-12-25 ([source](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
+| **Source URL** | https://journals.myesr.org/eur-radiol/for-authors/general-information/ ; https://link.springer.com/article/10.1007/s00330-023-10511-8 ; https://link.springer.com/brands/springer/journal-policies |
+| **Reviewers and AI** | Reviewers should not upload a manuscript to an AI tool where confidentiality is not assured ([archived copy of 2024-08-21](https://web.archive.org/web/20240821144500/https://link.springer.com/article/10.1007/s00330-023-10511-8), read 2026-12-29) |
 
 ### Preprint Policy
 
@@ -98,7 +99,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid: subscription, with optional open access; the choice is made after acceptance ([source 1](https://journals.myesr.org/eur-radiol/for-authors/springer-open-choice/); [source 2](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
+| **Model** | No charge under the subscription model ([source](https://link.springer.com/journal/330/how-to-publish-with-us), read 2026-12-29, from a transcribed passage). Hybrid: subscription, with optional open access; the choice is made after acceptance ([source 1](https://journals.myesr.org/eur-radiol/for-authors/springer-open-choice/); [source 2](https://journals.myesr.org/eur-radiol/for-authors/general-information/), read 2026-12-25) |
 | **APC (if OA chosen)** | USD 4,590 / EUR 3,890 / GBP 2,990 if open access is chosen, 2026 list of hybrid journals, prices as of April 2026 ([source 1](https://www.springernature.com/gp/open-research/journals-books/journals); [source 2](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27820862/data/v3), read 2026-12-22); USD 4,890 / EUR 4,090 / GBP 3,190 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
@@ -258,3 +259,4 @@
 | 2026-12-25 | New entry (medical informatics and imaging): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Open access price added from the publisher's price lists for 2026 and 2027; the publisher's rule on AI added and labelled as the publisher's, from its journal-policies page. Both were read on 2026-12-22. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: first decision, standing collections, the statement of the society's editors on AI for authors and reviewers, and the subscription route without a fee. The live pages were not opened: the facts come from transcribed passages of them and from archived copies, as each cell says. | @Zaious (AI-assisted) |
