@@ -106,6 +106,7 @@
 | **APC (if OA chosen)** | No submission fee; an article processing charge applies only to accepted articles (guidelines copy). The MIT Press open-access page says APCs for articles and reviews are "$750 for members of the International Society for Scientometrics and Informetrics (ISSI) and $1200 for non-members"; a waiver programme funded by the Eugene Garfield Foundation exists (open-access page, Wayback copy 2026-11-15, https://web.archive.org/web/20261115144725id_/https://direct.mit.edu/journals/pages/open-access). The local spine, an OpenAlex snapshot, lists 800 USD, which matches neither figure and is treated as a stale spine value |
 | **Gold OA offered?** | Yes, the only route |
 | **Read & Publish agreements** | Blank. Not read |
+| **Submission fee** | None ([source](https://direct.mit.edu/qss/pages/submission-guidelines), read 2026-12-29) |
 
 ---
 
@@ -116,7 +117,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles (original theoretical, empirical or methodological research, typically 5,000 to 8,000 words); Reviews (novel synthesis of a research area, typically 5,000 to 10,000 words); Letters (responses to published research or events, up to about 1,000 words, at editorial discretion); Book reviews (typically 1,000 to 2,000 words) |
-| **Word limit** | "Typically" ranges as above, not hard limits; the page does not say whether references count |
+| **Word limit** | Typical lengths, not hard limits: articles 5,000 to 8,000 words, reviews 5,000 to 10,000, book reviews 1,000 to 2,000, letters up to 1,000. The page does not say whether references count ([source](https://direct.mit.edu/qss/pages/submission-guidelines), read 2026-12-29) |
 | **Word limit negotiability** | Blank. The ranges are labelled "typically"; no statement on exceptions |
 | **Abstract limit** | 200 words at first submission; up to six keywords |
 | **Reference limit** | No cap found. First submission: any consistent author-year style, no numbered references; at revision, APA style |
@@ -333,3 +334,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee, length. | @Zaious (AI-assisted) |

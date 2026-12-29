@@ -102,6 +102,7 @@
 | **Model** | Subscription; articles of global and public health importance are free to all readers on publication ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
 | **APC (if OA chosen)** | None: NEJM does not charge authors any submission or publication fees ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None: no submission or publication fees ([source](https://www.nejm.org/author-center/frequently-asked-questions), read 2026-12-29) |
 
 ---
 
@@ -233,3 +234,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule filled; the journal's own AI rule added. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

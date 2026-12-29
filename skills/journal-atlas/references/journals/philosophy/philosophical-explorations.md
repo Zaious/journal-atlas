@@ -109,6 +109,7 @@
 | **Model** | Hybrid (Open Select option). Evidence: the home page copy dated 2025-12-14 carries the label "Open Select: choose to publish open access" (https://web.archive.org/web/20251214104954/https://www.tandfonline.com/journals/rpex20). OpenAlex open-access status of the 109 articles dated 2021-11-23 to 2026-11-23: closed 55, hybrid 32, green 21, bronze 1 (https://api.openalex.org/works?filter=primary_location.source.id:S125458434), retrieved 2026-11-23 |
 | **APC (if OA chosen)** | USD 3,391 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24); the instructions state no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rpex20&page=instructions), read 2026-11-24); print colour figures cost GBP 300 for a first figure in the 2022-06-23 copy |
 | **Read & Publish agreements** | Blank. No list read. The instructions copy also says the editorial team is interested in open access supplements and invites proposals through the editorial office |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rpex20), read 2026-12-29) |
 
 ---
 
@@ -360,3 +361,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | Word limit: the framing section now gives 9,000 words like the Format section; 10,000 was the 2022 copy. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

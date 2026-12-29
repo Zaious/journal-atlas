@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | On 2026-12-22 the page listed 1 open call for papers: The Right Hemisphere in Language (31 December 2026). A standing call invites proposals from guest editors until 31 December 2027 ([source](https://www.sciencedirect.com/journal/brain-and-language/about/call-for-papers), read 2026-12-22) |
+| **Special issues?** | 1 open call: The Right Hemisphere in Language (deadline 30 June 2027). A standing call invites proposals from guest editors until 31 December 2027 ([source](https://www.sciencedirect.com/journal/brain-and-language/about/call-for-papers), read 2026-12-29) |
 
 ---
 
@@ -235,3 +235,4 @@
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Year-end deadline worded with the date the page was read; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: the open call, whose deadline moved from 31 December 2026 to 30 June 2027. | @Zaious (AI-assisted) |

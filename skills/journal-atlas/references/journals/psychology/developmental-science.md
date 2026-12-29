@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 120 articles published in 2025 ([source](https://onlinelibrary.wiley.com/journal/14677687/journal-metrics), read 2026-12-22) |
-| **Special issues?** | 3 open calls (dates for the full manuscript): Culture, Context, and Brain Development (1 April 2027; its abstract deadline passed on 31 August 2026); From measurement to mechanism, on fetal, infant and toddler neuroimaging (30 April 2027; short proposals by 31 December 2026); The Infant Mind (31 May 2027; abstracts by 1 February 2027) ([source](https://onlinelibrary.wiley.com/page/journal/14677687/call-for-papers), read 2026-12-22) |
+| **Special issues?** | 4 open calls (dates for the full manuscript): Culture, Context, and Brain Development (1 April 2027; its abstract deadline passed on 31 August 2026); From measurement to mechanism, on fetal, infant and toddler neuroimaging (30 April 2027; short proposals by 31 December 2026); The Infant Mind (31 May 2027; abstracts by 1 February 2027); Developmental Science in South Asia (30 June 2027; abstracts by 28 February 2027) ([source](https://onlinelibrary.wiley.com/page/journal/14677687/call-for-papers), read 2026-12-29) |
 
 ---
 
@@ -239,3 +239,4 @@
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: open calls. | @Zaious (AI-assisted) |

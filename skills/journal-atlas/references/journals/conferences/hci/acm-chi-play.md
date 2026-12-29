@@ -76,12 +76,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
+| **Has journal-specific AI policy?** | The conference's page has its own section on generative AI, which applies ACM's policy on authorship ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29) |
+| **Explicit permission gate?** | No permission needed; the page asks authors to disclose the use ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29) |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | The CHI PLAY site did not open to our reader, so no conference rule is known. Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
-| **AI help with writing** | No disclosure needed; use in the research itself must be described ([ACM policy as quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-24) |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
+| **Summary** | The conference's own page for 2027: generative AI tools are permitted; authors are responsible for the content these tools create; the tools and the way they were used must be disclosed, for example in the acknowledgements; a tool cannot be listed as an author ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29). ACM's publisher-wide text, as other ACM conferences quote it since May 2026, is looser on help with the wording ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22); where the two differ, the conference's page is the one its authors are given |
+| **Source URL** | https://chiplay.acm.org/2027/full-papers/ |
 
 ### Preprint Policy
 
@@ -97,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
-| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide conference rate, read on the UMAP 2027 page; full papers appear in PACM HCI, and no page read confirms the 2027 rate for it |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members under the 2027 subsidy for all ACM conferences; none when the corresponding author is at an ACM Open institution; waivers can be requested ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29). The rate for non-members is USD 750, read on another ACM conference page ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -109,8 +108,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | No minimum or maximum page length; typical papers are under 10,000 words ([source](https://chiplay.acm.org/2026/full-papers), read 2026-12-18) |
-| **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
+| **Word limit** | No minimum or maximum page length; typical papers are under 10,000 words, without references, captions and appendices. Papers above 12,000 words are examined on whether the contribution warrants the length ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29) |
+| **Word limit negotiability** | No fixed limit: reviewers weigh the contribution against the length ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29) |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
 | **Supplementary material** | Allowed; gameplay videos encouraged |
@@ -204,12 +203,12 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | Full papers: 18 February 2026 (2026 cycle) ([source](https://chiplay.acm.org/2026/full-papers), read 2026-12-18) |
+| **Submission deadline pattern** | CHI PLAY 2027: full papers 17 February 2027 (23:59 AoE) ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29) |
 | **Where accepted papers appear** | Journal: full papers in Proceedings of the ACM on Human-Computer Interaction (PACM HCI), GAMES track ([source](https://chiplay.acm.org/2026/full-papers/), read 2026-12-27) |
 | **Acceptance rate (recent year)** | 29.0% (computed from 80 accepted of 276 complete submissions, CHI PLAY 2026) ([source](https://chiplay.acm.org/2026/blog/), read 2026-12-19) |
-| **Notification timeline** | ~12-14 weeks |
+| **Notification timeline** | First round on 21 April 2027, about nine weeks after the deadline; final decisions on 23 June 2027 ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29) |
 | **Camera-ready deadline** | ~5-6 weeks |
-| **Rebuttal allowed?** | No separate rebuttal period: authors asked for revisions have 6 weeks to revise and resubmit for a second round of review by the same reviewers ([source](https://chiplay.acm.org/2026/full-papers), read 2026-12-18) |
+| **Rebuttal allowed?** | No separate rebuttal period: authors asked for revisions have 5 weeks (until 26 May 2027) to revise and resubmit for a second round of review by the same reviewers ([source](https://chiplay.acm.org/2027/full-papers/), read 2026-12-29) |
 
 ### Program Committee
 
@@ -289,3 +288,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-26 | New row: where accepted papers appear; left blank, the conference's site refuses automated reading. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: dates, length, review, AI rule and open access rate of CHI PLAY 2027. | @Zaious (AI-assisted) |

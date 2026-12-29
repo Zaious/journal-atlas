@@ -106,6 +106,7 @@
 | **Model** | Hybrid, stated by the journal: the live about page calls it 'a hybrid open access journal' in the Taylor & Francis Open Select programme (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). This replaces the earlier inference from article labels |
 | **APC (if OA chosen)** | USD 5,355 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23); no charge if open access is not chosen |
 | **Read & Publish agreements** | Blank. The Open Select page says institutional agreements may reduce or waive the APC; no list of covered institutions was read |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjem20), read 2026-12-29) |
 
 ---
 
@@ -337,3 +338,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

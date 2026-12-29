@@ -70,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double anonymised, after an initial appraisal by the Editor; submission through ScholarOne (https://www.tandfonline.com/journals/sinq20/about-this-journal, snapshot 2026-10-17) |
+| **Type** | Double anonymous, by two independent referees, after the editor has judged the paper suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=sinq20), read 2026-12-29) |
 | **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not stated on the pages read |
 | **Typical R+R rounds** | Not stated. APA survey (https://apasurvey.philx.org/journals/420): of 20 revised or conditional verdicts, 17 ended in acceptance and 3 in rejection (n=20, self-reported) |
@@ -106,6 +106,7 @@
 | **Model** | Hybrid: part of the Taylor & Francis Open Select programme, with an open-access option; no APC if the author does not choose open access (https://www.tandfonline.com/journals/sinq20/about-this-journal, snapshot 2026-10-17) |
 | **APC (if OA chosen)** | USD 4,137 plus taxes if open access is chosen, price shown for an original article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24); no charge if open access is not chosen ([source](https://www.tandfonline.com/journals/sinq20/about-this-journal), snapshot 2026-10-17) |
 | **Read & Publish agreements** | The page says institutional or funder agreements and memberships exist; the list of participating institutions was not read |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=sinq20), read 2026-12-29) |
 
 ---
 
@@ -116,9 +117,9 @@ Source for this section: the journal's Instructions for authors, read through th
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, symposia, special issues, target articles, review essays and critical discussions; unsolicited manuscripts are accepted (https://www.tandfonline.com/journals/sinq20/about-this-journal, snapshot 2026-10-17). The instructions snapshot of 2025-06-30 is narrower: "Inquiry accepts the following types of article: original articles"; the two pages are not reconciled. The journal publishes only in English (instructions for authors, Wayback snapshot 2025-06-30) |
-| **Word limit** | "There are no word limits for papers in this journal"; authors are asked to include a word count (instructions for authors, Wayback snapshot 2025-06-30) |
-| **Word limit negotiability** | Not applicable as stated: the snapshot sets no word limit (instructions for authors, Wayback snapshot 2025-06-30) |
-| **Abstract limit** | The checklist says the paper "should contain an unstructured abstract of 200 words" (whether 200 is a maximum is not stated); a graphical abstract and a video abstract are optional; between 3 and 6 keywords (instructions for authors, Wayback snapshot 2025-06-30) |
+| **Word limit** | No limit stated: the instructions say there are no word limits, and ask for a word count ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=sinq20), read 2026-12-29) |
+| **Word limit negotiability** | Not applicable: no limit is stated |
+| **Abstract limit** | 200 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=sinq20), read 2026-12-29) |
 | **Reference limit** | No numeric limit stated. Authors are told to use a Taylor & Francis reference guide (PDF at https://files.taylorandfrancis.com/tf_f.pdf, not opened, so the style name is not recorded here). House style: British (-ise) spelling, single quotation marks, quotations of 50 words or more indented, numbers one to nine spelled out (instructions for authors, Wayback snapshot 2025-06-30) |
 | **Supplementary material** | Allowed; published online via Figshare. Data: the journal applies the Taylor & Francis Basic Data Sharing Policy, under which sharing and citing data and giving a Data Availability Statement are encouraged, not required. Disclosure-of-interest statement and funding details are required in the checklist. Authorship follows the Taylor & Francis authorship criteria, affiliations are those where the research was conducted, and the affiliation cannot be changed after acceptance. Review model: after the editor's suitability check, double anonymous review by two independent referees. Fees: "no submission fees, publication fees or page charges"; open access is optional through Open Select with an article publishing charge (amount not stated in the snapshot); print colour figures carry a charge (instructions for authors, Wayback snapshot 2025-06-30) |
 | **Figure/Table limits** | No numeric limit stated. Figures at 1200 dpi for line art, 600 dpi for grayscale and 300 dpi for colour, in EPS, PS, JPEG, GIF or Word; tables should present new information and be supplied in editable form; manuscripts may be submitted in Word, with templates available; required order: title page, abstract, keywords, main text, acknowledgments, declaration of interest, references, appendices, tables, figures, captions (instructions for authors, Wayback snapshot 2025-06-30) |
@@ -320,3 +321,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-12-25 | AI rule: the reason for the leniency number is worded as in the other entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; review type, length, abstract. | @Zaious (AI-assisted) |

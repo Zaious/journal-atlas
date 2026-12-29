@@ -102,6 +102,7 @@
 | **Model** | Subscription-based; no article-level open-access option supported by article processing charges ([source](https://www.acpjournals.org/pb-assets/pdf/AnnalsAuthorInfo-1796765281907.pdf), read 2026-12-19) |
 | **APC (if OA chosen)** | None: Annals does not charge author submission or publication fees ([source](https://www.acpjournals.org/journal/aim/authors3?doi=10.7326%2Faim&publicationCode=aim&), read 2026-12-19) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None: no submission or publication fees ([source](https://www.acpjournals.org/pb-assets/pdf/AnnalsAuthorInfo-1796765281907.pdf), read 2026-12-29) |
 
 ---
 
@@ -232,3 +233,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

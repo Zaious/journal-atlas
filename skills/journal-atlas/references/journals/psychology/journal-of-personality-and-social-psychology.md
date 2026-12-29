@@ -109,7 +109,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | No formal word limit on submissions ([source](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), archived copy of 16 September 2026) |
+| **Word limit** | No formal word limit on submissions ([source](https://www.apa.org/pubs/journals/psp/submit), read 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 250 words, on a separate page ([source](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), archived copy of 16 September 2026) |
 | **Reference limit** | *(pending)* |
@@ -282,3 +282,4 @@
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |

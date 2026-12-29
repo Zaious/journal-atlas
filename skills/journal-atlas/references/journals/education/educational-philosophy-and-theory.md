@@ -109,6 +109,7 @@
 | **APC (if OA chosen)** | Amount not readable: the page says an APC applies only if open access is chosen ('If you choose not to publish open access in this journal, there is no APC') and points to an interactive APC finder, which loads without results unless its form is used (https://www.tandfonline.com/journals/rept20/about-this-journal, read in a real browser on 2026-11-24; finder page https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/). The instructions page states there are no submission fees, publication fees or page charges, and that print colour figures are charged (GBP 300 per figure on the 2022-10-23 copy; the live page was read for the no-fees statement read in a real browser on 2026-11-24) |
 | **Gold OA offered?** | Yes: the live about page calls the journal 'a hybrid open access journal' in the Taylor & Francis Open Select programme (https://www.tandfonline.com/journals/rept20/about-this-journal, read in a real browser on 2026-11-24); the 2024-03-04 home-page copy said the same (https://web.archive.org/web/20240304155049/https://www.tandfonline.com/journals/rept20) |
 | **Read & Publish agreements** | Blank. The Open Select page says institutional agreements may reduce or waive the APC; no list read |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rept20), read 2026-12-29) |
 
 ---
 
@@ -365,3 +366,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
