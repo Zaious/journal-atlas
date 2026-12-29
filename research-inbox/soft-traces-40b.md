@@ -14,7 +14,7 @@
 >
 > Reading dates: read 2026-12-29.
 >
-> A note on the APA Journal Surveys Project figures: they are aggregates of author self-reports, and the APA's own analysis of the project warns that the acceptance rate for most journals "is widely believed to be overstated in the surveys", and that only relative comparisons between journals are credible. The survey figures below are therefore given as self-reported aggregates, not as the journals' own rates. The same class of source as the Philosophia Mathematica APA survey item in batch 1, which Claude counted as-is.
+> A note on the APA Journal Surveys Project figures: they are aggregates of author self-reports, and the APA's own analysis of the project warns that the acceptance rate for most journals "is widely believed to be overstated in the surveys", and that only relative comparisons between journals are credible. The survey figures below are therefore given as self-reported aggregates, not as the journals' own rates. The same class of source as the Philosophia Mathematica APA survey item in batch 1.
 >
 > Verdict up front: **99 items found across 37 journals; 3 journals with none found (American Journal of Education, Journal of Personality, Journalism Studies).** Of the 99, 81 editor, 14 author, 3 unclear, 1 reviewer. Positive and negative accounts are both collected.
 >
@@ -577,7 +577,7 @@ Searched: publisher's journal homepage and journal-metrics subpage, a LinkedIn r
 
 | # | source | URL | date written | role | what happened | verbatim quote | accessed date |
 |---|---|---|---|---|---|---|---|
-| 95 | Editor interview, "Between the lines", September 2026 | https://thesociologicalreview.org/magazine/september-2026/between-the-lines/ | September 2026 | editor | The two editors (both joined the editorial board in 2023; editors for several months as of September 2026; exact start of editorship unknown) say they do not simply press a reject button but explain their decisions to the authors. A "reject" verdict does not necessarily say anything about a paper's quality; often the paper is just not a good fit, or it is simply too specialised for a broader sociological audience. Quite a few papers are desk-rejected for not conforming to the guidelines for authors. | not a good fit | 2026-12-29 |
+| 95 | Editor interview, "Between the lines", September 2026 | https://thesociologicalreview.org/magazine/september-2026/between-the-lines/ | September 2026 | editor | The two editors (one joined the editorial board in 2023, the other had been on it for four years; editors for several months as of September 2026; exact start of editorship unknown) say they do not simply press a reject button but explain their decisions to the authors. A "reject" verdict does not necessarily say anything about a paper's quality; often the paper is just not a good fit, or it is simply too specialised for a broader sociological audience. Quite a few papers are desk-rejected for not conforming to the guidelines for authors. | not a good fit | 2026-12-29 |
 | 96 | Editor interview, "Between the lines", September 2026 | https://thesociologicalreview.org/magazine/september-2026/between-the-lines/ | September 2026 | editor | The editors say finding suitable reviewers is a challenge, with academics increasingly under pressure to do more with less, and the high volume of submissions means not all submissions reach peer review. Once the full paper is read and they decide to proceed, finding reviewers with the right theoretical, methodological and thematic expertise can be "a bit like a puzzle". Reviewers, though independent of one another, often come to similar conclusions about a paper. | like a puzzle | 2026-12-29 |
 
 
@@ -650,7 +650,7 @@ Most items come from editor interviews, farewell reflections and in-journal edit
 
 ---
 
-## Notes for Claude
+## Notes for the check
 
 - Three items found by the researchers were removed at assembly because they are from before 2005, which this batch does not collect: two items from a 2002 APS Observer report of an editors' presentation on publishing (Psychological Bulletin); a Summer 2004 university newsletter profile of the incoming editor-in-chief (The Information Society).
 - Borderline items kept and flagged: the Assessment & Evaluation in Higher Education item is a special-issue editorial whose process fact is that the issue came from an open call and the editorial team's own article was reviewed under the journal's editor; the Journal of Computer Assisted Learning decision letter was read in full from a .docx posted publicly by its recipient on a file host; the Library Quarterly item rests on the editor emeritus's undated teaching slides, which cite the editor's 2002 editorial; the Science Education items were read from scholarly-contents mirrors (the publisher's DOI page returned 403); the Psychological Science editorial was read via a document mirror (the publisher's page returned only a stub); the Journal of Vocational Behavior items were read from PDFs hosted on the former editor's own site; the ACM Computing Surveys Stack Exchange thread was read via a kiwix mirror; the Design Studies blog date is taken from the URL slug, as the page shows no date; the ACM Transactions on Computer-Human Interaction item is dated unknown (c. 2010).
