@@ -122,19 +122,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1073-0516,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 346.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Innovative Human-Technology Interaction | 311 | Human-Computer Interaction |
-| Usability and User Interface Design | 180 | Human-Computer Interaction |
-| Interactive and Immersive Displays | 167 | Human-Computer Interaction |
-| Tactile and Sensory Interactions | 117 | Cognitive Neuroscience |
-| Personal Information Management and User Behavior | 108 | Information Systems and Management |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 67 | 67 of 346 |
+| Usability and User Interface Design | 17 | 17 of 346 |
+| Interactive and Immersive Displays | 17 | 17 of 346 |
+| Privacy, Security, and Data Protection | 17 | 17 of 346 |
+| Social Robot Interaction and HRI | 11 | 11 of 346 |
+| Tactile and Sensory Interactions | 10 | 10 of 346 |
+| Ethics and Social Impacts of AI | 8 | 8 of 346 |
+| Virtual Reality Applications and Impacts | 7 | 7 of 346 |
+| Design Education and Practice | 7 | 7 of 346 |
+| Data Visualization and Analytics | 7 | 7 of 346 |
 
 ### Orientation
 
@@ -274,3 +277,4 @@
 | 2026-12-22 | The subscription route and the restricted version of record removed, because every article is now open access. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

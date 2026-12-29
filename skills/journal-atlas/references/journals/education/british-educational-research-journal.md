@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts below come from Crossref records, with abstracts from Semantic Scholar where stated there, retrieved 2026-11-23.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts below come from Crossref records, with abstracts from Semantic Scholar where stated there, retrieved 2026-11-23.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, source S60281869, works of type article dated 2021-11-23 to 2026-11-23 (673 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.id:S60281869,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. The 10th and 11th topics are tied at 28; the order between tied topics is the API's. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 673.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S60281869,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 570.
 
-| Topic | Article Count |
-|-------|--------------|
-| Teacher Education and Leadership Studies | 109 |
-| School Choice and Performance | 98 |
-| Higher Education Governance and Development | 53 |
-| Higher Education Research Studies | 50 |
-| Teacher Professional Development and Motivation | 45 |
-| Early Childhood Education and Development | 40 |
-| Global Educational Policies and Reforms | 39 |
-| International Student and Expatriate Challenges | 31 |
-| Cultural Capital and Social Class | 30 |
-| Children's Rights and Participation | 28 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| School Choice and Performance | 34 | 34 of 570 |
+| Teacher Education and Leadership Studies | 30 | 30 of 570 |
+| Education and experiences of immigrants and refugees | 20 | 20 of 570 |
+| Higher Education Research Studies | 18 | 18 of 570 |
+| Early Childhood Education and Development | 18 | 18 of 570 |
+| Educational Research and Methods | 16 | 16 of 570 |
+| Environmental and sustainability education | 16 | 16 of 570 |
+| Child Welfare and Adoption | 15 | 15 of 570 |
+| Teacher Professional Development and Motivation | 15 | 15 of 570 |
+| Higher Education Governance and Development | 13 | 13 of 570 |
 
 ### Orientation
 
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule corrected: Wiley publishes the journal, so the Taylor & Francis rule added on 2026-12-22 is removed; the summary now gives the journal's own rule and Wiley's policy page, read again. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

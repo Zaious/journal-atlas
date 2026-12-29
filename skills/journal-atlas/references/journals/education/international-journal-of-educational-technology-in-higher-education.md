@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13, all-time topic counts for the source, not a 5-year window).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2365-9440,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 320.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Online Learning and Analytics | 195 |
-| Online and Blended Learning | 172 |
-| Innovative Teaching and Learning Methods | 103 |
-| E-Learning and Knowledge Management | 69 |
-| Artificial Intelligence in Healthcare and Education | 52 |
-| Impact of Technology on Adolescents | 44 |
-| Innovative Teaching Methods | 44 |
-| Educational Games and Gamification | 43 |
-| AI in Service Interactions | 39 |
-| Technology Adoption and User Behaviour | 32 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Artificial Intelligence in Education | 53 | 53 of 320 |
+| Online Learning and Analytics | 37 | 37 of 320 |
+| Online and Blended Learning | 36 | 36 of 320 |
+| Education during COVID-19 pandemic | 16 | 16 of 320 |
+| Student Assessment and Feedback | 15 | 15 of 320 |
+| Educational Games and Gamification | 14 | 14 of 320 |
+| Intelligent Tutoring Systems and Adaptive Learning | 11 | 11 of 320 |
+| Innovative Teaching and Learning Methods | 10 | 10 of 320 |
+| Innovative Teaching Methods | 9 | 9 of 320 |
+| Technology Adoption and User Behaviour | 8 | 8 of 320 |
 
 ### Orientation
 
@@ -332,3 +332,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

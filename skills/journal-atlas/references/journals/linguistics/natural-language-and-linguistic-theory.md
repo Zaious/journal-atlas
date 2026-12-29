@@ -129,24 +129,20 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0167-806X (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (200 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0167-806X,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 26 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 200.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0167-806X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 186.
 
-| Topic | Article Count |
-|-------|--------------|
-| Syntax, Semantics, Linguistic Variation | 198 |
-| Language Development and Disorders | 76 |
-| Categorization, perception, and language | 73 |
-| Neurobiology of Language and Bilingualism | 60 |
-| Phonetics and Phonology Research | 54 |
-| Linguistics and language evolution | 24 |
-| Linguistic Studies and Language Acquisition | 18 |
-| Turkic and Altaic Linguistics | 17 |
-| Logic, Reasoning, and Knowledge | 16 |
-| Language, Linguistics, Cultural Analysis | 12 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Syntax, Semantics, Linguistic Variation | 158 | 158 of 186 |
+| Phonetics and Phonology Research | 24 | 24 of 186 |
+| Language Development and Disorders | 1 | 1 of 186 |
+| Hearing Impairment and Communication | 1 | 1 of 186 |
+| semigroups and automata theory | 1 | 1 of 186 |
+| Language and cultural evolution | 1 | 1 of 186 |
 
 ### Orientation
 
@@ -344,3 +340,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

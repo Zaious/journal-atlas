@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S71326023,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 242.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Higher Education Research Studies | 4894 |
-| Higher Education Governance and Development | 3753 |
-| University Challenges and Reforms | 2056 |
-| Evaluation of Teaching Practices | 1638 |
-| Higher Education Practises and Engagement | 834 |
-| Education, Philosophy, and Society | 801 |
-| Historical Education Studies Worldwide | 644 |
-| Education and Public Policy | 473 |
-| Academic Freedom and Politics | 438 |
-| Educational Theory and Curriculum Studies | 424 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Higher Education Research Studies | 89 | 89 of 242 |
+| Critical Race Theory in Education | 42 | 42 of 242 |
+| Doctoral Education Challenges and Solutions | 9 | 9 of 242 |
+| Higher Education Governance and Development | 8 | 8 of 242 |
+| Career Development and Diversity | 7 | 7 of 242 |
+| International Student and Expatriate Challenges | 6 | 6 of 242 |
+| Disability Education and Employment | 5 | 5 of 242 |
+| Academic Freedom and Politics | 5 | 5 of 242 |
+| Education and Public Policy | 4 | 4 of 242 |
+| Work-Family Balance Challenges | 3 | 3 of 242 |
 
 ### Orientation
 
@@ -236,3 +236,4 @@
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate, desk rejection rate, time to first decision, time to first review, time to publication (after acceptance). | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

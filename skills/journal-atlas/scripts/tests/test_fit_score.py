@@ -741,7 +741,7 @@ def test_quant_bias_severity_is_read_from_the_leading_term():
 
 
 def test_quant_bias_placeholder_is_unknown():
-    for value in ("*(pending)*", "*(fill manually)*", "N/A", ""):
+    for value in ("*(pending)*", "*(fill manually)*", "N/A", "", "Not applicable in the usual sense: no such papers"):
         assert fit_score._extract_quant_bias(_bias_cell(value)) is None, value
 
 
@@ -809,6 +809,20 @@ def test_a_restriction_that_applies_never_raises_a_score():
         return fit_score.compute_score(paper, {**table, **extra}, fit_score.DEFAULT_WEIGHTS)[0]
 
     assert total(advice) < total({})
+
+
+def test_best_suited_for_counts_only_when_it_names_a_topic():
+    """It gave 100 for the paper's method alone and 55 for naming neither, so
+    a venue with 2 articles on the topic passed venues with many (2026-12-30)."""
+    paper = fit_score.Paper(topics=["Older adults"], methodology="qualitative")
+    table = {"topics": [("Older adults", 5), ("Bioethics", 95)]}
+
+    def scored(text):
+        return fit_score.compute_score(paper, {**table, "best_suited_for": text}, fit_score.DEFAULT_WEIGHTS)
+
+    bare = fit_score.compute_score(paper, table, fit_score.DEFAULT_WEIGHTS)
+    assert scored("Qualitative studies of any subject.") == scored("Laboratory experiments.") == bare
+    assert scored("Work on older adults.")[0] > bare[0]
 
 
 def test_strategic_is_unknown_when_nothing_speaks():
@@ -897,7 +911,7 @@ def test_name_only_match_scores_the_midpoint_and_a_miss_scores_zero():
 def _all_other_dims_perfect(topic_dims):
     """A journal dict whose every dimension but topic scores at the top."""
     return {**topic_dims, "methodology_scores": {"qualitative": 5}, "first_person_acceptance": 5,
-            "review_time_months": 1.0, "best_suited_for": "qualitative"}
+            "review_time_months": 1.0}
 
 
 def test_unknown_relevance_never_scores_above_neutral():

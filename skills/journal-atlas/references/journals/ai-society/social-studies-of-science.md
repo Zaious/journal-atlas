@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are all-time topic-assignment counts for the source; one work can carry several topics, so they describe topic labels, not article totals.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0306-3127,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 211.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy of Biology and Scientific Explanation | 235 |
-| Climate Change Communication and Perception | 132 |
-| Information Systems Theories and Implementation | 131 |
-| scientometrics and bibliometrics research | 126 |
-| Geographies of human-animal interactions | 98 |
-| Race, Genetics, and Society | 85 |
-| History of Science and Medicine | 79 |
-| Contemporary Sociological Theory and Practice | 76 |
-| History of Science and Natural History | 58 |
-| Management and Organizational Studies | 56 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Geographies of human-animal interactions | 9 | 9 of 211 |
+| Race, Genetics, and Society | 9 | 9 of 211 |
+| Posthumanist Ethics and Activism | 8 | 8 of 211 |
+| Research, Science, and Academia | 8 | 8 of 211 |
+| Philosophy of Biology and Scientific Explanation | 7 | 7 of 211 |
+| Information Systems Theories and Implementation | 7 | 7 of 211 |
+| Cybernetics and Technology in Society | 7 | 7 of 211 |
+| Ethics and Social Impacts of AI | 5 | 5 of 211 |
+| Twentieth Century Scientific Developments | 5 | 5 of 211 |
+| Risk Perception and Management | 4 | 4 of 211 |
 
 ### Orientation
 
@@ -342,3 +342,4 @@ Regexes used for every keyword count (case-insensitive, run on 2026-11-23 over t
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

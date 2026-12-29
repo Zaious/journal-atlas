@@ -128,24 +128,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, source S170801797, works of type article dated 2021-11-23 to 2026-11-23 (211 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.id:S170801797,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 68 topics were returned; the top 10 are shown. The 10th and 11th topics are tied at 13; the order between tied topics is the API's. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 211.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S170801797,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 206.
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 152 |
-| Philosophy and Theoretical Science | 100 |
-| Philosophical Ethics and Theory | 85 |
-| Logic, Reasoning, and Knowledge | 34 |
-| Philosophy of Biology and Scientific Explanation | 28 |
-| Feminist Epistemology and Gender Studies | 28 |
-| Logic and Philosophy of Science | 23 |
-| Syntax, Semantics, Linguistic Variation | 18 |
-| Political Philosophy and Ethics | 17 |
-| Decision-Making and Behavioral Economics | 13 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 67 | 67 of 206 |
+| Philosophical Ethics and Theory | 45 | 45 of 206 |
+| Philosophy and Theoretical Science | 39 | 39 of 206 |
+| Philosophy of Biology and Scientific Explanation | 12 | 12 of 206 |
+| Decision-Making and Behavioral Economics | 7 | 7 of 206 |
+| History and Theory of Mathematics | 6 | 6 of 206 |
+| Free Will and Agency | 4 | 4 of 206 |
+| Syntax, Semantics, Linguistic Variation | 3 | 3 of 206 |
+| Political Philosophy and Ethics | 3 | 3 of 206 |
+| Feminist Epistemology and Gender Studies | 3 | 3 of 206 |
 
 ### Orientation
 
@@ -334,3 +334,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

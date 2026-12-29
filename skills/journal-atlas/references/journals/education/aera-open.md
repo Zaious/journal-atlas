@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2738252563,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 499.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| School Choice and Performance | 310 |
-| Critical Race Theory in Education | 157 |
-| Higher Education Research Studies | 130 |
-| Early Childhood Education and Development | 127 |
-| Educational Assessment and Improvement | 103 |
-| Teacher Education and Leadership Studies | 102 |
-| Education during COVID-19 pandemic | 72 |
-| Education, Achievement, and Giftedness | 60 |
-| Parental Involvement in Education | 51 |
-| Career Development and Diversity | 49 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Higher Education Research Studies | 53 | 53 of 499 |
+| School Choice and Performance | 51 | 51 of 499 |
+| Education during COVID-19 pandemic | 39 | 39 of 499 |
+| Critical Race Theory in Education | 38 | 38 of 499 |
+| Early Childhood Education and Development | 28 | 28 of 499 |
+| Teacher Education and Leadership Studies | 23 | 23 of 499 |
+| Education Discipline and Inequality | 19 | 19 of 499 |
+| Education and experiences of immigrants and refugees | 14 | 14 of 499 |
+| Educational Leadership and Practices | 14 | 14 of 499 |
+| Education, Achievement, and Giftedness | 13 | 13 of 499 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-27 | Read by hand on 2026-12-26 and filled in: fees from 2026, article types, length, abstract and the AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal, its publications FAQ and the two open calls, each cited. Pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

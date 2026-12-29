@@ -130,22 +130,22 @@
 
 ## Subject Density
 
-> Source: local spine, an OpenAlex snapshot dated 2026-07-13 ("OpenAlex snapshot 2026-07-13 via spine"). The spine does not state the period the topic counts cover. These are OpenAlex topic-assignment counts: one work can carry several topics, so the counts are not additive and are not article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0007-1005,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 169.
 
-### Top Topics (OpenAlex topic assignments, period not stated)
+### Top Topics (2021-2025)
 
-| Topic | Assignment count |
-|-------|-----------------|
-| Global Educational Policies and Reforms | 607 |
-| Apprenticeships and Vocational Education Systems | 605 |
-| Religious Education and Schools | 602 |
-| Educator Training and Historical Pedagogy | 535 |
-| Teacher Education and Leadership Studies | 452 |
-| Global Education and Multiculturalism | 359 |
-| Historical Education Studies Worldwide | 347 |
-| Education and Critical Thinking Development | 334 |
-| Diverse Education Studies and Reforms | 301 |
-| Educational Robotics and Engineering | 186 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Higher Education Governance and Development | 11 | 11 of 169 |
+| Education, Philosophy, and Society | 11 | 11 of 169 |
+| Teacher Education and Leadership Studies | 10 | 10 of 169 |
+| Cultural Capital and Social Class | 7 | 7 of 169 |
+| Historical Education Studies Worldwide | 7 | 7 of 169 |
+| Global Educational Policies and Reforms | 6 | 6 of 169 |
+| Religious Education and Schools | 5 | 5 of 169 |
+| Multilingual Education and Policy | 4 | 4 of 169 |
+| School Choice and Performance | 4 | 4 of 169 |
+| Values and Moral Education | 4 | 4 of 169 |
 
 ### Orientation
 
@@ -338,3 +338,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics, retrieved 2026-11-23. These counts are OpenAlex topic-assignment counts (one work can carry several topics). The largest figure (2,595) exceeds the journal's 483 records for 2021 to 2026, so they cannot be last-five-year counts; they most likely cover the whole 8,627 works of the source, but the window was not confirmed.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S165709033,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 271.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Anthropological Studies and Insights | 2595 |
-| Anthropology: Ethics, History, Culture | 1077 |
-| Cross-Cultural and Social Analysis | 973 |
-| Pleistocene-Era Hominins and Archaeology | 922 |
-| Archaeology and ancient environmental studies | 732 |
-| Language and cultural evolution | 619 |
-| Archaeological and Geological Studies | 558 |
-| Archaeology and Rock Art Studies | 412 |
-| Forensic Anthropology and Bioarchaeology Studies | 390 |
-| Indigenous Cultures and History | 371 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anthropological Studies and Insights | 39 | 39 of 271 |
+| Archaeology and ancient environmental studies | 11 | 11 of 271 |
+| Geographies of human-animal interactions | 11 | 11 of 271 |
+| Language and cultural evolution | 9 | 9 of 271 |
+| Gender and Feminist Studies | 7 | 7 of 271 |
+| African Studies and Ethnography | 5 | 5 of 271 |
+| Archaeological and Geological Studies | 5 | 5 of 271 |
+| Indigenous Cultures and History | 4 | 4 of 271 |
+| Migration and Exile Studies | 4 | 4 of 271 |
+| Food, Nutrition, and Cultural Practices | 4 | 4 of 271 |
 
 ### Orientation
 
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-24 | AI rule reworded from the reading of 2026-11-24, no new source: citing AI use in two places is a duty to disclose. The page refuses automated reading and was not opened again. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

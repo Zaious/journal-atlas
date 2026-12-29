@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13, all-time topic-assignment counts for the source, not a 5-year window; a work can carry several topics, so counts are not a partition of the 1077 works).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1388-1957,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 294.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics and Social Impacts of AI | 380 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 172 |
-| Privacy, Security, and Data Protection | 162 |
-| Psychology of Moral and Emotional Judgment | 106 |
-| Digital Games and Media | 67 |
-| Social Media and Politics | 61 |
-| Sexuality, Behavior, and Technology | 56 |
-| Artificial Intelligence in Healthcare and Education | 51 |
-| Misinformation and Its Impacts | 46 |
-| Free Will and Agency | 44 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 138 | 138 of 294 |
+| Philosophical Ethics and Theory | 19 | 19 of 294 |
+| Explainable Artificial Intelligence (XAI) | 13 | 13 of 294 |
+| Digitalization, Law, and Regulation | 7 | 7 of 294 |
+| International Law and Human Rights | 6 | 6 of 294 |
+| Innovative Human-Technology Interaction | 6 | 6 of 294 |
+| Smart Cities and Technologies | 6 | 6 of 294 |
+| Artificial Intelligence in Healthcare and Education | 6 | 6 of 294 |
+| Digital Media and Philosophy | 6 | 6 of 294 |
+| Human-Automation Interaction and Safety | 5 | 5 of 294 |
 
 ### Orientation
 
@@ -357,3 +357,4 @@
 | 2026-12-18 | Removed the First-hand reports line: it records a withdrawal by the author, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

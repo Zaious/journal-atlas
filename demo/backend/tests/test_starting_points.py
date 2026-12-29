@@ -165,7 +165,7 @@ def test_a_direction_is_searched_by_the_subject_it_names_too(monkeypatch, guess)
 def test_the_subject_does_not_push_out_the_topics_that_were_read(monkeypatch):
     listed = ["E-Learning and Knowledge Management", "Online and Blended Learning", "Digital Education and Society"]
     _, slugs = read_topics(monkeypatch, "數位學習", topics=listed, subject_names=["digital learning"])
-    assert "learning-media-and-technology" in slugs[:3] and "information-technology-and-libraries" not in slugs[:5]
+    assert "learning-media-and-technology" in slugs[:5] and "information-technology-and-libraries" not in slugs[:5]
 
 
 def test_a_longer_direction_keeps_its_topics_and_adds_the_subject(monkeypatch):

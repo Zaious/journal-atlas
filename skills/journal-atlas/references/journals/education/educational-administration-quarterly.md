@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S124394548,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 118.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Educational Leadership and Practices | 988 |
-| Teacher Education and Leadership Studies | 621 |
-| School Leadership and Teacher Performance | 547 |
-| School Choice and Performance | 223 |
-| Educational Assessment and Improvement | 177 |
-| Global Educational Policies and Reforms | 129 |
-| Educational Leadership and Administration | 108 |
-| Critical Race Theory in Education | 103 |
-| Politics, Economics, and Education Policy | 80 |
-| Teacher Professional Development and Motivation | 65 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Educational Leadership and Practices | 32 | 32 of 118 |
+| Teacher Education and Leadership Studies | 15 | 15 of 118 |
+| School Leadership and Teacher Performance | 14 | 14 of 118 |
+| Critical Race Theory in Education | 9 | 9 of 118 |
+| Educational Assessment and Improvement | 6 | 6 of 118 |
+| Education in Rural Contexts | 4 | 4 of 118 |
+| scientometrics and bibliometrics research | 3 | 3 of 118 |
+| School Choice and Performance | 3 | 3 of 118 |
+| Parental Involvement in Education | 3 | 3 of 118 |
+| Education Discipline and Inequality | 3 | 3 of 118 |
 
 ### Orientation
 
@@ -236,3 +236,4 @@
 | 2026-12-27 | Read by hand on 2026-12-26 and filled in: review, length, abstract and fees. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal, each cited. Pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

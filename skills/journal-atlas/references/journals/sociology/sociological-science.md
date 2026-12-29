@@ -131,24 +131,24 @@
 
 ## Subject Density
 
-> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23. Crossref holds no abstracts for this journal. The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-11-25).
+> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23. Crossref holds no abstracts for this journal. The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-12-30).
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 2330-6696 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (183 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:2330-6696,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 170 topics were returned; the top 10 are shown. The 10th and 11th topics are tied at 12; the order between tied topics is the API's. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 183.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2330-6696,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 151.
 
-| Topic | Article Count |
-|-------|--------------|
-| Intergenerational and Educational Inequality Studies | 43 |
-| Cultural Capital and Social Class | 22 |
-| Family Dynamics and Relationships | 19 |
-| Labor market dynamics and wage inequality | 18 |
-| Racial and Ethnic Identity Research | 15 |
-| School Choice and Performance | 14 |
-| Names, Identity, and Discrimination Research | 14 |
-| Electoral Systems and Political Participation | 13 |
-| Gender, Labor, and Family Dynamics | 13 |
-| Migration, Refugees, and Integration | 12 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Intergenerational and Educational Inequality Studies | 16 | 16 of 151 |
+| Names, Identity, and Discrimination Research | 9 | 9 of 151 |
+| Electoral Systems and Political Participation | 6 | 6 of 151 |
+| Urban, Neighborhood, and Segregation Studies | 6 | 6 of 151 |
+| Cultural Capital and Social Class | 6 | 6 of 151 |
+| Labor market dynamics and wage inequality | 5 | 5 of 151 |
+| Social and Intergroup Psychology | 5 | 5 of 151 |
+| Family Dynamics and Relationships | 4 | 4 of 151 |
+| Advanced Causal Inference Techniques | 4 | 4 of 151 |
+| Gender Diversity and Inequality | 4 | 4 of 151 |
 
 ### Orientation
 
@@ -331,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-22 | Publication status added: closed to submissions until 2027-01-04; links moved to the journal's new site; board, fees, review steps, file formats and abstract length brought in line with the new pages, and older facts marked with their archived copy. | @Zaious (AI-assisted) |
 | 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

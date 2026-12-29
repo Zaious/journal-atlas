@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-29.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S94908168,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 869.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Higher Education Governance and Development | 2430 |
-| Higher Education Research Studies | 1064 |
-| Evaluation of Teaching Practices | 672 |
-| University Challenges and Reforms | 600 |
-| International Student and Expatriate Challenges | 368 |
-| Research, Science, and Academia | 333 |
-| Doctoral Education Challenges and Solutions | 329 |
-| Global Education Systems and Policies | 296 |
-| Higher Education and Employability | 264 |
-| Education and Public Policy | 218 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Higher Education Governance and Development | 246 | 246 of 869 |
+| Doctoral Education Challenges and Solutions | 73 | 73 of 869 |
+| Higher Education Research Studies | 64 | 64 of 869 |
+| International Student and Expatriate Challenges | 29 | 29 of 869 |
+| Evaluation of Teaching Practices | 26 | 26 of 869 |
+| Higher Education and Employability | 25 | 25 of 869 |
+| scientometrics and bibliometrics research | 16 | 16 of 869 |
+| Education during COVID-19 pandemic | 16 | 16 of 869 |
+| Intergenerational and Educational Inequality Studies | 15 | 15 of 869 |
+| Higher Education Practises and Engagement | 15 | 15 of 869 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-29 | New entry: identity, metrics and topics from OpenAlex; facts from the journal's pages, checked against transcribed passages and an archived copy of the home page of 15 October 2026; the live pages were not opened again. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

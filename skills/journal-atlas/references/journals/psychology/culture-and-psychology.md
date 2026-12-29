@@ -122,24 +122,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis retrieved 2026-05 (not refreshed). **Caution**: the figures below are OpenAlex topic-assignment counts (one work can carry several topics) and the counting window was not recorded; they exceed the 306 Crossref journal articles of 2021-2026, so they cannot be article counts for that window. Read them as a relative ranking only.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1354-067X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 245.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Topic-assignment count |
-|-------|--------------|
-| Social Representations and Identity | 501 |
-| Cultural Differences and Values | 301 |
-| Community Health and Development | 197 |
-| Language, Discourse, Communication Strategies | 149 |
-| Language, Metaphor, and Cognition | 113 |
-| Counseling, Therapy, and Family Dynamics | 67 |
-| Academic and Historical Perspectives in Psychology | 55 |
-| Social and Intergroup Psychology | 52 |
-| Cultural Capital and Social Class | 49 |
-| Innovative Education and Learning Practices | 43 |
-
-*(Top 10 OpenAlex topic ranking, 2026-05.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Representations and Identity | 29 | 29 of 245 |
+| Cultural Differences and Values | 13 | 13 of 245 |
+| Psychology of Development and Education | 10 | 10 of 245 |
+| Grief, Bereavement, and Mental Health | 7 | 7 of 245 |
+| Hannah Arendt's Political Philosophy | 7 | 7 of 245 |
+| Diaspora, migration, transnational identity | 6 | 6 of 245 |
+| Social and Intergroup Psychology | 5 | 5 of 245 |
+| Phenomenology and Existential Philosophy | 5 | 5 of 245 |
+| Academic and Historical Perspectives in Psychology | 5 | 5 of 245 |
+| Cultural, Psychoanalytic, and Sociopolitical Reflections | 5 | 5 of 245 |
 
 ### Orientation
 
@@ -338,3 +336,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -129,22 +129,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are all-time topic-assignment counts for the source; one work can carry several topics, so they describe topic labels, not article totals.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1369-118X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 822.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Social Media and Politics | 1185 |
-| News Media Framing and Political Communication | 372 |
-| Impact of Technology on Adolescents | 325 |
-| Gender, Feminism, and Media | 284 |
-| Digital Games and Media | 214 |
-| Misinformation and Its Impacts | 189 |
-| Privacy, Security, and Data Protection | 182 |
-| Hate Speech and Cyberbullying Detection | 177 |
-| Digital Economy and Work Transformation | 176 |
-| Ethics and Social Impacts of AI | 166 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Media and Politics | 110 | 110 of 822 |
+| Ethics and Social Impacts of AI | 67 | 67 of 822 |
+| Misinformation and Its Impacts | 63 | 63 of 822 |
+| Populism, Right-Wing Movements | 28 | 28 of 822 |
+| Gender, Feminism, and Media | 28 | 28 of 822 |
+| News Media Framing and Political Communication | 23 | 23 of 822 |
+| Digital Economy and Work Transformation | 21 | 21 of 822 |
+| Privacy, Security, and Data Protection | 18 | 18 of 822 |
+| Digital Games and Media | 17 | 17 of 822 |
+| Media and Digital Communication | 15 | 15 of 822 |
 
 ### Orientation
 
@@ -337,3 +337,4 @@
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

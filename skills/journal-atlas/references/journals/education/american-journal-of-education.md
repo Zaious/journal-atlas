@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S37813251,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 104.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| School Choice and Performance | 380 |
-| Historical Education Studies Worldwide | 277 |
-| Critical Race Theory in Education | 176 |
-| Teacher Education and Leadership Studies | 175 |
-| Educational Assessment and Improvement | 171 |
-| Educational Theory and Curriculum Studies | 127 |
-| Educational Leadership and Practices | 124 |
-| Education, Philosophy, and Society | 121 |
-| Higher Education Research Studies | 115 |
-| Global Educational Policies and Reforms | 94 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| School Choice and Performance | 14 | 14 of 104 |
+| Teacher Education and Leadership Studies | 12 | 12 of 104 |
+| Critical Race Theory in Education | 10 | 10 of 104 |
+| Education and experiences of immigrants and refugees | 6 | 6 of 104 |
+| Educational Assessment and Improvement | 6 | 6 of 104 |
+| Educational Leadership and Practices | 6 | 6 of 104 |
+| Children's Rights and Participation | 4 | 4 of 104 |
+| Higher Education Research Studies | 3 | 3 of 104 |
+| Education Discipline and Inequality | 3 | 3 of 104 |
+| Teacher Professional Development and Motivation | 3 | 3 of 104 |
 
 ### Orientation
 
@@ -225,3 +225,4 @@
 |------|--------|----|
 | 2026-12-27 | The journal's own page, opened by hand on 2026-12-26, permits AI writing tools when they are cited. The entry had carried a stricter rule taken from another journal of the same publisher; it is corrected. Review, fee, length and abstract filled in. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's rule as another entry records it, each cited. Pages on journals.uchicago.edu refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

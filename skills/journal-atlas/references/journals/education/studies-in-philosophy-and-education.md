@@ -129,24 +129,24 @@ Open access licences offered: CC BY or CC BY-NC-ND 4.0 (same page).
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); OpenAlex had been over its daily budget on 2026-11-23, when the rest of this entry was written. Crossref carries no subject field for this journal. The orientation counts below come from Crossref records instead.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); OpenAlex had been over its daily budget on 2026-11-23, when the rest of this entry was written. Crossref carries no subject field for this journal. The orientation counts below come from Crossref records instead.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0039-3746 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (185 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0039-3746,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 126 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 185.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0039-3746,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 173.
 
-| Topic | Article Count |
-|-------|--------------|
-| Education, Philosophy, and Society | 121 |
-| Educational Philosophies and Pedagogies | 47 |
-| Digital Education and Society | 28 |
-| Pragmatism in Philosophy and Education | 19 |
-| Critical and Liberation Pedagogy | 18 |
-| Phenomenology and Existential Philosophy | 15 |
-| Postmodernism in Literature and Education | 14 |
-| University Challenges and Reforms | 13 |
-| Posthumanist Ethics and Activism | 12 |
-| Philosophy and Historical Thought | 11 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Philosophy, and Society | 41 | 41 of 173 |
+| Pragmatism in Philosophy and Education | 8 | 8 of 173 |
+| Digital Education and Society | 8 | 8 of 173 |
+| Educator Training and Historical Pedagogy | 7 | 7 of 173 |
+| Postmodernism in Literature and Education | 7 | 7 of 173 |
+| Educational Philosophies and Pedagogies | 7 | 7 of 173 |
+| University Challenges and Reforms | 6 | 6 of 173 |
+| Critical and Liberation Pedagogy | 6 | 6 of 173 |
+| Feminist Epistemology and Gender Studies | 4 | 4 of 173 |
+| Critical Race Theory in Education | 3 | 3 of 173 |
 
 ### Orientation
 
@@ -334,3 +334,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Publisher's 2027 open access price added; dead link replaced by plain text; embargo for the accepted manuscript added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

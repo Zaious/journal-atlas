@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S78398831,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 569.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Teaching and Learning Methods | 716 |
-| Visual and Cognitive Learning Processes | 553 |
-| Education, Achievement, and Giftedness | 410 |
-| Educational Strategies and Epistemologies | 271 |
-| Science Education and Pedagogy | 219 |
-| Reading and Literacy Development | 200 |
-| Mathematics Education and Pedagogy | 195 |
-| Mathematics Education and Teaching Techniques | 192 |
-| Early Childhood Education and Development | 180 |
-| Cognitive and developmental aspects of mathematical skills | 164 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Achievement, and Giftedness | 78 | 78 of 569 |
+| Visual and Cognitive Learning Processes | 44 | 44 of 569 |
+| Reading and Literacy Development | 37 | 37 of 569 |
+| Innovative Teaching and Learning Methods | 33 | 33 of 569 |
+| Student Assessment and Feedback | 33 | 33 of 569 |
+| Early Childhood Education and Development | 21 | 21 of 569 |
+| Cognitive and developmental aspects of mathematical skills | 19 | 19 of 569 |
+| Teacher Education and Leadership Studies | 15 | 15 of 569 |
+| Educational Environments and Student Outcomes | 15 | 15 of 569 |
+| Multilingual Education and Policy | 14 | 14 of 569 |
 
 ### Orientation
 
@@ -237,3 +237,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

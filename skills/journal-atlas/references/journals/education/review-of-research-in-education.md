@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S79610357,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 98.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Critical Race Theory in Education | 96 |
-| Teacher Education and Leadership Studies | 78 |
-| Educational Research and Methods | 75 |
-| School Choice and Performance | 61 |
-| Educational Assessment and Improvement | 50 |
-| Multilingual Education and Policy | 49 |
-| Educational Theory and Curriculum Studies | 48 |
-| Global Educational Policies and Reforms | 38 |
-| Early Childhood Education and Development | 32 |
-| Educational Assessment and Pedagogy | 32 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Critical Race Theory in Education | 12 | 12 of 98 |
+| Educational Research and Methods | 8 | 8 of 98 |
+| Creativity in Education and Neuroscience | 6 | 6 of 98 |
+| Early Childhood Education and Development | 4 | 4 of 98 |
+| Educational Assessment and Improvement | 4 | 4 of 98 |
+| Multilingual Education and Policy | 3 | 3 of 98 |
+| Youth Development and Social Support | 3 | 3 of 98 |
+| Education and experiences of immigrants and refugees | 3 | 3 of 98 |
+| Digital Education and Society | 3 | 3 of 98 |
+| Critical and Liberation Pedagogy | 3 | 3 of 98 |
 
 ### Orientation
 
@@ -227,3 +227,4 @@
 |------|--------|----|
 | 2026-12-27 | Read by hand on 2026-12-26 and filled in: fees and the last call for proposals; the page states no length, abstract length or AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal and its publications FAQ, each cited. Pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

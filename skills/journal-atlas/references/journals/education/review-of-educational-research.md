@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are all-time topic-assignment counts for the source; a work can carry several topics, so the counts are not article counts and do not sum to the journal's output.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0034-6543,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 205.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Teacher Education and Leadership Studies | 452 |
-| School Choice and Performance | 325 |
-| Early Childhood Education and Development | 274 |
-| Apprenticeships and Vocational Education Systems | 250 |
-| Education and Critical Thinking Development | 235 |
-| Parental Involvement in Education | 213 |
-| Innovative Teaching and Learning Methods | 192 |
-| Diverse Educational Innovations Studies | 189 |
-| Reading and Literacy Development | 173 |
-| Education and Technology Integration | 157 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Critical Race Theory in Education | 21 | 21 of 205 |
+| Reading and Literacy Development | 17 | 17 of 205 |
+| Teacher Education and Leadership Studies | 15 | 15 of 205 |
+| Early Childhood Education and Development | 11 | 11 of 205 |
+| Education Discipline and Inequality | 6 | 6 of 205 |
+| School Choice and Performance | 5 | 5 of 205 |
+| Cognitive and developmental aspects of mathematical skills | 5 | 5 of 205 |
+| Science Education and Pedagogy | 4 | 4 of 205 |
+| Visual and Cognitive Learning Processes | 4 | 4 of 205 |
+| Parental Involvement in Education | 4 | 4 of 205 |
 
 ### Orientation
 
@@ -332,3 +332,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

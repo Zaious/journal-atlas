@@ -118,19 +118,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1572-0373,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 90.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Social Robot Interaction and HRI | 127 | Social Psychology |
-| Language and Cultural Evolution | 93 | Cultural Studies |
-| Child and Animal Learning Development | 79 | Developmental and Educational Psychology |
-| Action Observation and Synchronization | 73 | Social Psychology |
-| Language, Metaphor, and Cognition | 48 | Experimental and Cognitive Psychology |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13. Note: Interaction Studies is at the **HRI + linguistics + cognitive science crossover** — narrower and more specialty-focused than mainstream HCI.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Robot Interaction and HRI | 35 | 35 of 90 |
+| Language, Discourse, Communication Strategies | 7 | 7 of 90 |
+| Human-Animal Interaction Studies | 5 | 5 of 90 |
+| Human-Automation Interaction and Safety | 4 | 4 of 90 |
+| Child and Animal Learning Development | 4 | 4 of 90 |
+| Innovative Human-Technology Interaction | 3 | 3 of 90 |
+| EFL/ESL Teaching and Learning | 2 | 2 of 90 |
+| Diverse Music Education Insights | 2 | 2 of 90 |
+| Animal Vocal Communication and Behavior | 2 | 2 of 90 |
+| Language and cultural evolution | 2 | 2 of 90 |
 
 ### Orientation
 
@@ -270,3 +273,4 @@
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

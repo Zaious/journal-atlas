@@ -134,7 +134,7 @@ Original Research, Hypothesis and Theory, Systematic Review, Review, Methods (A-
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis retrieved 2026-05-13 (not refreshed). **Caution**: these are OpenAlex topic-assignment counts for the whole journal (one work can carry several topics), not article counts for the Personality and Social Psychology section.
+> **Caution**: the topic counts are for the whole journal, not for the Personality and Social Psychology section.
 
 ### Personality and Social Psychology Section — Scope
 
@@ -144,17 +144,22 @@ The section page fetched on 2026-11-23 shows no scope text (the fetch returned o
 
 Open Research Topics on the section page, 2026-11-23: "Psychology of Flourishing in Context", "Personality Disorders in Contemporary Digital Society", "Discretionary Employee Behavior at Work", "Risk Perception, Risk Acceptance, and Consumer Vulnerability". The earlier example "Towards Reflexive and Context-Sensitive Research in Personality and Social Psychology" was not on the page read, so the inference about reflexive or qualitative openness drawn from it is withdrawn.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Topic-assignment count | Field | Note |
-|-------|--------------|-------|------|
-| Neural and Behavioral Psychology Studies | 2,490 | Cognitive Neuroscience | Whole journal |
-| Child and Adolescent Psychosocial and Emotional Development | 2,252 | Clinical Psychology | Whole journal |
-| COVID-19 and Mental Health | 2,140 | Clinical Psychology | Whole journal |
-| Behavioral Health and Interventions | 2,101 | Applied Psychology | Whole journal |
-| Job Satisfaction and Organizational Behavior | 2,070 | Organizational Behavior | Whole journal |
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1664-1078,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 25,864.
 
-*(Top 5 of the OpenAlex topic ranking, 2026-05-13.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 869 | 869 of 25864 |
+| COVID-19 and Mental Health | 767 | 767 of 25864 |
+| Sport Psychology and Performance | 522 | 522 of 25864 |
+| EFL/ESL Teaching and Learning | 472 | 472 of 25864 |
+| Psychological Well-being and Life Satisfaction | 431 | 431 of 25864 |
+| Impact of Technology on Adolescents | 372 | 372 of 25864 |
+| Mindfulness and Compassion Interventions | 361 | 361 of 25864 |
+| Psychometric Methodologies and Testing | 303 | 303 of 25864 |
+| Entrepreneurship Studies and Influences | 299 | 299 of 25864 |
+| Physical Activity and Health | 296 | 296 of 25864 |
 
 ### Orientation
 
@@ -358,3 +363,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; publishing fees corrected from CHF 3,150 to CHF 3,250 (A-type) and from CHF 2,500 to CHF 2,600 (B-type); a forum link that no longer shows its thread marked. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

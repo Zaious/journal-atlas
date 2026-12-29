@@ -129,22 +129,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13, all-time topic counts for the source, not a 5-year window).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0007-1013,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 560.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Online and Blended Learning | 1373 |
-| Innovative Teaching and Learning Methods | 872 |
-| Education and Technology Integration | 797 |
-| Online Learning and Analytics | 449 |
-| Educational Games and Gamification | 303 |
-| Reflective Practices in Education | 251 |
-| Mobile Learning in Education | 247 |
-| Child Development and Digital Technology | 243 |
-| Impact of Technology on Adolescents | 229 |
-| Gender and Technology in Education | 190 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Online Learning and Analytics | 55 | 55 of 560 |
+| Intelligent Tutoring Systems and Adaptive Learning | 40 | 40 of 560 |
+| Teaching and Learning Programming | 35 | 35 of 560 |
+| Educational Games and Gamification | 34 | 34 of 560 |
+| Online and Blended Learning | 33 | 33 of 560 |
+| Artificial Intelligence in Education | 29 | 29 of 560 |
+| Virtual Reality Applications and Impacts | 25 | 25 of 560 |
+| Innovative Teaching and Learning Methods | 22 | 22 of 560 |
+| Education during COVID-19 pandemic | 16 | 16 of 560 |
+| Augmented Reality Applications | 14 | 14 of 560 |
 
 ### Orientation
 
@@ -330,3 +330,4 @@
 | 2026-12-25 | Open access price: the publisher's price file of 23 December 2026 read; it now names the journal once. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: live author guidelines read in place of the 2024 archived copy: length, review type, AI statement. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

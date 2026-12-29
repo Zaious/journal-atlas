@@ -123,19 +123,22 @@ Source for this section: guide for authors, https://www.sciencedirect.com/journa
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13. These are OpenAlex topic-assignment counts (a work can carry several topics), not counts of distinct articles.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0747-5632,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,704.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Impact of Technology on Adolescents | 2,437 | Sociology and Political Science |
-| Digital Marketing and Social Media | 1,318 | Sociology and Political Science |
-| Technology Adoption and User Behaviour | 1,253 | Information Systems and Management |
-| Social Media and Politics | 967 | Communication |
-| Child Development and Digital Technology | 942 | Education |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Impact of Technology on Adolescents | 236 | 236 of 1704 |
+| Social Robot Interaction and HRI | 76 | 76 of 1704 |
+| Misinformation and Its Impacts | 68 | 68 of 1704 |
+| Virtual Reality Applications and Impacts | 65 | 65 of 1704 |
+| Digital Marketing and Social Media | 63 | 63 of 1704 |
+| Digital Games and Media | 56 | 56 of 1704 |
+| AI in Service Interactions | 50 | 50 of 1704 |
+| Bullying, Victimization, and Aggression | 47 | 47 of 1704 |
+| Technology Adoption and User Behaviour | 40 | 40 of 1704 |
+| Child Development and Digital Technology | 38 | 38 of 1704 |
 
 ### Orientation
 
@@ -381,3 +384,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-12-22 | Highlight length and number of keywords updated to the current guide. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI image rule restated by image type from the publisher's current policy; year-end deadline worded with the date the page was read; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

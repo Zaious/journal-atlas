@@ -130,24 +130,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 1047-7039 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (469 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:1047-7039,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 469.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1047-7039,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 505.
 
-| Topic | Article Count |
-|-------|--------------|
-| Management and Organizational Studies | 132 |
-| Innovation and Knowledge Management | 79 |
-| Job Satisfaction and Organizational Behavior | 67 |
-| Entrepreneurship Studies and Influences | 54 |
-| Team Dynamics and Performance | 51 |
-| Gender Diversity and Inequality | 46 |
-| Corporate Finance and Governance | 37 |
-| Social Power and Status Dynamics | 31 |
-| Political Influence and Corporate Strategies | 27 |
-| Experimental Behavioral Economics Studies | 24 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Management and Organizational Studies | 60 | 60 of 505 |
+| Innovation and Knowledge Management | 38 | 38 of 505 |
+| Entrepreneurship Studies and Influences | 36 | 36 of 505 |
+| Team Dynamics and Performance | 29 | 29 of 505 |
+| Gender Diversity and Inequality | 26 | 26 of 505 |
+| Job Satisfaction and Organizational Behavior | 21 | 21 of 505 |
+| Corporate Finance and Governance | 20 | 20 of 505 |
+| Work-Family Balance Challenges | 13 | 13 of 505 |
+| Decision-Making and Behavioral Economics | 11 | 11 of 505 |
+| Political Influence and Corporate Strategies | 11 | 11 of 505 |
 
 ### Orientation
 
@@ -403,3 +403,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: calls for papers. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

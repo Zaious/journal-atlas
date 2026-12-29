@@ -119,19 +119,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0018-7208,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 407.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Human-Automation Interaction and Safety | 1,655 | Social Psychology |
-| Ergonomics and Musculoskeletal Disorders | 545 | Social Psychology |
-| Safety Warnings and Signage | 491 | Social Psychology |
-| Traffic and Road Safety | 462 | Safety, Risk, Reliability and Quality |
-| Musculoskeletal Pain and Rehabilitation | 333 | Pharmacology |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13. Note: Strong ergonomics + automation safety focus — narrower than mainstream HCI.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Human-Automation Interaction and Safety | 146 | 146 of 407 |
+| Ergonomics and Musculoskeletal Disorders | 29 | 29 of 407 |
+| Team Dynamics and Performance | 14 | 14 of 407 |
+| Virtual Reality Applications and Impacts | 12 | 12 of 407 |
+| Traffic and Road Safety | 11 | 11 of 407 |
+| Prosthetics and Rehabilitation Robotics | 9 | 9 of 407 |
+| Sleep and Work-Related Fatigue | 8 | 8 of 407 |
+| Occupational Health and Performance | 7 | 7 of 407 |
+| Safety Warnings and Signage | 7 | 7 of 407 |
+| Space Exploration and Technology | 6 | 6 of 407 |
 
 ### Orientation
 
@@ -269,3 +272,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

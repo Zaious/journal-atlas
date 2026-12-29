@@ -55,9 +55,11 @@ is filled in. Every scoring dimension returns "unknown" rather than a midpoint
 when the evidence is missing, so a recommendation carries an **evidence
 coverage** percentage alongside its score:
 
-Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.py` (median over entries, range in brackets):
+Measured 2026-12-30 with `python skills/journal-atlas/scripts/coverage_by_tier.py` (median over entries, range in brackets):
 
-- **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
+- **<!--n:sourced-->114<!--/n--> Sourced entries: 45% (25–70).** It was 60% until
+  2026-12-30, when the list of papers a venue suits stopped counting unless it names the paper's topic
+  ([why](status/SCORING_2026-12-30.md)). Their claims cite sources; where no source was found
   the field stays blank.
 - **<!--n:ai-->805<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and

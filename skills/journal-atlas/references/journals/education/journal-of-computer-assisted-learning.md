@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S5743915,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 743.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Teaching and Learning Methods | 576 |
-| Online and Blended Learning | 532 |
-| Intelligent Tutoring Systems and Adaptive Learning | 461 |
-| Visual and Cognitive Learning Processes | 381 |
-| Educational Technology and E-Learning | 311 |
-| Educational Technology in Learning | 309 |
-| Education and Technology Integration | 274 |
-| Online Learning and Analytics | 244 |
-| Teaching and Learning Programming | 185 |
-| Educational Games and Gamification | 167 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Online Learning and Analytics | 62 | 62 of 743 |
+| Teaching and Learning Programming | 59 | 59 of 743 |
+| Visual and Cognitive Learning Processes | 59 | 59 of 743 |
+| Educational Games and Gamification | 56 | 56 of 743 |
+| Online and Blended Learning | 46 | 46 of 743 |
+| Artificial Intelligence in Education | 38 | 38 of 743 |
+| Virtual Reality Applications and Impacts | 36 | 36 of 743 |
+| Innovative Teaching and Learning Methods | 31 | 31 of 743 |
+| Intelligent Tutoring Systems and Adaptive Learning | 30 | 30 of 743 |
+| Augmented Reality Applications | 25 | 25 of 743 |
 
 ### Orientation
 
@@ -235,3 +235,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

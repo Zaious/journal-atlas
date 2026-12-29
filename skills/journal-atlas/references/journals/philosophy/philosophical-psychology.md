@@ -130,24 +130,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, source S27428843, works of type article dated 2021-11-23 to 2026-11-23 (640 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.id:S27428843,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 640.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S27428843,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 564.
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 291 |
-| Epistemology, Ethics, and Metaphysics | 203 |
-| Mental Health and Psychiatry | 145 |
-| Philosophical Ethics and Theory | 133 |
-| Embodied and Extended Cognition | 124 |
-| Phenomenology and Existential Philosophy | 85 |
-| Psychology of Moral and Emotional Judgment | 76 |
-| Philosophy of Biology and Scientific Explanation | 61 |
-| Feminist Epistemology and Gender Studies | 50 |
-| Free Will and Agency | 49 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy and Theoretical Science | 113 | 113 of 564 |
+| Mental Health and Psychiatry | 57 | 57 of 564 |
+| Epistemology, Ethics, and Metaphysics | 53 | 53 of 564 |
+| Philosophical Ethics and Theory | 48 | 48 of 564 |
+| Embodied and Extended Cognition | 40 | 40 of 564 |
+| Psychology of Moral and Emotional Judgment | 35 | 35 of 564 |
+| Free Will and Agency | 18 | 18 of 564 |
+| Psychedelics and Drug Studies | 16 | 16 of 564 |
+| Phenomenology and Existential Philosophy | 11 | 11 of 564 |
+| Social and Intergroup Psychology | 10 | 10 of 564 |
 
 ### Orientation
 
@@ -366,3 +366,4 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; review type. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

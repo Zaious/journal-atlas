@@ -127,19 +127,22 @@ The journal adds that pre-publication versions should be acknowledged in the dec
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0951-5666,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,215.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Ethics and Social Impacts of AI | 1,052 | Safety Research |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 324 | Cognitive Neuroscience |
-| Artificial Intelligence in Healthcare and Education | 268 | Health Informatics |
-| Embodied and Extended Cognition | 185 | Cognitive Neuroscience |
-| AI in Service Interactions | 177 | Artificial Intelligence |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13. AI & Society is at the AI × STS × HCI × Ethics intersection.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 553 | 553 of 1215 |
+| Cybernetics and Technology in Society | 72 | 72 of 1215 |
+| Social Robot Interaction and HRI | 48 | 48 of 1215 |
+| Art, Technology, and Culture | 29 | 29 of 1215 |
+| Artificial Intelligence in Healthcare and Education | 25 | 25 of 1215 |
+| Digitalization, Law, and Regulation | 21 | 21 of 1215 |
+| Literary and Philosophical Studies | 21 | 21 of 1215 |
+| Explainable Artificial Intelligence (XAI) | 18 | 18 of 1215 |
+| Smart Cities and Technologies | 17 | 17 of 1215 |
+| Digital and Traditional Archives Management | 16 | 16 of 1215 |
 
 ### Orientation
 
@@ -357,3 +360,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-12-17 | Reviewer-culture blank now notes that the public-log report records desk rejections only | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: old tier wording removed; template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: open calls checked on the journal's collections and call for papers pages; none open. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

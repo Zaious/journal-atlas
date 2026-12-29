@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are OpenAlex topic-assignment counts, all-time and not a 5-year window; a work can carry several topics, so counts are not additive and are not article counts. The spine shows topic counts above the journal's total works for some journals; here the largest is 1,517 against 3,890 works.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1461-4448,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,221.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Topic-assignment count |
-|-------|------------------------|
-| Social Media and Politics | 1,517 |
-| News Media Framing and Political Communication | 571 |
-| Impact of Technology on Adolescents | 557 |
-| Gender, Feminism, and Media | 478 |
-| Digital Games and Media | 467 |
-| Hate Speech and Cyberbullying Detection | 311 |
-| Misinformation and Its Impacts | 306 |
-| Digital Marketing and Social Media | 207 |
-| Privacy, Security, and Data Protection | 172 |
-| Digital Economy and Work Transformation | 172 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Media and Politics | 140 | 140 of 1221 |
+| Misinformation and Its Impacts | 110 | 110 of 1221 |
+| Media and Digital Communication | 62 | 62 of 1221 |
+| Ethics and Social Impacts of AI | 59 | 59 of 1221 |
+| Gender, Feminism, and Media | 55 | 55 of 1221 |
+| News Media Framing and Political Communication | 52 | 52 of 1221 |
+| Digital Economy and Work Transformation | 52 | 52 of 1221 |
+| Digital Games and Media | 40 | 40 of 1221 |
+| Impact of Technology on Adolescents | 35 | 35 of 1221 |
+| Privacy, Security, and Data Protection | 27 | 27 of 1221 |
 
 ### Orientation
 
@@ -339,3 +339,4 @@
 | 2026-12-17 | Corrected the evidence banner, which still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; the journal's own AI rule added; article types not taken at present; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

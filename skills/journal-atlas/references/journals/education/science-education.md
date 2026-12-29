@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S161883588,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 384.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Science Education and Pedagogy | 8144 |
-| Science and Education Research | 2521 |
-| Educational Methods and Outcomes | 1270 |
-| Evolution and Science Education | 1097 |
-| Science Education and Perceptions | 978 |
-| History of Science and Medicine | 768 |
-| Teacher Education and Leadership Studies | 630 |
-| Themes in Literature Analysis | 593 |
-| Various Chemistry Research Topics | 565 |
-| Chemistry Education and Research | 490 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Science Education and Pedagogy | 236 | 236 of 384 |
+| Career Development and Diversity | 34 | 34 of 384 |
+| Critical Race Theory in Education | 15 | 15 of 384 |
+| Museums and Cultural Heritage | 14 | 14 of 384 |
+| Education, Achievement, and Giftedness | 8 | 8 of 384 |
+| Mathematical and Computational Methods | 7 | 7 of 384 |
+| Teacher Education and Leadership Studies | 6 | 6 of 384 |
+| Multilingual Education and Policy | 4 | 4 of 384 |
+| Gender, Sexuality, and Education | 4 | 4 of 384 |
+| Evolution and Science Education | 4 | 4 of 384 |
 
 ### Orientation
 
@@ -236,3 +236,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on onlinelibrary.wiley.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

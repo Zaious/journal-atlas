@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S142259175,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 435.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Student Assessment and Feedback | 1544 |
-| Evaluation of Teaching Practices | 1315 |
-| Higher Education Practises and Engagement | 453 |
-| Educational Assessment and Pedagogy | 372 |
-| Higher Education Research Studies | 199 |
-| Innovative Teaching and Learning Methods | 194 |
-| Higher Education Governance and Development | 178 |
-| Innovations in Medical Education | 144 |
-| Academic integrity and plagiarism | 136 |
-| Higher Education Teaching and Evaluation | 126 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Student Assessment and Feedback | 250 | 250 of 435 |
+| Evaluation of Teaching Practices | 43 | 43 of 435 |
+| Academic integrity and plagiarism | 24 | 24 of 435 |
+| Doctoral Education Challenges and Solutions | 15 | 15 of 435 |
+| Higher Education Research Studies | 10 | 10 of 435 |
+| Artificial Intelligence in Education | 10 | 10 of 435 |
+| EFL/ESL Teaching and Learning | 9 | 9 of 435 |
+| Higher Education Governance and Development | 7 | 7 of 435 |
+| Education during COVID-19 pandemic | 7 | 7 of 435 |
+| Online and Blended Learning | 5 | 5 of 435 |
 
 ### Orientation
 
@@ -227,3 +227,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy, each cited. Pages on tandfonline.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

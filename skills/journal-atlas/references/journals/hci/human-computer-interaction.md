@@ -121,19 +121,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0737-0024,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 83.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Usability and User Interface Design | 228 | Human-Computer Interaction |
-| Innovative Human-Technology Interaction | 187 | Human-Computer Interaction |
-| Personal Information Management and User Behavior | 100 | Information Systems and Management |
-| Interactive and Immersive Displays | 90 | Human-Computer Interaction |
-| Mobile Learning in Education | 64 | Information Systems |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 20 | 20 of 83 |
+| Virtual Reality Applications and Impacts | 5 | 5 of 83 |
+| Work-Family Balance Challenges | 4 | 4 of 83 |
+| Personal Information Management and User Behavior | 4 | 4 of 83 |
+| Social Robot Interaction and HRI | 3 | 3 of 83 |
+| Educational Games and Gamification | 3 | 3 of 83 |
+| Posthumanist Ethics and Activism | 3 | 3 of 83 |
+| Interactive and Immersive Displays | 3 | 3 of 83 |
+| Privacy, Security, and Data Protection | 3 | 3 of 83 |
+| Gaze Tracking and Assistive Technology | 3 | 3 of 83 |
 
 ### Orientation
 
@@ -278,3 +281,4 @@
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

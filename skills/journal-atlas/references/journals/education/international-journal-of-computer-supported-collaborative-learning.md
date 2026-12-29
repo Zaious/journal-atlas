@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-26.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S64184962,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 97.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Teaching and Learning Methods | 448 |
-| Online and Blended Learning | 161 |
-| Intelligent Tutoring Systems and Adaptive Learning | 145 |
-| Innovative Education and Learning Practices | 118 |
-| Science Education and Pedagogy | 79 |
-| Online Learning and Analytics | 63 |
-| Visual and Cognitive Learning Processes | 44 |
-| Educational Technology in Learning | 36 |
-| Educational Strategies and Epistemologies | 34 |
-| Team Dynamics and Performance | 25 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Teaching and Learning Methods | 52 | 52 of 97 |
+| Online Learning and Analytics | 7 | 7 of 97 |
+| Science Education and Pedagogy | 5 | 5 of 97 |
+| Teaching and Learning Programming | 5 | 5 of 97 |
+| Mathematics Education and Teaching Techniques | 3 | 3 of 97 |
+| Virtual Reality Applications and Impacts | 3 | 3 of 97 |
+| Online and Blended Learning | 2 | 2 of 97 |
+| Augmented Reality Applications | 2 | 2 of 97 |
+| Team Dynamics and Performance | 2 | 2 of 97 |
+| Problem and Project Based Learning | 2 | 2 of 97 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-26 | New entry: identity, metrics and topics from OpenAlex; facts read from the instructions for authors and the journal's page on the society's site (read 2026-12-25), and the publisher's price lists and journal policies (read 2026-12-22), each cited. The publisher's site did not answer, so what only it states is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

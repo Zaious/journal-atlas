@@ -121,24 +121,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis, retrieved 2026-05 (not refreshed: OpenAlex returned HTTP 429 on 2026-11-23). **Reading caution:** these are OpenAlex topic-assignment counts, and a work can carry several topics, so the numbers are not article counts (the largest, 120, is a large share of the 173 Crossref articles for 2021 to 2026-11-23, and the window is not stated in the earlier entry); use them as a relative ranking only.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1089-2680,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 140.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | OpenAlex topic-assignment count |
-|-------|--------------|
-| Cultural Differences and Values | 120 |
-| Academic and Historical Perspectives in Psychology | 111 |
-| Social and Intergroup Psychology | 101 |
-| Social Representations and Identity | 79 |
-| Behavioral Health and Interventions | 67 |
-| Mental Health Research Topics | 66 |
-| Evolutionary Psychology and Human Behavior | 65 |
-| Psychology of Moral and Emotional Judgment | 60 |
-| Psychotherapy Techniques and Applications | 57 |
-| Psychological Well-being and Life Satisfaction | 57 |
-
-*(Top 10 shown; full distribution via the OpenAlex API for ISSN 1089-2680.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Academic and Historical Perspectives in Psychology | 20 | 20 of 140 |
+| Social and Intergroup Psychology | 12 | 12 of 140 |
+| Racial and Ethnic Identity Research | 9 | 9 of 140 |
+| Decolonial Thought and Epistemologies | 9 | 9 of 140 |
+| Psychological Well-being and Life Satisfaction | 5 | 5 of 140 |
+| Feminist Epistemology and Gender Studies | 4 | 4 of 140 |
+| Jungian Analytical Psychology | 4 | 4 of 140 |
+| Psychology Research and Bibliometrics | 4 | 4 of 140 |
+| Indigenous Health, Education, and Rights | 3 | 3 of 140 |
+| Creativity in Education and Neuroscience | 3 | 3 of 140 |
 
 ### Orientation
 
@@ -333,3 +331,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -132,24 +132,24 @@
 
 ## Subject Density
 
-> Based on OpenAlex works pulled for this entry and local keyword counts. The Top Topics table was retrieved on 2026-11-25; the Orientation counts were retrieved on 2026-11-23.
+> Based on OpenAlex works pulled for this entry and local keyword counts. The Top Topics table was retrieved on 2026-12-30; the Orientation counts were retrieved on 2026-11-23.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, source S162196882, works of type article dated 2021-11-23 to 2026-11-23 (864 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.id:S162196882,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. The 10th and 11th topics are tied at 41; the order between tied topics is the API's. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 864.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S162196882,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 779.
 
-| Topic | Article Count |
-|-------|--------------|
-| Higher Education Governance and Development | 340 |
-| Higher Education Research Studies | 199 |
-| Doctoral Education Challenges and Solutions | 124 |
-| Higher Education and Employability | 109 |
-| Evaluation of Teaching Practices | 83 |
-| Higher Education Practises and Engagement | 80 |
-| International Student and Expatriate Challenges | 63 |
-| University Challenges and Reforms | 62 |
-| Research, Science, and Academia | 54 |
-| Entrepreneurship Studies and Influences | 41 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Higher Education Governance and Development | 150 | 150 of 779 |
+| Higher Education Research Studies | 68 | 68 of 779 |
+| Doctoral Education Challenges and Solutions | 65 | 65 of 779 |
+| Higher Education and Employability | 48 | 48 of 779 |
+| Entrepreneurship Studies and Influences | 35 | 35 of 779 |
+| Evaluation of Teaching Practices | 22 | 22 of 779 |
+| Gender Diversity and Inequality | 22 | 22 of 779 |
+| Student Assessment and Feedback | 18 | 18 of 779 |
+| International Student and Expatriate Challenges | 17 | 17 of 779 |
+| Sustainability in Higher Education | 15 | 15 of 779 |
 
 ### Orientation
 
@@ -370,3 +370,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
