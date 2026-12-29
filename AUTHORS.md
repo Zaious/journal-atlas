@@ -32,6 +32,8 @@ The full ChronicleCore roster is described in the ChronicleCore project document
 - **Muse** — Soft Metadata authoring across the initial 22 seed journal entries (Epistemological leanings, Framing Requirements, Reviewer Pool Characteristics, Voice & Style, Sensitive Topics, Strategic Notes). Appears as `@Muse` in journal file Changelogs.
 - **Star Scout** — Pre-launch quality audit (structural compliance, attribution consistency, academic ethics review).
 
+**Not the same Muse:** [Muse](https://muse.ai/) is also the name of the platform that **Meta**, the maintainer's research agent, runs on. Since 2026-12-16 Meta has searched public sources for this project and handed over the findings in pull requests, now through [`research-inbox/`](research-inbox/README.md). It is not the Muse (靈範師) listed above.
+
 ## Community Contributors
 
 This section will grow as the community contributes journal entries, schema improvements, and tooling.
