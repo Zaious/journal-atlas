@@ -99,19 +99,20 @@
 | **APC (if OA chosen)** | USD 4,536 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24) |
 | **Subscription submission cost** | Not stated on the pages read. |
 | **Read & Publish agreements** | Not read for this journal. |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=psai20), read 2026-12-29) |
 
 ---
 
 ## Format
 
-> The journal's Instructions for Authors page is unreadable: https://www.tandfonline.com/journals/psai20/about-this-journal and the action/journalInformation instructions and editorial-board URLs returned 403 on 2026-11-23, and the Wayback Machine holds no copy of them. A PDF at https://files.taylorandfrancis.com/psaiauth.pdf (retrieved 2026-11-23) is obsolete — it asks for APA 5th edition, email or paper submission to a UK address and a 120-word abstract — so none of its limits are used. Fields below stay blank rather than being filled from memory or from T&F defaults.
+> On 2026-12-29 the instructions for authors could be read ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=psai20)); review type, length, abstract and fees above and below come from them, the other blanks are from before. Earlier: the journal's Instructions for Authors page was unreadable: https://www.tandfonline.com/journals/psai20/about-this-journal and the action/journalInformation instructions and editorial-board URLs returned 403 on 2026-11-23, and the Wayback Machine holds no copy of them. A PDF at https://files.taylorandfrancis.com/psaiauth.pdf (retrieved 2026-11-23) is obsolete — it asks for APA 5th edition, email or paper submission to a UK address and a 120-word abstract — so none of its limits are used. Fields below stay blank rather than being filled from memory or from T&F defaults.
 
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | "Empirical articles of all lengths, and occasional theoretical pieces" (aims text, home snapshot 2025-11-24: https://web.archive.org/web/20251124190910/https://www.tandfonline.com/journals/psai20 ); the earlier "research articles (predominantly quantitative/experimental)" is a description of recent articles, not a rule. |
-| **Word limit** | Blank: unreadable source (see note above). |
-| **Word limit negotiability** | Blank: unreadable source. |
-| **Abstract limit** | Blank: unreadable source (the obsolete PDF's 120 words is not used). |
+| **Word limit** | No limit stated: the instructions say there are no word limits, and ask for a word count ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=psai20), read 2026-12-29) |
+| **Word limit negotiability** | Not applicable: no limit is stated |
+| **Abstract limit** | 200 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=psai20), read 2026-12-29) |
 | **Reference limit** | Blank: unreadable source. |
 | **Supplementary material** | Blank: unreadable source. |
 | **Figure/Table limits** | Blank: unreadable source. |
@@ -279,7 +280,7 @@ Each line names the recorded fact it rests on.
 
 - Listing an AI tool as an author: Taylor & Francis policy says generative AI tools must not be listed as authors (Policies > AI Policy).
 - AI used to create or manipulate research results or diagnostic images: not permitted by the T&F policy (Policies > AI Policy).
-- Submission-level hard limits (word, abstract, reference, anonymization rules) are not recorded: the instructions page was unreadable (Format). Check the live instructions page before relying on this entry for formatting.
+- The reference limit and the anonymization steps are not recorded: when most of this entry was written the instructions page was unreadable (Format). Check the live instructions page before relying on this entry for formatting.
 - Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
@@ -337,3 +338,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; length, abstract. | @Zaious (AI-assisted) |

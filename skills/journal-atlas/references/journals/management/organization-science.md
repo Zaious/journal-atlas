@@ -62,7 +62,7 @@
 |--------|--------|
 | **Schedule** | The current issue on the journal's board-page copy is labelled "Volume 37, Issue 1, January-February 2026" (Wayback copy of 2026-02-24), which suggests a bimonthly schedule; no page read states the frequency in words |
 | **Articles per year (approx.)** | Crossref lists 667 journal-article records published 2021-01 to 2026-11 (https://api.crossref.org/journals/1047-7039/works?filter=from-pub-date:2021-01-01,until-pub-date:2026-11-23); by published year 2021 = 75, 2022 = 117, 2023 = 119, 2024 = 110, 2025 = 116, 2026 = 130 (partial year; Crossref may include non-research items under this type). The Editor-in-Chief reports 100 publications in 2024 and 78 peer-reviewed papers plus one Crossroads piece in 2025 (reports above); the two sources were not reconciled. Retrieved 2026-11-23 |
-| **Special issues?** | Special issues exist: the journal's calls-for-papers page (Wayback copy of 2023-12-09, https://web.archive.org/web/20231209190508/https://pubsonline.informs.org/page/orsc/calls-for-papers) lists a call on migration and organizations with a submission deadline of 2021-12-31, which is out of date; the current calls were not read, even in a real browser (see AI-Research Notes) |
+| **Special issues?** | None open. The latest one, AI-Enabled Frontiers in Organizational Science, took submissions from 1 October to 1 November 2026 ([source](https://pubsonline.informs.org/page/orsc/calls-for-papers), read 2026-12-29) |
 
 ---
 
@@ -402,3 +402,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: calls for papers. | @Zaious (AI-assisted) |

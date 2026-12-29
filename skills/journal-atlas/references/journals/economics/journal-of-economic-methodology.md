@@ -106,6 +106,7 @@
 | **Model** | Hybrid (Taylor & Francis Open Select): the instructions copy of 2022-08-08 offers the option to publish open access via Open Select, and the home copy of 2025-11-23 carries the line "Open Select: choose to publish open access" (links in Identity). OpenAlex open-access status of the 181 records of 2021-2026: closed 90, hybrid 50, green 30, bronze 11 (https://api.openalex.org/works?filter=primary_location.source.issn:1350-178X,publication_year:2021-2026&group_by=open_access.oa_status), retrieved 2026-11-23 |
 | **APC (if OA chosen)** | USD 3,743 plus taxes if open access is chosen, price shown for an original manuscript by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24); the instructions state no submission fees, publication fees or page charges (read 2026-11-24) |
 | **Read & Publish agreements** | Blank. No source read |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjec20), read 2026-12-29) |
 
 ---
 
@@ -395,3 +396,4 @@ autoethnography      \bautoethnograph\w*                                        
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

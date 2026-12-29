@@ -108,6 +108,7 @@
 | **Model** | Hybrid: "part of the Taylor & Francis Open Select publishing program" (journal information page, Wayback copy 2025-11-19) |
 | **APC (if OA chosen)** | USD 4,137 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). The live instructions state there are no submission fees, publication fees or page charges for this journal (https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&page=instructions, read 2026-11-24); the journal information page copy of 2025-11-19 said no APC applies if the author does not choose open access, and the 2022 copy gave print colour figures as GBP 300 for one figure |
 | **Read & Publish agreements** | Blank. The page says institutional agreements may reduce or waive the APC; no list read |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cthe20), read 2026-12-29) |
 
 ---
 
@@ -375,3 +376,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

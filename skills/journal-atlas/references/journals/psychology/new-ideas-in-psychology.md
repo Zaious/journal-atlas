@@ -64,7 +64,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized. The editor first assesses suitability; suitable papers are "typically" sent to at least one independent expert reviewer; the Editor's decision is final. Authors submit an anonymized manuscript (references, figures, tables and acknowledgements included) plus a separate title page. Source: Guide for Authors, Wayback snapshot 2024-03-14: https://web.archive.org/web/20240314042246/https://www.sciencedirect.com/journal/new-ideas-in-psychology/publish/guide-for-authors |
+| **Type** | Double-anonymized; an editor screen, then typically at least one reviewer ([source](https://www.sciencedirect.com/journal/new-ideas-in-psychology/publish/guide-for-authors), read 2026-12-29) |
 | **Transferable / Cascade?** | The guide has a paragraph on transferring a manuscript to another journal, which says the new journal will review it independently; the transfer conditions were not read (guide snapshot above). |
 | **Reviewer reports published?** | Not stated on the guide page. |
 | **Typical R+R rounds** | 1.0 (SciRev, n=1 review: https://scirev.org/journal/new-ideas-in-psychology/ ). |
@@ -345,3 +345,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit corrected from 150 to 250 words, here and in four other lines. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Older limit of AI to language and readability replaced by the publisher's current policy; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: review type. | @Zaious (AI-assisted) |

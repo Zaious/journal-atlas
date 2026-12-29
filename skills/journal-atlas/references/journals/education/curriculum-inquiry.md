@@ -107,6 +107,7 @@
 | **APC (if OA chosen)** | USD 4,137 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). Non-OA route: the instructions (2022-04-18 copy) state no submission fees, publication fees or page charges, with print colour figures charged at GBP 300 per figure |
 | **Gold OA offered?** | Yes, per the instructions and aims copies above |
 | **Read & Publish agreements** | Blank. No list read |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rcui20), read 2026-12-29) |
 
 ---
 
@@ -117,9 +118,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | The archived instructions leave the article-type list empty. The journal's pages describe research articles and an editorial essay in every issue (https://curriculum-inquiry.squarespace.com/about); the publisher's home copy of 2025-06-27 labels items Article, Case Report and Editorial (https://web.archive.org/web/20250627034041id_/https://www.tandfonline.com/journals/rcui20). The journal says it typically does not publish curriculum, policy or programme efficacy evaluations, scoping reviews, literature reviews or bibliometric analyses (https://curriculum-inquiry.squarespace.com/editorial-review-process) |
-| **Word limit** | Manuscripts should not exceed 9,000 words when first submitted, and revised manuscripts may be up to 10,000; the count includes abstract, tables, captions, reference list and endnotes (journal's own page). The archived publisher instructions say a typical paper is no more than 10,000 words including tables, references, captions, footnotes and endnotes. Crossref page ranges give a median article length of 19.5 pages (quartiles 12 and 23) over 168 of 168 records, 2021-2026 (includes editorials) |
+| **Word limit** | At most 9,000 words when first submitted, and up to 10,000 after revision; the count includes abstract, tables, captions, reference list and endnotes ([journal's own page](https://curriculum-inquiry.squarespace.com/), read 2026-11-23). The publisher's instructions, updated on 1 December 2026, also say 9,000 ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rcui20), read 2026-12-29). Crossref page ranges give a median article length of 19.5 pages (quartiles 12 and 23) over 168 of 168 records, 2021-2026 (includes editorials) |
 | **Word limit negotiability** | Partly stated: the limit rises from 9,000 at submission to 10,000 at revision (journal's own page). No statement on other exceptions found |
-| **Abstract limit** | 200 to 250 words (journal's own page); the archived publisher instructions say an unstructured abstract of 250 words and 5 keywords |
+| **Abstract limit** | 200 to 250 words (journal's own page); the publisher's instructions say 250 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rcui20), read 2026-12-29) |
 | **Reference limit** | No separate cap found; references count inside the 9,000 and 10,000 words (journal's own page) |
 | **Supplementary material** | Supplemental material (video, dataset, files) is published via Figshare (archived instructions, 2022-04-18) |
 | **Figure/Table limits** | No count limit found. Figures: at least 1200 dpi for line art, 600 dpi for greyscale and 300 dpi for colour, as separate files in TIFF, JPEG, EPS or PNG (journal's own page); extra print colour is charged (archived instructions) |
@@ -348,3 +349,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; length, abstract. | @Zaious (AI-assisted) |

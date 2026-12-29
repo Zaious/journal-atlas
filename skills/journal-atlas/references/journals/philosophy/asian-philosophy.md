@@ -107,6 +107,7 @@
 | **Model** | Hybrid: authors can choose gold open access through the publisher's Open Select programme (instructions copy 2022-12-25; aims copy 2022-12-24). OpenAlex open-access status of the 181 records dated 2021-01-01 to 2026-11-23: closed 144, hybrid 19, green 12, bronze 6 (OpenAlex works API group_by=open_access.oa_status), retrieved 2026-11-23 |
 | **APC (if OA chosen)** | Blank. The live instructions refer to the publisher's APC finder without printing an amount (read 2026-11-24), and the finder was not read; the Open Select page says an APC is paid after acceptance and that institutional agreements may reduce or waive it (https://authorservices.taylorandfrancis.com/publishing-open-access/open-select/). The live instructions state there are no submission fees or page charges for this journal; the 2022-12-25 copy gave colour figures in print as GBP 300 for one figure (the live colour line was cut off in the passage read) |
 | **Read & Publish agreements** | Blank. The Open Select page says eligible institutions may get a reduced or waived APC; no list read |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=casp20), read 2026-12-29) |
 
 ---
 
@@ -354,3 +355,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | AI rule: the permission row states both parts of the publisher's rule; leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

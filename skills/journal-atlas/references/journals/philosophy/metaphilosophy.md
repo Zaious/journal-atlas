@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes: a paragraph in the author guidelines, which points to Wiley's guidance and adds where the disclosure goes ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/forauthors.html), read 2026-12-29) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No Metaphilosophy-specific AI policy page found (journal's own Author Guidelines page at onlinelibrary.wiley.com/page/journal/14679973/homepage/forauthors.html returned HTTP 402 on fetch attempt). Applies Wiley's publisher-wide generative-AI policy: AI may be used as a writing aid but not to generate/alter research data or claim authorship; any substantive AI use must be disclosed (tool name, version, role) in Methods/Acknowledgements, excluding basic grammar/spell-check tools; author remains fully accountable for verifying AI-assisted content. Wiley issued updated guidance ~Oct 2025 per press release. This is publisher-level policy, not confirmed as journal-customized. |
-| **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf (fetch blocked, HTTP 402 — content triangulated via secondary summaries: https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/wiley-ai-guidelines and https://www.aicerts.ai/news/academic-ethics-wileys-new-ai-peer-review-rules/) |
+| **Summary** | Journal's own guidelines: authors must follow Wiley's guidance on generative AI, and must disclose which AI tools were used in writing the manuscript and how; the statement goes in the initial submission, in the acknowledgements or the notes ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/forauthors.html), read 2026-12-29) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/14679973/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -255,3 +255,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; recorded that there is no submission fee. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: AI rule. | @Zaious (AI-assisted) |

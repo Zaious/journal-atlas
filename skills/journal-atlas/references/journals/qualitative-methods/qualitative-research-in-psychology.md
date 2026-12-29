@@ -67,7 +67,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Unsettled: two publisher pages disagree. The about page says "initial editor screening and anonymous double-anonymized review" (Wayback 2025-01-04 URL above). The instructions for authors say a paper assessed as suitable by the editor "will then be single anonymous peer reviewed by two independent, anonymous expert referees, each delivering at least one report" (Wayback snapshot 2023-06-27 of https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20 ). The old PDF asks authors to send a blinded and an unblinded version (https://files.taylorandfrancis.com/uqrpauth.pdf ). The earlier entry's "double-anonymized" matches only the about page. Ask the editorial office. |
+| **Type** | Single anonymous, by two independent referees, on the live instructions for authors ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20), read 2026-12-29). Older copies: Unsettled: two publisher pages disagree. The about page says "initial editor screening and anonymous double-anonymized review" (Wayback 2025-01-04 URL above). The instructions for authors say a paper assessed as suitable by the editor "will then be single anonymous peer reviewed by two independent, anonymous expert referees, each delivering at least one report" (Wayback snapshot 2023-06-27 of https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20 ). The old PDF asks authors to send a blinded and an unblinded version (https://files.taylorandfrancis.com/uqrpauth.pdf ). The earlier entry's "double-anonymized" matches only the about page. Ask the editorial office. |
 | **Transferable / Cascade?** | Publisher-wide: when the editor finds a paper is not the right fit, the authors may get an e-mail suggesting other Taylor & Francis journals; the new journal is not told that the paper is a transfer ([source](https://authorservices.taylorandfrancis.com/publishing-your-research/peer-review/transfers/), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it |
 | **Reviewer reports published?** | Not stated in the instructions or about page read. The earlier "typically not published" came from a publisher default that was not re-checked. |
 | **Typical R+R rounds** | No figure found (SciRev "Average number of review rounds: n/a", retrieved 2026-11-23). |
@@ -100,6 +100,7 @@
 | **APC (if OA chosen)** | USD 4,977 plus taxes if open access is chosen, price shown for an original article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-24) |
 | **Subscription submission cost** | None: "There are no submission fees, publication fees or page charges for this journal"; colour figures in print cost £300 for the first figure (instructions snapshot 2023-06-27) |
 | **Read & Publish agreements** | The about page says an APC may be reduced or waived if the institution or funder has an open access agreement with T&F (about page, Wayback 2025-01-04) |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20), read 2026-12-29) |
 | **Source URL** | https://web.archive.org/web/20250104103517/https://www.tandfonline.com/journals/uqrp20/about-this-journal |
 
 ---
@@ -111,9 +112,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | The older PDF lists theoretical papers, empirical papers, debates and book reviews. Its definitions: theoretical papers address conceptual issues, integrate qualitative findings on a topic, explore the contribution of qualitative research to a topic, or contribute to debates on qualitative research; empirical papers report qualitative psychological research, illustrate qualitative methodology "in an exemplary manner", or use a qualitative approach "in unusual or innovative ways". The 2023 page lists no article types. |
-| **Word limit** | "There are no word limits for papers in this journal"; authors are asked to include a word count (2023 snapshot). The earlier entry's sampling-based range of about 8,000-15,000 words was not re-measured and is removed. |
-| **Word limit negotiability** | Not applicable on the 2023 text: no limit is stated. |
-| **Abstract limit** | The 2023 page asks for an unstructured abstract of 200 words; the older PDF says approximately 150 words. The newer figure is 200. |
+| **Word limit** | No limit stated: the instructions say there are no word limits, and ask for a word count ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20), read 2026-12-29) |
+| **Word limit negotiability** | Not applicable: no limit is stated |
+| **Abstract limit** | 200 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20), read 2026-12-29) |
 | **Keywords** | The 2023 page says "Do not include keywords"; the older PDF asked for 5-10. The earlier entry's "5-10" is outdated. |
 | **Reference style** | The 2023 page links to a reference guide without naming a style in the text read; the older PDF specifies Harvard. Current style: confirm via the live page. |
 | **Reference limit** | No numeric limit stated (2023 snapshot) |
@@ -354,3 +355,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; review type, length, abstract. | @Zaious (AI-assisted) |

@@ -74,7 +74,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymised: authors upload a title page with author details and a separate anonymised manuscript whose body, references, figures and acknowledgements carry no identifying information. https://web.archive.org/web/20230601095431/https://www.elsevier.com/journals/computers-and-education/0360-1315/guide-for-authors |
+| **Type** | Double-anonymized; an editor screen, then typically at least two reviewers ([source](https://www.sciencedirect.com/journal/computers-and-education/publish/guide-for-authors), read 2026-12-29) |
 | **Transferable / Cascade?** | Publisher-wide: after a rejection, before or after review, the authors may get an e-mail offering a transfer to other Elsevier journals ([source](https://www.elsevier.com/researcher/author/submit-your-paper/submit-and-revise/article-transfer-service), read 2026-12-26). Participation of this journal is not confirmed. The journal pages read earlier say nothing on it; the guide invites authors to submit to the companion titles Computers & Education Open and Computers & Education: Artificial Intelligence, and the 2026 homepage also lists Computers & Education: X Reality as a partner journal |
 | **Reviewer reports published?** | not stated on the pages read |
 | **Typical R+R rounds** | not stated on the pages read |
@@ -327,3 +327,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: review type. | @Zaious (AI-assisted) |

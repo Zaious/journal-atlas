@@ -56,7 +56,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Open calls: Integrative Neuroimaging: MRI Perspectives on Brain Organization Across Structure, Space, and Scale (deadline 18 June 2027); Neuroimaging of Pharmacological Effects on the Brain: Mechanisms, Biomarkers, and Methodological Advances (31 March 2027); The Brain in Flux: States, Networks and Reconfiguration (31 May 2027) ([source](https://www.sciencedirect.com/journal/neuroimage), read 2026-12-19) |
+| **Special issues?** | 8 open calls: Brain Extracellular Space (deadline 31 December 2026); Between Brains, Across Agents (deadline 31 December 2026); MR Hardware (deadline 31 December 2026); Responsible AI in Neuroimaging (deadline 31 January 2027); Neuroimaging of Pharmacological Effects on the Brain: Mechanisms, Biomarkers, and Methodological Advances (deadline 31 March 2027); The Brain in Flux: States, Networks and Reconfiguration (deadline 31 May 2027); Integrative Neuroimaging: MRI Perspectives on Brain Organization Across Structure, Space, and Scale (deadline 18 June 2027); Neuroimaging in Africa (deadline 31 July 2027) ([source](https://www.sciencedirect.com/journal/neuroimage/about/call-for-papers), read 2026-12-29) |
 
 ---
 
@@ -262,3 +262,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Editorial board change recorded from public sources; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: open calls. | @Zaious (AI-assisted) |

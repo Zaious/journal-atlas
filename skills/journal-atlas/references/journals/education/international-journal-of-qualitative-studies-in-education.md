@@ -106,6 +106,7 @@
 | **Model** | Hybrid: the instructions copy says authors can publish open access through the Open Select programme (https://web.archive.org/web/20240425100215/https://www.tandfonline.com/action/authorSubmission?journalCode=tqse20&show=instructions&cookieSet=1). The home copy of 2025-11-26 marks one article from 31 Oct 2025 as Open Access |
 | **APC (if OA chosen)** | USD 3,743 plus taxes if open access is chosen, price shown for a research article by an author in the United States ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-23). The live instructions state there are no submission fees, publication fees or page charges for this journal, and that colour figures are free online with a print charge (https://www.tandfonline.com/action/authorSubmission?journalCode=tqse20&page=instructions, read 2026-11-24); the 2023 copy gave GBP 300 per figure, with a lower rate from the fifth figure |
 | **Read & Publish agreements** | Blank. No list read |
+| **Submission fee** | None: no submission fees, publication fees or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tqse20), read 2026-12-29) |
 
 ---
 
@@ -374,3 +375,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |

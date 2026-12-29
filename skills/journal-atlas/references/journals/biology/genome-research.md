@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: all papers are free online six months after publication unless an open access APC is paid for immediate access ([source](https://genome.cshlp.org/open_access), read 2026-12-19) |
-| **APC (if OA chosen)** | USD 3,700 for immediate open access (no year stated) ([source](https://genome.cshlp.org/open_access), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,700 for immediate open access. Every accepted paper also pays a publication service charge of USD 1,500, open access or not; it is waived for authors in Research4Life Group A countries and can be reduced for others, on a request sent with the submission. The open access fee is not waived ([source](https://genome.cshlp.org/publication_fees), read 2026-12-29) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -229,3 +229,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the site now sends automated readers to a login page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy corrected: the rule also covers text made with AI, not authorship alone. Wording from a copy of the journal's page saved by the manuscript-skills project (MIT). | @Zaious (AI-assisted) |
+| 2026-12-29 | Read on the journal's or publisher's own pages: publication charge. | @Zaious (AI-assisted) |
