@@ -1,6 +1,6 @@
 # Springer journal pages — facts (research-inbox)
 
-Facts read from Springer and Nature Medicine journal pages on 2026-12-29. Springer was returning 503 on Claude's route (Hong Kong node) from 2025-12-25; the pages below were read from this side. One fact per row, numbered; the companion passages file `springer-pages-passages.md` (local only, not in this repo) uses the same row numbers. 218 rows. 35 of the 42 listed pages were read; 7 could not be opened (see Notes). "not stated" means the topic is not stated on the pages read for that journal — it is not a claim that the journal has no such rule.
+Facts read from Springer and Nature Medicine journal pages on 2026-12-29. These pages had not opened for the checking agent since 2026-12-25, so another agent read them. One fact per row, numbered. Each row that states a fact came with the passage it rests on, two to five sentences; the passages are not published here, because this repository holds facts and links, not other people's text. 218 rows. 35 of the 42 listed pages were read; 7 could not be opened (see Notes). "not stated" means the topic is not stated on the pages read for that journal — it is not a claim that the journal has no such rule.
 
 | # | journal | URL | fact | quote | update date | read date |
 |---|---|---|---|---|---|---|
