@@ -230,6 +230,14 @@
 - 知乎 (Zhihu) zhihu.com: found several articles listing psychology SSCI journals that mention this journal, but all are journal introductions, with no first-hand submission experience or review time data
 - Reddit r/AskAcademia: the search "American Psychologist journal review desk reject" matched no relevant thread, 0 results
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2021-12 | The outgoing editor-in-chief (2016 to 2021) | Editorial | From 2016 to 2020 between 85% and 95% of papers were turned down each year, and the median time to a decision fell from 67 to 40 days. Associate editors generally invited three to four reviewers for a paper. | https://psycnet.apa.org/fulltext/2022-41959-001.pdf (read 2026-12-29) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -272,3 +280,4 @@
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |

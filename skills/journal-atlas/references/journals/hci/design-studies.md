@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
+- One author's account (June 2026): four reviewers reported about a month after submission. After two revisions one of them recommended acceptance and another asked only for small changes; then a new reviewer asked for a rewrite of most parts of the paper. By the author's account the late requests also named several works by the present editor-in-chief. The paper ended in a rejection ([source](https://www.jonkolko.com/phd/writing/26-06-26-my-saga-with-design-studies), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -227,6 +227,15 @@
 - 知乎 zhihu.com: search returned general 'what is Design Studies journal' overview articles (zhuanlan.zhihu.com/p/639227239, p/103687413) with journal-tier/ranking commentary, no first-hand review-experience posts found
 - Reddit r/AskAcademia: 0 results for Design Studies specifically in search
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated statements, both before the present editor)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2025-10 | A former deputy editor (for two years) | Editorial | Screened all incoming papers. A disproportionate share of those that never reached reviewers came from countries and institutions at the periphery; the usual grounds were scope, or quality, rigour and contribution. | https://repository.tudelft.nl/file/File_173923e6-dbd6-46d7-837d-344d6d1e5707 (read 2026-12-29) | Superseded |
+| 2023-08-10 | The outgoing editor-in-chief (until July 2023) | Editorial | Many early decisions rest on quality, scope and contribution, which are abstract enough to hide bias. The editorial was withdrawn from the journal and published on the editor's own site. | https://iprofessdesign.wordpress.com/2023/08/10/design-studies-volume-88-editorial-diversity-and-unity-in-design-research/ (read 2026-12-29) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -271,3 +280,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI image rule restated by image type from the publisher's current policy; editorial board change recorded from public sources; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row, which had no source, now states the publisher's scheme with its page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources. | @Zaious (AI-assisted) |

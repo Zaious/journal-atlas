@@ -41,14 +41,14 @@
 | **2-Year Mean Citedness** | 0.59 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Very low acceptance rate (~4% cited in secondary commentary, not the journal's own headline figure) is consistent with Ethics's status as one of the most selective general philosophy journals; the journal's Editor-in-Chief reportedly publishes an annual (October) editorial with statistical breakdowns of the process, per Daily Nous commentary, but that annual editorial itself was not directly located/fetched in this search. | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | ~50% of submissions are rejected without comment at the Editor's first screening stage (publisher's own author-instructions page); additional submissions are desk-rejected without comment at the subsequent Associate Editor stage on top of that. Overall acceptance rate for original articles cited elsewhere (Daily Nous commentary) as roughly 4%. | AI research |
+| **Desk Rejection Rate** | About 55% at the editor's first reading, says the editor in October 2026 ([source](https://www.journals.uchicago.edu/doi/10.1086/742155), read 2026-12-29, from a transcribed passage). ~50% of submissions are rejected without comment at the Editor's first screening stage (publisher's own author-instructions page); additional submissions are desk-rejected without comment at the subsequent Associate Editor stage on top of that. Overall acceptance rate for original articles cited elsewhere (Daily Nous commentary) as roughly 4%. | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [5/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 85.1% of submissions had a first decision within two months in 2025 ([source](https://www.journals.uchicago.edu/doi/10.1086/742155), read 2026-12-29, from a transcribed passage) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | Publisher-disclosed (not crowd-sourced): decision at initial Editor screening ~1 month; decision after Associate Editor screening ~2 months; for papers sent to referees, target is a decision within ~3 months. A separate 2025 Daily Nous discussion thread cited a much longer overall submission-to-acceptance span (commenters referenced 12-18 months as typical when including revise-and-resubmit cycles), but this is forum commentary, not the journal's own figure. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no first-hand reviewer-culture source found; see AI-Research Notes below for what was checked, including cross-language forums.)*
+- APA Journal Surveys, 291 reports by authors: 2.2 months to a response and 1.7 reviewers on average, 8.59% accepted ([source](https://apasurvey.philx.org/?direction=asc&order=acceptance_rate), read 2026-12-29). In the reports of 2019 to 2023 authors rated their experience with the editors 2.94 of 5, one of the lowest averages among the 19 journals compared. Authors report on themselves, and the association says that most acceptance rates in the survey are widely believed to be too high ([source](https://blog.apaonline.org/2024/06/07/insights-from-the-american-philosophical-associations-journal-surveys-project/), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -212,6 +212,15 @@
 - 小木虫 muchong.com: 0 results -- this niche English-language analytic-philosophy journal has essentially no Chinese-language academic-forum footprint
 - 知乎 zhihu: 0 results specific to this journal -- searches surfaced only generic '伦理声明/ethics statement' articles about research-ethics disclosures (a different meaning of '伦理'), not discussion of submitting to this journal
 - Reddit r/AskAcademia and r/askphilosophy: 0 results -- no threads found discussing submission/review experience at this specific journal
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated editorials)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-10 | The editor (since 2024) | Editorial | 688 submissions in 2025, up from 482 in 2023; 85.1% had a first decision within two months, against 30.4% in 2023. The editor turns down about 55% at the first reading, some 350 a year. That judgment compares papers with each other and comes without comments, typically within days. Around 18 to 20 papers a year come up for a vote of the associate editors, and around 70% of those are accepted. | https://www.journals.uchicago.edu/doi/10.1086/742155 (read 2026-12-29, from a transcribed passage) | Current |
+| 2024-10 | The editor (since 2024) | Editorial | The editor wants the first reading to take no more than a couple of weeks. When a good paper is turned down, the responsibility lies with the editors, not with a reviewer. | https://www.journals.uchicago.edu/doi/10.1086/731076 (read 2026-12-29, from a transcribed passage) | Current |
 
 ---
 
@@ -250,3 +259,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources; figures from the same sources: desk rejection rate, time to first decision. | @Zaious (AI-assisted) |

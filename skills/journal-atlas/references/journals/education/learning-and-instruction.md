@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -192,6 +192,15 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-02-12 | The co-editors-in-chief (since 2026) | Interview | Journals of one discipline usually compare teaching methods to find the best; this journal also wants to know why something works. Authors should put the quality of the paper first: research questions and hypotheses that rest on sharp, consistent arguments from the current state of theory. | https://www.sciencedirect.com/journal/learning-and-instruction/about/news/interview-with-the-co-editors-in-chief-of-learning-and-instruction (read 2026-12-29, from a transcribed passage) | Current |
+| 2026-02-28 | The editors of 2022 to 2025 | Editorial | They read about 1,500 first drafts a year and sent many back because required parts were missing. A paper that does not show in its own text why it is significant, with a sound theoretical basis, is turned down without review. Many submissions gave no evidence of reliability, or treated it as an afterthought: report it, and say how low reliability may have shaped the findings. | https://jastag.org/Pubs/2026/zitzmann-2026-regarding-caveats-on-reliability-evidence.pdf (read 2026-12-29) | Superseded (new editors-in-chief since 2026) |
+
 ---
 
 ## Strategic Notes
@@ -227,3 +236,4 @@
 | 2026-12-27 | Read by hand on 2026-12-25 and filled in: no open call on the journal's page. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |

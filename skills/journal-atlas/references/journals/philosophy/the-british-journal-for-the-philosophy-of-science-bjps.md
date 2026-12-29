@@ -40,7 +40,7 @@
 | **h-index** | 144 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.92 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | No numeric acceptance/rejection rate found on SciRev (marked 'n/a' on the page itself) or LetPub (LetPub shows a qualitative community label of acceptance likelihood as easy/favorable but explicitly states this is based on 0 shared author experience submissions on that platform, so not trustworthy first-hand data). The BSPS author FAQ states qualitatively that the journal 'desk reject[s] a lot of papers' without review reports, with desk-reject decisions typically issued around 14 days, and full review commitments nominally 4 weeks but often delayed by difficulty securing referees. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 8.6% of the final decisions in the annual report for 2025, 10% the year before ([source](https://www.thebsps.org/wp-content/uploads/2026/07/BJPS-Annual-Report-2025.pdf), read 2026-12-29). No numeric acceptance/rejection rate found on SciRev (marked 'n/a' on the page itself) or LetPub (LetPub shows a qualitative community label of acceptance likelihood as easy/favorable but explicitly states this is based on 0 shared author experience submissions on that platform, so not trustworthy first-hand data). The BSPS author FAQ states qualitatively that the journal 'desk reject[s] a lot of papers' without review reports, with desk-reject decisions typically issued around 14 days, and full review commitments nominally 4 weeks but often delayed by difficulty securing referees. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [15/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -213,6 +213,17 @@
 - letpub.com.cn (Chinese SCI-journal aggregator, cross-checked as closest Chinese first-hand-experience proxy beyond the mandated list): returned quantitative review-speed (>12 weeks) and a rating (7.1/10) but explicitly disclosed 0 shared author submission experiences underlying its qualitative 'easy acceptance' label
 - SciRev: yielded quantitative first-round (~3.1 mo) and total (~4.7 mo) review times and avg. 2.5 review reports, though two separate extractions of the same page gave slightly inconsistent first-round figures (3.1 mo vs. ~4.1 mo/18 weeks)
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 4/4 (an annual report and three editorials)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-07 | The journal (annual report for 2025) | Statistics | 701 submissions, up from 607, and 8.6% of final decisions were acceptances. A decision took 39 days on average. Of the rejected original submissions 60.3% were turned down by the chief editors alone, 11.1% after an associate editor had been asked, and 28.6% after referees had reported. Six people are invited for each paper sent out, and 60 days pass until both reports are in. | https://www.thebsps.org/wp-content/uploads/2026/07/BJPS-Annual-Report-2025.pdf (read 2026-12-29) | Current |
+| 2020-10-07 | A co-editor-in-chief (since 2020, still named in the report for 2025) | Editorial | Referees advise, the editors decide. Two reports that ask for minor revisions can still end in a rejection, when the comments to the editors show that the referees found no major flaw but no strong merit either. The two chief editors judge each paper on its own first; if only one of them would turn it down without review, it usually goes on. | https://www.thebsps.org/auxhyp/rejection-advice-rupert/ (read 2026-12-29) | Current |
+| 2015-05-28 | A co-editor-in-chief at the time | Editorial | An invitation to revise is given only to papers that the editors think can be published. The revision usually returns to the same referees, so it needs a letter that lists the changes. An author who gives good reasons need not follow every demand: the editors have overruled referees before. | https://www.thebsps.org/auxhyp/randrfrench/ (read 2026-12-29) | Superseded |
+| 2015-01-22 | A co-editor-in-chief at the time | Editorial | Two questions decide whether a paper leaves the editors' desk: does it belong to the journal's subject, and does it advance the debate? A rejection at this stage comes quickly and without comments, and the journal does not see itself as a place where papers are finished. | http://www.thebsps.org/auxhyp/deskrejectionfrench/ (read 2026-12-29) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -251,3 +262,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | The journal's own AI policy read and added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: open access fee, page limit, time to a decision. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate. | @Zaious (AI-assisted) |

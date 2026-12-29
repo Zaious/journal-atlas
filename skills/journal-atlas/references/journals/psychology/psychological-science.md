@@ -40,8 +40,8 @@
 | **h-index** | 474 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 5.56 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | No formal acceptance rate has been officially provided to SciRev, and no aggregator site has a first-hand figure (left blank). A highly selective top journal; desk reject if both readers at initial review judge it not competitive. | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | *(pending)* | AI research |
+| **Acceptance Rate** | About 8% of all submissions, says the editor-in-chief in May 2025 ([copy of the editorial](https://www.listening.com/doc/why-should-you-trust-research-published-in-psychological-science-69602a6205bd08c0016427de), read 2026-12-29). No formal acceptance rate has been officially provided to SciRev, and no aggregator site has a first-hand figure (left blank). A highly selective top journal; desk reject if both readers at initial review judge it not competitive. | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | About 75%, says the editor-in-chief in May 2025 ([copy of the editorial](https://www.listening.com/doc/why-should-you-trust-research-published-in-psychological-science-69602a6205bd08c0016427de), read 2026-12-29) | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [29/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
@@ -71,7 +71,7 @@
 |--------|--------|
 | **Type** | Initial review is anonymised editorial triage (at least two editorial team members read the de-identified manuscript: one an Associate Editor expert in the field, one a generalist Senior Editor/editor-in-chief); if either initial reader thinks acceptance is possible, it is sent to two or more external reviewers for extended review, with the Associate Editor in charge and writing the decision letter. After conditional acceptance there is also a STAR (Statistics, Transparency, and Rigor) editor check of transparency and reproducibility. Author identities are removed at the initial review stage. |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | *(pending)* |
+| **Reviewer reports published?** | Yes: the reviews and decision letters appear with every article; reviewers are named only if they sign ([copy of the editorial](https://www.listening.com/doc/why-should-you-trust-research-published-in-psychological-science-69602a6205bd08c0016427de), read 2026-12-29) |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -227,6 +227,14 @@ Only SciRev aggregate ratings are available as support (not narrative): review r
 - Reddit r/AskAcademia (English): the search returned no specific desk-reject/review timeline post about this journal, mostly relays of official guidance, 0 first-hand posts.
 - SciRev (English, aggregate): valid, n=12 quantitative data entries (first round 2.2 months, total 6.4 months, desk 11 days, report quality 4.0/5).
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2025-05 | The editor-in-chief (since January 2024) | Editorial | A paper passes three editors before it goes out to review, and about 75% of submissions stop there. What counts at this stage is whether the question matters, whether the study is rigorous, and whether the evidence carries the conclusions. About 40% of reviewed papers are invited to revise, and about 80% of those are accepted, some 8% of all submissions. Before the final acceptance the journal tries to reproduce the quantitative results from the authors' data and scripts. | https://www.listening.com/doc/why-should-you-trust-research-published-in-psychological-science-69602a6205bd08c0016427de (read 2026-12-29) | Current |
+
 ---
 
 ## Strategic Notes
@@ -266,3 +274,4 @@ Only SciRev aggregate ratings are available as support (not narrative): review r
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word, abstract and reference limits filled from the submission guidelines. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate, desk rejection rate, published review reports. | @Zaious (AI-assisted) |

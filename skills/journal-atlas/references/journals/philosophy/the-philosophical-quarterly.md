@@ -40,7 +40,7 @@
 | **h-index** | 127 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.49 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
+| **Acceptance Rate** | 3% in 2013, the journal's own answer to a survey ([archived copy of 2026-01-06](https://web.archive.org/web/20260106234612/https://www.apaonline.org/page/PhilQuarterly2014), read 2026-12-29) | 2026-12-29 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [32/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -51,7 +51,7 @@
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | SciRev (6 ratings): average total review time 3.9 months; immediate rejection (desk reject) averages 15 days (about 0.5 months). The journal's own stated target is that 90% of submissions are processed within 3 months (Why Submit page; the journal's self-claim, not third-party verified). There is also a case shared in a Daily Nous comment: referee comments arrived about 2 months after the first submission, and the final decision about 2 months after revision (a single case, not statistics). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
-| **Time to publication (after acceptance)** | *(pending)* | |
+| **Time to publication (after acceptance)** | About 3 months to online publication, from the same survey of 2014 ([archived copy of 2026-01-06](https://web.archive.org/web/20260106234612/https://www.apaonline.org/page/PhilQuarterly2014), read 2026-12-29) | |
 
 ### Publication Frequency
 
@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no first-hand reviewer-culture source found; see AI-Research Notes below for what was checked, including cross-language forums.)*
+- APA Journal Surveys, 562 reports by authors: 2.1 months to a response and 1.5 reviewers on average, 10.50% accepted ([source](https://apasurvey.philx.org/?direction=asc&order=acceptance_rate), read 2026-12-29). Authors report on themselves, and the association says that most acceptance rates in the survey are widely believed to be too high ([source](https://blog.apaonline.org/2024/06/07/insights-from-the-american-philosophical-associations-journal-surveys-project/), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -215,6 +215,15 @@
 - Reddit r/AskAcademia — 搜尋「Philosophical Quarterly」review/desk reject/experience:0 筆相關討論串
 - SciRev — 6 ratings, with specific review time figures and 1 specific comment (used)
 - Daily Nous (an English-language philosophy community blog, a place where first-hand review experience gathers) — found 1 specific case account (used as a supplement)
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (a dated survey response and one editorial)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| End of 2014 | The journal (answer to a survey of philosophy journals) | Statistics | 764 submissions in 2013 and 3% accepted. 65% of submissions received at least one referee report. 73% of decisions came within 2 months and the rest within 6; a review took 3 months on average. From acceptance, 3 months to online and 7 to printed publication. | https://web.archive.org/web/20260106234612/https://www.apaonline.org/page/PhilQuarterly2014 (read 2026-12-29) | Older |
+| 2013 | The editor at the time | Editorial | Over 700 submissions a year and more than 95% turned down. | https://www.academia.edu/16673389/The_Future_of_Philosophy (read 2026-12-29, from a transcribed passage) | Older |
 
 ---
 
@@ -254,3 +263,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy corrected: the text rested on the publisher's policy for book authors; replaced by the journal's instructions and the publisher's policy for journals. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources; figures from the same sources: acceptance rate, time to publication (after acceptance). | @Zaious (AI-assisted) |

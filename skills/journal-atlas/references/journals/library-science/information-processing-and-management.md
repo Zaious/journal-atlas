@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements and Reviewer Pool Characteristics (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -180,7 +180,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source)*
+- One author's comment on a public forum: a paper submitted in May 2026 had three reports within ten days of going out and was rejected. The author says that small slips were counted as major weaknesses, and that one report still contained the unfilled template used to write or generate it ([source](https://www.peeref.com/journals/3564/information-processing-management/comments), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -191,6 +191,14 @@
 ### Practical Concerns
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one set of slides)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2019 | The editor-in-chief at the time (from 2016) | Statistics | About 1,200 submissions a year and about 14% accepted. About 65% are turned down without review, a check that the editor-in-chief did in person. Average times: half a week to that decision, about 7 weeks to the first decision and about 21 to the final one. | http://www.bernardjjansen.com/uploads/2/4/1/8/24188166/journal_publishing_fuzhou_2019.pdf (read 2026-12-29) | Older |
 
 ---
 
@@ -231,3 +239,4 @@
 | 2026-12-25 | Year-end deadline worded with the date the page was read; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length; preprint rule. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources. | @Zaious (AI-assisted) |

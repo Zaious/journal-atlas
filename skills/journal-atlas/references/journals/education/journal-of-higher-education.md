@@ -37,8 +37,8 @@
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 216 | 2026-12-25 |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(pending)* | |
+| **Acceptance Rate** | 8% in 2025, rejections without review included ([source](https://files.taylorandfrancis.com/uhej-annual-report.pdf), read 2026-12-29) | 2026-12-29 |
+| **Desk Rejection Rate** | 82% of the papers with a final decision in 2025 ([source](https://files.taylorandfrancis.com/uhej-annual-report.pdf), read 2026-12-29) | 2026-12-29 |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.96 | 2026-12-25 |
 | **i10-index** | 2077 | 2026-12-25 |
@@ -48,10 +48,10 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
-| **Time to first review** | *(pending)* | |
+| **Time to first decision** | 1 day on average in 2025, rejections without review included ([source](https://files.taylorandfrancis.com/uhej-annual-report.pdf), read 2026-12-29) | |
+| **Time to first review** | 78 days on average to a decision after review, 2025 ([source](https://files.taylorandfrancis.com/uhej-annual-report.pdf), read 2026-12-29) | |
 | **Time to acceptance (total)** | *(pending)* | |
-| **Time to publication (after acceptance)** | *(pending)* | |
+| **Time to publication (after acceptance)** | 15 days on average to online publication, 2025 ([source](https://files.taylorandfrancis.com/uhej-annual-report.pdf), read 2026-12-29) | |
 
 ### Publication Frequency
 
@@ -150,7 +150,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the publisher's AI policy, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -191,6 +191,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one annual report)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-06-29 | The journal (annual report for 2025) | Statistics | 892 submissions. Of the papers with a final decision 82% were turned down without review, 10% after review, and 8% were accepted. The main reason is scope: studies set outside higher education in the United States do not fit. Reviewers have 30 days, or 45 in summer. | https://files.taylorandfrancis.com/uhej-annual-report.pdf (read 2026-12-29) | Current |
+
 ---
 
 ## Strategic Notes
@@ -227,3 +235,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy, each cited. Pages on tandfonline.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate, desk rejection rate, time to first decision, time to first review, time to publication (after acceptance). | @Zaious (AI-assisted) |

@@ -48,10 +48,10 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
-| **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
-| **Time to publication (after acceptance)** | *(pending)* | |
+| **Time to first decision** | 4 days, submission to first decision (no period stated) ([source](https://www.sciencedirect.com/journal/applied-ergonomics/about/insights), read 2026-12-29) | |
+| **Time to first review** | 79 days, submission to the decision after review ([source](https://www.sciencedirect.com/journal/applied-ergonomics/about/insights), read 2026-12-29) | |
+| **Time to acceptance (total)** | 208 days, submission to acceptance ([source](https://www.sciencedirect.com/journal/applied-ergonomics/about/insights), read 2026-12-29) | |
+| **Time to publication (after acceptance)** | 8 days, acceptance to online publication ([source](https://www.sciencedirect.com/journal/applied-ergonomics/about/insights), read 2026-12-29) | |
 
 ### Publication Frequency
 
@@ -188,7 +188,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no first-hand reviewer-culture source found; see AI-Research Notes below for what was checked, including cross-language forums.)*
+- Two undated comments by authors on a public forum: both papers were turned down without review, one within two days and one within five, and both authors call the editor's comments constructive ([source](https://www.peeref.com/journals/732/applied-ergonomics/comments), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added; AI rule corrected: use is not limited to language. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public accounts of the review, with their sources; figures from the same sources: time to first decision, time to first review, time to acceptance (total), time to publication (after acceptance). | @Zaious (AI-assisted) |
