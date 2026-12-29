@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S36385850,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 311.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Teacher Education and Leadership Studies | 1369 |
-| Education Pedagogy and Practices | 401 |
-| Teacher Professional Development and Motivation | 290 |
-| Mathematics Education and Teaching Techniques | 228 |
-| Evaluation of Teaching Practices | 210 |
-| Teacher Education and Assessments | 197 |
-| Reflective Practices in Education | 194 |
-| Science Education and Pedagogy | 102 |
-| Global Education and Multiculturalism | 91 |
-| EFL/ESL Teaching and Learning | 75 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Teacher Education and Leadership Studies | 146 | 146 of 311 |
+| Teacher Professional Development and Motivation | 31 | 31 of 311 |
+| Student Assessment and Feedback | 17 | 17 of 311 |
+| Digital literacy in education | 12 | 12 of 311 |
+| Reflective Practices in Education | 10 | 10 of 311 |
+| Artificial Intelligence in Education | 9 | 9 of 311 |
+| Mathematics Education and Teaching Techniques | 8 | 8 of 311 |
+| Education during COVID-19 pandemic | 5 | 5 of 311 |
+| Innovative Teaching and Learning Methods | 4 | 4 of 311 |
+| Physical Education and Pedagogy | 4 | 4 of 311 |
 
 ### Orientation
 
@@ -227,3 +227,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy, each cited. Pages on tandfonline.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

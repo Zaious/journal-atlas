@@ -127,24 +127,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); OpenAlex had been over its daily budget on 2026-11-23, when the rest of this entry was written. Crossref carries no subject field for this journal. The orientation counts below come from Crossref records instead.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); OpenAlex had been over its daily budget on 2026-11-23, when the rest of this entry was written. Crossref carries no subject field for this journal. The orientation counts below come from Crossref records instead.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 1477-8785 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (95 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:1477-8785,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 77 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 95.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1477-8785,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 103.
 
-| Topic | Article Count |
-|-------|--------------|
-| Education, Philosophy, and Society | 62 |
-| Political Philosophy and Ethics | 14 |
-| Values and Moral Education | 13 |
-| Pragmatism in Philosophy and Education | 12 |
-| Educator Training and Historical Pedagogy | 9 |
-| Seventeenth-Century Political and Philosophical Thought | 9 |
-| Philosophical Ethics and Theory | 8 |
-| Educational Theory and Curriculum Studies | 8 |
-| Critical and Liberation Pedagogy | 8 |
-| Educational Philosophies and Pedagogies | 8 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Philosophy, and Society | 22 | 22 of 103 |
+| Political Philosophy and Ethics | 15 | 15 of 103 |
+| Values and Moral Education | 7 | 7 of 103 |
+| Critical Race Theory in Education | 5 | 5 of 103 |
+| Seventeenth-Century Political and Philosophical Thought | 5 | 5 of 103 |
+| Higher Education Research Studies | 4 | 4 of 103 |
+| Educator Training and Historical Pedagogy | 3 | 3 of 103 |
+| Political Theory and Democracy | 3 | 3 of 103 |
+| Critical and Liberation Pedagogy | 3 | 3 of 103 |
+| School Choice and Performance | 2 | 2 of 103 |
 
 ### Orientation
 
@@ -333,3 +333,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

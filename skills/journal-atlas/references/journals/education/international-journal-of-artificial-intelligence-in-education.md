@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-29.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S171267539,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 277.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Intelligent Tutoring Systems and Adaptive Learning | 533 |
-| Online Learning and Analytics | 252 |
-| Artificial Intelligence in Education | 252 |
-| Innovative Teaching and Learning Methods | 143 |
-| Educational Technology and Assessment | 68 |
-| Visual and Cognitive Learning Processes | 49 |
-| Teaching and Learning Programming | 46 |
-| AI-based Problem Solving and Planning | 46 |
-| Artificial Intelligence in Healthcare and Education | 33 |
-| Educational Games and Gamification | 30 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Intelligent Tutoring Systems and Adaptive Learning | 84 | 84 of 277 |
+| Artificial Intelligence in Education | 63 | 63 of 277 |
+| Online Learning and Analytics | 32 | 32 of 277 |
+| Teaching and Learning Programming | 10 | 10 of 277 |
+| Educational Technology and Assessment | 10 | 10 of 277 |
+| Ethics and Social Impacts of AI | 9 | 9 of 277 |
+| Natural Language Processing Techniques | 6 | 6 of 277 |
+| Recommender Systems and Techniques | 5 | 5 of 277 |
+| Innovative Teaching and Learning Methods | 5 | 5 of 277 |
+| Educational Games and Gamification | 5 | 5 of 277 |
 
 ### Orientation
 
@@ -228,3 +228,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-29 | New entry: identity, metrics and topics from OpenAlex; facts from the journal's own pages at Elsevier, its publisher since January 2026. The former publisher's guidelines are still online and were not used for the rules. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

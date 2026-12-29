@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S79038290,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 94.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mathematics Education and Teaching Techniques | 1487 |
-| Mathematics Education and Pedagogy | 1111 |
-| Cognitive and developmental aspects of mathematical skills | 388 |
-| History and Theory of Mathematics | 262 |
-| Educational Research and Methods | 181 |
-| Mathematics Education and Programs | 148 |
-| Education, Achievement, and Giftedness | 147 |
-| Science Education and Pedagogy | 128 |
-| Teacher Education and Leadership Studies | 127 |
-| Publishing and Scholarly Communication | 83 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Mathematics Education and Teaching Techniques | 50 | 50 of 94 |
+| Critical Race Theory in Education | 11 | 11 of 94 |
+| Mathematics Education and Pedagogy | 5 | 5 of 94 |
+| Publishing and Scholarly Communication | 5 | 5 of 94 |
+| Educational Research and Methods | 2 | 2 of 94 |
+| School Choice and Performance | 2 | 2 of 94 |
+| Student Assessment and Feedback | 2 | 2 of 94 |
+| Cognitive and developmental aspects of mathematical skills | 2 | 2 of 94 |
+| Doctoral Education Challenges and Solutions | 2 | 2 of 94 |
+| History and Theory of Mathematics | 2 | 2 of 94 |
 
 ### Orientation
 
@@ -235,3 +235,4 @@
 | 2026-12-27 | Read by hand on 2026-12-25 and filled in: the AI policy, which until now was recorded only as a link. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher society's pages for authors, each cited. Pages on pubs.nctm.org refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

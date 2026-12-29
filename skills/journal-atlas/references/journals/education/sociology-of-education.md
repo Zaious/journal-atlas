@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S36718530,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 93.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| School Choice and Performance | 472 |
-| Intergenerational and Educational Inequality Studies | 445 |
-| Higher Education Research Studies | 260 |
-| Cultural Capital and Social Class | 238 |
-| Critical Race Theory in Education | 223 |
-| Educational Theory and Curriculum Studies | 158 |
-| Parental Involvement in Education | 122 |
-| Higher Education Governance and Development | 91 |
-| Education, sociology, and vocational training | 76 |
-| Educational Outcomes and Influences | 72 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Higher Education Research Studies | 18 | 18 of 93 |
+| School Choice and Performance | 17 | 17 of 93 |
+| Intergenerational and Educational Inequality Studies | 9 | 9 of 93 |
+| Critical Race Theory in Education | 8 | 8 of 93 |
+| Education Discipline and Inequality | 5 | 5 of 93 |
+| Cultural Capital and Social Class | 4 | 4 of 93 |
+| Global Educational Policies and Reforms | 3 | 3 of 93 |
+| Criminal Justice and Corrections Analysis | 2 | 2 of 93 |
+| Social Capital and Networks | 2 | 2 of 93 |
+| Urban, Neighborhood, and Segregation Studies | 2 | 2 of 93 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-27 | Read by hand on 2026-12-25 and filled in: processing fee, length, abstract, review and the absence of an AI rule of its own. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on journals.sagepub.com, www.sagepub.com and asanet.org refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

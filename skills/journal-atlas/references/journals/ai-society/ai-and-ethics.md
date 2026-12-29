@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are OpenAlex topic-assignment counts, all-time and not a 5-year window; a work can carry several topics, so counts are not additive and are not article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2730-5953,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 815.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Topic-assignment count |
-|-------|------------------------|
-| Ethics and Social Impacts of AI | 800 |
-| Artificial Intelligence in Healthcare and Education | 320 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 234 |
-| Explainable Artificial Intelligence (XAI) | 182 |
-| Psychology of Moral and Emotional Judgment | 162 |
-| Adversarial Robustness in Machine Learning | 88 |
-| Law, AI, and Intellectual Property | 61 |
-| Blockchain Technology Applications and Security | 56 |
-| AI in Service Interactions | 56 |
-| Digital Economy and Work Transformation | 43 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 545 | 545 of 815 |
+| Artificial Intelligence in Healthcare and Education | 37 | 37 of 815 |
+| Explainable Artificial Intelligence (XAI) | 23 | 23 of 815 |
+| Artificial Intelligence in Education | 19 | 19 of 815 |
+| Digitalization, Law, and Regulation | 18 | 18 of 815 |
+| Literary and Philosophical Studies | 14 | 14 of 815 |
+| Academic integrity and plagiarism | 8 | 8 of 815 |
+| Law, AI, and Intellectual Property | 8 | 8 of 815 |
+| Social Robot Interaction and HRI | 6 | 6 of 815 |
+| Misinformation and Its Impacts | 6 | 6 of 815 |
 
 ### Orientation
 
@@ -339,3 +339,4 @@
 | 2026-12-22 | Data audit: template instructions removed; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

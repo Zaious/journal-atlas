@@ -129,22 +129,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13, all-time topic counts for the source, not a 5-year window).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0360-1315,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 800.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Teaching and Learning Methods | 1531 |
-| Online and Blended Learning | 1479 |
-| Online Learning and Analytics | 705 |
-| Educational Games and Gamification | 568 |
-| Impact of Technology on Adolescents | 559 |
-| Child Development and Digital Technology | 535 |
-| Gender and Technology in Education | 522 |
-| Teaching and Learning Programming | 403 |
-| Experimental Learning in Engineering | 377 |
-| Visual and Cognitive Learning Processes | 366 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Online Learning and Analytics | 73 | 73 of 800 |
+| Educational Games and Gamification | 58 | 58 of 800 |
+| Teaching and Learning Programming | 56 | 56 of 800 |
+| Online and Blended Learning | 54 | 54 of 800 |
+| Virtual Reality Applications and Impacts | 39 | 39 of 800 |
+| Innovative Teaching and Learning Methods | 36 | 36 of 800 |
+| Intelligent Tutoring Systems and Adaptive Learning | 36 | 36 of 800 |
+| Visual and Cognitive Learning Processes | 34 | 34 of 800 |
+| Education and Technology Integration | 30 | 30 of 800 |
+| Artificial Intelligence in Education | 28 | 28 of 800 |
 
 ### Orientation
 
@@ -328,3 +328,4 @@
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: review type. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

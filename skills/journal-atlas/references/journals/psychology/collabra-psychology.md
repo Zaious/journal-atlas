@@ -145,19 +145,22 @@ The About page states that the journal is "open to considering submissions in ot
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis retrieved 2026-05-13 (not refreshed: OpenAlex had no budget on 2026-11-23). **Caution**: these are OpenAlex topic-assignment counts (one work can carry several topics), not counts of articles, and the counting window was not recorded; read them as a relative ranking.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2474-7394,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 495.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Topic-assignment count | Field |
-|-------|--------------|-------|
-| Behavioral Health and Interventions | 88 | Applied Psychology |
-| Mental Health Research Topics | 86 | Experimental & Cognitive Psychology |
-| Social and Intergroup Psychology | 83 | Sociology & Political Science |
-| Psychology of Moral and Emotional Judgment | 76 | Cognitive Neuroscience |
-| Neural and Behavioral Psychology Studies | 43 | Cognitive Neuroscience |
-
-*(Top 5 of the OpenAlex topic ranking, 2026-05-13.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 34 | 34 of 495 |
+| Personality Traits and Psychology | 30 | 30 of 495 |
+| Decision-Making and Behavioral Economics | 21 | 21 of 495 |
+| Psychology of Moral and Emotional Judgment | 18 | 18 of 495 |
+| Psychology Research and Bibliometrics | 18 | 18 of 495 |
+| Memory Processes and Influences | 16 | 16 of 495 |
+| Meta-analysis and systematic reviews | 13 | 13 of 495 |
+| Attachment and Relationship Dynamics | 13 | 13 of 495 |
+| Psychometric Methodologies and Testing | 12 | 12 of 495 |
+| Neural and Behavioral Psychology Studies | 9 | 9 of 495 |
 
 ### Orientation
 
@@ -356,3 +359,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; 2027 publication fee added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule: the duty to disclose, until now only in the row on permission, is in the summary. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

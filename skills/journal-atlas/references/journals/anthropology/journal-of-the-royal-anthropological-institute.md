@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics, retrieved 2026-11-23. These counts are OpenAlex topic-assignment counts (one work can carry several topics). The largest figure (2,152) exceeds the journal's 458 articles of 2021 to 2026 and is a large share of the 6,116 works of the source, so they cannot be last-five-year article counts; the window was not confirmed.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S65256140,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 374.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Anthropological Studies and Insights | 2152 |
-| Indigenous Cultures and History | 558 |
-| Anthropology: Ethics, History, Culture | 345 |
-| Indigenous Studies in Latin America | 332 |
-| Cross-Cultural and Social Analysis | 325 |
-| African Studies and Ethnography | 312 |
-| African history and culture studies | 276 |
-| Diaspora, migration, transnational identity | 221 |
-| Posthumanist Ethics and Activism | 207 |
-| Study and Philosophy of Religion | 196 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anthropological Studies and Insights | 75 | 75 of 374 |
+| Geographies of human-animal interactions | 12 | 12 of 374 |
+| Indigenous Studies in Latin America | 8 | 8 of 374 |
+| Forensic Anthropology and Bioarchaeology Studies | 7 | 7 of 374 |
+| Diaspora, migration, transnational identity | 7 | 7 of 374 |
+| Religion and Society Interactions | 6 | 6 of 374 |
+| Study and Philosophy of Religion | 6 | 6 of 374 |
+| Mining and Resource Management | 5 | 5 of 374 |
+| Migration, Refugees, and Integration | 4 | 4 of 374 |
+| Urban Planning and Governance | 4 | 4 of 374 |
 
 ### Orientation
 
@@ -349,3 +349,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-25 | Open access fee changed from USD 4,330 to USD 4,120, from the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

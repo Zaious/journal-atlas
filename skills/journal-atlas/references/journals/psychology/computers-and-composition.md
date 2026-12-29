@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S122239074,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 153.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Legal and Regulatory Analysis | 521 |
-| Linguistic, Cultural, and Literary Studies | 509 |
-| Military Weapons and Equipment | 509 |
-| Literacy, Media, and Education | 283 |
-| Discourse Analysis in Language Studies | 262 |
-| Human auditory perception and evaluation | 192 |
-| Economic and Technological Developments in Russia | 178 |
-| Educational Robotics and Engineering | 177 |
-| Innovative Teaching and Learning Methods | 176 |
-| Digital Games and Media | 175 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Literacy, Media, and Education | 21 | 21 of 153 |
+| Artificial Intelligence in Education | 15 | 15 of 153 |
+| Rhetoric and Communication Studies | 12 | 12 of 153 |
+| Online and Blended Learning | 8 | 8 of 153 |
+| Digital Education and Society | 8 | 8 of 153 |
+| EFL/ESL Teaching and Learning | 6 | 6 of 153 |
+| Discourse Analysis in Language Studies | 6 | 6 of 153 |
+| Digital Humanities and Scholarship | 6 | 6 of 153 |
+| Student Assessment and Feedback | 5 | 5 of 153 |
+| Digital Games and Media | 5 | 5 of 153 |
 
 ### Orientation
 
@@ -274,3 +272,4 @@
 | 2026-12-25 | Older limit of AI to language and readability replaced by the publisher's current policy; AI image rule restated by image type from the publisher's current policy; reviewer AI rule updated from the same page; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row, which had no source, now states the publisher's scheme with its page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

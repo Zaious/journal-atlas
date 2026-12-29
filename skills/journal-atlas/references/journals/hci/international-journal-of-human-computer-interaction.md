@@ -121,19 +121,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1044-7318,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 2,647.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Technology Adoption and User Behaviour | 637 | Information Systems and Management |
-| Human-Automation Interaction and Safety | 566 | Social Psychology |
-| Virtual Reality Applications and Impacts | 508 | Human-Computer Interaction |
-| Digital Marketing and Social Media | 433 | Sociology and Political Science |
-| AI in Service Interactions | 429 | Artificial Intelligence |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Technology Adoption and User Behaviour | 247 | 247 of 2647 |
+| Human-Automation Interaction and Safety | 225 | 225 of 2647 |
+| Virtual Reality Applications and Impacts | 153 | 153 of 2647 |
+| Social Robot Interaction and HRI | 136 | 136 of 2647 |
+| Usability and User Interface Design | 127 | 127 of 2647 |
+| AI in Service Interactions | 111 | 111 of 2647 |
+| Innovative Human-Technology Interaction | 109 | 109 of 2647 |
+| Interactive and Immersive Displays | 98 | 98 of 2647 |
+| Educational Games and Gamification | 88 | 88 of 2647 |
+| Technology Use by Older Adults | 72 | 72 of 2647 |
 
 ### Orientation
 
@@ -285,3 +288,4 @@
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

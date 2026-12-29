@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23. The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-11-25).
+> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23. The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-12-30).
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 2641-3337 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (315 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:2641-3337,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 97 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 315.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2641-3337,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 300.
 
-| Topic | Article Count |
-|-------|--------------|
-| scientometrics and bibliometrics research | 286 |
-| Psychology Research and Bibliometrics | 83 |
-| Web visibility and informetrics | 83 |
-| Academic Publishing and Open Access | 77 |
-| Research, Science, and Academia | 42 |
-| Publishing and Scholarly Communication | 41 |
-| Interdisciplinary Research and Collaboration | 24 |
-| Research Data Management Practices | 23 |
-| Library Services and Librarianship | 21 |
-| Complex Network Analysis Techniques | 17 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| scientometrics and bibliometrics research | 203 | 203 of 300 |
+| Academic Publishing and Open Access | 17 | 17 of 300 |
+| Higher Education Governance and Development | 6 | 6 of 300 |
+| Career Development and Diversity | 5 | 5 of 300 |
+| Research Data Management Practices | 5 | 5 of 300 |
+| Interdisciplinary Research and Collaboration | 5 | 5 of 300 |
+| Publishing and Scholarly Communication | 5 | 5 of 300 |
+| Computational and Text Analysis Methods | 4 | 4 of 300 |
+| Research, Science, and Academia | 4 | 4 of 300 |
+| Complex Network Analysis Techniques | 3 | 3 of 300 |
 
 ### Orientation
 
@@ -335,3 +335,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee, length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

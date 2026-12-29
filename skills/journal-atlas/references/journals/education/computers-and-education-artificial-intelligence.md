@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210183364,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 512.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Artificial Intelligence in Education | 496 |
-| Intelligent Tutoring Systems and Adaptive Learning | 212 |
-| Online Learning and Analytics | 164 |
-| Artificial Intelligence in Healthcare and Education | 125 |
-| Teaching and Learning Programming | 60 |
-| Digital literacy in education | 60 |
-| EFL/ESL Teaching and Learning | 54 |
-| Ethics and Social Impacts of AI | 54 |
-| Educational Technology and Pedagogy | 52 |
-| Technology Adoption and User Behaviour | 45 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Artificial Intelligence in Education | 211 | 211 of 512 |
+| Online Learning and Analytics | 69 | 69 of 512 |
+| Intelligent Tutoring Systems and Adaptive Learning | 44 | 44 of 512 |
+| EFL/ESL Teaching and Learning | 20 | 20 of 512 |
+| Technology Adoption and User Behaviour | 17 | 17 of 512 |
+| Teaching and Learning Programming | 15 | 15 of 512 |
+| Digital literacy in education | 13 | 13 of 512 |
+| Ethics and Social Impacts of AI | 10 | 10 of 512 |
+| Recommender Systems and Techniques | 8 | 8 of 512 |
+| Student Assessment and Feedback | 7 | 7 of 512 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 | 2026-12-27 | Read by hand on 2026-12-25 and filled in: review, article types, abstract, calls and the AI declaration; the guide gives no word limit. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

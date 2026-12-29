@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S138127711,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 230.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| School Choice and Performance | 824 |
-| Educational Assessment and Improvement | 448 |
-| Education and Public Policy | 283 |
-| Evaluation and Performance Assessment | 268 |
-| Higher Education Research Studies | 193 |
-| Politics, Economics, and Education Policy | 164 |
-| Teacher Education and Assessments | 152 |
-| Early Childhood Education and Development | 130 |
-| Global Educational Policies and Reforms | 106 |
-| Critical Race Theory in Education | 102 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| School Choice and Performance | 79 | 79 of 230 |
+| Higher Education Research Studies | 30 | 30 of 230 |
+| Critical Race Theory in Education | 12 | 12 of 230 |
+| Education Discipline and Inequality | 10 | 10 of 230 |
+| Educational Assessment and Improvement | 7 | 7 of 230 |
+| Early Childhood Education and Development | 5 | 5 of 230 |
+| Education during COVID-19 pandemic | 5 | 5 of 230 |
+| Educational Leadership and Practices | 5 | 5 of 230 |
+| Online and Blended Learning | 4 | 4 of 230 |
+| Multilingual Education and Policy | 4 | 4 of 230 |
 
 ### Orientation
 
@@ -227,3 +227,4 @@
 |------|--------|----|
 | 2026-12-27 | Read by hand on 2026-12-25 and filled in: length, abstract, fees and the AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal, its publications FAQ and the open call, each cited. Pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

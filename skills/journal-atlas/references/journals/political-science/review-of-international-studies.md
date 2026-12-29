@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0260-2105 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (392 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0260-2105,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 392.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0260-2105,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 380.
 
-| Topic | Article Count |
-|-------|--------------|
-| International Relations and Foreign Policy | 185 |
-| Political Science Research and Education | 51 |
-| Peacebuilding and International Security | 39 |
-| Decolonial Thought and Epistemologies | 37 |
-| Global Peace and Security Dynamics | 25 |
-| International Law and Human Rights | 21 |
-| Gender, Security, and Conflict | 21 |
-| Political Conflict and Governance | 20 |
-| Global Security and Public Health | 18 |
-| Posthumanist Ethics and Activism | 14 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| International Relations and Foreign Policy | 98 | 98 of 380 |
+| Decolonial Thought and Epistemologies | 17 | 17 of 380 |
+| Political Science Research and Education | 16 | 16 of 380 |
+| Gender, Security, and Conflict | 13 | 13 of 380 |
+| Nuclear Issues and Defense | 10 | 10 of 380 |
+| Peacebuilding and International Security | 7 | 7 of 380 |
+| International Law and Human Rights | 6 | 6 of 380 |
+| Populism, Right-Wing Movements | 6 | 6 of 380 |
+| Political Conflict and Governance | 5 | 5 of 380 |
+| Terrorism, Counterterrorism, and Political Violence | 5 | 5 of 380 |
 
 ### Orientation
 
@@ -359,3 +359,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-17 | Added first-hand report via public log (2 submissions of one paper, both rejected with comments); banner and signal note updated | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

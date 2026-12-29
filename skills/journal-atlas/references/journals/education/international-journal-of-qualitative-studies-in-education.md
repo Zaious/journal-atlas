@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Source: Crossref journal-article records of ISSN 1366-5898 published 2021-11-23 to 2026-11-23 (642 records; 0 carry an abstract, so all counts below use titles only and are lower bounds), retrieved 2026-11-23. The Top Topics table comes from the OpenAlex works API (retrieved 2026-11-25), not from these Crossref records.
+> Source: Crossref journal-article records of ISSN 1366-5898 published 2021-11-23 to 2026-11-23 (642 records; 0 carry an abstract, so all counts below use titles only and are lower bounds), retrieved 2026-11-23. The Top Topics table comes from the OpenAlex works API (retrieved 2026-12-30), not from these Crossref records.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0951-8398 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (599 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0951-8398,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. The 10th and 11th topics are tied at 37; the order between tied topics is the API's. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 599.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0951-8398,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 632.
 
-| Topic | Article Count |
-|-------|--------------|
-| Critical Race Theory in Education | 314 |
-| Qualitative Research Methods and Ethics | 103 |
-| Teacher Education and Leadership Studies | 72 |
-| Posthumanist Ethics and Activism | 71 |
-| Gender, Sexuality, and Education | 69 |
-| Critical and Liberation Pedagogy | 58 |
-| Participatory Visual Research Methods | 57 |
-| Feminist Theory and Gender Studies | 47 |
-| Higher Education Research Studies | 45 |
-| Racial and Ethnic Identity Research | 37 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Critical Race Theory in Education | 225 | 225 of 632 |
+| Qualitative Research Methods and Ethics | 48 | 48 of 632 |
+| Gender, Sexuality, and Education | 29 | 29 of 632 |
+| Posthumanist Ethics and Activism | 26 | 26 of 632 |
+| Participatory Visual Research Methods | 21 | 21 of 632 |
+| Education and experiences of immigrants and refugees | 19 | 19 of 632 |
+| Disability Rights and Representation | 13 | 13 of 632 |
+| Higher Education Research Studies | 10 | 10 of 632 |
+| Decolonial Thought and Epistemologies | 10 | 10 of 632 |
+| Indigenous Health, Education, and Rights | 9 | 9 of 632 |
 
 ### Keyword Counts (Crossref)
 
@@ -376,3 +376,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

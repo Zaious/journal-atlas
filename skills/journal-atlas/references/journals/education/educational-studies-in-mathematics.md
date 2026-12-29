@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-29.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S119483640,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 390.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mathematics Education and Teaching Techniques | 2650 |
-| Mathematics Education and Pedagogy | 2038 |
-| History and Theory of Mathematics | 1125 |
-| Mathematics Education and Programs | 400 |
-| Cognitive and developmental aspects of mathematical skills | 315 |
-| Teacher Education and Leadership Studies | 204 |
-| Science Education and Pedagogy | 199 |
-| Education, Achievement, and Giftedness | 192 |
-| Statistics Education and Methodologies | 146 |
-| Mathematics and Applications | 101 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Mathematics Education and Teaching Techniques | 204 | 204 of 390 |
+| Mathematics Education and Pedagogy | 60 | 60 of 390 |
+| Cognitive and developmental aspects of mathematical skills | 24 | 24 of 390 |
+| Statistics Education and Methodologies | 18 | 18 of 390 |
+| Critical Race Theory in Education | 12 | 12 of 390 |
+| Education, Achievement, and Giftedness | 10 | 10 of 390 |
+| Mathematics Education and Programs | 10 | 10 of 390 |
+| Parental Involvement in Education | 9 | 9 of 390 |
+| History and Theory of Mathematics | 9 | 9 of 390 |
+| Teaching and Learning Programming | 4 | 4 of 390 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-29 | New entry: identity, metrics and topics from OpenAlex; facts from the journal's pages, checked against transcribed passages and an archived copy of the home page of 9 October 2026; the live pages were not opened again. The page on fees did not open. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

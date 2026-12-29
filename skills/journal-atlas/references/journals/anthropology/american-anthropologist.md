@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics, retrieved 2026-11-23. These counts are OpenAlex topic-assignment counts (one work can carry several topics). They exceed the journal's 541 articles in 2021 to 2026, so they cannot be last-five-year counts; they most likely cover all 31,756 works of the source, but the time window was not confirmed.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S102499938,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 460.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Anthropological Studies and Insights | 8421 |
-| Indigenous Cultures and History | 6531 |
-| Anthropology: Ethics, History, Culture | 3007 |
-| Cross-Cultural and Social Analysis | 2564 |
-| Latin American history and culture | 2134 |
-| Indigenous Studies in Latin America | 1861 |
-| Archaeological and Geological Studies | 1802 |
-| Archaeology and ancient environmental studies | 1729 |
-| Pacific and Southeast Asian Studies | 1417 |
-| African history and culture studies | 1210 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anthropological Studies and Insights | 59 | 59 of 460 |
+| Anthropology: Ethics, History, Culture | 31 | 31 of 460 |
+| Historical and Cultural Archaeology Studies | 18 | 18 of 460 |
+| Qualitative Research Methods and Ethics | 17 | 17 of 460 |
+| Social impacts of COVID-19 | 13 | 13 of 460 |
+| Geographies of human-animal interactions | 11 | 11 of 460 |
+| Cultural Identity and Heritage | 10 | 10 of 460 |
+| Sound Studies and Aurality | 9 | 9 of 460 |
+| Indigenous Cultures and History | 9 | 9 of 460 |
+| Forensic Anthropology and Bioarchaeology Studies | 7 | 7 of 460 |
 
 ### Orientation
 
@@ -347,3 +347,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | Open access price from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee changed from USD 3,750 to USD 3,570, from the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -84,10 +84,10 @@ def test_the_reader_still_reads(corpus, tool, name):
 
 def test_fields_without_any_real_value_stay_empty(corpus):
     """No entry gives a journal Impact Factor (the row says "consult JCR"), and
-    one states a reviewer bias. Until 2026-12-22 the readers returned 250 and 79
+    none states a reviewer bias. Until 2026-12-22 the readers returned 250 and 79
     values, none of them right. If entries fill these rows, delete this test."""
     assert filled(corpus["query"], "impact_factor") == 0
-    assert filled(corpus["fit"], "quant_bias") < 0.01
+    assert filled(corpus["fit"], "quant_bias") == 0
 
 
 def test_the_three_tools_agree(corpus):

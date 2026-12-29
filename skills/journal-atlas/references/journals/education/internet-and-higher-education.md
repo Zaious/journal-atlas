@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S166850901,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 133.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Online and Blended Learning | 663 |
-| Educational Technology in Learning | 171 |
-| Online Learning and Analytics | 165 |
-| Educational Technology and E-Learning | 154 |
-| Innovative Teaching and Learning Methods | 152 |
-| Digital Transformation of Higher Education | 106 |
-| Evaluation of Teaching Practices | 96 |
-| Technology-Enhanced Education Studies | 91 |
-| Visual and Cognitive Learning Processes | 41 |
-| Artificial Intelligence in Education | 41 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Online and Blended Learning | 50 | 50 of 133 |
+| Artificial Intelligence in Education | 17 | 17 of 133 |
+| Online Learning and Analytics | 14 | 14 of 133 |
+| Innovative Teaching and Learning Methods | 9 | 9 of 133 |
+| Educational Games and Gamification | 4 | 4 of 133 |
+| EFL/ESL Teaching and Learning | 3 | 3 of 133 |
+| Student Assessment and Feedback | 3 | 3 of 133 |
+| Visual and Cognitive Learning Processes | 3 | 3 of 133 |
+| Educational Technology in Learning | 3 | 3 of 133 |
+| Teaching and Learning Programming | 2 | 2 of 133 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 | 2026-12-27 | Read by hand on 2026-12-25 and filled in: review, article types, abstract, calls and the AI declaration; the guide gives no word limit. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

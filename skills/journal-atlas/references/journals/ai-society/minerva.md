@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0026-4695 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (196 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0026-4695,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 160 topics were returned; the top 10 are shown. The 10th and 11th topics are tied at 12; the order between tied topics is the API's. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 196.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0026-4695,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 171.
 
-| Topic | Article Count |
-|-------|--------------|
-| Research, Science, and Academia | 82 |
-| Higher Education Governance and Development | 47 |
-| Interdisciplinary Research and Collaboration | 35 |
-| scientometrics and bibliometrics research | 31 |
-| International Science and Diplomacy | 17 |
-| Social Science and Policy Research | 17 |
-| University Challenges and Reforms | 15 |
-| Publishing and Scholarly Communication | 14 |
-| Doctoral Education Challenges and Solutions | 12 |
-| Academic Publishing and Open Access | 12 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Research, Science, and Academia | 31 | 31 of 171 |
+| Higher Education Governance and Development | 18 | 18 of 171 |
+| Interdisciplinary Research and Collaboration | 16 | 16 of 171 |
+| scientometrics and bibliometrics research | 8 | 8 of 171 |
+| Doctoral Education Challenges and Solutions | 7 | 7 of 171 |
+| Publishing and Scholarly Communication | 6 | 6 of 171 |
+| University Challenges and Reforms | 5 | 5 of 171 |
+| International Science and Diplomacy | 5 | 5 of 171 |
+| Academic integrity and plagiarism | 4 | 4 of 171 |
+| University-Industry-Government Innovation Models | 3 | 3 of 171 |
 
 ### Orientation
 
@@ -343,3 +343,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

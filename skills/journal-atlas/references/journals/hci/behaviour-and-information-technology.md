@@ -118,19 +118,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0144-929X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,025.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Technology Adoption and User Behaviour | 601 | Information Systems and Management |
-| Digital Marketing and Social Media | 447 | Sociology and Political Science |
-| Impact of Technology on Adolescents | 426 | Sociology and Political Science |
-| Usability and User Interface Design | 291 | Human-Computer Interaction |
-| Knowledge Management and Sharing | 280 | Communication |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13. BIT is broader than pure HCI — significant Information Systems and Behavior overlap.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Impact of Technology on Adolescents | 87 | 87 of 1025 |
+| Technology Adoption and User Behaviour | 58 | 58 of 1025 |
+| Social Robot Interaction and HRI | 45 | 45 of 1025 |
+| Privacy, Security, and Data Protection | 38 | 38 of 1025 |
+| Innovative Human-Technology Interaction | 33 | 33 of 1025 |
+| Educational Games and Gamification | 32 | 32 of 1025 |
+| Digital Marketing and Social Media | 31 | 31 of 1025 |
+| AI in Service Interactions | 31 | 31 of 1025 |
+| Virtual Reality Applications and Impacts | 29 | 29 of 1025 |
+| Usability and User Interface Design | 28 | 28 of 1025 |
 
 ### Orientation
 
@@ -277,3 +280,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

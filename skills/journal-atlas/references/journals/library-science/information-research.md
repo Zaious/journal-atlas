@@ -128,24 +128,24 @@
 
 ## Subject Density
 
-> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23. The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-11-25).
+> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23. The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-12-30).
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 1368-1613 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (643 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:1368-1613,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 643.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1368-1613,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 426.
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Science and Information Literacy | 207 |
-| Information Science, Archives and Information Policy | 169 |
-| Library Services and Librarianship | 140 |
-| Library Science and Administration | 89 |
-| Information Retrieval and Search Behavior | 77 |
-| scientometrics and bibliometrics research | 65 |
-| Health Literacy and Information Accessibility | 56 |
-| Digital and Traditional Archives Management | 47 |
-| Misinformation and Its Impacts | 44 |
-| Ethics and Social Impacts of AI | 39 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Library Science and Information Literacy | 60 | 60 of 426 |
+| Library Science and Administration | 34 | 34 of 426 |
+| scientometrics and bibliometrics research | 28 | 28 of 426 |
+| Health Literacy and Information Accessibility | 23 | 23 of 426 |
+| Library Services and Librarianship | 22 | 22 of 426 |
+| Information Science, Archives and Information Policy | 20 | 20 of 426 |
+| Digital and Traditional Archives Management | 17 | 17 of 426 |
+| Information Retrieval and Search Behavior | 16 | 16 of 426 |
+| Misinformation and Its Impacts | 15 | 15 of 426 |
+| Research Data Management Practices | 15 | 15 of 426 |
 
 ### Orientation
 
@@ -327,3 +327,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

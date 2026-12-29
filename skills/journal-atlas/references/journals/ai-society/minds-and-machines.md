@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13, all-time topic-assignment counts for the source, not a 5-year window; a work can carry several topics, so counts are not a partition of the 1330 works).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0924-6495,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 186.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Computability, Logic, AI Algorithms | 276 |
-| Philosophy and Theoretical Science | 218 |
-| Embodied and Extended Cognition | 186 |
-| Ethics and Social Impacts of AI | 160 |
-| Philosophy of Biology and Scientific Explanation | 159 |
-| Logic, Reasoning, and Knowledge | 119 |
-| Epistemology, Ethics, and Metaphysics | 74 |
-| Language and cultural evolution | 65 |
-| Cognitive Science and Education Research | 64 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 60 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 58 | 58 of 186 |
+| Explainable Artificial Intelligence (XAI) | 17 | 17 of 186 |
+| Cybernetics and Technology in Society | 12 | 12 of 186 |
+| Philosophy and Theoretical Science | 11 | 11 of 186 |
+| Social Robot Interaction and HRI | 10 | 10 of 186 |
+| Embodied and Extended Cognition | 10 | 10 of 186 |
+| Philosophy of Biology and Scientific Explanation | 6 | 6 of 186 |
+| Epistemology, Ethics, and Metaphysics | 6 | 6 of 186 |
+| Philosophical Ethics and Theory | 4 | 4 of 186 |
+| History of Computing Technologies | 4 | 4 of 186 |
 
 ### Orientation
 
@@ -356,3 +356,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

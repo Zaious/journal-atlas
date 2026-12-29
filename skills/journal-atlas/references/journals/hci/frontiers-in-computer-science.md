@@ -132,19 +132,24 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2624-9898,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 782.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Virtual Reality Applications and Impacts | 58 | Human-Computer Interaction |
-| Innovative Human-Technology Interaction | 57 | Human-Computer Interaction |
-| AI in Service Interactions | 44 | Artificial Intelligence |
-| Emotion and Mood Recognition | 42 | Experimental and Cognitive Psychology |
-| Ethics and Social Impacts of AI | 38 | Safety Research |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 28 | 28 of 782 |
+| Emotion and Mood Recognition | 24 | 24 of 782 |
+| Social Robot Interaction and HRI | 23 | 23 of 782 |
+| Context-Aware Activity Recognition Systems | 18 | 18 of 782 |
+| Music Technology and Sound Studies | 18 | 18 of 782 |
+| Quantum Computing Algorithms and Architecture | 17 | 17 of 782 |
+| Virtual Reality Applications and Impacts | 15 | 15 of 782 |
+| Network Security and Intrusion Detection | 14 | 14 of 782 |
+| Human-Automation Interaction and Safety | 14 | 14 of 782 |
+| Tactile and Sensory Interactions | 14 | 14 of 782 |
 
-*(Top 5 of OpenAlex topic ranking for whole Frontiers in CS. Retrieved 2026-05-13. HMI section is one of several specialty sections.)*
+*(Counts are for the whole journal; the Human-Media Interaction section is one of several.)*
 
 ### Orientation
 
@@ -288,3 +293,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the publisher's policy page: use must be disclosed. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the author guidelines, read again, also want AI use named in the acknowledgements. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

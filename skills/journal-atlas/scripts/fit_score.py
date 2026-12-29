@@ -497,7 +497,8 @@ def _extract_quant_bias(content: str) -> Optional[float]:
     returns None rather than a guessed midpoint, and a cell that opens with
     "Blank" or "No source" states nothing: until 2026-12-22 the "No" of "No
     source" was read as "no bias", which was the value of 70 of the 79 entries
-    that had one. Today no entry has a sourced value.
+    that had one. "Not applicable" states nothing either: it was read as "no
+    bias" until 2026-12-30. Today no entry has a sourced value.
     """
     section = _extract_subsection(content, "Reviewer Pool Characteristics")
     if not section:
@@ -507,6 +508,8 @@ def _extract_quant_bias(content: str) -> Optional[float]:
         return None
     cell = _drop_source_notes(row.group(1))
     if _TEMPLATE_CELL.fullmatch(cell) or _NO_VALUE_CELL.match(cell):
+        return None
+    if cell.strip(" *_").lower().startswith("not applicable"):
         return None
     for pattern, level in _QUANT_BIAS_LEVELS:
         if re.search(pattern, cell, re.IGNORECASE):
@@ -2889,9 +2892,13 @@ def score_strategic(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
         # for the reader instead (2026-12-22).
         if _excludes_any(journal.get("not_recommended_for"), signals):
             parts.append(15.0)
-        best = journal.get("best_suited_for")
-        if best is not None:
-            parts.append(100.0 if _mentions_any(best, signals) else 55.0)
+        # Best Suited For speaks only when it names one of the paper's topics
+        # (2026-12-30). It also gave 100 for the method alone and 55 for naming
+        # neither, so venues that merely had the list passed venues that publish
+        # more on the topic: docs/status/SCORING_2026-12-30.md.
+        topics = [t for t in paper.topics if t]
+        if topics and _mentions_any(journal.get("best_suited_for") or "", topics):
+            parts.append(100.0)
 
     if not parts:
         return None
@@ -3027,8 +3034,8 @@ def compute_score(
     # and a journal has no topic table, topic_density is dropped like any other
     # unknown dimension. What is left can be two dimensions that do not depend
     # on the paper's subject at all (sensitive_topic_tolerance is 100 for every
-    # journal when the paper has no sensitive content; strategic_factors is
-    # cost and word limit), so an unrelated journal with 30% coverage scored 61
+    # journal when the paper has no sensitive content; strategic_factors was
+    # then cost and word limit), so an unrelated journal with 30% coverage scored 61
     # and outranked journals that had a topic match. On the 2026-11-24 corpus
     # that put seven journals unrelated to "older adults and voice assistants"
     # in the top eight. The prior may pull a score down and never push one up,

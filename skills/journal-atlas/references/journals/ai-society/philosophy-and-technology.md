@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13, all-time topic-assignment counts for the source, not a 5-year window; a work can carry several topics, so counts are not a partition of the 1111 works).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2210-5433,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 529.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics and Social Impacts of AI | 409 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 261 |
-| Psychology of Moral and Emotional Judgment | 133 |
-| Embodied and Extended Cognition | 92 |
-| Artificial Intelligence in Healthcare and Education | 66 |
-| Privacy, Security, and Data Protection | 62 |
-| Explainable Artificial Intelligence (XAI) | 57 |
-| Computability, Logic, AI Algorithms | 48 |
-| Blockchain Technology Applications and Security | 45 |
-| Space Science and Extraterrestrial Life | 44 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 220 | 220 of 529 |
+| Cybernetics and Technology in Society | 36 | 36 of 529 |
+| Philosophical Ethics and Theory | 22 | 22 of 529 |
+| Digital Media and Philosophy | 19 | 19 of 529 |
+| Literary and Philosophical Studies | 14 | 14 of 529 |
+| Explainable Artificial Intelligence (XAI) | 13 | 13 of 529 |
+| Epistemology, Ethics, and Metaphysics | 11 | 11 of 529 |
+| Embodied and Extended Cognition | 10 | 10 of 529 |
+| Misinformation and Its Impacts | 8 | 8 of 529 |
+| Neuroethics, Human Enhancement, Biomedical Innovations | 8 | 8 of 529 |
 
 ### Orientation
 
@@ -361,3 +361,4 @@
 | 2026-12-17 | Revision per Claude review on PR #26: first-hand line corrected to 4 submissions; stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

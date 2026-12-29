@@ -126,23 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis, retrieved 2026-05 (not refreshed on 2026-11-23: OpenAlex was over its free daily budget).
-> **Caution found on 2026-11-23:** the counts below are OpenAlex topic-assignment counts (one work can carry several topics). They sum to 701, which exceeds the 192 journal-article records Crossref lists for 2021-2026, so they are not article counts and the window is not stated. Read them as a relative ranking only.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1478-0887,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 140.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Participatory Visual Research Methods | 148 |
-| Qualitative Research Methods and Ethics | 143 |
-| Language, Discourse, Communication Strategies | 83 |
-| Social Representations and Identity | 66 |
-| Community Health and Development | 52 |
-| Qualitative Research Methods and Applications | 51 |
-| Discourse Analysis in Language Studies | 41 |
-| Language, Metaphor, and Cognition | 41 |
-| Counseling, Therapy, and Family Dynamics | 40 |
-| Children's Rights and Participation | 37 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Qualitative Research Methods and Ethics | 25 | 25 of 140 |
+| Qualitative Research Methods and Applications | 17 | 17 of 140 |
+| Participatory Visual Research Methods | 13 | 13 of 140 |
+| Posthumanist Ethics and Activism | 11 | 11 of 140 |
+| Focus Groups and Qualitative Methods | 10 | 10 of 140 |
+| Human-Animal Interaction Studies | 6 | 6 of 140 |
+| Language, Discourse, Communication Strategies | 5 | 5 of 140 |
+| Feminist Epistemology and Gender Studies | 4 | 4 of 140 |
+| LGBTQ Health, Identity, and Policy | 3 | 3 of 140 |
+| Computational and Text Analysis Methods | 3 | 3 of 140 |
 
 ### Orientation
 
@@ -356,3 +355,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; review type, length, abstract. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

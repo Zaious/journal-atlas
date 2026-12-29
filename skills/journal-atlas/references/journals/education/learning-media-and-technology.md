@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: local spine, an OpenAlex snapshot dated 2026-07-13 ("OpenAlex snapshot 2026-07-13 via spine"). The spine does not state the period the topic counts cover. These are OpenAlex topic-assignment counts: one work can carry several topics, so the counts are not additive and are not article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1743-9884,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 264.
 
-### Top Topics (OpenAlex topic assignments, period not stated)
+### Top Topics (2021-2025)
 
-| Topic | Assignment count |
-|-------|-----------------|
-| Literacy, Media, and Education | 158 |
-| Impact of Technology on Adolescents | 136 |
-| Child Development and Digital Technology | 133 |
-| Social Media and Politics | 127 |
-| Online and Blended Learning | 115 |
-| Digital Education and Society | 89 |
-| Online Learning and Analytics | 70 |
-| Digital Games and Media | 59 |
-| Innovative Teaching and Learning Methods | 58 |
-| Global Educational Policies and Reforms | 55 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Digital Education and Society | 101 | 101 of 264 |
+| Literacy, Media, and Education | 30 | 30 of 264 |
+| Artificial Intelligence in Education | 9 | 9 of 264 |
+| Education during COVID-19 pandemic | 8 | 8 of 264 |
+| Educational Games and Gamification | 6 | 6 of 264 |
+| Ethics and Social Impacts of AI | 6 | 6 of 264 |
+| Online Learning and Analytics | 5 | 5 of 264 |
+| Global Educational Policies and Reforms | 5 | 5 of 264 |
+| Child Development and Digital Technology | 5 | 5 of 264 |
+| Teacher Education and Leadership Studies | 4 | 4 of 264 |
 
 ### Orientation
 
@@ -339,3 +339,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

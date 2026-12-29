@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-29.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S130619902,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 243.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Higher Education Research Studies | 1327 |
-| Higher Education Governance and Development | 577 |
-| Evaluation of Teaching Practices | 344 |
-| Educational Outcomes and Influences | 338 |
-| School Choice and Performance | 281 |
-| Career Development and Diversity | 218 |
-| Research, Science, and Academia | 140 |
-| Evasion and Academic Success Factors | 138 |
-| Doctoral Education Challenges and Solutions | 124 |
-| Education and Public Policy | 117 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Higher Education Research Studies | 115 | 115 of 243 |
+| Higher Education Governance and Development | 14 | 14 of 243 |
+| Career Development and Diversity | 13 | 13 of 243 |
+| International Student and Expatriate Challenges | 7 | 7 of 243 |
+| Labor market dynamics and wage inequality | 5 | 5 of 243 |
+| Higher Education and Employability | 5 | 5 of 243 |
+| Online and Blended Learning | 4 | 4 of 243 |
+| Evaluation of Teaching Practices | 4 | 4 of 243 |
+| Sports Analytics and Performance | 4 | 4 of 243 |
+| Doctoral Education Challenges and Solutions | 4 | 4 of 243 |
 
 ### Orientation
 
@@ -225,3 +225,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-29 | New entry: identity, metrics and topics from OpenAlex; facts from an archived copy of the journal's home page of 28 November 2026 and from transcribed passages of its other pages. The submission guidelines did not open. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

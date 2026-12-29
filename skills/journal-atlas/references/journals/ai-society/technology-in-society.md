@@ -129,22 +129,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are all-time topic-assignment counts for the source; one work can carry several topics, so they describe topic labels, not article totals.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0160-791X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,519.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Technology Adoption and User Behaviour | 264 |
-| Innovation and Knowledge Management | 250 |
-| Digital Marketing and Social Media | 217 |
-| Energy, Environment, Economic Growth | 178 |
-| Innovation Policy and R&D | 175 |
-| Ethics and Social Impacts of AI | 145 |
-| Innovation Diffusion and Forecasting | 141 |
-| Innovation and Socioeconomic Development | 131 |
-| Economic Growth and Productivity | 128 |
-| ICT Impact and Policies | 115 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Technology Adoption and User Behaviour | 117 | 117 of 1519 |
+| Innovation and Knowledge Management | 56 | 56 of 1519 |
+| Energy, Environment, Economic Growth | 55 | 55 of 1519 |
+| Ethics and Social Impacts of AI | 50 | 50 of 1519 |
+| Environmental Sustainability in Business | 29 | 29 of 1519 |
+| Intellectual Property and Patents | 26 | 26 of 1519 |
+| Digital Economy and Transformation | 26 | 26 of 1519 |
+| AI in Service Interactions | 25 | 25 of 1519 |
+| Entrepreneurship Studies and Influences | 23 | 23 of 1519 |
+| Blockchain Technology Applications and Security | 23 | 23 of 1519 |
 
 ### Orientation
 
@@ -349,3 +349,4 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 | 2026-12-25 | Year-end deadline worded with the date the page was read. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: open calls of the special issues. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

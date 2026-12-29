@@ -128,24 +128,24 @@
 
 ## Subject Density
 
-> Source: Crossref journal-article records of ISSN 1556-6501 published 2021-11-23 to 2026-11-23 (685 records; 226 carry an abstract, 33%, concentrated in 2025-2026: 59 of 135 and 74 of 176 records, against 21 of 110 in 2022), retrieved 2026-11-23. Abstract-based shares below use the 226 abstract-bearing records as denominator; title-only shares use all 685. The Top Topics table comes from the OpenAlex works API (retrieved 2026-11-25), not from these Crossref records.
+> Source: Crossref journal-article records of ISSN 1556-6501 published 2021-11-23 to 2026-11-23 (685 records; 226 carry an abstract, 33%, concentrated in 2025-2026: 59 of 135 and 74 of 176 records, against 21 of 110 in 2022), retrieved 2026-11-23. Abstract-based shares below use the 226 abstract-bearing records as denominator; title-only shares use all 685. The Top Topics table comes from the OpenAlex works API (retrieved 2026-12-30), not from these Crossref records.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 1042-1629 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (633 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:1042-1629,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 633.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1042-1629,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 635.
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Teaching and Learning Methods | 131 |
-| Online and Blended Learning | 118 |
-| Visual and Cognitive Learning Processes | 94 |
-| Intelligent Tutoring Systems and Adaptive Learning | 93 |
-| Artificial Intelligence in Education | 87 |
-| Teaching and Learning Programming | 83 |
-| Online Learning and Analytics | 71 |
-| Educational Games and Gamification | 51 |
-| Virtual Reality Applications and Impacts | 44 |
-| Science Education and Pedagogy | 43 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Teaching and Learning Programming | 61 | 61 of 635 |
+| Online and Blended Learning | 52 | 52 of 635 |
+| Educational Games and Gamification | 44 | 44 of 635 |
+| Visual and Cognitive Learning Processes | 38 | 38 of 635 |
+| Innovative Teaching and Learning Methods | 33 | 33 of 635 |
+| Online Learning and Analytics | 28 | 28 of 635 |
+| Virtual Reality Applications and Impacts | 25 | 25 of 635 |
+| Intelligent Tutoring Systems and Adaptive Learning | 20 | 20 of 635 |
+| Artificial Intelligence in Education | 19 | 19 of 635 |
+| Science Education and Pedagogy | 18 | 18 of 635 |
 
 ### Keyword Counts (Crossref)
 
@@ -365,3 +365,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

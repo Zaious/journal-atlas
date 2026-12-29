@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0169-3867 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (199 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0169-3867,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 106 topics were returned; the top 10 are shown. The 10th and 11th topics are tied at 17; the order between tied topics is the API's. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 199.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0169-3867,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 222.
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy of Biology and Scientific Explanation | 149 |
-| Philosophy and Theoretical Science | 49 |
-| Evolution and Genetic Dynamics | 31 |
-| Language and cultural evolution | 28 |
-| Embodied and Extended Cognition | 25 |
-| Evolution and Science Education | 24 |
-| Evolutionary Psychology and Human Behavior | 22 |
-| Environmental Philosophy and Ethics | 18 |
-| Philosophical Ethics and Theory | 17 |
-| Epistemology, Ethics, and Metaphysics | 17 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy of Biology and Scientific Explanation | 108 | 108 of 222 |
+| Philosophy and Theoretical Science | 19 | 19 of 222 |
+| Embodied and Extended Cognition | 19 | 19 of 222 |
+| Language and cultural evolution | 13 | 13 of 222 |
+| Philosophical Ethics and Theory | 9 | 9 of 222 |
+| Environmental Philosophy and Ethics | 7 | 7 of 222 |
+| Evolutionary Game Theory and Cooperation | 5 | 5 of 222 |
+| Child and Animal Learning Development | 4 | 4 of 222 |
+| Animal Behavior and Reproduction | 3 | 3 of 222 |
+| Animal Behavior and Welfare Studies | 3 | 3 of 222 |
 
 ### Orientation
 
@@ -346,3 +346,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

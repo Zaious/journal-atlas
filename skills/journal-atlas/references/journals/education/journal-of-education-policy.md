@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S47924309,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 202.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Global Educational Policies and Reforms | 1272 |
-| School Choice and Performance | 325 |
-| Educational Theory and Curriculum Studies | 305 |
-| Higher Education Governance and Development | 260 |
-| Educational Assessment and Improvement | 227 |
-| Education Pedagogy and Practices | 204 |
-| Education and Public Policy | 186 |
-| Apprenticeships and Vocational Education Systems | 152 |
-| Education, sociology, and vocational training | 151 |
-| Teacher Education and Leadership Studies | 139 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Global Educational Policies and Reforms | 94 | 94 of 202 |
+| Higher Education Governance and Development | 15 | 15 of 202 |
+| Educational Assessment and Improvement | 10 | 10 of 202 |
+| Teacher Education and Leadership Studies | 7 | 7 of 202 |
+| Foucault, Power, and Ethics | 6 | 6 of 202 |
+| Legal Issues in Education | 6 | 6 of 202 |
+| School Choice and Performance | 5 | 5 of 202 |
+| Multilingual Education and Policy | 3 | 3 of 202 |
+| Disability Rights and Representation | 3 | 3 of 202 |
+| Gender, Sexuality, and Education | 3 | 3 of 202 |
 
 ### Orientation
 
@@ -227,3 +227,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy, each cited. Pages on tandfonline.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

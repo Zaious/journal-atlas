@@ -121,19 +121,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis, retrieved 2026-05-13 (not refreshed: OpenAlex returned HTTP 429 on 2026-11-23). **Reading caution:** these are OpenAlex topic-assignment counts, and a work can carry several topics, so the numbers are not article counts; use them as a relative ranking only. For scale, Crossref lists 219 articles for 2021 to 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1529-8868,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 171.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | OpenAlex topic-assignment count | Field |
-|-------|--------------|-------|
-| Social and Intergroup Psychology | 376 | Social Psychology |
-| Cultural Differences and Values | 212 | Social Psychology |
-| Behavioral Health and Interventions | 189 | Applied Psychology |
-| Death Anxiety and Social Exclusion | 97 | Social Psychology |
-| Attachment and Relationship Dynamics | 87 | Social Psychology |
-
-*(Top 5 shown. Note: no title or abstract among the 219 recent Crossref records matches death, mortality or terror management vocabulary, so the "Death Anxiety" topic label is not reflected in the recent text counts.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 30 | 30 of 171 |
+| Identity, Memory, and Therapy | 20 | 20 of 171 |
+| Personality Traits and Psychology | 19 | 19 of 171 |
+| Racial and Ethnic Identity Research | 11 | 11 of 171 |
+| Attachment and Relationship Dynamics | 7 | 7 of 171 |
+| Education, Achievement, and Giftedness | 5 | 5 of 171 |
+| LGBTQ Health, Identity, and Policy | 4 | 4 of 171 |
+| Religion, Spirituality, and Psychology | 4 | 4 of 171 |
+| Mindfulness and Compassion Interventions | 4 | 4 of 171 |
+| Cultural Differences and Values | 4 | 4 of 171 |
 
 ### Orientation
 
@@ -339,3 +342,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; length, abstract. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

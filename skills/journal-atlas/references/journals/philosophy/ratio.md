@@ -131,24 +131,24 @@ Further journal rules stated in the live guidelines (read 2026-11-24; the 2024-0
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, source S108709262, works of type article dated 2021-11-23 to 2026-11-23 (151 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.id:S108709262,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 63 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 151.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S108709262,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 144.
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 88 |
-| Philosophical Ethics and Theory | 82 |
-| Philosophy and Theoretical Science | 62 |
-| Political Philosophy and Ethics | 24 |
-| Philosophy of Biology and Scientific Explanation | 20 |
-| Ethics, Aesthetics, and Art | 16 |
-| Logic, Reasoning, and Knowledge | 15 |
-| Psychology of Moral and Emotional Judgment | 13 |
-| Ethics and bioethics in healthcare | 13 |
-| Feminist Epistemology and Gender Studies | 11 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 47 | 47 of 144 |
+| Epistemology, Ethics, and Metaphysics | 30 | 30 of 144 |
+| Philosophy and Theoretical Science | 20 | 20 of 144 |
+| Philosophy of Biology and Scientific Explanation | 10 | 10 of 144 |
+| Political Philosophy and Ethics | 6 | 6 of 144 |
+| Ethics, Aesthetics, and Art | 5 | 5 of 144 |
+| Syntax, Semantics, Linguistic Variation | 4 | 4 of 144 |
+| Classical Philosophy and Thought | 2 | 2 of 144 |
+| Risk Perception and Management | 2 | 2 of 144 |
+| Kantian Philosophy and Modern Interpretations | 2 | 2 of 144 |
 
 ### Orientation
 
@@ -340,3 +340,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; open access fee in the notes brought in line. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

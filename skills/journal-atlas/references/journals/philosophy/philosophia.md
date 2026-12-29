@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts are described in their own note below, retrieved 2026-11-23.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, source S4210212392, works of type article dated 2021-11-23 to 2026-11-23 (565 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.id:S4210212392,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 183 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 565.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210212392,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 591.
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 257 |
-| Epistemology, Ethics, and Metaphysics | 256 |
-| Philosophy and Theoretical Science | 191 |
-| Political Philosophy and Ethics | 67 |
-| Ethics, Aesthetics, and Art | 59 |
-| Free Will and Agency | 50 |
-| Philosophy of Biology and Scientific Explanation | 49 |
-| Theology and Philosophy of Evil | 48 |
-| Phenomenology and Existential Philosophy | 46 |
-| Feminist Epistemology and Gender Studies | 40 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 110 | 110 of 591 |
+| Philosophy and Theoretical Science | 104 | 104 of 591 |
+| Epistemology, Ethics, and Metaphysics | 96 | 96 of 591 |
+| Political Philosophy and Ethics | 24 | 24 of 591 |
+| Kantian Philosophy and Modern Interpretations | 24 | 24 of 591 |
+| Free Will and Agency | 20 | 20 of 591 |
+| Ethics, Aesthetics, and Art | 18 | 18 of 591 |
+| Theology and Philosophy of Evil | 13 | 13 of 591 |
+| Study and Philosophy of Religion | 12 | 12 of 591 |
+| Philosophy of Biology and Scientific Explanation | 11 | 11 of 591 |
 
 ### Orientation
 
@@ -357,3 +357,4 @@ Evidence for this score: the 2023 inaugural editorial, the 2022 outgoing-editor 
 | 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

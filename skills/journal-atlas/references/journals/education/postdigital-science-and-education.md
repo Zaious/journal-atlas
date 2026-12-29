@@ -131,22 +131,22 @@ Comment Articles and Book Reviews are not peer reviewed and go by email to the E
 
 ## Subject Density
 
-> Source: local spine, an OpenAlex snapshot dated 2026-07-13 ("OpenAlex snapshot 2026-07-13 via spine"). The spine does not state the period the topic counts cover. These are OpenAlex topic-assignment counts: one work can carry several topics, so the counts are not additive and are not article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2524-485X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 284.
 
-### Top Topics (OpenAlex topic assignments, period not stated)
+### Top Topics (2021-2025)
 
-| Topic | Assignment count |
-|-------|-----------------|
-| Digital Education and Society | 448 |
-| Misinformation and Its Impacts | 85 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 72 |
-| Digital Media and Philosophy | 68 |
-| Higher Education Practises and Engagement | 67 |
-| COVID-19 and Mental Health | 53 |
-| Ethics and Social Impacts of AI | 44 |
-| Online Learning and Analytics | 30 |
-| Posthumanist Ethics and Activism | 26 |
-| Global Educational Policies and Reforms | 25 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Digital Education and Society | 151 | 151 of 284 |
+| Artificial Intelligence in Education | 10 | 10 of 284 |
+| Interdisciplinary Research and Collaboration | 6 | 6 of 284 |
+| University Challenges and Reforms | 6 | 6 of 284 |
+| Sound Studies and Aurality | 6 | 6 of 284 |
+| Literacy, Media, and Education | 5 | 5 of 284 |
+| Education during COVID-19 pandemic | 5 | 5 of 284 |
+| Online and Blended Learning | 4 | 4 of 284 |
+| Educational Games and Gamification | 3 | 3 of 284 |
+| Ethics and Social Impacts of AI | 3 | 3 of 284 |
 
 ### Orientation
 
@@ -326,3 +326,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

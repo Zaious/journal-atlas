@@ -131,24 +131,24 @@
 
 ## Subject Density
 
-> Source: Crossref journal-article records of ISSN 1470-1294 published 2021-11-23 to 2026-11-23 (440 records; 0 carry an abstract, so all counts below use titles only and are lower bounds), retrieved 2026-11-23. The Top Topics table comes from the OpenAlex works API (retrieved 2026-11-25), not from these Crossref records.
+> Source: Crossref journal-article records of ISSN 1470-1294 published 2021-11-23 to 2026-11-23 (440 records; 0 carry an abstract, so all counts below use titles only and are lower bounds), retrieved 2026-11-23. The Top Topics table comes from the OpenAlex works API (retrieved 2026-12-30), not from these Crossref records.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 1356-2517 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (431 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:1356-2517,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 197 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 431.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1356-2517,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 439.
 
-| Topic | Article Count |
-|-------|--------------|
-| Evaluation of Teaching Practices | 102 |
-| Higher Education Practises and Engagement | 88 |
-| Student Assessment and Feedback | 53 |
-| Critical and Liberation Pedagogy | 50 |
-| Higher Education Governance and Development | 45 |
-| Higher Education Research Studies | 43 |
-| Educational Theory and Curriculum Studies | 34 |
-| Doctoral Education Challenges and Solutions | 31 |
-| Artificial Intelligence in Education | 30 |
-| Teacher Education and Leadership Studies | 27 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Student Assessment and Feedback | 37 | 37 of 439 |
+| Doctoral Education Challenges and Solutions | 32 | 32 of 439 |
+| Evaluation of Teaching Practices | 24 | 24 of 439 |
+| Higher Education Research Studies | 19 | 19 of 439 |
+| Educational Theory and Curriculum Studies | 19 | 19 of 439 |
+| Critical and Liberation Pedagogy | 19 | 19 of 439 |
+| Higher Education Governance and Development | 16 | 16 of 439 |
+| Higher Education Practises and Engagement | 15 | 15 of 439 |
+| Sustainability in Higher Education | 14 | 14 of 439 |
+| Decolonial Thought and Epistemologies | 14 | 14 of 439 |
 
 ### Keyword Counts (Crossref)
 
@@ -377,3 +377,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

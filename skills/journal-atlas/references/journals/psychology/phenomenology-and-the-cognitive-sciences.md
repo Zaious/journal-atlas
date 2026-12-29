@@ -125,24 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis, retrieved 2026-05 (not refreshed: OpenAlex returned HTTP 429 on 2026-11-23). **Reading caution:** these are OpenAlex topic-assignment counts, and a work can carry several topics, so the numbers are not article counts and the window is not stated in the earlier entry; use them as a relative ranking. For scale, Crossref lists 513 articles for 2021 to 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1568-7759,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 355.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | OpenAlex topic-assignment count |
-|-------|--------------|
-| Embodied and Extended Cognition | 491 |
-| Action Observation and Synchronization | 281 |
-| Mental Health and Psychiatry | 223 |
-| Phenomenology and Existential Philosophy | 160 |
-| Philosophy and Theoretical Science | 155 |
-| Social Representations and Identity | 108 |
-| Psychology of Moral and Emotional Judgment | 92 |
-| Child and Animal Learning Development | 90 |
-| Philosophy of Biology and Scientific Explanation | 87 |
-| Emotions and Moral Behavior | 67 |
-
-*(Top 10 shown; full distribution via the OpenAlex API for ISSN 1568-7759.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Embodied and Extended Cognition | 98 | 98 of 355 |
+| Phenomenology and Existential Philosophy | 75 | 75 of 355 |
+| Philosophy and Theoretical Science | 56 | 56 of 355 |
+| Mental Health and Psychiatry | 28 | 28 of 355 |
+| Grief, Bereavement, and Mental Health | 10 | 10 of 355 |
+| Philosophy of Biology and Scientific Explanation | 7 | 7 of 355 |
+| Child and Animal Learning Development | 6 | 6 of 355 |
+| Epistemology, Ethics, and Metaphysics | 5 | 5 of 355 |
+| Free Will and Agency | 5 | 5 of 355 |
+| Pleistocene-Era Hominins and Archaeology | 3 | 3 of 355 |
 
 ### Orientation
 
@@ -338,3 +336,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

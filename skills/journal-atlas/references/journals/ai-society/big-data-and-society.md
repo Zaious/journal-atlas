@@ -129,22 +129,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are OpenAlex topic-assignment counts, all-time and not a 5-year window; a work can carry several topics, so counts are not additive and are not article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2053-9517,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 481.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Topic-assignment count |
-|-------|------------------------|
-| Ethics and Social Impacts of AI | 327 |
-| Privacy, Security, and Data Protection | 140 |
-| Social Media and Politics | 89 |
-| Digital Economy and Work Transformation | 81 |
-| Misinformation and Its Impacts | 58 |
-| COVID-19 Digital Contact Tracing | 55 |
-| Computational and Text Analysis Methods | 55 |
-| Ethics in Clinical Research | 49 |
-| Blockchain Technology Applications and Security | 47 |
-| Information Systems Theories and Implementation | 47 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 182 | 182 of 481 |
+| Smart Cities and Technologies | 17 | 17 of 481 |
+| Privacy, Security, and Data Protection | 16 | 16 of 481 |
+| Misinformation and Its Impacts | 15 | 15 of 481 |
+| Digital Economy and Work Transformation | 14 | 14 of 481 |
+| Digitalization, Law, and Regulation | 14 | 14 of 481 |
+| E-Government and Public Services | 13 | 13 of 481 |
+| COVID-19 Digital Contact Tracing | 12 | 12 of 481 |
+| Big Data Technologies and Applications | 12 | 12 of 481 |
+| Computational and Text Analysis Methods | 11 | 11 of 481 |
 
 ### Orientation
 
@@ -344,3 +344,4 @@ Regexes used for every keyword count (case-insensitive, run over title plus abst
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; submission fee added; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -130,24 +130,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts below come from Crossref records, with abstracts from Semantic Scholar where stated there, retrieved 2026-11-23.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts below come from Crossref records, with abstracts from Semantic Scholar where stated there, retrieved 2026-11-23.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, source S198786835, works of type article dated 2021-11-23 to 2026-11-23 (261 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.id:S198786835,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 156 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 261.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S198786835,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 264.
 
-| Topic | Article Count |
-|-------|--------------|
-| Educational Theory and Curriculum Studies | 142 |
-| Educator Training and Historical Pedagogy | 60 |
-| Education Pedagogy and Practices | 52 |
-| Teacher Education and Leadership Studies | 50 |
-| Mathematics Education and Teaching Techniques | 31 |
-| Global Educational Policies and Reforms | 26 |
-| Education, Philosophy, and Society | 20 |
-| Critical Race Theory in Education | 16 |
-| Historical Education Studies Worldwide | 15 |
-| Citizenship Education and Democracy | 14 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Educational Theory and Curriculum Studies | 83 | 83 of 264 |
+| Educator Training and Historical Pedagogy | 35 | 35 of 264 |
+| Teacher Education and Leadership Studies | 18 | 18 of 264 |
+| Mathematics Education and Teaching Techniques | 15 | 15 of 264 |
+| Citizenship Education and Democracy | 6 | 6 of 264 |
+| Critical Race Theory in Education | 5 | 5 of 264 |
+| Religious Education and Schools | 5 | 5 of 264 |
+| Historical Education Studies Worldwide | 5 | 5 of 264 |
+| Science Education and Pedagogy | 4 | 4 of 264 |
+| Global Educational Policies and Reforms | 4 | 4 of 264 |
 
 ### Orientation
 
@@ -347,3 +347,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

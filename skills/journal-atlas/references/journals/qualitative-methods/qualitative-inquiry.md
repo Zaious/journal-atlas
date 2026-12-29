@@ -124,25 +124,24 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis, retrieved 2026-05 (not refreshed on 2026-11-23: OpenAlex was over its free daily budget).
-> **Caution found on 2026-11-23:** the counts below are OpenAlex topic-assignment counts (one work can carry several topics). They sum to 2,379, far more than the 648 journal-article records Crossref lists for 2021-2026, so they are not article counts. Read them as a relative ranking only.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1077-8004,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 542.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Qualitative Research Methods and Ethics | 680 |
-| Participatory Visual Research Methods | 479 |
-| Posthumanist Ethics and Activism | 366 |
-| Critical Race Theory in Education | 190 |
-| Educator Training and Historical Pedagogy | 147 |
-| Theatre and Performance Studies | 128 |
-| Qualitative Research Methods and Applications | 108 |
-| Art Education and Development | 100 |
-| Counseling, Therapy, and Family Dynamics | 94 |
-| Rhetoric and Communication Studies | 87 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Qualitative Research Methods and Ethics | 111 | 111 of 542 |
+| Posthumanist Ethics and Activism | 110 | 110 of 542 |
+| Qualitative Research Methods and Applications | 40 | 40 of 542 |
+| Artistic and Creative Research | 35 | 35 of 542 |
+| Critical Race Theory in Education | 20 | 20 of 542 |
+| Participatory Visual Research Methods | 19 | 19 of 542 |
+| Autobiographical and Biographical Writing | 15 | 15 of 542 |
+| Indigenous Health, Education, and Rights | 14 | 14 of 542 |
+| Theatre and Performance Studies | 14 | 14 of 542 |
+| Focus Groups and Qualitative Methods | 11 | 11 of 542 |
 
-*(The 2026-05 entry also noted 37+ autoethnography-themed articles 2023-2025 from an OpenAlex filter. Crossref cross-check 2026-11-23: "autoethnograph" appears in the title or abstract of 82 of 633 journal articles with abstracts, 2021-2026, 13.0%.)*
+*(Crossref cross-check 2026-11-23: "autoethnograph" appears in the title or abstract of 82 of 633 journal articles with abstracts, 2021-2026, 13.0%.)*
 
 ### Orientation
 
@@ -341,3 +340,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; acceptance rate and median time to first decision added. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

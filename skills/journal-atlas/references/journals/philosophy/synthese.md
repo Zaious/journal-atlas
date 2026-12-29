@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are all-time topic-assignment counts for the source; a work can carry several topics, so the counts are not article counts and do not sum to the journal's output.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0039-7857,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 2,296.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy of Biology and Scientific Explanation | 2785 |
-| Philosophy and Theoretical Science | 2691 |
-| Epistemology, Ethics, and Metaphysics | 2569 |
-| Logic, Reasoning, and Knowledge | 1043 |
-| Quantum Mechanics and Applications | 613 |
-| Embodied and Extended Cognition | 544 |
-| Psychology of Moral and Emotional Judgment | 522 |
-| Logic and Philosophy of Science | 492 |
-| Free Will and Agency | 478 |
-| Philosophical Ethics and Theory | 474 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 544 | 544 of 2296 |
+| Philosophy and Theoretical Science | 345 | 345 of 2296 |
+| Philosophy of Biology and Scientific Explanation | 322 | 322 of 2296 |
+| Logic, Reasoning, and Knowledge | 108 | 108 of 2296 |
+| Philosophical Ethics and Theory | 99 | 99 of 2296 |
+| Syntax, Semantics, Linguistic Variation | 88 | 88 of 2296 |
+| Embodied and Extended Cognition | 84 | 84 of 2296 |
+| Logic and Philosophy of Science | 70 | 70 of 2296 |
+| History and Theory of Mathematics | 53 | 53 of 2296 |
+| Feminist Epistemology and Gender Studies | 51 | 51 of 2296 |
 
 ### Orientation
 
@@ -355,3 +355,4 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

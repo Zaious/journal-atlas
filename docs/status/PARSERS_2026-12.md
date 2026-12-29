@@ -98,8 +98,8 @@ holds the OpenAlex keywords of the 1,025 topics in the entries and a short
 hand-written list of synonyms. "embodied cognition" is read as "Embodied and
 Extended Cognition", and the output says so; words that match no venue are named
 with the three nearest topic names. Only whole words match. The file is built by
-`scripts/build_topic_words.py`, and a test fails when it is out of date. The
-website does not use it.
+`scripts/build_topic_words.py`, and a test fails when it is out of date. On the
+website it serves the words that the language model leaves.
 
 ## Effect on rankings
 

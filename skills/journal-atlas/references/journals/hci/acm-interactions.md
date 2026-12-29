@@ -121,19 +121,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis. Retrieved 2026-05-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1072-5520,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 551.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Innovative Human-Technology Interaction | 669 | Human-Computer Interaction |
-| Usability and User Interface Design | 426 | Human-Computer Interaction |
-| Innovative Approaches in Technology and Social Development | 331 | Management of Technology and Innovation |
-| Interactive and Immersive Displays | 241 | Human-Computer Interaction |
-| ICT in Developing Communities | 224 | Information Systems |
-
-*(Top 5 of OpenAlex topic ranking. Retrieved 2026-05-13.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 112 | 112 of 551 |
+| Ethics and Social Impacts of AI | 44 | 44 of 551 |
+| Art, Technology, and Culture | 41 | 41 of 551 |
+| Usability and User Interface Design | 35 | 35 of 551 |
+| Digital Economy and Work Transformation | 12 | 12 of 551 |
+| Data Visualization and Analytics | 11 | 11 of 551 |
+| Literacy and Educational Practices | 11 | 11 of 551 |
+| Privacy, Security, and Data Protection | 10 | 10 of 551 |
+| Social Robot Interaction and HRI | 9 | 9 of 551 |
+| Interactive and Immersive Displays | 9 | 9 of 551 |
 
 ### Orientation
 
@@ -268,3 +271,4 @@
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

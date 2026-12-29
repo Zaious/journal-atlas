@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S109675028,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 164.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Global Educational Policies and Reforms | 1423 |
-| Higher Education Governance and Development | 563 |
-| Global Education Systems and Policies | 478 |
-| Historical Education Studies Worldwide | 437 |
-| School Choice and Performance | 142 |
-| Educational Theory and Curriculum Studies | 141 |
-| African Education and Politics | 117 |
-| Apprenticeships and Vocational Education Systems | 100 |
-| Multilingual Education and Policy | 72 |
-| Education Pedagogy and Practices | 71 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Global Educational Policies and Reforms | 67 | 67 of 164 |
+| Higher Education Governance and Development | 19 | 19 of 164 |
+| School Choice and Performance | 13 | 13 of 164 |
+| Decolonial Thought and Epistemologies | 10 | 10 of 164 |
+| China's Ethnic Minorities and Relations | 6 | 6 of 164 |
+| Multilingual Education and Policy | 3 | 3 of 164 |
+| Gender, Sexuality, and Education | 3 | 3 of 164 |
+| Hong Kong and Taiwan Politics | 3 | 3 of 164 |
+| Historical Education Studies Worldwide | 3 | 3 of 164 |
+| Teacher Education and Leadership Studies | 2 | 2 of 164 |
 
 ### Orientation
 
@@ -227,3 +227,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy, each cited. Pages on tandfonline.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

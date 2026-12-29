@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are all-time topic-assignment counts for the source; one work can carry several topics, so they describe topic labels, not article totals.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0162-2439,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 283.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Climate Change Communication and Perception | 186 |
-| Information Systems Theories and Implementation | 171 |
-| Race, Genetics, and Society | 99 |
-| Geographies of human-animal interactions | 97 |
-| Risk Perception and Management | 90 |
-| Sustainability and Climate Change Governance | 74 |
-| Biomedical Ethics and Regulation | 70 |
-| Interdisciplinary Research and Collaboration | 69 |
-| Research, Science, and Academia | 67 |
-| History of Science and Medicine | 63 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 12 | 12 of 283 |
+| Reproductive Health and Technologies | 11 | 11 of 283 |
+| Posthumanist Ethics and Activism | 10 | 10 of 283 |
+| Cybernetics and Technology in Society | 8 | 8 of 283 |
+| Information Systems Theories and Implementation | 7 | 7 of 283 |
+| Risk Perception and Management | 7 | 7 of 283 |
+| Sustainability and Climate Change Governance | 6 | 6 of 283 |
+| Genetically Modified Organisms Research | 6 | 6 of 283 |
+| Race, Genetics, and Society | 6 | 6 of 283 |
+| Interdisciplinary Research and Collaboration | 6 | 6 of 283 |
 
 ### Orientation
 
@@ -331,3 +331,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

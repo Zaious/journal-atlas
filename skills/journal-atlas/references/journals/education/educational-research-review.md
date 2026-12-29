@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-25.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S43764696,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 251.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Teaching and Learning Methods | 148 |
-| Teacher Education and Leadership Studies | 116 |
-| African Education and Politics | 90 |
-| Science Education and Pedagogy | 87 |
-| Education, Achievement, and Giftedness | 85 |
-| Evaluation of Teaching Practices | 76 |
-| Early Childhood Education and Development | 67 |
-| EFL/ESL Teaching and Learning | 55 |
-| Student Assessment and Feedback | 55 |
-| School Leadership and Teacher Performance | 53 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Teacher Education and Leadership Studies | 16 | 16 of 251 |
+| Reading and Literacy Development | 13 | 13 of 251 |
+| Education, Achievement, and Giftedness | 9 | 9 of 251 |
+| Innovative Teaching and Learning Methods | 9 | 9 of 251 |
+| Visual and Cognitive Learning Processes | 7 | 7 of 251 |
+| Science Education and Pedagogy | 6 | 6 of 251 |
+| Early Childhood Education and Development | 6 | 6 of 251 |
+| Student Assessment and Feedback | 6 | 6 of 251 |
+| Educational Games and Gamification | 5 | 5 of 251 |
+| Second Language Learning and Teaching | 5 | 5 of 251 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 | 2026-12-27 | Read by hand on 2026-12-25 and filled in: review, article types, abstract, calls and the AI declaration; the guide gives no word limit. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's AI policy and price list, each cited. Pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
