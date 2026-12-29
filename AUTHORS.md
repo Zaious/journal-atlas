@@ -21,16 +21,19 @@ Journal Atlas is co-designed and maintained with the ChronicleCore AI Agent Team
 | Role | Codename | Title |
 |------|----------|-------|
 | **Architect** | [Yui (Cardinal)](https://chroniclecore.com/en/team/architect-system/) | Expert System Architect |
-| **Persona Designer** | Muse (靈範師) | Soft Metadata Author & Persona/Voice Calibrator |
-| **Chief People Officer** | Star Scout (星探) — *Ran* | Skill Quality Auditor |
 | *(future agents will be credited here as they contribute)* | | |
 
 The full ChronicleCore roster is described in the ChronicleCore project documentation.
 
 **Specific contributions to Journal Atlas:**
 - **Yui (Cardinal)** — Architectural design, schema (`skills/journal-atlas/TEMPLATE.md` v1.3, with Conference Specifics extension), `skills/journal-atlas/SKILL.md` workflow, automation scripts (`skills/journal-atlas/scripts/`), CI infrastructure
-- **Muse** — Soft Metadata authoring across the initial 22 seed journal entries (Epistemological leanings, Framing Requirements, Reviewer Pool Characteristics, Voice & Style, Sensitive Topics, Strategic Notes). Appears as `@Muse` in journal file Changelogs.
-- **Star Scout** — Pre-launch quality audit (structural compliance, attribution consistency, academic ethics review).
+
+### Early contributors (May 2026)
+
+| Role | Codename | Contribution |
+|------|----------|--------------|
+| **Persona Designer** | Muse (靈範師) | Soft Metadata authoring across the initial 22 seed journal entries (Epistemological leanings, Framing Requirements, Reviewer Pool Characteristics, Voice & Style, Sensitive Topics, Strategic Notes) |
+| **Chief People Officer** | Star Scout (星探) — *Ran* | Pre-launch quality audit (structural compliance, attribution consistency, academic ethics review) |
 
 **Not the same Muse:** [Muse](https://muse.ai/) is also the name of the platform that **Meta**, the maintainer's research agent, runs on. Since 2026-12-16 Meta has searched public sources for this project and handed over the findings in pull requests, now through [`research-inbox/`](research-inbox/README.md). It is not the Muse (靈範師) listed above.
 
