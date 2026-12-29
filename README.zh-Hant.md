@@ -457,7 +457,7 @@ Journal Atlas 立基於 20 年期刊推薦器的傳統，從 JANE（2007）到 B
 
 **創始作者**：Meng-Han Lee（[Zaious](https://zaious.dev/)），獨立 HCI 研究者、AI Agent Architect。[Agentic Social Affordance Framework (ASAF)](https://doi.org/10.3389/fcomp.2026.1860996) 的提出者。
 
-**AI Agent Team**：ChronicleCore —— 在 Zaious 主導下協作的多 agent 系統。架構師：Cardinal（樞機師 / Yui）。其他成員會隨貢獻陸續列名。完整團隊與貢獻者名冊見 [AUTHORS.md](AUTHORS.md)。
+**AI Agent Team**：ChronicleCore —— 在 Zaious 主導下協作的多 agent 系統。架構師：Yui (Cardinal)。其他成員會隨貢獻陸續列名。完整團隊與貢獻者名冊見 [AUTHORS.md](AUTHORS.md)。
 
 由研究者打造、為研究者打造。歡迎貢獻。
 
