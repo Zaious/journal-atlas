@@ -23,7 +23,7 @@
 | **Author Guidelines** | https://link.springer.com/journal/12866/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | *(pending)* |
-| **Stated scope** | Blank: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
+| **Stated scope** | All aspects of microbiology: bacteria, archaea, algae and fungi, viruses, unicellular parasites and helminths. For infections, papers on the biology of the microorganism rather than of the host are of particular interest ([archived copy of 2026-10-15](https://web.archive.org/web/20261015202426/https://link.springer.com/journal/12866), read 2026-12-29) |
 | **OpenAlex ID** | https://openalex.org/S128543880 |
 
 ---
@@ -49,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Blank: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) | |
+| **Time to first decision** | 11 days, median, submission to first decision ([archived copy of 2026-10-15](https://web.archive.org/web/20261015202426/https://link.springer.com/journal/12866), read 2026-12-29) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | 18 weeks on average from submission to publication — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) | |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 496 (OpenAlex, mean 2021-2025, read 2026-12-26) |
-| **Special issues?** | Blank: the publisher's site did not answer |
+| **Special issues?** | 3 open calls: Applied microbiology for bioremediation and biodegradation (deadline 6 May 2027); Bacterial membranes (deadline 13 April 2027); Advances in cancer microbiome research (deadline 5 February 2027) ([archived copy of 2026-10-15](https://web.archive.org/web/20261015202426/https://link.springer.com/journal/12866), read 2026-12-29) |
 
 ---
 
@@ -70,9 +70,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymous peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
+| **Type** | Transparent: typically two or more experts, whose reports are published with the article but not their names ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage). Single-anonymous peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
 | **Transferable / Cascade?** | Publisher-wide (BMC): a sound paper that misses the interest criteria here may be offered a transfer to another BMC journal together with the reviewer reports; editors may share a paper with other BMC journals first unless the cover letter objects, and a transfer is not an acceptance ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
-| **Reviewer reports published?** | *(pending)* |
+| **Reviewer reports published?** | Yes, with the article; the reviewer is not named ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -80,18 +80,19 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Blank: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
+| **Has journal-specific AI policy?** | None on the general guidelines page; the publisher's rule applies ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (BMC): language polishing, structure and data cleaning with AI are permitted; drafting of summaries, extensive editing and analysis suggestions are permitted with human checking and disclosure. Not permitted: passing off hypotheses, analyses or conclusions made by AI as human work, invented data or citations, core reasoning by AI without disclosure, AI as an author, photorealistic AI images ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22). The journal's own guidelines could not be read: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
 | **Source URL** | https://link.springer.com/brands/bmc/editorial-policies |
+| **Reviewers and AI** | Publisher-wide (BMC): reviewers may not upload a manuscript to a generative AI tool, and must declare in the report any AI tool that supported the evaluation ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-29, from a transcribed passage) |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* |  |
-| Under review | *(pending)* |  |
+| Pre-submission | Yes | Encouraged, and not prior publication ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
+| Under review | Yes | At any time during peer review ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
 | Post-acceptance (AAM) | Yes | Open access journal — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
 | Version of Record | Yes | Under CC BY or CC BY-NC-ND — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
 
@@ -100,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA, CC BY or CC BY-NC-ND — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
-| **APC (if OA chosen)** | USD 3,090 / GBP 2,390 / EUR 2,690 — third-party (DOAJ, record updated 2026-09-17) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
+| **APC (if OA chosen)** | USD 3,090 / GBP 2,390 / EUR 2,690 for each accepted article, plus taxes; the price on the day of acceptance applies, and it differs by country in a pilot ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Read & Publish agreements** | *(pending)* |
 | **Other charges** | None — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
 | **Waiver / Discount** | A waiver policy exists: https://www.springernature.com/gp/open-research/policies/journal-policies/apc-waiver-countries — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1471-2180), read 2026-12-26) |
@@ -111,14 +112,14 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Blank: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
-| **Word limit** | Not found: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
+| **Article types accepted** | Research articles; database articles; software articles; reviews; Matters Arising; comments ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage) |
+| **Word limit** | No limit stated on the general guidelines page ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | Not found: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | Not found: the general guidelines page states none, and the page on research articles was not read |
+| **Reference limit** | None stated on the general guidelines page ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
-| **Data, materials and code** | Blank: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
+| **Figure/Table limits** | No limit on their number; titles of at most 15 words, legends of at most 300 words ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage) |
+| **Data, materials and code** | An "Availability of data and materials" section is required. The data behind the conclusions should be in a public repository, in the paper or in its files; a repository is mandatory where the field expects one ([source](https://link.springer.com/journal/12866/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Trial and review registration** | Blank: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
 | **Reporting rules** | Blank: the publisher's site did not answer (HTTP 503, tried on 2026-12-26) |
 
@@ -241,3 +242,4 @@
 |------|--------|----|
 | 2026-12-26 | New entry: facts from the DOAJ record, abbreviation from Europe PMC, topic counts and metrics from OpenAlex, each cited; the publisher's site did not answer (HTTP 503, tried on 2026-12-26); the rest is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-29 | Filled from the journal's guidelines and home page: scope, first decision, three open collections, review, fee, article types, data. The live pages were not opened: the facts come from transcribed passages of them and from archived copies, as each cell says. | @Zaious (AI-assisted) |

@@ -49,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Blank: the publisher's site was down on 2026-12-25 | |
+| **Time to first decision** | 97 days, median, submission to first decision ([archived copy of 2026-12-23](https://web.archive.org/web/20261223191609/https://link.springer.com/journal/13256), read 2026-12-29) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | 21 weeks on average from submission to publication — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1752-1947), read 2026-12-25) | |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 599 (OpenAlex, mean 2021-2025, read 2026-12-25) |
-| **Special issues?** | None open that could be confirmed; the Editor-in-Chief wrote in October 2026 that topical collections will return ([source](https://europepmc.org/article/PMC/PMC13660000), read 2026-12-25) |
+| **Special issues?** | 1 open call: Case Reports on Novel Therapeutics in Neuromuscular Disorders (deadline 5 August 2027) ([archived copy of 2026-12-23](https://web.archive.org/web/20261223191609/https://link.springer.com/journal/13256), read 2026-12-29) |
 
 ---
 
@@ -70,9 +70,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Open peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1752-1947), read 2026-12-25); reviewers' names are known to the authors, and at least two reviewers are usual, as an editor's guide of 2013 put it ([source](https://europepmc.org/article/PMC/PMC3879062), read 2026-12-25) |
+| **Type** | Transparent: typically two or more experts, whose reports are published with the article but not their names ([source](https://link.springer.com/journal/13256/submission-guidelines), read 2026-12-29, from a transcribed passage). Older sources: Open peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1752-1947), read 2026-12-25); reviewers' names are known to the authors, and at least two reviewers are usual, as an editor's guide of 2013 put it ([source](https://europepmc.org/article/PMC/PMC3879062), read 2026-12-25) |
 | **Transferable / Cascade?** | Publisher-wide (BMC): a sound paper that misses the interest criteria here may be offered a transfer to another BMC journal together with the reviewer reports; editors may share a paper with other BMC journals first unless the cover letter objects, and a transfer is not an acceptance ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
-| **Reviewer reports published?** | *(pending)* |
+| **Reviewer reports published?** | Yes, with the article, under CC BY; the reviewer is not named ([source](https://link.springer.com/journal/13256/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -80,18 +80,19 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Blank: the publisher's site was down on 2026-12-25 |
+| **Has journal-specific AI policy?** | Yes: the guideline for case reports has a passage on large language models ([source](https://link.springer.com/journal/13256/submission-guidelines/case-report), read 2026-12-29, from a transcribed passage) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (BMC): language polishing, structure and data cleaning with AI are permitted; drafting of summaries, extensive editing and analysis suggestions are permitted with human checking and disclosure. Not permitted: passing off hypotheses, analyses or conclusions made by AI as human work, invented data or citations, core reasoning by AI without disclosure, AI as an author, photorealistic AI images ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22). The journal's own guidelines could not be read: the publisher's site was down on 2026-12-25. The Editor-in-Chief wrote in October 2026 that AI may help with searching, organisation, language or production, but cannot obtain consent, carry out accountable peer review or answer for a decision ([source](https://europepmc.org/article/PMC/PMC13660000), read 2026-12-25) |
-| **Source URL** | https://link.springer.com/brands/bmc/editorial-policies |
+| **Summary** | Journal's own guideline for case reports: a large language model cannot be an author, and use of one should be documented in the Methods section, or in another suitable part where there is none ([source](https://link.springer.com/journal/13256/submission-guidelines/case-report), read 2026-12-29, from a transcribed passage). Publisher-wide (BMC): language polishing, structure and data cleaning with AI are permitted; drafting of summaries, extensive editing and analysis suggestions are permitted with human checking and disclosure. Not permitted: passing off hypotheses, analyses or conclusions made by AI as human work, invented data or citations, core reasoning by AI without disclosure, AI as an author, photorealistic AI images ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22). The journal's own guidelines could not be read: the publisher's site was down on 2026-12-25. The Editor-in-Chief wrote in October 2026 that AI may help with searching, organisation, language or production, but cannot obtain consent, carry out accountable peer review or answer for a decision ([source](https://europepmc.org/article/PMC/PMC13660000), read 2026-12-25) |
+| **Source URL** | https://link.springer.com/journal/13256/submission-guidelines/case-report ; https://link.springer.com/brands/bmc/editorial-policies |
+| **Reviewers and AI** | Publisher-wide (BMC): reviewers may not upload a manuscript to a generative AI tool, and must declare in the report any AI tool that supported the evaluation ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-29, from a transcribed passage) |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* |  |
-| Under review | *(pending)* |  |
+| Pre-submission | Yes | Encouraged, and not prior publication ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
+| Under review | Yes | At any time during peer review ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
 | Post-acceptance (AAM) | Yes | Open access journal — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1752-1947), read 2026-12-25) |
 | Version of Record | Yes | Under CC BY or CC BY-NC-ND — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1752-1947), read 2026-12-25) |
 
@@ -100,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA, CC BY or CC BY-NC-ND — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1752-1947), read 2026-12-25) |
-| **APC (if OA chosen)** | USD 2,990 / GBP 2,290 / EUR 2,590 — third-party (DOAJ, record updated 2026-09-17) ([source](https://doaj.org/api/search/journals/issn%3A1752-1947), read 2026-12-25) |
+| **APC (if OA chosen)** | USD 2,990 / GBP 2,290 / EUR 2,590 for an accepted article; a case report costs less: USD 1,775 / GBP 1,160 / EUR 1,525. The price on the day of acceptance applies ([source](https://link.springer.com/journal/13256/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Read & Publish agreements** | *(pending)* |
 | **Waiver / Discount** | A waiver policy exists — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1752-1947), read 2026-12-25) |
 
@@ -111,12 +112,13 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Case report, for one or two cases; case series, for more than two; research on case reporting, such as N-of-1 trials and meta-analyses of published cases; correspondence (called letters to the editor before March 2026); Matters Arising, case by case ([source 1](https://europepmc.org/article/PMC/PMC3879062); [source 2](https://europepmc.org/article/PMC/PMC6257958); [source 3](https://europepmc.org/article/PMC/PMC13660000), read 2026-12-25) |
-| **Word limit** | Not found: the publisher's site was down on 2026-12-25 |
+| **Word limit** | No limit stated for a case report ([source](https://link.springer.com/journal/13256/submission-guidelines/case-report), read 2026-12-29, from a transcribed passage) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 350 words, in three parts (background, case presentation, conclusions), in an editor's guide of 2013; the current guideline could not be read ([source](https://europepmc.org/article/PMC/PMC3879062), read 2026-12-25) |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | 350 words for a case report ([source](https://link.springer.com/journal/13256/submission-guidelines/case-report), read 2026-12-29, from a transcribed passage); in three parts (background, case presentation, conclusions), as an editor's guide of 2013 put it ([source](https://europepmc.org/article/PMC/PMC3879062), read 2026-12-25) |
+| **Reference limit** | None stated for a case report ([source](https://link.springer.com/journal/13256/submission-guidelines/case-report), read 2026-12-29, from a transcribed passage) |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
+| **Figure/Table limits** | No limit on their number; titles of at most 15 words, legends of at most 300 words ([source](https://link.springer.com/journal/13256/submission-guidelines), read 2026-12-29, from a transcribed passage) |
+| **Data, materials and code** | An "Availability of data and materials" section is required. The data behind the conclusions should be in a public repository, in the paper or in its files; a repository is mandatory where the field expects one ([source](https://link.springer.com/journal/13256/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Reporting rules** | A completed CARE checklist is required with a case report ([source](https://europepmc.org/article/PMC/PMC13660000), read 2026-12-25) |
 | **Consent to publish** | Written consent of the patient is required for every case report. For a child it comes from the parent or guardian, for a patient who has died from the next of kin ([source 1](https://europepmc.org/article/PMC/PMC13660000); [source 2](https://europepmc.org/article/PMC/PMC2890622), read 2026-12-25) |
 
@@ -248,3 +250,4 @@
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from articles by the journal's editors and DOAJ, each cited; the publisher's site was down that day; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | The publisher's rule on AI added from BMC's editorial policies, which cover its journals, and labelled as the publisher's; read on 2026-12-22. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-29 | Filled from the journal's guidelines and home page: first decision, open collection, review, AI rule, fee for a case report, abstract, data. The live pages were not opened: the facts come from transcribed passages of them and from archived copies, as each cell says. | @Zaious (AI-assisted) |

@@ -223,3 +223,36 @@ that could not be read:
 
 Later files come with a passage for every row, so that no row waits for a
 second delivery.
+
+### Third file: pages of Springer Nature
+
+[`springer-pages.md`](springer-pages.md) (2026-12-29) holds 218 rows from 35
+pages for authors of nine journals and of their publisher. The pages had not
+opened for the checking agent since 2026-12-25, so every row was checked
+against its passage, and the entries say so.
+
+| Result | Rows |
+|---|---|
+| Used, in 8 entries | 76 |
+| The entry already had it from another page | 5 |
+| About the former publisher's page, not used | 10 |
+| Not used for another reason | 31 |
+| "Not stated" on the page | 96 |
+| All | 218 |
+
+* **How far the copying can be trusted.** For 14 rows an archived copy of the
+  page from November or December 2026 could be read. All 14 passages match it
+  word for word.
+* **Former publisher.** *International Journal of Artificial Intelligence in
+  Education* left Springer for Elsevier on 1 January 2026, and became fully
+  open access. The old guidelines are still online, and rows 23 to 43 describe
+  them. Its entry was written from the present publisher's pages instead.
+* **"Not stated" does not hold for nine rows.** The box with a journal's
+  figures did not load for the collecting agent. Archived copies of the home
+  pages show the days to a first decision for eight of the journals, and an
+  acceptance rate for one; the entries cite those copies.
+* **One deadline added.** Row 132 found none for the open collection of
+  *Journal of Medical Case Reports*; an archived copy of 23 December 2026
+  shows 5 August 2027.
+* **Not used for another reason.** A call whose deadline had passed, rows from
+  pages that only list other pages, and general statements of the publisher.

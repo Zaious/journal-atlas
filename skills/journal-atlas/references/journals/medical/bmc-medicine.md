@@ -23,7 +23,7 @@
 | **Author Guidelines** | https://link.springer.com/journal/12916/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English (third-party: [DOAJ](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25) |
-| **Stated scope** | Blank: the publisher's site was down on 2026-12-25 |
+| **Stated scope** | Outstanding and influential research of broad interest: all areas of clinical practice, translational medicine, public and global health, and policy ([archived copy of 2026-12-24](https://web.archive.org/web/20261224/https://link.springer.com/journal/12916), read 2026-12-29) |
 | **OpenAlex ID** | https://openalex.org/S135560524 |
 
 ---
@@ -49,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Blank: the publisher's site was down on 2026-12-25 | |
+| **Time to first decision** | 3 days, median, submission to first decision ([archived copy of 2026-12-24](https://web.archive.org/web/20261224/https://link.springer.com/journal/12916), read 2026-12-29) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | 10 weeks on average from submission to publication — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25) | |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 522 (OpenAlex, mean 2021-2025, read 2026-12-25) |
-| **Special issues?** | Blank: the publisher's site was down on 2026-12-25 |
+| **Special issues?** | 14 open calls: Transforming oncology: innovation, complexity, and integration into real-world care (deadline 3 September 2027); Novel and repurposed treatments in migraine and headache (deadline 11 August 2027); Precision diabetes (deadline 14 July 2027); Clinical trials for treatment and management of pancreatic cancers (deadline 25 June 2027); Genetic screening in childhood (deadline 29 April 2027); Predicting pathogen evolution and immune evasion: the impact of vaccines (deadline 23 March 2027); Challenges and opportunities in obesity treatment (deadline 2 March 2027); New research in autism (deadline 1 March 2027); Organoids: connecting molecular insights and clinical practice (deadline 17 February 2027); Impacts of social media and digital technologies on children and adolescents (deadline 8 February 2027); Cardiac immunity and inflammation (deadline 1 February 2027); Treatment and management of MASH/MASLD (deadline 29 January 2027); Advancing research and management of menopause (deadline 18 January 2027); Ultra-processed food and health (deadline 11 January 2027) ([source](https://link.springer.com/journal/12916/collections), read 2026-12-29, from a transcribed passage; the first from an [archived copy](https://web.archive.org/web/20261224/https://link.springer.com/journal/12916) of the home page) |
 
 ---
 
@@ -70,9 +70,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Open peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25). At least two independent reviewers; editors on the staff work with members of the editorial board, and the Chief Editor checks every final decision ([source](https://europepmc.org/article/PMC/PMC9489265), read 2026-12-25) |
+| **Type** | Transparent: typically two or more experts, whose reports are published with the article but not their names ([source](https://link.springer.com/journal/12916/submission-guidelines), read 2026-12-29, from a transcribed passage). Open peer review — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25). At least two independent reviewers; editors on the staff work with members of the editorial board, and the Chief Editor checks every final decision ([source](https://europepmc.org/article/PMC/PMC9489265), read 2026-12-25) |
 | **Transferable / Cascade?** | Publisher-wide (BMC): a sound paper that misses the interest criteria here may be offered a transfer to another BMC journal together with the reviewer reports; editors may share a paper with other BMC journals first unless the cover letter objects, and a transfer is not an acceptance ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
-| **Reviewer reports published?** | *(pending)* |
+| **Reviewer reports published?** | Yes, with the article, under CC BY; the reviewer is not named ([source](https://link.springer.com/journal/12916/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -80,18 +80,19 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Blank: the publisher's site was down on 2026-12-25 |
+| **Has journal-specific AI policy?** | None on the general guidelines page; the publisher's rule applies ([source](https://link.springer.com/journal/12916/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (BMC): language polishing, structure and data cleaning with AI are permitted; drafting of summaries, extensive editing and analysis suggestions are permitted with human checking and disclosure. Not permitted: passing off hypotheses, analyses or conclusions made by AI as human work, invented data or citations, core reasoning by AI without disclosure, AI as an author, photorealistic AI images ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22). The journal's own guidelines could not be read: the publisher's site was down on 2026-12-25 |
 | **Source URL** | https://link.springer.com/brands/bmc/editorial-policies |
+| **Reviewers and AI** | Publisher-wide (BMC): reviewers may not upload a manuscript to a generative AI tool, and must declare in the report any AI tool that supported the evaluation ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-29, from a transcribed passage) |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* |  |
-| Under review | *(pending)* |  |
+| Pre-submission | Yes | Encouraged, and not prior publication ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
+| Under review | Yes | At any time during peer review ([source](https://link.springer.com/brands/bmc/editorial-policies), read 2026-12-22) |
 | Post-acceptance (AAM) | Yes | Open access journal — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25) |
 | Version of Record | Yes | Under CC BY or CC BY-NC-ND — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25) |
 
@@ -100,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA, CC BY or CC BY-NC-ND — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25) |
-| **APC (if OA chosen)** | USD 4,490 / GBP 3,190 / EUR 3,690 — third-party (DOAJ, record updated 2026-09-17) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25) |
+| **APC (if OA chosen)** | USD 4,490 / GBP 3,190 / EUR 3,690 for each accepted article, plus taxes; the price on the day of acceptance applies, and it differs by country in a pilot ([source](https://link.springer.com/journal/12916/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Read & Publish agreements** | *(pending)* |
 | **Other charges** | None — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25) |
 | **Waiver / Discount** | A waiver policy exists — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1741-7015), read 2026-12-25) |
@@ -111,14 +112,14 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Blank: the publisher's site was down on 2026-12-25 |
-| **Word limit** | Not found: the publisher's site was down on 2026-12-25 |
+| **Article types accepted** | Research articles; reviews; debates; guidelines; forums; software articles; registered reports; Matters Arising; comments; editorials ([source](https://link.springer.com/journal/12916/submission-guidelines), read 2026-12-29, from a transcribed passage) |
+| **Word limit** | Not found: the page on research articles did not open (tried on 2026-12-29) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | Not found: the publisher's site was down on 2026-12-25 |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | Not found: the page on research articles did not open (tried on 2026-12-29) |
+| **Reference limit** | None stated on the general guidelines page ([source](https://link.springer.com/journal/12916/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
-| **Data, materials and code** | Rule not read: the publisher's site was down on 2026-12-25. The editors wrote in 2022, of journals in general, that depositing the data behind the conclusions is encouraged, and mandatory for some types of data ([source](https://europepmc.org/article/PMC/PMC9489265), read 2026-12-25) |
+| **Figure/Table limits** | No limit on their number; titles of at most 15 words, legends of at most 300 words ([source](https://link.springer.com/journal/12916/submission-guidelines), read 2026-12-29, from a transcribed passage) |
+| **Data, materials and code** | An "Availability of data and materials" section is required. The data behind the conclusions should be in a public repository, in the paper or in its files; a repository is mandatory where the field expects one ([source](https://link.springer.com/journal/12916/submission-guidelines), read 2026-12-29, from a transcribed passage) |
 | **Trial and review registration** | Clinical trials must be registered in a public registry; an editorial of 2022 ([source](https://europepmc.org/article/PMC/PMC9489265), read 2026-12-25) |
 | **Reporting rules** | Rule not read: the publisher's site was down on 2026-12-25. The editors named keeping to reporting guidelines as part of research integrity in 2022 ([source](https://europepmc.org/article/PMC/PMC9489265), read 2026-12-25) |
 
@@ -248,3 +249,4 @@
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from an editorial by the journal's editors and DOAJ, each cited; the publisher's site was down that day; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | The publisher's rule on AI added from BMC's editorial policies, which cover its journals, and labelled as the publisher's; read on 2026-12-22. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-29 | Filled from the journal's guidelines, collections and home page: scope, first decision, 14 open collections, review, article types, data. The live pages were not opened: the facts come from transcribed passages of them and from archived copies, as each cell says. | @Zaious (AI-assisted) |
