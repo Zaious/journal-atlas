@@ -256,3 +256,32 @@ against its passage, and the entries say so.
   shows 5 August 2027.
 * **Not used for another reason.** A call whose deadline had passed, rows from
   pages that only list other pages, and general statements of the publisher.
+
+### Fourth file: editors' statements and authors' accounts for 40 journals
+
+[`soft-traces-40b.md`](soft-traces-40b.md) (2026-12-29) holds 99 rows about 37
+journals; nothing was found for three (*American Journal of Education*,
+*Journal of Personality*, *Journalism Studies*).
+
+| Result | Rows |
+|---|---|
+| Used, in 30 entries | 74 |
+| The entry already had it | 8 |
+| Not used | 17 |
+| All | 99 |
+
+* **How it was checked.** The page itself, or an archived copy, was opened and
+  read again for most of the used rows. For 16 used rows the page did not open
+  for the checking agent (*Ethics*, *Psychological Bulletin*, *Communications of
+  the ACM* and others). They were checked against the transcribed passage, the
+  entries say so, and details that the passage does not show were left out.
+* **One error found.** Row 95 said that both editors joined the board in 2023;
+  the page says it of one, and the other had been on the board for four years.
+  The row is corrected.
+* **Not used.** Row 47 is a private decision letter that someone put on a site
+  for homework. Row 89 is a general talk on how to publish, not about *The
+  Library Quarterly*. The rest is old and replaced by newer figures, or does
+  not help an author to choose a venue.
+* **Surveys among authors.** Figures of the APA Journal Surveys are given with
+  the association's own warning that most acceptance rates in them are widely
+  believed to be too high.

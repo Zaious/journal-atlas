@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -192,6 +192,14 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2022 | A co-editor-in-chief at the time | Editorial | A first check asks whether the paper can become publishable, then the handling editor screens it again. More than half of the papers turned down without review had no clear problem that fits the journal. Other common reasons: outside the scope, little understanding of how government works in practice, no clear research question or contribution. A paper with potential may be rejected with an invitation to resubmit. | https://pure.tudelft.nl/ws/portalfiles/portal/98379029/1_s2.0_S0268401221001195_main.pdf (read 2026-12-29) | Older |
+
 ---
 
 ## Strategic Notes
@@ -231,3 +239,4 @@
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |

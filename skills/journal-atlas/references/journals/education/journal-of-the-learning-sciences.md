@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-25)** — the facts in this entry come from the society's page for the journal (read 2026-12-24) and the publisher's AI policy, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, and no scores are given. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-25)** — the facts in this entry come from the society's page for the journal (read 2026-12-24) and the publisher's AI policy, and from the journal's own page for authors; each cites its source; fields with no public evidence, or whose page refuses automated reading, are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -192,6 +192,15 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| Undated, about 2020 | The editorial team at the time | Statistics | An invitation to revise is really a rejection with an invitation to try again, and the new version gets a full review. Of the invitations of 2017 and 2018 almost 70% came back within a year, and more than half of those were accepted in the end. | https://old.isls.org/communities/journal-of-the-learning-sciences/jls-news.html (read 2026-12-29) | Older |
+| 2007 | The editor at the time | Editorial | Each paper goes to three referees, two from its own area and one from outside, so that others can follow it. The usual first decision is to revise and resubmit. A round takes about four months, and a published paper typically goes through three. | http://www.per-central.org/items/perc/1990.pdf (read 2026-12-29) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -228,3 +237,4 @@
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal (read 2026-12-24) and the publisher's AI policy, each cited. Pages on tandfonline.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |

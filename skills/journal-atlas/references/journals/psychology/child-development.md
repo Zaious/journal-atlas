@@ -40,7 +40,7 @@
 | **h-index** | 549 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.32 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev shows the "% immediately rejected last year" field as n/a (not disclosed by the editors). Text on the official SRCD page mentions that desk rejection is one of the common outcomes and that Associate Editors have the right to desk reject uncompetitive manuscripts, but gives no proportion. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | About 17%, says the society's undated page for reviewers ([source](https://www.srcd.org/print/pdf/node/17), read 2026-12-29). SciRev shows the "% immediately rejected last year" field as n/a (not disclosed by the editors). Text on the official SRCD page mentions that desk rejection is one of the common outcomes and that Associate Editors have the right to desk reject uncompetitive manuscripts, but gives no proportion. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [37/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -227,6 +227,15 @@
 - 知乎 (Zhihu) zhihu.com: found related articles (such as the journal introduction zhuanlan.zhihu.com/p/607735911), but the article could not be extracted because of 403; the search summary gives only basic journal information (impact factor, submission URL), with no description of review experience or review culture — effectively 0 experiential results
 - Reddit r/AskAcademia: site:reddit.com search found no relevant thread — 0 results
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (one page for reviewers and one editorial)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2023 | The editors of a special section on registered reports | Editorial | Registered reports become a standing option at the journal. The introduction, method and analysis plan are reviewed before the data are collected; a paper accepted at that stage is published whatever the results. | https://www.ovid.com/00076023-202394050-00002 (read 2026-12-29) | Current (whether the editor has changed since was not checked) |
+| Undated | The publishing society (guidelines for reviewers) | Guidelines | About 17% of submissions are accepted. Reviewers are asked to report within three weeks and to be critical but constructive. Insulting comments are not accepted, and the office may edit them lightly. | https://www.srcd.org/print/pdf/node/17 (read 2026-12-29) | Current (the page has no date) |
+
 ---
 
 ## Strategic Notes
@@ -265,3 +274,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; publisher corrected (Oxford University Press, before that Wiley). | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,070 to USD 4,360; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI policy replaced: the society now follows Oxford University Press's policy (September 2026), and sending in the complete AI output is no longer asked for; length, abstract limit, page charge and guideline address read on the author guidelines. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate. | @Zaious (AI-assisted) |

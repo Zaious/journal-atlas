@@ -151,7 +151,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Reviewer Pool Characteristics (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -180,7 +180,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source)*
+- Two authors made rejections public. In 2025 a paper was turned down after comments because its topic lay outside the scope, although the results were called of potential interest ([source](https://yueliusd.substack.com/p/expanded-rejection-letters-as-data), read 2026-12-29). In June 2026 another was turned down for its topic and its English; the author is a native speaker who had published in the journal before. That paper had come from *Library & Information Science Research*, which had found it out of scope, and the author was then pointed back there ([source](https://www.linkedin.com/posts/debby-wegener-2866ba12_when-peer-review-raises-more-questions-than-activity-7473576970480480257-zdsO), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -230,3 +230,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public accounts of the review, with their sources. | @Zaious (AI-assisted) |

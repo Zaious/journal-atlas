@@ -152,7 +152,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -193,6 +193,16 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (three dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2017-06-01 | The outgoing editor-in-chief (2008 to 2017) | Editorial | Most of the content is chosen and invited by the editors, although the magazine is open to submissions. The section for contributed articles received 202 submissions in 2016. Invited and other papers get the same peer review, but invited ones have a better chance. | https://cacm.acm.org/opinion/ten-years-at-the-helm-of-communications-of-the-acm/ (read 2026-12-29, from a transcribed passage) | Superseded |
+| 2014-04-01 | The co-chairs of two article sections at the time | Editorial | Besides scientific excellence they look for original articles that show what information technology can do for science and society, written so clearly that every reader can see why the results matter. | https://cacm.acm.org/opinion/a-front-row-seat-to-communications-editorial-transformation/ (read 2026-12-29, from a transcribed passage) | Older |
+| 2010-03-01 | The editor-in-chief at the time (2008 to 2017) | Editorial | The average time to a decision is under two months, which takes a concerted effort by the editorial board. | https://cacm.acm.org/opinion/revisiting-the-publication-culture-in-computing-research/ (read 2026-12-29, from a transcribed passage) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -230,3 +240,4 @@
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |

@@ -152,7 +152,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Reviewer Pool Characteristics (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no per-journal source)*
+- One reviewer's account (December 2024): reviewers get a long time, about 8 weeks as the reviewer recalls, because surveys are long, and people willing to review them are hard to find. A wait of 4 to 6 months for a first decision is nothing unusual and says nothing about the chances ([source](https://academia.stackexchange.com/questions/215583/acm-computing-surveys-review-time), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -231,3 +231,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access fee and agreement coverage filled from library pages (Zhejiang University, January 2026; CAUL, for 2027), labelled third-party, because ACM's own page did not give the amount. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public accounts of the review, with their sources. | @Zaious (AI-assisted) |

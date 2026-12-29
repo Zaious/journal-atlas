@@ -212,6 +212,14 @@ Only 1 SciRev record: that author gives the overall process the lowest score (1/
 - Reddit r/AskAcademia / r/academicphilosophy：搜尋「philosophical review desk reject / submission review」0 筆命中結果
 - LetPub 科研通 (Chinese journal submission experience platform): the page was rate-limited because of too many requests from the IP, the content could not be read, and no data was obtained
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated survey response)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| End of 2014 | The journal (answer to a survey of philosophy journals) | Statistics | 600 submissions in 2013, up from 475 in 2011, and 2% accepted. Only 15% of submissions received at least one referee report. The average time for review was 5 months. | http://bpa.ac.uk/wp-content/uploads/2018/10/The_Philosophical_Review.html (read 2026-12-29) | Older |
+
 ---
 
 ## Strategic Notes
@@ -250,3 +258,4 @@ Only 1 SciRev record: that author gives the overall process the lowest score (1/
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |

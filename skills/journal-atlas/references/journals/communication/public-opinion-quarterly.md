@@ -156,7 +156,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. Reviewer culture was not researched in depth: what is known of it is the public accounts cited under Editorial Statements (added 2026-12-29). The rest of the Soft Metadata repeats only what the journal itself states or is pending, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -208,6 +208,14 @@
 | **Data transparency requirement** | See the data row under Format |
 | **OPSEC compatibility** | An exception to public archiving is possible when it would endanger the safety or privacy of respondents ([source](https://academic.oup.com/poq/pages/general_instructions), read 2026-12-22) |
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated report)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2015-05-16 | A co-editor at the time | Statistics | Report to the association for 2014: 230 submissions, down from 261. Initial decisions took 44 to 65 days, and 15 papers waited more than three months for a final decision, against 58 the year before. 5.6% of the new submissions were accepted within the same year. 58.1% of the people invited agreed to review. | https://aapor.org/wp-content/uploads/2023/03/Annual-Business-Meeting-Minutes_HOLLYWOOD_May-16-2015_FINAL.pdf (read 2026-12-29) | Older |
+
 ---
 
 ## Strategic Notes
@@ -245,3 +253,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Transfer after a rejection: review transfers from the American Political Science Review added from that journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |

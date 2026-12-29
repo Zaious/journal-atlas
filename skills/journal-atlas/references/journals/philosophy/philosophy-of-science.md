@@ -181,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no first-hand reviewer-culture source found; see AI-Research Notes below for what was checked, including cross-language forums.)*
+- APA Journal Surveys, 107 reports by authors: 3.5 months to a response and 2.3 reviewers on average, 19.63% accepted ([source](https://apasurvey.philx.org/?direction=asc&order=acceptance_rate), read 2026-12-29). Authors report on themselves, and the association says that most acceptance rates in the survey are widely believed to be too high ([source](https://blog.apaonline.org/2024/06/07/insights-from-the-american-philosophical-associations-journal-surveys-project/), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -212,6 +212,14 @@
 - 知乎 (Zhihu) — the search returned only SCI ranking-tier / impact factor submission-collection/agency sites (SEO pages from letpub, iikx, xueshu etc.), at least one of which has a clear error (wrongly naming the publisher as Elsevier); judged unreliable sources, 0 usable first-hand experience
 - Reddit r/AskAcademia — web search retrieved no submission/review experience thread for this journal, 0 results
 - fabiaoji / related Chinese paper agency sites — they appeared, but are SEO/agency promotional pages, not first-hand experience sharing, and are not accepted
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated survey response)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| End of 2014 | The journal (answer to a survey of philosophy journals) | Statistics | 405 submissions in 2013 and 10.6% accepted. Every submission received at least one referee report. 80% of decisions came within 2 months, 15% within 2 to 6, and 5% took longer. | http://bpa.ac.uk/wp-content/uploads/2018/10/Philosophy_of_-Science.html (read 2026-12-29) | Older |
 
 ---
 
@@ -254,3 +262,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-25 | Submission caps added; AI rule corrected: where to declare, and what needs no declaration. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources. | @Zaious (AI-assisted) |

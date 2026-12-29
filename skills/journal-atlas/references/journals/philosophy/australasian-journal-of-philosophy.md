@@ -43,7 +43,7 @@
 | **h-index** | 111 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.44 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Survey Project: acceptance rate computed at 13.25%; of 81 revise-and-resubmit cases, 75.31% were ultimately accepted after resubmission (23.46% rejected post-R&R). AAP page: journal receives 750+ submissions/year, publishes ~60 articles/discussion notes per volume. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | About 7–10% of submissions in recent years, says the journal ([source](https://aap.org.au/editorial-policy), read 2026-12-29). APA Journal Survey Project: acceptance rate computed at 13.25%; of 81 revise-and-resubmit cases, 75.31% were ultimately accepted after resubmission (23.46% rejected post-R&R). AAP page: journal receives 750+ submissions/year, publishes ~60 articles/discussion notes per volume. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | No single source cleanly isolates a pure desk-reject-only percentage. APA Journal Survey Project: of 468 logged initial verdicts, 81.62% were rejected at the initial-verdict stage (mixes desk rejects and post-review rejects), 17.09% got revise-and-resubmit, 0.21% accepted outright. Daily Nous commenters separately describe desk rejects specifically as 'very few' with most submissions going to referees and getting a verdict with comments within ~3 months. AAP's own journal page states ~750 submissions/year yield ~60 published articles+discussion notes/year (~8% output ratio, not a true acceptance-rate figure since publication counts lag intake year). | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [30/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -219,6 +219,15 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 - Reddit r/AskAcademia (site:reddit.com): 0 results for this journal via WebSearch
 - Daily Nous (English-language philosophy-community blog, functional substitute for r/AskAcademia in this discipline): multiple first-hand author reports found and used, 2015 and 2024 threads
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (a policy page and one editorial)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| Undated | The journal (editorial policy) | Statistics | About two thirds of submissions are turned down with one referee report or none, and about 20% after two or more. About 10–20% are asked to revise, and about two thirds of those that come back are accepted; almost nothing is accepted without a revision. Beyond 8,000 words the standard rises with the length: a 10,000-word paper has to be better than one of 8,000 even to be invited to revise. | https://aap.org.au/editorial-policy (read 2026-12-29) | Current |
+| 2018-09-13 | The editor at the time (2013 to 2022) | Editorial | The journal began to allow a second round of major revision more often, because younger philosophers often need one, and the editors edit actively. The editor turned down only a very small share without review. The journal kept double-blind instead of triple-blind review, so that authors can write to the editor while the paper is with the referees. | https://blog.apaonline.org/2018/09/13/diversity-and-philosophy-journals-some-comments-on-diversity/ (read 2026-12-29) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -262,3 +271,4 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 | 2026-12-25 | AI rule read again on the editorial policy page (the submissions page no longer mentions AI); word and abstract limits filled. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate. | @Zaious (AI-assisted) |

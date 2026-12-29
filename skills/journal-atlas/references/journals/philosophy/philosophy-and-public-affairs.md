@@ -26,6 +26,7 @@
 | **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
+| **Editorial history** | The executive, associate and advisory editors and the whole editorial board resigned in May 2024, and the editor-in-chief in June 2024 ([source 1](https://dailynous.com/2024/05/22/editors-at-philosophy-will-launch-new-oa-journal/); [source 2](https://dailynous.com/2024/06/11/stilz-resigns-from-ppa-shares-instructions-to-authors/), read 2026-12-29) |
 
 ---
 
@@ -209,6 +210,15 @@
 - 知乎 zhihu.com: 0 relevant results -- site-restricted zhihu queries returned unrelated general 審稿/投稿 articles, none mentioning this journal by name
 - Reddit r/AskAcademia: 0 relevant results -- both a general reddit-site search and an r/AskAcademia-specific query returned no threads discussing this journal
 
+### Editorial Statements
+
+**signal_quality (0-4)**: 3/4 (two dated statements)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2024-06-11 | The editor-in-chief, on resigning | Announcement | The resignation followed that of the rest of the editors. The editor stayed only to finish papers already accepted and revised papers that had come in before 22 May 2024. | https://dailynous.com/2024/06/11/stilz-resigns-from-ppa-shares-instructions-to-authors/ (read 2026-12-29) | Superseded |
+| 2024-05-22 | The executive, associate and advisory editors and the editorial board, on resigning | Announcement | They gave up their posts together, because commercial publishing does not serve the aims of a scholarly journal: author fees push publishers to print as many articles as possible and to press journals to lower their standards. They planned a new journal, free for readers and authors. | https://dailynous.com/2024/05/22/editors-at-philosophy-will-launch-new-oa-journal/ (read 2026-12-29) | Superseded |
+
 ---
 
 ## Strategic Notes
@@ -249,3 +259,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; the 8.38% acceptance rate moved to its own row, unconfirmed rejection claims to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; the resignation of the editors. | @Zaious (AI-assisted) |

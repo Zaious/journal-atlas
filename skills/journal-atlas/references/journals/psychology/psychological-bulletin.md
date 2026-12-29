@@ -189,7 +189,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(pending — no first-hand reviewer-culture source found; see AI-Research Notes below for what was checked, including cross-language forums.)*
+- One author's account (May 2026): a reanalysis of the open data behind a meta-analysis in the journal was turned down on procedural grounds, without a judgment of its merit. By the policy the author quotes, comments that the journal has not asked for are taken only in the short time before an article appears in print, and rarely after that ([source](https://replicationindex.com/2026/05/16/open-science-requires-open-results/), read 2026-12-29).
 
 ### Sensitive Topics
 
@@ -229,6 +229,14 @@
 - fabiaoji.com / ifabiao.com (00332909 journal page): no concrete review-time, acceptance-rate, or desk-reject data; page is largely journal-metadata boilerplate
 - LetPub (letpub.com.cn journalid=6998): vendor marketing page; only qualitative claim 'acceptance very difficult, invited-article cycle undefined' plus generic LetPub self-promotional stats (1.5x acceptance / 40% faster if using their editing service) — excluded as non-independent marketing claim, not a journal fact
 - Reddit r/AskAcademia: web search (including site:reddit.com) returned 0 threads specifically discussing Psychological Bulletin submission/review experience
+
+### Editorial Statements
+
+**signal_quality (0-4)**: 2/4 (one dated statement)
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026 | The outgoing editor (2020 to 2026) | Editorial | A review must be transparent enough for others to repeat its methods and results, so the journal has avoided traditional narrative reviews. These standards mean more time for checking and a more extensive peer review. | https://doi.apa.org/fulltext/2028-64654-004.html (read 2026-12-29, from a transcribed passage) | Superseded |
 
 ---
 
@@ -270,3 +278,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; peer review type corrected; abstract limit filled; preprint rule filled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length; submission fee. | @Zaious (AI-assisted) |
+| 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources. | @Zaious (AI-assisted) |
