@@ -323,7 +323,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Length**: research articles generally 4,000 to 10,000 words excluding bibliography and appendix, with more only in exceptional circumstances; letters up to 4,000 (Format).
 - **Anonymity**: authors must not identify themselves anywhere in text or references (Peer Review; preparing-your-materials page).
 - **Data and code**: authors of accepted articles with quantitative data must deposit data, codebook, run and log files on the BJPolS Dataverse, and articles are held until that is checked; exceptions face a "strong presumption" against (Data transparency requirement).
-- **Scope**: the history of political thought is excluded from the invitation (Framing Requirements).
+- **Subjects not taken:** history of political thought ([source](https://www.cambridge.org/core/journals/british-journal-of-political-science/information/author-instructions/preparing-your-materials), read 2026-12-31)
 - **AI use**: undeclared AI assistance in drafting "may lead to disqualification of the paper" (AI Policy).
 
 ### Soft Tax
@@ -370,3 +370,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |

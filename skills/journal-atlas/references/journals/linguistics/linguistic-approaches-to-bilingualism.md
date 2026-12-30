@@ -215,6 +215,7 @@
 
 ### Hard Blockers
 
+- **Subjects not taken:** bilingual education ([source](https://benjamins.com/catalog/lab), read 2026-12-30)
 - Papers mainly on educational, psychological or social topics: the journal does not publish them ([source](https://benjamins.com/catalog/lab), read 2026-12-30)
 - Missing or inadequate information on data, code and statistics: administrative rejection ([source](https://benjamins.com/catalog/lab/guidelines), read 2026-12-30)
 - No appropriate statement on the use of generative AI: the manuscript is not processed ([source](https://benjamins.com/series/lab/lab_style_sheet.pdf), read 2026-12-30)
@@ -245,3 +246,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. | @Zaious (AI-assisted) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |

@@ -177,6 +177,7 @@ export function unstatedText(text: string, key: string | undefined, lang: Lang):
 }
 
 const WARNINGS_ZH: Record<string, string> = {
+  not_taken: "這本期刊的官方說明寫明不收這個題目，所以排在其他同主題期刊的後面。如果只佔你論文的一小部分，請先看它的收稿範圍。",
   dormant: "可能已停止運作：找不到近期出刊。準備投稿前，請先向期刊確認是否還收稿。",
   fee_unread: "開放近用期刊，但這個條目沒有可比對的刊登費金額。請到期刊網站確認。",
   fee_other_currency: "刊登費以其他幣別標示，沒有和你的預算比對。請到期刊網站確認。",
@@ -211,6 +212,7 @@ export function rankingNote(note: RankingNote, lang: Lang): string {
   const { count, of } = note;
   const topics = (note.topics ?? []).map((t) => `「${t}」`).join("、");
   switch (note.code) {
+    case "not_taken": return `官方寫明不收這個題目，所以往後排：${(note.venues ?? []).join("、")}。`;
     case "no_topic": return "描述裡看不出研究主題，所以這個順序和合不合適無關。請補上主題再搜尋。";
     case "unmatched": return `這裡沒有期刊或研討會列出${topics}，所以沒有計入。請換個說法。`;
     case "not_covered": return `這裡常刊${topics}的期刊和研討會很少。以下當作線索，也請到別處找。`;

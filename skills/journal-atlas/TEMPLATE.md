@@ -343,6 +343,10 @@ raise the experiential score.
 
 *(List any absolute deal-breakers for certain paper types)*
 
+*(When the journal itself says that it does not take a whole subject, whatever the paper does with it, add this line. The ranking reads it and puts the journal after the others on that subject. Give the journal's own words and, after "also", other names for the same thing. An exclusion with a condition ("case studies without theory") stays an ordinary line.)*
+
+*(`- **Subjects not taken:** English as a foreign language (also EFL); translation ([source](URL), read YYYY-MM-DD)`)*
+
 ### Soft Tax
 
 *(Estimated adaptation effort — e.g. "~2 sessions to add cultural framing")*

@@ -451,6 +451,7 @@ def read_answer(raw, text: str = "") -> Reading:
     method = match_method(data["methodology"] or data["methodology_as_written"])
     paper = fit_score.Paper.from_dict({
         "topics": data["topics"] or [],
+        "subjects": data["subject_names"] or [],
         "methodology": method,
         "word_count": data["word_count"],
         "character_count": data["character_count"],

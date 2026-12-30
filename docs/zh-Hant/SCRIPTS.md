@@ -33,7 +33,7 @@ python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords 
   都不如兩個主題都相符。
 - **AI 使用**：`--ai-usage` 可填 `none`（預設）、`editing`（AI 只潤飾作者自己的文字）或
   `drafting`（AI 寫了部分文字）。
-- **請讀 `fit_score.py` 在每本刊物下面印出的內容。** Hard blockers 不計分。費用附註提到
+- **請讀 `fit_score.py` 在每本刊物下面印出的內容。** Hard blockers 不計分，只有一種例外：官方寫明不收論文這個題目的刊物，排在其他同主題刊物之後（用 `--subjects` 以你自己的話寫題目）。費用附註提到
   協議或減免時，請先確認你適用；這些刊物排在符合預算的刊物之後。費用那一行包含條目記載的投稿費與頁面費。篇幅附註會說明
   參考文獻是否不計入字數。
 - **已停刊或不開放投稿的刊物**：`fit_score.py` 會淘汰，另外兩支會略去。要看它們，在

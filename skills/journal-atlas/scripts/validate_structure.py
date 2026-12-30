@@ -147,6 +147,25 @@ def get_template_schema_version(repo_root: Path) -> Optional[str]:
     return match.group(1) if match else None
 
 
+def check_subjects_not_taken(content: str) -> list[str]:
+    """The line moves a venue down the ranking, so it needs a source, its place
+    under Hard Blockers and a form that the scorer reads."""
+    lines = [line for line in content.splitlines() if "subjects not taken" in line.lower()
+             and not line.startswith("|")]
+    if not lines:
+        return []
+    try:
+        read = fit_score.read_subjects_not_taken(content)
+    except ValueError as exc:
+        return [str(exc)]
+    if len(lines) > 1 or not read:
+        return ["'Subjects not taken' must be one line under Hard Blockers: "
+                "- **Subjects not taken:** subject (also other name); subject ([source](URL), read DATE)"]
+    if not re.search(r"\(\[[^\]]+\]\(https?://\S+\), read \d{4}-\d{2}-\d{2}\)$", lines[0].rstrip()):
+        return ["'Subjects not taken' must end with its source: ([source](URL), read DATE)"]
+    return []
+
+
 def validate_file(path: Path, expected_schema: Optional[str]) -> FileResult:
     """Validate a single journal entry file."""
     result = FileResult(path=path)
@@ -183,6 +202,8 @@ def validate_file(path: Path, expected_schema: Optional[str]) -> FileResult:
     for required in REQUIRED_H2_SECTIONS:
         if required not in h2_sections:
             result.errors.append(f"Missing required H2 section: '{required}'")
+
+    result.errors += check_subjects_not_taken(content)
 
     # 2b. Conference-specific H2 (only for conferences/ subtree entries)
     is_conference_entry = "conferences" in path.parts

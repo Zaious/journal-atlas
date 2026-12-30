@@ -202,7 +202,7 @@
 ### Hard Blockers
 
 - The publisher does not permit a work created by generative AI and presented as original human research ([source](https://benjamins.com/content/authors/ai-policy), read 2026-12-22)
-- Papers on Indo-European or Afro-Asiatic languages, language teaching, language learning or translation are outside the scope ([source](https://www.ling.sinica.edu.tw/item/en?code=list&ids=57), read 2026-12-22)
+- **Subjects not taken:** applied linguistics; language teaching (also EFL, ESL, English as a foreign language, English as a second language); language learning; translation; Indo-European languages; Afro-Asiatic languages ([source](https://www.ling.sinica.edu.tw/item/en?code=list&ids=57), read 2026-12-31)
 
 ### Soft Tax
 
@@ -227,3 +227,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the 2021–2025 topic counts were filled from OpenAlex on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |

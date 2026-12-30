@@ -164,6 +164,7 @@ export interface HomeText {
   nothingMatchesHeading: string;
   nothingMatchesNote: string;
   topicReason: { none: string; "no-data": string };
+  notTaken: (subject: string) => string;
   disputedTag: string;
   evidencePct: (pct: number) => string;
   evidencePctTitle: string;
@@ -491,6 +492,7 @@ export const HOME: Record<Lang, HomeText> = {
     nothingMatchesNote:
       "No venue here has topics that match your paper, and the order below does not mean that a topic fits. Add the subject to your description, or name it differently, and search again.",
     topicReason: { none: "Listed topics do not match", "no-data": "No topic data" },
+    notTaken: (subject) => `Says it does not take: ${subject}`,
     disputedTag: "Disputed",
     evidencePct: (pct) => `${pct}% evidence`,
     evidencePctTitle: "Share of the scoring dimensions that had actual data behind them",
@@ -791,6 +793,7 @@ export const HOME: Record<Lang, HomeText> = {
     nothingMatchesHeading: "以下沒有一個對得上你的主題",
     nothingMatchesNote: "沒有找到主題相符的期刊，以下排序不代表主題適合。請在描述中補上主題，或換個說法，再搜尋一次。",
     topicReason: { none: "所列主題對不上", "no-data": "沒有主題資料" },
+    notTaken: (subject) => `官方寫明不收：${subject}`,
     disputedTag: "有爭議（Disputed）",
     evidencePct: (pct) => `證據 ${pct}%`,
     evidencePctTitle: "評分維度中有實際資料支撐的比例",

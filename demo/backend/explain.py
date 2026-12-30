@@ -119,6 +119,11 @@ def reader_warnings(paper: fit_score.Paper, entry: Entry, js: fit_score.JournalS
         out.append({"code": status[0], "text": status[1]})
         handled |= {status[1], fit_score.DORMANT_NOTE}
 
+    if js.not_taken:
+        out.append({"code": "not_taken", "text": f"This venue says that it does not take papers on {js.not_taken}, so it "
+                    "is listed after the others on your subject. If that is only a small part of your paper, read its scope first."})
+        handled.add(fit_score.NOT_TAKEN_NOTE.format(js.not_taken))
+
     fee = fee_warning(paper, entry)
     if fee:
         out.append(fee)
@@ -193,6 +198,7 @@ def _quoted(names: list[str]) -> str:
 def _ranking_text(note: dict) -> str:
     topics = _quoted(note.get("topics", []))
     return {
+        "not_taken": f"Moved down, because they say that they do not take the subject: {'; '.join(note.get('venues', []))}.",
         "no_topic": "Your description names no subject that could be used, so the order says nothing about fit. Add the subject and search again.",
         "unmatched": f"No venue here lists {topics}, so it did not count. Try another word for it.",
         "not_covered": f"Few venues here publish much on {topics}. Take these as leads, and look beyond this list as well.",
@@ -234,6 +240,9 @@ def ranking_notes(paper: fit_score.Paper, results: list[fit_score.JournalScore],
         broad = [topic for topic, found in report.items() if found["venues"] > fit_score.TOO_GENERAL * len(results)]
         if broad and len(results) >= 100:
             notes.append({"code": "general", "topics": broad})
+    refusing = fit_score.moved_down(paper, [js for js in results if not js.eliminated], len(shown))
+    if refusing:
+        notes.append({"code": "not_taken", "venues": [f"{js.name} ({js.not_taken})" for js in refusing]})
     unconfirmed = sum(fit_score.language_unconfirmed(paper, js) for js in shown)
     if unconfirmed:
         notes.append({"code": "language", "count": unconfirmed, "languages": list(paper.manuscript_languages)})
@@ -319,7 +328,8 @@ def fallback_venues(corpus: Corpus, candidates: list[fit_score.JournalScore],
         added = 0
         for fallback, target in corpus.fallback_entries(source) if source else []:
             key = path_key(target.path)
-            if key in taken or key not in survivors or added == per_candidate or len(out) == limit:
+            if (key in taken or key not in survivors or survivors[key].not_taken
+                    or added == per_candidate or len(out) == limit):
                 continue
             taken.add(key)
             added += 1

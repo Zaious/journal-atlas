@@ -230,7 +230,8 @@ About 5 keywords; unclear English is a reason for rejection by the editors ([sou
 
 ### Hard Blockers
 
-- Radiation oncology, dentistry, dental radiology, dental surgery, and technical, basic or translational nuclear medicine ([source](https://www.kjronline.org/index.php?body=Instruction), read 2026-12-25)
+- **Subjects not taken:** radiation oncology; dentistry; dental radiology; dental surgery ([source](https://www.kjronline.org/index.php?body=Instruction), read 2026-12-31)
+- Technical, basic or translational work in nuclear medicine ([source](https://www.kjronline.org/index.php?body=Instruction), read 2026-12-31)
 - Study protocols, with rare exceptions ([source](https://www.kjronline.org/index.php?body=Instruction), read 2026-12-25)
 
 ### Soft Tax
@@ -259,3 +260,4 @@ About 5 keywords; unclear English is a reason for rejection by the editors ([sou
 | Date | Change | By |
 |---|---|---|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from the journal's own pages and four editorials, each cited; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |

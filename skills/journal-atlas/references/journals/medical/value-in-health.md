@@ -220,7 +220,7 @@
 ### Hard Blockers
 
 - Letters to the editor drafted with AI ([source](https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors), read 2026-12-22)
-- Papers on general healthcare financing, health insurance or cost containment, which are outside the scope ([source](https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors), read 2026-12-22)
+- **Subjects not taken:** healthcare financing (also health care financing, health financing); health insurance; cost containment ([source](https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors), read 2026-12-22)
 
 ### Soft Tax
 
@@ -248,3 +248,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |
