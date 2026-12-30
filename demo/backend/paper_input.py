@@ -37,7 +37,7 @@ PAPER_SCHEMA = {
     "properties": {
         "topics": {"type": "array", "items": {"type": "string"}, "description": "3-6 topic strings; prefer exact matches from the provided vocabulary, verbatim"},
         "subject_names": {"type": "array", "items": {"type": "string"}, "description": "1-3 subjects that the text itself names, each by its usual English name (\"philosophy of mind\", \"open science\"). Translate what the text says; do NOT use the list of topic names here, and add no subject that the text does not name."},
-        "refused_subjects": {"type": "array", "items": {"type": "string"}, "description": "Names from the provided list of subjects that some journals refuse, verbatim, for each one that the paper is about or whose learners, patients or material it studies; empty if none. Not a subject that the text only mentions or sets itself apart from."},
+        "refused_subjects": {"type": "object", "properties": {}, "description": "Subjects that some journals refuse. Answer each one: true if the paper is about it, or studies its learners, patients or material, in whatever language the text says so; false if the text only mentions it or sets itself apart from it."},
         "methodology": {"type": ["string", "null"], "description": "The paper's main method, copied verbatim from the provided list of method names. Your own words only if nothing on the list fits; null if the text gives no method."},
         "methodology_as_written": {"type": ["string", "null"], "description": "The method in the author's own words, a short phrase from the text. null if the text gives none."},
         "word_count": {"type": ["integer", "null"], "description": "Length in words. A length in 字 of a manuscript written in English is in words. For a Chinese manuscript whose length is given in characters (字), use character_count instead."},
@@ -217,6 +217,15 @@ def read_multilingual(value):
     return text.lower() if text.lower() in fit_score.MULTILINGUAL_CHOICES else UNREADABLE
 
 
+def read_flags(value):
+    """The names answered with yes. The answer is an object of true and false."""
+    if _nothing(value):
+        return None
+    if not isinstance(value, dict):
+        return UNREADABLE
+    return [name for name, flag in value.items() if read_bool(flag) is True]
+
+
 def read_ai_use(value):
     """One of fit_score.AI_USES. A plain "yes" counts as drafting, as in
     fit_score: the stricter reading is the one that warns."""
@@ -235,7 +244,7 @@ def read_ai_use(value):
 _READERS = {
     "topics": read_list,
     "subject_names": read_list,
-    "refused_subjects": read_list,
+    "refused_subjects": read_flags,
     "methodology": read_text,
     "methodology_as_written": read_text,
     "word_count": read_length,
@@ -271,6 +280,46 @@ def normalise(raw: dict) -> dict:
     if dropped:
         print(f"extraction: dropped unreadable field(s): {', '.join(dropped)}", file=sys.stderr)
     return out
+
+
+# ---------- Subjects that some journals refuse ----------
+
+# How a text may say them, for the model that reads it. A subject without a hint
+# is asked for by its name alone.
+REFUSED_HINTS = {
+    "English as a foreign language": "EFL; 英語作為外語、以英語為外語、非英語國家的英語教學或英語學習者",
+    "modern foreign language education": "外語教育、外語教學",
+    "language teaching": "語言教學", "language learning": "語言學習",
+    "applied linguistics": "應用語言學", "translation": "翻譯、譯本",
+    "bilingual education": "schooling in two languages, not bilingualism at large; 雙語教育",
+    "language policy": "語言政策", "language planning": "語言規劃",
+    "stylistics": "文體學", "forensic linguistics": "司法語言學",
+    "teaching of anthropology": "人類學教學", "corporate governance": "公司治理",
+    "history of political thought": "政治思想史",
+    "radiation oncology": "radiotherapy; 放射腫瘤、放射治療",
+    "dentistry": "牙科", "dental radiology": "牙科影像", "dental surgery": "牙科手術、植牙",
+    "healthcare financing": "醫療財務", "cost containment": "醫療費用控制",
+    "health insurance": "as the subject, not as the source of the data; 健康保險制度、健保給付",
+    "cost-of-illness studies": "疾病成本",
+}
+
+
+def subject_key(name: str) -> str:
+    """The name as a property of a tool's schema, which takes no spaces."""
+    return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")[:64]
+
+
+def schema_with(refused: list[str]) -> dict:
+    """PAPER_SCHEMA with one required yes or no for each refused subject. Asked
+    for a list, the model left out what a Chinese text was plainly about; it
+    cannot leave out a question."""
+    asked = {subject_key(name): {"type": "boolean", "description": f"{name} ({REFUSED_HINTS[name]})" if name in REFUSED_HINTS else name}
+             for name in refused}
+    if not asked:
+        properties = {k: v for k, v in PAPER_SCHEMA["properties"].items() if k != "refused_subjects"}
+        return {**PAPER_SCHEMA, "properties": properties, "required": [k for k in PAPER_SCHEMA["required"] if k != "refused_subjects"]}
+    field_ = {**PAPER_SCHEMA["properties"]["refused_subjects"], "properties": asked, "required": list(asked), "additionalProperties": False}
+    return {**PAPER_SCHEMA, "properties": {**PAPER_SCHEMA["properties"], "refused_subjects": field_}}
 
 
 # ---------- Method names ----------
@@ -392,7 +441,7 @@ class Reading:
     stated: set[str] = field(default_factory=set)  # fields the text gave a value for
     call_topics: list[str] = field(default_factory=list)  # calls.LABELS, lower case
     subject_names: list[str] = field(default_factory=list)  # as the text names them, in English
-    refused_subjects: list[str] = field(default_factory=list)  # the model's choice from the list, unchecked
+    refused_subjects: list[str] = field(default_factory=list)  # subject_key() of each answered with yes
 
     def applied(self) -> list[dict]:
         """Every attribute read from the text that affects the result. `fields`

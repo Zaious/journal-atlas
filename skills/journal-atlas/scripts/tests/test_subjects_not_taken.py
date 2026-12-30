@@ -57,15 +57,23 @@ def test_the_papers_own_words_go_before_the_topic_names_chosen_for_it():
 
 
 @pytest.mark.parametrize("text, found", [
-    ("Students learning English as a foreign language (EFL) wrote essays.", ["English as a foreign language"]),
+    ("Students learning English as a foreign language (EFL) wrote essays.", ["EFL", "English as a foreign language"]),
     ("Unlike work on EFL, we study heritage speakers.", []),              # once is in passing
     ("Translation of novels. Two translations are compared.", ["translation"]),
     ("Translational research needs translational models.", []),
+    ("The translation database and translation data were searched.", []),  # a source
     ("", []),
 ])
 def test_a_text_names_a_refused_subject_when_it_says_it_twice(text, found):
-    refused = fit_score.refused_subjects([{"subjects_not_taken": fit_score.read_subjects_not_taken(section(LINE))}, {}])
-    assert fit_score.subjects_in_text(text, refused) == found
+    assert fit_score.subjects_in_text(text, [{"subjects_not_taken": fit_score.read_subjects_not_taken(section(LINE))}, {}]) == found
+
+
+def test_a_name_that_one_journal_uses_does_not_count_for_another():
+    wide = {"subjects_not_taken": {"language teaching": ["language teaching", "EFL"]}}
+    plain = {"subjects_not_taken": {"language teaching": ["language teaching"]}}
+    found = fit_score.subjects_in_text("EFL corpora: how EFL learners use hedges.", [wide, plain])
+    paper = fit_score.Paper(topics=["x"], subjects=found)
+    assert fit_score.subject_not_taken(paper, wide) == "language teaching" and fit_score.subject_not_taken(paper, plain) is None
 
 
 def placed(name, score, density=60.0, **more):

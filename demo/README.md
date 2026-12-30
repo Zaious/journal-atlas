@@ -184,7 +184,7 @@ same ledger. It counts this app's calls only, and a call the SDK retries after
 a timeout is counted once.
 
 The input of a recommendation is held to a budget. The prompt that writes the
-answer has at most 118,000 characters besides what the visitor wrote
+answer has at most 120,000 characters besides what the visitor wrote
 (`PROMPT_CHARS` in [`backend/trim.py`](backend/trim.py)), and so does a
 follow-up; the one that reads the description has about 41,000.
 `trim.py` says what is left out first and what never is, and

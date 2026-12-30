@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import re
 import sys
 from pathlib import Path
 
@@ -212,7 +213,9 @@ def refused_for(text, **answer):
 
     class Provider:
         async def extract(self, prompt, schema):
-            assert "English as a foreign language\n" in prompt and "refused_subjects" in schema["required"]
+            asked = schema["properties"]["refused_subjects"]
+            assert "refused_subjects" in schema["required"] and set(asked["required"]) == set(asked["properties"])
+            assert "EFL" in asked["properties"]["english_as_a_foreign_language"]["description"]
             return raw
 
     paper = asyncio.run(main.read_paper(Provider(), text)).paper
@@ -225,12 +228,22 @@ ABSTRACT = ("This mixed-methods study examines how university students learning 
 
 @pytest.mark.parametrize("text, answer, said", [
     (ABSTRACT, {}, True),  # the live reading of 2026-12-31, which left the subject out
-    ("這篇研究台灣大學生以英語為外語寫作時，如何回應教師與自動回饋。", {"refused_subjects": ["english as a foreign language"]}, True),
+    ("這篇研究台灣大學生以英語為外語寫作時，如何回應教師與自動回饋。", {"refused_subjects": {"english_as_a_foreign_language": True, "translation": False}}, True),
     ("Unlike work on EFL, this study follows heritage speakers at home.", {}, False),
-    ("A study of heritage speakers at home.", {"refused_subjects": ["heritage languages"]}, False),  # not on the list
+    ("A study of heritage speakers at home.", {"refused_subjects": {"heritage_languages": True}}, False),  # not asked for
 ])
 def test_a_subject_the_reading_left_out_is_found_in_the_text_or_on_the_list(text, answer, said):
     assert refused_for(text, **answer) == ("English as a foreign language" if said else None)
+
+
+def test_every_refused_subject_is_a_question_the_providers_accept():
+    names = main.refused_subjects()
+    schema = main.paper_input.schema_with(names)
+    asked = schema["properties"]["refused_subjects"]["properties"]
+    assert len(asked) == len(names) and all(re.fullmatch(r"[a-z0-9_]{1,64}", key) for key in asked)
+    assert set(main.providers.to_gemini_schema(schema)["properties"]["refused_subjects"]["properties"]) == set(asked)
+    assert set(main.paper_input.REFUSED_HINTS) <= set(names)
+    assert "refused_subjects" not in main.paper_input.schema_with([])["properties"]
 
 
 def test_the_same_search_without_the_subject_keeps_the_venue():

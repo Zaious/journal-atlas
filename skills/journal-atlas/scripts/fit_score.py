@@ -2478,29 +2478,30 @@ def subject_not_taken(paper: "Paper", journal: dict[str, Any]) -> Optional[str]:
 
 
 MENTIONS = 2
+# "Health insurance database" is where the data come from, not the subject.
+SOURCES = {w for name in ("database", "claims", "data", "research database") for w in _words(name)}
 
 
-def refused_subjects(journals: Iterable[dict[str, Any]]) -> dict[str, list[str]]:
-    """Every subject that some venue does not take, with all its names."""
-    out: dict[str, list[str]] = {}
-    for journal in journals:
-        for subject, names in (journal.get("subjects_not_taken") or {}).items():
-            have = out.setdefault(subject, [])
-            have += [n for n in names if n not in have]
-    return out
-
-
-def subjects_in_text(text: str, refused: dict[str, list[str]]) -> list[str]:
-    """The refused subjects that a description or an abstract names at least
-    twice, in any of their names. Once is often said in passing: of 1,416
-    articles in the journals that refuse a subject, 12 name one, and 4 twice."""
+def subjects_in_text(text: str, journals: Iterable[dict[str, Any]]) -> list[str]:
+    """The names of refused subjects in a description or an abstract, when it
+    says one subject at least twice in any of its names. Once is often said in
+    passing: of 1,416 articles in the journals that refuse a subject, 12 name
+    one, and 4 twice. The names found are returned, not the subject: one journal
+    counts EFL as language teaching, and another that refuses language teaching
+    does not say so."""
     words = _words(text)
 
     def mentions(name: str) -> int:
         wanted = _words(name)
-        return sum(words[i:i + len(wanted)] == wanted for i in range(len(words) - len(wanted) + 1)) if wanted else 0
+        ends = (i + len(wanted) for i in range(len(words) - len(wanted) + 1) if words[i:i + len(wanted)] == wanted)
+        return sum(end == len(words) or words[end] not in SOURCES for end in ends) if wanted else 0
 
-    return [subject for subject, names in refused.items() if sum(map(mentions, names)) >= MENTIONS]
+    found: list[str] = []
+    for names in {tuple(names) for journal in journals for names in (journal.get("subjects_not_taken") or {}).values()}:
+        counts = {name: mentions(name) for name in names}
+        if sum(counts.values()) >= MENTIONS:
+            found += [name for name, n in counts.items() if n and name not in found]
+    return sorted(found)
 
 
 def moved_down(paper: "Paper", passing: list["JournalScore"], shown: int) -> list["JournalScore"]:

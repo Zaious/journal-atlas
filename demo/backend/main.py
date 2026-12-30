@@ -328,18 +328,11 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
         "loosely related.\n\nCall labels:\n" + providers.quoted("call_labels", "\n".join(calls.LABELS)) + "\n\n"
         if calls.LABELS else ""
     )
-    refused = refused_subjects()
-    refused_guidance = (
-        "For `refused_subjects`: some journals say that they do not take papers on the subjects "
-        "below. Check the paper against each name and copy every one that it is about, in "
-        "whatever language the text says it.\n\nSubjects:\n" + providers.quoted("refused_subjects", "\n".join(refused)) + "\n\n"
-        if refused else ""
-    )
     return (
         "Extract structured attributes from this paper description for an "
         "academic-journal-matching tool. Do not invent facts not implied by "
         "the text — leave arrays empty / booleans at their conservative "
-        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}{calls_guidance}{refused_guidance}"
+        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}{calls_guidance}"
         + (DIRECTION_RULE if start == "direction" else "") + providers.PAPER_FOLLOWS + providers.quoted("visitor_text", freeform_text)
     )
 
@@ -365,19 +358,19 @@ def direction_topics(reading: Reading) -> list[str]:
     return reading.paper.topics + [name for name in precise if name.casefold() not in have]
 
 
-def refused_subjects() -> dict[str, list[str]]:
-    return fit_score.refused_subjects(e.data for e in the_corpus().entries if e.parsed)
+def refused_subjects() -> list[str]:
+    """Every subject that some venue says it does not take."""
+    return sorted({subject for e in the_corpus().entries if e.parsed for subject in e.data.get("subjects_not_taken") or {}})
 
 
 def with_refused_subjects(reading: Reading, text: str) -> Reading:
     """The reading with the subjects that some venue refuses. Three subject names
     leave some out: a paper on feedback to writers in English as a foreign language
-    was read as "second language writing". So the model is also asked for each
-    refused subject by name, and the text itself is searched for them."""
-    refused = refused_subjects()
-    by_name = {name.casefold(): name for name in refused}
-    found = [by_name[n.casefold()] for n in reading.refused_subjects if n.casefold() in by_name]
-    found += [s for s in fit_score.subjects_in_text(text, refused) if s not in found]
+    was read as "second language writing". So the model answers yes or no for each
+    refused subject, and the text itself is searched for them."""
+    by_key = {paper_input.subject_key(name): name for name in refused_subjects()}
+    found = [by_key[k] for k in reading.refused_subjects if k in by_key]
+    found += [s for s in fit_score.subjects_in_text(text, [e.data for e in the_corpus().entries if e.parsed]) if s not in found]
     if not found:
         return reading
     named = reading.paper.subjects or reading.paper.topics
@@ -386,7 +379,7 @@ def with_refused_subjects(reading: Reading, text: str) -> Reading:
 
 async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper") -> Reading:
     reading = paper_input.read_answer(
-        await provider.extract(_build_extraction_prompt(freeform_text, start), PAPER_SCHEMA), freeform_text)
+        await provider.extract(_build_extraction_prompt(freeform_text, start), paper_input.schema_with(refused_subjects())), freeform_text)
     reading = with_refused_subjects(reading, freeform_text)
     if reading.budget is None and money.says_no_budget(freeform_text):
         budget = money.read_budget(0, None)
