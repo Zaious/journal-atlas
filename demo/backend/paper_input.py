@@ -37,6 +37,7 @@ PAPER_SCHEMA = {
     "properties": {
         "topics": {"type": "array", "items": {"type": "string"}, "description": "3-6 topic strings; prefer exact matches from the provided vocabulary, verbatim"},
         "subject_names": {"type": "array", "items": {"type": "string"}, "description": "1-3 subjects that the text itself names, each by its usual English name (\"philosophy of mind\", \"open science\"). Translate what the text says; do NOT use the list of topic names here, and add no subject that the text does not name."},
+        "refused_subjects": {"type": "array", "items": {"type": "string"}, "description": "Names from the provided list of subjects that some journals refuse, verbatim, for each one that the paper is about or whose learners, patients or material it studies; empty if none. Not a subject that the text only mentions or sets itself apart from."},
         "methodology": {"type": ["string", "null"], "description": "The paper's main method, copied verbatim from the provided list of method names. Your own words only if nothing on the list fits; null if the text gives no method."},
         "methodology_as_written": {"type": ["string", "null"], "description": "The method in the author's own words, a short phrase from the text. null if the text gives none."},
         "word_count": {"type": ["integer", "null"], "description": "Length in words. A length in 字 of a manuscript written in English is in words. For a Chinese manuscript whose length is given in characters (字), use character_count instead."},
@@ -58,7 +59,7 @@ PAPER_SCHEMA = {
     # What rules venues out is asked for by name: left optional, the small model
     # skipped a budget and a length that the text gave.
     "required": ["word_count", "character_count", "budget_amount", "budget_currency", "irb", "venue_type",
-                 "methodology_as_written", "topics", "subject_names", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
+                 "methodology_as_written", "topics", "subject_names", "refused_subjects", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
     "additionalProperties": False,
 }
 
@@ -234,6 +235,7 @@ def read_ai_use(value):
 _READERS = {
     "topics": read_list,
     "subject_names": read_list,
+    "refused_subjects": read_list,
     "methodology": read_text,
     "methodology_as_written": read_text,
     "word_count": read_length,
@@ -390,6 +392,7 @@ class Reading:
     stated: set[str] = field(default_factory=set)  # fields the text gave a value for
     call_topics: list[str] = field(default_factory=list)  # calls.LABELS, lower case
     subject_names: list[str] = field(default_factory=list)  # as the text names them, in English
+    refused_subjects: list[str] = field(default_factory=list)  # the model's choice from the list, unchecked
 
     def applied(self) -> list[dict]:
         """Every attribute read from the text that affects the result. `fields`
@@ -470,4 +473,5 @@ def read_answer(raw, text: str = "") -> Reading:
                    data["methodology_as_written"] or data["methodology"],
                    {k for k, v in data.items() if v is not None},
                    [t.lower() for t in data["call_topics"] or []],
-                   data["subject_names"] or [])
+                   data["subject_names"] or [],
+                   data["refused_subjects"] or [])

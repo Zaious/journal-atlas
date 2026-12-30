@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import sys
 from pathlib import Path
 
@@ -204,6 +205,32 @@ def test_the_page_says_which_venues_were_moved_down_and_the_answer_does_not_get_
     assert any(v.startswith("Language and Education (") for v in note["venues"]) and note["venues"][0] in note["text"]
     assert "Language and Education" not in [js.name for js in found.candidates]
     assert not [js.name for _, js, _, _ in found.fallbacks if js.not_taken]
+
+
+def refused_for(text, **answer):
+    raw = {**COMPLETE, "topics": REFUSED["topics"], "subject_names": ["second language writing", "automated writing feedback"], **answer}
+
+    class Provider:
+        async def extract(self, prompt, schema):
+            assert "English as a foreign language\n" in prompt and "refused_subjects" in schema["required"]
+            return raw
+
+    paper = asyncio.run(main.read_paper(Provider(), text)).paper
+    return fit_score.subject_not_taken(paper, entry_of("language-and-education").data)
+
+
+ABSTRACT = ("This mixed-methods study examines how university students learning English as a foreign language (EFL) in Taiwan "
+            "respond to teacher and automated written feedback on their argumentative essays, in a multilingual classroom.")
+
+
+@pytest.mark.parametrize("text, answer, said", [
+    (ABSTRACT, {}, True),  # the live reading of 2026-12-31, which left the subject out
+    ("這篇研究台灣大學生以英語為外語寫作時，如何回應教師與自動回饋。", {"refused_subjects": ["english as a foreign language"]}, True),
+    ("Unlike work on EFL, this study follows heritage speakers at home.", {}, False),
+    ("A study of heritage speakers at home.", {"refused_subjects": ["heritage languages"]}, False),  # not on the list
+])
+def test_a_subject_the_reading_left_out_is_found_in_the_text_or_on_the_list(text, answer, said):
+    assert refused_for(text, **answer) == ("English as a foreign language" if said else None)
 
 
 def test_the_same_search_without_the_subject_keeps_the_venue():
