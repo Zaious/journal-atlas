@@ -91,7 +91,7 @@ SciRev 回傳 0 篇評論` 是一個正確的輸出。中文來源（小木虫�
 
 它做得到的：拿真實限制去排真實刊物、給出每個主題的實際文章計數、告訴你每個分數
 背後有多少證據、以及說「我沒有這方面的資料」。它做不到的：涵蓋學界的大部分、對
-<!--n:total-->928<!--/n--> 筆裡的多數講出任何可信的審稿文化（當時沒有一筆含有第一手報告；現在有 <!--n:first_hand-->11<!--/n--> 筆），
+<!--n:total-->980<!--/n--> 筆裡的多數講出任何可信的審稿文化（當時沒有一筆含有第一手報告；現在有 <!--n:first_hand-->11<!--/n--> 筆），
 或取代一位真的在那裡發表過的同行。數字見[涵蓋範圍與收錄現況](../../README.zh-Hant.md#%e6%b6%b5%e8%93%8b%e7%af%84%e5%9c%8d%e8%88%87%e6%94%b6%e9%8c%84%e7%8f%be%e6%b3%81)，
 「做完」長什麼樣見 [PROJECT_COMPLETION.md](../status/PROJECT_COMPLETION.md)。
 
@@ -140,6 +140,7 @@ pull request。每一個 PR 都由另一個 AI agent 審查，對照來源，也
 | 12-25 | 24 本醫學期刊。要收哪些期刊，參考了 [MedSci Skills](https://github.com/Aperivue/medsci-skills)（MIT）的期刊檔案；條目內容出自各筆所附的頁面 | 917 |
 | 12-25 | 網站與後端程式（`demo/`）和 scripts 一樣改採 MIT 授權；條目仍採 CC BY-SA 4.0 | 917 |
 | 12-30 | 加入第四份研討會日期清單 [Venue Radar](https://github.com/gon-uri/venue-radar)（CC BY 4.0）：徵稿多 34 場研討會，並為 7 個原本沒有錄取率的研討會補上錄取率（[說明](../../data/calls-for-papers/CONFERENCE-LISTS.zh-Hant.md)） | 928 |
+| 12-30 | 45 本應用語言學、語言教學與語言障礙期刊，以及新領域「環境」7 本。要收哪些期刊，參考了 [applied-linguistics-paper-writing](https://github.com/11station/applied-linguistics-paper-writing) 與 [env-journal-review](https://github.com/Mudi12138/env-journal-review)（都是 MIT）的清單；條目內容出自各筆所附的頁面 | 980 |
 
 新條目的寫法和以前一樣：AI 讀各刊自己的頁面並附上來源，查不到就留白。沒有人逐筆核對過。
 這樣整理出來的事實有多少是錯的，用抽查量過：

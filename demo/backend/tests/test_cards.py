@@ -95,7 +95,7 @@ def test_a_card_says_when_matching_part_of_the_topics_moved_it_back(js, earlier,
 
 def test_the_reason_reaches_the_card_of_a_real_search(monkeypatch):
     topics = ["Artificial Intelligence in Education", "Educational Technology and Pedagogy"]
-    monkeypatch.setattr(main, "TOP_N_SCREEN", 20)  # a new entry must not push the example off the list
+    monkeypatch.setattr(main, "TOP_N_SCREEN", 40)  # a new entry must not push the example off the list
     got = list(cards(monkeypatch, Fake({**COMPLETE, "topics": topics, "budget_amount": 0})).values())
     assert all(isinstance(c["partial_topics"], bool) for c in got)
     # Out of the order of the scores, with the same fee answer: the card has to say why.

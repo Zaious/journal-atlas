@@ -85,6 +85,7 @@ const AREA_OF_FIELD: Record<string, Area> = {
   medical: "biomed",
   biology: "biomed",
   physics: "engineering",
+  environment: "engineering",
   hci: "hci",
   ml: "computing",
   nlp: "computing",

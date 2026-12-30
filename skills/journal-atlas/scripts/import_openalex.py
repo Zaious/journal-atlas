@@ -463,7 +463,7 @@ def main() -> int:
                  "multidisciplinary", "medical", "biology", "physics",
                  "philosophy", "education", "ai-society", "economics", "management",
                  "library-science", "communication", "sociology", "anthropology",
-                 "political-science", "linguistics", "game-studies",
+                 "political-science", "linguistics", "game-studies", "environment",
                  "conferences/hci", "conferences/ml", "conferences/nlp",
                  "conferences/data-mining"],
         help="Field directory under references/journals/",

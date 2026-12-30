@@ -33,6 +33,7 @@ const FIELD_ZH: Record<string, string> = {
   "ai-society": "AI 與社會",
   economics: "經濟學",
   "game-studies": "遊戲研究",
+  environment: "環境與永續",
   management: "組織與管理",
   "library-science": "圖書資訊學",
   "political-science": "政治學",
@@ -43,7 +44,8 @@ const FIELD_ZH: Record<string, string> = {
 };
 
 const ABSENT_ZH: Record<string, string> = {
-  "Chemistry, the earth sciences, and mathematics beyond mathematics education": "化學、地球科學，以及數學教育以外的數學",
+  "Chemistry, and mathematics beyond mathematics education": "化學，以及數學教育以外的數學",
+  "The earth sciences beyond one geoscience journal": "地球科學（只有一本地球科學期刊）",
   "Law beyond one law-and-technology journal": "法學（只有一本法律與科技期刊）",
   "Engineering beyond robotics and industrial engineering": "機器人與工業工程以外的工程領域",
 };

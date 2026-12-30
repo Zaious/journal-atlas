@@ -92,7 +92,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | Publisher-wide: a preprint is not treated as prior publication ([source](https://www.cambridge.org/core/services/publishing-ethics/preprint-policy-journals), read 2026-12-22) |
+| Pre-submission | Yes | Publisher-wide: a preprint is not treated as prior publication ([source](https://www.cambridge.org/core/services/open-research/preprint-policy), read 2026-12-30) |
 | Under review | Yes | Publisher-wide: any version of the preprint or manuscript under review may be shared at any time; the policy warns that sharing during review may compromise anonymity ([source](https://www.cambridge.org/core/services/open-access-policies/open-access-journals/green-open-access-policy-for-journals), read 2026-12-22) |
 | Post-acceptance (AAM) | Yes, no embargo | Publisher-wide: the accepted manuscript may be shared in any repository at any time ([source](https://www.cambridge.org/core/services/open-access-policies/open-access-journals/green-open-access-policy-for-journals), read 2026-12-22) |
 | Version of Record | Yes | Open access articles can be read and redistributed by anyone under their Creative Commons licence ([source](https://www.cambridge.org/core/journals/language-variation-and-change/information/journal-policies/open-access-options), read 2026-12-22) |
@@ -233,3 +233,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
+| 2026-12-30 | The link to the publisher's preprint policy now goes to the page's new address. | @Zaious (AI-assisted) |
