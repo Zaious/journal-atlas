@@ -14,7 +14,11 @@ that matter when you read a recommendation:
   first; a few leading journals each in marketing, accounting, strategy, finance and tourism, and little below them.
 - **Communication: <!--n:entries_communication-->25<!--/n-->.** Good first answers, few alternatives after a rejection.
 - **Economics: <!--n:entries_economics-->34<!--/n-->.** General and field journals at the top of the ranking, with five in finance; few mid-tier ones.
-- **Game studies: <!--n:entries_game_studies-->6<!--/n-->. Sociology: <!--n:entries_sociology-->24<!--/n-->. Political science: <!--n:entries_political_science-->26<!--/n-->. Linguistics: <!--n:entries_linguistics-->35<!--/n-->.
+- **Linguistics: <!--n:entries_linguistics-->80<!--/n-->.** Applied linguistics, language teaching and assessment, bilingualism and
+  language disorders have the most; general and theoretical linguistics have a few leading journals.
+- **Environment: <!--n:entries_environment-->7<!--/n-->.** New in December 2026: water, climate and sustainability journals at the top of the
+  ranking, and nothing below them.
+- **Game studies: <!--n:entries_game_studies-->6<!--/n-->. Sociology: <!--n:entries_sociology-->24<!--/n-->. Political science: <!--n:entries_political_science-->26<!--/n-->.
   Anthropology: <!--n:entries_anthropology-->26<!--/n-->**, mostly general journals; anthropology has three medical ones
   and no visual anthropology journal.
 
@@ -25,7 +29,7 @@ journals each in a few other specialties, and physics has
 <!--n:entries_physics-->3<!--/n-->. A handful of entries cannot say what a field's mid-tier looks like, and a
 recommendation drawn from them is a lead to check, not a ranking.
 
-Still at **zero**: **chemistry, the earth sciences, and mathematics beyond mathematics education**, law
+Still at **zero**: **chemistry, the earth sciences (apart from *Nature Geoscience*), and mathematics beyond mathematics education**, law
 (apart from two journals on law and technology), and engineering outside robotics
 and industrial engineering. **Software engineering is at zero too**: no journal and
 no conference of that field has an entry. A few entries list it as a side topic, such
@@ -61,7 +65,7 @@ Measured 2026-12-30 with `python skills/journal-atlas/scripts/coverage_by_tier.p
   2026-12-30, when the list of papers a venue suits stopped counting unless it names the paper's topic
   ([why](status/SCORING_2026-12-30.md)). Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->805<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->857<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See

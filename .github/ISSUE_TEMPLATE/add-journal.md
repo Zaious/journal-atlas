@@ -14,8 +14,8 @@ labels: enhancement
 
 <!-- Which directory should it go in?
      ai-society / anthropology / biology / cognitive-science / communication /
-     economics / education / game-studies / hci / library-science / linguistics /
-     management / medical / multidisciplinary / philosophy / physics /
+     economics / education / environment / game-studies / hci / library-science /
+     linguistics / management / medical / multidisciplinary / philosophy / physics /
      political-science / psychology / qualitative-methods / sociology /
      conferences / none of these -->
 

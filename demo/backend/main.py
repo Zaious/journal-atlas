@@ -1278,6 +1278,7 @@ FIELD_LABELS = {
     "political-science": "Political science",
     "linguistics": "Linguistics",
     "game-studies": "Game studies",
+    "environment": "Environment and sustainability",
     "cognitive-science": "Cognitive science",
     "biology": "Biology",
     "conferences/hci": "HCI conferences",
@@ -1299,11 +1300,12 @@ FIELD_LABELS = {
 # (ABSENT_ZH in locales/home.tsx); tests/test_coverage.py checks both.
 ABSENT = {
     # the name shown: words that would be in the directory's name if it had one
-    "Chemistry, the earth sciences, and mathematics beyond mathematics education": ("chemistry", "mathematics", "earth", "geoscience", "geology"),
+    "Chemistry, and mathematics beyond mathematics education": ("chemistry", "mathematics"),
+    "The earth sciences beyond one geoscience journal": ("earth", "geoscience", "geology"),
     "Law beyond one law-and-technology journal": ("law", "legal"),
     "Engineering beyond robotics and industrial engineering": ("engineering",),
 }
-ABSENT_CHECKED = "2026-12-22"
+ABSENT_CHECKED = "2026-12-30"
 
 
 def compute_coverage() -> dict:

@@ -19,10 +19,11 @@ HOME_LOCALE = Path(__file__).resolve().parents[2] / "frontend" / "src" / "locale
 def test_absent_fields_in_the_agreed_order():
     body = main.compute_coverage()
     assert body["absent"] == [
-        "Chemistry, the earth sciences, and mathematics beyond mathematics education",
+        "Chemistry, and mathematics beyond mathematics education",
+        "The earth sciences beyond one geoscience journal",
         "Law beyond one law-and-technology journal",
         "Engineering beyond robotics and industrial engineering"]
-    assert body["absent_checked"] == "2026-12-22"
+    assert body["absent_checked"] == "2026-12-30"
 
 
 def test_no_absent_field_has_a_folder_with_entries():
