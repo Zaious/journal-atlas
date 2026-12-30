@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-21. OpenAlex holds 69 of the 72 research articles of 2021–2025, so the counts understate the journal's output; they cover every year it holds.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4306550164,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 102.
 
-### Top Topics (all years OpenAlex holds)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| News Media Framing and Political Communication | 222 |
-| Journalism and Media Studies | 193 |
-| Media, Journalism, and Communication History | 68 |
-| Media and Digital Communication | 49 |
-| Media Influence and Politics | 42 |
-| Mediatization and Communication for Social Change | 26 |
-| Media Discourse and Social  Analysis | 25 |
-| Gender, Feminism, and Media | 21 |
-| Media, Gender, and Advertising | 15 |
-| Cinema and Media Studies | 14 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 15 | 15 of 102 |
+| Journalism and Media Studies | 9 | 9 of 102 |
+| Media and Digital Communication | 9 | 9 of 102 |
+| Gender, Feminism, and Media | 5 | 5 of 102 |
+| Cinema and Media Studies | 3 | 3 of 102 |
+| Ethics and Social Impacts of AI | 3 | 3 of 102 |
+| Music History and Culture | 3 | 3 of 102 |
+| Misinformation and Its Impacts | 3 | 3 of 102 |
+| Asian Culture and Media Studies | 3 | 3 of 102 |
+| Media, Journalism, and Communication History | 3 | 3 of 102 |
 
 ### Orientation
 
@@ -236,3 +236,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

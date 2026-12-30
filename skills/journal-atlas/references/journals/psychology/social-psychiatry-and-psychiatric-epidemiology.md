@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0933-7954,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 983.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mental Health Treatment and Access | 1677 |
-| Schizophrenia research and treatment | 1359 |
-| Child and Adolescent Psychosocial and Emotional Development | 691 |
-| Suicide and Self-Harm Studies | 631 |
-| Health disparities and outcomes | 518 |
-| Family Caregiving in Mental Illness | 497 |
-| Migration, Health and Trauma | 377 |
-| Psychiatric care and mental health services | 367 |
-| Healthcare Decision-Making and Restraints | 330 |
-| Posttraumatic Stress Disorder Research | 324 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Mental Health Treatment and Access | 112 | 112 of 983 |
+| Suicide and Self-Harm Studies | 89 | 89 of 983 |
+| Schizophrenia research and treatment | 82 | 82 of 983 |
+| COVID-19 and Mental Health | 81 | 81 of 983 |
+| Health disparities and outcomes | 47 | 47 of 983 |
+| Migration, Health and Trauma | 39 | 39 of 983 |
+| LGBTQ Health, Identity, and Policy | 35 | 35 of 983 |
+| Maternal Mental Health During Pregnancy and Postpartum | 32 | 32 of 983 |
+| Substance Abuse Treatment and Outcomes | 27 | 27 of 983 |
+| Posttraumatic Stress Disorder Research | 24 | 24 of 983 |
 
 ### Orientation
 
@@ -264,3 +264,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,990 to USD 4,590; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

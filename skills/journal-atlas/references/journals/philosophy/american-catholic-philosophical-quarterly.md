@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1051-3558,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 165.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Medieval Philosophy and Theology | 407 |
-| Theology and Philosophy of Evil | 310 |
-| Classical Philosophy and Thought | 178 |
-| Medieval and Classical Philosophy | 172 |
-| Phenomenology and Existential Philosophy | 136 |
-| Historical Philosophy and Science | 121 |
-| Philosophy, Ethics, and Existentialism | 106 |
-| Karl Barth and Christian Theology | 100 |
-| Philosophical Ethics and Theory | 97 |
-| Augustinian Studies and Theology | 71 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Medieval Philosophy and Theology | 71 | 71 of 165 |
+| Phenomenology and Existential Philosophy | 16 | 16 of 165 |
+| Philosophical Ethics and Theory | 14 | 14 of 165 |
+| Catholicism and Religious Studies | 10 | 10 of 165 |
+| Historical Economic and Legal Thought | 6 | 6 of 165 |
+| Ethics and bioethics in healthcare | 5 | 5 of 165 |
+| Classical Philosophy and Thought | 4 | 4 of 165 |
+| Epistemology, Ethics, and Metaphysics | 4 | 4 of 165 |
+| Karl Barth and Christian Theology | 4 | 4 of 165 |
+| Animal Law and Welfare | 4 | 4 of 165 |
 
 ### Orientation
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI leniency set to 1, the score for a ban on generative AI in the manuscript. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

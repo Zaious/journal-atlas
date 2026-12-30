@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1995-8692,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 197.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Gaze Tracking and Assistive Technology | 253 |
-| Visual perception and processing mechanisms | 177 |
-| Visual Attention and Saliency Detection | 107 |
-| Glaucoma and retinal disorders | 70 |
-| Neural and Behavioral Psychology Studies | 64 |
-| Reading and Literacy Development | 57 |
-| Visual and Cognitive Learning Processes | 55 |
-| Multisensory perception and integration | 44 |
-| Ophthalmology and Visual Impairment Studies | 43 |
-| Human-Automation Interaction and Safety | 40 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Gaze Tracking and Assistive Technology | 64 | 64 of 197 |
+| Reading and Literacy Development | 24 | 24 of 197 |
+| Aesthetic Perception and Analysis | 11 | 11 of 197 |
+| Visual perception and processing mechanisms | 10 | 10 of 197 |
+| Human-Automation Interaction and Safety | 10 | 10 of 197 |
+| Ophthalmology and Visual Impairment Studies | 5 | 5 of 197 |
+| Visual Attention and Saliency Detection | 5 | 5 of 197 |
+| Neuroscience and Music Perception | 4 | 4 of 197 |
+| Ergonomics and Musculoskeletal Disorders | 4 | 4 of 197 |
+| Decision-Making and Behavioral Economics | 3 | 3 of 197 |
 
 ### Orientation
 
@@ -266,3 +266,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; publisher and home page corrected to MDPI. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 13 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

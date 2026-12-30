@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0014-7370,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 554.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Attachment and Relationship Dynamics | 1177 |
-| Counseling, Therapy, and Family Dynamics | 976 |
-| Child and Adolescent Psychosocial and Emotional Development | 801 |
-| Psychotherapy Techniques and Applications | 596 |
-| Family Dynamics and Relationships | 532 |
-| Family and Disability Support Research | 350 |
-| Family Support in Illness | 251 |
-| Child Therapy and Development | 249 |
-| Counseling Practices and Supervision | 228 |
-| Intergenerational Family Dynamics and Caregiving | 228 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Counseling, Therapy, and Family Dynamics | 73 | 73 of 554 |
+| Attachment and Relationship Dynamics | 69 | 69 of 554 |
+| Child and Adolescent Psychosocial and Emotional Development | 50 | 50 of 554 |
+| Family Dynamics and Relationships | 49 | 49 of 554 |
+| LGBTQ Health, Identity, and Policy | 25 | 25 of 554 |
+| Racial and Ethnic Identity Research | 22 | 22 of 554 |
+| COVID-19 and Mental Health | 18 | 18 of 554 |
+| Psychotherapy Techniques and Applications | 18 | 18 of 554 |
+| Intimate Partner and Family Violence | 11 | 11 of 554 |
+| Child Abuse and Trauma | 10 | 10 of 554 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

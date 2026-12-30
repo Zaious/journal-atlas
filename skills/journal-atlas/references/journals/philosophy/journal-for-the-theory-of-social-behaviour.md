@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0021-8308,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 174.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Social Representations and Identity | 326 |
-| Critical Realism in Sociology | 229 |
-| Cultural Differences and Values | 204 |
-| Cultural Capital and Social Class | 200 |
-| Contemporary Sociological Theory and Practice | 142 |
-| Language, Discourse, Communication Strategies | 107 |
-| Emotions and Moral Behavior | 90 |
-| Academic and Historical Perspectives in Psychology | 87 |
-| Philosophy of Biology and Scientific Explanation | 81 |
-| Community Health and Development | 80 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Critical Realism in Sociology | 37 | 37 of 174 |
+| Contemporary Sociological Theory and Practice | 13 | 13 of 174 |
+| Social Representations and Identity | 7 | 7 of 174 |
+| Academic and Historical Perspectives in Psychology | 7 | 7 of 174 |
+| Cultural Capital and Social Class | 6 | 6 of 174 |
+| Emile Durkheim and Sociology | 5 | 5 of 174 |
+| Social and Intergroup Psychology | 4 | 4 of 174 |
+| Language, Discourse, Communication Strategies | 4 | 4 of 174 |
+| Management and Organizational Studies | 3 | 3 of 174 |
+| Philosophy of Biology and Scientific Explanation | 3 | 3 of 174 |
 
 ### Orientation
 
@@ -256,3 +256,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

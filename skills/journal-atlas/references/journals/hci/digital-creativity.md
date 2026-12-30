@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1462-6268,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 107.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Human-Technology Interaction | 145 |
-| Digital Games and Media | 101 |
-| Art, Technology, and Culture | 69 |
-| Design Education and Practice | 68 |
-| Music Technology and Sound Studies | 61 |
-| Virtual Reality Applications and Impacts | 57 |
-| Museums and Cultural Heritage | 53 |
-| Creativity in Education and Neuroscience | 49 |
-| Architecture and Computational Design | 47 |
-| Interactive and Immersive Displays | 44 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Art, Technology, and Culture | 17 | 17 of 107 |
+| Innovative Human-Technology Interaction | 10 | 10 of 107 |
+| Virtual Reality Applications and Impacts | 9 | 9 of 107 |
+| Architecture and Computational Design | 7 | 7 of 107 |
+| Digital Games and Media | 6 | 6 of 107 |
+| Music Technology and Sound Studies | 6 | 6 of 107 |
+| Museums and Cultural Heritage | 4 | 4 of 107 |
+| Creativity in Education and Neuroscience | 3 | 3 of 107 |
+| Blockchain Technology Applications and Security | 2 | 2 of 107 |
+| Design Education and Practice | 2 | 2 of 107 |
 
 ### Orientation
 
@@ -276,3 +276,4 @@
 | 2026-12-25 | AI rule: the reason for the leniency number is worded as in the other entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

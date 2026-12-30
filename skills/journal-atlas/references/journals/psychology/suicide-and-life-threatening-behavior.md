@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0363-0234,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 512.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Suicide and Self-Harm Studies | 2397 |
-| Child and Adolescent Psychosocial and Emotional Development | 496 |
-| Mental Health Treatment and Access | 434 |
-| Homicide, Infanticide, and Child Abuse | 318 |
-| Gun Ownership and Violence Research | 303 |
-| Grief, Bereavement, and Mental Health | 239 |
-| Posttraumatic Stress Disorder Research | 189 |
-| Psychosomatic Disorders and Their Treatments | 162 |
-| Mental Health via Writing | 136 |
-| Death Anxiety and Social Exclusion | 120 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Suicide and Self-Harm Studies | 433 | 433 of 512 |
+| Gun Ownership and Violence Research | 24 | 24 of 512 |
+| LGBTQ Health, Identity, and Policy | 15 | 15 of 512 |
+| Grief, Bereavement, and Mental Health | 7 | 7 of 512 |
+| Personality Disorders and Psychopathology | 4 | 4 of 512 |
+| Mental Health via Writing | 4 | 4 of 512 |
+| Eating Disorders and Behaviors | 3 | 3 of 512 |
+| Schizophrenia research and treatment | 2 | 2 of 512 |
+| Mental Health Treatment and Access | 2 | 2 of 512 |
+| Maternal Mental Health During Pregnancy and Postpartum | 2 | 2 of 512 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,350 to USD 4,070; open access model filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page; word and abstract limits filled. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; a call without a known deadline no longer shown as open; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0003-066X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 908.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Academic and Historical Perspectives in Psychology | 4966 |
-| Counseling Practices and Supervision | 2617 |
-| Psychotherapy Techniques and Applications | 815 |
-| Educational and Psychological Assessments | 797 |
-| Child and Adolescent Psychosocial and Emotional Development | 598 |
-| Psychological Testing and Assessment | 536 |
-| Cognitive Abilities and Testing | 506 |
-| Occupational and Professional Licensing Regulation | 490 |
-| Behavioral and Psychological Studies | 424 |
-| Academic Writing and Publishing | 423 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Academic and Historical Perspectives in Psychology | 122 | 122 of 908 |
+| Racial and Ethnic Identity Research | 61 | 61 of 908 |
+| Psychology Research and Bibliometrics | 57 | 57 of 908 |
+| Counseling Practices and Supervision | 35 | 35 of 908 |
+| Social and Intergroup Psychology | 31 | 31 of 908 |
+| Indigenous Health, Education, and Rights | 21 | 21 of 908 |
+| Psychotherapy Techniques and Applications | 20 | 20 of 908 |
+| Child Abuse and Trauma | 19 | 19 of 908 |
+| Cultural Differences and Values | 18 | 18 of 908 |
+| Child and Adolescent Psychosocial and Emotional Development | 16 | 16 of 908 |
 
 ### Orientation
 
@@ -281,3 +281,4 @@
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

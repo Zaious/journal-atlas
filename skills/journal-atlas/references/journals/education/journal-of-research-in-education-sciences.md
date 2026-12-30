@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-21. OpenAlex holds 52 of the 170 research articles of 2021–2025, none from 2023–2024, so the counts understate the journal's output; they cover every year it holds.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2738318526,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 63.
 
-### Top Topics (all years OpenAlex holds)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Teacher Education and Leadership Studies | 64 |
-| Education, Achievement, and Giftedness | 42 |
-| Science Education and Pedagogy | 41 |
-| Higher Education Governance and Development | 25 |
-| Career Development and Diversity | 24 |
-| Creativity in Education and Neuroscience | 24 |
-| Mathematics Education and Teaching Techniques | 22 |
-| Early Childhood Education and Development | 21 |
-| Mathematics Education and Pedagogy | 21 |
-| School Choice and Performance | 20 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Teacher Education and Leadership Studies | 8 | 8 of 63 |
+| Higher Education Governance and Development | 7 | 7 of 63 |
+| Aging and Gerontology Research | 5 | 5 of 63 |
+| Smoking Behavior and Cessation | 3 | 3 of 63 |
+| Science Education and Pedagogy | 2 | 2 of 63 |
+| Impact of Technology on Adolescents | 2 | 2 of 63 |
+| Education, Achievement, and Giftedness | 2 | 2 of 63 |
+| Creativity in Education and Neuroscience | 2 | 2 of 63 |
+| Perfectionism, Procrastination, Anxiety Studies | 2 | 2 of 63 |
+| Teacher Education and Assessments | 2 | 2 of 63 |
 
 ### Orientation
 
@@ -229,3 +229,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

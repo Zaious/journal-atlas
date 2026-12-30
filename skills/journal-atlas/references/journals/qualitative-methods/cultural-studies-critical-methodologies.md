@@ -122,23 +122,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis, retrieved 2026-05 (not refreshed on 2026-11-23: OpenAlex was over its free daily budget).
-> **Caution found on 2026-11-23:** the counts below are OpenAlex topic-assignment counts (one work can carry several topics). They sum to 875, far more than the 314 journal-article records Crossref lists for 2021-2026, so they are not article counts. Read them as a relative ranking only.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1532-7086,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 265.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Posthumanist Ethics and Activism | 167 |
-| Critical Race Theory in Education | 108 |
-| Qualitative Research Methods and Ethics | 106 |
-| Participatory Visual Research Methods | 91 |
-| Rhetoric and Communication Studies | 89 |
-| Gender, Feminism, and Media | 69 |
-| Race, History, and American Society | 67 |
-| Theatre and Performance Studies | 64 |
-| Geographies of human-animal interactions | 64 |
-| Educator Training and Historical Pedagogy | 50 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Posthumanist Ethics and Activism | 46 | 46 of 265 |
+| Qualitative Research Methods and Ethics | 27 | 27 of 265 |
+| Critical Race Theory in Education | 22 | 22 of 265 |
+| Artistic and Creative Research | 11 | 11 of 265 |
+| Arts and Performance Studies | 10 | 10 of 265 |
+| Participatory Visual Research Methods | 9 | 9 of 265 |
+| Decolonial Thought and Epistemologies | 8 | 8 of 265 |
+| Autobiographical and Biographical Writing | 6 | 6 of 265 |
+| Reproductive Health and Contraception | 5 | 5 of 265 |
+| Feminist Theory and Gender Studies | 5 | 5 of 265 |
 
 *(The 2026-05 entry also noted 41+ autoethnography-themed articles 2022-2025 from an OpenAlex filter. Crossref cross-check 2026-11-23: "autoethnograph" appears in the title or abstract of 69 of 311 journal articles with abstracts, 2021-2026, 22.2%.)*
 
@@ -343,3 +342,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

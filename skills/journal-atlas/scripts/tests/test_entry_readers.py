@@ -291,6 +291,21 @@ def test_ethnography_does_not_take_the_autoethnography_row():
     assert fit_score.methodology_level(scores, "autoethnography") == 2
 
 
+def test_topic_counts_do_not_exceed_the_articles():
+    """An article counts once, under its primary topic, so the rows of a table that
+    gives a total cannot add up to more. A table made by hand may, if it says so."""
+    over = []
+    for path in FILES:
+        section = path.read_text(encoding="utf-8").partition("## Subject Density")[2]
+        section = re.split("### (?!Top Topics)", section)[0]
+        counts = [(int(a.replace(",", "")), int(b.replace(",", "")))
+                  for a, b in re.findall(r"\|\s*([\d,]+) of ([\d,]+)", section)]
+        if counts and "can count under more than one topic" not in section:
+            if sum(a for a, _ in counts) > 1.005 * max(b for _, b in counts):
+                over.append(path.stem)
+    assert over == []
+
+
 def test_topics_match_whole_words():
     assert fit_score.topics_overlap("AI", "Ethics and Social Impacts of AI")
     assert not fit_score.topics_overlap("AI", "Supply Chain Management")

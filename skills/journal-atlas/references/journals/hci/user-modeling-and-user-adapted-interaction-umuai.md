@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0924-1868,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 143.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Recommender Systems and Techniques | 193 |
-| Intelligent Tutoring Systems and Adaptive Learning | 100 |
-| Speech and dialogue systems | 62 |
-| Innovative Teaching and Learning Methods | 57 |
-| Topic Modeling | 56 |
-| AI-based Problem Solving and Planning | 53 |
-| Online Learning and Analytics | 50 |
-| Advanced Bandit Algorithms Research | 46 |
-| Context-Aware Activity Recognition Systems | 41 |
-| Semantic Web and Ontologies | 37 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Recommender Systems and Techniques | 68 | 68 of 143 |
+| Intelligent Tutoring Systems and Adaptive Learning | 14 | 14 of 143 |
+| Social Robot Interaction and HRI | 13 | 13 of 143 |
+| Educational Games and Gamification | 5 | 5 of 143 |
+| Mobile Health and mHealth Applications | 4 | 4 of 143 |
+| Privacy, Security, and Data Protection | 3 | 3 of 143 |
+| Gaze Tracking and Assistive Technology | 3 | 3 of 143 |
+| Human-Automation Interaction and Safety | 2 | 2 of 143 |
+| Emotion and Mood Recognition | 2 | 2 of 143 |
+| Innovative Human-Technology Interaction | 2 | 2 of 143 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open with a closing date. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

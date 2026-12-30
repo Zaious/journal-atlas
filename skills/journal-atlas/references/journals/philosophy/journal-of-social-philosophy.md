@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0047-2786,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 203.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Political Philosophy and Ethics | 831 |
-| Feminist Epistemology and Gender Studies | 151 |
-| Philosophical Ethics and Theory | 143 |
-| Epistemology, Ethics, and Metaphysics | 104 |
-| Critical Theory and Philosophy | 98 |
-| War, Ethics, and Justification | 97 |
-| Free Will and Agency | 91 |
-| Psychology of Moral and Emotional Judgment | 90 |
-| Religion and Society Interactions | 86 |
-| American Constitutional Law and Politics | 86 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Political Philosophy and Ethics | 65 | 65 of 203 |
+| Philosophical Ethics and Theory | 33 | 33 of 203 |
+| Feminist Epistemology and Gender Studies | 18 | 18 of 203 |
+| Critical Theory and Philosophy | 5 | 5 of 203 |
+| Political Theory and Democracy | 5 | 5 of 203 |
+| Animal Law and Welfare | 5 | 5 of 203 |
+| Epistemology, Ethics, and Metaphysics | 3 | 3 of 203 |
+| Environmental Philosophy and Ethics | 3 | 3 of 203 |
+| International Law and Human Rights | 2 | 2 of 203 |
+| Ethics and Social Impacts of AI | 2 | 2 of 203 |
 
 ### Orientation
 
@@ -251,3 +251,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

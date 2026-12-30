@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1386-2820,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 265.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 506 |
-| Political Philosophy and Ethics | 474 |
-| Free Will and Agency | 403 |
-| Psychology of Moral and Emotional Judgment | 305 |
-| Epistemology, Ethics, and Metaphysics | 258 |
-| War, Ethics, and Justification | 213 |
-| Ethics in medical practice | 200 |
-| Emotions and Moral Behavior | 81 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 69 |
-| Philosophy and Theoretical Science | 60 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 126 | 126 of 265 |
+| Political Philosophy and Ethics | 50 | 50 of 265 |
+| Feminist Epistemology and Gender Studies | 7 | 7 of 265 |
+| Epistemology, Ethics, and Metaphysics | 6 | 6 of 265 |
+| Values and Moral Education | 6 | 6 of 265 |
+| Neuroethics, Human Enhancement, Biomedical Innovations | 5 | 5 of 265 |
+| Ethics and bioethics in healthcare | 5 | 5 of 265 |
+| African cultural and philosophical studies | 4 | 4 of 265 |
+| Ethics in Clinical Research | 3 | 3 of 265 |
+| Ethics and Social Impacts of AI | 3 | 3 of 265 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

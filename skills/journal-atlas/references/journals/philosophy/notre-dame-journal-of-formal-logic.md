@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0029-4527,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 136.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Logic, Reasoning, and Knowledge | 912 |
-| Advanced Algebra and Logic | 797 |
-| Computability, Logic, AI Algorithms | 515 |
-| Logic, programming, and type systems | 460 |
-| Advanced Topology and Set Theory | 392 |
-| Philosophy and Theoretical Science | 279 |
-| Semantic Web and Ontologies | 212 |
-| semigroups and automata theory | 180 |
-| History and Theory of Mathematics | 126 |
-| Mathematical and Theoretical Analysis | 124 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Advanced Topology and Set Theory | 61 | 61 of 136 |
+| Logic, Reasoning, and Knowledge | 28 | 28 of 136 |
+| Advanced Algebra and Logic | 17 | 17 of 136 |
+| Computability, Logic, AI Algorithms | 14 | 14 of 136 |
+| History and Theory of Mathematics | 6 | 6 of 136 |
+| Logic, programming, and type systems | 2 | 2 of 136 |
+| Philosophy and Theoretical Science | 1 | 1 of 136 |
+| Advanced Operator Algebra Research | 1 | 1 of 136 |
+| Game Theory and Applications | 1 | 1 of 136 |
+| Bayesian Modeling and Causal Inference | 1 | 1 of 136 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

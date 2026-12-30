@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1072-4133,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 432.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Eating Disorders and Behaviors | 2171 |
-| Obsessive-Compulsive Spectrum Disorders | 610 |
-| Child Nutrition and Feeding Issues | 443 |
-| Body Image and Dysmorphia Studies | 385 |
-| Obesity, Physical Activity, Diet | 295 |
-| Obesity and Health Practices | 250 |
-| Impact of Technology on Adolescents | 227 |
-| Bariatric Surgery and Outcomes | 156 |
-| Behavioral Health and Interventions | 86 |
-| Sexuality, Behavior, and Technology | 68 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Eating Disorders and Behaviors | 403 | 403 of 432 |
+| Adolescent and Pediatric Healthcare | 4 | 4 of 432 |
+| Child Nutrition and Feeding Issues | 4 | 4 of 432 |
+| Obesity, Physical Activity, Diet | 2 | 2 of 432 |
+| Gut microbiota and health | 2 | 2 of 432 |
+| Probiotics and Fermented Foods | 2 | 2 of 432 |
+| Body Image and Dysmorphia Studies | 2 | 2 of 432 |
+| Posttraumatic Stress Disorder Research | 1 | 1 of 432 |
+| Innovations in Medical Education | 1 | 1 of 432 |
+| Sleep and related disorders | 1 | 1 of 432 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; AI leniency score brought in line with entries under the same rule; notes that said a page could not be read removed where that page has since been read; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0169-8141,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 556.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ergonomics and Musculoskeletal Disorders | 1421 |
-| Musculoskeletal pain and rehabilitation | 1209 |
-| Occupational Health and Safety Research | 562 |
-| Effects of Vibration on Health | 554 |
-| Human-Automation Interaction and Safety | 424 |
-| Color perception and design | 278 |
-| Muscle activation and electromyography studies | 276 |
-| Human auditory perception and evaluation | 246 |
-| Ergonomics and Human Factors | 246 |
-| Safety Warnings and Signage | 224 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ergonomics and Musculoskeletal Disorders | 139 | 139 of 556 |
+| Human-Automation Interaction and Safety | 65 | 65 of 556 |
+| Occupational Health and Safety in Workplaces | 27 | 27 of 556 |
+| Prosthetics and Rehabilitation Robotics | 21 | 21 of 556 |
+| Occupational Health and Safety Research | 20 | 20 of 556 |
+| Usability and User Interface Design | 15 | 15 of 556 |
+| Color perception and design | 13 | 13 of 556 |
+| Virtual Reality Applications and Impacts | 11 | 11 of 556 |
+| Muscle activation and electromyography studies | 10 | 10 of 556 |
+| Thermoregulation and physiological responses | 10 | 10 of 556 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@ First-hand SciRev review (only 1 piece of concrete written feedback, n=2 on the 
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

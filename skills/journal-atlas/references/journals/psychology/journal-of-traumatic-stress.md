@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0894-9867,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 527.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Posttraumatic Stress Disorder Research | 2549 |
-| Migration, Health and Trauma | 1331 |
-| Child Abuse and Trauma | 1164 |
-| Resilience and Mental Health | 521 |
-| Traumatic Brain Injury Research | 399 |
-| Grief, Bereavement, and Mental Health | 265 |
-| Healthcare professionals’ stress and burnout | 230 |
-| Child and Adolescent Psychosocial and Emotional Development | 195 |
-| Disaster Response and Management | 194 |
-| Suicide and Self-Harm Studies | 184 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Posttraumatic Stress Disorder Research | 322 | 322 of 527 |
+| Child Abuse and Trauma | 32 | 32 of 527 |
+| Migration, Health and Trauma | 25 | 25 of 527 |
+| COVID-19 and Mental Health | 19 | 19 of 527 |
+| Sexual Assault and Victimization Studies | 15 | 15 of 527 |
+| Grief, Bereavement, and Mental Health | 13 | 13 of 527 |
+| Suicide and Self-Harm Studies | 12 | 12 of 527 |
+| Intimate Partner and Family Violence | 10 | 10 of 527 |
+| Sleep and related disorders | 7 | 7 of 527 |
+| Racial and Ethnic Identity Research | 5 | 5 of 527 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,830 to USD 3,440; open access model filled; peer review type filled; abstract limit filled; preprint rule filled; submission fee added; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; a special issue call that is no longer online described as past; notes that said a page could not be read removed where that page has since been read; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

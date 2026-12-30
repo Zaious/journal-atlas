@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1826-9745,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 234.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Human-Technology Interaction | 94 |
-| Innovative Teaching and Learning Methods | 81 |
-| Educational Games and Gamification | 71 |
-| Innovative Approaches in Technology and Social Development | 59 |
-| E-Learning and Knowledge Management | 53 |
-| Design Education and Practice | 47 |
-| Online Learning and Analytics | 40 |
-| Online and Blended Learning | 38 |
-| Mobile Learning in Education | 33 |
-| Smart Cities and Technologies | 33 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Educational Games and Gamification | 28 | 28 of 234 |
+| Innovative Human-Technology Interaction | 25 | 25 of 234 |
+| Design Education and Practice | 16 | 16 of 234 |
+| Augmented Reality Applications | 10 | 10 of 234 |
+| Technology Use by Older Adults | 8 | 8 of 234 |
+| Usability and User Interface Design | 6 | 6 of 234 |
+| Social Robot Interaction and HRI | 6 | 6 of 234 |
+| Smart Cities and Technologies | 6 | 6 of 234 |
+| Digital Education and Society | 6 | 6 of 234 |
+| Interactive and Immersive Displays | 5 | 5 of 234 |
 
 ### Orientation
 
@@ -275,3 +275,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; "no APC" corrected in the positioning text. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 4 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-25 | Length limit filled from two of the open calls. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

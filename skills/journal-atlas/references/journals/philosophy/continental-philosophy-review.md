@@ -128,22 +128,22 @@ Source for this section: https://link.springer.com/journal/11007/submission-guid
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13. The counts are OpenAlex topic-assignment counts, and one article can carry several topics, so they are not a partition of the journal's output.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1387-2842,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 160.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Phenomenology and Existential Philosophy | 503 |
-| Philosophy, Ethics, and Existentialism | 416 |
-| Critical Theory and Philosophy | 135 |
-| Philosophy and Historical Thought | 105 |
-| Nietzsche, Schopenhauer, and Hegel | 97 |
-| Logic and Philosophy of Science | 86 |
-| Hermeneutics and Narrative Identity | 79 |
-| Hannah Arendt's Political Philosophy | 73 |
-| Simone de Beauvoir and Sartre | 63 |
-| Political Theology and Sovereignty | 61 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Phenomenology and Existential Philosophy | 79 | 79 of 160 |
+| Philosophical and Theoretical Analysis | 13 | 13 of 160 |
+| Nietzsche, Schopenhauer, and Hegel | 12 | 12 of 160 |
+| Philosophy, Ethics, and Existentialism | 8 | 8 of 160 |
+| Logic and Philosophy of Science | 5 | 5 of 160 |
+| Philosophy and Historical Thought | 5 | 5 of 160 |
+| Simone de Beauvoir and Sartre | 3 | 3 of 160 |
+| Hermeneutics and Narrative Identity | 3 | 3 of 160 |
+| Philosophical Ethics and Theory | 2 | 2 of 160 |
+| Classical Philosophy and Thought | 2 | 2 of 160 |
 
 ### Orientation
 
@@ -329,3 +329,4 @@ Counts of articles mentioning each topic in titles/abstracts, 88 records with ab
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

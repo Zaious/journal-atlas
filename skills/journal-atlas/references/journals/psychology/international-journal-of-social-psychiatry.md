@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0020-7640,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 819.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mental Health Treatment and Access | 1149 |
-| Schizophrenia research and treatment | 767 |
-| Family Caregiving in Mental Illness | 492 |
-| Mental Health and Psychiatry | 405 |
-| Psychotherapy Techniques and Applications | 355 |
-| Migration, Health and Trauma | 343 |
-| Psychiatric care and mental health services | 294 |
-| Suicide and Self-Harm Studies | 285 |
-| Child and Adolescent Psychosocial and Emotional Development | 281 |
-| Mental Health and Patient Involvement | 256 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Mental Health Treatment and Access | 123 | 123 of 819 |
+| Suicide and Self-Harm Studies | 69 | 69 of 819 |
+| Migration, Health and Trauma | 55 | 55 of 819 |
+| COVID-19 and Mental Health | 49 | 49 of 819 |
+| Schizophrenia research and treatment | 42 | 42 of 819 |
+| Posttraumatic Stress Disorder Research | 30 | 30 of 819 |
+| Family Caregiving in Mental Illness | 28 | 28 of 819 |
+| Psychiatric care and mental health services | 26 | 26 of 819 |
+| Healthcare professionals’ stress and burnout | 25 | 25 of 819 |
+| Homelessness and Social Issues | 17 | 17 of 819 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule: the publisher's text as read on 2026-12-22 replaces the reading of 2026-07-13. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

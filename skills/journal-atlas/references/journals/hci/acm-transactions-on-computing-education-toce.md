@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1946-6226,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 250.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Teaching and Learning Programming | 397 |
-| Online Learning and Analytics | 134 |
-| Gender and Technology in Education | 114 |
-| Innovative Teaching and Learning Methods | 88 |
-| Educational Games and Gamification | 87 |
-| Software Engineering Techniques and Practices | 69 |
-| Software Engineering Research | 68 |
-| Child Development and Digital Technology | 48 |
-| Experimental Learning in Engineering | 45 |
-| Information Systems Education and Curriculum Development | 36 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Teaching and Learning Programming | 173 | 173 of 250 |
+| Career Development and Diversity | 17 | 17 of 250 |
+| Higher Education and Employability | 6 | 6 of 250 |
+| Gender and Technology in Education | 6 | 6 of 250 |
+| Artificial Intelligence in Education | 5 | 5 of 250 |
+| Problem and Project Based Learning | 4 | 4 of 250 |
+| Information Systems Education and Curriculum Development | 4 | 4 of 250 |
+| Information and Cyber Security | 3 | 3 of 250 |
+| Academic integrity and plagiarism | 3 | 3 of 250 |
+| Educational Games and Gamification | 2 | 2 of 250 |
 
 ### Orientation
 
@@ -272,3 +272,4 @@
 | 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

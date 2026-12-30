@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0890-8567,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 973.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 4868 |
-| Attention Deficit Hyperactivity Disorder | 3526 |
-| Autism Spectrum Disorder Research | 1821 |
-| Child and Adolescent Health | 1660 |
-| Adolescent and Pediatric Healthcare | 1134 |
-| Family and Disability Support Research | 1118 |
-| Suicide and Self-Harm Studies | 1066 |
-| Child Nutrition and Feeding Issues | 984 |
-| Bipolar Disorder and Treatment | 969 |
-| Child Abuse and Trauma | 876 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 87 | 87 of 973 |
+| Attention Deficit Hyperactivity Disorder | 68 | 68 of 973 |
+| Suicide and Self-Harm Studies | 52 | 52 of 973 |
+| Autism Spectrum Disorder Research | 39 | 39 of 973 |
+| Racial and Ethnic Identity Research | 35 | 35 of 973 |
+| Schizophrenia research and treatment | 23 | 23 of 973 |
+| Themes in Literature Analysis | 23 | 23 of 973 |
+| COVID-19 and Mental Health | 18 | 18 of 973 |
+| Bipolar Disorder and Treatment | 17 | 17 of 973 |
+| LGBTQ Health, Identity, and Policy | 16 | 16 of 973 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,000 to USD 4,910; open access model filled; AI image rule corrected. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

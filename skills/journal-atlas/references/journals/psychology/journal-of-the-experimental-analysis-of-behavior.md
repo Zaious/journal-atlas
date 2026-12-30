@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0022-5002,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 335.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Behavioral and Psychological Studies | 3815 |
-| Autism Spectrum Disorder Research | 1143 |
-| Animal Nutrition and Physiology | 970 |
-| Animal Behavior and Welfare Studies | 930 |
-| Cognitive and developmental aspects of mathematical skills | 887 |
-| Neurotransmitter Receptor Influence on Behavior | 546 |
-| Child and Animal Learning Development | 384 |
-| Attention Deficit Hyperactivity Disorder | 262 |
-| Memory and Neural Mechanisms | 168 |
-| Decision-Making and Behavioral Economics | 157 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Behavioral and Psychological Studies | 155 | 155 of 335 |
+| Decision-Making and Behavioral Economics | 55 | 55 of 335 |
+| Neurotransmitter Receptor Influence on Behavior | 17 | 17 of 335 |
+| Human-Animal Interaction Studies | 9 | 9 of 335 |
+| Neural and Behavioral Psychology Studies | 8 | 8 of 335 |
+| Academic and Historical Perspectives in Psychology | 8 | 8 of 335 |
+| Smoking Behavior and Cessation | 7 | 7 of 335 |
+| Substance Abuse Treatment and Outcomes | 4 | 4 of 335 |
+| Memory and Neural Mechanisms | 3 | 3 of 335 |
+| Experimental Behavioral Economics Studies | 3 | 3 of 335 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0190-0536,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 134.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Wittgensteinian philosophy and applications | 459 |
-| Philosophy and Theoretical Science | 410 |
-| Epistemology, Ethics, and Metaphysics | 313 |
-| Philosophical Ethics and Theory | 256 |
-| Classical Philosophy and Thought | 123 |
-| Theology and Philosophy of Evil | 110 |
-| Political Philosophy and Ethics | 74 |
-| Pragmatism in Philosophy and Education | 66 |
-| Logic, programming, and type systems | 63 |
-| Free Will and Agency | 62 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Wittgensteinian philosophy and applications | 62 | 62 of 134 |
+| Philosophical Ethics and Theory | 16 | 16 of 134 |
+| Philosophy and Theoretical Science | 13 | 13 of 134 |
+| Classical Philosophy and Thought | 5 | 5 of 134 |
+| Epistemology, Ethics, and Metaphysics | 5 | 5 of 134 |
+| Study and Philosophy of Religion | 3 | 3 of 134 |
+| Philosophy and Literary Analysis | 3 | 3 of 134 |
+| Phenomenology and Existential Philosophy | 2 | 2 of 134 |
+| History and Theory of Mathematics | 2 | 2 of 134 |
+| Cybernetics and Technology in Society | 2 | 2 of 134 |
 
 ### Orientation
 
@@ -250,3 +250,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

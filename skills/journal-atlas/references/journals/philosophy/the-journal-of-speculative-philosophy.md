@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0891-625X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 148.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Pragmatism in Philosophy and Education | 284 |
-| Philosophy, Ethics, and Existentialism | 177 |
-| Critical Theory and Philosophy | 135 |
-| Phenomenology and Existential Philosophy | 128 |
-| Logic and Philosophy of Science | 107 |
-| Political Philosophy and Ethics | 102 |
-| Philosophical Ethics and Theory | 79 |
-| Hannah Arendt's Political Philosophy | 77 |
-| Wittgensteinian philosophy and applications | 66 |
-| Posthumanist Ethics and Activism | 47 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Phenomenology and Existential Philosophy | 24 | 24 of 148 |
+| Pragmatism in Philosophy and Education | 18 | 18 of 148 |
+| Philosophy, Ethics, and Existentialism | 8 | 8 of 148 |
+| Nietzsche, Schopenhauer, and Hegel | 6 | 6 of 148 |
+| Decolonial Thought and Epistemologies | 6 | 6 of 148 |
+| Foucault, Power, and Ethics | 5 | 5 of 148 |
+| Philosophical Ethics and Theory | 4 | 4 of 148 |
+| Classical Philosophy and Thought | 4 | 4 of 148 |
+| Philosophical and Theoretical Analysis | 4 | 4 of 148 |
+| Kantian Philosophy and Modern Interpretations | 4 | 4 of 148 |
 
 ### Orientation
 
@@ -251,3 +251,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the publisher's policy page: substantive use must be disclosed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Limit for papers in a conference (SPEP) issue added. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

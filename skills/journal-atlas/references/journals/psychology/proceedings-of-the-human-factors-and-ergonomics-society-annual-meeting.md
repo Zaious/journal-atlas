@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1071-1813,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 2,168.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Human-Automation Interaction and Safety | 5694 |
-| Occupational Health and Safety Research | 1992 |
-| Ergonomics and Musculoskeletal Disorders | 1659 |
-| Safety Warnings and Signage | 1511 |
-| Traffic and Road Safety | 1163 |
-| Musculoskeletal pain and rehabilitation | 1153 |
-| Risk and Safety Analysis | 768 |
-| Team Dynamics and Performance | 725 |
-| Air Traffic Management and Optimization | 682 |
-| Healthcare Technology and Patient Monitoring | 674 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Human-Automation Interaction and Safety | 598 | 598 of 2168 |
+| Ergonomics and Musculoskeletal Disorders | 96 | 96 of 2168 |
+| Usability and User Interface Design | 86 | 86 of 2168 |
+| Social Robot Interaction and HRI | 78 | 78 of 2168 |
+| Virtual Reality Applications and Impacts | 77 | 77 of 2168 |
+| Traffic and Road Safety | 58 | 58 of 2168 |
+| Team Dynamics and Performance | 58 | 58 of 2168 |
+| Prosthetics and Rehabilitation Robotics | 50 | 50 of 2168 |
+| Augmented Reality Applications | 44 | 44 of 2168 |
+| Sleep and Work-Related Fatigue | 30 | 30 of 2168 |
 
 ### Orientation
 
@@ -265,3 +265,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (length limit), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,640; open access model filled. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

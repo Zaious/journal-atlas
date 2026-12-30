@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0035-2942,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 743.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychoanalysis and Psychopathology Research | 3877 |
-| Psychotherapy Techniques and Applications | 900 |
-| Psychology and Mental Health | 892 |
-| Historical and Scientific Studies | 659 |
-| Philosophy, Sociology, Political Theory | 628 |
-| Health, Medicine and Society | 585 |
-| Linguistics and Discourse Analysis | 359 |
-| French Territorial Governance | 292 |
-| Social Policies and Family | 236 |
-| Academic and Historical Perspectives in Psychology | 197 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychoanalysis and Psychopathology Research | 526 | 526 of 743 |
+| Psychoanalysis and Social Critique | 50 | 50 of 743 |
+| Psychology and Mental Health | 46 | 46 of 743 |
+| Memory, History, Trauma, Identity | 15 | 15 of 743 |
+| Academic and Historical Perspectives in Psychology | 13 | 13 of 743 |
+| Psychoanalysis, Philosophy, and Politics | 10 | 10 of 743 |
+| French Literature and Criticism | 10 | 10 of 743 |
+| Psychosomatic Disorders and Their Treatments | 4 | 4 of 743 |
+| Translation Studies and Practices | 3 | 3 of 743 |
+| Memory, Trauma, and Commemoration | 3 | 3 of 743 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
 | 2026-12-25 | Special issues: 4 open calls read on the journal's page, two of them new to this entry; passed themes removed. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

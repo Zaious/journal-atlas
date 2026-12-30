@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2813-2084,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 117.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Virtual Reality Applications and Impacts | 96 |
-| Augmented Reality Applications | 32 |
-| Educational Games and Gamification | 17 |
-| Tactile and Sensory Interactions | 9 |
-| Spatial Cognition and Navigation | 9 |
-| Human-Automation Interaction and Safety | 8 |
-| Stroke Rehabilitation and Recovery | 7 |
-| 3D Surveying and Cultural Heritage | 7 |
-| Interactive and Immersive Displays | 6 |
-| Surgical Simulation and Training | 6 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Virtual Reality Applications and Impacts | 48 | 48 of 117 |
+| Augmented Reality Applications | 10 | 10 of 117 |
+| Simulation-Based Education in Healthcare | 5 | 5 of 117 |
+| Interactive and Immersive Displays | 4 | 4 of 117 |
+| Hand Gesture Recognition Systems | 3 | 3 of 117 |
+| Balance, Gait, and Falls Prevention | 2 | 2 of 117 |
+| Stroke Rehabilitation and Recovery | 2 | 2 of 117 |
+| Educational Games and Gamification | 2 | 2 of 117 |
+| Tactile and Sensory Interactions | 2 | 2 of 117 |
+| 3D Surveying and Cultural Heritage | 2 | 2 of 117 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 4 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

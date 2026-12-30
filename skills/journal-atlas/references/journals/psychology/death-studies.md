@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0748-1187,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 709.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Grief, Bereavement, and Mental Health | 1943 |
-| Migration, Health and Trauma | 715 |
-| Palliative Care and End-of-Life Issues | 704 |
-| Suicide and Self-Harm Studies | 466 |
-| Death Anxiety and Social Exclusion | 451 |
-| Religion, Spirituality, and Psychology | 303 |
-| Homelessness and Social Issues | 261 |
-| Family Support in Illness | 140 |
-| Posttraumatic Stress Disorder Research | 133 |
-| Patient Dignity and Privacy | 123 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Grief, Bereavement, and Mental Health | 327 | 327 of 709 |
+| Suicide and Self-Harm Studies | 100 | 100 of 709 |
+| Palliative Care and End-of-Life Issues | 63 | 63 of 709 |
+| Death, Funerary Practices, and Mourning | 62 | 62 of 709 |
+| Death Anxiety and Social Exclusion | 35 | 35 of 709 |
+| COVID-19 and Mental Health | 32 | 32 of 709 |
+| Palliative and Oncologic Care | 25 | 25 of 709 |
+| Memory, violence, and history | 7 | 7 of 709 |
+| Religion, Spirituality, and Psychology | 5 | 5 of 709 |
+| Organ Donation and Transplantation | 4 | 4 of 709 |
 
 ### Orientation
 
@@ -272,3 +272,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

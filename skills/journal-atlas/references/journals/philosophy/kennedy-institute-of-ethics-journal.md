@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1054-6863,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 93.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics in medical practice | 339 |
-| Ethics and Legal Issues in Pediatric Healthcare | 136 |
-| Biomedical Ethics and Regulation | 132 |
-| Ethics in Clinical Research | 129 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 80 |
-| Organ Donation and Transplantation | 79 |
-| Patient Dignity and Privacy | 71 |
-| Reproductive Health and Technologies | 66 |
-| Palliative Care and End-of-Life Issues | 63 |
-| Grief, Bereavement, and Mental Health | 38 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and bioethics in healthcare | 16 | 16 of 93 |
+| Disability Rights and Representation | 7 | 7 of 93 |
+| Feminist Epistemology and Gender Studies | 5 | 5 of 93 |
+| Legal, Health, Environmental and COVID-19 Challenges | 4 | 4 of 93 |
+| Philosophical Ethics and Theory | 3 | 3 of 93 |
+| Ethics in Clinical Research | 3 | 3 of 93 |
+| Political Philosophy and Ethics | 2 | 2 of 93 |
+| Nonprofit Sector and Volunteering | 2 | 2 of 93 |
+| Qualitative Research Methods and Ethics | 2 | 2 of 93 |
+| Animal testing and alternatives | 2 | 2 of 93 |
 
 ### Orientation
 
@@ -251,3 +251,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Review type now cited from the journal or publisher page; recorded that there is no submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

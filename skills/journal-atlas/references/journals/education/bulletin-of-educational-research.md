@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-21. OpenAlex holds 38 of the 72 research articles of 2021–2025, so the counts understate the journal's output; they cover every year it holds.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210206450,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 75.
 
-### Top Topics (all years OpenAlex holds)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Historical Education Studies Worldwide | 18 |
-| Teacher Education and Leadership Studies | 16 |
-| Education, Philosophy, and Society | 15 |
-| Educational Theory and Curriculum Studies | 11 |
-| Education Pedagogy and Practices | 10 |
-| Chinese history and philosophy | 10 |
-| Global Educational Policies and Reforms | 8 |
-| Educational theories and practices | 7 |
-| Higher Education Governance and Development | 7 |
-| Historical Education and Society | 7 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Teacher Education and Leadership Studies | 6 | 6 of 75 |
+| Historical Education Studies Worldwide | 6 | 6 of 75 |
+| Education, Philosophy, and Society | 5 | 5 of 75 |
+| Educator Training and Historical Pedagogy | 4 | 4 of 75 |
+| Science Education and Pedagogy | 3 | 3 of 75 |
+| Chinese history and philosophy | 3 | 3 of 75 |
+| Global Educational Policies and Reforms | 3 | 3 of 75 |
+| Education Pedagogy and Practices | 2 | 2 of 75 |
+| Higher Education Governance and Development | 2 | 2 of 75 |
+| Crime Patterns and Interventions | 2 | 2 of 75 |
 
 ### Orientation
 
@@ -235,3 +235,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: disclosure rule added from the contributor information form. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

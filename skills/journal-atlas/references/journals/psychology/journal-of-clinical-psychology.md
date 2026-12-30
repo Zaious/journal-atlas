@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0021-9762,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 765.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 2118 |
-| Child and Adolescent Psychosocial and Emotional Development | 1447 |
-| Psychological Testing and Assessment | 1171 |
-| Personality Disorders and Psychopathology | 981 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 846 |
-| Academic and Historical Perspectives in Psychology | 838 |
-| Mental Health Research Topics | 609 |
-| Counseling Practices and Supervision | 584 |
-| Mental Health and Psychiatry | 541 |
-| Educational and Psychological Assessments | 531 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychotherapy Techniques and Applications | 79 | 79 of 765 |
+| Personality Disorders and Psychopathology | 63 | 63 of 765 |
+| Suicide and Self-Harm Studies | 62 | 62 of 765 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 54 | 54 of 765 |
+| Posttraumatic Stress Disorder Research | 48 | 48 of 765 |
+| Eating Disorders and Behaviors | 41 | 41 of 765 |
+| COVID-19 and Mental Health | 30 | 30 of 765 |
+| Mindfulness and Compassion Interventions | 28 | 28 of 765 |
+| Obsessive-Compulsive Spectrum Disorders | 23 | 23 of 765 |
+| Mental Health Treatment and Access | 16 | 16 of 765 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

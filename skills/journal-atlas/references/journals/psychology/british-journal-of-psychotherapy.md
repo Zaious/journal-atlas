@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0265-9883,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 255.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 1515 |
-| Counseling, Therapy, and Family Dynamics | 594 |
-| Child Therapy and Development | 291 |
-| Mental Health and Psychiatry | 253 |
-| Transactional Analysis in Psychotherapy | 223 |
-| Academic and Historical Perspectives in Psychology | 166 |
-| Attachment and Relationship Dynamics | 150 |
-| Psychoanalysis and Psychopathology Research | 142 |
-| Psychiatric care and mental health services | 123 |
-| Personality Disorders and Psychopathology | 111 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychoanalysis and Psychopathology Research | 124 | 124 of 255 |
+| Psychotherapy Techniques and Applications | 22 | 22 of 255 |
+| Counseling Practices and Supervision | 10 | 10 of 255 |
+| LGBTQ Health, Identity, and Policy | 5 | 5 of 255 |
+| Telemedicine and Telehealth Implementation | 5 | 5 of 255 |
+| Academic and Historical Perspectives in Psychology | 5 | 5 of 255 |
+| Psychoanalysis and Social Critique | 4 | 4 of 255 |
+| Innovations in Medical Education | 3 | 3 of 255 |
+| Suicide and Self-Harm Studies | 3 | 3 of 255 |
+| COVID-19 and Mental Health | 2 | 2 of 255 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

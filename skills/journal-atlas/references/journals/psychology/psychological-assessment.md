@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1040-3590,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 457.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 994 |
-| Personality Disorders and Psychopathology | 663 |
-| Mental Health Research Topics | 522 |
-| Psychological Testing and Assessment | 389 |
-| Resilience and Mental Health | 368 |
-| Psychopathy, Forensic Psychiatry, Sexual Offending | 334 |
-| Cognitive Abilities and Testing | 306 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 302 |
-| Personality Traits and Psychology | 290 |
-| Educational and Psychological Assessments | 231 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychometric Methodologies and Testing | 88 | 88 of 457 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 37 | 37 of 457 |
+| Psychological Testing and Assessment | 33 | 33 of 457 |
+| Mental Health Research Topics | 29 | 29 of 457 |
+| Personality Disorders and Psychopathology | 25 | 25 of 457 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 23 | 23 of 457 |
+| Eating Disorders and Behaviors | 21 | 21 of 457 |
+| Personality Traits and Psychology | 19 | 19 of 457 |
+| Suicide and Self-Harm Studies | 17 | 17 of 457 |
+| Child and Adolescent Psychosocial and Emotional Development | 13 | 13 of 457 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; abstract limit filled; peer review type corrected; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

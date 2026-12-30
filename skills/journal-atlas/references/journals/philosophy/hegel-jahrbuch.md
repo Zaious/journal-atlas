@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0073-1579,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 169.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Historical Thought | 472 |
-| Nietzsche, Schopenhauer, and Hegel | 441 |
-| German Literature and Culture Studies | 298 |
-| Critical Theory and Philosophy | 272 |
-| Kantian Philosophy and Modern Interpretations | 268 |
-| Philosophical Ethics and Theory | 199 |
-| Political Economy and Marxism | 134 |
-| Economic and Social Issues | 134 |
-| Art, Aesthetics, and Perception | 90 |
-| Psychoanalysis and Social Critique | 71 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Nietzsche, Schopenhauer, and Hegel | 135 | 135 of 169 |
+| Marxism and Critical Theory | 6 | 6 of 169 |
+| Critical Theory and Philosophy | 3 | 3 of 169 |
+| Philosophy and Historical Thought | 3 | 3 of 169 |
+| Philosophy and Theoretical Science | 2 | 2 of 169 |
+| Philosophy, History, and Historiography | 2 | 2 of 169 |
+| Political Philosophy and Ethics | 1 | 1 of 169 |
+| Musicology and Musical Analysis | 1 | 1 of 169 |
+| Classical Philosophy and Thought | 1 | 1 of 169 |
+| Epistemology, Ethics, and Metaphysics | 1 | 1 of 169 |
 
 ### Orientation
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher and home page: Duncker & Humblot, whose rules the entry already gives, in place of De Gruyter. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

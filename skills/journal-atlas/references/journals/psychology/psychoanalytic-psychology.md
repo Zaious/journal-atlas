@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0736-9735,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 239.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 1570 |
-| Academic and Historical Perspectives in Psychology | 412 |
-| Counseling, Therapy, and Family Dynamics | 242 |
-| Child Therapy and Development | 234 |
-| Personality Disorders and Psychopathology | 231 |
-| Attachment and Relationship Dynamics | 169 |
-| Transactional Analysis in Psychotherapy | 154 |
-| Psychological Testing and Assessment | 143 |
-| Mental Health and Psychiatry | 129 |
-| Child and Adolescent Psychosocial and Emotional Development | 113 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychoanalysis and Psychopathology Research | 134 | 134 of 239 |
+| Personality Disorders and Psychopathology | 17 | 17 of 239 |
+| Psychoanalysis and Social Critique | 14 | 14 of 239 |
+| COVID-19 and Mental Health | 11 | 11 of 239 |
+| Psychotherapy Techniques and Applications | 8 | 8 of 239 |
+| Eating Disorders and Behaviors | 5 | 5 of 239 |
+| Telemedicine and Telehealth Implementation | 3 | 3 of 239 |
+| Psychological Testing and Assessment | 3 | 3 of 239 |
+| LGBTQ Health, Identity, and Policy | 2 | 2 of 239 |
+| Philosophy and Theoretical Science | 2 | 2 of 239 |
 
 ### Orientation
 
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

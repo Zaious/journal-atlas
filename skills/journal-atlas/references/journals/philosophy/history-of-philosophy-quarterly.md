@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0740-0675,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 105.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 91 |
-| Classical Philosophy and Thought | 82 |
-| Historical Philosophy and Science | 65 |
-| Seventeenth-Century Political and Philosophical Thought | 42 |
-| Philosophy and Theoretical Science | 37 |
-| Medieval and Classical Philosophy | 35 |
-| Logic and Philosophy of Science | 27 |
-| Medieval Philosophy and Theology | 23 |
-| Political Philosophy and Ethics | 22 |
-| Epistemology, Ethics, and Metaphysics | 21 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Kantian Philosophy and Modern Interpretations | 23 | 23 of 105 |
+| Seventeenth-Century Political and Philosophical Thought | 16 | 16 of 105 |
+| Medieval Philosophy and Theology | 11 | 11 of 105 |
+| Classical Philosophy and Thought | 8 | 8 of 105 |
+| Epistemology, Ethics, and Metaphysics | 7 | 7 of 105 |
+| Nietzsche, Schopenhauer, and Hegel | 5 | 5 of 105 |
+| David Hume Studies | 5 | 5 of 105 |
+| Philosophical Ethics and Theory | 4 | 4 of 105 |
+| Pragmatism in Philosophy and Education | 3 | 3 of 105 |
+| Philosophy and Theoretical Science | 2 | 2 of 105 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, review duration, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

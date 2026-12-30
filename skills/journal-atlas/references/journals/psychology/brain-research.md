@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0006-8993,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,834.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neuroscience and Neuropharmacology Research | 18342 |
-| Neuropeptides and Animal Physiology | 5710 |
-| Receptor Mechanisms and Signaling | 5370 |
-| Neurotransmitter Receptor Influence on Behavior | 5154 |
-| Neuroendocrine regulation and behavior | 4580 |
-| Ion channel regulation and function | 4545 |
-| Pain Mechanisms and Treatments | 4466 |
-| Neural dynamics and brain function | 3940 |
-| Neuroscience of respiration and sleep | 3925 |
-| Memory and Neural Mechanisms | 3466 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Alzheimer's disease research and treatments | 127 | 127 of 1834 |
+| Parkinson's Disease Mechanisms and Treatments | 72 | 72 of 1834 |
+| Transcranial Magnetic Stimulation Studies | 71 | 71 of 1834 |
+| Functional Brain Connectivity Studies | 62 | 62 of 1834 |
+| Pain Mechanisms and Treatments | 53 | 53 of 1834 |
+| Epilepsy research and treatment | 52 | 52 of 1834 |
+| Neuroinflammation and Neurodegeneration Mechanisms | 52 | 52 of 1834 |
+| Neuroscience and Neuropharmacology Research | 43 | 43 of 1834 |
+| Traumatic Brain Injury and Neurovascular Disturbances | 34 | 34 of 1834 |
+| Neurogenesis and neuroplasticity mechanisms | 29 | 29 of 1834 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,080 to USD 3,540; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Past call for papers no longer described as current. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

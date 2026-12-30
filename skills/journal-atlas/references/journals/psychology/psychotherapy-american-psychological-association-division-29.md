@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0033-3204,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 249.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 2105 |
-| Counseling, Therapy, and Family Dynamics | 713 |
-| Counseling Practices and Supervision | 678 |
-| Child Therapy and Development | 618 |
-| Child and Adolescent Psychosocial and Emotional Development | 426 |
-| Personality Disorders and Psychopathology | 417 |
-| Attachment and Relationship Dynamics | 403 |
-| Transactional Analysis in Psychotherapy | 265 |
-| Academic and Historical Perspectives in Psychology | 259 |
-| Psychological Testing and Assessment | 180 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychotherapy Techniques and Applications | 121 | 121 of 249 |
+| Counseling Practices and Supervision | 23 | 23 of 249 |
+| LGBTQ Health, Identity, and Policy | 14 | 14 of 249 |
+| Religion, Spirituality, and Psychology | 12 | 12 of 249 |
+| Suicide and Self-Harm Studies | 7 | 7 of 249 |
+| Personality Disorders and Psychopathology | 6 | 6 of 249 |
+| Mindfulness and Compassion Interventions | 5 | 5 of 249 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 5 | 5 of 249 |
+| Racial and Ethnic Identity Research | 4 | 4 of 249 |
+| Psychoanalysis and Psychopathology Research | 4 | 4 of 249 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit now cites the journal. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

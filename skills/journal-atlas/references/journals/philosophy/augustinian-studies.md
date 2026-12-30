@@ -124,22 +124,18 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0094-5323,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 82.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Augustinian Studies and Theology | 683 |
-| Historical, Religious, and Philosophical Studies | 441 |
-| Historical and Religious Studies of Rome | 145 |
-| Biblical Studies and Interpretation | 106 |
-| Theology and Philosophy of Evil | 80 |
-| Classical Antiquity Studies | 72 |
-| Classical Philosophy and Thought | 64 |
-| Byzantine Studies and History | 47 |
-| Christian Theology and Mission | 44 |
-| Theology and Canon Law Studies | 39 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Augustinian Studies and Theology | 77 | 77 of 82 |
+| Biblical Studies and Interpretation | 1 | 1 of 82 |
+| Classical Philosophy and Thought | 1 | 1 of 82 |
+| Karl Barth and Christian Theology | 1 | 1 of 82 |
+| Medieval Philosophy and Theology | 1 | 1 of 82 |
+| Russian Literature and Bakhtin Studies | 1 | 1 of 82 |
 
 ### Orientation
 
@@ -249,3 +245,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI leniency set to 1, the score for a ban on generative AI in the manuscript. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

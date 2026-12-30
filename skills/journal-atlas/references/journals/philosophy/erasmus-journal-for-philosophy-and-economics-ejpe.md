@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1876-9098,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 120.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Economic Theory and Institutions | 207 |
-| Political Economy and Marxism | 76 |
-| Political Philosophy and Ethics | 58 |
-| Economic Theory and Policy | 39 |
-| Philosophical Ethics and Theory | 33 |
-| Economic theories and models | 28 |
-| Philosophy of Biology and Scientific Explanation | 25 |
-| Decision-Making and Behavioral Economics | 21 |
-| Psychology of Moral and Emotional Judgment | 15 |
-| Climate Change and Geoengineering | 15 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Political Philosophy and Ethics | 31 | 31 of 120 |
+| Philosophical Ethics and Theory | 17 | 17 of 120 |
+| Economic Theory and Institutions | 17 | 17 of 120 |
+| Political Economy and Marxism | 9 | 9 of 120 |
+| Decision-Making and Behavioral Economics | 6 | 6 of 120 |
+| Climate Change Policy and Economics | 5 | 5 of 120 |
+| Income, Poverty, and Inequality | 3 | 3 of 120 |
+| Philosophy of Biology and Scientific Explanation | 3 | 3 of 120 |
+| Vaccine Coverage and Hesitancy | 3 | 3 of 120 |
+| Gender, Labor, and Family Dynamics | 2 | 2 of 120 |
 
 ### Orientation
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; submission fee added; the journal's own AI rule added. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

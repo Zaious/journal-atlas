@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0004-0002,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,375.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Sexuality, Behavior, and Technology | 1922 |
-| LGBTQ Health, Identity, and Policy | 1508 |
-| Adolescent Sexual and Reproductive Health | 1202 |
-| Sexual function and dysfunction studies | 978 |
-| Evolutionary Psychology and Human Behavior | 839 |
-| Sex work and related issues | 657 |
-| HIV/AIDS Research and Interventions | 616 |
-| Gender Roles and Identity Studies | 579 |
-| Gender, Feminism, and Media | 553 |
-| Marriage and Sexual Relationships | 468 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| LGBTQ Health, Identity, and Policy | 251 | 251 of 1375 |
+| Sexuality, Behavior, and Technology | 172 | 172 of 1375 |
+| HIV/AIDS Research and Interventions | 105 | 105 of 1375 |
+| Evolutionary Psychology and Human Behavior | 105 | 105 of 1375 |
+| Sexual function and dysfunction studies | 87 | 87 of 1375 |
+| Adolescent Sexual and Reproductive Health | 85 | 85 of 1375 |
+| Marriage and Sexual Relationships | 79 | 79 of 1375 |
+| Sexual Assault and Victimization Studies | 55 | 55 of 1375 |
+| Sex work and related issues | 43 | 43 of 1375 |
+| Sexual Differentiation and Disorders | 40 | 40 of 1375 |
 
 ### Orientation
 
@@ -265,3 +265,4 @@ Only a single recent SciRev review mentions that the interaction with the editor
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,890 to USD 3,190; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

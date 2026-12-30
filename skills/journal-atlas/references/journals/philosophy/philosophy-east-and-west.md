@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-8221,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 349.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Chinese history and philosophy | 1518 |
-| Indian and Buddhist Studies | 1111 |
-| Indian History and Philosophy | 560 |
-| Japanese History and Culture | 355 |
-| Medieval and Classical Philosophy | 245 |
-| Religious Studies and Spiritual Practices | 232 |
-| Islamic Studies and History | 154 |
-| Classical Philosophy and Thought | 147 |
-| Political Philosophy and Ethics | 145 |
-| Theology and Philosophy of Evil | 143 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Chinese history and philosophy | 115 | 115 of 349 |
+| Indian and Buddhist Studies | 90 | 90 of 349 |
+| Philosophical Ethics and Theory | 13 | 13 of 349 |
+| Epistemology, Ethics, and Metaphysics | 13 | 13 of 349 |
+| Philosophy and Theoretical Science | 11 | 11 of 349 |
+| Phenomenology and Existential Philosophy | 9 | 9 of 349 |
+| Medieval and Classical Philosophy | 8 | 8 of 349 |
+| Study and Philosophy of Religion | 8 | 8 of 349 |
+| Philosophy and Historical Thought | 7 | 7 of 349 |
+| Islamic Thought and Society Studies | 6 | 6 of 349 |
 
 ### Orientation
 
@@ -252,3 +252,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

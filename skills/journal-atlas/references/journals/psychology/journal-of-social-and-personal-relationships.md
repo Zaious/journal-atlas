@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0265-4075,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 862.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Attachment and Relationship Dynamics | 1726 |
-| Family Dynamics and Relationships | 584 |
-| Child and Adolescent Psychosocial and Emotional Development | 550 |
-| Evolutionary Psychology and Human Behavior | 452 |
-| Intergenerational Family Dynamics and Caregiving | 277 |
-| Marriage and Sexual Relationships | 225 |
-| Health disparities and outcomes | 202 |
-| Intimate Partner and Family Violence | 176 |
-| Social and Intergroup Psychology | 164 |
-| Behavioral Health and Interventions | 163 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Attachment and Relationship Dynamics | 342 | 342 of 862 |
+| Family Dynamics and Relationships | 51 | 51 of 862 |
+| Child and Adolescent Psychosocial and Emotional Development | 32 | 32 of 862 |
+| LGBTQ Health, Identity, and Policy | 24 | 24 of 862 |
+| Intimate Partner and Family Violence | 22 | 22 of 862 |
+| Intergenerational Family Dynamics and Caregiving | 17 | 17 of 862 |
+| COVID-19 and Mental Health | 16 | 16 of 862 |
+| Racial and Ethnic Identity Research | 16 | 16 of 862 |
+| Bullying, Victimization, and Aggression | 15 | 15 of 862 |
+| Health disparities and outcomes | 13 | 13 of 862 |
 
 ### Orientation
 
@@ -266,3 +266,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; peer review type checked and sourced; preprint rule filled; submission fee added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -127,22 +127,22 @@ Source for this section: Wiley Author Guidelines, https://onlinelibrary.wiley.co
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13. These are OpenAlex topic-assignment counts (a work can carry several topics) for the whole source record, not counts of distinct articles and not limited to the last five years.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0264-3758,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 302.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Political Philosophy and Ethics | 446 |
-| Ethics in medical practice | 239 |
-| Free Will and Agency | 201 |
-| Philosophical Ethics and Theory | 200 |
-| War, Ethics, and Justification | 193 |
-| Psychology of Moral and Emotional Judgment | 150 |
-| Epistemology, Ethics, and Metaphysics | 110 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 105 |
-| Reproductive Health and Technologies | 97 |
-| Ethics and Legal Issues in Pediatric Healthcare | 76 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 63 | 63 of 302 |
+| Political Philosophy and Ethics | 51 | 51 of 302 |
+| Ethics and bioethics in healthcare | 15 | 15 of 302 |
+| Ethics and Social Impacts of AI | 13 | 13 of 302 |
+| Feminist Epistemology and Gender Studies | 13 | 13 of 302 |
+| Animal Law and Welfare | 9 | 9 of 302 |
+| Environmental Philosophy and Ethics | 8 | 8 of 302 |
+| Migration, Refugees, and Integration | 7 | 7 of 302 |
+| Political Theory and Democracy | 6 | 6 of 302 |
+| Law, Rights, and Freedoms | 6 | 6 of 302 |
 
 ### Orientation
 
@@ -337,3 +337,4 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

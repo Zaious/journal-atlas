@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0032-8332,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 267.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Primate Behavior and Ecology | 2545 |
-| Animal Behavior and Reproduction | 1100 |
-| Animal Vocal Communication and Behavior | 1082 |
-| Wildlife Ecology and Conservation | 436 |
-| Child and Animal Learning Development | 331 |
-| Amphibian and Reptile Biology | 220 |
-| Neuroendocrine regulation and behavior | 207 |
-| Human-Animal Interaction Studies | 186 |
-| Bat Biology and Ecology Studies | 176 |
-| Evolutionary Psychology and Human Behavior | 118 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Primate Behavior and Ecology | 205 | 205 of 267 |
+| Genetic diversity and population structure | 9 | 9 of 267 |
+| Wildlife Ecology and Conservation | 7 | 7 of 267 |
+| Animal Behavior and Welfare Studies | 7 | 7 of 267 |
+| Species Distribution and Climate Change | 4 | 4 of 267 |
+| Animal Vocal Communication and Behavior | 4 | 4 of 267 |
+| Sperm and Testicular Function | 3 | 3 of 267 |
+| Morphological variations and asymmetry | 3 | 3 of 267 |
+| Gut microbiota and health | 2 | 2 of 267 |
+| Parasitic Diseases Research and Treatment | 2 | 2 of 267 |
 
 ### Orientation
 
@@ -265,3 +265,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,390 to USD 3,590; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

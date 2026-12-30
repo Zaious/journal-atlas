@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0022-1325,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 226.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 644 |
-| Early Childhood Education and Development | 504 |
-| Child and Animal Learning Development | 437 |
-| Cognitive Abilities and Testing | 273 |
-| Bullying, Victimization, and Aggression | 214 |
-| Attachment and Relationship Dynamics | 204 |
-| Behavioral and Psychological Studies | 197 |
-| Child Development and Digital Technology | 177 |
-| Cognitive and developmental aspects of mathematical skills | 168 |
-| Human auditory perception and evaluation | 139 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 33 | 33 of 226 |
+| Bullying, Victimization, and Aggression | 22 | 22 of 226 |
+| Child and Animal Learning Development | 22 | 22 of 226 |
+| Impact of Technology on Adolescents | 14 | 14 of 226 |
+| Sleep and related disorders | 8 | 8 of 226 |
+| Forgiveness and Related Behaviors | 7 | 7 of 226 |
+| Personality Traits and Psychology | 6 | 6 of 226 |
+| Substance Abuse Treatment and Outcomes | 5 | 5 of 226 |
+| Autism Spectrum Disorder Research | 5 | 5 of 226 |
+| Psychological Well-being and Life Satisfaction | 5 | 5 of 226 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-25 | AI rule: the reason for the leniency number is worded as in the other entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

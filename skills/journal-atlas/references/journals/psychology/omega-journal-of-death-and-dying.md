@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0030-2228,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 963.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Grief, Bereavement, and Mental Health | 2161 |
-| Palliative Care and End-of-Life Issues | 834 |
-| Death Anxiety and Social Exclusion | 712 |
-| Migration, Health and Trauma | 672 |
-| Religion, Spirituality, and Psychology | 436 |
-| Suicide and Self-Harm Studies | 366 |
-| Homelessness and Social Issues | 249 |
-| Optimism, Hope, and Well-being | 165 |
-| Family Support in Illness | 154 |
-| Patient Dignity and Privacy | 139 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Grief, Bereavement, and Mental Health | 366 | 366 of 963 |
+| Palliative Care and End-of-Life Issues | 124 | 124 of 963 |
+| Death, Funerary Practices, and Mourning | 93 | 93 of 963 |
+| Suicide and Self-Harm Studies | 81 | 81 of 963 |
+| Palliative and Oncologic Care | 53 | 53 of 963 |
+| Death Anxiety and Social Exclusion | 44 | 44 of 963 |
+| COVID-19 and Mental Health | 39 | 39 of 963 |
+| Religion, Spirituality, and Psychology | 26 | 26 of 963 |
+| Paranormal Experiences and Beliefs | 20 | 20 of 963 |
+| Cancer survivorship and care | 13 | 13 of 963 |
 
 ### Orientation
 
@@ -264,3 +264,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

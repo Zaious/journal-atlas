@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0040-6325,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 168.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Medieval Philosophy and Theology | 1590 |
-| Theology and Philosophy of Evil | 619 |
-| Catholicism and Religious Studies | 500 |
-| Theology and Canon Law Studies | 488 |
-| Classical Philosophy and Thought | 414 |
-| American Constitutional Law and Politics | 283 |
-| Reformation and Early Modern Christianity | 261 |
-| Biblical Studies and Interpretation | 238 |
-| Medieval Literature and History | 224 |
-| Karl Barth and Christian Theology | 194 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Medieval Philosophy and Theology | 97 | 97 of 168 |
+| Catholicism and Religious Studies | 28 | 28 of 168 |
+| Karl Barth and Christian Theology | 10 | 10 of 168 |
+| Philosophical Ethics and Theory | 3 | 3 of 168 |
+| Biblical Studies and Interpretation | 3 | 3 of 168 |
+| Augustinian Studies and Theology | 3 | 3 of 168 |
+| Classical Philosophy and Thought | 2 | 2 of 168 |
+| Phenomenology and Existential Philosophy | 2 | 2 of 168 |
+| Seventeenth-Century Political and Philosophical Thought | 2 | 2 of 168 |
+| Theological Perspectives and Practices | 2 | 2 of 168 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

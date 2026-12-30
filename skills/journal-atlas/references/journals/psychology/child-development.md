@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0009-3920,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 863.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 3036 |
-| Early Childhood Education and Development | 2995 |
-| Child and Animal Learning Development | 2982 |
-| Child Development and Digital Technology | 931 |
-| Language Development and Disorders | 888 |
-| Cognitive and developmental aspects of mathematical skills | 872 |
-| Attachment and Relationship Dynamics | 868 |
-| Reading and Literacy Development | 856 |
-| Behavioral and Psychological Studies | 758 |
-| Infant Health and Development | 755 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Animal Learning Development | 153 | 153 of 863 |
+| Child and Adolescent Psychosocial and Emotional Development | 109 | 109 of 863 |
+| Language Development and Disorders | 62 | 62 of 863 |
+| Early Childhood Education and Development | 52 | 52 of 863 |
+| Cognitive and developmental aspects of mathematical skills | 42 | 42 of 863 |
+| Racial and Ethnic Identity Research | 39 | 39 of 863 |
+| Education, Achievement, and Giftedness | 22 | 22 of 863 |
+| Reading and Literacy Development | 20 | 20 of 863 |
+| Social and Intergroup Psychology | 20 | 20 of 863 |
+| Memory Processes and Influences | 17 | 17 of 863 |
 
 ### Orientation
 
@@ -275,3 +275,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,070 to USD 4,360; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI policy replaced: the society now follows Oxford University Press's policy (September 2026), and sending in the complete AI output is no longer asked for; length, abstract limit, page charge and guideline address read on the author guidelines. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

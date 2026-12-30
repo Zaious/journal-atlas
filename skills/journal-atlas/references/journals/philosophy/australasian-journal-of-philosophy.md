@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0004-8402,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 293.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 919 |
-| Epistemology, Ethics, and Metaphysics | 782 |
-| Philosophy of Biology and Scientific Explanation | 473 |
-| Philosophical Ethics and Theory | 389 |
-| Classical Philosophy and Thought | 275 |
-| Free Will and Agency | 264 |
-| Political Philosophy and Ethics | 194 |
-| Psychology of Moral and Emotional Judgment | 185 |
-| Logic and Philosophy of Science | 138 |
-| Logic, Reasoning, and Knowledge | 127 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 72 | 72 of 293 |
+| Philosophy and Theoretical Science | 65 | 65 of 293 |
+| Epistemology, Ethics, and Metaphysics | 60 | 60 of 293 |
+| Philosophy of Biology and Scientific Explanation | 10 | 10 of 293 |
+| Syntax, Semantics, Linguistic Variation | 8 | 8 of 293 |
+| Ethics, Aesthetics, and Art | 8 | 8 of 293 |
+| Political Philosophy and Ethics | 5 | 5 of 293 |
+| Logic, Reasoning, and Knowledge | 5 | 5 of 293 |
+| Indian and Buddhist Studies | 5 | 5 of 293 |
+| Embodied and Extended Cognition | 5 | 5 of 293 |
 
 ### Orientation
 
@@ -272,3 +272,4 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

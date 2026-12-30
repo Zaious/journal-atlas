@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1054-7460,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 95.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Virtual Reality Applications and Impacts | 630 |
-| Augmented Reality Applications | 254 |
-| Tactile and Sensory Interactions | 179 |
-| Teleoperation and Haptic Systems | 167 |
-| Spatial Cognition and Navigation | 106 |
-| Visual perception and processing mechanisms | 96 |
-| Interactive and Immersive Displays | 90 |
-| Human Motion and Animation | 68 |
-| Human-Automation Interaction and Safety | 67 |
-| Action Observation and Synchronization | 63 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Virtual Reality Applications and Impacts | 62 | 62 of 95 |
+| Augmented Reality Applications | 9 | 9 of 95 |
+| Computer Graphics and Visualization Techniques | 3 | 3 of 95 |
+| Teleoperation and Haptic Systems | 3 | 3 of 95 |
+| Digital Games and Media | 2 | 2 of 95 |
+| Traffic and Road Safety | 1 | 1 of 95 |
+| Language, Discourse, Communication Strategies | 1 | 1 of 95 |
+| Emotion and Mood Recognition | 1 | 1 of 95 |
+| Social Robot Interaction and HRI | 1 | 1 of 95 |
+| Interactive and Immersive Displays | 1 | 1 of 95 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length, charges, time to a decision. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

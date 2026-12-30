@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1077-2626,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 2,624.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Data Visualization and Analytics | 2456 |
-| Computer Graphics and Visualization Techniques | 1937 |
-| 3D Shape Modeling and Analysis | 1119 |
-| Advanced Vision and Imaging | 1011 |
-| Virtual Reality Applications and Impacts | 827 |
-| Augmented Reality Applications | 480 |
-| Video Analysis and Summarization | 456 |
-| Interactive and Immersive Displays | 356 |
-| Data Management and Algorithms | 332 |
-| Computational Geometry and Mesh Generation | 301 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Data Visualization and Analytics | 937 | 937 of 2624 |
+| Virtual Reality Applications and Impacts | 281 | 281 of 2624 |
+| 3D Shape Modeling and Analysis | 269 | 269 of 2624 |
+| Computer Graphics and Visualization Techniques | 221 | 221 of 2624 |
+| Interactive and Immersive Displays | 110 | 110 of 2624 |
+| Augmented Reality Applications | 74 | 74 of 2624 |
+| Generative Adversarial Networks and Image Synthesis | 64 | 64 of 2624 |
+| Human Motion and Animation | 46 | 46 of 2624 |
+| Topological and Geometric Data Analysis | 37 | 37 of 2624 |
+| Advanced Optical Imaging Technologies | 32 | 32 of 2624 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; dead link to a forum thread removed. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open. | @Zaious (AI-assisted) |
 | 2026-12-25 | Mandatory charge for over-length pages and the page limit added, from the IEEE Computer Society's policy. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

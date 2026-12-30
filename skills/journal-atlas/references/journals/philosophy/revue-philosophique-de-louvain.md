@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0035-3841,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 107.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 638 |
-| Historical and Literary Studies | 524 |
-| French Territorial Governance | 448 |
-| Medieval Philosophy and Theology | 406 |
-| Psychoanalysis and Psychopathology Research | 381 |
-| Historical and Literary Analyses | 313 |
-| Nietzsche, Schopenhauer, and Hegel | 312 |
-| Linguistics and Discourse Analysis | 299 |
-| Philosophy, Sociology, Political Theory | 271 |
-| Philosophy and Historical Thought | 267 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Phenomenology and Existential Philosophy | 21 | 21 of 107 |
+| Seventeenth-Century Political and Philosophical Thought | 8 | 8 of 107 |
+| Classical Philosophy and Thought | 6 | 6 of 107 |
+| Feminism, Gender, and Intersectionality | 4 | 4 of 107 |
+| Philosophical Thought and Analysis | 4 | 4 of 107 |
+| Medieval Philosophy and Theology | 3 | 3 of 107 |
+| French Literature and Critical Theory | 2 | 2 of 107 |
+| Nietzsche, Schopenhauer, and Hegel | 2 | 2 of 107 |
+| Art, Aesthetics, and Perception | 2 | 2 of 107 |
+| Anthropological Studies and Insights | 1 | 1 of 107 |
 
 ### Orientation
 
@@ -255,3 +255,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

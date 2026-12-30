@@ -126,22 +126,22 @@ Source for this section: https://sage.cnpereading.com/storage/ext/submission-gui
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13. These are OpenAlex topic-assignment counts: one work can carry several topics, so the counts are not article shares.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0048-3931,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 115.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy of Biology and Scientific Explanation | 384 |
-| Contemporary Sociological Theory and Practice | 247 |
-| Economic Theory and Institutions | 226 |
-| Critical Realism in Sociology | 178 |
-| Critical Theory and Philosophy | 149 |
-| Epistemology, Ethics, and Metaphysics | 139 |
-| Political Economy and Marxism | 133 |
-| Political Philosophy and Ethics | 123 |
-| Pragmatism in Philosophy and Education | 95 |
-| Logic and Philosophy of Science | 89 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Critical Realism in Sociology | 24 | 24 of 115 |
+| Philosophy of Biology and Scientific Explanation | 17 | 17 of 115 |
+| Logic and Philosophy of Science | 11 | 11 of 115 |
+| Philosophical Ethics and Theory | 7 | 7 of 115 |
+| Economic Theory and Institutions | 4 | 4 of 115 |
+| Qualitative Comparative Analysis Research | 4 | 4 of 115 |
+| Kantian Philosophy and Modern Interpretations | 4 | 4 of 115 |
+| Political Philosophy and Ethics | 2 | 2 of 115 |
+| Misinformation and Its Impacts | 2 | 2 of 115 |
+| Contemporary Sociological Theory and Practice | 2 | 2 of 115 |
 
 ### Orientation
 
@@ -324,3 +324,4 @@ Counts of articles mentioning each topic in titles/abstracts, 138 articles with 
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

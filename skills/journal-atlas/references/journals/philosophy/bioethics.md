@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0269-9702,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 548.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics in medical practice | 1416 |
-| Ethics and Legal Issues in Pediatric Healthcare | 574 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 413 |
-| Reproductive Health and Technologies | 386 |
-| Ethics in Clinical Research | 372 |
-| Patient Dignity and Privacy | 365 |
-| Biomedical Ethics and Regulation | 359 |
-| Palliative Care and End-of-Life Issues | 248 |
-| Organ Donation and Transplantation | 182 |
-| Human auditory perception and evaluation | 135 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and bioethics in healthcare | 230 | 230 of 548 |
+| Neuroethics, Human Enhancement, Biomedical Innovations | 29 | 29 of 548 |
+| Ethics in Clinical Research | 26 | 26 of 548 |
+| Artificial Intelligence in Healthcare and Education | 24 | 24 of 548 |
+| Organ Donation and Transplantation | 15 | 15 of 548 |
+| Philosophical Ethics and Theory | 14 | 14 of 548 |
+| Reproductive Health and Technologies | 14 | 14 of 548 |
+| Palliative Care and End-of-Life Issues | 12 | 12 of 548 |
+| Ethics and Social Impacts of AI | 9 | 9 of 548 |
+| Healthcare Decision-Making and Restraints | 7 | 7 of 548 |
 
 ### Orientation
 
@@ -256,3 +256,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

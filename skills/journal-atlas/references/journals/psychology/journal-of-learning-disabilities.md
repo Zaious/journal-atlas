@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0022-2194,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 145.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Reading and Literacy Development | 1584 |
-| Cognitive and developmental aspects of mathematical skills | 905 |
-| Disability Education and Employment | 529 |
-| Educational and Psychological Assessments | 507 |
-| Language Development and Disorders | 344 |
-| Behavioral and Psychological Studies | 302 |
-| Attention Deficit Hyperactivity Disorder | 300 |
-| Family and Disability Support Research | 291 |
-| Early Childhood Education and Development | 278 |
-| Writing and Handwriting Education | 241 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Reading and Literacy Development | 59 | 59 of 145 |
+| Cognitive and developmental aspects of mathematical skills | 21 | 21 of 145 |
+| Behavioral and Psychological Studies | 12 | 12 of 145 |
+| Developmental and Educational Neuropsychology | 11 | 11 of 145 |
+| Writing and Handwriting Education | 9 | 9 of 145 |
+| Disability Education and Employment | 5 | 5 of 145 |
+| Attention Deficit Hyperactivity Disorder | 3 | 3 of 145 |
+| Educational Assessment and Improvement | 3 | 3 of 145 |
+| Education during COVID-19 pandemic | 2 | 2 of 145 |
+| Collaborative Teaching and Inclusion | 2 | 2 of 145 |
 
 ### Orientation
 
@@ -266,3 +266,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

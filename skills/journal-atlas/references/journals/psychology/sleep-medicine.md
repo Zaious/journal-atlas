@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1389-9457,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 2,079.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Sleep and related disorders | 6589 |
-| Sleep and Wakefulness Research | 4899 |
-| Obstructive Sleep Apnea Research | 4845 |
-| Restless Legs Syndrome Research | 2129 |
-| Sleep and Work-Related Fatigue | 1899 |
-| Neuroscience of respiration and sleep | 1501 |
-| Parkinson's Disease Mechanisms and Treatments | 1012 |
-| Circadian rhythm and melatonin | 805 |
-| Cardiovascular and Diving-Related Complications | 485 |
-| Human auditory perception and evaluation | 387 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Sleep and related disorders | 804 | 804 of 2079 |
+| Obstructive Sleep Apnea Research | 538 | 538 of 2079 |
+| Sleep and Wakefulness Research | 155 | 155 of 2079 |
+| Restless Legs Syndrome Research | 70 | 70 of 2079 |
+| Parkinson's Disease Mechanisms and Treatments | 53 | 53 of 2079 |
+| Sleep and Work-Related Fatigue | 39 | 39 of 2079 |
+| Circadian rhythm and melatonin | 37 | 37 of 2079 |
+| Functional Brain Connectivity Studies | 25 | 25 of 2079 |
+| Temporomandibular Joint Disorders | 18 | 18 of 2079 |
+| COVID-19 and Mental Health | 12 | 12 of 2079 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@ The latest SciRev review (overall rating 2/5) specifically points out "審稿意
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,690 to USD 4,130; open access model filled; peer review type filled; abstract limit filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

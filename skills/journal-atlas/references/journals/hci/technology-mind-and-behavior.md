@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2689-0208,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 160.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Impact of Technology on Adolescents | 89 |
-| Media Influence and Health | 40 |
-| Virtual Reality Applications and Impacts | 37 |
-| Child Development and Digital Technology | 33 |
-| Digital Mental Health Interventions | 24 |
-| AI in Service Interactions | 21 |
-| Educational Games and Gamification | 17 |
-| Ethics and Social Impacts of AI | 17 |
-| Technology Adoption and User Behaviour | 16 |
-| Social Robot Interaction and HRI | 16 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Impact of Technology on Adolescents | 34 | 34 of 160 |
+| Virtual Reality Applications and Impacts | 23 | 23 of 160 |
+| Social Robot Interaction and HRI | 15 | 15 of 160 |
+| Educational Games and Gamification | 4 | 4 of 160 |
+| Ethics and Social Impacts of AI | 4 | 4 of 160 |
+| Digital Games and Media | 4 | 4 of 160 |
+| Digital Mental Health Interventions | 4 | 4 of 160 |
+| Mind wandering and attention | 4 | 4 of 160 |
+| Human-Automation Interaction and Safety | 3 | 3 of 160 |
+| Child Development and Digital Technology | 3 | 3 of 160 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@ Founding editor Danielle McNamara, in her outgoing editorial (Winter 2026 issue,
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

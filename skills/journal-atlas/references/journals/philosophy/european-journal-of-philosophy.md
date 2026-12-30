@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0966-8373,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 394.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 616 |
-| Philosophy and Theoretical Science | 419 |
-| Epistemology, Ethics, and Metaphysics | 329 |
-| Political Philosophy and Ethics | 222 |
-| Free Will and Agency | 181 |
-| Philosophy, Ethics, and Existentialism | 157 |
-| Phenomenology and Existential Philosophy | 139 |
-| Logic and Philosophy of Science | 118 |
-| Seventeenth-Century Political and Philosophical Thought | 114 |
-| War, Ethics, and Justification | 109 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 58 | 58 of 394 |
+| Kantian Philosophy and Modern Interpretations | 44 | 44 of 394 |
+| Phenomenology and Existential Philosophy | 42 | 42 of 394 |
+| Philosophy and Theoretical Science | 40 | 40 of 394 |
+| Nietzsche, Schopenhauer, and Hegel | 36 | 36 of 394 |
+| Epistemology, Ethics, and Metaphysics | 34 | 34 of 394 |
+| Critical Theory and Philosophy | 14 | 14 of 394 |
+| Political Philosophy and Ethics | 13 | 13 of 394 |
+| Simone de Beauvoir and Sartre | 10 | 10 of 394 |
+| Feminist Epistemology and Gender Studies | 9 | 9 of 394 |
 
 ### Orientation
 
@@ -256,3 +256,4 @@ The only first-hand account found is one comment on Daily Nous (2024; [source](h
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the old price replaced where the entry repeats it; word limit added. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; unclear sentence on desk rejection rewritten; open access fee in the notes brought in line. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0003-0651,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 241.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 2417 |
-| Academic and Historical Perspectives in Psychology | 931 |
-| Mental Health and Psychiatry | 351 |
-| Personality Disorders and Psychopathology | 283 |
-| Transactional Analysis in Psychotherapy | 226 |
-| Counseling, Therapy, and Family Dynamics | 200 |
-| Child Therapy and Development | 174 |
-| Psychoanalysis, Philosophy, and Politics | 173 |
-| Psychoanalysis and Social Critique | 168 |
-| Psychoanalysis and Psychopathology Research | 157 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychoanalysis and Psychopathology Research | 178 | 178 of 241 |
+| Psychoanalysis and Social Critique | 13 | 13 of 241 |
+| Psychoanalysis, Philosophy, and Politics | 7 | 7 of 241 |
+| Racial and Ethnic Identity Research | 5 | 5 of 241 |
+| Psychotherapy Techniques and Applications | 2 | 2 of 241 |
+| Innovations in Medical Education | 2 | 2 of 241 |
+| Telemedicine and Telehealth Implementation | 2 | 2 of 241 |
+| Gender and Feminist Studies | 2 | 2 of 241 |
+| Eating Disorders and Behaviors | 1 | 1 of 241 |
+| Suicide and Self-Harm Studies | 1 | 1 of 241 |
 
 ### Orientation
 
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled; the journal's own AI rule added; acceptance rate added. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

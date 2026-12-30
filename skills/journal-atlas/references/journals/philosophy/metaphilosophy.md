@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0026-1068,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 232.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 637 |
-| Philosophy and Theoretical Science | 462 |
-| Philosophical Ethics and Theory | 447 |
-| Political Philosophy and Ethics | 240 |
-| Pragmatism in Philosophy and Education | 227 |
-| Classical Philosophy and Thought | 222 |
-| Philosophy of Biology and Scientific Explanation | 183 |
-| Wittgensteinian philosophy and applications | 138 |
-| Theology and Philosophy of Evil | 138 |
-| Human auditory perception and evaluation | 136 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 63 | 63 of 232 |
+| Logic and Philosophy of Science | 17 | 17 of 232 |
+| Philosophical Ethics and Theory | 16 | 16 of 232 |
+| Pragmatism in Philosophy and Education | 14 | 14 of 232 |
+| Philosophy and Theoretical Science | 12 | 12 of 232 |
+| Feminist Epistemology and Gender Studies | 11 | 11 of 232 |
+| Political Philosophy and Ethics | 8 | 8 of 232 |
+| Philosophy and Literary Analysis | 8 | 8 of 232 |
+| Phenomenology and Existential Philosophy | 6 | 6 of 232 |
+| Classical Philosophy and Thought | 5 | 5 of 232 |
 
 ### Orientation
 
@@ -256,3 +256,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: AI rule. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

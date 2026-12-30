@@ -128,24 +128,24 @@
 
 ## Subject Density
 
-> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23, which in practice are 2026 articles (233 of 234 records). The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-11-25).
+> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23, which in practice are 2026 articles (233 of 234 records). The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-12-30).
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 1932-8036 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (185 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:1932-8036,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 150 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 185.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1932-8036,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 299.
 
-| Topic | Article Count |
-|-------|--------------|
-| News Media Framing and Political Communication | 53 |
-| Misinformation and Its Impacts | 47 |
-| Social Media and Politics | 32 |
-| Ethics and Social Impacts of AI | 25 |
-| Media and Digital Communication | 22 |
-| Communication and COVID-19 Impact | 21 |
-| Public Relations and Crisis Communication | 16 |
-| Journalism and Media Studies | 15 |
-| Media Influence and Politics | 15 |
-| Climate Change Communication and Perception | 14 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 47 | 47 of 299 |
+| Misinformation and Its Impacts | 32 | 32 of 299 |
+| Social Media and Politics | 27 | 27 of 299 |
+| Media and Digital Communication | 18 | 18 of 299 |
+| Gender, Feminism, and Media | 15 | 15 of 299 |
+| Media Influence and Politics | 7 | 7 of 299 |
+| International Relations and Foreign Policy | 5 | 5 of 299 |
+| Populism, Right-Wing Movements | 5 | 5 of 299 |
+| Climate Change Communication and Perception | 5 | 5 of 299 |
+| Media Influence and Health | 5 | 5 of 299 |
 
 ### Orientation
 
@@ -325,3 +325,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

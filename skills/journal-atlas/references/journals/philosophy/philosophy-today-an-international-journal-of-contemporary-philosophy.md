@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-8256,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 303.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy, Ethics, and Existentialism | 593 |
-| Phenomenology and Existential Philosophy | 461 |
-| Critical Theory and Philosophy | 233 |
-| Nietzsche, Schopenhauer, and Hegel | 137 |
-| Hermeneutics and Narrative Identity | 132 |
-| Classical Philosophy and Thought | 126 |
-| Logic and Philosophy of Science | 114 |
-| Philosophy and Historical Thought | 114 |
-| Hannah Arendt's Political Philosophy | 109 |
-| Psychoanalysis, Philosophy, and Politics | 109 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Phenomenology and Existential Philosophy | 39 | 39 of 303 |
+| Philosophy, Ethics, and Existentialism | 29 | 29 of 303 |
+| Cybernetics and Technology in Society | 18 | 18 of 303 |
+| Political Theology and Sovereignty | 16 | 16 of 303 |
+| Psychoanalysis, Philosophy, and Politics | 12 | 12 of 303 |
+| Nietzsche, Schopenhauer, and Hegel | 12 | 12 of 303 |
+| Philosophical and Theoretical Analysis | 10 | 10 of 303 |
+| Posthumanist Ethics and Activism | 9 | 9 of 303 |
+| Anarchism and Radical Politics | 8 | 8 of 303 |
+| Critical Theory and Philosophy | 7 | 7 of 303 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule completed: other uses of AI tools must be disclosed. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

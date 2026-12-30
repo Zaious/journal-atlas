@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0893-3200,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 623.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 1698 |
-| Attachment and Relationship Dynamics | 1639 |
-| Family Dynamics and Relationships | 1019 |
-| Family Support in Illness | 478 |
-| Intergenerational Family Dynamics and Caregiving | 441 |
-| Maternal Mental Health During Pregnancy and Postpartum | 438 |
-| Early Childhood Education and Development | 363 |
-| Family and Disability Support Research | 333 |
-| Child Abuse and Trauma | 262 |
-| Intimate Partner and Family Violence | 233 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 143 | 143 of 623 |
+| Attachment and Relationship Dynamics | 97 | 97 of 623 |
+| Family Dynamics and Relationships | 79 | 79 of 623 |
+| LGBTQ Health, Identity, and Policy | 30 | 30 of 623 |
+| Racial and Ethnic Identity Research | 23 | 23 of 623 |
+| Intimate Partner and Family Violence | 19 | 19 of 623 |
+| COVID-19 and Mental Health | 16 | 16 of 623 |
+| Maternal Mental Health During Pregnancy and Postpartum | 14 | 14 of 623 |
+| Psychometric Methodologies and Testing | 11 | 11 of 623 |
+| Posttraumatic Stress Disorder Research | 10 | 10 of 623 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

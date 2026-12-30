@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-8108,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 211.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 1547 |
-| Philosophy and Theoretical Science | 813 |
-| Philosophical Ethics and Theory | 813 |
-| Epistemology, Ethics, and Metaphysics | 639 |
-| Logic and Philosophy of Science | 453 |
-| Philosophy of Biology and Scientific Explanation | 372 |
-| Political Philosophy and Ethics | 340 |
-| Wittgensteinian philosophy and applications | 328 |
-| Education and Critical Thinking Development | 324 |
-| Theology and Philosophy of Evil | 323 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 40 | 40 of 211 |
+| Philosophy and Theoretical Science | 32 | 32 of 211 |
+| Philosophical Ethics and Theory | 25 | 25 of 211 |
+| Classical Philosophy and Thought | 19 | 19 of 211 |
+| Kantian Philosophy and Modern Interpretations | 15 | 15 of 211 |
+| Political Philosophy and Ethics | 9 | 9 of 211 |
+| Philosophy of Biology and Scientific Explanation | 7 | 7 of 211 |
+| Syntax, Semantics, Linguistic Variation | 6 | 6 of 211 |
+| Seventeenth-Century Political and Philosophical Thought | 6 | 6 of 211 |
+| Language, Discourse, Communication Strategies | 3 | 3 of 211 |
 
 ### Orientation
 
@@ -259,3 +259,4 @@ Only 1 SciRev record: that author gives the overall process the lowest score (1/
 | 2026-12-22 | Word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

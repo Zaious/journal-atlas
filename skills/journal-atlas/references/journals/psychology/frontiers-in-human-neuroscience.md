@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1662-5161,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 3,183.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| EEG and Brain-Computer Interfaces | 2546 |
-| Neural and Behavioral Psychology Studies | 2400 |
-| Functional Brain Connectivity Studies | 2230 |
-| Neural dynamics and brain function | 2118 |
-| Transcranial Magnetic Stimulation Studies | 996 |
-| Action Observation and Synchronization | 972 |
-| Neurobiology of Language and Bilingualism | 967 |
-| Neuroscience and Music Perception | 945 |
-| Motor Control and Adaptation | 818 |
-| Visual perception and processing mechanisms | 786 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| EEG and Brain-Computer Interfaces | 277 | 277 of 3183 |
+| Transcranial Magnetic Stimulation Studies | 245 | 245 of 3183 |
+| Functional Brain Connectivity Studies | 187 | 187 of 3183 |
+| Deep Brain Stimulation and Movement Disorders | 117 | 117 of 3183 |
+| Neural and Behavioral Psychology Studies | 109 | 109 of 3183 |
+| Motor Control and Adaptation | 104 | 104 of 3183 |
+| Neurobiology of Language and Bilingualism | 98 | 98 of 3183 |
+| Balance, Gait, and Falls Prevention | 94 | 94 of 3183 |
+| Stroke Rehabilitation and Recovery | 81 | 81 of 3183 |
+| Action Observation and Synchronization | 70 | 70 of 3183 |
 
 ### Orientation
 
@@ -265,3 +265,4 @@ SciRev respondents rate reviewer-comment difficulty 3.7/5 ('difficult') and revi
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,950 to CHF 3,250; open access model sourced. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

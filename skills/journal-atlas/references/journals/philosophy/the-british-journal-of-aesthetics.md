@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0007-0904,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 241.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics, Aesthetics, and Art | 1236 |
-| Visual Culture and Art Theory | 713 |
-| Historical Art and Culture Studies | 611 |
-| Art, Politics, and Modernism | 602 |
-| Aesthetic Perception and Analysis | 526 |
-| Artistic and Creative Research | 328 |
-| Art, Technology, and Culture | 315 |
-| Samuel Beckett and Modernism | 262 |
-| Musicology and Musical Analysis | 256 |
-| Art History and Market Analysis | 247 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics, Aesthetics, and Art | 121 | 121 of 241 |
+| Musicology and Musical Analysis | 12 | 12 of 241 |
+| Art, Politics, and Modernism | 10 | 10 of 241 |
+| Kantian Philosophy and Modern Interpretations | 8 | 8 of 241 |
+| Art, Aesthetics, and Perception | 7 | 7 of 241 |
+| Epistemology, Ethics, and Metaphysics | 5 | 5 of 241 |
+| Feminist Epistemology and Gender Studies | 5 | 5 of 241 |
+| Environmental Philosophy and Ethics | 5 | 5 of 241 |
+| Digital Games and Media | 4 | 4 of 241 |
+| Phenomenology and Existential Philosophy | 4 | 4 of 241 |
 
 ### Orientation
 
@@ -254,3 +254,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy corrected: the text rested on the publisher's policy for book authors; replaced by the journal's instructions and the publisher's policy for journals. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

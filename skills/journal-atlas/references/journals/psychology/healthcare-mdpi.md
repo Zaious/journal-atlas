@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2227-9032,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 13,391.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| COVID-19 and Mental Health | 932 |
-| Healthcare professionals’ stress and burnout | 595 |
-| Musculoskeletal pain and rehabilitation | 516 |
-| Health disparities and outcomes | 464 |
-| Physical Activity and Health | 420 |
-| Mobile Health and mHealth Applications | 402 |
-| Stroke Rehabilitation and Recovery | 381 |
-| Palliative Care and End-of-Life Issues | 376 |
-| Nutrition and Health in Aging | 372 |
-| Health and Wellbeing Research | 371 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| COVID-19 and Mental Health | 342 | 342 of 13391 |
+| Physical Activity and Health | 299 | 299 of 13391 |
+| Cancer survivorship and care | 172 | 172 of 13391 |
+| Telemedicine and Telehealth Implementation | 171 | 171 of 13391 |
+| Musculoskeletal pain and rehabilitation | 166 | 166 of 13391 |
+| Dementia and Cognitive Impairment Research | 141 | 141 of 13391 |
+| Artificial Intelligence in Healthcare and Education | 136 | 136 of 13391 |
+| Balance, Gait, and Falls Prevention | 131 | 131 of 13391 |
+| Palliative Care and End-of-Life Issues | 130 | 130 of 13391 |
+| Dental Health and Care Utilization | 119 | 119 of 13391 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@ Sparse, mixed, low-confidence. fabiaoji.com aggregator describes reviewers givin
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,949 to CHF 2,700; open access model sourced. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-21. OpenAlex holds 55 of the 57 research articles of 2021–2025, so the counts understate the journal's output; they cover every year it holds.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210210999,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 68.
 
-### Top Topics (all years OpenAlex holds)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| News Media Framing and Political Communication | 61 |
-| Journalism and Media Studies | 50 |
-| Media and Digital Communication | 28 |
-| Mediatization and Communication for Social Change | 13 |
-| Media Influence and Politics | 12 |
-| Media, Journalism, and Communication History | 12 |
-| Social Media and Politics | 11 |
-| Communication and COVID-19 Impact | 9 |
-| Media, Communication, and Education | 8 |
-| Misinformation and Its Impacts | 7 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Journalism and Media Studies | 10 | 10 of 68 |
+| News Media Framing and Political Communication | 9 | 9 of 68 |
+| Social Media and Politics | 5 | 5 of 68 |
+| Media and Digital Communication | 4 | 4 of 68 |
+| Media, Journalism, and Communication History | 4 | 4 of 68 |
+| Higher Education Governance and Development | 3 | 3 of 68 |
+| Communication and COVID-19 Impact | 3 | 3 of 68 |
+| Cinema and Media Studies | 2 | 2 of 68 |
+| Sports, Gender, and Society | 2 | 2 of 68 |
+| Cinema History and Criticism | 2 | 2 of 68 |
 
 ### Orientation
 
@@ -227,3 +227,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-25 | Article processing charge: the journal's page on TOAJ states that none is taken; before, the entry said only that none was described. Open access model: on the national open access platform. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

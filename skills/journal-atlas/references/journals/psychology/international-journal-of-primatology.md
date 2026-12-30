@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0164-0291,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 301.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Primate Behavior and Ecology | 2361 |
-| Animal Behavior and Reproduction | 1158 |
-| Animal Vocal Communication and Behavior | 1058 |
-| Wildlife Ecology and Conservation | 703 |
-| Amphibian and Reptile Biology | 319 |
-| Child and Animal Learning Development | 141 |
-| Bat Biology and Ecology Studies | 133 |
-| Evolutionary Psychology and Human Behavior | 126 |
-| Evolution and Paleontology Studies | 109 |
-| Neuroendocrine regulation and behavior | 107 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Primate Behavior and Ecology | 202 | 202 of 301 |
+| Wildlife Ecology and Conservation | 18 | 18 of 301 |
+| Animal Vocal Communication and Behavior | 17 | 17 of 301 |
+| Genetic diversity and population structure | 9 | 9 of 301 |
+| Species Distribution and Climate Change | 7 | 7 of 301 |
+| Language and cultural evolution | 4 | 4 of 301 |
+| Gut microbiota and health | 3 | 3 of 301 |
+| Ethnobotanical and Medicinal Plants Studies | 2 | 2 of 301 |
+| Animal Behavior and Welfare Studies | 2 | 2 of 301 |
+| Evolution and Paleontology Studies | 2 | 2 of 301 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,390 to USD 3,890; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

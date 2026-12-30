@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0021-8855,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 349.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Behavioral and Psychological Studies | 3246 |
-| Autism Spectrum Disorder Research | 2069 |
-| Attention Deficit Hyperactivity Disorder | 589 |
-| Child and Adolescent Psychosocial and Emotional Development | 420 |
-| Cognitive and developmental aspects of mathematical skills | 383 |
-| Child Nutrition and Feeding Issues | 293 |
-| Family and Disability Support Research | 229 |
-| Bullying, Victimization, and Aggression | 204 |
-| Child and Animal Learning Development | 152 |
-| Early Childhood Education and Development | 101 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Behavioral and Psychological Studies | 277 | 277 of 349 |
+| Autism Spectrum Disorder Research | 12 | 12 of 349 |
+| Child Nutrition and Feeding Issues | 12 | 12 of 349 |
+| Academic and Historical Perspectives in Psychology | 4 | 4 of 349 |
+| Stuttering Research and Treatment | 4 | 4 of 349 |
+| Substance Abuse Treatment and Outcomes | 3 | 3 of 349 |
+| scientometrics and bibliometrics research | 2 | 2 of 349 |
+| LGBTQ Health, Identity, and Policy | 2 | 2 of 349 |
+| Physical Activity and Health | 2 | 2 of 349 |
+| Telemedicine and Telehealth Implementation | 2 | 2 of 349 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; AI leniency score brought in line with entries under the same rule; notes that said a page could not be read removed where that page has since been read. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

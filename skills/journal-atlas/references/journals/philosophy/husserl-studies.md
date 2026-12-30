@@ -127,22 +127,14 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0167-9848,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 65.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Phenomenology and Existential Philosophy | 481 |
-| Philosophy, Ethics, and Existentialism | 226 |
-| Philosophy and Historical Thought | 206 |
-| Logic and Philosophy of Science | 74 |
-| Kantian Philosophy and Modern Interpretations | 69 |
-| Philosophy and Theoretical Science | 66 |
-| Psychoanalysis and Social Critique | 62 |
-| Critical Theory and Philosophy | 36 |
-| Hermeneutics and Narrative Identity | 30 |
-| Literature and Cultural Memory | 26 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Phenomenology and Existential Philosophy | 64 | 64 of 65 |
+| Philosophy of Biology and Scientific Explanation | 1 | 1 of 65 |
 
 ### Orientation
 
@@ -253,3 +245,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

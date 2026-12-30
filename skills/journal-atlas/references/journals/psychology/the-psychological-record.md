@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0033-2933,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 207.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Behavioral and Psychological Studies | 1403 |
-| Autism Spectrum Disorder Research | 497 |
-| Cognitive and developmental aspects of mathematical skills | 302 |
-| Child and Animal Learning Development | 286 |
-| Academic and Historical Perspectives in Psychology | 201 |
-| Child and Adolescent Psychosocial and Emotional Development | 187 |
-| Behavioral Health and Interventions | 158 |
-| Neurotransmitter Receptor Influence on Behavior | 146 |
-| Animal Behavior and Welfare Studies | 135 |
-| Decision-Making and Behavioral Economics | 131 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Behavioral and Psychological Studies | 92 | 92 of 207 |
+| Decision-Making and Behavioral Economics | 29 | 29 of 207 |
+| Categorization, perception, and language | 9 | 9 of 207 |
+| Creativity in Education and Neuroscience | 7 | 7 of 207 |
+| Social and Intergroup Psychology | 6 | 6 of 207 |
+| Mindfulness and Compassion Interventions | 6 | 6 of 207 |
+| Child and Animal Learning Development | 5 | 5 of 207 |
+| Neurotransmitter Receptor Influence on Behavior | 4 | 4 of 207 |
+| Language Development and Disorders | 4 | 4 of 207 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 4 | 4 of 207 |
 
 ### Orientation
 
@@ -274,3 +274,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,780 to USD 3,090; open access model filled; peer review type corrected; abstract limit filled; word limit filled; the journal's own AI rule added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

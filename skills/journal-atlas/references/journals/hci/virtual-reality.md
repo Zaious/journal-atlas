@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1359-4338,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 739.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Virtual Reality Applications and Impacts | 847 |
-| Augmented Reality Applications | 407 |
-| Tactile and Sensory Interactions | 177 |
-| Interactive and Immersive Displays | 135 |
-| Spatial Cognition and Navigation | 107 |
-| Teleoperation and Haptic Systems | 106 |
-| Human-Automation Interaction and Safety | 94 |
-| Stroke Rehabilitation and Recovery | 86 |
-| Educational Games and Gamification | 72 |
-| Visual perception and processing mechanisms | 68 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Virtual Reality Applications and Impacts | 358 | 358 of 739 |
+| Augmented Reality Applications | 75 | 75 of 739 |
+| Stroke Rehabilitation and Recovery | 21 | 21 of 739 |
+| Interactive and Immersive Displays | 20 | 20 of 739 |
+| Teleoperation and Haptic Systems | 12 | 12 of 739 |
+| Surgical Simulation and Training | 11 | 11 of 739 |
+| Balance, Gait, and Falls Prevention | 9 | 9 of 739 |
+| Simulation-Based Education in Healthcare | 9 | 9 of 739 |
+| Gaze Tracking and Assistive Technology | 9 | 9 of 739 |
+| Computer Graphics and Visualization Techniques | 7 | 7 of 739 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 3 open calls read on the publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

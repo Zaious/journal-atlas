@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-9384,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,296.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neuroendocrine regulation and behavior | 4009 |
-| Stress Responses and Cortisol | 3532 |
-| Regulation of Appetite and Obesity | 2760 |
-| Taste Perception, Taste Receptors and Sweeteners | 2216 |
-| Olfactory and Sensory Function Studies | 1988 |
-| Neurotransmitter Receptor Influence on Behavior | 1798 |
-| Neuroscience and Neuropharmacology Research | 1612 |
-| Memory and Neural Mechanisms | 1517 |
-| Adipose Tissue and Metabolism | 1516 |
-| Circadian rhythm and melatonin | 1394 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Regulation of Appetite and Obesity | 98 | 98 of 1296 |
+| Stress Responses and Cortisol | 61 | 61 of 1296 |
+| Neurotransmitter Receptor Influence on Behavior | 56 | 56 of 1296 |
+| Eating Disorders and Behaviors | 51 | 51 of 1296 |
+| Memory and Neural Mechanisms | 48 | 48 of 1296 |
+| Circadian rhythm and melatonin | 37 | 37 of 1296 |
+| Heart Rate Variability and Autonomic Control | 37 | 37 of 1296 |
+| Taste Perception, Taste Receptors and Sweeteners | 36 | 36 of 1296 |
+| Neuroendocrine regulation and behavior | 34 | 34 of 1296 |
+| Physical Activity and Health | 32 | 32 of 1296 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@ Chinese communities (journalship, zhihu, letpub title summaries) repeatedly desc
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,170 to USD 3,530; open access model filled; peer review type checked and sourced; preprint rule filled; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

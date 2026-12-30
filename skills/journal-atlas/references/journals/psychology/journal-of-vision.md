@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1534-7362,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 7,074.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Visual perception and processing mechanisms | 19003 |
-| Neural and Behavioral Psychology Studies | 6232 |
-| Neural dynamics and brain function | 5584 |
-| Face Recognition and Perception | 4929 |
-| Visual Attention and Saliency Detection | 3428 |
-| Color perception and design | 3028 |
-| Color Science and Applications | 2372 |
-| Tactile and Sensory Interactions | 1924 |
-| Multisensory perception and integration | 1829 |
-| Ophthalmology and Visual Impairment Studies | 1785 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Visual perception and processing mechanisms | 3959 | 3959 of 7074 |
+| Face Recognition and Perception | 645 | 645 of 7074 |
+| Visual Attention and Saliency Detection | 238 | 238 of 7074 |
+| Memory Processes and Influences | 207 | 207 of 7074 |
+| Motor Control and Adaptation | 167 | 167 of 7074 |
+| Multisensory perception and integration | 166 | 166 of 7074 |
+| Neural and Behavioral Psychology Studies | 149 | 149 of 7074 |
+| Neural dynamics and brain function | 87 | 87 of 7074 |
+| Action Observation and Synchronization | 82 | 82 of 7074 |
+| Reading and Literacy Development | 80 | 80 of 7074 |
 
 ### Orientation
 
@@ -266,3 +266,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee marked as a third-party figure. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

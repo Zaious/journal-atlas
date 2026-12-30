@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0034-6632,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 231.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 588 |
-| Philosophical Ethics and Theory | 223 |
-| Phenomenology and Existential Philosophy | 191 |
-| Medieval Philosophy and Theology | 190 |
-| Medieval and Classical Philosophy | 173 |
-| History of Science and Medicine | 168 |
-| Theology and Philosophy of Evil | 154 |
-| Philosophy, Ethics, and Existentialism | 138 |
-| Seventeenth-Century Political and Philosophical Thought | 109 |
-| Logic and Philosophy of Science | 106 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Classical Philosophy and Thought | 38 | 38 of 231 |
+| Phenomenology and Existential Philosophy | 21 | 21 of 231 |
+| Medieval Philosophy and Theology | 21 | 21 of 231 |
+| Nietzsche, Schopenhauer, and Hegel | 16 | 16 of 231 |
+| Philosophy and Theoretical Science | 13 | 13 of 231 |
+| Philosophical Ethics and Theory | 13 | 13 of 231 |
+| Seventeenth-Century Political and Philosophical Thought | 11 | 11 of 231 |
+| Philosophical Thought and Analysis | 11 | 11 of 231 |
+| Epistemology, Ethics, and Metaphysics | 10 | 10 of 231 |
+| Kantian Philosophy and Modern Interpretations | 8 | 8 of 231 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

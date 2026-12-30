@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0022-3611,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 234.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Logic, Reasoning, and Knowledge | 954 |
-| Advanced Algebra and Logic | 530 |
-| Philosophy and Theoretical Science | 482 |
-| Logic, programming, and type systems | 344 |
-| Semantic Web and Ontologies | 183 |
-| Epistemology, Ethics, and Metaphysics | 174 |
-| Philosophy of Biology and Scientific Explanation | 168 |
-| Computability, Logic, AI Algorithms | 152 |
-| Multi-Agent Systems and Negotiation | 132 |
-| Bayesian Modeling and Causal Inference | 90 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Logic, Reasoning, and Knowledge | 124 | 124 of 234 |
+| Advanced Algebra and Logic | 48 | 48 of 234 |
+| Philosophy and Theoretical Science | 15 | 15 of 234 |
+| Advanced Topology and Set Theory | 11 | 11 of 234 |
+| Epistemology, Ethics, and Metaphysics | 9 | 9 of 234 |
+| Syntax, Semantics, Linguistic Variation | 8 | 8 of 234 |
+| Bayesian Modeling and Causal Inference | 4 | 4 of 234 |
+| Logic and Philosophy of Science | 4 | 4 of 234 |
+| Computability, Logic, AI Algorithms | 3 | 3 of 234 |
+| Quantum Mechanics and Applications | 2 | 2 of 234 |
 
 ### Orientation
 
@@ -255,3 +255,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
