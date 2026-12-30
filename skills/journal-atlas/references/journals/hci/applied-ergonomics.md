@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0003-6870,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,030.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ergonomics and Musculoskeletal Disorders | 2304 |
-| Musculoskeletal pain and rehabilitation | 1482 |
-| Human-Automation Interaction and Safety | 1245 |
-| Occupational Health and Safety Research | 1163 |
-| Ergonomics and Human Factors | 691 |
-| Safety Warnings and Signage | 608 |
-| Effects of Vibration on Health | 557 |
-| Occupational Health and Performance | 492 |
-| Risk and Safety Analysis | 375 |
-| Traffic and Road Safety | 370 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Human-Automation Interaction and Safety | 189 | 189 of 1030 |
+| Ergonomics and Musculoskeletal Disorders | 170 | 170 of 1030 |
+| Occupational Health and Performance | 65 | 65 of 1030 |
+| Prosthetics and Rehabilitation Robotics | 54 | 54 of 1030 |
+| Virtual Reality Applications and Impacts | 30 | 30 of 1030 |
+| Balance, Gait, and Falls Prevention | 28 | 28 of 1030 |
+| Sleep and Work-Related Fatigue | 25 | 25 of 1030 |
+| Patient Safety and Medication Errors | 19 | 19 of 1030 |
+| Occupational Health and Safety in Workplaces | 19 | 19 of 1030 |
+| Occupational Health and Safety Research | 17 | 17 of 1030 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added; AI rule corrected: use is not limited to language. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public accounts of the review, with their sources; figures from the same sources: time to first decision, time to first review, time to acceptance (total), time to publication (after acceptance). | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

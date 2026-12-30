@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0954-5794,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 876.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 2040 |
-| Child Abuse and Trauma | 732 |
-| Early Childhood Education and Development | 494 |
-| Maternal Mental Health During Pregnancy and Postpartum | 440 |
-| Attachment and Relationship Dynamics | 433 |
-| Stress Responses and Cortisol | 306 |
-| Autism Spectrum Disorder Research | 264 |
-| Neuroendocrine regulation and behavior | 255 |
-| Cognitive Abilities and Testing | 228 |
-| Bullying, Victimization, and Aggression | 212 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 263 | 263 of 876 |
+| Child Abuse and Trauma | 116 | 116 of 876 |
+| Maternal Mental Health During Pregnancy and Postpartum | 57 | 57 of 876 |
+| Bullying, Victimization, and Aggression | 27 | 27 of 876 |
+| Autism Spectrum Disorder Research | 25 | 25 of 876 |
+| Substance Abuse Treatment and Outcomes | 24 | 24 of 876 |
+| Attention Deficit Hyperactivity Disorder | 22 | 22 of 876 |
+| Resilience and Mental Health | 21 | 21 of 876 |
+| Suicide and Self-Harm Studies | 20 | 20 of 876 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 16 | 16 of 876 |
 
 ### Orientation
 
@@ -262,3 +262,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule described as the publisher's; word limit, agreements and fee waivers added. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

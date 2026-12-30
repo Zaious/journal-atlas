@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0013-2004,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 251.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Pragmatism in Philosophy and Education | 810 |
-| Education and Critical Thinking Development | 580 |
-| Diverse Education Studies and Reforms | 435 |
-| Religious Education and Schools | 332 |
-| Teacher Education and Leadership Studies | 244 |
-| Educational Philosophies and Pedagogies | 223 |
-| Educator Training and Historical Pedagogy | 208 |
-| Philosophy, Ethics, and Existentialism | 199 |
-| Critical and Liberation Pedagogy | 158 |
-| Political Philosophy and Ethics | 142 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Philosophy, and Society | 68 | 68 of 251 |
+| Pragmatism in Philosophy and Education | 20 | 20 of 251 |
+| Critical and Liberation Pedagogy | 13 | 13 of 251 |
+| Critical Race Theory in Education | 10 | 10 of 251 |
+| Terrorism, Counterterrorism, and Political Violence | 8 | 8 of 251 |
+| Digital Education and Society | 8 | 8 of 251 |
+| Epistemology, Ethics, and Metaphysics | 6 | 6 of 251 |
+| Educator Training and Historical Pedagogy | 5 | 5 of 251 |
+| Gender, Sexuality, and Education | 4 | 4 of 251 |
+| Feminist Epistemology and Gender Studies | 4 | 4 of 251 |
 
 ### Orientation
 
@@ -317,3 +317,4 @@ Counts of articles mentioning each topic in titles/abstracts, 348 articles 2021-
 | 2026-12-22 | Dead addresses of old author pages no longer linked; the current page is the Wiley one. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

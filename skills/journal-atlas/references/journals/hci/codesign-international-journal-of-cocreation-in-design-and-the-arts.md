@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1571-0882,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 196.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Human-Technology Interaction | 277 |
-| Innovative Approaches in Technology and Social Development | 177 |
-| Design Education and Practice | 149 |
-| Information Systems Theories and Implementation | 65 |
-| Persona Design and Applications | 62 |
-| Creativity in Education and Neuroscience | 48 |
-| Participatory Visual Research Methods | 40 |
-| Crafts, Textile, and Design | 39 |
-| Service and Product Innovation | 29 |
-| Technology Use by Older Adults | 28 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Approaches in Technology and Social Development | 51 | 51 of 196 |
+| Design Education and Practice | 25 | 25 of 196 |
+| Innovative Human-Technology Interaction | 17 | 17 of 196 |
+| Posthumanist Ethics and Activism | 7 | 7 of 196 |
+| Qualitative Research Methods and Ethics | 7 | 7 of 196 |
+| Indigenous Health, Education, and Rights | 6 | 6 of 196 |
+| Educational Games and Gamification | 5 | 5 of 196 |
+| Collaborative and Sustainable Housing Initiatives | 5 | 5 of 196 |
+| Children's Rights and Participation | 4 | 4 of 196 |
+| Crafts, Textile, and Design | 4 | 4 of 196 |
 
 ### Orientation
 
@@ -278,3 +278,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

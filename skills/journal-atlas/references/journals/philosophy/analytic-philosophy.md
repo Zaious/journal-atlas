@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2153-9596,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 159.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 278 |
-| Epistemology, Ethics, and Metaphysics | 270 |
-| Philosophical Ethics and Theory | 103 |
-| Philosophy of Biology and Scientific Explanation | 69 |
-| Free Will and Agency | 65 |
-| Psychology of Moral and Emotional Judgment | 40 |
-| Logic and Philosophy of Science | 29 |
-| Political Philosophy and Ethics | 28 |
-| Classical Philosophy and Thought | 28 |
-| Theology and Philosophy of Evil | 22 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 52 | 52 of 159 |
+| Philosophy and Theoretical Science | 42 | 42 of 159 |
+| Philosophical Ethics and Theory | 29 | 29 of 159 |
+| Free Will and Agency | 6 | 6 of 159 |
+| Logic and Philosophy of Science | 5 | 5 of 159 |
+| Syntax, Semantics, Linguistic Variation | 4 | 4 of 159 |
+| Political Philosophy and Ethics | 4 | 4 of 159 |
+| Philosophy of Biology and Scientific Explanation | 4 | 4 of 159 |
+| Swearing, Euphemism, Multilingualism | 2 | 2 of 159 |
+| Ethics, Aesthetics, and Art | 2 | 2 of 159 |
 
 ### Orientation
 
@@ -254,3 +254,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

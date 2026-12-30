@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-8094,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 436.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 1430 |
-| Philosophy and Theoretical Science | 1414 |
-| Philosophical Ethics and Theory | 1220 |
-| Classical Philosophy and Thought | 902 |
-| Political Philosophy and Ethics | 569 |
-| Philosophy of Biology and Scientific Explanation | 446 |
-| Free Will and Agency | 373 |
-| Theology and Philosophy of Evil | 333 |
-| Wittgensteinian philosophy and applications | 328 |
-| Logic and Philosophy of Science | 263 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 101 | 101 of 436 |
+| Philosophical Ethics and Theory | 89 | 89 of 436 |
+| Philosophy and Theoretical Science | 66 | 66 of 436 |
+| Feminist Epistemology and Gender Studies | 17 | 17 of 436 |
+| Political Philosophy and Ethics | 13 | 13 of 436 |
+| Syntax, Semantics, Linguistic Variation | 11 | 11 of 436 |
+| Ethics, Aesthetics, and Art | 11 | 11 of 436 |
+| Philosophy of Biology and Scientific Explanation | 9 | 9 of 436 |
+| Free Will and Agency | 8 | 8 of 436 |
+| History and Theory of Mathematics | 6 | 6 of 436 |
 
 ### Orientation
 
@@ -264,3 +264,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy corrected: the text rested on the publisher's policy for book authors; replaced by the journal's instructions and the publisher's policy for journals. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources; figures from the same sources: acceptance rate, time to publication (after acceptance). | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

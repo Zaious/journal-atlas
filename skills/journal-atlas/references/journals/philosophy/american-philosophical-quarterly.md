@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0003-0481,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 145.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 206 |
-| Philosophy and Theoretical Science | 190 |
-| Philosophical Ethics and Theory | 121 |
-| Free Will and Agency | 106 |
-| Political Philosophy and Ethics | 79 |
-| Philosophy of Biology and Scientific Explanation | 70 |
-| Psychology of Moral and Emotional Judgment | 54 |
-| Theology and Philosophy of Evil | 54 |
-| Classical Philosophy and Thought | 50 |
-| War, Ethics, and Justification | 32 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 30 | 30 of 145 |
+| Philosophical Ethics and Theory | 26 | 26 of 145 |
+| Philosophy and Theoretical Science | 17 | 17 of 145 |
+| Ethics and Social Impacts of AI | 15 | 15 of 145 |
+| Philosophy of Biology and Scientific Explanation | 7 | 7 of 145 |
+| Free Will and Agency | 5 | 5 of 145 |
+| Language and cultural evolution | 5 | 5 of 145 |
+| Theology and Philosophy of Evil | 4 | 4 of 145 |
+| Feminist Epistemology and Gender Studies | 3 | 3 of 145 |
+| Ethics, Aesthetics, and Art | 3 | 3 of 145 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@
 | 2026-12-22 | The journal's own AI rule added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limit and abstract limit added from the journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

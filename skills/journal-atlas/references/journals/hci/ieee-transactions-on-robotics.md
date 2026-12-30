@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1552-3098,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,284.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Robot Manipulation and Learning | 748 |
-| Robotic Path Planning Algorithms | 696 |
-| Soft Robotics and Applications | 608 |
-| Robotics and Sensor-Based Localization | 604 |
-| Robotic Mechanisms and Dynamics | 465 |
-| Modular Robots and Swarm Intelligence | 404 |
-| Robotic Locomotion and Control | 380 |
-| Prosthetics and Rehabilitation Robotics | 327 |
-| Robotics and Automated Systems | 271 |
-| Distributed Control Multi-Agent Systems | 269 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Robotics and Sensor-Based Localization | 161 | 161 of 1284 |
+| Robot Manipulation and Learning | 152 | 152 of 1284 |
+| Soft Robotics and Applications | 142 | 142 of 1284 |
+| Robotic Path Planning Algorithms | 129 | 129 of 1284 |
+| Robotic Locomotion and Control | 73 | 73 of 1284 |
+| Robotic Mechanisms and Dynamics | 70 | 70 of 1284 |
+| Prosthetics and Rehabilitation Robotics | 62 | 62 of 1284 |
+| Reinforcement Learning in Robotics | 61 | 61 of 1284 |
+| Distributed Control Multi-Agent Systems | 51 | 51 of 1284 |
+| Teleoperation and Haptic Systems | 31 | 31 of 1284 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@ SciRev shows a review report quality rating of 4.5/5.0, review comment difficult
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own AI rule added; word limit added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open. | @Zaious (AI-assisted) |
 | 2026-12-25 | Mandatory charge for over-length pages added; page limits of the final version added. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

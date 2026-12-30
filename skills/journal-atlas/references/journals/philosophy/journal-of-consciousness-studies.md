@@ -126,22 +126,22 @@ Source for this section: https://www.imprint.co.uk/jcs-authors-guide/ (retrieved
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13. These are OpenAlex topic-assignment counts: one work can carry several topics, so the counts are not article shares.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1355-8250,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 306.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 139 |
-| Embodied and Extended Cognition | 115 |
-| Paranormal Experiences and Beliefs | 100 |
-| Philosophy of Biology and Scientific Explanation | 70 |
-| Quantum Mechanics and Applications | 58 |
-| Action Observation and Synchronization | 57 |
-| Mental Health and Psychiatry | 52 |
-| Psychology of Moral and Emotional Judgment | 47 |
-| Neural dynamics and brain function | 44 |
-| Cognitive Science and Education Research | 43 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy and Theoretical Science | 203 | 203 of 306 |
+| Embodied and Extended Cognition | 13 | 13 of 306 |
+| Grief, Bereavement, and Mental Health | 10 | 10 of 306 |
+| Paranormal Experiences and Beliefs | 10 | 10 of 306 |
+| Phenomenology and Existential Philosophy | 6 | 6 of 306 |
+| Free Will and Agency | 6 | 6 of 306 |
+| Plant and Biological Electrophysiology Studies | 5 | 5 of 306 |
+| Ethics, Aesthetics, and Art | 4 | 4 of 306 |
+| Indian and Buddhist Studies | 3 | 3 of 306 |
+| Mental Health and Psychiatry | 3 | 3 of 306 |
 
 ### Orientation
 
@@ -336,3 +336,4 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Board count: two associate editors. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule corrected: the ban cited to another publisher is replaced by the policy of Imprint Academic, which allows AI only for readability and language. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

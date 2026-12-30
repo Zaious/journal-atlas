@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0033-2909,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 194.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Academic and Historical Perspectives in Psychology | 889 |
-| Child and Adolescent Psychosocial and Emotional Development | 500 |
-| Cognitive Abilities and Testing | 372 |
-| Behavioral and Psychological Studies | 321 |
-| Educational and Psychological Assessments | 300 |
-| Psychological Testing and Assessment | 285 |
-| Mental Health Research Topics | 280 |
-| Advanced Statistical Methods and Models | 260 |
-| Psychotherapy Techniques and Applications | 246 |
-| Behavioral Health and Interventions | 244 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Achievement, and Giftedness | 9 | 9 of 194 |
+| Child and Adolescent Psychosocial and Emotional Development | 8 | 8 of 194 |
+| Social and Intergroup Psychology | 8 | 8 of 194 |
+| Decision-Making and Behavioral Economics | 7 | 7 of 194 |
+| Personality Traits and Psychology | 6 | 6 of 194 |
+| Attachment and Relationship Dynamics | 5 | 5 of 194 |
+| Social Power and Status Dynamics | 5 | 5 of 194 |
+| Autism Spectrum Disorder Research | 4 | 4 of 194 |
+| Meta-analysis and systematic reviews | 4 | 4 of 194 |
+| Racial and Ethnic Identity Research | 4 | 4 of 194 |
 
 ### Orientation
 
@@ -279,3 +279,4 @@
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length; submission fee. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

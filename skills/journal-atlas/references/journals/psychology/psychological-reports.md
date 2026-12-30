@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0033-2941,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,092.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 2236 |
-| Behavioral and Psychological Studies | 1728 |
-| Social and Intergroup Psychology | 1377 |
-| Behavioral Health and Interventions | 1163 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 919 |
-| Personality Traits and Psychology | 900 |
-| Psychotherapy Techniques and Applications | 863 |
-| Attachment and Relationship Dynamics | 853 |
-| Early Childhood Education and Development | 806 |
-| Job Satisfaction and Organizational Behavior | 794 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Impact of Technology on Adolescents | 67 | 67 of 1092 |
+| Job Satisfaction and Organizational Behavior | 61 | 61 of 1092 |
+| COVID-19 and Mental Health | 50 | 50 of 1092 |
+| Mindfulness and Compassion Interventions | 42 | 42 of 1092 |
+| Personality Traits and Psychology | 42 | 42 of 1092 |
+| Psychological Well-being and Life Satisfaction | 29 | 29 of 1092 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 29 | 29 of 1092 |
+| Attachment and Relationship Dynamics | 27 | 27 of 1092 |
+| Social and Intergroup Psychology | 26 | 26 of 1092 |
+| Bullying, Victimization, and Aggression | 24 | 24 of 1092 |
 
 ### Orientation
 
@@ -266,3 +266,4 @@ According to 知乎 search summaries (the original could not be verified directl
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; home link corrected (the old address redirects to advertising sites). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; peer review type filled; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

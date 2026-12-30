@@ -825,6 +825,44 @@ def test_best_suited_for_counts_only_when_it_names_a_topic():
     assert scored("Work on older adults.")[0] > bare[0]
 
 
+def test_the_strategic_part_raises_a_score_by_a_little_and_lowers_it_freely():
+    """Naming the topic took a venue with 1 article in 200 on it from 14 to 46."""
+    paper = fit_score.Paper(topics=["Older adults"])
+
+    def total(count, **extra):
+        table = {"topics": [("Older adults", count), ("Bioethics", 200 - count)]}
+        return fit_score.compute_score(paper, {**table, **extra}, fit_score.DEFAULT_WEIGHTS)[0]
+
+    for count in (1, 5, 20, 100):
+        gain = total(count, best_suited_for="Work on older adults.") - total(count)
+        assert 0 < gain <= fit_score.WEAK_SUPPORT_GAIN
+    assert total(5, best_suited_for="Work on older adults.") < total(20)
+    assert total(100, not_recommended_for="Older adults") < total(100) - 5
+
+
+def test_an_automated_rating_of_a_method_is_weak_support():
+    """The keyword count behind it can show that a method is rare, not that it
+    is welcome; its 3 took a venue from 12 to 34 until 2026-12-30."""
+    note = "7 article(s) found - automated evidence-only estimate, capped conservatively"
+    content = ("### Methodological Preferences\n\n| Method | Receptiveness (0-5) | Evidence |\n|---|---|---|\n"
+               f"| Qualitative interviews | 3 | {note} |\n| Meta-analysis | 2 | {note} |\n"
+               f"| Autoethnography | 0 | {note} |\n| Case study | 1 | {note} |\n| Survey | 3 | 40 of 200 articles |\n")
+    every = fit_score._extract_methodology_scores(content)
+    firm = fit_score._extract_methodology_scores(content, firm_only=True)
+    assert firm == {"autoethnography": 0, "case study": 1, "survey": 3}
+    assert set(every) - set(firm) == {"qualitative interviews", "meta-analysis"}
+
+    def total(method):
+        journal = {"topics": [("Older adults", 1), ("Bioethics", 199)],
+                   "methodology_scores": every, "firm_methodology_scores": firm}
+        paper = fit_score.Paper(topics=["Older adults"], methodology=method)
+        return fit_score.compute_score(paper, journal, fit_score.DEFAULT_WEIGHTS)[0]
+
+    unrated = total("archival research")
+    assert unrated < total("qualitative interviews") <= unrated + fit_score.WEAK_SUPPORT_GAIN < total("survey")
+    assert total("autoethnography") < unrated
+
+
 def test_strategic_is_unknown_when_nothing_speaks():
     paper = fit_score.Paper(methodology="autoethnography", timeline_priority="normal")
     assert fit_score.score_strategic(paper, {}) is None

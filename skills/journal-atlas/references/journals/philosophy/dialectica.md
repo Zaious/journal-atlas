@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0012-2017,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 85.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 546 |
-| Logic and Philosophy of Science | 420 |
-| Philosophy of Biology and Scientific Explanation | 386 |
-| Epistemology, Ethics, and Metaphysics | 304 |
-| Linguistics and Discourse Analysis | 177 |
-| Classical Philosophy and Thought | 176 |
-| Philosophical Ethics and Theory | 118 |
-| Logic, Reasoning, and Knowledge | 113 |
-| French Territorial Governance | 98 |
-| Historical Linguistics and Language Studies | 95 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy and Theoretical Science | 30 | 30 of 85 |
+| Epistemology, Ethics, and Metaphysics | 23 | 23 of 85 |
+| Philosophical Ethics and Theory | 9 | 9 of 85 |
+| Syntax, Semantics, Linguistic Variation | 5 | 5 of 85 |
+| Philosophy of Biology and Scientific Explanation | 5 | 5 of 85 |
+| Medieval Philosophy and Theology | 3 | 3 of 85 |
+| History and Theory of Mathematics | 2 | 2 of 85 |
+| Logic and Philosophy of Science | 2 | 2 of 85 |
+| Logic, Reasoning, and Knowledge | 1 | 1 of 85 |
+| Relativity and Gravitational Theory | 1 | 1 of 85 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@ SciRev respondents rated review-report quality 4.0/5 and rated the review commen
 | 2026-12-22 | Data audit: publisher corrected; submission status added; topic names updated to OpenAlex's current ones; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

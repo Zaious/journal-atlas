@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0033-295X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 300.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Academic and Historical Perspectives in Psychology | 558 |
-| Decision-Making and Behavioral Economics | 364 |
-| Child and Animal Learning Development | 360 |
-| Visual perception and processing mechanisms | 355 |
-| Neural and Behavioral Psychology Studies | 320 |
-| Memory Processes and Influences | 267 |
-| Behavioral and Psychological Studies | 239 |
-| Cognitive Science and Mapping | 202 |
-| Cognitive Abilities and Testing | 181 |
-| Neural dynamics and brain function | 179 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Decision-Making and Behavioral Economics | 43 | 43 of 300 |
+| Neural and Behavioral Psychology Studies | 30 | 30 of 300 |
+| Visual perception and processing mechanisms | 27 | 27 of 300 |
+| Memory Processes and Influences | 27 | 27 of 300 |
+| Categorization, perception, and language | 12 | 12 of 300 |
+| Social and Intergroup Psychology | 8 | 8 of 300 |
+| Child and Animal Learning Development | 8 | 8 of 300 |
+| Memory and Neural Mechanisms | 7 | 7 of 300 |
+| Language Development and Disorders | 7 | 7 of 300 |
+| Cognitive and developmental aspects of mathematical skills | 6 | 6 of 300 |
 
 ### Orientation
 
@@ -277,3 +277,4 @@
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0140-1971,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 696.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 1324 |
-| Bullying, Victimization, and Aggression | 497 |
-| Attachment and Relationship Dynamics | 462 |
-| Early Childhood Education and Development | 335 |
-| Youth Development and Social Support | 299 |
-| Child Abuse and Trauma | 282 |
-| Adolescent Sexual and Reproductive Health | 265 |
-| Impact of Technology on Adolescents | 226 |
-| Identity, Memory, and Therapy | 226 |
-| Suicide and Self-Harm Studies | 204 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 80 | 80 of 696 |
+| Bullying, Victimization, and Aggression | 62 | 62 of 696 |
+| Impact of Technology on Adolescents | 59 | 59 of 696 |
+| Suicide and Self-Harm Studies | 27 | 27 of 696 |
+| Adolescent Sexual and Reproductive Health | 22 | 22 of 696 |
+| Sleep and related disorders | 20 | 20 of 696 |
+| Racial and Ethnic Identity Research | 18 | 18 of 696 |
+| COVID-19 and Mental Health | 17 | 17 of 696 |
+| Career Development and Diversity | 17 | 17 of 696 |
+| LGBTQ Health, Identity, and Policy | 16 | 16 of 696 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

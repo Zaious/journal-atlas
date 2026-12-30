@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-8205,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 442.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 1782 |
-| Philosophy and Theoretical Science | 1717 |
-| Philosophical Ethics and Theory | 919 |
-| Classical Philosophy and Thought | 729 |
-| Philosophy of Biology and Scientific Explanation | 642 |
-| Free Will and Agency | 454 |
-| Phenomenology and Existential Philosophy | 430 |
-| Political Philosophy and Ethics | 388 |
-| Psychology of Moral and Emotional Judgment | 368 |
-| Theology and Philosophy of Evil | 341 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 114 | 114 of 442 |
+| Philosophical Ethics and Theory | 107 | 107 of 442 |
+| Philosophy and Theoretical Science | 64 | 64 of 442 |
+| Phenomenology and Existential Philosophy | 41 | 41 of 442 |
+| Political Philosophy and Ethics | 11 | 11 of 442 |
+| Logic, Reasoning, and Knowledge | 11 | 11 of 442 |
+| Syntax, Semantics, Linguistic Variation | 10 | 10 of 442 |
+| Kantian Philosophy and Modern Interpretations | 8 | 8 of 442 |
+| Classical Philosophy and Thought | 7 | 7 of 442 |
+| Ethics, Aesthetics, and Art | 6 | 6 of 442 |
 
 ### Orientation
 
@@ -252,3 +252,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's rule on uploading manuscripts corrected: it binds reviewers and editors; source line of the peer review type corrected. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

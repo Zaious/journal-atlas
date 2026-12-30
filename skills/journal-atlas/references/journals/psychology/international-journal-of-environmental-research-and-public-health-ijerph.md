@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1660-4601,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 40,670.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| COVID-19 and Mental Health | 3445 |
-| Obesity, Physical Activity, Diet | 3347 |
-| Air Quality and Health Impacts | 3324 |
-| Health disparities and outcomes | 2715 |
-| Physical Activity and Health | 2121 |
-| Climate Change and Health Impacts | 2045 |
-| Urban Green Space and Health | 1827 |
-| Urban Transport and Accessibility | 1687 |
-| Smoking Behavior and Cessation | 1425 |
-| COVID-19 epidemiological studies | 1349 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| COVID-19 and Mental Health | 1409 | 1409 of 40670 |
+| Physical Activity and Health | 1150 | 1150 of 40670 |
+| Smoking Behavior and Cessation | 599 | 599 of 40670 |
+| Sports Performance and Training | 528 | 528 of 40670 |
+| Urban Green Space and Health | 468 | 468 of 40670 |
+| Air Quality and Health Impacts | 445 | 445 of 40670 |
+| Energy, Environment, Economic Growth | 430 | 430 of 40670 |
+| COVID-19 epidemiological studies | 426 | 426 of 40670 |
+| Dental Health and Care Utilization | 340 | 340 of 40670 |
+| Impact of Technology on Adolescents | 331 | 331 of 40670 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,707 to CHF 2,500; open access model sourced; peer review type checked and sourced. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

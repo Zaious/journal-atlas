@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0011-0035,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 163.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Counseling Practices and Supervision | 2057 |
-| Psychotherapy Techniques and Applications | 512 |
-| Counseling, Therapy, and Family Dynamics | 291 |
-| Mentoring and Academic Development | 246 |
-| Educational and Psychological Assessments | 224 |
-| Reflective Practices in Education | 202 |
-| Collaborative Teaching and Inclusion | 160 |
-| Academic and Historical Perspectives in Psychology | 133 |
-| Child Therapy and Development | 108 |
-| Psychology, Coaching, and Therapy | 74 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Counseling Practices and Supervision | 104 | 104 of 163 |
+| Doctoral Education Challenges and Solutions | 9 | 9 of 163 |
+| Religion, Spirituality, and Psychology | 6 | 6 of 163 |
+| Mindfulness and Compassion Interventions | 3 | 3 of 163 |
+| Critical Race Theory in Education | 3 | 3 of 163 |
+| Stress and Burnout Research | 3 | 3 of 163 |
+| Qualitative Research Methods and Applications | 3 | 3 of 163 |
+| Psychology Research and Bibliometrics | 3 | 3 of 163 |
+| LGBTQ Health, Identity, and Policy | 2 | 2 of 163 |
+| International Student and Expatriate Challenges | 2 | 2 of 163 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,630 to USD 3,190; open access model filled; the journal's own AI rule added. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; length limits filled from the association's pages. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1046-1310,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 7,210.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 1331 |
-| Job Satisfaction and Organizational Behavior | 934 |
-| Psychological Well-being and Life Satisfaction | 918 |
-| COVID-19 and Mental Health | 799 |
-| Impact of Technology on Adolescents | 792 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 739 |
-| Behavioral Health and Interventions | 697 |
-| Attachment and Relationship Dynamics | 591 |
-| Resilience and Mental Health | 578 |
-| Social and Intergroup Psychology | 573 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 478 | 478 of 7210 |
+| Impact of Technology on Adolescents | 330 | 330 of 7210 |
+| COVID-19 and Mental Health | 328 | 328 of 7210 |
+| Mindfulness and Compassion Interventions | 213 | 213 of 7210 |
+| Child and Adolescent Psychosocial and Emotional Development | 195 | 195 of 7210 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 189 | 189 of 7210 |
+| Psychological Well-being and Life Satisfaction | 172 | 172 of 7210 |
+| Psychometric Methodologies and Testing | 149 | 149 of 7210 |
+| Personality Traits and Psychology | 136 | 136 of 7210 |
+| Bullying, Victimization, and Aggression | 135 | 135 of 7210 |
 
 ### Orientation
 
@@ -274,3 +274,4 @@ Consistent observations with concrete source support: (1) Slowness is the main c
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,490; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

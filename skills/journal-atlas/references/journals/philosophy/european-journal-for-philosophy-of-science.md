@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1879-4912,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 355.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy of Biology and Scientific Explanation | 420 |
-| Quantum Mechanics and Applications | 129 |
-| Epistemology, Ethics, and Metaphysics | 99 |
-| Philosophy and Theoretical Science | 74 |
-| Feminist Epistemology and Gender Studies | 52 |
-| Science and Climate Studies | 42 |
-| Relativity and Gravitational Theory | 37 |
-| Embodied and Extended Cognition | 33 |
-| Evolutionary Game Theory and Cooperation | 30 |
-| Origins and Evolution of Life | 30 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy of Biology and Scientific Explanation | 165 | 165 of 355 |
+| Quantum Mechanics and Applications | 30 | 30 of 355 |
+| Epistemology, Ethics, and Metaphysics | 18 | 18 of 355 |
+| Logic and Philosophy of Science | 16 | 16 of 355 |
+| Science Education and Pedagogy | 10 | 10 of 355 |
+| Feminist Epistemology and Gender Studies | 10 | 10 of 355 |
+| Relativity and Gravitational Theory | 9 | 9 of 355 |
+| Philosophy and Theoretical Science | 7 | 7 of 355 |
+| History and Theory of Mathematics | 6 | 6 of 355 |
+| Cosmology and Gravitation Theories | 5 | 5 of 355 |
 
 ### Orientation
 
@@ -252,3 +252,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

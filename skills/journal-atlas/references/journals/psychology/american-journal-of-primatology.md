@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0275-2565,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 534.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Primate Behavior and Ecology | 3990 |
-| Animal Behavior and Reproduction | 1586 |
-| Animal Vocal Communication and Behavior | 1447 |
-| Wildlife Ecology and Conservation | 811 |
-| Amphibian and Reptile Biology | 409 |
-| Neuroendocrine regulation and behavior | 354 |
-| Child and Animal Learning Development | 288 |
-| Animal Behavior and Welfare Studies | 225 |
-| Evolutionary Psychology and Human Behavior | 203 |
-| Bat Biology and Ecology Studies | 181 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Primate Behavior and Ecology | 318 | 318 of 534 |
+| Animal Behavior and Welfare Studies | 23 | 23 of 534 |
+| Genetic diversity and population structure | 14 | 14 of 534 |
+| Animal Vocal Communication and Behavior | 14 | 14 of 534 |
+| Gut microbiota and health | 11 | 11 of 534 |
+| Wildlife Ecology and Conservation | 10 | 10 of 534 |
+| Zoonotic diseases and public health | 9 | 9 of 534 |
+| Species Distribution and Climate Change | 8 | 8 of 534 |
+| Conservation, Ecology, Wildlife Education | 6 | 6 of 534 |
+| Animal Behavior and Reproduction | 5 | 5 of 534 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked; AI policy row brought in line with its summary; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length guidance, abstract. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

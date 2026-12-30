@@ -2,12 +2,18 @@
 """Does the venue that published a paper rank high for that paper's topics?
 
     python replay_rank.py draw    # network: OpenAlex; writes the sample file
+    python replay_rank.py draw --part test   # network: adds a part with new venues
+    python replay_rank.py details # network: adds each paper's method and keywords
     python replay_rank.py run     # offline: ranks every paper of the sample
 
 The sample holds papers published in 2026. Most topic tables count 2021-2025, so
 few of the papers are in the counts they are tested against. `dev` and `held` have
 different venues in the by-venue part, and different papers in the by-output part.
-Choose a rule on `dev`; look at `held` once, to confirm it.
+Choose a rule on `dev`; look at `held` once, to confirm it. `held` was used for the
+first change of 2026-12-30, so `test` was drawn for the second.
+
+`method` is what the title and abstract name (METHOD_WORDS), empty when they name
+none. `keywords` are OpenAlex's, closer than its topic names to what people type.
 
 This measures agreement with where papers appeared. It is not the accuracy of a
 recommendation: the papers' topics and the venues' tables come from the same
@@ -37,6 +43,21 @@ SEED = 20261230
 VENUES, PAPERS_PER_VENUE, BY_OUTPUT = 120, 5, 500
 METHODS = (None, "quantitative", "qualitative")
 YEAR = "2026"
+FIELDS = ("part", "drawn", "work", "entry", "topics", "method", "keywords")
+
+# The first line that matches the title or abstract names the paper's method.
+METHOD_WORDS = (
+    ("autoethnography", r"auto-?ethnograph"),
+    ("meta-analysis", r"meta-?analy"),
+    ("systematic review", r"(?:systematic|scoping) (?:literature )?review"),
+    ("mixed methods", r"mixed[- ]methods?"),
+    ("randomized controlled trial", r"randomi[sz]ed"),
+    ("ethnography", r"ethnograph"),
+    ("qualitative interviews", r"(?:semi-?structured|in-?depth|qualitative) interviews?|interviews with|thematic analysis"),
+    ("experiment", r"\bexperiments?\b|experimental(?:ly)? (?:design|stud|condition|manipulat)"),
+    ("survey", r"\bquestionnaires?\b|\bsurvey(?:s|ed)?\b"),
+    ("case study", r"\bcase stud(?:y|ies)\b"),
+)
 
 
 def entries() -> list[dict]:
@@ -87,12 +108,50 @@ def papers_of(keys: list[str], n: int, seed: int) -> list[tuple[str, str, str, l
     return rows
 
 
-def draw() -> None:
+def saved() -> list[dict]:
+    with SAMPLE.open(encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def save(rows: list[dict]) -> None:
+    with SAMPLE.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, FIELDS, restval="", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def details() -> None:
+    """Fill `method` and `keywords`, 50 papers a request. The abstract is read, not kept."""
+    rows = saved()
+    blank = sorted({r["work"] for r in rows if not r.get("keywords")})
+    found = {}
+    for i in range(0, len(blank), 50):
+        got = ask(f"openalex:{'|'.join(blank[i:i + 50])}", select="id,title,abstract_inverted_index,keywords",
+                  **{"per-page": 50})
+        for work in got["results"]:
+            places = [(at, word) for word, ats in (work.get("abstract_inverted_index") or {}).items() for at in ats]
+            text = " ".join([work.get("title") or "", *(word for _, word in sorted(places))])
+            method = next((name for name, words in METHOD_WORDS if re.search(words, text, re.IGNORECASE)), "")
+            top = sorted(work.get("keywords") or [], key=lambda k: -k["score"])[:3]
+            found[work["id"].rsplit("/", 1)[-1]] = (method, ";".join(k["display_name"] for k in top))
+    for row in rows:
+        if row["work"] in found:
+            row["method"], row["keywords"] = found[row["work"]]
+    save(rows)
+    print(f"{len(found)} of {len(blank)} papers read; {sum(bool(m) for m, _ in found.values())} name a method")
+
+
+def draw(part: str | None = None) -> None:
+    """The whole sample, or, with `part`, one more part whose venues are in no other."""
     pool = [e for e in entries() if e["key"]]
     rng = random.Random(SEED)
     order = rng.sample(pool, len(pool))
-    rows, used = [], set()
-    for name, venues in (("dev", order[:VENUES]), ("held", order[VENUES:2 * VENUES])):
+    kept = saved() if part else []
+    rows, used = [], {r["work"] for r in kept}
+    taken = {r["entry"] for r in kept if r["drawn"] == "venue"}
+    groups = ((part, [v for v in order if v["entry"] not in taken][:VENUES]),) if part else (
+        ("dev", order[:VENUES]), ("held", order[VENUES:2 * VENUES]))
+    for name, venues in groups:
         with ThreadPoolExecutor(4) as workers:
             for venue, found in zip(venues, workers.map(lambda v: papers_of([v["key"]], PAPERS_PER_VENUE, SEED), venues)):
                 rows += [(name, "venue", work, venue["entry"], ";".join(topics)) for work, _, _, topics in found]
@@ -102,17 +161,14 @@ def draw() -> None:
     batches = [ids[i:i + 90] for i in range(0, len(ids), 90)]
     sizes = [ask(f"primary_location.source.id:{'|'.join(b)},publication_year:{YEAR},type:article",
                  **{"per-page": 1})["meta"]["count"] for b in batches]
-    for name, seed in (("dev", SEED + 1), ("held", SEED + 2)):
+    for name, seed in ((part, SEED + 3),) if part else (("dev", SEED + 1), ("held", SEED + 2)):
         for batch, size in zip(batches, sizes):
             n = min(100, max(1, round(BY_OUTPUT * size / sum(sizes))))
             for work, source, _, topics in papers_of(batch, n, seed):
                 if work not in used and source in by_id:
                     used.add(work)
                     rows.append((name, "output", work, by_id[source], ";".join(topics)))
-    with SAMPLE.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle, lineterminator="\n")
-        writer.writerow(("part", "drawn", "work", "entry", "topics"))
-        writer.writerows(rows)
+    save(kept + [dict(zip(FIELDS, row)) for row in rows])
     print(f"{len(rows)} papers written to {SAMPLE.name}")
 
 
@@ -180,8 +236,7 @@ def summary(found: list[int]) -> str:
 
 
 def run(part: str, workers: int, out: Path | None) -> None:
-    with SAMPLE.open(encoding="utf-8", newline="") as handle:
-        rows = [r for r in csv.DictReader(handle) if part in (r["part"], "all")]
+    rows = [r for r in saved() if part in (r["part"], "all")]
     _load()
     known = {v["entry"] for v in _VENUES}
     rows = [r for r in rows if r["entry"] in known]
@@ -201,9 +256,14 @@ def run(part: str, workers: int, out: Path | None) -> None:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("action", choices=("draw", "run"))
-    parser.add_argument("--part", choices=("dev", "held", "all"), default="dev")
+    parser.add_argument("action", choices=("draw", "details", "run"))
+    parser.add_argument("--part", choices=("dev", "held", "test", "all"))
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--out", type=Path, help="also write the rank of every paper, as JSON")
     options = parser.parse_args()
-    draw() if options.action == "draw" else run(options.part, options.workers, options.out)
+    if options.action == "draw":
+        draw(options.part)
+    elif options.action == "details":
+        details()
+    else:
+        run(options.part or "dev", options.workers, options.out)

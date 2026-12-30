@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0022-5053,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 265.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 1614 |
-| Historical Philosophy and Science | 604 |
-| Philosophical Ethics and Theory | 594 |
-| Seventeenth-Century Political and Philosophical Thought | 496 |
-| Medieval and Classical Philosophy | 445 |
-| Nietzsche, Schopenhauer, and Hegel | 343 |
-| Medieval Philosophy and Theology | 321 |
-| History of Science and Medicine | 305 |
-| Historical, Religious, and Philosophical Studies | 245 |
-| Logic and Philosophy of Science | 238 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Classical Philosophy and Thought | 54 | 54 of 265 |
+| Seventeenth-Century Political and Philosophical Thought | 44 | 44 of 265 |
+| Kantian Philosophy and Modern Interpretations | 32 | 32 of 265 |
+| Medieval Philosophy and Theology | 20 | 20 of 265 |
+| Nietzsche, Schopenhauer, and Hegel | 18 | 18 of 265 |
+| Phenomenology and Existential Philosophy | 10 | 10 of 265 |
+| Medieval and Classical Philosophy | 9 | 9 of 265 |
+| Epistemology, Ethics, and Metaphysics | 8 | 8 of 265 |
+| Philosophy and Historical Thought | 7 | 7 of 265 |
+| Historical Philosophy and Science | 6 | 6 of 265 |
 
 ### Orientation
 
@@ -254,3 +254,4 @@ The Endoxa blog (2018 informal survey) gives JHP an overall editorial experience
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission fee added; word limit added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

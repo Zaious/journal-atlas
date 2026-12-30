@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-8213,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 167.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Rhetoric and Communication Studies | 509 |
-| Classical Philosophy and Thought | 150 |
-| Philosophy, Ethics, and Existentialism | 113 |
-| Discourse Analysis in Language Studies | 105 |
-| Language, Metaphor, and Cognition | 104 |
-| Pragmatism in Philosophy and Education | 92 |
-| Hannah Arendt's Political Philosophy | 71 |
-| Epistemology, Ethics, and Metaphysics | 57 |
-| Classical Antiquity Studies | 56 |
-| Seventeenth-Century Political and Philosophical Thought | 51 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Rhetoric and Communication Studies | 64 | 64 of 167 |
+| Linguistics and Discourse Analysis | 16 | 16 of 167 |
+| Classical Philosophy and Thought | 13 | 13 of 167 |
+| Hannah Arendt's Political Philosophy | 5 | 5 of 167 |
+| Posthumanist Ethics and Activism | 4 | 4 of 167 |
+| Phenomenology and Existential Philosophy | 4 | 4 of 167 |
+| African cultural and philosophical studies | 3 | 3 of 167 |
+| Foucault, Power, and Ethics | 3 | 3 of 167 |
+| Translation Studies and Practices | 2 | 2 of 167 |
+| Epistemology, Ethics, and Metaphysics | 2 | 2 of 167 |
 
 ### Orientation
 
@@ -250,3 +250,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the publisher's policy page: substantive use must be disclosed. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

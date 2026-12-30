@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 474.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 2431 |
-| Epistemology, Ethics, and Metaphysics | 1640 |
-| Philosophy of Biology and Scientific Explanation | 976 |
-| Philosophical Ethics and Theory | 566 |
-| Wittgensteinian philosophy and applications | 490 |
-| Free Will and Agency | 404 |
-| Logic and Philosophy of Science | 341 |
-| Logic, Reasoning, and Knowledge | 318 |
-| Classical Philosophy and Thought | 314 |
-| Political Philosophy and Ethics | 311 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 155 | 155 of 474 |
+| Philosophical Ethics and Theory | 88 | 88 of 474 |
+| Philosophy and Theoretical Science | 70 | 70 of 474 |
+| Logic, Reasoning, and Knowledge | 23 | 23 of 474 |
+| Syntax, Semantics, Linguistic Variation | 16 | 16 of 474 |
+| Political Philosophy and Ethics | 11 | 11 of 474 |
+| Ethics, Aesthetics, and Art | 11 | 11 of 474 |
+| Free Will and Agency | 7 | 7 of 474 |
+| Feminist Epistemology and Gender Studies | 7 | 7 of 474 |
+| Decision-Making and Behavioral Economics | 6 | 6 of 474 |
 
 ### Orientation
 
@@ -254,3 +254,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy corrected: the text rested on the publisher's policy for book authors; replaced by the journal's instructions and the publisher's policy for journals. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,20 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0039-3215,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 258.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Logic, Reasoning, and Knowledge | 1596 |
-| Advanced Algebra and Logic | 1486 |
-| Logic, programming, and type systems | 803 |
-| Rough Sets and Fuzzy Logic | 364 |
-| Semantic Web and Ontologies | 254 |
-| Legal and Regulatory Analysis | 215 |
-| Linguistic, Cultural, and Literary Studies | 214 |
-| Military Weapons and Equipment | 214 |
-| Computability, Logic, AI Algorithms | 204 |
-| semigroups and automata theory | 203 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Advanced Algebra and Logic | 157 | 157 of 258 |
+| Logic, Reasoning, and Knowledge | 78 | 78 of 258 |
+| Advanced Topology and Set Theory | 10 | 10 of 258 |
+| Logic, programming, and type systems | 7 | 7 of 258 |
+| Logic and Philosophy of Science | 3 | 3 of 258 |
+| Philosophy and Theoretical Science | 1 | 1 of 258 |
+| Computability, Logic, AI Algorithms | 1 | 1 of 258 |
+| History and Theory of Mathematics | 1 | 1 of 258 |
 
 ### Orientation
 
@@ -263,3 +261,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher's current rules, sorted by risk, replace a one-line summary of its older guidance page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

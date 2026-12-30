@@ -127,22 +127,14 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-8868,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 84.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 1028 |
-| Historical, Religious, and Philosophical Studies | 378 |
-| Classical Antiquity Studies | 348 |
-| Medieval and Classical Philosophy | 214 |
-| Philosophical Ethics and Theory | 88 |
-| Historical Philosophy and Science | 62 |
-| Philosophy and Theoretical Science | 31 |
-| Seventeenth-Century Political and Philosophical Thought | 30 |
-| Organic Chemistry Synthesis Methods | 28 |
-| Historical and Literary Studies | 27 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Classical Philosophy and Thought | 83 | 83 of 84 |
+| Medieval Philosophy and Theology | 1 | 1 of 84 |
 
 ### Orientation
 
@@ -255,3 +247,4 @@ No first-hand narrative source found. Only available data point: Endoxa.blog 201
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added; publisher name updated. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

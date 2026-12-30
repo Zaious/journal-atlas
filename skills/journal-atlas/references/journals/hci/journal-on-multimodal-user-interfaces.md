@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1783-7677,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 107.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Tactile and Sensory Interactions | 121 |
-| Speech and dialogue systems | 72 |
-| Social Robot Interaction and HRI | 58 |
-| Emotion and Mood Recognition | 53 |
-| Gaze Tracking and Assistive Technology | 53 |
-| Virtual Reality Applications and Impacts | 52 |
-| Interactive and Immersive Displays | 46 |
-| Multisensory perception and integration | 39 |
-| Hand Gesture Recognition Systems | 36 |
-| Usability and User Interface Design | 32 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Robot Interaction and HRI | 12 | 12 of 107 |
+| Human-Automation Interaction and Safety | 10 | 10 of 107 |
+| Tactile and Sensory Interactions | 9 | 9 of 107 |
+| Interactive and Immersive Displays | 7 | 7 of 107 |
+| Augmented Reality Applications | 7 | 7 of 107 |
+| Virtual Reality Applications and Impacts | 6 | 6 of 107 |
+| Emotion and Mood Recognition | 5 | 5 of 107 |
+| Music Technology and Sound Studies | 5 | 5 of 107 |
+| Hand Gesture Recognition Systems | 4 | 4 of 107 |
+| Teleoperation and Haptic Systems | 4 | 4 of 107 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open with a closing date. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

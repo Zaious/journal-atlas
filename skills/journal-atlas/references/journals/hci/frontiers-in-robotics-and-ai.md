@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2296-9144,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,439.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Social Robot Interaction and HRI | 366 |
-| Soft Robotics and Applications | 358 |
-| Robot Manipulation and Learning | 348 |
-| Modular Robots and Swarm Intelligence | 271 |
-| Prosthetics and Rehabilitation Robotics | 207 |
-| Reinforcement Learning in Robotics | 160 |
-| Muscle activation and electromyography studies | 144 |
-| Robotic Path Planning Algorithms | 142 |
-| AI in Service Interactions | 138 |
-| Robotics and Sensor-Based Localization | 133 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Robot Interaction and HRI | 267 | 267 of 1439 |
+| Soft Robotics and Applications | 171 | 171 of 1439 |
+| Robot Manipulation and Learning | 110 | 110 of 1439 |
+| Robotic Locomotion and Control | 60 | 60 of 1439 |
+| Prosthetics and Rehabilitation Robotics | 57 | 57 of 1439 |
+| Reinforcement Learning in Robotics | 51 | 51 of 1439 |
+| Robotics and Sensor-Based Localization | 43 | 43 of 1439 |
+| Teleoperation and Haptic Systems | 38 | 38 of 1439 |
+| Robotic Path Planning Algorithms | 36 | 36 of 1439 |
+| Human-Automation Interaction and Safety | 18 | 18 of 1439 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@ Only a single personal experience on 知乎 and a single SciRev review are avail
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

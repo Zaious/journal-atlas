@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2723-9640,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 120.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Wittgensteinian philosophy and applications | 21 |
-| Philosophy and Theoretical Science | 18 |
-| Classical Philosophy and Thought | 17 |
-| Embodied and Extended Cognition | 14 |
-| Phenomenology and Existential Philosophy | 12 |
-| Aesthetic Perception and Analysis | 11 |
-| Logic and Philosophy of Science | 10 |
-| Philosophical Ethics and Theory | 8 |
-| Geographies of human-animal interactions | 7 |
-| Philosophy, Ethics, and Existentialism | 7 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Wittgensteinian philosophy and applications | 20 | 20 of 120 |
+| Philosophy and Theoretical Science | 9 | 9 of 120 |
+| Visual Culture and Art Theory | 9 | 9 of 120 |
+| Seventeenth-Century Political and Philosophical Thought | 7 | 7 of 120 |
+| Art, Politics, and Modernism | 6 | 6 of 120 |
+| Pragmatism in Philosophy and Education | 5 | 5 of 120 |
+| Classical Philosophy and Thought | 4 | 4 of 120 |
+| Embodied and Extended Cognition | 4 | 4 of 120 |
+| Syntax, Semantics, Linguistic Variation | 3 | 3 of 120 |
+| Philosophical Ethics and Theory | 3 | 3 of 120 |
 
 ### Orientation
 
@@ -251,3 +251,4 @@
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |
 | 2026-12-25 | Special issues: the open call (30 April 2027) added; the call that closed on 30 April 2026 no longer described as open. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

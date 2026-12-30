@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1380-7501,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 10,095.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Advanced Steganography and Watermarking Techniques | 2712 |
-| Advanced Image and Video Retrieval Techniques | 2205 |
-| Chaos-based Image/Signal Encryption | 2179 |
-| Digital Media Forensic Detection | 1798 |
-| Video Surveillance and Tracking Methods | 1607 |
-| Image Retrieval and Classification Techniques | 1522 |
-| Video Analysis and Summarization | 1322 |
-| Advanced Vision and Imaging | 1162 |
-| Human Pose and Action Recognition | 1059 |
-| Image Enhancement Techniques | 991 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Advanced Steganography and Watermarking Techniques | 554 | 554 of 10095 |
+| Advanced Neural Network Applications | 509 | 509 of 10095 |
+| Chaos-based Image/Signal Encryption | 458 | 458 of 10095 |
+| Smart Agriculture and AI | 271 | 271 of 10095 |
+| Emotion and Mood Recognition | 247 | 247 of 10095 |
+| Video Surveillance and Tracking Methods | 246 | 246 of 10095 |
+| Medical Image Segmentation Techniques | 232 | 232 of 10095 |
+| AI in cancer detection | 228 | 228 of 10095 |
+| Image Enhancement Techniques | 214 | 214 of 10095 |
+| Handwritten Text Recognition Techniques | 191 | 191 of 10095 |
 
 ### Orientation
 
@@ -274,3 +274,4 @@ Only scattered, unsystematic descriptions: one case on the 小木虫 forum compl
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; abstract limit added; recorded that there is no submission fee. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open with a closing date. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

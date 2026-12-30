@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0748-9633,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 210.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Counseling Practices and Supervision | 1312 |
-| Psychotherapy Techniques and Applications | 519 |
-| Child and Adolescent Psychosocial and Emotional Development | 393 |
-| Counseling, Therapy, and Family Dynamics | 305 |
-| Parental Involvement in Education | 229 |
-| Family and Disability Support Research | 194 |
-| Attachment and Relationship Dynamics | 192 |
-| Child Therapy and Development | 186 |
-| Educational and Psychological Assessments | 172 |
-| Academic and Historical Perspectives in Psychology | 159 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Counseling Practices and Supervision | 60 | 60 of 210 |
+| Stress and Burnout Research | 15 | 15 of 210 |
+| Psychotherapy Techniques and Applications | 11 | 11 of 210 |
+| Mental Health Treatment and Access | 8 | 8 of 210 |
+| Suicide and Self-Harm Studies | 7 | 7 of 210 |
+| Child Abuse and Trauma | 6 | 6 of 210 |
+| Psychological Well-being and Life Satisfaction | 5 | 5 of 210 |
+| Mindfulness and Compassion Interventions | 5 | 5 of 210 |
+| Grief, Bereavement, and Mental Health | 5 | 5 of 210 |
+| Substance Abuse Treatment and Outcomes | 4 | 4 of 210 |
 
 ### Orientation
 
@@ -274,3 +274,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; notes that said a page could not be read removed where that page has since been read; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

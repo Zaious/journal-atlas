@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0038-1527,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 236.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Theology and Philosophy of Evil | 518 |
-| Religion and Society Interactions | 154 |
-| Indian and Buddhist Studies | 151 |
-| Philosophy, Ethics, and Existentialism | 125 |
-| Biblical Studies and Interpretation | 119 |
-| Religious Studies and Spiritual Practices | 110 |
-| Philosophy and Theoretical Science | 103 |
-| Karl Barth and Christian Theology | 100 |
-| Medieval and Classical Philosophy | 95 |
-| Paranormal Experiences and Beliefs | 85 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Indian and Buddhist Studies | 27 | 27 of 236 |
+| Study and Philosophy of Religion | 25 | 25 of 236 |
+| Theology and Philosophy of Evil | 24 | 24 of 236 |
+| Philosophical Ethics and Theory | 16 | 16 of 236 |
+| Phenomenology and Existential Philosophy | 15 | 15 of 236 |
+| Epistemology, Ethics, and Metaphysics | 12 | 12 of 236 |
+| Karl Barth and Christian Theology | 11 | 11 of 236 |
+| Islamic Thought and Society Studies | 7 | 7 of 236 |
+| Kierkegaardian Philosophy and Influence | 7 | 7 of 236 |
+| Philosophy, Ethics, and Existentialism | 4 | 4 of 236 |
 
 ### Orientation
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0022-5363,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 232.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 403 |
-| Political Philosophy and Ethics | 326 |
-| Ethics in medical practice | 194 |
-| Epistemology, Ethics, and Metaphysics | 176 |
-| Free Will and Agency | 132 |
-| Psychology of Moral and Emotional Judgment | 121 |
-| Theology and Philosophy of Evil | 116 |
-| War, Ethics, and Justification | 105 |
-| Classical Philosophy and Thought | 99 |
-| Philosophy and Theoretical Science | 89 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 153 | 153 of 232 |
+| Political Philosophy and Ethics | 15 | 15 of 232 |
+| Classical Philosophy and Thought | 9 | 9 of 232 |
+| Epistemology, Ethics, and Metaphysics | 8 | 8 of 232 |
+| Environmental Philosophy and Ethics | 6 | 6 of 232 |
+| Animal Law and Welfare | 5 | 5 of 232 |
+| Chinese history and philosophy | 3 | 3 of 232 |
+| Feminist Epistemology and Gender Studies | 3 | 3 of 232 |
+| Values and Moral Education | 3 | 3 of 232 |
+| Psychological Well-being and Life Satisfaction | 2 | 2 of 232 |
 
 ### Orientation
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

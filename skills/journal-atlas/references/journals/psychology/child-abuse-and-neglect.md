@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0145-2134,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,876.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child Abuse and Trauma | 5976 |
-| Intimate Partner and Family Violence | 1550 |
-| Child Welfare and Adoption | 1296 |
-| Child and Adolescent Psychosocial and Emotional Development | 1291 |
-| Child Abuse and Related Trauma | 1081 |
-| Homicide, Infanticide, and Child Abuse | 1079 |
-| Migration, Health and Trauma | 623 |
-| Posttraumatic Stress Disorder Research | 621 |
-| Psychopathy, Forensic Psychiatry, Sexual Offending | 551 |
-| Homelessness and Social Issues | 536 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child Abuse and Trauma | 847 | 847 of 1876 |
+| Child Welfare and Adoption | 279 | 279 of 1876 |
+| Child Abuse and Related Trauma | 102 | 102 of 1876 |
+| Intimate Partner and Family Violence | 74 | 74 of 1876 |
+| Suicide and Self-Harm Studies | 57 | 57 of 1876 |
+| Bullying, Victimization, and Aggression | 46 | 46 of 1876 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 32 | 32 of 1876 |
+| Sexual Assault and Victimization Studies | 31 | 31 of 1876 |
+| Sex work and related issues | 28 | 28 of 1876 |
+| Children's Rights and Participation | 19 | 19 of 1876 |
 
 ### Orientation
 
@@ -264,3 +264,4 @@ One SciRev reviewer comment (accepted manuscript, most recent entry) characteriz
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,980 to USD 3,950; open access model filled; peer review type filled; abstract limit filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

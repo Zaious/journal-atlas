@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0276-3478,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,088.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Eating Disorders and Behaviors | 5603 |
-| Body Image and Dysmorphia Studies | 1251 |
-| Obsessive-Compulsive Spectrum Disorders | 1114 |
-| Child Nutrition and Feeding Issues | 1002 |
-| Obesity, Physical Activity, Diet | 957 |
-| Obesity and Health Practices | 777 |
-| Bariatric Surgery and Outcomes | 714 |
-| Impact of Technology on Adolescents | 524 |
-| Behavioral Health and Interventions | 255 |
-| Sexuality, Behavior, and Technology | 188 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Eating Disorders and Behaviors | 1017 | 1017 of 1088 |
+| Child Nutrition and Feeding Issues | 8 | 8 of 1088 |
+| Mobile Crowdsensing and Crowdsourcing | 5 | 5 of 1088 |
+| Consumer Attitudes and Food Labeling | 5 | 5 of 1088 |
+| Suicide and Self-Harm Studies | 4 | 4 of 1088 |
+| Obesity and Health Practices | 4 | 4 of 1088 |
+| Bone health and osteoporosis research | 3 | 3 of 1088 |
+| Bariatric Surgery and Outcomes | 3 | 3 of 1088 |
+| Digital Mental Health Interventions | 3 | 3 of 1088 |
+| Artificial Intelligence in Healthcare and Education | 3 | 3 of 1088 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; AI policy row brought in line with its summary; acceptance rate row without a rate cleared, its text moved to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length, abstract, submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

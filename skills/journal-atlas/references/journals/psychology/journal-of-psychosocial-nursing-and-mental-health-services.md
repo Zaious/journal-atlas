@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0279-3695,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 520.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mental Health Treatment and Access | 378 |
-| Child and Adolescent Psychosocial and Emotional Development | 300 |
-| Schizophrenia research and treatment | 293 |
-| Psychiatric care and mental health services | 287 |
-| Mental Health and Psychiatry | 222 |
-| Psychotherapy Techniques and Applications | 219 |
-| Resilience and Mental Health | 203 |
-| Human auditory perception and evaluation | 200 |
-| Health and Well-being Studies | 193 |
-| Healthcare Decision-Making and Restraints | 190 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Art Therapy and Mental Health | 41 | 41 of 520 |
+| Schizophrenia research and treatment | 21 | 21 of 520 |
+| COVID-19 and Mental Health | 21 | 21 of 520 |
+| Suicide and Self-Harm Studies | 20 | 20 of 520 |
+| Substance Abuse Treatment and Outcomes | 19 | 19 of 520 |
+| Mental Health Treatment and Access | 17 | 17 of 520 |
+| Maternal Mental Health During Pregnancy and Postpartum | 16 | 16 of 520 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 12 | 12 of 520 |
+| Attention Deficit Hyperactivity Disorder | 11 | 11 of 520 |
+| Opioid Use Disorder Treatment | 11 | 11 of 520 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added; a line on what the journal takes now added. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

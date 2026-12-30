@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1074-9039,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 88.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Education and Learning Practices | 243 |
-| Educational and Psychological Assessments | 90 |
-| Innovative Teaching and Learning Methods | 83 |
-| Teacher Education and Leadership Studies | 81 |
-| Early Childhood Education and Development | 68 |
-| Social Representations and Identity | 68 |
-| Language, Discourse, Communication Strategies | 56 |
-| Information Systems Theories and Implementation | 49 |
-| Language, Metaphor, and Cognition | 45 |
-| EFL/ESL Teaching and Learning | 36 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Education and Learning Practices | 17 | 17 of 88 |
+| Psychology of Development and Education | 16 | 16 of 88 |
+| Teacher Education and Leadership Studies | 5 | 5 of 88 |
+| Early Childhood Education and Development | 4 | 4 of 88 |
+| Social Representations and Identity | 3 | 3 of 88 |
+| Indigenous and Place-Based Education | 3 | 3 of 88 |
+| Science Education and Pedagogy | 2 | 2 of 88 |
+| Music History and Culture | 2 | 2 of 88 |
+| Pragmatism in Philosophy and Education | 2 | 2 of 88 |
+| Digital Education and Society | 2 | 2 of 88 |
 
 ### Orientation
 
@@ -272,3 +272,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

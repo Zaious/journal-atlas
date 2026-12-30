@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1092-4388,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,637.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Language Development and Disorders | 2652 |
-| Phonetics and Phonology Research | 2124 |
-| Hearing Loss and Rehabilitation | 1760 |
-| Voice and Speech Disorders | 1341 |
-| Neurobiology of Language and Bilingualism | 1335 |
-| Stuttering Research and Treatment | 1286 |
-| Reading and Literacy Development | 1229 |
-| Hearing Impairment and Communication | 771 |
-| Dysphagia Assessment and Management | 519 |
-| Hearing, Cochlea, Tinnitus, Genetics | 458 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Language Development and Disorders | 348 | 348 of 1637 |
+| Voice and Speech Disorders | 240 | 240 of 1637 |
+| Hearing Loss and Rehabilitation | 225 | 225 of 1637 |
+| Phonetics and Phonology Research | 157 | 157 of 1637 |
+| Neurobiology of Language and Bilingualism | 94 | 94 of 1637 |
+| Stuttering Research and Treatment | 78 | 78 of 1637 |
+| Hearing Impairment and Communication | 55 | 55 of 1637 |
+| Dysphagia Assessment and Management | 54 | 54 of 1637 |
+| Autism Spectrum Disorder Research | 47 | 47 of 1637 |
+| Reading and Literacy Development | 46 | 46 of 1637 |
 
 ### Orientation
 
@@ -266,3 +266,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 2,000; open access model filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

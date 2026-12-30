@@ -125,22 +125,14 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0004-802X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 109.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Augustinian Studies and Theology | 885 |
-| Classical Studies and Legal History | 488 |
-| Religious and Theological Studies | 403 |
-| Historical, Religious, and Philosophical Studies | 311 |
-| Libraries, Manuscripts, and Books | 257 |
-| Medieval Philosophy and Theology | 223 |
-| Theology and Canon Law Studies | 213 |
-| Classical Philosophy and Thought | 163 |
-| Archaeology of Roman Hispania and Gaul | 131 |
-| Cultural and Mythological Studies | 91 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Augustinian Studies and Theology | 98 | 98 of 109 |
+| Historical, Religious, and Philosophical Studies | 3 | 3 of 109 |
 
 ### Orientation
 
@@ -254,3 +246,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI leniency set to 1, the score for a ban on generative AI in the manuscript. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

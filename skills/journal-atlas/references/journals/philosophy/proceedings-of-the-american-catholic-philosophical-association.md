@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0065-7638,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 95.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 230 |
-| Theology and Philosophy of Evil | 213 |
-| Medieval Philosophy and Theology | 187 |
-| Philosophical Ethics and Theory | 174 |
-| Phenomenology and Existential Philosophy | 161 |
-| Wittgensteinian philosophy and applications | 159 |
-| American Constitutional Law and Politics | 116 |
-| Philosophy of Biology and Scientific Explanation | 102 |
-| Medieval and Classical Philosophy | 86 |
-| Political Philosophy and Ethics | 83 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Medieval Philosophy and Theology | 36 | 36 of 95 |
+| Classical Philosophy and Thought | 9 | 9 of 95 |
+| Catholicism and Religious Studies | 7 | 7 of 95 |
+| Philosophical Ethics and Theory | 6 | 6 of 95 |
+| Phenomenology and Existential Philosophy | 5 | 5 of 95 |
+| Philosophy and Theoretical Science | 2 | 2 of 95 |
+| Karl Barth and Christian Theology | 2 | 2 of 95 |
+| Medieval and Classical Philosophy | 2 | 2 of 95 |
+| Theology and Philosophy of Evil | 2 | 2 of 95 |
+| Ethics and bioethics in healthcare | 2 | 2 of 95 |
 
 ### Orientation
 
@@ -255,3 +255,4 @@
 | 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

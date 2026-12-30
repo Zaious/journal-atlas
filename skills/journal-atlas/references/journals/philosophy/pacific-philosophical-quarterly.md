@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-5621,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 150.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 573 |
-| Philosophy and Theoretical Science | 481 |
-| Philosophical Ethics and Theory | 292 |
-| Free Will and Agency | 212 |
-| Political Philosophy and Ethics | 178 |
-| Philosophy of Biology and Scientific Explanation | 157 |
-| Psychology of Moral and Emotional Judgment | 132 |
-| Classical Philosophy and Thought | 87 |
-| Theology and Philosophy of Evil | 87 |
-| War, Ethics, and Justification | 73 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 36 | 36 of 150 |
+| Epistemology, Ethics, and Metaphysics | 33 | 33 of 150 |
+| Philosophy and Theoretical Science | 17 | 17 of 150 |
+| Political Philosophy and Ethics | 7 | 7 of 150 |
+| Syntax, Semantics, Linguistic Variation | 6 | 6 of 150 |
+| Seventeenth-Century Political and Philosophical Thought | 6 | 6 of 150 |
+| Kantian Philosophy and Modern Interpretations | 5 | 5 of 150 |
+| Free Will and Agency | 4 | 4 of 150 |
+| Ethics, Aesthetics, and Art | 4 | 4 of 150 |
+| Feminist Epistemology and Gender Studies | 3 | 3 of 150 |
 
 ### Orientation
 
@@ -256,3 +256,4 @@
 | 2026-12-25 | Open access fee changed from USD 3,040 to USD 2,900, from the publisher's price file of 23 December 2026; a length given without a source moved out of the framing note. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

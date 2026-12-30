@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0020-7047,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 134.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Theology and Philosophy of Evil | 812 |
-| Karl Barth and Christian Theology | 217 |
-| Philosophy and Theoretical Science | 186 |
-| Epistemology, Ethics, and Metaphysics | 174 |
-| Religion and Society Interactions | 149 |
-| Philosophical Ethics and Theory | 137 |
-| Biblical Studies and Interpretation | 111 |
-| War, Ethics, and Justification | 101 |
-| Paranormal Experiences and Beliefs | 99 |
-| Medieval Philosophy and Theology | 99 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Theology and Philosophy of Evil | 42 | 42 of 134 |
+| Study and Philosophy of Religion | 21 | 21 of 134 |
+| Epistemology, Ethics, and Metaphysics | 15 | 15 of 134 |
+| Karl Barth and Christian Theology | 13 | 13 of 134 |
+| Philosophical Ethics and Theory | 8 | 8 of 134 |
+| Philosophy and Theoretical Science | 6 | 6 of 134 |
+| Medieval Philosophy and Theology | 6 | 6 of 134 |
+| Wittgensteinian philosophy and applications | 3 | 3 of 134 |
+| Kantian Philosophy and Modern Interpretations | 3 | 3 of 134 |
+| Kierkegaardian Philosophy and Influence | 3 | 3 of 134 |
 
 ### Orientation
 
@@ -249,3 +249,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

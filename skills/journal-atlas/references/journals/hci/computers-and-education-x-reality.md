@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2949-6780,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 121.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Virtual Reality Applications and Impacts | 119 |
-| Augmented Reality Applications | 58 |
-| Educational Games and Gamification | 37 |
-| Visual and Cognitive Learning Processes | 22 |
-| Education and Learning Interventions | 12 |
-| Simulation-Based Education in Healthcare | 11 |
-| Innovative Teaching and Learning Methods | 9 |
-| Online and Blended Learning | 8 |
-| Mobile Learning in Education | 8 |
-| EFL/ESL Teaching and Learning | 7 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Virtual Reality Applications and Impacts | 63 | 63 of 121 |
+| Augmented Reality Applications | 25 | 25 of 121 |
+| Educational Games and Gamification | 7 | 7 of 121 |
+| Teaching and Learning Programming | 4 | 4 of 121 |
+| Technology Adoption and User Behaviour | 3 | 3 of 121 |
+| Autism Spectrum Disorder Research | 2 | 2 of 121 |
+| Teacher Education and Leadership Studies | 1 | 1 of 121 |
+| EFL/ESL Teaching and Learning | 1 | 1 of 121 |
+| Emotion and Mood Recognition | 1 | 1 of 121 |
+| International Student and Expatriate Challenges | 1 | 1 of 121 |
 
 ### Orientation
 
@@ -264,3 +264,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; abstract limit added; preprint rule added; AI rule corrected: use is not limited to language. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

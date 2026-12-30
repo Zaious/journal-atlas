@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1747-5732,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 545.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychiatric care and mental health services | 702 |
-| Counseling Practices and Supervision | 443 |
-| Psychotherapy Techniques and Applications | 441 |
-| Educational and Psychological Assessments | 338 |
-| Counseling, Therapy, and Family Dynamics | 293 |
-| Mental Health and Patient Involvement | 278 |
-| Academic and Historical Perspectives in Psychology | 260 |
-| Mental Health and Psychiatry | 254 |
-| Child and Adolescent Psychosocial and Emotional Development | 217 |
-| Family and Disability Support Research | 200 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychology and Mental Health | 60 | 60 of 545 |
+| Psychiatric care and mental health services | 33 | 33 of 545 |
+| Counseling Practices and Supervision | 29 | 29 of 545 |
+| COVID-19 and Mental Health | 28 | 28 of 545 |
+| Eating Disorders and Behaviors | 17 | 17 of 545 |
+| Telemedicine and Telehealth Implementation | 12 | 12 of 545 |
+| Disability Rights and Representation | 12 | 12 of 545 |
+| Social Work Education and Practice | 12 | 12 of 545 |
+| Health Services Management and Policy | 12 | 12 of 545 |
+| Psychotherapy Techniques and Applications | 11 | 11 of 545 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | Guidelines for contributors opened again: no rule on AI. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

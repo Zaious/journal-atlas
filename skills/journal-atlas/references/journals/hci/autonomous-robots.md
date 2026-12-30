@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0929-5593,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 260.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Robotic Path Planning Algorithms | 498 |
-| Robotics and Sensor-Based Localization | 464 |
-| Robot Manipulation and Learning | 318 |
-| Modular Robots and Swarm Intelligence | 223 |
-| Robotic Locomotion and Control | 211 |
-| Distributed Control Multi-Agent Systems | 171 |
-| Reinforcement Learning in Robotics | 128 |
-| Prosthetics and Rehabilitation Robotics | 110 |
-| Advanced Vision and Imaging | 102 |
-| Advanced Image and Video Retrieval Techniques | 98 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Robotics and Sensor-Based Localization | 44 | 44 of 260 |
+| Robotic Path Planning Algorithms | 43 | 43 of 260 |
+| Robot Manipulation and Learning | 35 | 35 of 260 |
+| Reinforcement Learning in Robotics | 22 | 22 of 260 |
+| Modular Robots and Swarm Intelligence | 15 | 15 of 260 |
+| Robotic Locomotion and Control | 13 | 13 of 260 |
+| Distributed Control Multi-Agent Systems | 10 | 10 of 260 |
+| Social Robot Interaction and HRI | 7 | 7 of 260 |
+| AI-based Problem Solving and Planning | 7 | 7 of 260 |
+| Underwater Vehicles and Communication Systems | 5 | 5 of 260 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@ SciRev ratings: review report quality 4.0/5.0 (fairly high), overall handling ra
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 4 open calls read on the publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -126,22 +126,22 @@ Source for this section: https://journals.sagepub.com/author-instructions/psc (W
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13. The counts are OpenAlex topic-assignment counts, and one article can carry several topics, so they are not a partition of the journal's output.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0191-4537,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 438.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Critical Theory and Philosophy | 459 |
-| Political Philosophy and Ethics | 440 |
-| Philosophy, Ethics, and Existentialism | 239 |
-| Hannah Arendt's Political Philosophy | 210 |
-| Political Theology and Sovereignty | 190 |
-| Political Economy and Marxism | 161 |
-| Foucault, Power, and Ethics | 158 |
-| Religion and Society Interactions | 124 |
-| Philosophical Ethics and Theory | 109 |
-| Psychoanalysis, Philosophy, and Politics | 97 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Political Philosophy and Ethics | 53 | 53 of 438 |
+| Critical Theory and Philosophy | 45 | 45 of 438 |
+| Political Theory and Democracy | 36 | 36 of 438 |
+| Foucault, Power, and Ethics | 21 | 21 of 438 |
+| Marxism and Critical Theory | 16 | 16 of 438 |
+| Political Theology and Sovereignty | 15 | 15 of 438 |
+| Pragmatism in Philosophy and Education | 13 | 13 of 438 |
+| Hannah Arendt's Political Philosophy | 13 | 13 of 438 |
+| Feminist Epistemology and Gender Studies | 11 | 11 of 438 |
+| Chinese history and philosophy | 9 | 9 of 438 |
 
 ### Orientation
 
@@ -328,3 +328,4 @@ Counts of articles mentioning each topic in titles/abstracts, 498 records with a
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

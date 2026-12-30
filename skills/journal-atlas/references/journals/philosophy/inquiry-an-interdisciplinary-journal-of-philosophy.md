@@ -128,22 +128,22 @@ Source for this section: the journal's Instructions for authors, read through th
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13. The counts are OpenAlex topic-assignment counts, and one article can carry several topics, so they are not a partition of the journal's output.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0020-174X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 762.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 764 |
-| Epistemology, Ethics, and Metaphysics | 726 |
-| Philosophical Ethics and Theory | 468 |
-| Philosophy of Biology and Scientific Explanation | 382 |
-| Political Philosophy and Ethics | 242 |
-| Psychology of Moral and Emotional Judgment | 215 |
-| Free Will and Agency | 198 |
-| Classical Philosophy and Thought | 153 |
-| Philosophy, Ethics, and Existentialism | 139 |
-| Logic and Philosophy of Science | 137 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 230 | 230 of 762 |
+| Philosophy and Theoretical Science | 121 | 121 of 762 |
+| Philosophical Ethics and Theory | 95 | 95 of 762 |
+| Syntax, Semantics, Linguistic Variation | 48 | 48 of 762 |
+| Nietzsche, Schopenhauer, and Hegel | 26 | 26 of 762 |
+| Free Will and Agency | 21 | 21 of 762 |
+| Political Philosophy and Ethics | 17 | 17 of 762 |
+| Logic, Reasoning, and Knowledge | 17 | 17 of 762 |
+| Feminist Epistemology and Gender Studies | 17 | 17 of 762 |
+| Misinformation and Its Impacts | 14 | 14 of 762 |
 
 ### Orientation
 
@@ -322,3 +322,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; review type, length, abstract. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

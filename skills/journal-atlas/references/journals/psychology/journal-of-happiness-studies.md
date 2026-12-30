@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1389-4978,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 627.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychological Well-being and Life Satisfaction | 1558 |
-| Optimism, Hope, and Well-being | 380 |
-| Health disparities and outcomes | 365 |
-| Psychological and Temporal Perspectives Research | 288 |
-| Behavioral Health and Interventions | 172 |
-| Cultural Differences and Values | 159 |
-| Employment and Welfare Studies | 159 |
-| Mindfulness and Compassion Interventions | 146 |
-| Resilience and Mental Health | 146 |
-| Mental Health Research Topics | 137 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychological Well-being and Life Satisfaction | 335 | 335 of 627 |
+| Aging and Gerontology Research | 18 | 18 of 627 |
+| Optimism, Hope, and Well-being | 17 | 17 of 627 |
+| COVID-19 and Mental Health | 15 | 15 of 627 |
+| Mindfulness and Compassion Interventions | 14 | 14 of 627 |
+| Flow Experience in Various Fields | 10 | 10 of 627 |
+| Religion, Spirituality, and Psychology | 8 | 8 of 627 |
+| Work-Family Balance Challenges | 8 | 8 of 627 |
+| Humor Studies and Applications | 8 | 8 of 627 |
+| Child and Adolescent Psychosocial and Emotional Development | 7 | 7 of 627 |
 
 ### Orientation
 
@@ -269,3 +269,4 @@ Review difficulty rated 3.8/5.0 (on the hard side), review report quality 3.1/5.
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,090 to USD 3,590; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

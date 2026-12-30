@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0190-0013,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 165.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy, Ethics, and Existentialism | 268 |
-| Classical Philosophy and Thought | 179 |
-| Contemporary Literature and Criticism | 136 |
-| Poetry Analysis and Criticism | 136 |
-| Wittgensteinian philosophy and applications | 132 |
-| Language, Metaphor, and Cognition | 128 |
-| Pragmatism in Philosophy and Education | 105 |
-| Themes in Literature Analysis | 105 |
-| Ethics, Aesthetics, and Art | 98 |
-| Narrative Theory and Analysis | 91 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy and Literary Analysis | 19 | 19 of 165 |
+| Ethics, Aesthetics, and Art | 18 | 18 of 165 |
+| Comparative and World Literature | 11 | 11 of 165 |
+| Poetry Analysis and Criticism | 10 | 10 of 165 |
+| Shakespeare, Adaptation, and Literary Criticism | 10 | 10 of 165 |
+| Classical Philosophy and Thought | 8 | 8 of 165 |
+| Wittgensteinian philosophy and applications | 8 | 8 of 165 |
+| Literary Theory and Cultural Hermeneutics | 6 | 6 of 165 |
+| American and British Literature Analysis | 6 | 6 of 165 |
+| Narrative Theory and Analysis | 5 | 5 of 165 |
 
 ### Orientation
 
@@ -254,3 +254,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission fee added; text about the closure moved out of the acceptance-rate row; publication status added: closed to submissions until 2027-05-15; word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: AI rule, from the publisher's document. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

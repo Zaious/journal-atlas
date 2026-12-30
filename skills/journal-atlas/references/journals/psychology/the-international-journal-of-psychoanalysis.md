@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0020-7578,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 380.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 2167 |
-| Academic and Historical Perspectives in Psychology | 555 |
-| Psychoanalysis and Psychopathology Research | 551 |
-| Mental Health and Psychiatry | 387 |
-| Psychoanalysis and Social Critique | 261 |
-| Psychology and Mental Health | 257 |
-| Transactional Analysis in Psychotherapy | 238 |
-| Psychoanalysis, Philosophy, and Politics | 184 |
-| Counseling, Therapy, and Family Dynamics | 168 |
-| Personality Disorders and Psychopathology | 110 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychoanalysis and Psychopathology Research | 288 | 288 of 380 |
+| Psychoanalysis and Social Critique | 39 | 39 of 380 |
+| Psychoanalysis, Philosophy, and Politics | 6 | 6 of 380 |
+| Academic and Historical Perspectives in Psychology | 4 | 4 of 380 |
+| Memory, violence, and history | 4 | 4 of 380 |
+| Cultural, Psychoanalytic, and Sociopolitical Reflections | 3 | 3 of 380 |
+| LGBTQ Health, Identity, and Policy | 2 | 2 of 380 |
+| Musicology and Musical Analysis | 2 | 2 of 380 |
+| Terrorism, Counterterrorism, and Political Violence | 2 | 2 of 380 |
+| Jewish and Middle Eastern Studies | 2 | 2 of 380 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

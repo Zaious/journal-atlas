@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2673-4192,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 740.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Virtual Reality Applications and Impacts | 590 |
-| Augmented Reality Applications | 168 |
-| Tactile and Sensory Interactions | 104 |
-| Action Observation and Synchronization | 88 |
-| Human-Automation Interaction and Safety | 48 |
-| Spatial Cognition and Navigation | 46 |
-| Visual perception and processing mechanisms | 45 |
-| Stroke Rehabilitation and Recovery | 44 |
-| Interactive and Immersive Displays | 43 |
-| Digital Mental Health Interventions | 36 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Virtual Reality Applications and Impacts | 382 | 382 of 740 |
+| Augmented Reality Applications | 52 | 52 of 740 |
+| Interactive and Immersive Displays | 16 | 16 of 740 |
+| Tactile and Sensory Interactions | 16 | 16 of 740 |
+| Teleoperation and Haptic Systems | 15 | 15 of 740 |
+| Stroke Rehabilitation and Recovery | 13 | 13 of 740 |
+| Social Robot Interaction and HRI | 12 | 12 of 740 |
+| Surgical Simulation and Training | 9 | 9 of 740 |
+| Gaze Tracking and Assistive Technology | 9 | 9 of 740 |
+| Spatial Cognition and Navigation | 9 | 9 of 740 |
 
 ### Orientation
 
@@ -266,3 +266,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 18 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

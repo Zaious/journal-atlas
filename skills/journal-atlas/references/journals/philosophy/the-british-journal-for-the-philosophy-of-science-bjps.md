@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0007-0882,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 286.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy of Biology and Scientific Explanation | 1987 |
-| Epistemology, Ethics, and Metaphysics | 1334 |
-| Philosophy and Theoretical Science | 1089 |
-| Quantum Mechanics and Applications | 493 |
-| Science and Climate Studies | 438 |
-| Evolution and Science Education | 225 |
-| Relativity and Gravitational Theory | 175 |
-| Logic and Philosophy of Science | 169 |
-| Evolutionary Game Theory and Cooperation | 161 |
-| Classical Philosophy and Thought | 125 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy of Biology and Scientific Explanation | 103 | 103 of 286 |
+| Epistemology, Ethics, and Metaphysics | 34 | 34 of 286 |
+| Quantum Mechanics and Applications | 25 | 25 of 286 |
+| Philosophy and Theoretical Science | 21 | 21 of 286 |
+| Relativity and Gravitational Theory | 17 | 17 of 286 |
+| Logic and Philosophy of Science | 8 | 8 of 286 |
+| Language and cultural evolution | 6 | 6 of 286 |
+| Mental Health and Psychiatry | 6 | 6 of 286 |
+| Noncommutative and Quantum Gravity Theories | 4 | 4 of 286 |
+| Feminist Epistemology and Gender Studies | 4 | 4 of 286 |
 
 ### Orientation
 
@@ -263,3 +263,4 @@
 | 2026-12-22 | The journal's own AI policy read and added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: open access fee, page limit, time to a decision. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

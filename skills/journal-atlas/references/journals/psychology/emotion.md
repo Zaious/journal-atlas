@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1528-3542,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 782.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mental Health Research Topics | 831 |
-| Child and Adolescent Psychosocial and Emotional Development | 562 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 480 |
-| Face Recognition and Perception | 449 |
-| Neural and Behavioral Psychology Studies | 440 |
-| Psychological Well-being and Life Satisfaction | 322 |
-| Emotions and Moral Behavior | 320 |
-| Psychology of Moral and Emotional Judgment | 297 |
-| Cultural Differences and Values | 282 |
-| Behavioral Health and Interventions | 266 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Face Recognition and Perception | 80 | 80 of 782 |
+| Neural and Behavioral Psychology Studies | 77 | 77 of 782 |
+| Attachment and Relationship Dynamics | 61 | 61 of 782 |
+| Child and Adolescent Psychosocial and Emotional Development | 56 | 56 of 782 |
+| Emotions and Moral Behavior | 55 | 55 of 782 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 49 | 49 of 782 |
+| Psychological Well-being and Life Satisfaction | 48 | 48 of 782 |
+| Mental Health Research Topics | 33 | 33 of 782 |
+| Cultural Differences and Values | 20 | 20 of 782 |
+| Psychology of Moral and Emotional Judgment | 18 | 18 of 782 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

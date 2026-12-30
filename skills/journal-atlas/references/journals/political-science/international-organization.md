@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); the Orientation counts come from Crossref records, as stated there. The local spine (OpenAlex snapshot 2026-07-13) stores topic names only, with no counts.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0020-8183 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (181 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0020-8183,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 116 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 181.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0020-8183,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 207.
 
-| Topic | Article Count |
-|-------|--------------|
-| International Relations and Foreign Policy | 90 |
-| Political Conflict and Governance | 45 |
-| Electoral Systems and Political Participation | 15 |
-| Global Peace and Security Dynamics | 13 |
-| Social and Intergroup Psychology | 11 |
-| Globalization and political ideologies | 9 |
-| Global trade and economics | 8 |
-| Terrorism, Counterterrorism, and Political Violence | 8 |
-| International Development and Aid | 8 |
-| European and Russian Geopolitical Military Strategies | 8 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| International Relations and Foreign Policy | 55 | 55 of 207 |
+| Political Conflict and Governance | 20 | 20 of 207 |
+| Global trade and economics | 9 | 9 of 207 |
+| Climate Change Policy and Economics | 7 | 7 of 207 |
+| Terrorism, Counterterrorism, and Political Violence | 7 | 7 of 207 |
+| Migration, Refugees, and Integration | 5 | 5 of 207 |
+| Global Financial Crisis and Policies | 5 | 5 of 207 |
+| Nuclear Issues and Defense | 4 | 4 of 207 |
+| International Development and Aid | 3 | 3 of 207 |
+| Peacebuilding and International Security | 3 | 3 of 207 |
 
 ### Orientation
 
@@ -351,3 +351,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

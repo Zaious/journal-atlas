@@ -129,24 +129,24 @@
 
 ## Subject Density
 
-> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23. The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-11-25).
+> Based on Crossref records (not OpenAlex), 2021-11-23 to 2026-11-23. The Top Topics table below is the one OpenAlex-based part (works API, retrieved 2026-12-30).
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0886-7356 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (160 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0886-7356,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 200 topic groups were returned, which is the API's per-page cap of 200, sorted by count; only the top 10 are shown. The 10th and 11th topics are tied at 7; the order between tied topics is the API's. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 160.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0886-7356,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 151.
 
-| Topic | Article Count |
-|-------|--------------|
-| Anthropological Studies and Insights | 55 |
-| Geographies of human-animal interactions | 20 |
-| Migration and Exile Studies | 10 |
-| Migration, Refugees, and Integration | 8 |
-| Gender and Feminist Studies | 8 |
-| Urban Planning and Governance | 7 |
-| Posthumanist Ethics and Activism | 7 |
-| Diaspora, migration, transnational identity | 7 |
-| Agriculture, Land Use, Rural Development | 7 |
-| Decolonial Thought and Epistemologies | 7 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anthropological Studies and Insights | 26 | 26 of 151 |
+| Migration and Exile Studies | 9 | 9 of 151 |
+| Geographies of human-animal interactions | 8 | 8 of 151 |
+| Urban Planning and Governance | 4 | 4 of 151 |
+| Feminist Theory and Gender Studies | 4 | 4 of 151 |
+| South Asian Studies and Conflicts | 3 | 3 of 151 |
+| Indigenous Cultures and History | 3 | 3 of 151 |
+| Migration, Refugees, and Integration | 2 | 2 of 151 |
+| Criminal Justice and Corrections Analysis | 2 | 2 of 151 |
+| Disability Rights and Representation | 2 | 2 of 151 |
 
 ### Orientation
 
@@ -330,3 +330,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI rule: the limit on generated text, until now only in the row on permission, is in the summary. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

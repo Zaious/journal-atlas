@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0960-8788,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 307.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Historical Philosophy and Science | 439 |
-| Classical Philosophy and Thought | 346 |
-| Philosophical Ethics and Theory | 343 |
-| Seventeenth-Century Political and Philosophical Thought | 264 |
-| Medieval and Classical Philosophy | 196 |
-| Logic and Philosophy of Science | 179 |
-| Philosophy and Theoretical Science | 178 |
-| History of Science and Medicine | 135 |
-| Philosophy of Biology and Scientific Explanation | 90 |
-| Political Philosophy and Ethics | 89 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Seventeenth-Century Political and Philosophical Thought | 45 | 45 of 307 |
+| Classical Philosophy and Thought | 29 | 29 of 307 |
+| Kantian Philosophy and Modern Interpretations | 28 | 28 of 307 |
+| Medieval and Classical Philosophy | 26 | 26 of 307 |
+| Epistemology, Ethics, and Metaphysics | 20 | 20 of 307 |
+| Medieval Philosophy and Theology | 20 | 20 of 307 |
+| Logic and Philosophy of Science | 14 | 14 of 307 |
+| Nietzsche, Schopenhauer, and Hegel | 12 | 12 of 307 |
+| Phenomenology and Existential Philosophy | 10 | 10 of 307 |
+| Philosophical and Theoretical Analysis | 10 | 10 of 307 |
 
 ### Orientation
 
@@ -260,3 +260,4 @@ Only a single Daily Nous reader comment is available as first-hand support, noti
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

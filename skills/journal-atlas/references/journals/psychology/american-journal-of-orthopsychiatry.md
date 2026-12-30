@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0002-9432,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 323.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 1101 |
-| Psychotherapy Techniques and Applications | 761 |
-| Occupational Therapy Practice and Research | 667 |
-| Child and Adolescent Health | 571 |
-| Child Therapy and Development | 504 |
-| Child Abuse and Trauma | 494 |
-| Early Childhood Education and Development | 449 |
-| Counseling, Therapy, and Family Dynamics | 403 |
-| Child Welfare and Adoption | 400 |
-| Homelessness and Social Issues | 387 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Racial and Ethnic Identity Research | 47 | 47 of 323 |
+| LGBTQ Health, Identity, and Policy | 28 | 28 of 323 |
+| Migration, Health and Trauma | 18 | 18 of 323 |
+| COVID-19 and Mental Health | 17 | 17 of 323 |
+| Suicide and Self-Harm Studies | 16 | 16 of 323 |
+| Child Abuse and Trauma | 14 | 14 of 323 |
+| Homelessness and Social Issues | 14 | 14 of 323 |
+| Mental Health Treatment and Access | 12 | 12 of 323 |
+| Child Welfare and Adoption | 12 | 12 of 323 |
+| Posttraumatic Stress Disorder Research | 6 | 6 of 323 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length; submission fee. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

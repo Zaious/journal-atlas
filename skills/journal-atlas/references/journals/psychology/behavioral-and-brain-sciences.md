@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0140-525X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,318.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Animal Learning Development | 2034 |
-| Evolutionary Game Theory and Cooperation | 1480 |
-| Neural dynamics and brain function | 1398 |
-| Language and cultural evolution | 1207 |
-| Evolutionary Psychology and Human Behavior | 1073 |
-| Action Observation and Synchronization | 1022 |
-| Philosophy of Biology and Scientific Explanation | 940 |
-| Memory and Neural Mechanisms | 886 |
-| Psychology of Moral and Emotional Judgment | 849 |
-| Visual perception and processing mechanisms | 833 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Decision-Making and Behavioral Economics | 119 | 119 of 1318 |
+| Evolutionary Psychology and Human Behavior | 94 | 94 of 1318 |
+| Child and Animal Learning Development | 92 | 92 of 1318 |
+| Language and cultural evolution | 90 | 90 of 1318 |
+| Embodied and Extended Cognition | 66 | 66 of 1318 |
+| Social and Intergroup Psychology | 60 | 60 of 1318 |
+| Philosophy and Theoretical Science | 54 | 54 of 1318 |
+| Primate Behavior and Ecology | 48 | 48 of 1318 |
+| Philosophy of Biology and Scientific Explanation | 43 | 43 of 1318 |
+| Neuroscience and Music Perception | 39 | 39 of 1318 |
 
 ### Orientation
 
@@ -277,3 +277,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to none; the journal's own AI rule added; peer review type checked and sourced. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule corrected: the ban on AI-generated arguments and text covers commentaries and commentary proposals, not target articles; word limits added. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source; a public account of the review, with its source. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

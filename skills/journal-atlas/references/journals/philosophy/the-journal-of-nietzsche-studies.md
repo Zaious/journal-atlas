@@ -125,22 +125,13 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0968-8005,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 79.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Nietzsche, Schopenhauer, and Hegel | 887 |
-| Philosophy, Ethics, and Existentialism | 321 |
-| Philosophical Ethics and Theory | 233 |
-| Education, Literature, Philosophy Research | 130 |
-| David Hume Studies | 90 |
-| German Literature and Culture Studies | 77 |
-| Philosophy and Historical Thought | 36 |
-| Psychoanalysis, Philosophy, and Politics | 35 |
-| Critical Theory and Philosophy | 30 |
-| Theology and Philosophy of Evil | 21 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Nietzsche, Schopenhauer, and Hegel | 79 | 79 of 79 |
 
 ### Orientation
 
@@ -256,3 +247,4 @@
 | 2026-12-22 | The second length limit, on the publisher's page, added; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the publisher's policy page: substantive use must be disclosed. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0014-0139,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 781.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ergonomics and Musculoskeletal Disorders | 2077 |
-| Musculoskeletal pain and rehabilitation | 1495 |
-| Human-Automation Interaction and Safety | 1384 |
-| Occupational Health and Safety Research | 966 |
-| Ergonomics and Human Factors | 838 |
-| Occupational Health and Performance | 610 |
-| Effects of Vibration on Health | 587 |
-| Safety Warnings and Signage | 482 |
-| Sports Performance and Training | 459 |
-| Muscle activation and electromyography studies | 443 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ergonomics and Musculoskeletal Disorders | 154 | 154 of 781 |
+| Human-Automation Interaction and Safety | 129 | 129 of 781 |
+| Occupational Health and Performance | 48 | 48 of 781 |
+| Ergonomics and Human Factors | 28 | 28 of 781 |
+| Prosthetics and Rehabilitation Robotics | 23 | 23 of 781 |
+| Traffic and Road Safety | 21 | 21 of 781 |
+| Effects of Vibration on Health | 15 | 15 of 781 |
+| Occupational Health and Safety Research | 14 | 14 of 781 |
+| Usability and User Interface Design | 13 | 13 of 781 |
+| Social Robot Interaction and HRI | 13 | 13 of 781 |
 
 ### Orientation
 
@@ -275,3 +275,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

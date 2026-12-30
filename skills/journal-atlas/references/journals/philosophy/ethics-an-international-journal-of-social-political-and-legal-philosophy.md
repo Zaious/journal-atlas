@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0014-1704,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 115.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Political Philosophy and Ethics | 2242 |
-| Ethics in medical practice | 1894 |
-| Philosophical Ethics and Theory | 1039 |
-| Free Will and Agency | 937 |
-| American Constitutional Law and Politics | 582 |
-| War, Ethics, and Justification | 573 |
-| Legal Education and Practice Innovations | 419 |
-| Psychology of Moral and Emotional Judgment | 404 |
-| Epistemology, Ethics, and Metaphysics | 355 |
-| Law in Society and Culture | 339 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 68 | 68 of 115 |
+| Political Philosophy and Ethics | 10 | 10 of 115 |
+| Feminist Epistemology and Gender Studies | 5 | 5 of 115 |
+| Ethics and bioethics in healthcare | 4 | 4 of 115 |
+| Free Will and Agency | 3 | 3 of 115 |
+| Emotions and Moral Behavior | 3 | 3 of 115 |
+| Ethics, Aesthetics, and Art | 2 | 2 of 115 |
+| Criminal Justice and Corrections Analysis | 1 | 1 of 115 |
+| Language, Metaphor, and Cognition | 1 | 1 of 115 |
+| Grief, Bereavement, and Mental Health | 1 | 1 of 115 |
 
 ### Orientation
 
@@ -260,3 +260,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources; figures from the same sources: desk rejection rate, time to first decision. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

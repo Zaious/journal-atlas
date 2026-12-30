@@ -126,22 +126,22 @@ Source for this section: guidelines page via Wayback snapshot 2022-02-20 (https:
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13. These are OpenAlex topic-assignment counts: one work can carry several topics, so the counts are not article shares.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0268-1064,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 219.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 318 |
-| Epistemology, Ethics, and Metaphysics | 229 |
-| Syntax, Semantics, Linguistic Variation | 224 |
-| Child and Animal Learning Development | 211 |
-| Language, Metaphor, and Cognition | 196 |
-| Psychology of Moral and Emotional Judgment | 186 |
-| Philosophy of Biology and Scientific Explanation | 151 |
-| Embodied and Extended Cognition | 133 |
-| Language and cultural evolution | 109 |
-| Language, Discourse, Communication Strategies | 87 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy and Theoretical Science | 78 | 78 of 219 |
+| Syntax, Semantics, Linguistic Variation | 40 | 40 of 219 |
+| Epistemology, Ethics, and Metaphysics | 25 | 25 of 219 |
+| Categorization, perception, and language | 10 | 10 of 219 |
+| Child and Animal Learning Development | 9 | 9 of 219 |
+| Language and cultural evolution | 5 | 5 of 219 |
+| Psychology of Moral and Emotional Judgment | 5 | 5 of 219 |
+| Philosophy of Biology and Scientific Explanation | 4 | 4 of 219 |
+| Embodied and Extended Cognition | 3 | 3 of 219 |
+| Free Will and Agency | 3 | 3 of 219 |
 
 ### Orientation
 
@@ -325,3 +325,4 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

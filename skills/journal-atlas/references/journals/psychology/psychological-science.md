@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0956-7976,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 568.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural and Behavioral Psychology Studies | 766 |
-| Social and Intergroup Psychology | 644 |
-| Visual perception and processing mechanisms | 589 |
-| Child and Animal Learning Development | 538 |
-| Psychology of Moral and Emotional Judgment | 502 |
-| Cultural Differences and Values | 424 |
-| Decision-Making and Behavioral Economics | 419 |
-| Evolutionary Psychology and Human Behavior | 418 |
-| Face Recognition and Perception | 367 |
-| Behavioral Health and Interventions | 365 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 43 | 43 of 568 |
+| Decision-Making and Behavioral Economics | 41 | 41 of 568 |
+| Visual perception and processing mechanisms | 37 | 37 of 568 |
+| Memory Processes and Influences | 30 | 30 of 568 |
+| Personality Traits and Psychology | 16 | 16 of 568 |
+| Face Recognition and Perception | 16 | 16 of 568 |
+| Child and Animal Learning Development | 15 | 15 of 568 |
+| Psychology of Moral and Emotional Judgment | 15 | 15 of 568 |
+| Neural and Behavioral Psychology Studies | 13 | 13 of 568 |
+| Psychological Well-being and Life Satisfaction | 12 | 12 of 568 |
 
 ### Orientation
 
@@ -275,3 +275,4 @@ Only SciRev aggregate ratings are available as support (not narrative): review r
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word, abstract and reference limits filled from the submission guidelines. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate, desk rejection rate, published review reports. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

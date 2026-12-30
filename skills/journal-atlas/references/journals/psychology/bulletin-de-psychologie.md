@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0007-4403,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 223.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychoanalysis and Psychopathology Research | 2817 |
-| Education, sociology, and vocational training | 1376 |
-| Health, Medicine and Society | 665 |
-| Linguistics and Discourse Analysis | 650 |
-| Social Representations and Identity | 645 |
-| French Territorial Governance | 549 |
-| French Language Learning Methods | 475 |
-| Academic and Historical Perspectives in Psychology | 433 |
-| Social Policies and Family | 359 |
-| Social Sciences and Governance | 322 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychoanalysis and Psychopathology Research | 29 | 29 of 223 |
+| Academic and Historical Perspectives in Psychology | 18 | 18 of 223 |
+| Psychology and Mental Health | 9 | 9 of 223 |
+| Psychological Testing and Assessment | 8 | 8 of 223 |
+| Child Welfare and Adoption | 6 | 6 of 223 |
+| Maternal Mental Health During Pregnancy and Postpartum | 5 | 5 of 223 |
+| Eating Disorders and Behaviors | 4 | 4 of 223 |
+| Social and Intergroup Psychology | 4 | 4 of 223 |
+| Workplace Health and Well-being | 4 | 4 of 223 |
+| Innovative Education and Learning Practices | 4 | 4 of 223 |
 
 ### Orientation
 
@@ -263,3 +263,4 @@
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; AI rule. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

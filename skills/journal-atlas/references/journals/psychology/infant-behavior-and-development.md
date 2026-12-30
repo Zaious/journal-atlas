@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0163-6383,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 472.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Animal Learning Development | 1250 |
-| Child and Adolescent Psychosocial and Emotional Development | 1088 |
-| Infant Health and Development | 848 |
-| Infant Development and Preterm Care | 762 |
-| Language Development and Disorders | 521 |
-| Early Childhood Education and Development | 488 |
-| Maternal Mental Health During Pregnancy and Postpartum | 450 |
-| Neuroendocrine regulation and behavior | 442 |
-| Attachment and Relationship Dynamics | 387 |
-| Child Development and Digital Technology | 315 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Animal Learning Development | 96 | 96 of 472 |
+| Language Development and Disorders | 65 | 65 of 472 |
+| Child and Adolescent Psychosocial and Emotional Development | 51 | 51 of 472 |
+| Infant Development and Preterm Care | 32 | 32 of 472 |
+| Autism Spectrum Disorder Research | 23 | 23 of 472 |
+| Child Development and Digital Technology | 23 | 23 of 472 |
+| Maternal Mental Health During Pregnancy and Postpartum | 18 | 18 of 472 |
+| Infant Health and Development | 14 | 14 of 472 |
+| Children's Physical and Motor Development | 13 | 13 of 472 |
+| Attachment and Relationship Dynamics | 12 | 12 of 472 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,190 to USD 3,490; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-24 | Corrected: the guide asks for a declaration, not for permission; the row said "yes" without a source. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0167-7411,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 541.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 306 |
-| Epistemology, Ethics, and Metaphysics | 292 |
-| Philosophy of Biology and Scientific Explanation | 191 |
-| Philosophical Ethics and Theory | 153 |
-| Embodied and Extended Cognition | 145 |
-| Psychology of Moral and Emotional Judgment | 134 |
-| Logic, Reasoning, and Knowledge | 112 |
-| Classical Philosophy and Thought | 97 |
-| Political Philosophy and Ethics | 75 |
-| Language, Metaphor, and Cognition | 72 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 59 | 59 of 541 |
+| Philosophical Ethics and Theory | 51 | 51 of 541 |
+| Linguistics and Discourse Analysis | 43 | 43 of 541 |
+| Embodied and Extended Cognition | 40 | 40 of 541 |
+| Philosophy and Theoretical Science | 36 | 36 of 541 |
+| Ethics and Social Impacts of AI | 20 | 20 of 541 |
+| Feminist Epistemology and Gender Studies | 18 | 18 of 541 |
+| Syntax, Semantics, Linguistic Variation | 14 | 14 of 541 |
+| Wittgensteinian philosophy and applications | 13 | 13 of 541 |
+| Phenomenology and Existential Philosophy | 11 | 11 of 541 |
 
 ### Orientation
 
@@ -281,3 +281,4 @@ Evidence for this score: one substantial editorial read in full (Paglieri, "Refl
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added; review type now cited from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0031-5125,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 626.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Visual perception and processing mechanisms | 1884 |
-| Sports Performance and Training | 1610 |
-| Motor Control and Adaptation | 1436 |
-| Children's Physical and Motor Development | 1367 |
-| Sport Psychology and Performance | 1352 |
-| Motivation and Self-Concept in Sports | 1219 |
-| Spatial Cognition and Navigation | 1117 |
-| Color perception and design | 1111 |
-| Neural and Behavioral Psychology Studies | 1069 |
-| Cognitive and developmental aspects of mathematical skills | 1021 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Sport Psychology and Performance | 98 | 98 of 626 |
+| Children's Physical and Motor Development | 49 | 49 of 626 |
+| Sports Performance and Training | 43 | 43 of 626 |
+| Balance, Gait, and Falls Prevention | 34 | 34 of 626 |
+| Physical Activity and Health | 30 | 30 of 626 |
+| Motor Control and Adaptation | 24 | 24 of 626 |
+| Motivation and Self-Concept in Sports | 19 | 19 of 626 |
+| EFL/ESL Teaching and Learning | 13 | 13 of 626 |
+| Cerebral Palsy and Movement Disorders | 13 | 13 of 626 |
+| Cardiovascular and exercise physiology | 13 | 13 of 626 |
 
 ### Orientation
 
@@ -265,3 +265,4 @@ The only 1 review outcome recorded on SciRev is a rejection, with the review com
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

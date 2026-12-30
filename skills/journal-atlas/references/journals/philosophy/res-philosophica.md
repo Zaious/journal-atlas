@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2168-9105,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 146.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 99 |
-| Philosophy and Theoretical Science | 94 |
-| Philosophical Ethics and Theory | 69 |
-| Theology and Philosophy of Evil | 63 |
-| Philosophy of Biology and Scientific Explanation | 43 |
-| Political Philosophy and Ethics | 40 |
-| Psychology of Moral and Emotional Judgment | 39 |
-| Free Will and Agency | 28 |
-| Historical Philosophy and Science | 27 |
-| Medieval and Classical Philosophy | 26 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 23 | 23 of 146 |
+| Epistemology, Ethics, and Metaphysics | 21 | 21 of 146 |
+| Philosophy and Theoretical Science | 16 | 16 of 146 |
+| Medieval Philosophy and Theology | 12 | 12 of 146 |
+| Seventeenth-Century Political and Philosophical Thought | 8 | 8 of 146 |
+| Critical Theory and Philosophy | 7 | 7 of 146 |
+| Phenomenology and Existential Philosophy | 5 | 5 of 146 |
+| Medieval and Classical Philosophy | 4 | 4 of 146 |
+| Ethics and bioethics in healthcare | 4 | 4 of 146 |
+| Kantian Philosophy and Modern Interpretations | 4 | 4 of 146 |
 
 ### Orientation
 
@@ -251,3 +251,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule for the short essays added; recorded that there is no submission fee. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

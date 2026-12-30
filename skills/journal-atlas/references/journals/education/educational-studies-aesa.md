@@ -127,24 +127,24 @@
 
 ## Subject Density
 
-> Top Topics come from the OpenAlex works API, retrieved 2026-11-25 (request URL under the table); OpenAlex had been over its daily budget on 2026-11-23, when the rest of this entry was written. Crossref carries no subject field for this journal. The orientation counts below come from Crossref titles plus abstracts from another source, as explained there.
+> Top Topics come from the OpenAlex works API, retrieved 2026-12-30 (request URL under the table); OpenAlex had been over its daily budget on 2026-11-23, when the rest of this entry was written. Crossref carries no subject field for this journal. The orientation counts below come from Crossref titles plus abstracts from another source, as explained there.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> Source: OpenAlex works API, journal matched by ISSN 0013-1946 (primary_location.source.issn), works of type article dated 2021-11-23 to 2026-11-23 (161 works), grouped by topic: https://api.openalex.org/works?filter=primary_location.source.issn:0013-1946,type:article,from_publication_date:2021-11-23,to_publication_date:2026-11-23&group_by=topics.id . Retrieved 2026-11-25. 140 topics were returned; the top 10 are shown. These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the counts do not sum to 161.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0013-1946,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 182.
 
-| Topic | Article Count |
-|-------|--------------|
-| Critical Race Theory in Education | 76 |
-| Critical and Liberation Pedagogy | 34 |
-| Teacher Education and Leadership Studies | 25 |
-| Gender, Sexuality, and Education | 16 |
-| Education Discipline and Inequality | 14 |
-| Educator Training and Historical Pedagogy | 13 |
-| Asian American and Pacific Histories | 12 |
-| Decolonial Thought and Epistemologies | 12 |
-| Racial and Ethnic Identity Research | 11 |
-| Higher Education Research Studies | 9 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Critical Race Theory in Education | 60 | 60 of 182 |
+| Teacher Education and Leadership Studies | 10 | 10 of 182 |
+| Critical and Liberation Pedagogy | 7 | 7 of 182 |
+| Gender, Sexuality, and Education | 6 | 6 of 182 |
+| Education during COVID-19 pandemic | 6 | 6 of 182 |
+| Educator Training and Historical Pedagogy | 5 | 5 of 182 |
+| Indigenous and Place-Based Education | 5 | 5 of 182 |
+| Decolonial Thought and Epistemologies | 5 | 5 of 182 |
+| LGBTQ Health, Identity, and Policy | 4 | 4 of 182 |
+| Multilingual Education and Policy | 4 | 4 of 182 |
 
 ### Orientation
 
@@ -344,3 +344,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | Open access price: other sections of the entry no longer say that it was not found; the price is the one read in the publisher's cost finder on 2026-12-23. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |

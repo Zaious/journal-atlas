@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1062-1024,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,344.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 2586 |
-| Family and Disability Support Research | 796 |
-| Attachment and Relationship Dynamics | 761 |
-| Early Childhood Education and Development | 713 |
-| Child Abuse and Trauma | 699 |
-| Maternal Mental Health During Pregnancy and Postpartum | 590 |
-| Family Dynamics and Relationships | 341 |
-| Parental Involvement in Education | 317 |
-| Child Welfare and Adoption | 315 |
-| Family Support in Illness | 314 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 262 | 262 of 1344 |
+| Family Dynamics and Relationships | 89 | 89 of 1344 |
+| Family and Disability Support Research | 63 | 63 of 1344 |
+| Child Abuse and Trauma | 49 | 49 of 1344 |
+| Attachment and Relationship Dynamics | 43 | 43 of 1344 |
+| Racial and Ethnic Identity Research | 41 | 41 of 1344 |
+| Child Welfare and Adoption | 36 | 36 of 1344 |
+| COVID-19 and Mental Health | 34 | 34 of 1344 |
+| Maternal Mental Health During Pregnancy and Postpartum | 34 | 34 of 1344 |
+| Bullying, Victimization, and Aggression | 32 | 32 of 1344 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@ Assessments are polarised. Positive (AJustPeer, 1 report): review comments 'deta
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,890 to USD 3,290; open access model filled; abstract limit filled; submission fee added; word limit filled. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

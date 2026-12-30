@@ -127,22 +127,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1533-628X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 132.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Intellectual Property Law | 52 |
-| Epistemology, Ethics, and Metaphysics | 28 |
-| Philosophy of Biology and Scientific Explanation | 18 |
-| Political Philosophy and Ethics | 17 |
-| Philosophy and Theoretical Science | 16 |
-| Psychology of Moral and Emotional Judgment | 16 |
-| Philosophical Ethics and Theory | 9 |
-| Historical Philosophy and Science | 7 |
-| Feminist Epistemology and Gender Studies | 7 |
-| Library Science and Information Systems | 7 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 25 | 25 of 132 |
+| Philosophy and Theoretical Science | 20 | 20 of 132 |
+| Philosophical Ethics and Theory | 15 | 15 of 132 |
+| Philosophy of Biology and Scientific Explanation | 8 | 8 of 132 |
+| Ethics, Aesthetics, and Art | 7 | 7 of 132 |
+| Political Philosophy and Ethics | 6 | 6 of 132 |
+| Feminist Epistemology and Gender Studies | 6 | 6 of 132 |
+| Syntax, Semantics, Linguistic Variation | 5 | 5 of 132 |
+| Decision-Making and Behavioral Economics | 3 | 3 of 132 |
+| Seventeenth-Century Political and Philosophical Thought | 3 | 3 of 132 |
 
 ### Orientation
 
@@ -258,3 +258,4 @@
 | 2026-12-24 | AI rule added: the journal published ethical guidelines in December 2026. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule worded as the guidelines word it: the editors may decline a paper that uses AI too extensively; methods section added. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length guidance; AI rule now from the journal's own ethics page, no longer from a news report. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

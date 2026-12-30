@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1369-4154,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 210.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 608 |
-| War, Ethics, and Justification | 214 |
-| Political Philosophy and Ethics | 164 |
-| Philosophy and Theoretical Science | 107 |
-| Seventeenth-Century Political and Philosophical Thought | 93 |
-| Kantian Philosophy and Modern Interpretations | 88 |
-| Metallurgy and Material Science | 84 |
-| Historical Philosophy and Science | 81 |
-| Free Will and Agency | 78 |
-| Theology and Philosophy of Evil | 61 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Kantian Philosophy and Modern Interpretations | 150 | 150 of 210 |
+| Political Philosophy and Ethics | 5 | 5 of 210 |
+| Philosophical Ethics and Theory | 4 | 4 of 210 |
+| Art, Politics, and Modernism | 2 | 2 of 210 |
+| Ethics, Aesthetics, and Art | 2 | 2 of 210 |
+| Epistemology, Ethics, and Metaphysics | 1 | 1 of 210 |
+| Environmental Philosophy and Ethics | 1 | 1 of 210 |
+| Theology and Philosophy of Evil | 1 | 1 of 210 |
+| Ethics and bioethics in healthcare | 1 | 1 of 210 |
+| Political Theory and Democracy | 1 | 1 of 210 |
 
 ### Orientation
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule completed from the journal's instructions, which print the publisher's text: AI-generated text must be declared. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

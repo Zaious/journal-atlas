@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2296-2565,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 20,777.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| COVID-19 and Mental Health | 2089 |
-| Health disparities and outcomes | 1370 |
-| COVID-19 epidemiological studies | 1209 |
-| Healthcare Systems and Reforms | 1136 |
-| Vaccine Coverage and Hesitancy | 1037 |
-| Obesity, Physical Activity, Diet | 933 |
-| Global Maternal and Child Health | 831 |
-| Physical Activity and Health | 829 |
-| Healthcare professionals’ stress and burnout | 743 |
-| SARS-CoV-2 and COVID-19 Research | 741 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| COVID-19 and Mental Health | 678 | 678 of 20777 |
+| Vaccine Coverage and Hesitancy | 523 | 523 of 20777 |
+| Physical Activity and Health | 481 | 481 of 20777 |
+| COVID-19 epidemiological studies | 464 | 464 of 20777 |
+| Air Quality and Health Impacts | 324 | 324 of 20777 |
+| HIV/AIDS Research and Interventions | 306 | 306 of 20777 |
+| Healthcare Systems and Reforms | 294 | 294 of 20777 |
+| Smoking Behavior and Cessation | 225 | 225 of 20777 |
+| Tuberculosis Research and Epidemiology | 223 | 223 of 20777 |
+| Health Literacy and Information Accessibility | 214 | 214 of 20777 |
 
 ### Orientation
 
@@ -268,3 +268,4 @@ No first-hand account of reviewer behaviour was found: one Zhihu article returne
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,490 to CHF 3,250; open access model sourced. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

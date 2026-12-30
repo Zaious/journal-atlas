@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0026-9662,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 165.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 576 |
-| Logic and Philosophy of Science | 512 |
-| Philosophical Ethics and Theory | 508 |
-| Theology and Philosophy of Evil | 405 |
-| Religious Studies and Spiritual Practices | 399 |
-| Classical Philosophy and Thought | 352 |
-| Philosophy of Biology and Scientific Explanation | 321 |
-| Epistemology, Ethics, and Metaphysics | 284 |
-| Academic and Historical Perspectives in Psychology | 193 |
-| Political Philosophy and Ethics | 186 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 35 | 35 of 165 |
+| Philosophy and Theoretical Science | 21 | 21 of 165 |
+| Epistemology, Ethics, and Metaphysics | 17 | 17 of 165 |
+| Philosophy of Biology and Scientific Explanation | 10 | 10 of 165 |
+| Nietzsche, Schopenhauer, and Hegel | 10 | 10 of 165 |
+| African cultural and philosophical studies | 7 | 7 of 165 |
+| Medieval and Classical Philosophy | 7 | 7 of 165 |
+| Political Philosophy and Ethics | 6 | 6 of 165 |
+| Classical Philosophy and Thought | 5 | 5 of 165 |
+| Race, History, and American Society | 4 | 4 of 165 |
 
 ### Orientation
 
@@ -255,3 +255,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; how papers are taken; word limit added; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy corrected: the text rested on the publisher's policy for book authors, permission requirement included; replaced by the publisher's policy for journals. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0033-3085,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,205.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 1327 |
-| Early Childhood Education and Development | 1105 |
-| Behavioral and Psychological Studies | 1065 |
-| Educational and Psychological Assessments | 1033 |
-| Parental Involvement in Education | 802 |
-| Reading and Literacy Development | 523 |
-| Bullying, Victimization, and Aggression | 444 |
-| Autism Spectrum Disorder Research | 396 |
-| Family and Disability Support Research | 380 |
-| Counseling Practices and Supervision | 368 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Achievement, and Giftedness | 81 | 81 of 1205 |
+| Bullying, Victimization, and Aggression | 75 | 75 of 1205 |
+| Behavioral and Psychological Studies | 74 | 74 of 1205 |
+| Autism Spectrum Disorder Research | 40 | 40 of 1205 |
+| Teacher Education and Leadership Studies | 34 | 34 of 1205 |
+| School Health and Nursing Education | 33 | 33 of 1205 |
+| COVID-19 and Mental Health | 31 | 31 of 1205 |
+| Early Childhood Education and Development | 30 | 30 of 1205 |
+| Child and Adolescent Psychosocial and Emotional Development | 29 | 29 of 1205 |
+| Stress and Burnout Research | 28 | 28 of 1205 |
 
 ### Orientation
 
@@ -273,3 +273,4 @@ Very thin evidence. Fabiaoji contributor described reviewer feedback as mixed qu
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -126,22 +126,22 @@ Source for this section: https://academic.oup.com/jope/pages/general-instruction
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0309-8249,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 415.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Religious Education and Schools | 672 |
-| Education and Critical Thinking Development | 522 |
-| Political Philosophy and Ethics | 419 |
-| Philosophy, Ethics, and Existentialism | 370 |
-| Pragmatism in Philosophy and Education | 267 |
-| Wittgensteinian philosophy and applications | 146 |
-| Educational Philosophies and Pedagogies | 143 |
-| Epistemology, Ethics, and Metaphysics | 134 |
-| Global Educational Policies and Reforms | 117 |
-| Ethics in medical practice | 116 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Philosophy, and Society | 121 | 121 of 415 |
+| Feminist Epistemology and Gender Studies | 16 | 16 of 415 |
+| Kantian Philosophy and Modern Interpretations | 13 | 13 of 415 |
+| Values and Moral Education | 12 | 12 of 415 |
+| Pragmatism in Philosophy and Education | 11 | 11 of 415 |
+| Educational Philosophies and Pedagogies | 11 | 11 of 415 |
+| Religious Education and Schools | 10 | 10 of 415 |
+| Wittgensteinian philosophy and applications | 9 | 9 of 415 |
+| Educational Theory and Curriculum Studies | 9 | 9 of 415 |
+| Ethics, Aesthetics, and Art | 8 | 8 of 415 |
 
 ### Orientation
 
@@ -315,3 +315,4 @@ Counts of articles mentioning each topic in titles/abstracts, 515 articles 2021-
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own AI rule added. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

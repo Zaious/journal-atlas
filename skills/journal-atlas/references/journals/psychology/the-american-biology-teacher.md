@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0002-7685,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 521.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Animal and Plant Science Education | 3956 |
-| Diverse Educational Innovations Studies | 3450 |
-| Genetics, Bioinformatics, and Biomedical Research | 1761 |
-| Evolution and Science Education | 1515 |
-| Conservation, Ecology, Wildlife Education | 1154 |
-| Berry genetics and cultivation research | 1131 |
-| Plant and animal studies | 718 |
-| Science Education and Pedagogy | 647 |
-| Philosophy of Biology and Scientific Explanation | 593 |
-| Plant Pathogens and Resistance | 485 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Science Education and Pedagogy | 268 | 268 of 521 |
+| Evolution and Science Education | 48 | 48 of 521 |
+| Animal and Plant Science Education | 10 | 10 of 521 |
+| Genetics, Bioinformatics, and Biomedical Research | 10 | 10 of 521 |
+| Innovative Teaching Methods | 8 | 8 of 521 |
+| Education during COVID-19 pandemic | 7 | 7 of 521 |
+| Environmental and sustainability education | 7 | 7 of 521 |
+| Statistics Education and Methodologies | 6 | 6 of 521 |
+| Anatomy and Medical Technology | 6 | 6 of 521 |
+| Science and Education Research | 6 | 6 of 521 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; the journal's own AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limits filled and the page charge given its own row, from the 2026 author guidelines. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

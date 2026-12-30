@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:2076-328X,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 4,730.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 442 |
-| Job Satisfaction and Organizational Behavior | 376 |
-| Impact of Technology on Adolescents | 338 |
-| COVID-19 and Mental Health | 312 |
-| Behavioral Health and Interventions | 277 |
-| Psychological Well-being and Life Satisfaction | 269 |
-| Motivation and Self-Concept in Sports | 246 |
-| Resilience and Mental Health | 226 |
-| Attachment and Relationship Dynamics | 198 |
-| Autism Spectrum Disorder Research | 196 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 200 | 200 of 4730 |
+| Impact of Technology on Adolescents | 121 | 121 of 4730 |
+| COVID-19 and Mental Health | 109 | 109 of 4730 |
+| Bullying, Victimization, and Aggression | 76 | 76 of 4730 |
+| Child and Adolescent Psychosocial and Emotional Development | 74 | 74 of 4730 |
+| Physical Activity and Health | 71 | 71 of 4730 |
+| Autism Spectrum Disorder Research | 62 | 62 of 4730 |
+| Eating Disorders and Behaviors | 62 | 62 of 4730 |
+| Psychological Well-being and Life Satisfaction | 62 | 62 of 4730 |
+| Suicide and Self-Harm Studies | 60 | 60 of 4730 |
 
 ### Orientation
 
@@ -272,3 +272,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,515 to CHF 2,400; open access model sourced. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

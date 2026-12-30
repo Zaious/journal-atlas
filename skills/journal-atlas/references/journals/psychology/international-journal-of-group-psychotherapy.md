@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0020-7284,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 99.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 2641 |
-| Counseling, Therapy, and Family Dynamics | 902 |
-| Child Therapy and Development | 530 |
-| Counseling Practices and Supervision | 390 |
-| Academic and Historical Perspectives in Psychology | 379 |
-| Transactional Analysis in Psychotherapy | 277 |
-| Psychiatric care and mental health services | 240 |
-| Attachment and Relationship Dynamics | 230 |
-| Psychology, Coaching, and Therapy | 227 |
-| Child and Adolescent Psychosocial and Emotional Development | 180 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychotherapy Techniques and Applications | 34 | 34 of 99 |
+| Psychoanalysis and Psychopathology Research | 16 | 16 of 99 |
+| Counseling Practices and Supervision | 13 | 13 of 99 |
+| Telemedicine and Telehealth Implementation | 4 | 4 of 99 |
+| Religion, Spirituality, and Psychology | 3 | 3 of 99 |
+| Mindfulness and Compassion Interventions | 3 | 3 of 99 |
+| Personality Disorders and Psychopathology | 3 | 3 of 99 |
+| Posttraumatic Stress Disorder Research | 2 | 2 of 99 |
+| Eating Disorders and Behaviors | 2 | 2 of 99 |
+| Forgiveness and Related Behaviors | 2 | 2 of 99 |
 
 ### Orientation
 
@@ -272,3 +272,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

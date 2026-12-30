@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1740-4681,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 123.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Political Philosophy and Ethics | 338 |
-| Philosophical Ethics and Theory | 282 |
-| Free Will and Agency | 206 |
-| War, Ethics, and Justification | 197 |
-| Psychology of Moral and Emotional Judgment | 124 |
-| Ethics in medical practice | 122 |
-| Epistemology, Ethics, and Metaphysics | 95 |
-| Theology and Philosophy of Evil | 76 |
-| Global Peace and Security Dynamics | 51 |
-| Torture, Ethics, and Law | 49 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 80 | 80 of 123 |
+| Political Philosophy and Ethics | 17 | 17 of 123 |
+| Ethics and Social Impacts of AI | 5 | 5 of 123 |
+| War, Ethics, and Justification | 5 | 5 of 123 |
+| Free Will and Agency | 3 | 3 of 123 |
+| Epistemology, Ethics, and Metaphysics | 2 | 2 of 123 |
+| Ethics and bioethics in healthcare | 2 | 2 of 123 |
+| Animal Law and Welfare | 2 | 2 of 123 |
+| Urban Planning and Governance | 1 | 1 of 123 |
+| Decision-Making and Behavioral Economics | 1 | 1 of 123 |
 
 ### Orientation
 
@@ -252,3 +252,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length, review type. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

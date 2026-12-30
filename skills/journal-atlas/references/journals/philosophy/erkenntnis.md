@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0165-0106,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 669.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 1297 |
-| Philosophy of Biology and Scientific Explanation | 1082 |
-| Epistemology, Ethics, and Metaphysics | 1015 |
-| Logic, Reasoning, and Knowledge | 348 |
-| Logic and Philosophy of Science | 267 |
-| Free Will and Agency | 265 |
-| Philosophical Ethics and Theory | 233 |
-| Psychology of Moral and Emotional Judgment | 201 |
-| Quantum Mechanics and Applications | 192 |
-| Classical Philosophy and Thought | 155 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 212 | 212 of 669 |
+| Philosophy and Theoretical Science | 142 | 142 of 669 |
+| Philosophy of Biology and Scientific Explanation | 72 | 72 of 669 |
+| Philosophical Ethics and Theory | 47 | 47 of 669 |
+| Logic, Reasoning, and Knowledge | 39 | 39 of 669 |
+| Free Will and Agency | 16 | 16 of 669 |
+| Syntax, Semantics, Linguistic Variation | 14 | 14 of 669 |
+| History and Theory of Mathematics | 14 | 14 of 669 |
+| Logic and Philosophy of Science | 10 | 10 of 669 |
+| Decision-Making and Behavioral Economics | 8 | 8 of 669 |
 
 ### Orientation
 
@@ -255,3 +255,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

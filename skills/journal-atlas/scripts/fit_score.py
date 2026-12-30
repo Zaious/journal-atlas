@@ -107,6 +107,11 @@ DEFAULT_WEIGHTS: dict[str, float] = {
 # middle of the pack, neither promoted nor buried.
 SHRINKAGE_PRIOR = 50.0
 
+# The most that weak support may add to a score; see compute_score(). With 12 or 16,
+# venues whose list named the topic fell out of the first ten in searches by keyword;
+# how it was chosen: docs/status/SCORING_2026-12-30b.md.
+WEAK_SUPPORT_GAIN = 20.0
+
 # How a matched topic is scored; see topic_match_score(). How the three numbers
 # were chosen and tested: docs/status/TOPIC_SHARE_2026-12.md.
 TOPIC_FULL_SHARE = 0.10    # this share of the venue's articles gives full marks
@@ -453,6 +458,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "topic_shares": _extract_topic_shares(content),
         "topic_names": _extract_topic_names(content),
         "methodology_scores": _extract_methodology_scores(content),
+        "firm_methodology_scores": _extract_methodology_scores(content, firm_only=True),
         "sensitive_topics": _extract_sensitive_topics(content),
         "first_person_acceptance": _extract_first_person_score(content),
         "review_time_months": _extract_review_time(content),
@@ -1739,8 +1745,16 @@ def _extract_topic_names(content: str) -> list[str]:
     return names
 
 
-def _extract_methodology_scores(content: str) -> dict[str, int]:
-    """Extract methodology receptiveness scores (0-5)."""
+# scripts/spine/enrich_methodology_evidence.py rated some methods by counting a
+# keyword in five years of a venue's articles. The count can show that a method
+# is absent or rare (0, 1). Its 2 and 3 are capped and, in the entries' own
+# words, "only rule out near-absence": weak support, see compute_score().
+_AUTOMATED_RATING = "automated evidence-only estimate"
+
+
+def _extract_methodology_scores(content: str, firm_only: bool = False) -> dict[str, int]:
+    """Extract methodology receptiveness scores (0-5); with firm_only, without the
+    automated ratings that are weak support."""
     section = _extract_subsection(content, "Methodological Preferences")
     if not section:
         return {}
@@ -1748,6 +1762,8 @@ def _extract_methodology_scores(content: str) -> dict[str, int]:
     for line in section.splitlines():
         match = re.match(r"\|\s*([^|]+?)\s*\|\s*([0-5])\s*\|", line)
         if match:
+            if firm_only and _AUTOMATED_RATING in line and int(match.group(2)) > 1:
+                continue
             method = match.group(1).strip().lower()
             try:
                 scores[method] = int(match.group(2))
@@ -2999,10 +3015,9 @@ def compute_score(
     known = {k: v for k, v in dims.items() if v is not None}
     if not known:  # nothing for it and nothing against it
         return SHRINKAGE_PRIOR, dims
-    total_weight = sum(weights[k] for k in known)
-    if total_weight <= 0:
+    if sum(weights[k] for k in known) <= 0:
         return 0.0, dims
-    observed = sum(known[k] * weights[k] for k in known) / total_weight
+    total = _shrunk_mean(dims, weights)
 
     # Shrink toward a neutral prior in proportion to how much evidence is
     # missing, but only when doing so LOWERS the score. Renormalising alone
@@ -3026,9 +3041,18 @@ def compute_score(
     # aggregate, in proportion to measured coverage, and leaves a
     # fully-evidenced entry untouched — whereas the old constants were baked
     # into each dimension and applied equally no matter how much was known.
-    coverage = score_coverage(dims, weights)
-    shrunk = coverage * observed + (1 - coverage) * SHRINKAGE_PRIOR
-    total = min(observed, shrunk)
+    #
+    # Weak support may lower a score by any amount and raise it by a little
+    # (2026-12-30). It is the strategic part (one topic found in a list, or a
+    # review time) and a method rating that only counted a keyword. Beside a weak
+    # topic match alone the first made up 38% of the score and the second 44%: a
+    # venue with 1 article in 200 on the topic went from 14 to 46.
+    firm = {**dims, "strategic_factors": None}
+    if "firm_methodology_scores" in journal:
+        firm["methodology_fit"] = score_methodology(
+            paper, {**journal, "methodology_scores": journal["firm_methodology_scores"]})
+    if firm != dims and sum(weights[k] for k, v in firm.items() if v is not None) > 0:
+        total = min(total, _shrunk_mean(firm, weights) + WEAK_SUPPORT_GAIN)
 
     # No topic evidence, no promotion (2026-11-25). When the paper names topics
     # and a journal has no topic table, topic_density is dropped like any other
@@ -3058,6 +3082,15 @@ def compute_score(
         topic = dims["topic_density"]
         total = min(total, SHRINKAGE_PRIOR + (topic / 2.0 if topic is not None else 0.0))
     return total, dims
+
+
+def _shrunk_mean(dims: dict[str, Optional[float]], weights: dict[str, float]) -> float:
+    """The weighted mean of the known dimensions, pulled down towards the prior
+    by the share that is unknown; compute_score() says why only down."""
+    known = {k: v for k, v in dims.items() if v is not None}
+    observed = sum(v * weights[k] for k, v in known.items()) / sum(weights[k] for k in known)
+    coverage = score_coverage(dims, weights)
+    return min(observed, coverage * observed + (1 - coverage) * SHRINKAGE_PRIOR)
 
 
 def score_coverage(dims: dict[str, Optional[float]], weights: dict[str, float]) -> float:

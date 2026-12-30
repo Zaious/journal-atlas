@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:0306-6800,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 1,163.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics in medical practice | 2497 |
-| Ethics and Legal Issues in Pediatric Healthcare | 1680 |
-| Palliative Care and End-of-Life Issues | 1032 |
-| Ethics in Clinical Research | 919 |
-| Reproductive Health and Technologies | 565 |
-| Biomedical Ethics and Regulation | 523 |
-| Patient Dignity and Privacy | 522 |
-| Organ Donation and Transplantation | 466 |
-| Healthcare cost, quality, practices | 388 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 384 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and bioethics in healthcare | 473 | 473 of 1163 |
+| Ethics in Clinical Research | 68 | 68 of 1163 |
+| Artificial Intelligence in Healthcare and Education | 58 | 58 of 1163 |
+| Ethics in medical practice | 40 | 40 of 1163 |
+| Palliative Care and End-of-Life Issues | 34 | 34 of 1163 |
+| Ethics and Legal Issues in Pediatric Healthcare | 30 | 30 of 1163 |
+| Organ Donation and Transplantation | 28 | 28 of 1163 |
+| Healthcare Decision-Making and Restraints | 26 | 26 of 1163 |
+| Legal, Health, Environmental and COVID-19 Challenges | 24 | 24 of 1163 |
+| Ethics and Social Impacts of AI | 22 | 22 of 1163 |
 
 ### Orientation
 
@@ -253,3 +253,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: review type, length, abstract. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

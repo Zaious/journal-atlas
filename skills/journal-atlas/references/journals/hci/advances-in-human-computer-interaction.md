@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1687-5893,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 67.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Usability and User Interface Design | 34 |
-| Tactile and Sensory Interactions | 33 |
-| Interactive and Immersive Displays | 30 |
-| Innovative Human-Technology Interaction | 27 |
-| Virtual Reality Applications and Impacts | 25 |
-| EEG and Brain-Computer Interfaces | 20 |
-| Technology Adoption and User Behaviour | 18 |
-| Emotion and Mood Recognition | 17 |
-| Gaze Tracking and Assistive Technology | 17 |
-| Human-Automation Interaction and Safety | 15 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Usability and User Interface Design | 8 | 8 of 67 |
+| Technology Adoption and User Behaviour | 4 | 4 of 67 |
+| EEG and Brain-Computer Interfaces | 4 | 4 of 67 |
+| Speech Recognition and Synthesis | 3 | 3 of 67 |
+| Virtual Reality Applications and Impacts | 3 | 3 of 67 |
+| Recommender Systems and Techniques | 2 | 2 of 67 |
+| Interactive and Immersive Displays | 2 | 2 of 67 |
+| Innovative Human-Technology Interaction | 2 | 2 of 67 |
+| Hand Gesture Recognition Systems | 2 | 2 of 67 |
+| Dementia and Cognitive Impairment Research | 1 | 1 of 67 |
 
 ### Orientation
 
@@ -273,3 +273,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.issn:1435-5558,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-30). Articles in this period: 179.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Human-Automation Interaction and Safety | 453 |
-| Occupational Health and Safety Research | 212 |
-| Risk and Safety Analysis | 134 |
-| Safety Warnings and Signage | 82 |
-| Traffic and Road Safety | 81 |
-| Team Dynamics and Performance | 77 |
-| Complex Systems and Decision Making | 68 |
-| Healthcare Technology and Patient Monitoring | 54 |
-| Usability and User Interface Design | 46 |
-| Personal Information Management and User Behavior | 38 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Human-Automation Interaction and Safety | 63 | 63 of 179 |
+| Information and Cyber Security | 10 | 10 of 179 |
+| Occupational Health and Safety Research | 8 | 8 of 179 |
+| Traffic and Road Safety | 6 | 6 of 179 |
+| Usability and User Interface Design | 6 | 6 of 179 |
+| Sleep and Work-Related Fatigue | 5 | 5 of 179 |
+| Technology Adoption and User Behaviour | 4 | 4 of 179 |
+| Disaster Management and Resilience | 4 | 4 of 179 |
+| Technostress in Professional Settings | 4 | 4 of 179 |
+| Software Engineering Techniques and Practices | 3 | 3 of 179 |
 
 ### Orientation
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open with a closing date. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
