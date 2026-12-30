@@ -189,7 +189,8 @@ python "${CLAUDE_SKILL_DIR}/scripts/fit_score.py" --topics "Mobile Health and mH
   A flag given beside the file wins over it, so one file serves for several runs.
 - `--subjects` gives the paper's subjects in its own words ("EFL writing"), for the
   comparison with what venues say they do not take. Add it when you pass OpenAlex
-  names in `--topics`, because those often join several subjects.
+  names in `--topics`, because those often join several subjects. Name the learners,
+  patients or material too ("English as a foreign language"), not only the question.
 - `--fields` limits the search to folders, for example
   `--fields psychology,cognitive-science`. `hci` means journals only;
   `conferences` means all conferences and `conferences/hci` the HCI ones, so

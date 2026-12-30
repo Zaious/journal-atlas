@@ -56,6 +56,18 @@ def test_the_papers_own_words_go_before_the_topic_names_chosen_for_it():
     assert refused(["academic writing"], ["EFL writing"]) == "English as a foreign language"
 
 
+@pytest.mark.parametrize("text, found", [
+    ("Students learning English as a foreign language (EFL) wrote essays.", ["English as a foreign language"]),
+    ("Unlike work on EFL, we study heritage speakers.", []),              # once is in passing
+    ("Translation of novels. Two translations are compared.", ["translation"]),
+    ("Translational research needs translational models.", []),
+    ("", []),
+])
+def test_a_text_names_a_refused_subject_when_it_says_it_twice(text, found):
+    refused = fit_score.refused_subjects([{"subjects_not_taken": fit_score.read_subjects_not_taken(section(LINE))}, {}])
+    assert fit_score.subjects_in_text(text, refused) == found
+
+
 def placed(name, score, density=60.0, **more):
     return fit_score.JournalScore(path=Path(name), name=name, score=score, submission_languages=["English"],
                                   dimension_scores={"topic_density": density}, **more)
