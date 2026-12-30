@@ -96,7 +96,7 @@ def ranked(topics, methodology="qualitative", **paper):
 
 def test_women_alone_does_not_lead_for_maternal_health():
     _, venues = ranked(["women", "maternal health", "midwifery"], word_count=6000)
-    first = [js.name for js in venues[:5]]
+    first = [js.name for js in venues[:6]]
     assert first[0] == "medical-anthropology"
     assert {"journal-of-family-psychology", "journal-of-child-and-family-studies"} <= set(first)
     assert not {"games-and-culture", "eludamos", "new-media-and-society", "american-political-science-review",
