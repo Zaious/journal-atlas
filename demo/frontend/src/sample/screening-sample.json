@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25",
-  "corpus": "jcdl2026-585-g18f50829",
+  "generated": "2026-12-30",
+  "corpus": "jcdl2026-667-gcb498657",
   "returned": 10,
   "example": {
     "description": "A philosophical argument that luck does not weaken moral responsibility. About 9,500 words, no budget for open-access fees.",
@@ -18,68 +18,68 @@
   },
   "candidates": [
     {
-      "name": "Ethics: An International Journal of Social, Political, and Legal Philosophy",
-      "score": 62.4,
+      "name": "Philosophical Papers",
+      "score": 54.9,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "AI-Researched",
       "disputes": [],
       "top_topics": [
         {
-          "name": "Political Philosophy and Ethics",
-          "count": 2242
-        },
-        {
-          "name": "Ethics in medical practice",
-          "count": 1894
-        },
-        {
           "name": "Philosophical Ethics and Theory",
-          "count": 1039
+          "count": 7
+        },
+        {
+          "name": "Free Will and Agency",
+          "count": 4
+        },
+        {
+          "name": "African cultural and philosophical studies",
+          "count": 4
         }
       ]
     },
     {
-      "name": "Ethical Theory and Moral Practice",
-      "score": 62.3,
+      "name": "Journal of the American Philosophical Association",
+      "score": 54.0,
       "coverage": 0.25,
       "tied_with": 0,
-      "tier": "AI-Researched",
+      "tier": "Sourced",
       "disputes": [],
       "top_topics": [
         {
           "name": "Philosophical Ethics and Theory",
-          "count": 506
+          "count": 50
         },
         {
-          "name": "Political Philosophy and Ethics",
-          "count": 474
+          "name": "Epistemology, Ethics, and Metaphysics",
+          "count": 24
         },
         {
-          "name": "Free Will and Agency",
-          "count": 403
+          "name": "Philosophy and Theoretical Science",
+          "count": 17
         }
       ]
     },
     {
-      "name": "Journal of Moral Philosophy",
-      "score": 62.1,
+      "name": "Philosophia",
+      "score": 53.9,
       "coverage": 0.25,
       "tied_with": 0,
-      "tier": "AI-Researched",
+      "tier": "Sourced",
       "disputes": [],
       "top_topics": [
         {
-          "name": "Political Philosophy and Ethics",
-          "count": 338
-        },
-        {
           "name": "Philosophical Ethics and Theory",
-          "count": 282
+          "count": 110
         },
         {
-          "name": "Free Will and Agency",
-          "count": 206
+          "name": "Philosophy and Theoretical Science",
+          "count": 104
+        },
+        {
+          "name": "Epistemology, Ethics, and Metaphysics",
+          "count": 96
         }
       ]
     }
