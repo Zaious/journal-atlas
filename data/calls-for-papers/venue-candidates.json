@@ -2010,7 +2010,8 @@
           "title": "ICMR 2027",
           "deadline": "2027-01-31",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#icmr-2027"
           ]
         }
       ]
@@ -2206,6 +2207,19 @@
           "deadline": "2027-03-01",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/acs.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "American Control Conference",
+      "calls": [
+        {
+          "call": "venue-radar-acc-2028",
+          "title": "ACC 2028",
+          "deadline": "2027-09-24",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#acc-2028"
           ]
         }
       ]
@@ -2479,7 +2493,8 @@
           "title": "IEEE EMBC 2027",
           "deadline": "2027-01-24",
           "urls": [
-            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/embc.yml#2027"
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/embc.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ieee-embc-2027"
           ]
         }
       ]
@@ -2506,6 +2521,19 @@
           "deadline": "2027-02-19",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/life/atbc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annual Meeting of the Cognitive Science Society",
+      "calls": [
+        {
+          "call": "venue-radar-cogsci-2027",
+          "title": "CogSci 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#cogsci-2027"
           ]
         }
       ]
@@ -2623,6 +2651,19 @@
           "deadline": "2027-01-19",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/earth/aslo.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Artificial Intelligence Symposium (formerly LOD)",
+      "calls": [
+        {
+          "call": "venue-radar-ais-2027",
+          "title": "AIS 2027",
+          "deadline": "2027-04-15",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ais-2027"
           ]
         }
       ]
@@ -2857,6 +2898,45 @@
           "deadline": "2027-02-15",
           "urls": [
             "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cade.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Conference on Cognitive Computational Neuroscience",
+      "calls": [
+        {
+          "call": "venue-radar-ccn-2027",
+          "title": "CCN 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ccn-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Conference on Computational Natural Language Learning",
+      "calls": [
+        {
+          "call": "venue-radar-conll-2027",
+          "title": "CoNLL 2027",
+          "deadline": "2027-03-18",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#conll-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Conference on Health, Inference, and Learning",
+      "calls": [
+        {
+          "call": "venue-radar-chil-2027",
+          "title": "CHIL 2027",
+          "deadline": "2027-02-03",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#chil-2027"
           ]
         }
       ]
@@ -3209,6 +3289,19 @@
       ]
     },
     {
+      "name": "European Conference on Algorithmic Fairness",
+      "calls": [
+        {
+          "call": "venue-radar-ecaf-2027",
+          "title": "ECAF 2027",
+          "deadline": "2027-03-25",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ecaf-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "European Conference on Combinatorics, Graph Theory and Applications",
       "calls": [
         {
@@ -3268,7 +3361,8 @@
           "title": "ECML-PKDD 2027",
           "deadline": "2027-03-05",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ecml-pkdd-2027"
           ]
         }
       ]
@@ -3581,6 +3675,19 @@
       ]
     },
     {
+      "name": "European Nonlinear Dynamics Conference",
+      "calls": [
+        {
+          "call": "venue-radar-enoc-2027",
+          "title": "ENOC 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#enoc-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "European Physical Society Conference on High Energy Physics",
       "calls": [
         {
@@ -3628,6 +3735,32 @@
           "deadline": "2027-02-04",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/medicine/ers.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Semantic Web Conference",
+      "calls": [
+        {
+          "call": "venue-radar-eswc-2027",
+          "title": "ESWC 2027",
+          "deadline": "2027-03-18",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#eswc-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "European Signal Processing Conference",
+      "calls": [
+        {
+          "call": "venue-radar-eusipco-2027",
+          "title": "EUSIPCO 2027",
+          "deadline": "2027-02-06",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#eusipco-2027"
           ]
         }
       ]
@@ -3802,6 +3935,19 @@
       ]
     },
     {
+      "name": "From Neuroscience to Artificially Intelligent Systems",
+      "calls": [
+        {
+          "call": "venue-radar-naisys-2027",
+          "title": "NAISys 2027",
+          "deadline": "2027-07-09",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#naisys-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "General Assembly of the International Astronomical Union",
       "calls": [
         {
@@ -3835,7 +3981,8 @@
           "title": "GECCO 2027",
           "deadline": "2027-01-18",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#gecco-2027"
           ]
         }
       ]
@@ -4036,6 +4183,19 @@
       ]
     },
     {
+      "name": "IEEE Biomedical Circuits and Systems Conference",
+      "calls": [
+        {
+          "call": "venue-radar-ieee-biocas-2027",
+          "title": "IEEE BioCAS 2027",
+          "deadline": "2027-06-11",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ieee-biocas-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "IEEE Computer Security Foundations Symposium",
       "calls": [
         {
@@ -4056,7 +4216,8 @@
           "title": "CDC 2027",
           "deadline": "2027-03-31",
           "urls": [
-            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/cdc.yml#2027"
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/cdc.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ieee-cdc-2027"
           ]
         }
       ]
@@ -4069,7 +4230,8 @@
           "title": "IEEE CEC 2027",
           "deadline": "2027-02-28",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ieee-cec-2027"
           ]
         }
       ]
@@ -4114,6 +4276,32 @@
       ]
     },
     {
+      "name": "IEEE International Conference on Audio, Speech, and Language Intelligence",
+      "calls": [
+        {
+          "call": "venue-radar-asli-2027",
+          "title": "ASLI 2027",
+          "deadline": "2027-04-21",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#asli-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Conference on Computational Photography",
+      "calls": [
+        {
+          "call": "venue-radar-iccp-2027",
+          "title": "ICCP 2027",
+          "deadline": "2027-03-16",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#iccp-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "IEEE International Conference on Computer Communications and Networks",
       "calls": [
         {
@@ -4140,6 +4328,19 @@
       ]
     },
     {
+      "name": "IEEE International Conference on Development and Learning",
+      "calls": [
+        {
+          "call": "venue-radar-icdl-2027",
+          "title": "ICDL 2027",
+          "deadline": "2027-03-01",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#icdl-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "IEEE International Conference on Distributed Computing Systems",
       "calls": [
         {
@@ -4160,7 +4361,21 @@
           "title": "ICIP 2027",
           "deadline": "2027-03-31",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#icip-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Conference on Machine Learning and Applications",
+      "calls": [
+        {
+          "call": "venue-radar-ieee-icmla-2027",
+          "title": "IEEE ICMLA 2027",
+          "deadline": "2027-05-15",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ieee-icmla-2027"
           ]
         }
       ]
@@ -4186,7 +4401,8 @@
           "title": "ICME 2027",
           "deadline": "2027-01-10",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#icme-2027"
           ]
         }
       ]
@@ -4239,6 +4455,19 @@
           "deadline": "2027-01-11",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/engineering/ap-s.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IEEE International Symposium on Biomedical Imaging",
+      "calls": [
+        {
+          "call": "venue-radar-isbi-2027",
+          "title": "ISBI 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#isbi-2027"
           ]
         }
       ]
@@ -4309,6 +4538,19 @@
       ]
     },
     {
+      "name": "IEEE Statistical Signal Processing Workshop",
+      "calls": [
+        {
+          "call": "venue-radar-ieee-ssp-2027",
+          "title": "IEEE SSP 2027",
+          "deadline": "2027-02-07",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ieee-ssp-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "IEEE Symposium on Field-Programmable Custom Computing Machines",
       "calls": [
         {
@@ -4343,6 +4585,19 @@
           "deadline": "2027-01-29",
           "urls": [
             "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/whc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IFAC Symposium on System Identification",
+      "calls": [
+        {
+          "call": "venue-radar-ifac-sysid-2027",
+          "title": "IFAC SYSID 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ifac-sysid-2027"
           ]
         }
       ]
@@ -4512,6 +4767,19 @@
       ]
     },
     {
+      "name": "International Brain-Computer Interface Meeting",
+      "calls": [
+        {
+          "call": "venue-radar-international-bci-meeting-2027",
+          "title": "International BCI Meeting 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#international-bci-meeting-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Computer Software and Applications Conference",
       "calls": [
         {
@@ -4538,6 +4806,32 @@
       ]
     },
     {
+      "name": "International Conference of the Biometrics Special Interest Group",
+      "calls": [
+        {
+          "call": "venue-radar-biosig-2027",
+          "title": "BIOSIG 2027",
+          "deadline": "2027-07-15",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#biosig-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on AI in Healthcare",
+      "calls": [
+        {
+          "call": "venue-radar-aiih-2027",
+          "title": "AIiH 2027",
+          "deadline": "2027-04-09",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#aiih-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Conference on Arabidopsis Research",
       "calls": [
         {
@@ -4551,6 +4845,19 @@
       ]
     },
     {
+      "name": "International Conference on Artificial Intelligence in Medicine",
+      "calls": [
+        {
+          "call": "venue-radar-aime-2027",
+          "title": "AIME 2027",
+          "deadline": "2027-01-31",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#aime-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Conference on Artificial Neural Networks",
       "calls": [
         {
@@ -4558,7 +4865,8 @@
           "title": "ICANN 2027",
           "deadline": "2027-03-16",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#icann-2027"
           ]
         }
       ]
@@ -4707,6 +5015,19 @@
       ]
     },
     {
+      "name": "International Conference on Information Processing in Computer-Assisted Interventions",
+      "calls": [
+        {
+          "call": "venue-radar-ipcai-2027",
+          "title": "IPCAI 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ipcai-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Conference on Intelligent Computing",
       "calls": [
         {
@@ -4747,6 +5068,19 @@
       ]
     },
     {
+      "name": "International Conference on Mathematical Neuroscience",
+      "calls": [
+        {
+          "call": "venue-radar-icmns-2027",
+          "title": "ICMNS 2027",
+          "deadline": "2027-01-22",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#icmns-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Conference on Medical Image Computing and Computer Assisted Intervention",
       "calls": [
         {
@@ -4754,7 +5088,8 @@
           "title": "MICCAI 2027",
           "deadline": "2027-02-11",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/miccai.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/miccai.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#miccai-2027"
           ]
         }
       ]
@@ -4832,7 +5167,8 @@
           "title": "KR 2027",
           "deadline": "2027-04-23",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#kr-2027"
           ]
         }
       ]
@@ -4885,6 +5221,19 @@
           "deadline": "2027-02-15",
           "urls": [
             "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on Time Series and Forecasting",
+      "calls": [
+        {
+          "call": "venue-radar-itise-2027",
+          "title": "ITISE 2027",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#itise-2027"
           ]
         }
       ]
@@ -5015,6 +5364,19 @@
       ]
     },
     {
+      "name": "International IEEE EMBS Conference on Neural Engineering",
+      "calls": [
+        {
+          "call": "venue-radar-ieee-ner-2027",
+          "title": "IEEE NER 2027",
+          "deadline": "2027-03-15",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ieee-ner-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Joint Conference on Biometrics",
       "calls": [
         {
@@ -5022,7 +5384,8 @@
           "title": "IJCB 2027",
           "deadline": "2027-04-09",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ijcb-2027"
           ]
         }
       ]
@@ -5035,7 +5398,8 @@
           "title": "IJCNN 2027",
           "deadline": "2027-01-31",
           "urls": [
-            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml#2027"
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#ijcnn-2027"
           ]
         }
       ]
@@ -5088,6 +5452,19 @@
           "deadline": "2027-01-27",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/life/isscr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Symposium on Forecasting",
+      "calls": [
+        {
+          "call": "venue-radar-isf-2027",
+          "title": "ISF 2027",
+          "deadline": "2027-03-07",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#isf-2027"
           ]
         }
       ]
@@ -5257,6 +5634,19 @@
       ]
     },
     {
+      "name": "Machine Learning for Healthcare Conference",
+      "calls": [
+        {
+          "call": "venue-radar-mlhc-2027",
+          "title": "MLHC 2027",
+          "deadline": "2027-04-16",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#mlhc-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "MAP-Penn Annual Conference",
       "calls": [
         {
@@ -5335,6 +5725,19 @@
       ]
     },
     {
+      "name": "Multi-disciplinary Conference on Reinforcement Learning and Decision Making",
+      "calls": [
+        {
+          "call": "venue-radar-rldm-2027",
+          "title": "RLDM 2027",
+          "deadline": "2027-01-27",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#rldm-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "National Communication Association Annual Convention",
       "calls": [
         {
@@ -5356,6 +5759,32 @@
           "deadline": "2027-01-10",
           "urls": [
             "https://philevents.org/event/show/156617"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neural Interfaces Conference",
+      "calls": [
+        {
+          "call": "venue-radar-neural-interfaces-2027",
+          "title": "Neural Interfaces 2027",
+          "deadline": "2027-02-17",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#neural-interfaces-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neuro Inspired Computational Elements Conference",
+      "calls": [
+        {
+          "call": "venue-radar-nice-2027",
+          "title": "NICE 2027",
+          "deadline": "2027-02-01",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#nice-2027"
           ]
         }
       ]
@@ -5628,7 +6057,8 @@
           "title": "SfN Annual Meeting 2027",
           "deadline": "2027-05-25",
           "urls": [
-            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/sfn.yml#2027"
+            "https://github.com/conference-map/conference-map/blob/main/disciplines/life/sfn.yml#2027",
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#sfn-neuroscience-2027"
           ]
         }
       ]
@@ -5738,6 +6168,19 @@
       ]
     },
     {
+      "name": "Symposium on Conformal and Probabilistic Prediction with Applications",
+      "calls": [
+        {
+          "call": "venue-radar-copa-2027",
+          "title": "COPA 2027",
+          "deadline": "2027-05-01",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#copa-2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Symposium on Engineering Interactive Computing Systems",
       "calls": [
         {
@@ -5746,6 +6189,19 @@
           "deadline": "2027-02-19",
           "urls": [
             "https://github.com/hci-deadlines/conf-database/blob/main/conferences/eics.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Symposium on Foundations of Responsible Computing",
+      "calls": [
+        {
+          "call": "venue-radar-forc-2027",
+          "title": "FORC 2027",
+          "deadline": "2027-02-17",
+          "urls": [
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#forc-2027"
           ]
         }
       ]

@@ -139,6 +139,7 @@ pull request。每一個 PR 都由另一個 AI agent 審查，對照來源，也
 | 12-25 | 排序時把英文單複數等詞形視為同一個詞，計入投稿費與頁面費，並在主題符合的刊物裡先列符合預算的；條目對題目涵蓋不足時會先警告 | 893 |
 | 12-25 | 24 本醫學期刊。要收哪些期刊，參考了 [MedSci Skills](https://github.com/Aperivue/medsci-skills)（MIT）的期刊檔案；條目內容出自各筆所附的頁面 | 917 |
 | 12-25 | 網站與後端程式（`demo/`）和 scripts 一樣改採 MIT 授權；條目仍採 CC BY-SA 4.0 | 917 |
+| 12-30 | 加入第四份研討會日期清單 [Venue Radar](https://github.com/gon-uri/venue-radar)（CC BY 4.0）：徵稿多 34 場研討會，並為 7 個原本沒有錄取率的研討會補上錄取率（[說明](../../data/calls-for-papers/CONFERENCE-LISTS.zh-Hant.md)） | 928 |
 
 新條目的寫法和以前一樣：AI 讀各刊自己的頁面並附上來源，查不到就留白。沒有人逐筆核對過。
 這樣整理出來的事實有多少是錯的，用抽查量過：

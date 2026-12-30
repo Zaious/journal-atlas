@@ -39,7 +39,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(pending)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | *(pending)* |  |
+| **Acceptance Rate** | ECAI 2025, main track: 23% (2,667 full papers received) ([source](https://ebooks.iospress.nl/doi/10.3233/FAIA413), read 2026-12-30) | 2026-12-30 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -292,3 +292,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Acceptance rate, read in the organizers' own document; Venue Radar (CC BY 4.0) gave its address. | @Zaious (AI-assisted) |

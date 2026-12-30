@@ -39,7 +39,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(pending)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | *(pending)* |  |
+| **Acceptance Rate** | Interspeech 2026: 45% (1,360 of the 3,028 papers that went to review; desk rejections and withdrawn papers not counted) ([source](https://www.isca-archive.org/interspeech_2026/booklet.pdf), read 2026-12-30) | 2026-12-30 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -292,3 +292,4 @@
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Acceptance rate, read in the organizers' own document; Venue Radar (CC BY 4.0) gave its address. | @Zaious (AI-assisted) |

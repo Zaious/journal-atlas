@@ -425,7 +425,7 @@ stays a `standalone` call of kind `publication`.
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
 | [Call for Papers, University of Pennsylvania](https://call-for-papers.sas.upenn.edu) | aggregator | literature, the humanities | The list of all posts and the list of each of its 41 categories; not each call's page, which adds only a contact's address. `robots.txt` disallows only the site's own machinery and sets `Crawl-delay: 60`. No terms of use were found on the site. The site has no field for an address of the call's own, for the dates of an event or for its place | read, 2026-12-23 |
 | [LINGUIST List](https://linguistlist.org) | aggregator | linguistics | The list of active calls for events (`/conf/search/?type=Call`), the feed of the last 20 calls of journals (`/issues/rss/calls`), and the issue page of each. `robots.txt` allows every path to a reader it does not name, shuts out training crawlers, and signals `search=yes, ai-train=no, use=reference`. The site's policies set no limit on reading | read, 2026-12-23 |
-| [Conference Map](https://confmap.xiangzi34.com), [hci-deadlines](https://github.com/hci-deadlines/conf-database), [CCF Deadlines](https://ccfddl.com) | aggregator | conferences: medicine, sciences, engineering, economics, social sciences; human-computer interaction; computer science | The files of their public GitHub repositories, one copy of each repository per run; not their web sites. See [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md) | read, 2026-12-23 |
+| [Conference Map](https://confmap.xiangzi34.com), [hci-deadlines](https://github.com/hci-deadlines/conf-database), [CCF Deadlines](https://ccfddl.com), [Venue Radar](https://gon-uri.github.io/venue-radar/) | aggregator | conferences: medicine, sciences, engineering, economics, social sciences; human-computer interaction; computer science | The files of their public GitHub repositories, one copy of each repository per run; not their web sites. See [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md) | read, 2026-12-23 |
 
 Not used, as of 2026-12-23:
 
@@ -586,8 +586,8 @@ the site does not add it back.
 The data is licensed CC BY-SA 4.0, like the rest of the knowledge base. The
 scripts, the parsers included, are MIT.
 
-Conference dates come from Conference Map (CC BY 4.0), hci-deadlines (MIT) and
-CCF Deadlines (MIT): [the credits and the licence texts](CONFERENCE-LISTS.md#credits-and-licences).
+Conference dates come from Conference Map (CC BY 4.0), hci-deadlines (MIT),
+CCF Deadlines (MIT) and Venue Radar (CC BY 4.0): [the credits and the licence texts](CONFERENCE-LISTS.md#credits-and-licences).
 
 The `verification` signals restate facts from the sources of the ISSN spine:
 [OpenAlex](https://openalex.org/) (CC0), [DOAJ](https://doaj.org/) (CC BY-SA

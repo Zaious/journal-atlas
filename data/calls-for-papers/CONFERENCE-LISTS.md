@@ -1,7 +1,7 @@
-# Conferences from three lists kept by hand
+# Conferences from four lists kept by hand
 
 Conferences of medicine, the sciences, engineering, economics and computing in
-[`calls.json`](calls.json) come from three public repositories. People maintain
+[`calls.json`](calls.json) come from four public repositories. People maintain
 them by hand and give each conference's own page. This project copies facts from
 them: names, dates, places and addresses.
 
@@ -12,6 +12,7 @@ them: names, dates, places and addresses.
 | [Conference Map](https://github.com/conference-map/conference-map) (`conference-map`) | medicine, life sciences, engineering, physics, chemistry, earth sciences, mathematics, economics and business, social sciences | Every edition with a date still to come. Its rule: a date comes from the official page and is never estimated |
 | [hci-deadlines](https://github.com/hci-deadlines/conf-database) (`hci-deadlines`) | human-computer interaction | Every edition with a date still to come; its maintainers choose the conferences |
 | [CCF Deadlines](https://github.com/ccfddl/ccf-deadlines) (`ccfddl`) | computer science | Editions with a date still to come, of conferences rated A, B or C by the China Computer Federation or A*, A or B by CORE. The others are left out |
+| [Venue Radar](https://github.com/gon-uri/venue-radar) (`venue-radar`) | machine learning, neuroscience, health informatics, control | Dates that it marks as confirmed. Its estimates, papers for single workshops, calls for members only, and the ICORE and CCF ranks that it quotes are left out |
 
 The computing conferences that have an entry in Journal Atlas are linked to it.
 When the entry gives a deadline still to come, the conference is listed from the
@@ -58,11 +59,18 @@ The difference: ISIT 2027 had moved its deadline from 10 to 15 January. It is
 corrected in [`overrides.json`](overrides.json), and the correction ends when the
 list changes its date. Confirm every date on the conference's own page.
 
+Venue Radar was added on 2026-12-30. 34 conferences came from it alone,
+and the dates of all 34 were found on the conferences' own pages. The official pages
+of ICME 2027 and ECAI 2027 give later dates than the list; those are used here.
+
 ## Credits and licences
 
 - Conference data from Conference Map (https://confmap.xiangzi34.com),
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed here: one
   record per edition, dates grouped into rounds, remarks turned into categories.
+- Based on Venue Radar by Gonzalo Uribarri and contributors,
+  https://github.com/gon-uri/venue-radar, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Changed here: confirmed dates only, one record per edition, dates grouped into rounds.
 - hci-deadlines and CCF Deadlines, MIT licence:
 
 ```text

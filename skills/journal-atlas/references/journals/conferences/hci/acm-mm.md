@@ -39,7 +39,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(pending)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | *(pending)* |  |
+| **Acceptance Rate** | Research track: 23.98% in 2026 (1,703 of 7,103), 23.45% in 2025 ([source](https://acmmm.org/), read 2026-12-30) | 2026-12-30 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -293,3 +293,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Acceptance rate, read in the organizers' own document; Venue Radar (CC BY 4.0) gave its address. | @Zaious (AI-assisted) |

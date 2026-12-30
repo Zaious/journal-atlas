@@ -1,6 +1,6 @@
-# 取自三份人工維護清單的研討會
+# 取自四份人工維護清單的研討會
 
-[`calls.json`](calls.json) 裡醫學、自然科學、工程、經濟與資訊領域的研討會，取自三個公開的 GitHub repo。
+[`calls.json`](calls.json) 裡醫學、自然科學、工程、經濟與資訊領域的研討會，取自四個公開的 GitHub repo。
 這些清單由人工維護，並附上每場研討會自己的網頁。本專案只從中取用事實：名稱、日期、地點與網址。
 
 ## 清單
@@ -10,6 +10,7 @@
 | [Conference Map](https://github.com/conference-map/conference-map)（`conference-map`） | 醫學、生命科學、工程、物理、化學、地球科學、數學、經濟與商管、社會科學 | 還有日期未到的每一屆。它的規則：日期必須來自官方頁，不得推估 |
 | [hci-deadlines](https://github.com/hci-deadlines/conf-database)（`hci-deadlines`） | 人機互動 | 還有日期未到的每一屆；收哪些研討會由它的維護者挑選 |
 | [CCF Deadlines](https://github.com/ccfddl/ccf-deadlines)（`ccfddl`） | 資訊科學 | 還有日期未到，且中國計算機學會評為 A、B、C，或 CORE 評為 A*、A、B 的研討會。其餘不收 |
+| [Venue Radar](https://github.com/gon-uri/venue-radar)（`venue-radar`） | 機器學習、神經科學、醫療資訊、控制 | 只取它標為已確認的日期。推估日期、個別工作坊的論文、限會員的徵稿，以及它引用的 ICORE 與 CCF 等級，都不取用 |
 
 資訊領域的研討會若在本庫有條目，會連到該條目。條目本身已有未到的截止日時，以條目為準，這裡不重複列出。
 兩份清單有同一屆時，依上表的順序取用。條目與清單、或兩份清單的日期不同時，收集程式會逐筆印出。
@@ -42,10 +43,15 @@
 不同的那筆是 ISIT 2027：截止日已從 1 月 10 日延到 1 月 15 日。更正寫在 [`overrides.json`](overrides.json)，
 清單改了日期後，更正自動失效。投稿前請到研討會自己的網頁確認日期。
 
+Venue Radar 於 2026-12-30 加入，有 34 場研討會只來自這份清單，34 場的日期都在研討會自己的網頁上對到了。
+ICME 2027 與 ECAI 2027 的官方頁日期比清單晚，這裡採用官方頁的日期。
+
 ## 署名與授權
 
 - 會議資料來自 Conference Map（https://confmap.xiangzi34.com），
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本專案的更動：每屆一筆、日期依輪次歸組、備註改成固定分類。
+- 依據 Gonzalo Uribarri 與貢獻者的 Venue Radar（https://github.com/gon-uri/venue-radar），
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本專案的更動：只取已確認的日期、每屆一筆、日期依輪次歸組。
 - hci-deadlines 與 CCF Deadlines 採 MIT 授權，原文如下：
 
 ```text
