@@ -27,7 +27,7 @@ import fit_score
 # Characters of a whole prompt, without what the visitor wrote. Before
 # 2026-12-22 an average prompt had 140,000 and the largest of six 271,000
 # (demo/README.md, "Cost control").
-PROMPT_CHARS = 118_000
+PROMPT_CHARS = 120_000
 SHORTENED = "(shortened)"
 
 PROTECTED = ("First-hand reports", "Practical Concerns", "Hard Blockers")
