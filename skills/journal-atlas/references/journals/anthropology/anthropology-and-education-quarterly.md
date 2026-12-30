@@ -211,7 +211,7 @@
 
 ### Hard Blockers
 
-- Articles on the teaching of anthropology, which are normally outside the scope ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481492/about/author-guidelines), read 2026-12-22)
+- **Subjects not taken:** teaching of anthropology (also teaching anthropology, anthropology teaching) ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481492/about/author-guidelines), read 2026-12-22)
 - Manuscripts longer than 35 pages ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481492/about/author-guidelines), read 2026-12-22)
 
 ### Soft Tax
@@ -238,3 +238,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |

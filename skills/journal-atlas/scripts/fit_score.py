@@ -167,6 +167,9 @@ def _whole_number(data: dict, key: str) -> Optional[int]:
 class Paper:
     """A paper described by its attributes — input to scoring."""
     topics: list[str] = field(default_factory=list)
+    # What the text itself says it is about, in ordinary English names. Compared
+    # only with the subjects a venue says it does not take; empty = use topics.
+    subjects: list[str] = field(default_factory=list)
     methodology: Optional[str] = None
     word_count: Optional[int] = None
     # False = word_count is the text without references and notes. None = not
@@ -222,6 +225,7 @@ class Paper:
             raise ValueError(f"ai_usage must be true, false or one of {', '.join(AI_USES)}, not {ai_usage!r}")
         return cls(
             topics=_list_of(data, "topics"),
+            subjects=_list_of(data, "subjects"),
             methodology=data.get("methodology"),
             word_count=_whole_number(data, "word_count"),
             word_count_includes_references=data.get("word_count_includes_references"),
@@ -266,6 +270,7 @@ class JournalScore:
     submission_fee_status: Optional[str] = None  # "charged" / "none" / None: not recorded
     needs_waiver: bool = False  # above the budget unless somebody else pays, see needs_waiver()
     narrow_match: int = 0       # see narrow_match()
+    not_taken: Optional[str] = None  # the paper's subject that the venue says it does not take
     # Languages the venue accepts manuscripts in; None = not verified.
     submission_languages: Optional[list[str]] = None
     # Why it was left out for language ("language" / "preference"), else None.
@@ -301,6 +306,9 @@ class JournalScore:
         self.submission_fee_status = journal.get("submission_fee_status")
         self.needs_waiver = needs_waiver(paper, journal)
         self.narrow_match = narrow_match(paper, journal)
+        self.not_taken = subject_not_taken(paper, journal)
+        if self.not_taken:
+            self.warnings.append(NOT_TAKEN_NOTE.format(self.not_taken))
         self.warnings.extend(constraint_notes(paper, journal))
 
     def cost_note(self) -> str:
@@ -351,6 +359,7 @@ class JournalScore:
             "submission_fee_status": self.submission_fee_status,
             "cost_note": self.cost_note(),
             "needs_waiver": self.needs_waiver,
+            "not_taken": self.not_taken,
             "language_class": self.language_class,
             "submission_languages": self.submission_languages,
             "publication_status": self.publication_status,
@@ -464,6 +473,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "review_time_months": _extract_review_time(content),
         "quant_bias": _extract_quant_bias(content),
         "hard_blockers": _extract_strategic_text(content, "Hard Blockers"),
+        "subjects_not_taken": read_subjects_not_taken(content),
         "not_recommended_for": _extract_strategic_text(content, "Not Recommended For"),
         "best_suited_for": _extract_strategic_text(content, "Best Suited For"),
         "submission_languages": submission_languages(content),
@@ -471,6 +481,32 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "publication_status": status,
         "publication_status_note": status_note,
     }
+
+
+# "- **Subjects not taken:** English as a foreign language (also EFL); translation ([source](...), read ...)"
+SUBJECTS_NOT_TAKEN = re.compile(r"^[-*] +\*\*Subjects not taken:\*\* *(.+)$", re.MULTILINE)
+_SUBJECT_ITEM = re.compile(r"([^()]+?)(?: \(also ([^()]+)\))?")
+
+
+def read_subjects_not_taken(content: str) -> dict[str, list[str]]:
+    """{subject: [its names]} from the "Subjects not taken" line under Hard
+    Blockers. Raises ValueError for a line it cannot read.
+
+    A line of its own, and not the prose beside it, because most exclusions have
+    a condition: "case studies without a theoretical contribution" does not turn
+    away case studies. The line is only for what the venue refuses whatever the
+    paper does with it (2026-12-31)."""
+    line = SUBJECTS_NOT_TAKEN.search(_extract_subsection(content, "Hard Blockers") or "")
+    if not line:
+        return {}
+    found = {}
+    for item in re.sub(r"\s*\(\[.*$", "", line.group(1)).split(";"):
+        match = _SUBJECT_ITEM.fullmatch(item.strip())
+        if not match:
+            raise ValueError(f"Subjects not taken: cannot read {item.strip()!r}")
+        others = [name.strip() for name in (match.group(2) or "").split(",") if name.strip()]
+        found[match.group(1)] = [match.group(1), *others]
+    return found
 
 
 # Ordered most-severe first so the first match wins: "Very High" must be
@@ -2418,7 +2454,39 @@ def narrow_match(paper: "Paper", journal: dict[str, Any]) -> int:
     return 2 if only_minor else 1
 
 
-def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, bool, bool, int, float, bool]:
+NOT_TAKEN_NOTE = "says that it does not take papers on {}, so it comes after the other venues on the subject"
+
+
+def subject_not_taken(paper: "Paper", journal: dict[str, Any]) -> Optional[str]:
+    """The subject of the paper that the venue says it does not take, or None.
+
+    The venue's words must stand in the paper's: "translation" turns away
+    "literary translation", and "foreign language teaching" does not turn away
+    "language teaching", which is wider. A name that joins two subjects ("EFL/ESL
+    Teaching and Learning") counts only when both are refused, because a journal
+    that refuses English as a foreign language may well take English as an
+    additional language."""
+    refused = journal.get("subjects_not_taken") or {}
+    for name in (paper.subjects or paper.topics) if refused else ():
+        joined = re.search(r"\w+(?:/\w+)+", name)
+        forms = [_words(name.replace(joined.group(), part)) for part in joined.group().split("/")] if joined else [_words(name)]
+        found = [next((subject for subject, names in refused.items() if any(phrase_in(_words(n), form) for n in names)), None)
+                 for form in forms]
+        if all(found):
+            return found[0]
+    return None
+
+
+def moved_down(paper: "Paper", passing: list["JournalScore"], shown: int) -> list["JournalScore"]:
+    """The venues that would be among the first `shown` if they took the subject.
+    They are named to the reader: some would have gone there on their own."""
+    if not any(js.not_taken for js in passing):
+        return []
+    before = sorted(passing, key=lambda js: ranking_key(paper, replace(js, not_taken=None)))
+    return [js for js in before[:shown] if js.not_taken]
+
+
+def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, bool, bool, bool, int, float, bool]:
     """Sort key for passing venues: score, with these exceptions.
 
     multilingual_venues "last" moves venues taking English and other languages
@@ -2435,11 +2503,13 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, b
     that fit it. For part of 2026-12-25 the language came before the subject, and
     a paper in Chinese on human-computer interaction was sent to a sports journal.
     Within all of these, a narrow_match() comes after a venue that matches more
-    of the subject.
+    of the subject. A venue that says it does not take the subject comes after
+    all the others that match it (subject_not_taken()).
     Scores are not changed.
     """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
             topic_basis(paper, js) != TOPIC_MATCH,
+            js.not_taken is not None,
             language_unconfirmed(paper, js),
             js.needs_waiver,
             js.publication_status == DORMANT,
@@ -3346,6 +3416,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--paper-json", type=Path,
                         help="Path to JSON describing the paper; a flag given as well wins over the file")
     parser.add_argument("--topics", type=str, help="Comma-separated topic keywords")
+    parser.add_argument("--subjects", type=str,
+                        help="Comma-separated subjects in the paper's own words, to compare with what venues say "
+                             "they do not take; the topics are used when this is left out")
 
     parser.add_argument("--methodology", type=str, help="e.g. qualitative, theoretical")
     parser.add_argument("--word-count", type=int)
@@ -3394,7 +3467,7 @@ def parse_args() -> argparse.Namespace:
 
 # Flag -> the paper attribute it sets.
 FLAG_ATTRIBUTES = {
-    "topics": "topics", "methodology": "methodology", "word_count": "word_count",
+    "topics": "topics", "subjects": "subjects", "methodology": "methodology", "word_count": "word_count",
     "character_count": "character_count", "apc_budget": "apc_budget", "ai_usage": "ai_usage",
     "fields": "fields", "manuscript_languages": "manuscript_languages",
     "multilingual_venues": "multilingual_venues",
@@ -3488,6 +3561,10 @@ def main() -> int:
     warnings = [*ranking_warnings(paper, passing + eliminated, strengths,
                                   not topic_report or any(f["matches"] for f in topic_report.values())),
                 *method_warning(paper, parsed.values())]
+    refusing = moved_down(paper, passing, args.top_n)
+    if refusing:
+        warnings.append("Note: moved down, because they say that they do not take the subject: "
+                        + "; ".join(f"{js.name} ({js.not_taken})" for js in refusing) + ".")
 
     if args.json:
         print(json.dumps({

@@ -214,6 +214,7 @@
 
 ### Hard Blockers
 
+- **Subjects not taken:** cost-of-illness studies (also cost of illness) ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22)
 - Case reports, cost-of-illness and cost studies are not considered; they go to BJPsych Open ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22)
 - A systematic review not registered before data extraction is not considered ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22)
 - A letter written as a research article is rejected without review ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22)
@@ -241,3 +242,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1, part B: psychology and cognitive-science journals): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |

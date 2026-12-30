@@ -182,3 +182,30 @@ def test_the_page_and_the_model_get_the_same_notes(monkeypatch):
     sent = stage(recommend(monkeypatch, provider, skip_clarify=True), "screening")["ranking_notes"]
     assert [n["code"] for n in sent] == ["few_on_topic"]
     assert sent[0]["text"] in provider.prompt
+
+
+# ---------- A subject the venue says it does not take ----------
+
+REFUSED = {"topics": ["EFL/ESL Teaching and Learning", "Multilingual Education and Policy"], "subjects": ["EFL writing"]}
+
+
+def test_a_card_names_the_subject_that_the_venue_refuses():
+    got = card("language-and-education", **REFUSED)
+    assert got["not_taken"] == "English as a foreign language"
+    (warning,) = [w for w in got["warnings"] if w["code"] == "not_taken"]
+    assert got["not_taken"] in warning["text"] and not [w for w in got["warnings"] if w["code"] == "other"]
+    assert card("language-teaching", **REFUSED)["not_taken"] is None
+
+
+def test_the_page_says_which_venues_were_moved_down_and_the_answer_does_not_get_them():
+    paper = {**COMPLETE, "topics": REFUSED["topics"], "subject_names": REFUSED["subjects"], "methodology": None}
+    found = main.screen(main.paper_input.read_answer(paper).paper)
+    (note,) = [n for n in found.notes if n["code"] == "not_taken"]
+    assert any(v.startswith("Language and Education (") for v in note["venues"]) and note["venues"][0] in note["text"]
+    assert "Language and Education" not in [js.name for js in found.candidates]
+    assert not [js.name for _, js, _, _ in found.fallbacks if js.not_taken]
+
+
+def test_the_same_search_without_the_subject_keeps_the_venue():
+    found = main.screen(Paper(topics=REFUSED["topics"], subjects=["academic writing"]))
+    assert "Language and Education" in [js.name for js in found.candidates]

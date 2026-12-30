@@ -42,7 +42,8 @@ python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords 
 - **AI use**: `--ai-usage` takes `none` (the default), `editing` (AI only polished
   the author's own wording) or `drafting` (AI wrote some of the text).
 - **Read what `fit_score.py` prints under each venue.** Hard blockers are not
-  scored. A fee note that names an agreement or a waiver means: check that you
+  scored, with one exception: a venue that says it does not take the paper's subject
+  comes after the others on it (`--subjects` gives the subject in your own words). A fee note that names an agreement or a waiver means: check that you
   are covered. Such venues come after those that fit your budget. The cost line
   includes submission fees and page charges that the entry records. A length note says when references do not count.
 - **Venues that are no longer published or not open to submissions** are

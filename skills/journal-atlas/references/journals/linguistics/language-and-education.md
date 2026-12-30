@@ -215,7 +215,7 @@
 
 ### Hard Blockers
 
-- Papers on modern foreign language education or on English as a foreign language are out of scope ([source](https://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=rlae20), read 2026-12-30)
+- **Subjects not taken:** English as a foreign language (also EFL); modern foreign language education (also foreign language education, foreign language teaching, foreign language learning) ([source](https://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=rlae20), read 2026-12-30)
 - Narrative, scoping and bibliometric reviews are not considered ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rlae20&page=instructions), read 2026-12-30)
 - A paper rejected after review can be sent again only when the editors offered it ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rlae20&page=instructions), read 2026-12-30)
 - Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
@@ -243,3 +243,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. The publisher's cost finder returned no price on that day, so the charge for the open access option is left pending. | @Zaious (AI-assisted) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |

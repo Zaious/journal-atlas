@@ -215,7 +215,7 @@
 
 ### Hard Blockers
 
-- Papers on learning English as a foreign language are no longer processed ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rmmm20&page=instructions), read 2026-12-30)
+- **Subjects not taken:** English as a foreign language (also EFL) ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rmmm20&page=instructions), read 2026-12-30)
 - Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
@@ -241,3 +241,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. The publisher's cost finder returned no price on that day, so the charge for the open access option is left pending. | @Zaious (AI-assisted) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |

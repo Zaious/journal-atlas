@@ -187,6 +187,9 @@ python "${CLAUDE_SKILL_DIR}/scripts/fit_score.py" --topics "Mobile Health and mH
   `--paper-json`; `--help` shows its fields. Give them whenever the user stated
   them. Put the JSON file in a temporary folder, not among the user's files.
   A flag given beside the file wins over it, so one file serves for several runs.
+- `--subjects` gives the paper's subjects in its own words ("EFL writing"), for the
+  comparison with what venues say they do not take. Add it when you pass OpenAlex
+  names in `--topics`, because those often join several subjects.
 - `--fields` limits the search to folders, for example
   `--fields psychology,cognitive-science`. `hci` means journals only;
   `conferences` means all conferences and `conferences/hci` the HCI ones, so
@@ -207,6 +210,12 @@ For each venue that stays, **read the lines the script prints under it**:
 
 - **Hard blockers** are not scored. Compare each one with the paper. The line may
   be cut short; the entry has the full text under Strategic Notes.
+- **"says that it does not take papers on ..."**: the journal's own pages refuse a
+  subject of the paper, so the venue comes after the others on the subject
+  (`not_taken` in `--json`). Do not recommend it unless that subject is a small part
+  of the paper, and give the reason when you name it. The line "Note: moved down"
+  lists the venues that would otherwise be in the list; pass it on. Only some
+  entries record such subjects, so its absence says nothing.
 - **Notes** say what the entry could not decide: length, fee, ethics approval,
   AI policy. Pass them on to the user.
 - When a fee note names an agreement or a waiver, the listed fee is above the

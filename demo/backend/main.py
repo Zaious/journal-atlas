@@ -699,6 +699,7 @@ def candidate_card(paper: fit_score.Paper, js: fit_score.JournalScore, tied_with
         # On the subscription route the paper is free and not open access.
         "wants_open_access": paper.oa_required,
         "needs_waiver": js.needs_waiver,
+        "not_taken": js.not_taken,
         "partial_topics": moved_back_for_topics(paper, js, earlier or []),
         "warnings": explain.reader_warnings(paper, _entry_at(js.path), js),
     }

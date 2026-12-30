@@ -211,7 +211,7 @@
 
 ### Hard Blockers
 
-- Research on corporate governance, which is outside the scope ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22)
+- **Subjects not taken:** corporate governance ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22)
 
 ### Soft Tax
 
@@ -238,3 +238,4 @@
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |
