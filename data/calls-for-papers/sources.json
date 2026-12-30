@@ -125,6 +125,26 @@
       }
     },
     {
+      "site": "venue-radar",
+      "role": "aggregator",
+      "home": "https://gon-uri.github.io/venue-radar/",
+      "read": "2026-12-30",
+      "status": "read",
+      "name": "Venue Radar",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://github.com/gon-uri/venue-radar/blob/main/CONTENT-LICENSE.md"
+      },
+      "listings": 62,
+      "lists": {
+        "editions": {
+          "listed": 263,
+          "read": 62,
+          "pages_not_read": 0
+        }
+      }
+    },
+    {
       "site": "wikicfp",
       "role": "aggregator",
       "home": "http://www.wikicfp.com",

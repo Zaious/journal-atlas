@@ -758,6 +758,13 @@
   "same_call": [
     {
       "urls": [
+        "https://github.com/conference-map/conference-map/blob/main/disciplines/life/sfn.yml#2027",
+        "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#sfn-neuroscience-2027"
+      ],
+      "why": "The annual meeting of the Society for Neuroscience, on two lists under two short names; the official site is the same."
+    },
+    {
+      "urls": [
         "https://philevents.org/event/show/145382",
         "https://philevents.org/event/show/145582"
       ],

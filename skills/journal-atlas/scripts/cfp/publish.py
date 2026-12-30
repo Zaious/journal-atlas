@@ -25,7 +25,7 @@ collector prints how many there were.
 from __future__ import annotations
 
 # Lists of conferences kept by hand, the most believed first (conferences.py).
-CURATED = ("conference-map", "hci-deadlines", "ccfddl")
+CURATED = ("conference-map", "hci-deadlines", "ccfddl", "venue-radar")
 
 REGISTERS = ("jufo", "norwegian-register")
 LEVELS = ("1", "2", "3")

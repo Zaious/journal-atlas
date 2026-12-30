@@ -66,7 +66,7 @@ from cfp.official import dates_in  # noqa: E402,F401  (demo/backend and the test
 
 DATA = Path(__file__).resolve().parent / "../../../data/calls-for-papers"
 SITE_NAMES = {"philevents": "PhilEvents", "wikicfp": "WikiCFP", "upenn": "UPenn CFP", "linguistlist": "LINGUIST List",
-              "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", "ccfddl": "CCF Deadlines"}
+              "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", "ccfddl": "CCF Deadlines", "venue-radar": "Venue Radar"}
 KINDS = ["special-issue", "journal-call", "publication", "book", "prize", "summer-school", "workshop", "conference", "other"]
 CHECKED = {
     "entry": "its venue has an entry in Journal Atlas",

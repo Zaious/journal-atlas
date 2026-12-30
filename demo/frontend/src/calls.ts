@@ -216,7 +216,7 @@ export interface CallsData {
   calls: Call[];
 }
 
-export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List", "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", ccfddl: "CCF Deadlines" };
+export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List", "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", ccfddl: "CCF Deadlines", "venue-radar": "Venue Radar" };
 export const siteName = (site: string) => SITE_NAMES[site] ?? site;
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- the JSON is checked by validate_calls.py */

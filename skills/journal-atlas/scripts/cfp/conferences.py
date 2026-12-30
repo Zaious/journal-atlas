@@ -1,8 +1,8 @@
 """Conference editions from lists that people maintain by hand in a public repository.
 
-Three such lists are read (sources/conference_map.py, hci_deadlines.py,
-ccfddl.py). Each has a file per conference with the dates of its editions and
-the address of the conference's own page. The files are read, not the lists'
+Four such lists are read (sources/conference_map.py, hci_deadlines.py,
+ccfddl.py, venue_radar.py). Each has the dates of every edition and the address
+of the conference's own page. The files are read, not the lists'
 web sites. One edition ("ACS Fall 2027") becomes one listing.
 
 Dates come in tracks. A track is what one submission has to pass, in order: an
@@ -214,5 +214,5 @@ def date_page(url: str | None) -> str | None:
 
 
 def read_yaml(path: Path):
-    import yaml  # only the three lists need it (requirements.txt)
+    import yaml  # only these lists need it (requirements.txt)
     return yaml.safe_load(path.read_text(encoding="utf-8"))

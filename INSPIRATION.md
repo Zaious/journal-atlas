@@ -90,6 +90,16 @@ Tools that share part of our problem space but operate differently. We may event
 
 ## Data Sources (used as evidence base, adapted into our schema)
 
+What each source gave, when it was last read and how it is kept up to date:
+
+| Source | Licence | What is used | Last read | Read again |
+|---|---|---|---|---|
+| [ScienceClaw](https://github.com/beita6969/ScienceClaw) | MIT | Format facts and style notes of the first entries (details below) | 2026-05-17 | No: later facts are read on each journal's own pages |
+| [Conference Map](https://github.com/conference-map/conference-map), [hci-deadlines](https://github.com/hci-deadlines/conf-database), [CCF Deadlines](https://github.com/ccfddl/ccf-deadlines) | CC BY 4.0, MIT, MIT | Dates, places and addresses of conferences ([details](data/calls-for-papers/CONFERENCE-LISTS.md)) | 2026-12-23 | With each refresh of the calls |
+| [Venue Radar](https://github.com/gon-uri/venue-radar) by Gonzalo Uribarri and contributors | CC BY 4.0 | Confirmed dates of conferences ([details](data/calls-for-papers/CONFERENCE-LISTS.md)); pointers to the official pages that give acceptance rates and say where accepted papers appear. Those pages were then read here. The ICORE and CCF ranks that it quotes are not used | 2026-12-30 | With each refresh of the calls |
+
+We thank their maintainers. A project whose list only told us which venues to add is thanked under [Related but Independent Projects](#related-but-independent-projects).
+
 These are external knowledge bases whose factual content we have referenced when populating or validating journal entries. Per MIT license terms, content is adapted into our TEMPLATE v1.3 schema (not copy-pasted), and source attribution is recorded in each affected entry's Changelog.
 
 - [**ScienceClaw `venue-templates`**](https://github.com/beita6969/ScienceClaw/tree/main/skills/venue-templates) — MIT-licensed structured Markdown covering Nature / Science / Cell Press / PLOS / IEEE / ACM / Frontiers and ~50 other major venues. Files used:
@@ -168,7 +178,7 @@ We owe these systems gratitude too — for showing what to avoid.
 |---------|--------|-------------------|
 | **Publisher lock-in recommenders** | Elsevier / Springer / T&F Journal Finders | Cross-publisher, vendor-neutral |
 | **Black-box AI scoring** | Trinka, Researcher.Life | Transparent, human-readable Markdown |
-| **Single-maintainer production system** | OJM (died of burnout, not technology) | Community-first, zero-cost infra |
+| **Single-maintainer production system** | OJM (taken offline in 2022, with an invitation to pick it up) | Community-first, zero-cost infra |
 | **Grant-dependent cloud services** | Multiple academic recommenders | Pure Git + Markdown, no runtime cost |
 | **Closed source ranking algorithms** | ABS AJG | Open scoring logic in `skills/journal-atlas/scripts/fit_score.py` |
 

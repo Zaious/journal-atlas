@@ -37,7 +37,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | Not available: the ACM Digital Library lists the IUI '26 paper acceptance rate as Not Available ([source](https://dl.acm.org/doi/proceedings/10.1145/3742413), read 2026-12-19) | 2026-12-19 |
+| **Acceptance Rate** | IUI 2026: about 20% of full papers, computed from 114 accepted and 561 submitted in two notices of the organizers ([source 1](https://groups.google.com/g/ml-news/c/FICaTaRDm2o); [source 2](https://groups.google.com/g/ml-news/c/pa37uXIMnPo), read 2026-12-30) | 2026-12-30 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -288,3 +288,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |
+| 2026-12-30 | Acceptance rate, read in the organizers' own document; Venue Radar (CC BY 4.0) gave its address. | @Zaious (AI-assisted) |

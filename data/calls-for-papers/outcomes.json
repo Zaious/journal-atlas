@@ -900,6 +900,19 @@
    "read": "2026-12-26"
   },
   {
+   "id": "conference-map-engineering-embc-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "IEEE Xplore and PubMed (full papers, not one-page papers)"
+    }
+   ],
+   "pages": [
+    "https://embc.embs.org/2027/papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
    "id": "hci-deadlines-conferences-chitaly-2027",
    "results": [
     {
@@ -963,6 +976,300 @@
     "https://www.ubicomp.org/ubicomp-iswc-2026/imwut-papers/"
    ],
    "read": "2026-12-26"
+  },
+  {
+   "id": "venue-radar-acc-2028",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "ACC proceedings"
+    }
+   ],
+   "pages": [
+    "https://acc2028.a2c2.org/author-information/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-aiih-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "AIiH proceedings (full papers)"
+    }
+   ],
+   "pages": [
+    "https://aiih.cc/call-for-papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-aime-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "Springer LNAI"
+    }
+   ],
+   "pages": [
+    "https://aime27.aimedicine.info/call-for-papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-ais-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "Springer LNCS"
+    }
+   ],
+   "pages": [
+    "https://ais2027.icas.events/call-for-papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-asli-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "Proceedings of ASLI or Findings of ASLI"
+    }
+   ],
+   "pages": [
+    "https://2027.ieeeasli.org/call-for-papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-biosig-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "Submitted to IEEE Xplore for possible inclusion"
+    }
+   ],
+   "pages": [
+    "https://biosig.de/fileadmin/TG/BIOSIG/BIOSIG2027/BIOSIG-2027-CfP.pdf"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-chil-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "CHIL proceedings"
+    }
+   ],
+   "pages": [
+    "https://chil.ahli.cc/submit/call-for-papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-cogsci-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "Online proceedings of the Cognitive Science Society; the society does not count them as archival"
+    }
+   ],
+   "pages": [
+    "https://cognitivesciencesociety.org/submissions/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-copa-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "Proceedings of Machine Learning Research (PMLR)"
+    }
+   ],
+   "pages": [
+    "https://copa-conference.com/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-eswc-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "Springer LNCS"
+    }
+   ],
+   "pages": [
+    "https://2027.eswc-conferences.org/calls/contributions-eswc/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-eusipco-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "IEEE Xplore and the EURASIP website"
+    }
+   ],
+   "pages": [
+    "https://eusipco2027.de/calls/conference-papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-forc-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "LIPIcs"
+    }
+   ],
+   "pages": [
+    "https://responsiblecomputing.org/forc-2027-call-for-papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-iccp-2027",
+   "results": [
+    {
+     "type": "journal",
+     "where": "IEEE TPAMI, special issue (papers recommended for it)"
+    },
+    {
+     "type": "proceedings",
+     "where": "ICCP Proceedings (the other accepted papers)"
+    }
+   ],
+   "pages": [
+    "https://iccp2027.iccp-conference.org/pages/callforpapers.html"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-ieee-icmla-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "ICMLA proceedings"
+    },
+    {
+     "type": "selected",
+     "where": "Journal special issues, not named"
+    }
+   ],
+   "pages": [
+    "https://www.icmla-conference.org/icmla27/callforpapers.html"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-ieee-ssp-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "IEEE Xplore"
+    }
+   ],
+   "pages": [
+    "https://ssp27.ieeesps.org/call-for-papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-ifac-sysid-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "IFAC-PapersOnLine"
+    }
+   ],
+   "pages": [
+    "https://conferences.ifac-control.org/sysid2027/participate/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-international-bci-meeting-2027",
+   "results": [
+    {
+     "type": "abstracts",
+     "where": "Abstract book of the meeting"
+    }
+   ],
+   "pages": [
+    "https://bcisociety.org/bci-meeting/abstract-submission/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-ipcai-2027",
+   "results": [
+    {
+     "type": "selected",
+     "where": "International Journal of Computer Assisted Radiology and Surgery (IJCARS), special issue"
+    }
+   ],
+   "pages": [
+    "https://sites.google.com/view/ipcai2027/call-for-papers-and-long-abstracts"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-isbi-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "ISBI proceedings (four-page papers only, not one-page abstracts)"
+    }
+   ],
+   "pages": [
+    "https://biomedicalimaging.org/2027/papers/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-naisys-2027",
+   "results": [
+    {
+     "type": "abstracts",
+     "where": "Abstract book given to participants"
+    }
+   ],
+   "pages": [
+    "https://meetings.cshl.edu/abstracts.aspx?meet=NAISYS&year=27"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-nice-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "IEEE conference proceedings (accepted talks and some posters)"
+    }
+   ],
+   "pages": [
+    "https://niceworkshop.org/nice-2027/"
+   ],
+   "read": "2026-12-30"
+  },
+  {
+   "id": "venue-radar-rldm-2027",
+   "results": [
+    {
+     "type": "abstracts",
+     "where": "Electronic abstract booklet; no proceedings"
+    }
+   ],
+   "pages": [
+    "https://rldm.org/call-for-abstracts-2027/"
+   ],
+   "read": "2026-12-30"
   }
  ]
 }

@@ -9,7 +9,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from cfp import conferences as conf, match, model, publish, verify  # noqa: E402
-from cfp.sources import ccfddl, conference_map, hci_deadlines  # noqa: E402
+from cfp.sources import ccfddl, conference_map, hci_deadlines, venue_radar  # noqa: E402
 
 TODAY = dt.date(2027, 1, 10)
 
@@ -189,3 +189,71 @@ def test_an_entry_is_found_by_its_acronym():
 def test_an_address_with_a_document_key_is_not_kept_for_a_date():
     assert conf.date_page("https://x.org/view?DocumentKey=example") is None
     assert conf.date_page("https://x.org/dates?id=3") == "https://x.org/dates?id=3"
+
+
+def radar(*deadlines, **more):
+    """The edition of one row of Venue Radar with these (type, datetime, more) deadlines."""
+    rows = [{"type": t, "label": t, "datetime": d, **m} for t, d, m in deadlines]
+    return venue_radar.edition_of({"id": "x-2027", "series": "X", "year": 2027, "title": "Conference X", "confidence": "confirmed",
+                                   "website": "https://x.org/", "topics": ["Neuro/AI"], "conference_start": dt.date(2027, 6, 1),
+                                   "conference_end": dt.date(2027, 6, 3), "location": "Rome, Italy", "deadlines": rows, **more})
+
+
+def due(edition):
+    one = conf.listing(edition, "venue-radar", "https://github.com/a/b/blob/main/data/conferences.yml#x-2027", TODAY)
+    return one and (one.deadline.isoformat(), one.submit)
+
+
+def test_venue_radar_estimates_are_left_out():
+    paper = ("full_paper", "2027-02-04T23:59:00-12:00", {})
+    assert due(radar(paper)) == ("2027-02-04", "paper")
+    assert due(radar((*paper[:2], {"confidence": "estimated"}))) is None
+    guessed = radar(paper, confidence="estimated")
+    assert guessed.start is None and guessed.place is None and due(guessed) is None
+
+
+def test_venue_radar_a_paper_waits_for_the_abstract_that_gates_it():
+    paper = ("full_paper", "2027-02-04T23:59:00-12:00", {})
+    assert due(radar(("abstract", "2027-02-01T23:59:00-12:00", {"gate_for": "full_paper"}), paper)) == ("2027-02-01", "paper")
+    assert due(radar(("abstract", "2027-01-05T23:59:00-12:00", {"gate_for": "full_paper"}), paper)) is None    # closed to a new author
+    assert due(radar(("abstract", "2027-01-05T23:59:00-12:00", {}), paper)) == ("2027-02-04", "paper")         # a route of its own
+
+
+def test_venue_radar_leaves_out_what_not_every_author_can_answer():
+    assert due(radar(("poster", "2027-02-04T23:59:00-12:00", {"label": "Poster abstracts (members only)"}))) is None
+    assert due(radar(("workshop_paper", "2027-02-04T23:59:00-12:00", {}))) is None
+    assert due(radar(("notification", "2027-02-04T23:59:00-12:00", {}))) is None
+
+
+@pytest.mark.parametrize("row, expected", [
+    ({"datetime": "2027-02-04T23:59:00-12:00"}, (dt.date(2027, 2, 4), "AoE")),
+    ({"datetime": "2027-02-04T17:00:00+01:00"}, (dt.date(2027, 2, 4), "UTC+1")),
+    ({"datetime": "2027-02-04T00:00:00+01:00"}, (dt.date(2027, 2, 3), "UTC+1")),
+    ({"datetime": "2027-02-04T23:59:00-12:00", "time_precision": "date"}, (dt.date(2027, 2, 4), "unstated")),
+    ({"datetime": None}, None),
+])
+def test_venue_radar_last_day(row, expected):
+    assert venue_radar.day_of(row) == expected
+
+
+def test_venue_radar_reads_the_file_and_uses_the_present_name(tmp_path):
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "conferences.yml").write_text("""
+- id: lod-2027
+  series: LOD
+  short_title: AIS 2027 (formerly LOD)
+  year: 2027
+  title: Conference on Artificial Intelligence and Science
+  confidence: confirmed
+  website: https://ais2027.example.org/
+  topics: [Machine Learning]
+  conference_start: 2027-09-20
+  conference_end: 2027-09-24
+  location: Siena, Italy
+  deadlines:
+  - {type: full_paper, label: Papers, datetime: "2027-04-15T23:59:00-12:00"}
+""", encoding="utf-8")
+    report = {}
+    (one,) = venue_radar.read(Copy(tmp_path), TODAY, report=report)
+    assert "AIS 2027" in one.title and "LOD" not in one.title and one.url.endswith("/data/conferences.yml#lod-2027")
+    assert report["editions"] == {"listed": 1, "read": 1, "pages_not_read": 0}
