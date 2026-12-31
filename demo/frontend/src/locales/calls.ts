@@ -274,7 +274,7 @@ export const CALLS: Record<Lang, CallsText> = {
     within: (days) => `Due within ${days} days`,
     all: "All open calls",
     relatedHeading: "Open calls on this subject",
-    relatedNote: "Listed by subject and deadline. They are not scored and are not part of the ranking above.",
+    relatedNote: "Chosen by a model that read the titles of all open calls, or listed by subject when it found none. Read the call itself before you write for it. They are not part of the ranking above.",
     relatedNone: "No open call here matches this subject.",
   },
   "zh-Hant": {
@@ -425,7 +425,7 @@ export const CALLS: Record<Lang, CallsText> = {
     within: (days) => `${days} 天內截止`,
     all: "全部未截止的徵稿",
     relatedHeading: "這個主題的徵稿",
-    relatedNote: "依主題和截止日列出，不評分，也不算在上面的排名裡。",
+    relatedNote: "由模型讀過所有開放中徵稿的標題後挑出；挑不到時改依主題列出。動筆前請先讀徵稿原文。這些不算在上面的排名裡。",
     relatedNone: "這裡沒有主題相符的徵稿。",
   },
 };

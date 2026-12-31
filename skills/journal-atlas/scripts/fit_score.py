@@ -2545,6 +2545,15 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, bool, b
             not dimensions_with_data(js.dimension_scores))
 
 
+def listed(paper: "Paper", passing: list["JournalScore"], count: int) -> list["JournalScore"]:
+    """The first `count` of the ranked venues, without filling the list up. When
+    fewer match the paper's topics, only those are given: in 466 searches for
+    published papers 120 lists were filled up with 732 venues that matched
+    nothing, and none was the journal of the paper (docs/status/SCORING_2026-12-31.md).
+    When none matches, the list is as before and says so."""
+    return ([js for js in passing if topic_basis(paper, js) == TOPIC_MATCH] or passing)[:count]
+
+
 # A venue publishes much on a topic when topic_match_score() gives it this much,
 # and a topic is covered when so many active venues do. Measured on 113 queries,
 # labelled by docs/COVERAGE.md before their scores were seen. Of those with a topic
@@ -3583,6 +3592,7 @@ def main() -> int:
         (r for r in results if not r.eliminated), key=lambda r: ranking_key(paper, r)
     )
     eliminated = [r for r in results if r.eliminated]
+    shown_venues = listed(paper, passing, args.top_n)
     left_out = language_left_out(results)
     strengths = {path: topic_strengths(paper, journal) for path, journal in parsed.items()}
     warnings = [*ranking_warnings(paper, passing + eliminated, strengths,
@@ -3602,7 +3612,7 @@ def main() -> int:
             "passing": [{**r.as_dict(), "topic_basis": topic_basis(paper, r),
                          "topics_matched": [topic for topic, s in strengths[r.path].items() if s > 0],
                          "hard_blockers": parsed[r.path]["hard_blockers"]}
-                        for r in passing[:args.top_n]],
+                        for r in shown_venues],
             "eliminated": [{"name": r.name, "path": str(r.path), "eliminated": True,
                             "elimination_reason": r.elimination_reason} for r in eliminated],
             "all_passing_count": len(passing),
@@ -3613,10 +3623,12 @@ def main() -> int:
             print(line)
         oa_note = " [OA REQUIRED]" if paper.oa_required else ""
         print(
-            f"=== Top {min(args.top_n, len(passing))} of {len(passing)} "
+            f"=== Top {len(shown_venues)} of {len(passing)} "
             f"candidates{oa_note} ==="
         )
-        for i, r in enumerate(passing[:args.top_n], 1):
+        if len(shown_venues) < min(args.top_n, len(passing)):
+            print("No other venue matches the topics, so the list is shorter than asked.")
+        for i, r in enumerate(shown_venues, 1):
             scored = any(score is not None for score in r.dimension_scores.values())
             shown = f"({r.score:.1f}/100)" if scored else "(not scored: the entry has no data to score)"
             print(f"\n{i}. {r.name}  {shown}" + ("  [MAY BE DORMANT]" if r.publication_status == DORMANT else ""))

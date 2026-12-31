@@ -46,7 +46,11 @@ entries record from the venues' own pages, found by the skill's
 not shown. The records are in the site's own `/calls/data.json`, and `/calls/` lists
 them with filters that need no model, which is also what the page offers when the
 model is unavailable. A recommendation shows a few related calls below its
-candidates; calls are never scored or ranked with them. `CALLS_ANTHROPIC_API_KEY`
+candidates: the small model reads the titles of all open calls, names those that
+could suit the paper, and judges each of them. They arrive in an event of their
+own (`calls`) and replace those that the `screening` event lists by subject label,
+which stay when nothing was chosen ([how it was tested](../docs/status/CALLS_2026-12-31.md)).
+Calls never enter the ranking of venues. `CALLS_ANTHROPIC_API_KEY`
 and `CALLS_MODEL` give this search a key and model of its own.
 
 1. **Extract** (cheap model, schema-constrained) — freeform text → the same `Paper`

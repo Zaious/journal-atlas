@@ -306,10 +306,12 @@ def test_a_visitor_over_their_own_limit_gives_the_reservation_back(monkeypatch):
 
 def test_a_search_and_a_follow_up_are_paid_from_the_same_ledger(monkeypatch):
     recommend(monkeypatch, Metered())
-    assert main.LEDGER._state["usd"] == pytest.approx(SEARCH)
-    assert main.LEDGER._state["per_search"] == pytest.approx(spend.FIRST_GUESS + (SEARCH - spend.FIRST_GUESS) * 0.1)
+    # The reading, the text, and the lists of open calls.
+    whole = SEARCH + 0.00125 * main.calls.PARTS
+    assert main.LEDGER._state["usd"] == pytest.approx(whole)
+    assert main.LEDGER._state["per_search"] == pytest.approx(spend.FIRST_GUESS + (whole - spend.FIRST_GUESS) * 0.1)
     TestClient(main.app).post("/api/followup", json=FOLLOWUP)
-    assert main.LEDGER._state["usd"] == pytest.approx(SEARCH + 0.09)
+    assert main.LEDGER._state["usd"] == pytest.approx(whole + 0.09)
     assert not main.LEDGER._holds
 
 

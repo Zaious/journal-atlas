@@ -300,6 +300,9 @@ export default function Home() {
             if (stage === "screening")
               patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [], notes: data.ranking_notes ?? [], calls: data.calls ?? null, entryCalls: data.entry_calls ?? [] });
             if (stage === "synthesis") ended = true;
+          } else if (name === "calls") {
+            // Chosen for this text; they replace those listed by subject.
+            patch({ calls: data.calls ?? [], entryCalls: data.entry_calls ?? [] });
           } else if (name === "text") {
             setSearch((s) => ({ ...s, text: s.text + data.delta }));
           } else if (name === "error") {

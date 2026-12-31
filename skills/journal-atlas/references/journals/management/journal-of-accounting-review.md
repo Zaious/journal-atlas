@@ -123,11 +123,17 @@
 
 > The journal has not been matched to an OpenAlex record, and only two issues (8 articles) were seen, too few for a topic table.
 
+> No articles were counted. The topics below are the subjects that the journal names as its scope ([source](https://jar.acct.nccu.edu.tw/page.aspx?pid=46&lang=cht), read 2026-12-22), under the nearest OpenAlex topic names, chosen by an AI. `n/a (name only)` says that nothing is known about how many articles are on each.
+
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Accounting Theory and Financial Reporting | n/a (name only) |
+| Accounting and Organizational Management | n/a (name only) |
+| Auditing, Earnings Management, Governance | n/a (name only) |
+| Taxation and Compliance Studies | n/a (name only) |
+| Corporate Taxation and Avoidance | n/a (name only) |
 
 ### Orientation
 
@@ -216,3 +222,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-31 | Subject Density: the subjects of the stated scope added as topic names without counts, so that a search by topic can find the journal. | @Zaious (AI-assisted) |
