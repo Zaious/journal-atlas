@@ -184,6 +184,15 @@ def test_a_paper_keeps_the_topics_that_were_read(monkeypatch):
     assert read_topics(monkeypatch, "心靈哲學", "paper", subject_names=["philosophy of mind"])[0] == NLP["topics"]
 
 
+def test_a_topic_that_no_venue_lists_is_helped_out_by_the_subjects(monkeypatch):
+    """Two of three topics found nothing, and a paper on suppliers went to operational research."""
+    topics = ["Reciprocity among Procurement Partners", "Supply Chain and Inventory Management"]
+    read, slugs = read_topics(monkeypatch, "Trust between firms and those that supply them", "paper", topics=topics,
+                              subject_names=["supplier relationships"])
+    assert read == topics + ["supplier relationships"]
+    assert slugs[0] == "journal-of-operations-management"
+
+
 @pytest.mark.parametrize("languages, words, chars", [(["English"], 7000, None), (["Chinese"], None, 7000), (None, None, 7000)])
 def test_a_length_in_zi_of_an_english_manuscript_is_in_words(languages, words, chars):
     paper = main.paper_input.read_answer({**NLP, "character_count": 7000, "manuscript_languages": languages}).paper

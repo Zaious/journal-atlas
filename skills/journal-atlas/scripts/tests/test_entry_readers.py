@@ -470,6 +470,8 @@ def _ai_rule(summary):
 @pytest.mark.parametrize("summary,rule", [
     ("The journal allows AI use only for copy editing or proofing; use must be declared", "editing_only"),
     ("AI may be used only to polish the language of text the authors wrote themselves", "editing_only"),
+    ("The editors do not want submissions in which AI played a significant role in any step of the research process, "
+     "except for translation and copyediting", "editing_only"),
     ("Content created by generative AI is discouraged unless part of the methods", "limited"),
     ("The editors reserve the right not to go on with a manuscript that uses AI too extensively", "limited"),
     ("AI use must be disclosed in the methods section", None),

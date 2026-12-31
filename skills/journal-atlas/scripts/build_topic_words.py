@@ -57,6 +57,13 @@ SYNONYMS = {
     "consciousness": ["Philosophy and Theoretical Science", "Neural dynamics and brain function"],
     "kant": ["Kantian Philosophy and Modern Interpretations"],
     "scholarly communication": ["Academic Publishing and Open Access", "scientometrics and bibliometrics research"],
+    # Added 2027-01-01, from the topics of the articles with the word in the title.
+    **dict.fromkeys(["b2b", "b2b marketing", "b2b relationships", "business to business", "business to business marketing",
+                     "business to business relationships", "industrial marketing"],
+                    ["Customer Service Quality and Loyalty", "Marketing and Advertising Strategies"]),
+    **dict.fromkeys(["buyer supplier relationships", "supplier buyer relationships", "trust in buyer supplier relationships",
+                     "trust in supplier buyer relationships"],
+                    ["Quality and Supply Management", "Customer Service Quality and Loyalty"]),
 }
 
 

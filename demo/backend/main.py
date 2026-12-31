@@ -349,8 +349,8 @@ def _build_extraction_prompt(freeform_text: str, start: StartingPoint = "paper")
 PRECISE = 2
 
 
-def direction_topics(reading: Reading) -> list[str]:
-    """The topics of a direction, with the subjects it names.
+def with_subject_names(reading: Reading) -> list[str]:
+    """The topics, with the subjects that the text names, for a direction.
 
     A short direction often names a subject that no topic on the list is called
     after, and a model asked for the nearest name picks another one each time:
@@ -363,6 +363,13 @@ def direction_topics(reading: Reading) -> list[str]:
     precise = [name for name, topics in named.topic_aliases.items() if len(topics) <= PRECISE]
     have = {t.casefold() for t in reading.paper.topics}
     return reading.paper.topics + [name for name in precise if name.casefold() not in have]
+
+
+def unlisted_topic(reading: Reading) -> bool:
+    """Whether no venue lists one of the topics under any name."""
+    asked = fit_score.Paper(topics=list(reading.paper.topics))
+    report = fit_score.expand_topics(asked, [e.data for e in the_corpus().entries if e.parsed], TOPIC_WORDS)
+    return any(not found["matches"] and not found.get("ignored") for found in report.values())
 
 
 def refused_subjects() -> list[str]:
@@ -391,8 +398,10 @@ async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper
     if reading.budget is None and money.says_no_budget(freeform_text):
         budget = money.read_budget(0, None)
         reading = replace(reading, budget=budget, paper=replace(reading.paper, apc_budget=budget["usd"]))
-    if start == "direction":
-        topics = await asyncio.to_thread(direction_topics, reading)
+    # For a paper the topics are enough, unless no venue lists one of them: "trust in
+    # supplier-buyer relationships" finds nothing where "supplier relationships" does.
+    if start == "direction" or await asyncio.to_thread(unlisted_topic, reading):
+        topics = await asyncio.to_thread(with_subject_names, reading)
         reading = replace(reading, paper=replace(reading.paper, topics=topics))
     # A method the text does not word is a guess about a paper that does not exist.
     if start == "direction" and "methodology_as_written" not in reading.stated:

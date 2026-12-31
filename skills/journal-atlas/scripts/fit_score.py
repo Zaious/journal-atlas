@@ -112,6 +112,10 @@ SHRINKAGE_PRIOR = 50.0
 # how it was chosen: docs/status/SCORING_2026-12-30b.md.
 WEAK_SUPPORT_GAIN = 20.0
 
+# How far a score may lie above its topic part when the venue has a topic match;
+# see compute_score(). How it was chosen: docs/status/SCORING_2027-01-01.md.
+BESIDE_TOPIC_GAIN = 20.0
+
 # How a matched topic is scored; see topic_match_score(). How the three numbers
 # were chosen and tested: docs/status/TOPIC_SHARE_2026-12.md.
 TOPIC_FULL_SHARE = 0.10    # this share of the venue's articles gives full marks
@@ -1550,6 +1554,7 @@ _AI_EDITING_ONLY = re.compile(
     r"\bonly to polish (?:the )?language\b[^.;]{0,40}\bnot to generate\b|"
     r"allowed only for organising literature, wording and English polishing|"
     r"not prohibited but only to improve the language|In the writing, AI may only improve|"
+    r"AI played a significant role in any step[^.;]{0,40} except for translation and copyediting|"
     r"permitted for light editing only|restricts AI to checking completeness/readability", re.IGNORECASE)
 # It limits such text without banning it: only when disclosed or revised, not a
 # whole paper, or only to polish the author's own wording in a policy that is
@@ -2410,9 +2415,12 @@ def language_unconfirmed(paper: "Paper", js: "JournalScore") -> bool:
 
 # A topic listed by fewer venues than this counts as if so many listed it.
 RAREST_COUNTED = 5
-# Among three topics or more, one below this share of them, weighted by rarity, is
-# a broad word beside narrow ones: "women" beside "maternal health" and "midwifery".
-BROAD_SHARE = 0.2
+# Among three topics or more, one below this share of their mean rarity is a broad
+# word beside narrow ones: "women" beside "maternal health" and "midwifery". Until
+# 2027-01-01 it was a fifth of their sum: the same for three topics, but of four it
+# took one a little commoner than the rest, and Labour Economics came last for a
+# paper on the minimum wage.
+BROAD_SHARE = 0.6
 # Of two topics, one that this share of all venues lists is broad when the other is not.
 BROAD_VENUES = 0.1
 
@@ -2422,7 +2430,7 @@ def _minor_topics(paper: "Paper", journals: list[dict[str, Any]], listed_by: dic
     topics = list(listed_by)
     if len(topics) > 2:
         rarity = {t: math.log(len(journals) / max(n, RAREST_COUNTED)) for t, n in listed_by.items()}
-        return [t for t in topics if rarity[t] < BROAD_SHARE * sum(rarity.values())]
+        return [t for t in topics if rarity[t] < BROAD_SHARE * sum(rarity.values()) / len(topics)]
     if len(topics) < 2:
         return []
     active = [j for j in journals if j.get("publication_status") not in NOT_A_TARGET | {DORMANT}]
@@ -3164,6 +3172,14 @@ def compute_score(
             paper, {**journal, "methodology_scores": journal["firm_methodology_scores"]})
     if firm != dims and sum(weights[k] for k, v in firm.items() if v is not None) > 0:
         total = min(total, _shrunk_mean(firm, weights) + WEAK_SUPPORT_GAIN)
+
+    # The same limit for all that is not the topic (2027-01-01). Most entries have
+    # no rating of methods, and a good one beside a weak topic match came before a
+    # specialist without: a journal with a topic part of 5 scored 38 for a paper on
+    # the minimum wage, and Labour Economics, with 24, scored 24.
+    # A venue without a match is held back below, and by ranking_key().
+    if dims["topic_density"] and weights["topic_density"] > 0:
+        total = min(total, dims["topic_density"] + BESIDE_TOPIC_GAIN)
 
     # No topic evidence, no promotion (2026-11-25). When the paper names topics
     # and a journal has no topic table, topic_density is dropped like any other

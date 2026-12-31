@@ -10,7 +10,8 @@ The sample holds papers published in 2026. Most topic tables count 2021-2025, so
 few of the papers are in the counts they are tested against. `dev` and `held` have
 different venues in the by-venue part, and different papers in the by-output part.
 Choose a rule on `dev`; look at `held` once, to confirm it. `held` was used for the
-first change of 2026-12-30, so `test` was drawn for the second.
+first change of 2026-12-30, so `test` was drawn for the second. `new` holds papers
+of 110 journals that were added after these (drawn 2027-01-01).
 
 `method` is what the title and abstract name (METHOD_WORDS), empty when they name
 none. `keywords` are OpenAlex's, closer than its topic names to what people type.
@@ -257,7 +258,7 @@ def run(part: str, workers: int, out: Path | None) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("action", choices=("draw", "details", "run"))
-    parser.add_argument("--part", choices=("dev", "held", "test", "all"))
+    parser.add_argument("--part", choices=("dev", "held", "test", "new", "all"))
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--out", type=Path, help="also write the rank of every paper, as JSON")
     options = parser.parse_args()
