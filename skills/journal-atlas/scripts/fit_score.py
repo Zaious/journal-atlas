@@ -315,7 +315,9 @@ class JournalScore:
         """What a paper costs here, in one line: the open access fee, then what
         an ordinary paper owes beside it."""
         owed = [c.describe() for c in self.charges if c.due]
-        unread = [f"may charge a {c.kind}, amount not read" for c in self.charges if c.applies == CHARGE_UNREAD]
+        unread = [DONATION if c.kind == "donation" else f"may charge a {c.kind}, amount not read" for c in self.charges if c.applies == CHARGE_UNREAD]
+        if DONATION in unread and self.apc_oa_usd is None and not self.apc_other:  # the entry says that nothing else is due
+            return "; ".join([*owed, *unread])
         first = self._open_access_note()
         if first == "unknown" and owed:
             first = "; plus ".join(owed) + " (open access model not on record)"
@@ -1112,6 +1114,7 @@ _ONLY_SOMETIMES = re.compile(
 
 
 OVER_LENGTH = "over-length page charge"
+DONATION = "a compulsory donation after acceptance, of an amount the author chooses"
 
 
 @dataclass(frozen=True)
@@ -1147,6 +1150,8 @@ class Charge:
             if self.kind == OVER_LENGTH:
                 return f"no page charge within the page limit; above it: {self.text}"
             return f"may charge in some cases: {self.text}"
+        if self.kind == "donation":
+            return f"{DONATION}: {self.text}"
         if self.applies == CHARGE_UNREAD:
             return f"may charge a {self.kind}: {self.text}"
         return f"{self.kind} {self.amount}" + (", not for every author" if self.applies == CHARGE_UNLESS else "")

@@ -120,7 +120,10 @@ def entry_calls(day: dt.date, words: list[str] = ()) -> list[dict]:
     out = []
     for row in rows:
         source = row.pop("source")
-        out.append({**row, **{k: source[k] for k in ("venue", "entry", "kind", "text", "urls", "read", "outcome")}, "terms": terms(source["entry"])})
+        limits = terms(source["entry"])
+        if limits and source.get("own_words"):  # a special section can ask for shorter papers than the journal does
+            limits = {**limits, "words": source["own_words"], "characters": None, "length_note": None}
+        out.append({**row, **{k: source[k] for k in ("venue", "entry", "kind", "text", "urls", "read", "outcome")}, "terms": limits})
     return out
 
 

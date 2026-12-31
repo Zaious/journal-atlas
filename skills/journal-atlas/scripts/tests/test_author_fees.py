@@ -157,6 +157,11 @@ def test_the_entries_of_the_repository():
     assert (practice["submission"], practice["publication"]) == ("NT$3,000", "NT$6,000")
     assert of("journal-of-management-and-business-research")["publication"] == "NT$4,000"
     assert of("interaction-design-and-architecture-s-ixdanda")["donation"] is True
+    path = next(p for p in fit_score.entry_files(fit_score.JOURNALS_ROOT) if p.stem == "interaction-design-and-architecture-s-ixdanda")
+    journal = fit_score.parse_journal_file(path)
+    score = fit_score.JournalScore(path=path, name=path.stem, oa_model=journal["oa_model"], apc_oa_usd=journal["apc_usd_oa"])
+    score.set_length(fit_score.Paper(), journal)
+    assert score.cost_note() == fit_score.DONATION
     # Three limits, by type of paper: the sentence says "over the limit".
     assert of("ieee-transactions-on-human-machine-systems")["extra"] == [{"kind": "page", "amount": "USD 220", "over": None}]
     assert of("contemporary-educational-research-quarterly")["abroad"] == "USD 100"

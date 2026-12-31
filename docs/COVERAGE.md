@@ -65,7 +65,7 @@ Measured 2026-12-30 with `python skills/journal-atlas/scripts/coverage_by_tier.p
   2026-12-30, when the list of papers a venue suits stopped counting unless it names the paper's topic
   ([why](status/SCORING_2026-12-30.md)). Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->857<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->858<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See

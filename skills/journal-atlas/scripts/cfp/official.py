@@ -141,11 +141,15 @@ def _plain(cell: str) -> str:
     return re.sub(r",? (?:retrieved|read) \d{4}-\d\d-\d\d", "", text).strip()
 
 
+# "A (1 May 2027; 3,000-4,000 words)": the length this one call asks for, where it is not the journal's.
+_OWN_LENGTH = re.compile(r"; (?:\d[\d,]*\s?[-\u2013]\s?)?(\d[\d,]*) words(?=[;)])")
+
+
 def read_row(cell: str) -> tuple[list[dict], str | None]:
     """(calls, None) or ([], why the row is kept whole).
 
     Each call: title, stages [{date, for}], closed (a new author can no longer
-    take part), and dated False for one that gives no closing date."""
+    take part), and `words` where the row gives this call a length limit of its own."""
     text = _plain(cell)
     if re.match(r"No (?:special|open|call)", text):
         return [], "the row says that no special issue is open"
@@ -169,6 +173,9 @@ def read_row(cell: str) -> tuple[list[dict], str | None]:
             segments.append(part)
     calls, undated = [], 0
     for segment in segments:
+        length = _OWN_LENGTH.search(segment)
+        if length:
+            segment = segment[:length.start()] + segment[length.end():]
         # The note is the last bracket that holds a date or says there is none; one before it belongs to the title.
         note = next((b for b in reversed(_brackets(segment)) if _dated(b[1]) or _NO_DATE.search(b[1])), None)
         said = None if note and _dated(note[1]) and not _dated(note[0]) else _STATED.match(segment)
@@ -203,7 +210,8 @@ def read_row(cell: str) -> tuple[list[dict], str | None]:
             return [], "no title of one call beside the date"
         if re.search(rf"\b\d{{1,2}} (?:{_MONTH})\b(?!,? \d{{4}})", title + rest):
             return [], "a date without a year"
-        calls.append({"title": title, "stages": stages, "closed": closed})
+        calls.append({"title": title, "stages": stages, "closed": closed,
+                      **({"words": int(length.group(1).replace(",", ""))} if length else {})})
     said_count = _COUNT.search(lead)
     if said_count:
         number = said_count.group(1).lower()
@@ -290,6 +298,11 @@ def _slug(text: str) -> str:
     return "-".join(re.findall(r"[^\W_]+", text.lower()))[:60].strip("-")
 
 
+def with_own_length(limits: dict, words: int | None) -> dict:
+    """The entry's conditions, with the length that this one call asks for instead of the journal's."""
+    return {**limits, "word_limit": words, "character_limit": None} if words else limits
+
+
 @functools.lru_cache(maxsize=4)
 def _read_all(root: Path) -> tuple[list[dict], list[dict]]:
     items, whole = [], []
@@ -322,7 +335,8 @@ def _read_all(root: Path) -> tuple[list[dict], list[dict]]:
                 for n, call in enumerate(calls):
                     items.append({**facts, "kind": "conference" if is_event else "special-issue", "title": call["title"],
                                   "stages": call["stages"], "closed": call["closed"], "urls": [links[n][1]] if own else urls,
-                                  "text": text, "conditions": conditions(journal, content)})
+                                  "text": text, "own_words": call.get("words"),
+                                  "conditions": with_own_length(conditions(journal, content), call.get("words"))})
             else:
                 for stages in read_deadlines(cell):
                     items.append({**facts, "kind": "conference", "title": journal["name"], "stages": stages, "closed": False,
@@ -350,7 +364,8 @@ def open_calls(today: dt.date, root: Path | None = None) -> tuple[list[dict], li
             "title": item["title"], "venue": item["venue"], "entry": item["entry"], "kind": item["kind"],
             "outcome": item["outcome"], "deadline": first["date"].isoformat(), "days_left": (first["date"] - today).days, "deadline_for": first["for"],
             "later": [{"date": s["date"].isoformat(), "for": s["for"]} for s in item["stages"][1:]],
-            "urls": item["urls"], "read": item["read"], "text": item["text"], **item["conditions"]})
+            "urls": item["urls"], "read": item["read"], "text": item["text"],
+            "own_words": item.get("own_words"), **item["conditions"]})
     rows = []
     for row in whole:
         ahead = sorted(d for d in row["dates"] if d >= today)

@@ -57,7 +57,7 @@
 |--------|--------|
 | **Schedule** | Continuous (rolling) |
 | **Articles per year (approx.)** | 1,936 in 2026 (OpenAlex, year incomplete); 496 in 2025 — via JournalCompass, read 2026-12-16 |
-| **Special issues?** | Yes — 50 open collections listed on the journal's calls-for-papers page, 2026-12-16 (see Editorial Statements) |
+| **Special issues?** | Yes: 50 collections are open on the journal's page; each stands with its deadline in the calls for papers ([source](https://link.springer.com/journal/44163/collections?filter=Open), read 2026-12-31) |
 
 ---
 
@@ -307,3 +307,4 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-31 | Special issues: the row now has the open calls in the form that the list of calls reads; before, they stood only in another table or in a sentence. | @Zaious (AI-assisted) |

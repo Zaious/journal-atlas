@@ -1270,6 +1270,19 @@
     "https://rldm.org/call-for-abstracts-2027/"
    ],
    "read": "2026-12-30"
+  },
+  {
+   "id": "by-hand-phai-2027",
+   "results": [
+    {
+     "type": "proceedings",
+     "where": "a special proceedings issue of the journal Philosophy of AI, for authors who want it"
+    }
+   ],
+   "pages": [
+    "https://philevents.org/event/show/157609"
+   ],
+   "read": "2026-12-31"
   }
  ]
 }

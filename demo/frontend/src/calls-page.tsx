@@ -48,6 +48,7 @@ interface Words {
   shown: ReactNode;
   noVerdict: string;
   sourcesHead: string;
+  byHand: string;
   sourceRead: (day: string) => string;
   licence: ReactNode;
 }
@@ -103,6 +104,7 @@ const WORDS: Record<Lang, Words> = {
     ),
     noVerdict: "Being listed is not a recommendation, and it says nothing about the quality of a journal or an event.",
     sourcesHead: "Where the calls come from",
+    byHand: "Pages read one by one",
     sourceRead: (day) => `read ${day}`,
     licence: <>The list is an adaptation of these sites&apos; listings, in our own format, under CC BY-SA 4.0. Every call links the page it was read on.</>,
   },
@@ -145,6 +147,7 @@ const WORDS: Record<Lang, Words> = {
     ),
     noVerdict: "列在這裡不代表推薦，也不代表期刊或活動的品質。",
     sourcesHead: "徵稿從哪裡來",
+    byHand: "逐頁讀到的徵稿",
     sourceRead: (day) => `${day} 讀取`,
     licence: <>這份清單改作自上述網站的徵稿資訊，以本站的格式整理，採 CC BY-SA 4.0 授權。每一筆都連回讀取的頁面。</>,
   },
@@ -313,7 +316,7 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
             {sources.map((s) => (
               <li key={s.site}>
                 <a href={s.home} target="_blank" rel="noreferrer">
-                  {s.name ?? siteName(s.site)}
+                  {s.site === "by-hand" ? w.byHand : s.name ?? siteName(s.site, s.home)}
                 </a>{" "}
                 {s.licence && (
                   <>

@@ -56,17 +56,19 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fit_score  # noqa: E402
 import ai_notice  # noqa: E402
 import author_fees  # noqa: E402
-from cfp import official, outcome, publish  # noqa: E402
+from cfp import model, official, outcome, publish  # noqa: E402
 from cfp.official import dates_in  # noqa: E402,F401  (demo/backend and the tests read it here)
 
 DATA = Path(__file__).resolve().parent / "../../../data/calls-for-papers"
-SITE_NAMES = {"philevents": "PhilEvents", "wikicfp": "WikiCFP", "upenn": "UPenn CFP", "linguistlist": "LINGUIST List",
-              "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", "ccfddl": "CCF Deadlines", "venue-radar": "Venue Radar"}
+SITE_NAMES = {"by-hand": "read by hand", "philevents": "PhilEvents", "wikicfp": "WikiCFP", "upenn": "UPenn CFP", "linguistlist": "LINGUIST List",
+              "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", "ccfddl": "CCF Deadlines", "venue-radar": "Venue Radar",
+              "springer": "Springer Nature Link"}
 KINDS = ["special-issue", "journal-call", "publication", "book", "prize", "summer-school", "workshop", "conference", "other"]
 CHECKED = {
     "entry": "its venue has an entry in Journal Atlas",
@@ -149,7 +151,7 @@ def search(calls: list[dict], today: dt.date, terms: list[str] = (), within_days
             "area": call.get("area"), "note": call.get("note"),
             "place": ", ".join(p for p in (event.get("city"), event.get("country")) if p) or event.get("mode"),
             "conditions": terms_of, "checked": level, "checked_means": CHECKED.get(level, level), "official_url": call.get("official_url"),
-            "sources": [{"name": SITE_NAMES.get(s["site"], s["site"]), "url": s["url"], "read": s.get("read")}
+            "sources": [{"name": urlsplit(s["url"]).netloc if s["site"] == "by-hand" else SITE_NAMES.get(s["site"], s["site"]), "url": s["url"], "read": s.get("read")}
                         for s in call.get("sources") or []],
         })
     found.sort(key=lambda c: (-len(c["matched"]), c["deadline"], c["title"]))
@@ -270,6 +272,19 @@ def outcome_fits(found: dict | None, wanted: list[str]) -> str | None:
     return "outcome" if types and types != ["unstated"] else "outcome_unknown"
 
 
+@functools.lru_cache(maxsize=1)
+def from_publishers(path: Path) -> dict[str, set[str]]:
+    """{entry: the titles} of the calls in the dataset that were read on a publisher's
+    own list of them. That list is read again with every run and an entry is not,
+    so these stand for what the entry says about the same calls."""
+    held: dict[str, set[str]] = {}
+    calls = json.loads(path.read_text(encoding="utf-8"))["calls"] if path.is_file() else []
+    for call in calls:
+        if call.get("venue") and any(s.get("role") == "publisher" for s in call["sources"]):
+            held.setdefault(call["venue"], set()).add(model.title_key(call["title"]))
+    return held
+
+
 def search_official(today: dt.date, terms: list[str] = (), within_days: int | None = None, kinds: list[str] = (),
                     venue: str | None = None, no_fee: bool = False, ai_drafting: bool = False,
                     outcomes: list[str] = ()) -> tuple[list[dict], list[dict], dict]:
@@ -298,8 +313,11 @@ def search_official(today: dt.date, terms: list[str] = (), within_days: int | No
         return kept
 
     calls, whole = official.open_calls(today, fit_score.JOURNALS_ROOT)
+    held = from_publishers(DATA / "calls.json")
+    calls = [c for c in calls if c["kind"] != "special-issue" or model.title_key(c["title"]) not in held.get(c["entry"], ())]
+    whole = [w for w in whole if w["kind"] != "special-issue" or w["entry"] not in held]
     paths = {p.stem: p for p in fit_score.entry_files(fit_score.JOURNALS_ROOT)}
-    calls, whole = ([{**item, **_read_here(paths[item["entry"]])} for item in items] for items in (calls, whole))
+    calls, whole = ([{**item, **official.with_own_length(_read_here(paths[item["entry"]]), item.get("own_words"))} for item in items] for items in (calls, whole))
     return pick(calls), pick(whole), left_out
 
 

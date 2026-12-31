@@ -252,7 +252,17 @@ def _place(site: str) -> int:
     return CURATED.index(site) if site in CURATED else 0
 
 
+def _own_page(record: dict, listing: Listing) -> bool:
+    """One of the two was read on the call's own page, and the other gives that address for it."""
+    first_hand = ("organizer", "publisher")
+    if listing.role in first_hand and record.get("official_url") == listing.url:
+        return True
+    return bool(listing.official_url) and clean_url(listing.official_url) in {s["url"] for s in record["sources"] if s["role"] in first_hand}
+
+
 def same_call(record: dict, listing: Listing) -> bool:
+    if _own_page(record, listing):
+        return True
     if listing.site in CURATED and any(s["site"] in CURATED for s in record["sources"]):
         return same_edition(record, listing)
     key = title_key(listing.title)

@@ -473,6 +473,22 @@ def test_a_bare_title_joins_only_on_a_shared_name():
     assert len(ds.records) == 1 and ds.records[0]["sources"][1]["venue_name"] == "Lantern Review"
 
 
+def test_the_calls_own_page_joins_the_listing_that_links_to_it():
+    page = "https://publisher.example.org/collections/doors"
+    listed = L(title="Lantern Review Topical Collection: Doors", official_url=page + "?utm_source=list", deadline=dt.date(2027, 1, 15))
+    own = L(url=page, site="publisher", role="publisher", title="Doors", official_url=page, deadline=dt.date(2027, 4, 15))
+    for first, second in ((listed, own), (own, listed)):
+        ds = model.Dataset()
+        ds.add(first, TODAY)
+        ds.add(second, TODAY)
+        (record,) = ds.records
+        assert record["deadline"] == "2027-04-15" and record["official_url"] == page and record["title"] == "Doors"
+    ds = model.Dataset()        # two lists that give the same address may mean two rounds or two tracks of it
+    ds.add(listed, TODAY)
+    ds.add(L(url="https://other.example.org/9", site="upenn", title="Windows", official_url=page, deadline=dt.date(2027, 4, 15)), TODAY)
+    assert len(ds.records) == 2
+
+
 def test_a_reviewer_can_join_two_addresses():
     same = [["https://agg.example.org/1", "https://agg.example.org/2"]]
     ds = model.Dataset(same=same)

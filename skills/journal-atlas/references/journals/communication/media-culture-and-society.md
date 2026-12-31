@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 97 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | 1 open call: Crosscurrents Special Section on Media & Communication Research Scholarship in the Age of AI (1 June 2027) ([source 1](https://journals.sagepub.com/page/mcs/call-for-papers/crosscurrents_special_section); [source 2](https://journals.sagepub.com/home/mcs), read 2026-12-22) |
+| **Special issues?** | 1 open call: Crosscurrents Special Section on Media & Communication Research Scholarship in the Age of AI (1 June 2027; 3,000–4,000 words) ([source](https://journals.sagepub.com/page/mcs/call-for-papers/crosscurrents_special_section), read 2026-12-31) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/MCS), read 2026-12-22) |
 
 ---
@@ -237,3 +237,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-31 | The open Crosscurrents special section asks for 3,000–4,000 words, shorter than the journal's limit: now in the row of open calls. | @Zaious (AI-assisted) |
