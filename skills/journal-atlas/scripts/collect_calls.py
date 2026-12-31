@@ -80,7 +80,7 @@ def read_sites(dataset: model.Dataset, names: list[str], fetcher: fetch.Fetcher,
         try:
             for listing in source.read(fetcher, today, details=details, known=known, report=report):
                 if fetcher.offline:      # nothing was read today: the day the page was
-                    listing.read = fetcher.read_on(listing.url) or fetcher.list_read
+                    listing.read = listing.read or fetcher.read_on(listing.url) or fetcher.list_read
                 if listing.url not in removed:  # taken out on request: not added back by a later read
                     dataset.add(listing, today)
                 count += 1

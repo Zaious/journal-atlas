@@ -63,7 +63,7 @@
 |--------|--------|
 | **Schedule** | Four issues per volume year; deposited volume and issue numbers show volume 27 issues 1 to 4 in 2025 and volume 28 issues 1 to 4 in 2026 (Crossref, retrieved 2026-11-23: https://api.crossref.org/journals/1572-8439). Articles carry running article numbers; the journal page of archive 2025-12-31 lists numbers 7 to 11 published between 25 November and 22 December 2025. Wikipedia (secondary) also says quarterly. |
 | **Articles per year (approx.)** | Crossref journal-article records by publication year after excluding 10 correction notices from the 357 deposited: 2021 48; 2022 52; 2023 63; 2024 75; 2025 65; 2026 to 23 Nov 44 (total 347). |
-| **Special issues?** | Yes: the journal page of archive 2025-12-31 lists calls for papers (collections) with deadlines of 1 April 2026 and 23 April 2026, both now past; a current list was not read. |
+| **Special issues?** | 1 open call: Governing AI in Healthcare: Critical Perspectives on the EU AI Act (31 December 2026) ([source](https://link.springer.com/journal/10676/collections?filter=Open), read 2026-12-31) |
 
 ---
 
@@ -358,3 +358,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2026-12-31 | Special issues: the row now has the open calls in the form that the list of calls reads; before, they stood only in another table or in a sentence. | @Zaious (AI-assisted) |

@@ -1,0 +1,45 @@
+{
+  "note": "Calls that no list read here has, read by a person or an agent on the page in 'url'. Edited by hand; cfp/sources/by_hand.py turns them into listings, and the rule in cfp/publish.py decides whether they get in.",
+  "calls": [
+    {
+      "id": "phai-2027",
+      "url": "https://philevents.org/event/show/157609",
+      "official_url": "https://phai.ac/meetings/",
+      "role": "aggregator",
+      "title": "7th Biennial Conference on the Philosophy of Artificial Intelligence (PhAI 2027)",
+      "kind": "conference",
+      "listing": "event",
+      "organizer": "Society for the Philosophy of AI",
+      "deadline": "2027-02-15",
+      "submit": "abstract",
+      "area": "humanities-social",
+      "topics": [
+        "Artificial Intelligence",
+        "Philosophy of Mind",
+        "Applied Ethics"
+      ],
+      "event_start": "2027-09-09",
+      "event_end": "2027-09-11",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "mode": "in-person",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "inter-ai-morality-prize-2027",
+      "url": "https://digitalminds.cam/inter-ai-morality-prize/",
+      "title": "Inter-AI Morality Prize",
+      "kind": "prize",
+      "listing": "publication",
+      "organizer": "Cambridge Digital Minds, University of Cambridge",
+      "deadline": "2027-05-01",
+      "submit": "paper",
+      "topics": [
+        "Artificial Intelligence",
+        "Normative Ethics",
+        "Applied Ethics"
+      ],
+      "read": "2026-12-31"
+    }
+  ]
+}

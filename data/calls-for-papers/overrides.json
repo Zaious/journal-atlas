@@ -902,6 +902,20 @@
         "https://philevents.org/event/show/156097"
       ],
       "why": "Read on 2026-12-25: one conference in Seoul, 16-18 June 2027, entered twice under two titles; both name the same site and the same deadline."
+    },
+    {
+      "urls": [
+        "https://link.springer.com/collections/daaggbdhjh",
+        "https://philevents.org/event/show/154557"
+      ],
+      "why": "The same collection of AI and Ethics under its title and with the journal's name behind it; PhilEvents links to the journal's news item and not to the collection. The deadline is the same."
+    },
+    {
+      "urls": [
+        "https://link.springer.com/collections/icegedhicb",
+        "https://philevents.org/event/show/154269"
+      ],
+      "why": "The same special issue of Philosophia, with and without the journal's name in the title; PhilEvents gives no address. The deadline is the same."
     }
   ],
   "institution_hosts": [
@@ -932,6 +946,13 @@
       "page": "https://www.depauw.edu/academics/centers/prindle/",
       "read": "2026-12-23",
       "why": "The site of an institute of the university: the institute's address on depauw.edu, the host the registry gives, redirects to it."
+    },
+    {
+      "ror": "013meh722",
+      "host": "digitalminds.cam",
+      "page": "https://www.lcfi.ac.uk/research/project/digital-minds",
+      "read": "2026-12-31",
+      "why": "The site of a research lab at the university: the lab's page at the Leverhulme Centre for the Future of Intelligence, which is based at the University of Cambridge, sends readers to it."
     }
   ]
 }

@@ -229,7 +229,7 @@ export function CallItem({ call }: { call: Call }) {
             <span key={s.url}>
               {i > 0 && ", "}
               <a href={s.url} target="_blank" rel="noreferrer">
-                {siteName(s.site)}
+                {siteName(s.site, s.url)}
               </a>{" "}
               ({t.readOn(s.read)}
               {s.deadline && s.deadline !== call.deadline ? `; ${t.saysDeadline(s.deadline)}` : ""})

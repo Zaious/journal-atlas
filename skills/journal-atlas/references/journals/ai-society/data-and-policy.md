@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | Continuous rather than issue-based; Volume 8 in 2026 (author instructions, read 2026-12-17) |
 | **Articles per year (approx.)** | About 75 (379 OpenAlex works over 2019–2026, all item types; rough) |
-| **Special issues?** | Yes — special collections; one open as of 2026-12-17 ("Literacy at a Time of AI", see Editorial Statements) |
+| **Special issues?** | 1 open call: Literacy at a Time of AI (abstracts by 11 January 2027; papers by 31 May 2027) ([source](https://www.cambridge.org/core/journals/data-and-policy/announcements/call-for-papers/literacy-at-a-time-of-ai), read 2026-12-17) |
 
 ---
 
@@ -293,3 +293,4 @@ Single-blind review (author instructions, read 2026-12-17).
 |------|--------|----|
 | 2026-12-17 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 0/5). OpenAlex metrics and topics; identity, policies, format and editorial statements from the journal's and Cambridge University Press's own pages read 2026-12-17 (facts collected by Muse (Meta), entry written from them). Blanks recorded in AI-Research Notes. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-31 | Special issues: the row now has the open calls in the form that the list of calls reads; before, they stood only in another table or in a sentence. | @Zaious (AI-assisted) |

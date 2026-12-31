@@ -34,9 +34,14 @@ DEFAULT_CACHE = Path.home() / ".cache" / "journal-atlas" / "calls"
 
 REFUSAL_STATUS = {401, 403, 407, 429, 451}
 # A challenge page says so in its title, or carries the challenge script.
-CHALLENGE_TITLES = ("just a moment", "attention required", "access denied", "captcha", "robot check",
+CHALLENGE_TITLES = ("just a moment", "client challenge", "attention required", "access denied", "captcha", "robot check",
                     "are you a robot", "pardon our interruption", "security check", "verify you are human")
 CHALLENGE_SCRIPTS = ("cf-chl-", "/cdn-cgi/challenge-platform/", "captcha-delivery.com", "_incapsula_resource")
+
+# Sites that set a cookie by way of a redirect before they show a page. They are
+# read with curl, which keeps the cookie for that one request, under the same name
+# as everything else here and from the first request on.
+COOKIE_HOSTS = {"link.springer.com"}
 
 
 class Refused(Exception):
@@ -51,9 +56,21 @@ class FetchError(Exception):
     """The page could not be read for another reason (not found, server error, network)."""
 
 
+def curl_get(url: str) -> tuple[int, str]:
+    """(status, text), with the cookies that the redirects of this one request set."""
+    done = subprocess.run(["curl", "--silent", "--show-error", "--location", "--max-time", "60", "--cookie", "", "--user-agent", USER_AGENT,
+                           "--write-out", "\n%{http_code}", url], capture_output=True)
+    if done.returncode:
+        raise FetchError(f"{url}: {done.stderr.decode('utf-8', 'replace').strip()[:200]}")
+    text, _, status = done.stdout.decode("utf-8", "replace").rpartition("\n")
+    return int(status), text
+
+
 def http_get(url: str, context: ssl.SSLContext | None = None) -> tuple[int, str]:
     """(status, text). Sends nothing but the User-Agent and Accept headers.
     Certificates are always verified: against `context`, or against the system's list."""
+    if urllib.parse.urlsplit(url).netloc in COOKIE_HOSTS:
+        return curl_get(url)
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,*/*;q=0.5"})
     try:
         with urllib.request.urlopen(request, timeout=60, context=context) as r:

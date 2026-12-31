@@ -133,11 +133,18 @@ PROVIDER, PROVIDER_ERROR = providers.build_provider(REQUEST_TIMEOUT_SECONDS, MAX
 CALLS_PROVIDER = providers.build_calls_provider(REQUEST_TIMEOUT_SECONDS, MAX_RETRIES)
 
 
+def warm_up() -> None:
+    """What the first search would otherwise read from the files while somebody waits."""
+    the_corpus()
+    calls.menu(calls.today())
+
+
 @contextlib.asynccontextmanager
 async def lifespan(_app: FastAPI):
-    """Parse the corpus off the event loop, so /healthz answers meanwhile, and
-    start the daily model probe."""
-    tasks = [asyncio.create_task(asyncio.to_thread(the_corpus))]
+    """Parse the corpus and the calls off the event loop, so /healthz answers
+    meanwhile and the first visitor does not wait for it, and start the daily
+    model probe."""
+    tasks = [asyncio.create_task(asyncio.to_thread(warm_up))]
     if PROVIDER is not None and model_status.probe_enabled():
         tasks.append(asyncio.create_task(model_status.probe_forever(PROVIDER, MODEL_STATUS)))
     yield
@@ -394,7 +401,7 @@ async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper
 
 
 # How much longer than the recommendation the choice of calls may take. It starts
-# with the reading of the text, so it is done long before.
+# with the reading of the text, so it is usually done before.
 PICK_WAIT_SECONDS = 8.0
 
 

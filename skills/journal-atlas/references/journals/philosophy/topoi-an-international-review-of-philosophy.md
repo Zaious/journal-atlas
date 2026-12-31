@@ -59,7 +59,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | Yes: 10 collections are open on the journal's page; each stands with its deadline in the calls for papers ([source](https://link.springer.com/journal/11245/collections?filter=Open), read 2026-12-31) |
 
 ---
 
@@ -282,3 +282,4 @@ Evidence for this score: one substantial editorial read in full (Paglieri, "Refl
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added; review type now cited from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2026-12-31 | Special issues: the row now has the open calls in the form that the list of calls reads; before, they stood only in another table or in a sentence. | @Zaious (AI-assisted) |
