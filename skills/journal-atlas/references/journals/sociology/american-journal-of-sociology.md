@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | The instructions for authors do not mention the use of AI ([source](https://www.journals.uchicago.edu/journals/ajs/instruct), read 2026-12-22) |
+| **Has journal-specific AI policy?** | Yes: a paragraph in the instructions for authors ([source](https://www.journals.uchicago.edu/journals/ajs/instruct), read 2027-01-01) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal page silent; publisher policy only. University of Chicago Press, as quoted on another of its journals' pages: its view of authorship prohibits using AI tools "to perform core authorial functions such as writing or rewriting text and generating arguments"; under it, AI must not generate text ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22) |
-| **Source URL** | https://www.journals.uchicago.edu/journals/jop/instruct |
+| **Summary** | Journal's own: AI is treated like a human who is not an author. Having it write substantial portions of the text, or run analyses without the authors' oversight and direction, is not admissible. For any other use, authors ask themselves whether they could ask a person who is not an author to do it. AI cannot be a co-author ([source](https://www.journals.uchicago.edu/journals/ajs/instruct), read 2027-01-01) |
+| **Source URL** | https://www.journals.uchicago.edu/journals/ajs/instruct |
 
 ### Preprint Policy
 
@@ -218,7 +218,7 @@
 
 ### Hard Blockers
 
-- AI tools used to write or rewrite text or to generate arguments: publisher-wide rule of the University of Chicago Press ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22)
+- Substantial portions of the manuscript written by AI, or analyses it ran without the authors' oversight and direction ([source](https://www.journals.uchicago.edu/journals/ajs/instruct), read 2027-01-01)
 - Material published or soon to be published elsewhere, in whole or in part ([source](https://www.journals.uchicago.edu/journals/ajs/instruct), read 2026-12-22)
 - Papers without an abstract or a reference list, which cannot be sent to readers ([source](https://www.journals.uchicago.edu/journals/ajs/instruct), read 2026-12-22)
 
@@ -247,3 +247,4 @@
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-28 | Public statements of the editors added, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2027-01-01 | AI policy corrected: the instructions do have a paragraph on AI, now given here; the ban shown before was the publisher's rule for books, which does not cover its journals. | @Zaious (AI-assisted) |

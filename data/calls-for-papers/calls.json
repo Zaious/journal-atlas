@@ -39100,6 +39100,51 @@
       ]
     },
     {
+      "id": "oxford-work-aging-and-retirement-special-issue-call-for-papers-work-aging-and-retirement-the-dyna",
+      "title": "The Dynamics of P-E Fit: Implications for Career Sustainability Across Career Stages",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "work-aging-and-retirement",
+      "venue_rule": "field",
+      "venue_name": "Work, Aging and Retirement",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-14",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-04-14",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-12-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
+      "area": null,
+      "topics": [],
+      "official_url": "https://academic.oup.com/workar/pages/special-issue-call-for-papers-work-aging-and-retirement-the-dynamics-of-p-e-fit-implications-for-career-sustainability-across-career-stages",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "oxford",
+          "role": "publisher",
+          "url": "https://academic.oup.com/workar/pages/special-issue-call-for-papers-work-aging-and-retirement-the-dynamics-of-p-e-fit-implications-for-career-sustainability-across-career-stages",
+          "listing": "publication",
+          "deadline": "2027-04-14",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Work, Aging and Retirement"
+        }
+      ]
+    },
+    {
       "id": "philevents-149717",
       "title": "Against the Grain: Developing the Prospects of Non-Naturalistic Metaphysics of Science",
       "kind": "special-issue",
