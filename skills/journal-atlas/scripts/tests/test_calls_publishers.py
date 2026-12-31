@@ -263,3 +263,13 @@ def test_an_open_special_issue_in_another_table_of_an_entry_is_in_the_list_of_ca
             if date > data["as_of"] and not any(entry == path.stem and (title in key or key in title) for entry, key in seen):
                 unseen.append((path.stem, date, title))
     assert not unseen, "put these in the row 'Special issues?' as `1 open call: Title (1 May 2027)`"
+
+
+def test_a_call_that_was_taken_out_is_not_open_in_its_entry_either():
+    corrections = json.loads((query_calls.DATA / "overrides.json").read_text(encoding="utf-8"))["calls"]
+    out = {(o["venue"], model.title_key(o["title"])) for o in corrections if o.get("remove") and o.get("title")}
+    assert len(out) >= 23
+    day = dt.date.fromisoformat(json.loads((query_calls.DATA / "calls.json").read_text(encoding="utf-8"))["as_of"])
+    still = [(c["entry"], c["title"]) for c in official.open_calls(day, fit_score.JOURNALS_ROOT)[0]
+             if any(c["entry"] == entry and (model.title_key(c["title"]) in title or title in model.title_key(c["title"])) for entry, title in out)]
+    assert not still, "say in the entry's row why nobody new can submit, without a title and a date in the form of an open call"
