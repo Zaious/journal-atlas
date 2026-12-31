@@ -100,7 +100,7 @@ CALL_DATE = {"date": True, "for": True, "track": True, "timezone": False, "page"
 LICENCE = {"name": True, "url": True}
 SITE = {"name": False, "licence": False, "site": True, "role": True, "home": True, "read": True, "status": True, "reason": False,
         "listings": False, "lists": False}
-OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind": False, "remove": False,
+OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind": False, "remove": False, "title": False,
             "host_page": False, "read": False, "deadline": False, "deadline_was": False, "gives": False, "submit": False, "paper": False,
             "extended": False}
 
