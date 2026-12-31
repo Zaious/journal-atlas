@@ -73,6 +73,12 @@
           "deadline": "2027-05-31"
         },
         {
+          "venue": "critical-perspectives-on-accounting",
+          "title": "Studies of Auditing “On-the-Ground” in the Majority World",
+          "url": "https://www.sciencedirect.com/special-issue/330085/studies-of-auditing-on-the-ground-in-the-majority-world",
+          "deadline": "2027-01-31"
+        },
+        {
           "venue": "decision-support-systems",
           "title": "Accountability in AI-Enabled Decision Support: Delegation, Oversight, and Decision Quality",
           "url": "https://www.sciencedirect.com/special-issue/338112/accountability-in-ai-enabled-decision-support-delegation-oversight-and-decision-quality",
@@ -83,6 +89,18 @@
           "title": "Extended Reality (XR) for Enhanced Decision Making and Organizational Transformation",
           "url": "https://www.sciencedirect.com/special-issue/334253/extended-reality-xr-for-enhanced-decision-making-and-organizational-transformation",
           "deadline": "2027-01-31"
+        },
+        {
+          "venue": "ecological-economics",
+          "title": "Reframing Sufficiency: North, South, and the Politics of Enoughness",
+          "url": "https://www.sciencedirect.com/special-issue/337339/reframing-sufficiency-north-south-and-the-politics-of-enoughness",
+          "deadline": "2027-02-15"
+        },
+        {
+          "venue": "ecological-economics",
+          "title": "From Growth Addiction to Sustainable Wellbeing: Understanding Societal Traps, Lock-ins, and Barriers to Progress",
+          "url": "https://www.sciencedirect.com/special-issue/336640/from-growth-addiction-to-sustainable-wellbeing-understanding-societal-traps-lock-ins-and-barriers-to-progress",
+          "deadline": "2027-08-31"
         },
         {
           "venue": "entertainment-computing",
@@ -193,6 +211,24 @@
           "deadline": "2027-05-01"
         },
         {
+          "venue": "international-journal-of-forecasting",
+          "title": "The Future of Forecasting: Bridging Theory and Practice",
+          "url": "https://www.sciencedirect.com/special-issue/337965/the-future-of-forecasting-bridging-theory-and-practice-a-special-issue-in-celebration-of-rob-j-hyndmans-60th-birthday",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "journal-of-accounting-and-public-policy",
+          "title": "Accounting and Public Policy in a Contested World",
+          "url": "https://www.sciencedirect.com/special-issue/337792/accounting-and-public-policy-in-a-contested-world",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "journal-of-accounting-and-public-policy",
+          "title": "Carbon Accounting, Reporting and Sustainability",
+          "url": "https://www.sciencedirect.com/special-issue/331499/carbon-accounting-reporting-and-sustainability",
+          "deadline": "2027-03-01"
+        },
+        {
           "venue": "journal-of-banking-and-finance",
           "title": "New Technology and Economics for Banking and Risk Management",
           "url": "https://www.sciencedirect.com/special-issue/335983/new-technology-and-economics-for-banking-and-risk-management",
@@ -276,6 +312,18 @@
           "title": "Artificial Intelligence and Scholarly Evaluation",
           "url": "https://www.sciencedirect.com/special-issue/333439/artificial-intelligence-and-scholarly-evaluation",
           "deadline": "2027-02-28"
+        },
+        {
+          "venue": "journal-of-international-money-and-finance",
+          "title": "Trade Wars, Geopolitical Fragmentation and Repercussions for International Financial and Monetary Stability",
+          "url": "https://www.sciencedirect.com/special-issue/335554/trade-wars-geopolitical-fragmentation-and-repercussions-for-international-financial-and-monetary-stability",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "journal-of-international-money-and-finance",
+          "title": "The New Dynamics of International Finance and Trade: Geoeconomics, Supply Chains, and the Future of Global Integration",
+          "url": "https://www.sciencedirect.com/special-issue/329984/special-issue-on-the-new-dynamics-of-international-finance-and-trade-geoeconomics-supply-chains-and-the-future-of-global-integration",
+          "deadline": "2027-03-31"
         },
         {
           "venue": "journal-of-pragmatics",
