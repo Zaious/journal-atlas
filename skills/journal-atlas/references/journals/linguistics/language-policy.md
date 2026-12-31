@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 20 (OpenAlex, mean 2021-2025, read 2026-12-30) |
-| **Special issues?** | 1 open call: Language Policy in Central Asia (31 August 2027) ([source](https://link.springer.com/journal/10993/collections?filter=Open), read 2026-12-31). The editors occasionally commission guest-edited issues ([source](https://link.springer.com/journal/10993/aims-and-scope), read 2026-12-30) |
+| **Special issues?** | None open to a new paper: the collection on the page, on language policy in Central Asia, takes papers from abstracts that were due in October 2026 ([source](https://link.springer.com/collections/jcgbccagdb), read 2026-12-31). The editors occasionally commission guest-edited issues ([source](https://link.springer.com/journal/10993/aims-and-scope), read 2026-12-30) |
 | **Taking submissions now?** | Yes: the home page has a submission link and announces no pause ([source](https://link.springer.com/journal/10993), read 2026-12-30) |
 
 ---
@@ -239,3 +239,4 @@
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. The page for submission guidelines says that none are online yet. Springer Nature's policy pages did not open on that day, so the publisher-wide rows keep the earlier dates on which those pages were read. | @Zaious (AI-assisted) |
 | 2026-12-31 | Special issues: the row now has the open calls in the form that the list of calls reads; before, they stood only in another table or in a sentence. | @Zaious (AI-assisted) |
+| 2026-12-31 | The open call is no longer given as open: its abstracts were due in October 2026. | @Zaious (AI-assisted) |

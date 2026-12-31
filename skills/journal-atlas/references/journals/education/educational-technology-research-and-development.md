@@ -62,7 +62,7 @@
 |--------|--------|
 | **Schedule** | Bi-monthly (journal home page); the latest issue shown on 2026-11-23 is volume 74 issue 4, August 2026 (https://link.springer.com/journal/11423). That is consistent with six issues a year |
 | **Articles per year (approx.)** | Crossref journal-article records by published year, window 2021-11-23 to 2026-11-23 (https://api.crossref.org/works?filter=issn:1556-6501,from-pub-date:2021-11-23; 685 records, all typed journal-article): 2021 = 3 (late November and December), 2022 = 110, 2023 = 145, 2024 = 116, 2025 = 135, 2026 = 176 (partial year, includes articles published online ahead of issue). Retrieved 2026-11-23 |
-| **Special issues?** | Yes. The aims text says the journal publishes special issues. Calls shown on the home page on 2026-11-23: "Human-in-the-Loop: Reenvisioning Instructional Design and Technology Development in the Era of AI" (deadline 30 May 2027); "Human-AI Co-Regulation and Learner Agency" (abstract stage, deadline 15 March 2027); an ongoing open call for special-issue proposals; and a call on cognitive dimensions in digital learning (https://link.springer.com/journal/11423) |
+| **Special issues?** | Yes. The aims text says the journal publishes special issues. Calls shown on the home page on 2026-11-23: "Human-in-the-Loop: Reenvisioning Instructional Design and Technology Development in the Era of AI" (deadline 30 May 2027); "Human-AI Co-Regulation and Learner Agency" (closed to new papers: abstracts were due by 15 December 2026, [source](https://link.springer.com/collections/cdaacabgef), read 2026-12-31); an ongoing open call for special-issue proposals; and a call on cognitive dimensions in digital learning (https://link.springer.com/journal/11423) |
 
 ---
 
@@ -366,3 +366,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2026-12-31 | One of the calls takes only papers whose abstract was accepted; the row now says so. | @Zaious (AI-assisted) |

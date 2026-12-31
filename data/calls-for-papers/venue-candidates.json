@@ -546,6 +546,48 @@
       }
     },
     {
+      "name": "European Journal of English Studies",
+      "found_by": [
+        "field"
+      ],
+      "calls": [
+        {
+          "call": "upenn-111310",
+          "title": "Recovery and Re-Enchantment: Romantic and Modernist Traits in Contemporary British Fiction",
+          "deadline": "2027-01-15",
+          "urls": [
+            "https://call-for-papers.sas.upenn.edu/node/111310"
+          ]
+        }
+      ],
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1382-5577",
+        "name": "European Journal of English Studies",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      }
+    },
+    {
       "name": "Fashion, Style & Popular Culture",
       "found_by": [
         "override"

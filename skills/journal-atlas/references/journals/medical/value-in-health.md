@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 378 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | Yes: calls on early economic models, which closes on 01 April 2027, and on real-world data ([source](https://www.sciencedirect.com/journal/value-in-health/about/call-for-papers), read 2026-12-22) |
+| **Special issues?** | 2 open calls: Evaluating Genomic and Precision Medicine (1 March 2027); Early Economic Models in Health Technology Assessment and Healthcare Decision-Making (1 April 2027) ([source](https://www.sciencedirect.com/journal/value-in-health/about/call-for-papers), read 2026-12-31). A third, on real-world data, asked for abstracts by November 2026 ([source](https://www.sciencedirect.com/special-issue/339745/call-for-papers-real-world-data-for-comparative-effectiveness-in-health-technology-assessment), read 2026-12-31) |
 
 ---
 
@@ -249,3 +249,4 @@
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |
+| 2026-12-31 | Open calls read again: one whose abstracts were due in November 2026 is no longer given as open. | @Zaious (AI-assisted) |

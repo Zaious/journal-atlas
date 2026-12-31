@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | About 156 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S101209419,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
-| **Special issues?** | 1 open call: a special issue in honor of a development economist (deadline 1 February 2027) ([source](https://www.sciencedirect.com/journal/journal-of-development-economics/about/call-for-papers), read 2026-12-29) |
+| **Special issues?** | None open to a new paper: the special issue on the page, in honor of a development economist, considers only papers whose extended abstract went to its conference in March 2026 ([source](https://www.sciencedirect.com/special-issue/329873/special-issue-in-honor-of-elisabeth-sadoulet), read 2026-12-31) |
 
 ---
 
@@ -247,3 +247,4 @@
 | 2026-12-26 | Transfer after a rejection: review transfers from the American Political Science Review added from that journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: the open call, whose deadline moved from 31 December 2026 to 1 February 2027. | @Zaious (AI-assisted) |
+| 2026-12-31 | The open call is no longer given as open: its own page asks for an extended abstract that was due in March 2026. | @Zaious (AI-assisted) |

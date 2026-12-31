@@ -358,7 +358,7 @@
           "listing": "publication",
           "deadline": "2027-02-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "read_as": "2026-10-31"
         }
       ]
@@ -1030,7 +1030,7 @@
           "listing": "publication",
           "deadline": "2027-06-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "read_as": "2026-12-30"
         }
       ]
@@ -1199,72 +1199,6 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Technology in Society"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-328857",
-      "title": "Special Issue from International Seminar On Trade (ISOT) 2026",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "journal-of-international-economics",
-      "venue_rule": "field",
-      "venue_name": "Journal of International Economics",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/328857/special-issue-from-international-seminar-on-trade-isot-2026",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/328857/special-issue-from-international-seminar-on-trade-isot-2026",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Journal of International Economics"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-329873",
-      "title": "Special Issue in honor of Elisabeth Sadoulet",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "journal-of-development-economics",
-      "venue_rule": "field",
-      "venue_name": "Journal of Development Economics",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/329873/special-issue-in-honor-of-elisabeth-sadoulet",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/329873/special-issue-in-honor-of-elisabeth-sadoulet",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Journal of Development Economics"
         }
       ]
     },
@@ -1467,39 +1401,6 @@
       ]
     },
     {
-      "id": "elsevier-332557",
-      "title": "The Right Hemisphere in Language",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "brain-and-language",
-      "venue_rule": "field",
-      "venue_name": "Brain and Language",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/332557/the-right-hemisphere-in-language",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/332557/the-right-hemisphere-in-language",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Brain and Language"
-        }
-      ]
-    },
-    {
       "id": "elsevier-335983",
       "title": "New Technology and Economics for Banking and Risk Management",
       "kind": "special-issue",
@@ -1529,237 +1430,6 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Journal of Banking & Finance"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-337409",
-      "title": "Trustworthy Content Governance and Safe Generative AI in the Age of Large Language Models",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "information-processing-and-management",
-      "venue_rule": "field",
-      "venue_name": "Information Processing & Management",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/337409/trustworthy-content-governance-and-safe-generative-ai-in-the-age-of-large-language-models",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/337409/trustworthy-content-governance-and-safe-generative-ai-in-the-age-of-large-language-models",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Information Processing & Management"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-337537",
-      "title": "Human Reasoning and Large Language Models: Alignments and Divergences",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "information-processing-and-management",
-      "venue_rule": "field",
-      "venue_name": "Information Processing & Management",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/337537/human-reasoning-and-large-language-models-alignments-and-divergences",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/337537/human-reasoning-and-large-language-models-alignments-and-divergences",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Information Processing & Management"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-337979",
-      "title": "Data-centric AI for Social Science",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "information-processing-and-management",
-      "venue_rule": "field",
-      "venue_name": "Information Processing & Management",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/337979/data-centric-ai-for-social-science",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/337979/data-centric-ai-for-social-science",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Information Processing & Management"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-337985",
-      "title": "From Posts to Dialogues: Conversational and Contextual AI for Mental Health",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "information-processing-and-management",
-      "venue_rule": "field",
-      "venue_name": "Information Processing & Management",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/337985/from-posts-to-dialogues-conversational-and-contextual-ai-for-mental-health",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/337985/from-posts-to-dialogues-conversational-and-contextual-ai-for-mental-health",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Information Processing & Management"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-338285",
-      "title": "FIRM: Foundation-model Integrity and Ranking Methods in the LLM Era",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "information-processing-and-management",
-      "venue_rule": "field",
-      "venue_name": "Information Processing & Management",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/338285/firm-foundation-model-integrity-and-ranking-methods-in-the-llm-era",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/338285/firm-foundation-model-integrity-and-ranking-methods-in-the-llm-era",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Information Processing & Management"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-338378",
-      "title": "Academic Search and Learning with GenAI: New Agency, New Behavior, and New Ecology",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "information-processing-and-management",
-      "venue_rule": "field",
-      "venue_name": "Information Processing & Management",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/338378/academic-search-and-learning-with-genai-new-agency-new-behavior-and-new-ecology",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/338378/academic-search-and-learning-with-genai-new-agency-new-behavior-and-new-ecology",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Information Processing & Management"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-338472",
-      "title": "Data Elements and Data-intelligence Empowerment",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "information-processing-and-management",
-      "venue_rule": "field",
-      "venue_name": "Information Processing & Management",
-      "organizer": null,
-      "series": null,
-      "deadline": "2026-12-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/338472/data-elements-and-data-intelligence-empowerment",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/338472/data-elements-and-data-intelligence-empowerment",
-          "listing": "publication",
-          "deadline": "2026-12-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Information Processing & Management"
         }
       ]
     },
@@ -2841,7 +2511,7 @@
           "listing": "publication",
           "deadline": "2026-12-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -2910,7 +2580,7 @@
           "listing": "publication",
           "deadline": "2026-12-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Polish Journal for American Studies"
         }
       ]
@@ -2977,7 +2647,7 @@
           "listing": "publication",
           "deadline": "2026-12-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Journal of Gaming & Virtual Worlds"
         }
       ]
@@ -4414,7 +4084,7 @@
           "listing": "event",
           "deadline": "2027-01-05",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -4542,51 +4212,6 @@
           "deadline": "2027-01-05",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "taylor-francis-language-and-literacy-in-refugee-education-an-asia-pacific-perspective",
-      "title": "Language and Literacy in Refugee Education: An Asia-Pacific Perspective",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "language-and-education",
-      "venue_rule": "field",
-      "venue_name": "Language and Education",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-01-05",
-      "extended": false,
-      "status": "open",
-      "submit": "abstract",
-      "dates": [
-        {
-          "date": "2027-01-05",
-          "for": "abstract",
-          "track": "regular"
-        },
-        {
-          "date": "2027-05-30",
-          "for": "paper",
-          "track": "regular"
-        }
-      ],
-      "area": null,
-      "topics": [],
-      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/language-and-literacy-in-refugee-education-an-asia-pacific-perspective/",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "taylor-francis",
-          "role": "publisher",
-          "url": "https://callforpapers.taylorandfrancis.com/special_issues/language-and-literacy-in-refugee-education-an-asia-pacific-perspective/",
-          "listing": "publication",
-          "deadline": "2027-01-05",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Language and Education"
         }
       ]
     },
@@ -4964,7 +4589,7 @@
           "listing": "publication",
           "deadline": "2027-01-07",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         },
         {
           "site": "upenn",
@@ -4973,7 +4598,7 @@
           "listing": "publication",
           "deadline": "2027-01-07",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -6638,7 +6263,7 @@
           "listing": "event",
           "deadline": "2027-01-10",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -7086,7 +6711,7 @@
           "listing": "publication",
           "deadline": "2027-01-10",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -11097,7 +10722,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -12116,72 +11741,6 @@
       ]
     },
     {
-      "id": "springer-gbjhigaibf",
-      "title": "The Centrality of Interest in Motivation, Engagement, and Learning",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "educational-psychology-review",
-      "venue_rule": "field",
-      "venue_name": "Educational Psychology Review",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-01-15",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/gbjhigaibf",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/gbjhigaibf",
-          "listing": "publication",
-          "deadline": "2027-01-15",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Educational Psychology Review"
-        }
-      ]
-    },
-    {
-      "id": "springer-hdedhihhde",
-      "title": "Postdigital Learning Design for Human Flourishing in Higher Education",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "postdigital-science-and-education",
-      "venue_rule": "field",
-      "venue_name": "Postdigital Science and Education",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-01-15",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/hdedhihhde",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/hdedhihhde",
-          "listing": "publication",
-          "deadline": "2027-01-15",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Postdigital Science and Education"
-        }
-      ]
-    },
-    {
       "id": "taylor-francis-ai-language-education-multilingual-multicultural-perspectives",
       "title": "AI in language education: Multilingual and multicultural perspectives",
       "kind": "special-issue",
@@ -12351,7 +11910,76 @@
           "listing": "publication",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "upenn-111310",
+      "title": "Recovery and Re-Enchantment: Romantic and Modernist Traits in Contemporary British Fiction",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "field",
+      "venue_name": "European Journal of English Studies",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
+      "area": "humanities-social",
+      "topics": [
+        "cultural studies and historical approaches",
+        "journals and collections of essays",
+        "modernist studies",
+        "romantic",
+        "twentieth century and beyond"
+      ],
+      "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1382-5577",
+        "name": "European Journal of English Studies",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
+      "sources": [
+        {
+          "site": "upenn",
+          "role": "aggregator",
+          "url": "https://call-for-papers.sas.upenn.edu/node/111310",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "European Journal of English Studies"
         }
       ]
     },
@@ -12434,7 +12062,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -12503,7 +12131,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -12586,7 +12214,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -12643,7 +12271,7 @@
           "listing": "event",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -12718,7 +12346,7 @@
           "listing": "event",
           "deadline": "2027-01-17",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -13045,7 +12673,7 @@
           "listing": "event",
           "deadline": "2027-01-18",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -15757,7 +15385,7 @@
           "listing": "event",
           "deadline": "2027-01-22",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -15907,7 +15535,7 @@
           "listing": "event",
           "deadline": "2027-01-24",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -16050,7 +15678,7 @@
           "listing": "publication",
           "deadline": "2027-01-24",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Mudd Undergraduate Journal of Ethics"
         },
         {
@@ -16060,7 +15688,7 @@
           "listing": "publication",
           "deadline": "2027-01-24",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -17448,7 +17076,7 @@
           "listing": "event",
           "deadline": "2027-01-27",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -17953,39 +17581,6 @@
       ]
     },
     {
-      "id": "springer-diajdeeeig",
-      "title": "AI-Enhanced Differentiated Instruction for ELT",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "english-teaching-and-learning",
-      "venue_rule": "field",
-      "venue_name": "English Teaching & Learning",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-01-30",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/diajdeeeig",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/diajdeeeig",
-          "listing": "publication",
-          "deadline": "2027-01-30",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "English Teaching & Learning"
-        }
-      ]
-    },
-    {
       "id": "springer-djeihdaiea",
       "title": "Artificial Intelligence, Cognition and Embodiment",
       "kind": "special-issue",
@@ -18162,7 +17757,7 @@
           "listing": "event",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -18243,7 +17838,7 @@
           "listing": "event",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -18802,39 +18397,6 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "NeuroImage"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-331717",
-      "title": "Mental Health and Well-being in an Era of Geopolitical Instability: Protective Factors and Determinants of Psychological Resilience",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "acta-psychologica",
-      "venue_rule": "field",
-      "venue_name": "Acta Psychologica",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-01-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/331717/mental-health-and-well-being-in-an-era-of-geopolitical-instability-protective-factors-and-determinants-of-psychological-resilience",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/331717/mental-health-and-well-being-in-an-era-of-geopolitical-instability-protective-factors-and-determinants-of-psychological-resilience",
-          "listing": "publication",
-          "deadline": "2027-01-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Acta Psychologica"
         }
       ]
     },
@@ -20226,7 +19788,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -20929,6 +20491,52 @@
       ]
     },
     {
+      "id": "taylor-francis-values-in-economic-models",
+      "title": "Values in economic models",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-economic-methodology",
+      "venue_rule": "field",
+      "venue_name": "Journal of Economic Methodology",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-06-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/values-in-economic-models/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/values-in-economic-models/",
+          "listing": "publication",
+          "deadline": "2027-06-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Journal of Economic Methodology",
+          "read_as": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "upenn-107256",
       "title": "Imagining Decolonial Ecologies - special issue",
       "kind": "special-issue",
@@ -20990,7 +20598,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Hungarian Journal of English and American Studies"
         },
         {
@@ -21000,7 +20608,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Hungarian Journal of English and American Studies"
         },
         {
@@ -21010,7 +20618,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Hungarian Journal of English and American Studies"
         },
         {
@@ -21020,7 +20628,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Hungarian Journal of English and American Studies"
         }
       ]
@@ -21085,7 +20693,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -21153,7 +20761,7 @@
           "listing": "publication",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Journal of Beckett Studies"
         }
       ]
@@ -21230,7 +20838,7 @@
           "listing": "event",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -21286,7 +20894,7 @@
           "listing": "event",
           "deadline": "2027-01-31",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -23767,7 +23375,7 @@
           "listing": "publication",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Journal of Illustration"
         }
       ]
@@ -23839,7 +23447,7 @@
           "listing": "event",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -23908,7 +23516,7 @@
           "listing": "event",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -23984,7 +23592,7 @@
           "listing": "event",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -24060,7 +23668,7 @@
           "listing": "event",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -24349,7 +23957,7 @@
           "listing": "event",
           "deadline": "2027-02-03",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -24913,7 +24521,7 @@
           "listing": "event",
           "deadline": "2027-02-06",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -25040,7 +24648,7 @@
           "listing": "event",
           "deadline": "2027-02-07",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -25193,7 +24801,7 @@
           "listing": "publication",
           "deadline": "2027-02-08",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Journal of Dance & Somatic Practices"
         }
       ]
@@ -25454,7 +25062,7 @@
           "listing": "event",
           "deadline": "2027-02-11",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -27729,7 +27337,7 @@
           "listing": "event",
           "deadline": "2027-02-17",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -27785,7 +27393,7 @@
           "listing": "event",
           "deadline": "2027-02-17",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -28503,7 +28111,7 @@
           "listing": "publication",
           "deadline": "2027-08-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "International Journal of Fashion Studies",
           "read_as": "2027-02-19"
         }
@@ -29831,7 +29439,7 @@
           "listing": "event",
           "deadline": "2027-02-28",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -30837,7 +30445,7 @@
           "listing": "publication",
           "deadline": "2027-02-28",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "Translation Review"
         }
       ]
@@ -31522,72 +31130,6 @@
       ]
     },
     {
-      "id": "elsevier-334184",
-      "title": "Assessing AI-Assisted Academic Writing: Rethinking Constructs and Practices in EAP",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "journal-of-english-for-academic-purposes",
-      "venue_rule": "field",
-      "venue_name": "Journal of English for Academic Purposes",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-03-01",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/334184/assessing-ai-assisted-academic-writing-rethinking-constructs-and-practices-in-eap",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/334184/assessing-ai-assisted-academic-writing-rethinking-constructs-and-practices-in-eap",
-          "listing": "publication",
-          "deadline": "2027-03-01",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Journal of English for Academic Purposes"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-334252",
-      "title": "Exploring Information-as-Potentiality: Methods, Approaches, Implications",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "library-and-information-science-research",
-      "venue_rule": "field",
-      "venue_name": "Library & Information Science Research",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-03-01",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/334252/exploring-information-as-potentiality-methods-approaches-implications",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/334252/exploring-information-as-potentiality-methods-approaches-implications",
-          "listing": "publication",
-          "deadline": "2027-03-01",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Library & Information Science Research"
-        }
-      ]
-    },
-    {
       "id": "elsevier-336912",
       "title": "After the Credibility Revolution: Causal Analysis in Contemporary Econometrics",
       "kind": "special-issue",
@@ -32233,6 +31775,52 @@
       ]
     },
     {
+      "id": "springer-fchchaddcf",
+      "title": "Postdigital Noise and Signal from the Asia-Pacific Region: Methods and Methodologies of Discernment",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "postdigital-science-and-education",
+      "venue_rule": "field",
+      "venue_name": "Postdigital Science and Education",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-01",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-10-01",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
+      "area": null,
+      "topics": [],
+      "official_url": "https://link.springer.com/collections/fchchaddcf",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "springer",
+          "role": "publisher",
+          "url": "https://link.springer.com/collections/fchchaddcf",
+          "listing": "publication",
+          "deadline": "2027-05-01",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Postdigital Science and Education",
+          "read_as": "2027-03-01"
+        }
+      ]
+    },
+    {
       "id": "springer-gfjaihiifa",
       "title": "Safe and Social: Foundations of Trustworthy Human-Robot Interaction in the Age of AI",
       "kind": "special-issue",
@@ -32440,7 +32028,7 @@
           "listing": "publication",
           "deadline": "2027-03-06",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "read_as": "2027-03-01"
         }
       ]
@@ -32508,7 +32096,7 @@
           "listing": "publication",
           "deadline": "2027-03-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -32571,7 +32159,7 @@
           "listing": "event",
           "deadline": "2027-03-01",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -32852,7 +32440,7 @@
           "listing": "event",
           "deadline": "2027-03-05",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -33195,7 +32783,7 @@
           "listing": "event",
           "deadline": "2027-03-07",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -33647,39 +33235,6 @@
           "deadline": "2027-03-10",
           "first_seen": "2026-12-23",
           "read": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "springer-ihheiihfbe",
-      "title": "Screen-Based Activity in Educational Contexts: Mechanisms, Instructional Design, and Student Outcomes",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "educational-psychology-review",
-      "venue_rule": "field",
-      "venue_name": "Educational Psychology Review",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-03-10",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/ihheiihfbe",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/ihheiihfbe",
-          "listing": "publication",
-          "deadline": "2027-03-10",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Educational Psychology Review"
         }
       ]
     },
@@ -34373,72 +33928,6 @@
       ]
     },
     {
-      "id": "springer-cdaacabgef",
-      "title": "Human-AI Co-Regulation and Learner Agency: Rethinking Learning Processes in AI-Supported Learning Contexts",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "educational-technology-research-and-development",
-      "venue_rule": "field",
-      "venue_name": "Educational Technology Research and Development",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-03-15",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/cdaacabgef",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/cdaacabgef",
-          "listing": "publication",
-          "deadline": "2027-03-15",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Educational Technology Research and Development"
-        }
-      ]
-    },
-    {
-      "id": "springer-cfdidjfgfc",
-      "title": "Beyond best practices: Finding ways to navigate and minimize the risks of wild primate capture and release",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "international-journal-of-primatology",
-      "venue_rule": "field",
-      "venue_name": "International Journal of Primatology",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-03-15",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/cfdidjfgfc",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/cfdidjfgfc",
-          "listing": "publication",
-          "deadline": "2027-03-15",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "International Journal of Primatology"
-        }
-      ]
-    },
-    {
       "id": "springer-ifgjhadheh",
       "title": "Bacterial protein secretion systems",
       "kind": "special-issue",
@@ -34531,7 +34020,7 @@
           "listing": "event",
           "deadline": "2027-03-15",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -34613,7 +34102,7 @@
           "listing": "event",
           "deadline": "2027-03-16",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -34790,7 +34279,7 @@
           "listing": "event",
           "deadline": "2027-03-16",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -34851,7 +34340,7 @@
           "listing": "event",
           "deadline": "2027-03-18",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         },
         {
           "site": "ccfddl",
@@ -34950,7 +34439,7 @@
           "listing": "event",
           "deadline": "2027-03-18",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -35650,7 +35139,7 @@
           "listing": "event",
           "deadline": "2027-03-25",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -35844,7 +35333,14 @@
       "deadline": "2027-03-28",
       "extended": false,
       "status": "open",
-      "submit": "paper",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-28",
+          "for": "abstract",
+          "track": "regular"
+        }
+      ],
       "area": null,
       "topics": [],
       "official_url": "https://link.springer.com/collections/hjciffabjb",
@@ -36207,7 +35703,7 @@
           "listing": "event",
           "deadline": "2027-03-31",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -36422,7 +35918,7 @@
           "listing": "event",
           "deadline": "2027-03-31",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -37057,39 +36553,6 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Discover Artificial Intelligence"
-        }
-      ]
-    },
-    {
-      "id": "springer-hdafbdihdj",
-      "title": "AI-Based Assessment of Teaching and Learning: Advances and Challenges Using Multimodal Data",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "educational-psychology-review",
-      "venue_rule": "field",
-      "venue_name": "Educational Psychology Review",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-03-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/hdafbdihdj",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/hdafbdihdj",
-          "listing": "publication",
-          "deadline": "2027-03-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Educational Psychology Review"
         }
       ]
     },
@@ -38386,7 +37849,7 @@
           "listing": "event",
           "deadline": "2027-04-09",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -38558,7 +38021,7 @@
           "listing": "publication",
           "deadline": "2027-04-09",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -38641,7 +38104,7 @@
           "listing": "event",
           "deadline": "2027-04-09",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -39099,7 +38562,7 @@
           "listing": "publication",
           "deadline": "2027-04-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         },
         {
           "site": "upenn",
@@ -39108,7 +38571,7 @@
           "listing": "publication",
           "deadline": "2027-04-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -39184,7 +38647,7 @@
           "listing": "event",
           "deadline": "2027-04-15",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -39312,7 +38775,7 @@
           "listing": "publication",
           "deadline": "2027-06-16",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "M/C journal",
           "read_as": "2027-04-16"
         }
@@ -39371,7 +38834,7 @@
           "listing": "event",
           "deadline": "2027-04-16",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -39834,7 +39297,7 @@
           "listing": "event",
           "deadline": "2027-04-21",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -39908,7 +39371,7 @@
           "listing": "event",
           "deadline": "2027-04-23",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -40166,39 +39629,6 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Entertainment Computing"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-337641",
-      "title": "Child Maltreatment in Religious Contexts: Novel Findings on Child Sexual Abuse and Beyond",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "child-abuse-and-neglect",
-      "venue_rule": "field",
-      "venue_name": "Child Abuse & Neglect",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-04-30",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/337641/child-maltreatment-in-religious-contexts-novel-findings-on-child-sexual-abuse-and-beyond",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/337641/child-maltreatment-in-religious-contexts-novel-findings-on-child-sexual-abuse-and-beyond",
-          "listing": "publication",
-          "deadline": "2027-04-30",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Child Abuse & Neglect"
         }
       ]
     },
@@ -40605,7 +40035,7 @@
           "listing": "publication",
           "deadline": "2027-04-30",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "International Journal of Sustainable Fashion & Textiles"
         }
       ]
@@ -40980,7 +40410,7 @@
           "listing": "event",
           "deadline": "2027-05-01",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -41433,7 +40863,7 @@
           "listing": "event",
           "deadline": "2027-05-15",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -41504,7 +40934,7 @@
           "listing": "event",
           "deadline": "2027-05-25",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -42060,6 +41490,52 @@
       ]
     },
     {
+      "id": "taylor-francis-language-and-literacy-in-refugee-education-an-asia-pacific-perspective",
+      "title": "Language and Literacy in Refugee Education: An Asia-Pacific Perspective",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "language-and-education",
+      "venue_rule": "field",
+      "venue_name": "Language and Education",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-05-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-05-30",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/language-and-literacy-in-refugee-education-an-asia-pacific-perspective/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/language-and-literacy-in-refugee-education-an-asia-pacific-perspective/",
+          "listing": "publication",
+          "deadline": "2027-01-05",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Language and Education",
+          "read_as": "2027-05-30"
+        }
+      ]
+    },
+    {
       "id": "conference-map-engineering-iabse-2028",
       "title": "IABSE Congress / Symposium 2028",
       "kind": "conference",
@@ -42270,39 +41746,6 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "NeuroImage"
-        }
-      ]
-    },
-    {
-      "id": "elsevier-339745",
-      "title": "Real-World Data for Comparative Effectiveness in Health Technology Assessment",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "value-in-health",
-      "venue_rule": "field",
-      "venue_name": "Value in Health",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-05-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://www.sciencedirect.com/special-issue/339745/call-for-papers-real-world-data-for-comparative-effectiveness-in-health-technology-assessment",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "elsevier",
-          "role": "publisher",
-          "url": "https://www.sciencedirect.com/special-issue/339745/call-for-papers-real-world-data-for-comparative-effectiveness-in-health-technology-assessment",
-          "listing": "publication",
-          "deadline": "2027-05-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Value in Health"
         }
       ]
     },
@@ -42668,7 +42111,7 @@
           "listing": "publication",
           "deadline": "2027-05-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25",
+          "read": "2026-12-31",
           "venue_name": "International Journal of Community Music"
         }
       ]
@@ -42834,7 +42277,7 @@
           "listing": "publication",
           "deadline": "2027-06-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -43115,7 +42558,7 @@
           "listing": "event",
           "deadline": "2027-06-11",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -43282,7 +42725,7 @@
           "listing": "publication",
           "deadline": "2027-06-15",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -43415,6 +42858,45 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Discover Artificial Intelligence"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-332557",
+      "title": "The Right Hemisphere in Language",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "brain-and-language",
+      "venue_rule": "field",
+      "venue_name": "Brain and Language",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-30",
+      "previous_deadlines": [
+        {
+          "deadline": "2026-12-31",
+          "replaced": "2026-12-31"
+        }
+      ],
+      "extended": true,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/332557/the-right-hemisphere-in-language",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/332557/the-right-hemisphere-in-language",
+          "listing": "publication",
+          "deadline": "2027-06-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Brain and Language"
         }
       ]
     },
@@ -43914,39 +43396,6 @@
       ]
     },
     {
-      "id": "taylor-francis-values-in-economic-models",
-      "title": "Values in economic models",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "journal-of-economic-methodology",
-      "venue_rule": "field",
-      "venue_name": "Journal of Economic Methodology",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-06-30",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/values-in-economic-models/",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "taylor-francis",
-          "role": "publisher",
-          "url": "https://callforpapers.taylorandfrancis.com/special_issues/values-in-economic-models/",
-          "listing": "publication",
-          "deadline": "2027-06-30",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Journal of Economic Methodology"
-        }
-      ]
-    },
-    {
       "id": "wiley-international-journal-of-eating-disorders-si-2026-001403",
       "title": "GLP-1 medications and Eating Disorders: Exploring Therapeutic Potential, Risks, and Implications for Care",
       "kind": "special-issue",
@@ -44240,7 +43689,7 @@
           "listing": "event",
           "deadline": "2027-07-09",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -44408,7 +43857,7 @@
           "listing": "event",
           "deadline": "2027-07-15",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -44785,39 +44234,6 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Philosophical Studies"
-        }
-      ]
-    },
-    {
-      "id": "springer-bddbbehaba",
-      "title": "JCDL 2026 Special Issue",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "international-journal-on-digital-libraries",
-      "venue_rule": "field",
-      "venue_name": "International Journal on Digital Libraries",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-07-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/bddbbehaba",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/bddbbehaba",
-          "listing": "publication",
-          "deadline": "2027-07-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "International Journal on Digital Libraries"
         }
       ]
     },
@@ -45428,39 +44844,6 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Topoi: An International Review of Philosophy"
-        }
-      ]
-    },
-    {
-      "id": "springer-jcgbccagdb",
-      "title": "Language Policy in Central Asia",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "language-policy",
-      "venue_rule": "field",
-      "venue_name": "Language Policy",
-      "organizer": null,
-      "series": null,
-      "deadline": "2027-08-31",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/jcgbccagdb",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/jcgbccagdb",
-          "listing": "publication",
-          "deadline": "2027-08-31",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Language Policy"
         }
       ]
     },
@@ -46088,7 +45471,7 @@
           "listing": "event",
           "deadline": "2027-09-24",
           "first_seen": "2026-12-30",
-          "read": "2026-12-30"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -46891,7 +46274,7 @@
           "listing": "publication",
           "deadline": "2027-12-31",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -47247,39 +46630,6 @@
       ]
     },
     {
-      "id": "springer-fchchaddcf",
-      "title": "Postdigital Noise and Signal from the Asia-Pacific Region: Methods and Methodologies of Discernment",
-      "kind": "special-issue",
-      "class": "entry-call",
-      "venue": "postdigital-science-and-education",
-      "venue_rule": "field",
-      "venue_name": "Postdigital Science and Education",
-      "organizer": null,
-      "series": null,
-      "deadline": "2028-03-01",
-      "extended": false,
-      "status": "open",
-      "submit": "paper",
-      "area": null,
-      "topics": [],
-      "official_url": "https://link.springer.com/collections/fchchaddcf",
-      "verification": {
-        "status": "entry"
-      },
-      "sources": [
-        {
-          "site": "springer",
-          "role": "publisher",
-          "url": "https://link.springer.com/collections/fchchaddcf",
-          "listing": "publication",
-          "deadline": "2028-03-01",
-          "first_seen": "2026-12-31",
-          "read": "2026-12-31",
-          "venue_name": "Postdigital Science and Education"
-        }
-      ]
-    },
-    {
       "id": "upenn-110265",
       "title": "Scenes and Senses of Toxicity",
       "kind": "journal-call",
@@ -47335,7 +46685,7 @@
           "listing": "publication",
           "deadline": "2028-03-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -47564,7 +46914,7 @@
           "listing": "publication",
           "deadline": "2028-07-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },
@@ -47662,7 +47012,7 @@
           "listing": "publication",
           "deadline": "2028-08-01",
           "first_seen": "2026-12-23",
-          "read": "2026-12-25"
+          "read": "2026-12-31"
         }
       ]
     },

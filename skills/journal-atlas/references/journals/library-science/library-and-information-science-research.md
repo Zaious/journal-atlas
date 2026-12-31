@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 38 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | One open call: Exploring Information-as-Potentiality: Methods, Approaches, Implications (deadline 1 March 2027) ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/about/call-for-papers), read 2026-12-19) |
+| **Special issues?** | None open to a new paper: the special issue on the page, on information as potentiality, takes papers invited from extended abstracts that were due in August 2026 ([source](https://www.sciencedirect.com/special-issue/334252/exploring-information-as-potentiality-methods-approaches-implications), read 2026-12-31) |
 
 ---
 
@@ -231,3 +231,4 @@
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public accounts of the review, with their sources. | @Zaious (AI-assisted) |
+| 2026-12-31 | The open call is no longer given as open: its own page asks for an extended abstract that was due in August 2026. | @Zaious (AI-assisted) |

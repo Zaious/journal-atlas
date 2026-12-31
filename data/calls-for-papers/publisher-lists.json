@@ -8,12 +8,6 @@
       "calls": [
         {
           "venue": "acta-psychologica",
-          "title": "Mental Health and Well-being in an Era of Geopolitical Instability: Protective Factors and Determinants of Psychological Resilience",
-          "url": "https://www.sciencedirect.com/special-issue/331717/mental-health-and-well-being-in-an-era-of-geopolitical-instability-protective-factors-and-determinants-of-psychological-resilience",
-          "deadline": "2027-01-31"
-        },
-        {
-          "venue": "acta-psychologica",
           "title": "Mechanisms of Cognitive Resilience Across the Lifespan: Neurocognitive, Psychosocial, and Biological Pathways",
           "url": "https://www.sciencedirect.com/special-issue/337393/mechanisms-of-cognitive-resilience-across-the-lifespan-neurocognitive-psychosocial-and-biological-pathways",
           "deadline": "2027-05-31"
@@ -52,19 +46,13 @@
           "venue": "brain-and-language",
           "title": "The Right Hemisphere in Language",
           "url": "https://www.sciencedirect.com/special-issue/332557/the-right-hemisphere-in-language",
-          "deadline": "2026-12-31"
+          "deadline": "2027-06-30"
         },
         {
           "venue": "child-abuse-and-neglect",
           "title": "Social determinants of maltreatment for Child Abuse and Neglect",
           "url": "https://www.sciencedirect.com/special-issue/332556/social-determinants-of-maltreatment-for-child-abuse-and-neglect",
           "deadline": "2026-12-31"
-        },
-        {
-          "venue": "child-abuse-and-neglect",
-          "title": "Child Maltreatment in Religious Contexts: Novel Findings on Child Sexual Abuse and Beyond",
-          "url": "https://www.sciencedirect.com/special-issue/337641/child-maltreatment-in-religious-contexts-novel-findings-on-child-sexual-abuse-and-beyond",
-          "deadline": "2027-04-30"
         },
         {
           "venue": "computers-and-composition",
@@ -113,48 +101,6 @@
           "title": "Societal Transformation through Digital Infrastructures in Times of Change",
           "url": "https://www.sciencedirect.com/special-issue/337430/societal-transformation-through-digital-infrastructures-in-times-of-change",
           "deadline": "2027-03-30"
-        },
-        {
-          "venue": "information-processing-and-management",
-          "title": "Academic Search and Learning with GenAI: New Agency, New Behavior, and New Ecology",
-          "url": "https://www.sciencedirect.com/special-issue/338378/academic-search-and-learning-with-genai-new-agency-new-behavior-and-new-ecology",
-          "deadline": "2026-12-31"
-        },
-        {
-          "venue": "information-processing-and-management",
-          "title": "Data Elements and Data-intelligence Empowerment",
-          "url": "https://www.sciencedirect.com/special-issue/338472/data-elements-and-data-intelligence-empowerment",
-          "deadline": "2026-12-31"
-        },
-        {
-          "venue": "information-processing-and-management",
-          "title": "Data-centric AI for Social Science",
-          "url": "https://www.sciencedirect.com/special-issue/337979/data-centric-ai-for-social-science",
-          "deadline": "2026-12-31"
-        },
-        {
-          "venue": "information-processing-and-management",
-          "title": "FIRM: Foundation-model Integrity and Ranking Methods in the LLM Era",
-          "url": "https://www.sciencedirect.com/special-issue/338285/firm-foundation-model-integrity-and-ranking-methods-in-the-llm-era",
-          "deadline": "2026-12-31"
-        },
-        {
-          "venue": "information-processing-and-management",
-          "title": "From Posts to Dialogues: Conversational and Contextual AI for Mental Health",
-          "url": "https://www.sciencedirect.com/special-issue/337985/from-posts-to-dialogues-conversational-and-contextual-ai-for-mental-health",
-          "deadline": "2026-12-31"
-        },
-        {
-          "venue": "information-processing-and-management",
-          "title": "Human Reasoning and Large Language Models: Alignments and Divergences",
-          "url": "https://www.sciencedirect.com/special-issue/337537/human-reasoning-and-large-language-models-alignments-and-divergences",
-          "deadline": "2026-12-31"
-        },
-        {
-          "venue": "information-processing-and-management",
-          "title": "Trustworthy Content Governance and Safe Generative AI in the Age of Large Language Models",
-          "url": "https://www.sciencedirect.com/special-issue/337409/trustworthy-content-governance-and-safe-generative-ai-in-the-age-of-large-language-models",
-          "deadline": "2026-12-31"
         },
         {
           "venue": "information-processing-and-management",
@@ -211,12 +157,6 @@
           "deadline": "2028-01-08"
         },
         {
-          "venue": "journal-of-development-economics",
-          "title": "Special Issue in honor of Elisabeth Sadoulet",
-          "url": "https://www.sciencedirect.com/special-issue/329873/special-issue-in-honor-of-elisabeth-sadoulet",
-          "deadline": "2026-12-31"
-        },
-        {
           "venue": "journal-of-econometrics",
           "title": "After the Credibility Revolution: Causal Analysis in Contemporary Econometrics",
           "url": "https://www.sciencedirect.com/special-issue/336912/after-the-credibility-revolution-causal-analysis-in-contemporary-econometrics",
@@ -241,12 +181,6 @@
           "deadline": "2027-05-30"
         },
         {
-          "venue": "journal-of-english-for-academic-purposes",
-          "title": "Assessing AI-Assisted Academic Writing: Rethinking Constructs and Practices in EAP",
-          "url": "https://www.sciencedirect.com/special-issue/334184/assessing-ai-assisted-academic-writing-rethinking-constructs-and-practices-in-eap",
-          "deadline": "2027-03-01"
-        },
-        {
           "venue": "journal-of-financial-economics",
           "title": "Economic and Financial Implications of Artificial Intelligence",
           "url": "https://www.sciencedirect.com/special-issue/335472/economic-and-financial-implications-of-artificial-intelligence",
@@ -257,12 +191,6 @@
           "title": "Artificial Intelligence and Scholarly Evaluation",
           "url": "https://www.sciencedirect.com/special-issue/333439/artificial-intelligence-and-scholarly-evaluation",
           "deadline": "2027-02-28"
-        },
-        {
-          "venue": "journal-of-international-economics",
-          "title": "Special Issue from International Seminar On Trade (ISOT) 2026",
-          "url": "https://www.sciencedirect.com/special-issue/328857/special-issue-from-international-seminar-on-trade-isot-2026",
-          "deadline": "2026-12-31"
         },
         {
           "venue": "journal-of-pragmatics",
@@ -293,12 +221,6 @@
           "title": "Contextualizing Leadership: Toward Context-Sensitive Theorizing and Research",
           "url": "https://www.sciencedirect.com/special-issue/337581/contextualizing-leadership-toward-context-sensitive-theorizing-and-research",
           "deadline": "2027-12-01"
-        },
-        {
-          "venue": "library-and-information-science-research",
-          "title": "Exploring Information-as-Potentiality: Methods, Approaches, Implications",
-          "url": "https://www.sciencedirect.com/special-issue/334252/exploring-information-as-potentiality-methods-approaches-implications",
-          "deadline": "2027-03-01"
         },
         {
           "venue": "medical-image-analysis",
@@ -461,12 +383,6 @@
           "title": "Call for Papers: Early Economic Models in Health Technology Assessment and Healthcare Decision Making",
           "url": "https://www.sciencedirect.com/special-issue/339740/call-for-papers-early-economic-models-in-health-technology-assessment-and-healthcare-decision-making",
           "deadline": "2027-04-01"
-        },
-        {
-          "venue": "value-in-health",
-          "title": "Call for Papers: Real-World Data for Comparative Effectiveness in Health Technology Assessment",
-          "url": "https://www.sciencedirect.com/special-issue/339745/call-for-papers-real-world-data-for-comparative-effectiveness-in-health-technology-assessment",
-          "deadline": "2027-05-31"
         }
       ]
     },
