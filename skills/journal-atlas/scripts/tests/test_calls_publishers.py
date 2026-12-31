@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import fit_score  # noqa: E402
 import query_calls  # noqa: E402
 from cfp import conferences, fetch, model, official, publish  # noqa: E402
-from cfp.sources import by_hand, springer  # noqa: E402
+from cfp.sources import SOURCES, by_hand, saved_lists, springer, taylor_francis  # noqa: E402
 
 TODAY = dt.date(2027, 1, 2)
 
@@ -144,6 +144,89 @@ def test_the_publishers_list_stands_for_the_same_call_in_the_entry(held, monkeyp
     assert seen() == ([("lantern", "Stairs"), ("other", "Doors and Windows")], ["other"])
     held(("lantern", "Doors & Windows", "aggregator"))      # a site that only lists it: the entry was read on the journal's own page
     assert len(seen()[0]) == 3
+
+
+def test_an_entry_often_has_half_of_the_title():
+    def call(title, deadline="2027-05-01", **more):
+        return {"title": title, "deadline": deadline, "next_date": deadline, **more}
+    held_ = [("brain extracellular space imaging and clinical applications", {"2027-05-01"}), ("wide doors", {"2027-06-01", "2027-09-01"})]
+    assert query_calls.is_held(call("Brain Extracellular Space"), held_)
+    assert not query_calls.is_held(call("Brain Extracellular Space", "2027-05-02"), held_)      # another day: another call
+    assert not query_calls.is_held(call("The Brain in Space Travel and Long Isolation"), held_)  # one word is not enough
+    assert query_calls.is_held(call("Wide Doors", "2028-01-01"), held_)                          # the same title: the date has moved
+    assert query_calls.is_held(call("doors that are wide", "2027-07-01", later=[{"date": "2027-09-01", "for": "manuscript"}]), held_)
+    assert not query_calls.is_held(call("Special issue", "2027-05-01"), held_)
+
+
+# ---------- Taylor & Francis ----------
+
+
+def tf(slug: str, code: str, title: str, deadline: str, second: str = "", kind: str = "special_issues") -> dict:
+    return {"link": f"https://callforpapers.taylorandfrancis.com/{kind}/{slug}/",
+            kind: {f"_{kind}_journal_select": [code], f"_{kind}_title": [title], f"_{kind}_deadline": [deadline], f"_{kind}_deadline2": [second]}}
+
+
+def test_the_code_of_the_journal_links_a_call_to_its_entry():
+    rows, undated = taylor_francis.parse([
+        tf("doors", "HLAN", "Doors &amp; <i>Windows</i>", "01 June 2027"), tf("other", "XXXX", "Not ours", "01 June 2027"),
+        tf("stairs", "hlan", "Stairs", "01 June 2027", "15 February 2027"), tf("same", "HLAN", "Same day", "01 June 2027", "01 June 2027"),
+        tf("open", "HLAN", "No date", ""), {"link": "https://callforpapers.taylorandfrancis.com/x/", "special_issues": {}}], "special_issues", {"HLAN": "Lantern"})
+    assert [(r.key, r.title, r.venue_name, r.deadline.isoformat(), r.submit) for r in rows] == [
+        ("doors", "Doors & Windows", "Lantern", "2027-06-01", "paper"), ("stairs", "Stairs", "Lantern", "2027-02-15", "abstract"), ("same", "Same day", "Lantern", "2027-06-01", "paper")]
+    assert [d["date"] for d in rows[1].dates] == ["2027-02-15", "2027-06-01"] and not rows[0].dates and undated == 1
+
+
+def test_nobodys_name_or_address_is_asked_for():
+    asked = taylor_francis.address("special_issues", 1).split("_fields=")[1].split("&")[0].split(",")
+    assert {f.rsplit("._special_issues_", 1)[-1] for f in asked} == {"link", "journal_select", "title", "deadline", "deadline2"}
+
+
+def test_both_lists_are_read_to_the_end_and_closed_calls_are_left_out(tmp_path, monkeypatch):
+    entry(tmp_path, "lantern", "Lantern", "https://www.tandfonline.com/toc/hlan20/current")
+    entry(tmp_path, "elsewhere", "Elsewhere", "https://example.com/journals/hlan20")
+    monkeypatch.setattr(taylor_francis, "JOURNALS", tmp_path)
+    assert taylor_francis.journals(tmp_path) == {"HLAN": "Lantern"}
+    full = [tf(f"n{i}", "XXXX", "Not ours", "01 June 2027") for i in range(99)] + [tf("closed", "HLAN", "Closed", "01 June 2026")]
+    web = Web({taylor_francis.address("special_issues", 1): json.dumps(full), taylor_francis.address("special_issues", 2): json.dumps([tf("doors", "HLAN", "Doors", "01 June 2027")]),
+               taylor_francis.address("article_collections", 1): json.dumps([tf("walls", "HLAN", "Walls", "01 July 2027", kind="article_collections")])})
+    report: dict = {}
+    assert [r.key for r in taylor_francis.read(web, TODAY, report=report)] == ["doors", "walls"]
+    assert report["calls"] == {"listed": 3, "read": 2, "pages_not_read": 0, "no_closing_date": 0}
+
+
+# ---------- lists read in a browser ----------
+
+
+def test_the_saved_lists_are_complete():
+    known = {p.stem for p in fit_score.entry_files(fit_score.JOURNALS_ROOT)}
+    saved = saved_lists.lists()
+    assert set(saved) == {s.NAME for s in saved_lists.SITES} and all(SOURCES[name].ROLE == "publisher" for name in saved)
+    for name, item in saved.items():
+        assert set(item) == {"site", "list", "read", "calls"} and dt.date.fromisoformat(item["read"])
+        for call in item["calls"]:
+            assert set(call) <= set(saved_lists.FIELDS) and all(call.get(f) for f, needed in saved_lists.FIELDS.items() if needed), call
+            assert call["venue"] in known and call["url"].startswith("https://"), call
+            assert not call.get("abstract") or call["abstract"] < call["deadline"], call
+        keys = [saved_lists.key(c) for c in item["calls"]]
+        assert len(set(keys)) == len(keys), name
+
+
+def test_a_saved_list_gives_listings_with_the_day_it_was_read(tmp_path, monkeypatch):
+    path = tmp_path / "publisher-lists.json"
+    at = "https://www.sciencedirect.com/special-issue/77/doors"
+    path.write_text(json.dumps({"lists": [{"site": "elsevier", "list": "https://x.example", "read": "2026-12-30", "calls": [
+        {"venue": "lantern", "title": "Doors", "url": at, "deadline": "2027-06-01"},
+        {"venue": "lantern", "title": "Stairs", "url": at.replace("77", "78"), "deadline": "2027-06-01", "abstract": "2027-02-01"},
+        {"venue": "lantern", "title": "Abstracts are over", "url": at.replace("77", "79"), "deadline": "2027-06-01", "abstract": "2026-10-01"}]}]}), encoding="utf-8")
+    entry(tmp_path, "lantern", "The Lantern", "https://example.com")
+    monkeypatch.setattr(saved_lists, "PATH", path)
+    monkeypatch.setattr(saved_lists, "JOURNALS", tmp_path)
+    report: dict = {}
+    rows = list(SOURCES["elsevier"].read(None, TODAY, report=report))
+    assert [(r.key, r.venue_name, r.deadline.isoformat(), r.submit, r.read.isoformat()) for r in rows] == [
+        ("77", "The Lantern", "2027-06-01", "paper", "2026-12-30"), ("78", "The Lantern", "2027-02-01", "abstract", "2026-12-30")]
+    assert report == {"calls": {"listed": 3, "read": 2, "pages_not_read": 0}, "read": "2026-12-30"}
+    assert list(SOURCES["wiley"].read(None, TODAY)) == []
 
 
 def test_a_call_can_ask_for_another_length_than_its_journal():

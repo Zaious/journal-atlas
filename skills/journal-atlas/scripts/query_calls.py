@@ -68,7 +68,8 @@ from cfp.official import dates_in  # noqa: E402,F401  (demo/backend and the test
 DATA = Path(__file__).resolve().parent / "../../../data/calls-for-papers"
 SITE_NAMES = {"by-hand": "read by hand", "philevents": "PhilEvents", "wikicfp": "WikiCFP", "upenn": "UPenn CFP", "linguistlist": "LINGUIST List",
               "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", "ccfddl": "CCF Deadlines", "venue-radar": "Venue Radar",
-              "springer": "Springer Nature Link"}
+              "springer": "Springer Nature Link", "taylor-francis": "Taylor & Francis", "elsevier": "ScienceDirect", "wiley": "Wiley Online Library",
+              "sage": "Sage Journals", "oxford": "Oxford Academic", "cambridge": "Cambridge Core", "apa": "APA Journals"}
 KINDS = ["special-issue", "journal-call", "publication", "book", "prize", "summer-school", "workshop", "conference", "other"]
 CHECKED = {
     "entry": "its venue has an entry in Journal Atlas",
@@ -273,16 +274,34 @@ def outcome_fits(found: dict | None, wanted: list[str]) -> str | None:
 
 
 @functools.lru_cache(maxsize=1)
-def from_publishers(path: Path) -> dict[str, set[str]]:
-    """{entry: the titles} of the calls in the dataset that were read on a publisher's
-    own list of them. That list is read again with every run and an entry is not,
+def from_publishers(path: Path) -> dict[str, list[tuple[str, set[str]]]]:
+    """{entry: [(title, dates)]} of the calls in the dataset that were read on a publisher's
+    own list of them. That list is read again as a whole and an entry is not,
     so these stand for what the entry says about the same calls."""
-    held: dict[str, set[str]] = {}
+    held: dict[str, list[tuple[str, set[str]]]] = {}
     calls = json.loads(path.read_text(encoding="utf-8"))["calls"] if path.is_file() else []
     for call in calls:
         if call.get("venue") and any(s.get("role") == "publisher" for s in call["sources"]):
-            held.setdefault(call["venue"], set()).add(model.title_key(call["title"]))
+            dates = {call.get("deadline"), *(d["date"] for d in call.get("dates") or [])}
+            held.setdefault(call["venue"], []).append((model.title_key(call["title"]), dates))
     return held
+
+
+_PLAIN = set("a an and at by call calls for from in issue its of on or papers special the to with".split())
+
+
+def is_held(call: dict, held: list[tuple[str, set[str]]]) -> bool:
+    """Whether one of the publisher's calls is this one of the same entry: the same
+    title, or the same date and most of the words of the shorter title. An entry
+    often has a title without its second half, or a few words for it."""
+    key = model.title_key(call["title"])
+    words = set(key.split()) - _PLAIN
+    dates = {s["date"] for s in call.get("later") or []} | {call.get("deadline"), call.get("next_date")} - {None}
+    for title, theirs in held:
+        other = set(title.split()) - _PLAIN
+        if key == title or (dates & theirs and words and other and len(words & other) > min(len(words), len(other)) / 2):
+            return True
+    return False
 
 
 def search_official(today: dt.date, terms: list[str] = (), within_days: int | None = None, kinds: list[str] = (),
@@ -314,7 +333,7 @@ def search_official(today: dt.date, terms: list[str] = (), within_days: int | No
 
     calls, whole = official.open_calls(today, fit_score.JOURNALS_ROOT)
     held = from_publishers(DATA / "calls.json")
-    calls = [c for c in calls if c["kind"] != "special-issue" or model.title_key(c["title"]) not in held.get(c["entry"], ())]
+    calls = [c for c in calls if c["kind"] != "special-issue" or not is_held(c, held.get(c["entry"], []))]
     whole = [w for w in whole if w["kind"] != "special-issue" or w["entry"] not in held]
     paths = {p.stem: p for p in fit_score.entry_files(fit_score.JOURNALS_ROOT)}
     calls, whole = ([{**item, **official.with_own_length(_read_here(paths[item["entry"]]), item.get("own_words"))} for item in items] for items in (calls, whole))

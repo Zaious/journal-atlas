@@ -58,7 +58,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | 1 open call: Aaron Swartz's Legacy (1 March 2027) ([source](https://dl.acm.org/pb-assets/static_journal_pages/tsc/pdf/ACM_TSC_CFP_SI_Aaron_Swartz-1778613751923.pdf), read 2026-12-31) |
 
 ---
 
@@ -274,3 +274,4 @@
 | 2026-12-22 | Review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2026-12-31 | Special issues: the open call | @Zaious (AI-assisted) |

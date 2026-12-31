@@ -46,11 +46,12 @@ NOT_A_SUBJECT = {"general"}
 MAX_RESULTS = 60
 MAX_RELATED = 5
 # Calls for one paper: how many are kept, in how many parts the list is read, how
-# many a part or the shared words may add, and which words count: those the paper
-# uses so often and that are in no more titles than this.
+# many a part or the shared words may add, how many are judged at a time, and which
+# words count: those the paper uses so often and that are in no more titles than this.
 MAX_PICKED = 8
 PARTS = 4
 MAX_FOUND = 6
+MAX_JUDGED = 15
 REPEATED = 3
 FEW_TITLES = 12
 SMALL_WORDS = set("""about after again against also although always among another because been before being between both
@@ -237,7 +238,8 @@ def find_entries(query: dict, day: str | None = None) -> list[dict]:
 # about. One reader of all 800 titles sees the field of a paper and passes over
 # its theme, so the list is read in PARTS at once, each with a few to name. The
 # calls whose title has a word that the paper keeps using are added. Then the
-# model judges those few one by one (docs/status/CALLS_2026-12-31.md).
+# model judges those few one by one, at most MAX_JUDGED in one answer: with all
+# of them in one it marks lower and less steadily (docs/status/CALLS_2026-12-31.md).
 
 FIND_SCHEMA = {
     "type": "object",
@@ -335,15 +337,23 @@ def _special_issues(day: str) -> frozenset[Pick]:
     return frozenset(pick for pick in menu(day) if pick[0] == "entry" or pick in kinds)
 
 
-def read_judged(raw, picks: list[Pick], day: str) -> list[Pick]:
-    """The calls that fit, best first; of those that fit alike, in the order given."""
-    rows = raw.get("calls") if isinstance(raw, dict) else None
-    fit: dict[int, int] = {}
-    for row in rows if isinstance(rows, list) else []:
-        if isinstance(row, dict) and type(row.get("number")) is int and type(row.get("fit")) is int and 0 < row["number"] <= len(picks):
-            fit.setdefault(row["number"], row["fit"])
-    least = {n: FITS["theme" if picks[n - 1] in _special_issues(day) else "field"] for n in fit}
-    return [picks[n - 1] for n in sorted(fit, key=lambda n: (-fit[n], n)) if fit[n] >= least[n]][:MAX_PICKED]
+def to_judge(found: list[Pick]) -> list[list[Pick]]:
+    """The calls that were found, in groups of at most MAX_JUDGED, dealt out like cards."""
+    groups = -(-len(found) // MAX_JUDGED)
+    return [found[n::groups] for n in range(groups)]
+
+
+def read_judged(answers: list, groups: list[list[Pick]], found: list[Pick], day: str) -> list[Pick]:
+    """The calls that fit, best first; of those that fit alike, in the order in
+    which they were found. A group without an answer is left out."""
+    fit: dict[Pick, int] = {}
+    for raw, picks in zip(answers, groups):
+        rows = raw.get("calls") if isinstance(raw, dict) else None
+        for row in rows if isinstance(rows, list) else []:
+            if isinstance(row, dict) and type(row.get("number")) is int and type(row.get("fit")) is int and 0 < row["number"] <= len(picks):
+                fit.setdefault(picks[row["number"] - 1], row["fit"])
+    fits = [p for p in found if p in fit and fit[p] >= FITS["theme" if p in _special_issues(day) else "field"]]
+    return sorted(fits, key=lambda p: -fit[p])[:MAX_PICKED]
 
 
 def of_kind(picked: list[Pick], venue_type: str | None) -> list[Pick]:

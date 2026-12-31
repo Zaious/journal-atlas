@@ -2003,6 +2003,19 @@
       ]
     },
     {
+      "name": "ACM Knowledge Discovery and Data Mining",
+      "calls": [
+        {
+          "call": "ccfddl-db-sigkdd-2027",
+          "title": "SIGKDD 2027",
+          "deadline": "2027-01-18",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigkdd.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "ACM SIGMM International Conference on Multimedia Retrieval",
       "calls": [
         {
@@ -2760,6 +2773,19 @@
       ]
     },
     {
+      "name": "AutoUI",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-autoui-2027",
+          "title": "AutoUI 2027",
+          "deadline": "2027-04-01",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/autoui.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Bielefeld-Southampton-Berlin (BiSoBer) Normativity Workshop",
       "calls": [
         {
@@ -2923,7 +2949,8 @@
           "title": "CoNLL 2027",
           "deadline": "2027-03-18",
           "urls": [
-            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#conll-2027"
+            "https://github.com/gon-uri/venue-radar/blob/main/data/conferences.yml#conll-2027",
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml#2027"
           ]
         }
       ]
@@ -3054,6 +3081,19 @@
           "deadline": "2027-02-12",
           "urls": [
             "https://github.com/conference-map/conference-map/blob/main/disciplines/life/iubmb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Conversational User Interfaces",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-cui-2027",
+          "title": "CUI 2027",
+          "deadline": "2027-02-25",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/cui.yml#2027"
           ]
         }
       ]
@@ -4157,6 +4197,19 @@
       ]
     },
     {
+      "name": "ICSR",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-icsr-2027",
+          "title": "ICSR 2027",
+          "deadline": "2027-02-15",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/icsr.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "IEEE/ACM International Symposium on Quality of Service",
       "calls": [
         {
@@ -4963,6 +5016,19 @@
       ]
     },
     {
+      "name": "International Conference on Embedded Software",
+      "calls": [
+        {
+          "call": "ccfddl-mx-emsoft-2027",
+          "title": "EMSOFT 2027",
+          "deadline": "2027-03-22",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Conference on Emerging Networking Experiments and Technologies",
       "calls": [
         {
@@ -5015,6 +5081,19 @@
       ]
     },
     {
+      "name": "International Conference on Hardware/Software Co-design and System Synthesis",
+      "calls": [
+        {
+          "call": "ccfddl-ds-codesisss-2027",
+          "title": "CODES+ISSS 2027",
+          "deadline": "2027-03-22",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/codesisss.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Conference on Information Processing in Computer-Assisted Interventions",
       "calls": [
         {
@@ -5049,6 +5128,19 @@
           "deadline": "2027-01-14",
           "urls": [
             "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "International Conference on JointCloud Computing",
+      "calls": [
+        {
+          "call": "ccfddl-ds-jcc-2027",
+          "title": "JCC 2027",
+          "deadline": "2027-01-25",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/jcc.yml#2027"
           ]
         }
       ]
@@ -5244,7 +5336,7 @@
         {
           "call": "ccfddl-db-vldb-2027",
           "title": "VLDB 2027",
-          "deadline": "2026-12-25",
+          "deadline": "2027-01-25",
           "urls": [
             "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml#2027"
           ]
@@ -5530,6 +5622,19 @@
       ]
     },
     {
+      "name": "International Test Conference",
+      "calls": [
+        {
+          "call": "ccfddl-ds-itc-2027",
+          "title": "ITC 2027",
+          "deadline": "2027-03-05",
+          "urls": [
+            "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/itc.yml#2027"
+          ]
+        }
+      ]
+    },
+    {
       "name": "International Workshop on Network and Operating System Support for Digital Audio and Video",
       "calls": [
         {
@@ -5798,6 +5903,19 @@
           "deadline": "2027-01-01",
           "urls": [
             "https://philevents.org/event/show/153349"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NIME",
+      "calls": [
+        {
+          "call": "hci-deadlines-conferences-nime-2027",
+          "title": "NIME 2027",
+          "deadline": "2027-01-24",
+          "urls": [
+            "https://github.com/hci-deadlines/conf-database/blob/main/conferences/nime.yml#2027"
           ]
         }
       ]
