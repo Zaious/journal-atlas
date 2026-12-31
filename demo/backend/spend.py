@@ -274,6 +274,9 @@ class Tab:
     async def extract(self, prompt: str, schema: dict) -> dict:
         return await self._provider.extract(prompt, schema, **self._meter)
 
+    async def consider(self, prompt: str, schema: dict) -> dict:
+        return await self._provider.consider(prompt, schema, **self._meter)
+
     def stream(self, prompt: str):
         return self._provider.stream(prompt, **self._meter)
 

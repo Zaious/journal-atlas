@@ -212,6 +212,9 @@ def refused_for(text, **answer):
     raw = {**COMPLETE, "topics": REFUSED["topics"], "subject_names": ["second language writing", "automated writing feedback"], **answer}
 
     class Provider:
+        async def consider(self, *args, **kwargs):
+            return await self.extract(*args, **kwargs)
+
         async def extract(self, prompt, schema):
             asked = schema["properties"]["refused_subjects"]
             assert "refused_subjects" in schema["required"] and set(asked["required"]) == set(asked["properties"])

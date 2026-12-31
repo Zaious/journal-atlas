@@ -55,6 +55,9 @@ class FakeProvider:
     def __init__(self, **extracted):
         self.data = {"topics": ["Embodied Cognition"], "methodology": None, **extracted}
 
+    async def consider(self, *args, **kwargs):
+        return await self.extract(*args, **kwargs)
+
     async def extract(self, prompt, schema):
         return self.data
 
@@ -175,6 +178,9 @@ def test_multilingual_preference_passes_through(corpus, monkeypatch, choice, las
 
 def test_quotation_marks_copied_by_the_model_are_dropped():
     class Quoting:
+        async def consider(self, *args, **kwargs):
+            return await self.extract(*args, **kwargs)
+
         async def extract(self, prompt, schema):
             return {"topics": ['"Kantian Philosophy"', "Hume's philosophy"], "methodology": '"theoretical"',
                     "multilingual_venues": '"exclude"', "venue_type": '"journals"',

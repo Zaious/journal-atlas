@@ -71,6 +71,9 @@ class _FakeProvider:
     extraction_model = "fake-extract"
     synthesis_model = "fake-synth"
 
+    async def consider(self, *args, **kwargs):
+        return await self.extract(*args, **kwargs)
+
     async def extract(self, prompt, schema):
         return {"topics": ["qualitative research", "embodied cognition"],
                 "methodology": "qualitative", "word_count": 8000}

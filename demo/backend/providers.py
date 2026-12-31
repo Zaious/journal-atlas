@@ -144,6 +144,7 @@ class Provider(Protocol):
     synthesis_model: str
 
     async def extract(self, prompt: str, schema: dict) -> dict: ...
+    async def consider(self, prompt: str, schema: dict) -> dict: ...  # extract(), with thinking where the model can
     def stream(self, prompt: str) -> AsyncIterator[str]: ...
     async def check_models(self) -> None: ...
 
@@ -187,6 +188,10 @@ def check_anthropic_stop(reason: str | None, wrote_something: bool) -> None:
         raise ModelError("empty", f"no text, stop_reason {reason}")
 
 
+# For thinking and answer together. The longest of 80 measured answers took 2,479.
+CONSIDER_TOKENS = 8192
+
+
 class AnthropicProvider:
     name = "anthropic"
     metered = True  # extract() and stream() report what they used to `meter(model, usage)`
@@ -210,22 +215,40 @@ class AnthropicProvider:
         # and writing 1.25 times, so it pays once 22% of calls find the cache
         # within its five minutes. A search that asks its clarifying question is
         # two such calls. How often that happens is not measured.
+        response = await self._ask(
+            prompt, meter,
+            max_tokens=2048,
+            tools=[{
+                "name": "extract_paper_attributes",
+                "description": "Extract structured attributes from a paper description.",
+                "input_schema": schema,
+            }],
+            tool_choice={"type": "tool", "name": "extract_paper_attributes"},
+        )
+        call = next((b for b in response.content if b.type == "tool_use"), None)
+        check_anthropic_stop(response.stop_reason, call is not None)
+        return call.input
+
+    async def consider(self, prompt: str, schema: dict, meter=None) -> dict:
+        """extract() for a question that takes a judgment. A forced tool call has no
+        thinking; an answer in `output_config.format` has it, and claude-haiku-5-5
+        thinks unless told otherwise. Thinking counts toward max_tokens. Sent as
+        `extra_body` because anthropic 0.69.0 has no such parameter."""
+        response = await self._ask(prompt, meter, max_tokens=CONSIDER_TOKENS, extra_body={
+            "output_config": {"format": {"type": "json_schema", "schema": schema}}})
+        text = "".join(b.text for b in response.content if b.type == "text")
+        check_anthropic_stop(response.stop_reason, bool(text.strip()))
+        return json.loads(text)
+
+    async def _ask(self, prompt: str, meter, **request):
+        """One answer of the small model, with what it used reported."""
         constant, mark, paper = prompt.partition(PAPER_FOLLOWS)
         content = [{"type": "text", "text": constant + mark, "cache_control": {"type": "ephemeral"}},
                    {"type": "text", "text": paper}] if mark and paper.strip() else prompt
         try:
             response = await self._client.messages.create(
-                model=self.extraction_model,
-                max_tokens=2048,
-                tools=[{
-                    "name": "extract_paper_attributes",
-                    "description": "Extract structured attributes from a paper description.",
-                    "input_schema": schema,
-                }],
-                system=SYSTEM,
-                tool_choice={"type": "tool", "name": "extract_paper_attributes"},
-                messages=[{"role": "user", "content": content}],
-            )
+                model=self.extraction_model, system=SYSTEM,
+                messages=[{"role": "user", "content": content}], **request)
         except (self._anthropic.APITimeoutError, asyncio.CancelledError):
             # The model may have run; nobody will say for how much.
             if meter:
@@ -233,9 +256,7 @@ class AnthropicProvider:
             raise
         if meter:
             meter(self.extraction_model, response.usage)
-        call = next((b for b in response.content if b.type == "tool_use"), None)
-        check_anthropic_stop(response.stop_reason, call is not None)
-        return call.input
+        return response
 
     async def stream(self, prompt: str, meter=None) -> AsyncIterator[str]:
         # The newer Claude models think by default, and thinking is paid for out of
@@ -362,6 +383,8 @@ class GeminiProvider:
         text = response.text
         check_gemini_finish(_finish_reason(response), bool(text and text.strip()))
         return json.loads(text)
+
+    consider = extract  # nothing in the request turns Gemini's thinking off
 
     async def stream(self, prompt: str) -> AsyncIterator[str]:
         stream = await self._client.aio.models.generate_content_stream(
