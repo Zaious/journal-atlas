@@ -200,8 +200,13 @@ def _accepts(words: list[Word], name: tuple[str, ...], abbreviation: bool) -> st
 
 def find_named(name: str, entries: list[Entry]) -> tuple[str, str] | None:
     """(entry slug, "field") for a journal that a site names in a field of its
-    own. The name is taken at its word, so a one-word name links too."""
+    own. The name is taken at its word, so a one-word name links too. An entry
+    with exactly this name goes before one whose title only begins with it:
+    "Omega" is Omega, not "OMEGA - Journal of Death and Dying"."""
     wanted = _bare(_norms(words_of(name)))
+    exact = {e.slug for e in entries if not e.conference and e.names and e.names[0] == wanted}
+    if len(exact) == 1:
+        return exact.pop(), "field"
     first = tuple(_entry_names(name)[0][-1])
     found = {e.slug for e in entries if not e.conference and ({wanted, first} & set(e.names))}
     return (found.pop(), "field") if len(found) == 1 else None
