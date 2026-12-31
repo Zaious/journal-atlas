@@ -423,7 +423,9 @@ async def pick_calls(provider, paper: str) -> list[calls.Pick]:
                                calls.sharing_a_word(paper, day)])
     if not found:
         return []
-    return calls.read_judged(await ask(calls.judge_prompt(found, paper, day), calls.JUDGE_SCHEMA), found, day)
+    groups = calls.to_judge(found)
+    judged = await asyncio.gather(*(ask(calls.judge_prompt(group, paper, day), calls.JUDGE_SCHEMA) for group in groups))
+    return calls.read_judged(judged, groups, found, day)
 
 
 async def _in_time(task: asyncio.Task) -> list[calls.Pick]:

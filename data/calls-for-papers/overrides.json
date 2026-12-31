@@ -753,6 +753,32 @@
       "url": "https://philevents.org/event/show/157585",
       "kind": "summer-school",
       "why": "A summer programme for undergraduates who apply with a form and a letter; no paper is asked for. Read on 2026-12-25: the listing says so."
+    },
+    {
+      "url": "https://callforpapers.taylorandfrancis.com/special_issues/philosophical-papers-essay-prize-for-emerging-scholars-from-africa/",
+      "kind": "prize",
+      "why": "The publisher files it among its special issues; the page announces an essay prize, with a cash prize and publication in the journal, for authors who are citizens of an African nation."
+    },
+    {
+      "url": "https://philevents.org/event/show/158017",
+      "deadline": "2027-03-08",
+      "deadline_was": "2027-04-02",
+      "submit": "abstract",
+      "why": "The deadline field shows the first day of the event. Read on 2026-12-31: the text gives 8 March 2027 for proposals."
+    },
+    {
+      "url": "https://philevents.org/event/show/158077",
+      "deadline": "2027-01-15",
+      "deadline_was": "2027-04-02",
+      "submit": "abstract",
+      "why": "The deadline field shows the first day of the event. Read on 2026-12-31: the text gives 15 January 2027 for abstracts and workshop proposals."
+    },
+    {
+      "url": "https://philevents.org/event/show/158097",
+      "deadline": "2027-01-27",
+      "deadline_was": "2027-04-09",
+      "submit": "paper",
+      "why": "The deadline field shows the first day of the event. Read on 2026-12-31: the text gives 27 January 2027 for papers."
     }
   ],
   "same_call": [

@@ -1,0 +1,865 @@
+{
+  "about": "Open calls that publishers list for their journals, read by hand: five of the sites answer only a browser, and Cambridge has no common form for its calls. Each list is replaced as a whole when it is read again. Read by skills/journal-atlas/scripts/cfp/sources/saved_lists.py.",
+  "lists": [
+    {
+      "site": "elsevier",
+      "list": "https://www.sciencedirect.com/browse/calls-for-papers",
+      "read": "2026-12-31",
+      "calls": [
+        {
+          "venue": "acta-psychologica",
+          "title": "Mental Health and Well-being in an Era of Geopolitical Instability: Protective Factors and Determinants of Psychological Resilience",
+          "url": "https://www.sciencedirect.com/special-issue/331717/mental-health-and-well-being-in-an-era-of-geopolitical-instability-protective-factors-and-determinants-of-psychological-resilience",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "acta-psychologica",
+          "title": "Mechanisms of Cognitive Resilience Across the Lifespan: Neurocognitive, Psychosocial, and Biological Pathways",
+          "url": "https://www.sciencedirect.com/special-issue/337393/mechanisms-of-cognitive-resilience-across-the-lifespan-neurocognitive-psychosocial-and-biological-pathways",
+          "deadline": "2027-05-31"
+        },
+        {
+          "venue": "acta-psychologica",
+          "title": "From Intention to Maintenance: Psychological Processes in Exercise Adoption and Adherence",
+          "url": "https://www.sciencedirect.com/special-issue/339421/from-intention-to-maintenance-psychological-processes-in-exercise-adoption-and-adherence",
+          "deadline": "2027-08-31"
+        },
+        {
+          "venue": "annals-of-tourism-research",
+          "title": "Curated Collection on Methods in Tourism Research: Advances & Best Practices",
+          "url": "https://www.sciencedirect.com/special-issue/333091/curated-collection-on-methods-in-tourism-research-advances-best-practices",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "annals-of-tourism-research",
+          "title": "Curated Collection on AI for Good: Ethics, Inclusivity, and Sustainability in Tourism",
+          "url": "https://www.sciencedirect.com/special-issue/337554/curated-collection-on-ai-for-good-ethics-inclusivity-and-sustainability-in-tourism",
+          "deadline": "2027-09-30"
+        },
+        {
+          "venue": "applied-ergonomics",
+          "title": "Global Approaches to Human Factors and Ergonomics: Reimagining and Mobilising Education and Knowledge in a Changing World",
+          "url": "https://www.sciencedirect.com/special-issue/338432/global-approaches-to-human-factors-and-ergonomics-reimagining-and-mobilising-education-and-knowledge-in-a-changing-world",
+          "deadline": "2027-10-29"
+        },
+        {
+          "venue": "biological-psychology",
+          "title": "Resilience in the Biological–Psychological–Social Cascade: Mechanisms, Biological Indicators, and Modifiable Processes",
+          "url": "https://www.sciencedirect.com/special-issue/329875/resilience-in-the-biological-psychological-social-cascade-mechanisms-biological-indicators-and-modifiable-processes",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "brain-and-language",
+          "title": "The Right Hemisphere in Language",
+          "url": "https://www.sciencedirect.com/special-issue/332557/the-right-hemisphere-in-language",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "child-abuse-and-neglect",
+          "title": "Social determinants of maltreatment for Child Abuse and Neglect",
+          "url": "https://www.sciencedirect.com/special-issue/332556/social-determinants-of-maltreatment-for-child-abuse-and-neglect",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "child-abuse-and-neglect",
+          "title": "Child Maltreatment in Religious Contexts: Novel Findings on Child Sexual Abuse and Beyond",
+          "url": "https://www.sciencedirect.com/special-issue/337641/child-maltreatment-in-religious-contexts-novel-findings-on-child-sexual-abuse-and-beyond",
+          "deadline": "2027-04-30"
+        },
+        {
+          "venue": "computers-and-composition",
+          "title": "Composing in the Cyber-Social Turn",
+          "url": "https://www.sciencedirect.com/special-issue/339906/composing-in-the-cyber-social-turn",
+          "deadline": "2027-04-30"
+        },
+        {
+          "venue": "cortex",
+          "title": "Challenging assumptions in neuropsychology",
+          "url": "https://www.sciencedirect.com/special-issue/333106/challenging-assumptions-in-neuropsychology",
+          "deadline": "2027-01-15"
+        },
+        {
+          "venue": "cortex",
+          "title": "Conscious awareness across the senses",
+          "url": "https://www.sciencedirect.com/special-issue/336983/conscious-awareness-across-the-senses",
+          "deadline": "2027-05-31"
+        },
+        {
+          "venue": "entertainment-computing",
+          "title": "The 26th IFIP International Conference on Entertainment Computing",
+          "url": "https://www.sciencedirect.com/special-issue/339910/the-26th-ifip-international-conference-on-entertainment-computing",
+          "deadline": "2027-02-01"
+        },
+        {
+          "venue": "entertainment-computing",
+          "title": "Audience Interaction and Engagement Dynamics in Digital Media and Interactive Entertainment",
+          "url": "https://www.sciencedirect.com/special-issue/334132/audience-interaction-and-engagement-dynamics-in-digital-media-and-interactive-entertainment",
+          "deadline": "2027-04-30"
+        },
+        {
+          "venue": "government-information-quarterly",
+          "title": "AI-Driven Governance Transformation in China: Dynamics, Mechanisms, Institutions and Contexts",
+          "url": "https://www.sciencedirect.com/special-issue/334065/ai-driven-governance-transformation-in-china-dynamics-mechanisms-institutions-and-contexts",
+          "deadline": "2027-01-15"
+        },
+        {
+          "venue": "information-and-organization",
+          "title": "Hype Studies: A Research Agenda for Organizing in Digital Futures",
+          "url": "https://www.sciencedirect.com/special-issue/331903/hype-studies-a-research-agenda-for-organizing-in-digital-futures",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "information-and-organization",
+          "title": "Societal Transformation through Digital Infrastructures in Times of Change",
+          "url": "https://www.sciencedirect.com/special-issue/337430/societal-transformation-through-digital-infrastructures-in-times-of-change",
+          "deadline": "2027-03-30"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "Academic Search and Learning with GenAI: New Agency, New Behavior, and New Ecology",
+          "url": "https://www.sciencedirect.com/special-issue/338378/academic-search-and-learning-with-genai-new-agency-new-behavior-and-new-ecology",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "Data Elements and Data-intelligence Empowerment",
+          "url": "https://www.sciencedirect.com/special-issue/338472/data-elements-and-data-intelligence-empowerment",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "Data-centric AI for Social Science",
+          "url": "https://www.sciencedirect.com/special-issue/337979/data-centric-ai-for-social-science",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "FIRM: Foundation-model Integrity and Ranking Methods in the LLM Era",
+          "url": "https://www.sciencedirect.com/special-issue/338285/firm-foundation-model-integrity-and-ranking-methods-in-the-llm-era",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "From Posts to Dialogues: Conversational and Contextual AI for Mental Health",
+          "url": "https://www.sciencedirect.com/special-issue/337985/from-posts-to-dialogues-conversational-and-contextual-ai-for-mental-health",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "Human Reasoning and Large Language Models: Alignments and Divergences",
+          "url": "https://www.sciencedirect.com/special-issue/337537/human-reasoning-and-large-language-models-alignments-and-divergences",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "Trustworthy Content Governance and Safe Generative AI in the Age of Large Language Models",
+          "url": "https://www.sciencedirect.com/special-issue/337409/trustworthy-content-governance-and-safe-generative-ai-in-the-age-of-large-language-models",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "Explainable AI and Network Science for Social Systems and Collective Intelligence",
+          "url": "https://www.sciencedirect.com/special-issue/332020/explainable-ai-and-network-science-for-social-systems-and-collective-intelligence",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "Generative AI for Vulnerable and Underserved Populations",
+          "url": "https://www.sciencedirect.com/special-issue/339462/generative-ai-for-vulnerable-and-underserved-populations",
+          "deadline": "2027-06-30"
+        },
+        {
+          "venue": "information-processing-and-management",
+          "title": "Multilingual and Multimodal Solutions for Low Resource, Indigenous, Endangered Languages and Dialects",
+          "url": "https://www.sciencedirect.com/special-issue/333393/multilingual-and-multimodal-solutions-for-low-resource-indigenous-endangered-languages-and-dialects",
+          "deadline": "2027-08-31"
+        },
+        {
+          "venue": "intelligence",
+          "title": "What Can Group Differences in Intelligence Tell Us? A Target Article with Open Peer Commentary",
+          "url": "https://www.sciencedirect.com/special-issue/338744/what-can-group-differences-in-intelligence-tell-us-a-target-article-with-open-peer-commentary",
+          "deadline": "2027-02-01"
+        },
+        {
+          "venue": "journal-of-banking-and-finance",
+          "title": "New Technology and Economics for Banking and Risk Management",
+          "url": "https://www.sciencedirect.com/special-issue/335983/new-technology-and-economics-for-banking-and-risk-management",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "journal-of-biomedical-informatics",
+          "title": "Agentic AI for Real-World Evidence Life Cycle Support - Scaling Trustworthy Evaluation of Treatment Safety and Effectiveness",
+          "url": "https://www.sciencedirect.com/special-issue/334546/agentic-ai-for-real-world-evidence-life-cycle-support-scaling-trustworthy-evaluation-of-treatment-safety-and-effectiveness",
+          "deadline": "2027-01-15"
+        },
+        {
+          "venue": "journal-of-business-venturing",
+          "title": "Entrepreneurial ethics: moral cognition, affect, and action under uncertainty",
+          "url": "https://www.sciencedirect.com/special-issue/336959/entrepreneurial-ethics-moral-cognition-affect-and-action-under-uncertainty",
+          "deadline": "2027-09-01"
+        },
+        {
+          "venue": "journal-of-business-venturing",
+          "title": "Entrepreneurship from the Margins: Structure, Capability, and the Recognition of Marginalized Stakeholders as Entrepreneurial Agents",
+          "url": "https://www.sciencedirect.com/special-issue/335768/entrepreneurship-from-the-margins-structure-capability-and-the-recognition-of-marginalized-stakeholders-as-entrepreneurial-agents",
+          "deadline": "2027-10-01"
+        },
+        {
+          "venue": "journal-of-business-venturing",
+          "title": "New Venture Professionalization: Processes, Tradeoffs, and Performance Implications",
+          "url": "https://www.sciencedirect.com/special-issue/336872/new-venture-professionalization-processes-tradeoffs-and-performance-implications",
+          "deadline": "2028-01-08"
+        },
+        {
+          "venue": "journal-of-development-economics",
+          "title": "Special Issue in honor of Elisabeth Sadoulet",
+          "url": "https://www.sciencedirect.com/special-issue/329873/special-issue-in-honor-of-elisabeth-sadoulet",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "journal-of-econometrics",
+          "title": "After the Credibility Revolution: Causal Analysis in Contemporary Econometrics",
+          "url": "https://www.sciencedirect.com/special-issue/336912/after-the-credibility-revolution-causal-analysis-in-contemporary-econometrics",
+          "deadline": "2027-03-01"
+        },
+        {
+          "venue": "journal-of-economic-behavior-and-organization",
+          "title": "Bounded Rationality: a special issue in honor of Reinhard Selten",
+          "url": "https://www.sciencedirect.com/special-issue/332227/bounded-rationality-a-special-issue-in-honor-of-reinhard-selten",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "journal-of-economic-behavior-and-organization",
+          "title": "Origins and Stabilization of Economic Cycles: A special issue in honor of Kazuo Nishimura",
+          "url": "https://www.sciencedirect.com/special-issue/337135/origins-and-stabilization-of-economic-cycles-a-special-issue-in-honor-of-kazuo-nishimura",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "journal-of-economic-behavior-and-organization",
+          "title": "Fertility and Family Dynamics: Mechanisms, Policy, and Welfare",
+          "url": "https://www.sciencedirect.com/special-issue/329673/fertility-and-family-dynamics-mechanisms-policy-and-welfare",
+          "deadline": "2027-05-30"
+        },
+        {
+          "venue": "journal-of-english-for-academic-purposes",
+          "title": "Assessing AI-Assisted Academic Writing: Rethinking Constructs and Practices in EAP",
+          "url": "https://www.sciencedirect.com/special-issue/334184/assessing-ai-assisted-academic-writing-rethinking-constructs-and-practices-in-eap",
+          "deadline": "2027-03-01"
+        },
+        {
+          "venue": "journal-of-financial-economics",
+          "title": "Economic and Financial Implications of Artificial Intelligence",
+          "url": "https://www.sciencedirect.com/special-issue/335472/economic-and-financial-implications-of-artificial-intelligence",
+          "deadline": "2027-07-17"
+        },
+        {
+          "venue": "journal-of-informetrics",
+          "title": "Artificial Intelligence and Scholarly Evaluation",
+          "url": "https://www.sciencedirect.com/special-issue/333439/artificial-intelligence-and-scholarly-evaluation",
+          "deadline": "2027-02-28"
+        },
+        {
+          "venue": "journal-of-international-economics",
+          "title": "Special Issue from International Seminar On Trade (ISOT) 2026",
+          "url": "https://www.sciencedirect.com/special-issue/328857/special-issue-from-international-seminar-on-trade-isot-2026",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "journal-of-pragmatics",
+          "title": "Insubordination in interaction",
+          "url": "https://www.sciencedirect.com/special-issue/339899/insubordination-in-interaction",
+          "deadline": "2027-12-15"
+        },
+        {
+          "venue": "journal-of-second-language-writing",
+          "title": "Reconceptualizing Source-Based Writing in the Age of AI: A Multidimensional Agenda for Research and Pedagogy",
+          "url": "https://www.sciencedirect.com/special-issue/338858/reconceptualizing-source-based-writing-in-the-age-of-ai-a-multidimensional-agenda-for-research-and-pedagogy",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "journal-of-strategic-information-systems",
+          "title": "Digital Strategizing: Emerging Forms and Underexplored Contexts",
+          "url": "https://www.sciencedirect.com/special-issue/337047/digital-strategizing-emerging-forms-and-underexplored-contexts",
+          "deadline": "2027-09-15"
+        },
+        {
+          "venue": "language-sciences",
+          "title": "Sociolinguistics and AI: Approaches, Themes and Insights",
+          "url": "https://www.sciencedirect.com/special-issue/324738/sociolinguistics-and-ai-approaches-themes-and-insights",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "leadership-quarterly",
+          "title": "Contextualizing Leadership: Toward Context-Sensitive Theorizing and Research",
+          "url": "https://www.sciencedirect.com/special-issue/337581/contextualizing-leadership-toward-context-sensitive-theorizing-and-research",
+          "deadline": "2027-12-01"
+        },
+        {
+          "venue": "library-and-information-science-research",
+          "title": "Exploring Information-as-Potentiality: Methods, Approaches, Implications",
+          "url": "https://www.sciencedirect.com/special-issue/334252/exploring-information-as-potentiality-methods-approaches-implications",
+          "deadline": "2027-03-01"
+        },
+        {
+          "venue": "medical-image-analysis",
+          "title": "State-of-the-art Image Analysis Methods in Radiation Oncology - Medical Image Analysis",
+          "url": "https://www.sciencedirect.com/special-issue/337944/state-of-the-art-image-analysis-methods-in-radiation-oncology-medical-image-analysis",
+          "deadline": "2027-02-28"
+        },
+        {
+          "venue": "neuroimage",
+          "title": "Between Brains, Across Agents: Toward Multi-Agent Neuroscience",
+          "url": "https://www.sciencedirect.com/special-issue/329890/between-brains-across-agents-toward-multi-agent-neuroscience",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "neuroimage",
+          "title": "Brain Extracellular Space: Imaging and Clinical Applications",
+          "url": "https://www.sciencedirect.com/special-issue/330045/brain-extracellular-space-imaging-and-clinical-applications",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "neuroimage",
+          "title": "New Avenues in Neuroimaging: Advancements in MR Hardware for Spatial and Dynamic Imaging Techniques",
+          "url": "https://www.sciencedirect.com/special-issue/324876/new-avenues-in-neuroimaging-advancements-in-mr-hardware-for-spatial-and-dynamic-imaging-techniques",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "neuroimage",
+          "title": "Responsible AI in Neuroimaging",
+          "url": "https://www.sciencedirect.com/special-issue/324789/responsible-ai-in-neuroimaging",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "neuroimage",
+          "title": "Neuroimaging of Pharmacological Effects on the Brain: Mechanisms, Biomarkers, and Methodological Advances",
+          "url": "https://www.sciencedirect.com/special-issue/339302/neuroimaging-of-pharmacological-effects-on-the-brain-mechanisms-biomarkers-and-methodological-advances",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "neuroimage",
+          "title": "The Brain in Flux: States, Networks and Reconfiguration",
+          "url": "https://www.sciencedirect.com/special-issue/339081/the-brain-in-flux-states-networks-and-reconfiguration",
+          "deadline": "2027-05-31"
+        },
+        {
+          "venue": "neuroimage",
+          "title": "Integrative Neuroimaging: MRI Perspectives on Brain Organization Across Structure, Space, and Scale",
+          "url": "https://www.sciencedirect.com/special-issue/339284/integrative-neuroimaging-mri-perspectives-on-brain-organization-across-structure-space-and-scale",
+          "deadline": "2027-06-18"
+        },
+        {
+          "venue": "neuroimage",
+          "title": "Neuroimaging in Africa: Progress, Priorities, and Possibilities",
+          "url": "https://www.sciencedirect.com/special-issue/333040/neuroimaging-in-africa-progress-priorities-and-possibilities",
+          "deadline": "2027-07-31"
+        },
+        {
+          "venue": "neuropsychologia",
+          "title": "Contributions of eyetracking to cognitive neuroscience",
+          "url": "https://www.sciencedirect.com/special-issue/331040/contributions-of-eyetracking-to-cognitive-neuroscience",
+          "deadline": "2027-01-01"
+        },
+        {
+          "venue": "neuropsychologia",
+          "title": "Pattern separation and pattern completion: development of novel behavioral paradigms to assess neural contributions",
+          "url": "https://www.sciencedirect.com/special-issue/331474/pattern-separation-and-pattern-completion-development-of-novel-behavioral-paradigms-to-assess-neural-contributions",
+          "deadline": "2027-02-02"
+        },
+        {
+          "venue": "neuropsychologia",
+          "title": "The Constructive Mind: Commemorating Eleanor Maguire",
+          "url": "https://www.sciencedirect.com/special-issue/326685/the-constructive-mind-commemorating-eleanor-maguire",
+          "deadline": "2027-05-01"
+        },
+        {
+          "venue": "neuroscience-and-biobehavioral-reviews",
+          "title": "Stress-induced impaired health and accelerated aging",
+          "url": "https://www.sciencedirect.com/special-issue/332159/stress-induced-impaired-health-and-accelerated-aging",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "personality-and-individual-differences",
+          "title": "Measurement and Correlates of the Impostor Phenomenon",
+          "url": "https://www.sciencedirect.com/special-issue/335340/measurement-and-correlates-of-the-impostor-phenomenon",
+          "deadline": "2027-05-01"
+        },
+        {
+          "venue": "personality-and-individual-differences",
+          "title": "Individual Differences in Human–AI Interaction: Trust, Attitudes, and Decision-Making",
+          "url": "https://www.sciencedirect.com/special-issue/338433/individual-differences-in-human-ai-interaction-trust-attitudes-and-decision-making",
+          "deadline": "2027-07-31"
+        },
+        {
+          "venue": "physiology-and-behavior",
+          "title": "Sex differences in gut-to-brain signaling: from mechanisms to behavior",
+          "url": "https://www.sciencedirect.com/special-issue/339825/sex-differences-in-gut-to-brain-signaling-from-mechanisms-to-behavior",
+          "deadline": "2027-06-30"
+        },
+        {
+          "venue": "physiology-and-behavior",
+          "title": "Harnessing digital methods to understand eating physiology and behavior",
+          "url": "https://www.sciencedirect.com/special-issue/339826/harnessing-digital-methods-to-understand-eating-physiology-and-behavior",
+          "deadline": "2027-07-01"
+        },
+        {
+          "venue": "psychology-of-sport-and-exercise",
+          "title": "Cognition, Effort, And Emotions: Advancing Sport, Exercise & Performance Psychology",
+          "url": "https://www.sciencedirect.com/special-issue/339635/cognition-effort-and-emotions-advancing-sport-exercise-performance-psychology",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "studies-in-history-and-philosophy-of-science-part-a",
+          "title": "Why Trust a Collaboration?",
+          "url": "https://www.sciencedirect.com/special-issue/339165/why-trust-a-collaboration",
+          "deadline": "2027-09-01"
+        },
+        {
+          "venue": "system",
+          "title": "Collaboration around and with Generative Artificial Intelligence in Language Learning and Teaching",
+          "url": "https://www.sciencedirect.com/special-issue/337504/collaboration-around-and-with-generative-artificial-intelligence-in-language-learning-and-teaching",
+          "deadline": "2027-09-15"
+        },
+        {
+          "venue": "technology-in-society",
+          "title": "Independent inventions in the digital era – local inventions for global innovations?",
+          "url": "https://www.sciencedirect.com/special-issue/331180/independent-inventions-in-the-digital-era-local-inventions-for-global-innovations",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "technology-in-society",
+          "title": "Scenario Planning and Foresight: new challenges, emerging practices, and evolving frontiers",
+          "url": "https://www.sciencedirect.com/special-issue/327664/scenario-planning-and-foresight-new-challenges-emerging-practices-and-evolving-frontiers",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "technology-in-society",
+          "title": "The Hidden Costs of Technological Progress: Risks, Governance, and Sustainability in the Transition from Industry 4.0 to Industry 5.0",
+          "url": "https://www.sciencedirect.com/special-issue/330340/the-hidden-costs-of-technological-progress-risks-governance-and-sustainability-in-the-transition-from-industry-40-to-industry-50",
+          "deadline": "2027-01-18"
+        },
+        {
+          "venue": "technology-in-society",
+          "title": "Alternate Digital Realities at the Dawn of Omni-Universe: Social, Cultural, Behavioural and Business Evolutions",
+          "url": "https://www.sciencedirect.com/special-issue/330342/alternate-digital-realities-at-the-dawn-of-omni-universe-social-cultural-behavioural-and-business-evolutions",
+          "deadline": "2027-02-28"
+        },
+        {
+          "venue": "tourism-management",
+          "title": "Visualising Tourism: Imagery, Attention and Destination Governance - From imagery to impact: how visual media shape tourism behaviour, space and governance",
+          "url": "https://www.sciencedirect.com/special-issue/337305/visualising-tourism-imagery-attention-and-destination-governance-from-imagery-to-impact-how-visual-media-shape-tourism-behaviour-space-and-governance",
+          "deadline": "2027-07-31"
+        },
+        {
+          "venue": "value-in-health",
+          "title": "Call for Papers: Evaluating Genomic and Precision Medicine",
+          "url": "https://www.sciencedirect.com/special-issue/339741/call-for-papers-evaluating-genomic-and-precision-medicine",
+          "deadline": "2027-03-01"
+        },
+        {
+          "venue": "value-in-health",
+          "title": "Call for Papers: Early Economic Models in Health Technology Assessment and Healthcare Decision Making",
+          "url": "https://www.sciencedirect.com/special-issue/339740/call-for-papers-early-economic-models-in-health-technology-assessment-and-healthcare-decision-making",
+          "deadline": "2027-04-01"
+        },
+        {
+          "venue": "value-in-health",
+          "title": "Call for Papers: Real-World Data for Comparative Effectiveness in Health Technology Assessment",
+          "url": "https://www.sciencedirect.com/special-issue/339745/call-for-papers-real-world-data-for-comparative-effectiveness-in-health-technology-assessment",
+          "deadline": "2027-05-31"
+        }
+      ]
+    },
+    {
+      "site": "wiley",
+      "list": "https://onlinelibrary.wiley.com",
+      "read": "2026-12-31",
+      "calls": [
+        {
+          "venue": "alzheimers-and-dementia",
+          "title": "Neuromodulatory Subcortical Systems in Alzheimer's Disease",
+          "url": "https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/call-for-papers/neuromodulatory-subcortical-systems",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "alzheimers-and-dementia",
+          "title": "Spotlight on Alzheimer's disease and related dementias research in South Asia",
+          "url": "https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/call-for-papers/spotlight-south-asia",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "alzheimers-and-dementia",
+          "title": "Vascular Contributions to Cognitive Impairment and Dementia - From Bench, to Bedside, and Back Again",
+          "url": "https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/call-for-papers/cognitive-impairment-dementia",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "american-journal-of-primatology",
+          "title": "Advancing Primate Models of Aging across the Lifespan",
+          "url": "https://onlinelibrary.wiley.com/page/journal/10982345/call-for-papers/si-2026-001402",
+          "deadline": "2027-07-01"
+        },
+        {
+          "venue": "american-journal-of-primatology",
+          "title": "Digitization and use of legacy datasets in primatology",
+          "url": "https://onlinelibrary.wiley.com/page/journal/10982345/call-for-papers/si-2026-001047",
+          "deadline": "2027-09-01"
+        },
+        {
+          "venue": "applied-cognitive-psychology",
+          "title": "Children's Voices and the Law: Honoring Gail Goodman's Contributions to Children's Eyewitness Research and Its Applications to Legal Practice",
+          "url": "https://onlinelibrary.wiley.com/page/journal/10990720/call-for-papers/si-2026-001364",
+          "deadline": "2027-05-01"
+        },
+        {
+          "venue": "bioethics",
+          "title": "The Bioethics of Loneliness",
+          "url": "https://onlinelibrary.wiley.com/page/journal/14678519/call-for-papers/bioethics-of-loneliness",
+          "deadline": "2027-02-01"
+        },
+        {
+          "venue": "bioethics",
+          "title": "Time in Health and Bioethics",
+          "url": "https://onlinelibrary.wiley.com/page/journal/14678519/call-for-papers/bioethics-and-time",
+          "deadline": "2027-03-01"
+        },
+        {
+          "venue": "british-journal-of-social-psychology",
+          "title": "Multi-journal Special Collection: Psychological Perspectives on Climate Adaptation and Resilience",
+          "url": "https://bpspsychub.onlinelibrary.wiley.com/hub/call-for-papers/climate-adaptation",
+          "deadline": "2026-12-31",
+          "abstract": "2026-05-31"
+        },
+        {
+          "venue": "british-journal-of-sociology",
+          "title": "The New Sociology of Propaganda",
+          "url": "https://onlinelibrary.wiley.com/page/journal/14684446/homepage/call-for-papers/si-2026-000084",
+          "deadline": "2026-12-31",
+          "abstract": "2026-03-16"
+        },
+        {
+          "venue": "european-journal-of-social-psychology",
+          "title": "Remembering Climate Disasters, Imagining Climate Futures: Collective Memory, Identity, and Action in a Changing Climate",
+          "url": "https://onlinelibrary.wiley.com/page/journal/10990992/call-for-papers/climate-disasters",
+          "deadline": "2027-04-15",
+          "abstract": "2026-11-30"
+        },
+        {
+          "venue": "human-resource-management",
+          "title": "Learning That Works and Workers That Learn: Reimagining Work-Related Learning for the Future of HRM",
+          "url": "https://onlinelibrary.wiley.com/page/journal/1099050x/call-for-papers/si-2026-000583",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "human-resource-management",
+          "title": "Tech & Talent: The Evolving Role of Technology in Talent Management",
+          "url": "https://onlinelibrary.wiley.com/page/journal/1099050x/call-for-papers/si-2026-000684",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "international-journal-of-applied-linguistics",
+          "title": "Transversalizing Intersectionality: EDI in/for Applied Linguistics",
+          "url": "https://onlinelibrary.wiley.com/page/journal/14734192/call-for-papers/si-2026-001360",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "international-journal-of-eating-disorders",
+          "title": "Moving the Field Forward: Maladaptive and Adaptive Bodily Movement in Etiology, Maintenance, Treatment, and Recovery of Eating Disorders",
+          "url": "https://onlinelibrary.wiley.com/page/journal/1098108x/homepage/call-for-papers/si-2026-000717",
+          "deadline": "2027-02-01"
+        },
+        {
+          "venue": "international-journal-of-eating-disorders",
+          "title": "GLP-1 medications and Eating Disorders: Exploring Therapeutic Potential, Risks, and Implications for Care",
+          "url": "https://onlinelibrary.wiley.com/page/journal/1098108x/call-for-papers/si-2026-001403",
+          "deadline": "2027-06-30"
+        },
+        {
+          "venue": "journal-of-adolescence",
+          "title": "Adolescent Loneliness as a Multilevel System Outcome",
+          "url": "https://onlinelibrary.wiley.com/page/journal/10959254/homepage/call-for-papers/adolescent-loneliness",
+          "deadline": "2027-03-01"
+        },
+        {
+          "venue": "journal-of-advanced-nursing",
+          "title": "Reimagining Nursing: Advancing Antiracism and Epistemic Justice in Education, Leadership, Research, and Practice",
+          "url": "https://onlinelibrary.wiley.com/page/journal/13652648/homepage/call-for-papers/si-2025-001558",
+          "deadline": "2027-03-27"
+        },
+        {
+          "venue": "journal-of-advanced-nursing",
+          "title": "Nursing Within the Care Economy: Multigenerational Caregiving and Workforce Sustainability",
+          "url": "https://onlinelibrary.wiley.com/page/journal/13652648/homepage/call-for-papers/si-2026-001124",
+          "deadline": "2027-10-01"
+        },
+        {
+          "venue": "journal-of-applied-behavior-analysis-jaba",
+          "title": "Application of Advanced Technologies to Support Behavior Analytic Research and Practice",
+          "url": "https://onlinelibrary.wiley.com/page/journal/19383703/homepage/call-for-papers/application-of-advanced-technologies",
+          "deadline": "2027-09-01"
+        },
+        {
+          "venue": "medical-education",
+          "title": "Reclaiming Relationality in Health Professions Education",
+          "url": "https://asmepublications.onlinelibrary.wiley.com/hub/journal/13652923/call-for-proposals/reclaiming-elationality",
+          "deadline": "2027-02-28",
+          "abstract": "2026-10-25"
+        },
+        {
+          "venue": "personnel-psychology",
+          "title": "The Generative Workplace: The Lived Experience of Generative AI at Work",
+          "url": "https://onlinelibrary.wiley.com/page/journal/17446570/call-for-papers/generative-workplace",
+          "deadline": "2027-08-27"
+        },
+        {
+          "venue": "psychology-in-the-schools",
+          "title": "Innovative Possibilities to Support School Psychology Training Programs in Meeting Historical and Current Challenges",
+          "url": "https://onlinelibrary.wiley.com/page/journal/15206807/homepage/call-for-papers/si-2025-000750",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "psychology-in-the-schools",
+          "title": "Social-Emotional Learning in School Contexts: International Insights into the Development and Outcomes of Student Social-Emotional Skills",
+          "url": "https://onlinelibrary.wiley.com/page/journal/15206807/homepage/call-for-papers/si-2026-000801",
+          "deadline": "2027-02-28"
+        }
+      ]
+    },
+    {
+      "site": "sage",
+      "list": "https://journals.sagepub.com/open-call-for-papers",
+      "read": "2026-12-31",
+      "calls": [
+        {
+          "venue": "autism",
+          "title": "Special Issue of Autism: Autism and Everyday Life",
+          "url": "https://journals.sagepub.com/page/aut/call-for-papers/",
+          "deadline": "2027-11-01",
+          "abstract": "2027-05-31"
+        },
+        {
+          "venue": "human-relations",
+          "title": "Polarization and the Changing World of Organizations – New Challenges and Perspectives",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/00187267261443163",
+          "deadline": "2027-05-31"
+        },
+        {
+          "venue": "human-relations",
+          "title": "Critical Reviews Special Issue (Targeted for 2028)",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/00187267261474353",
+          "deadline": "2027-09-30"
+        },
+        {
+          "venue": "human-relations",
+          "title": "Technology, Labor Market Inclusion and The Organization of Work",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/00187267261460237",
+          "deadline": "2027-09-30"
+        },
+        {
+          "venue": "information-polity",
+          "title": "AI and the Transformation of Public Administration Research: Rethinking Epistemologies, Methods, and Knowledge Production",
+          "url": "https://journals.sagepub.com/page/ipo/cfp-ai-and-the-transformation-of-public-administration-research",
+          "deadline": "2027-06-01",
+          "abstract": "2027-02-15"
+        },
+        {
+          "venue": "language-teaching-research",
+          "title": "Beyond Variable-Oriented Research: Person-Oriented Approaches to Affective Variables in Second Language Acquisition",
+          "url": "https://journals.sagepub.com/pb-assets/cmscontent/LTR/Call%20for%20Abstract%20-%20Beyond%20Variable-Oriented%20Research-1797329425517.pdf",
+          "deadline": "2027-09-01",
+          "abstract": "2027-03-01"
+        },
+        {
+          "venue": "language-testing",
+          "title": "\"Floating\" Special Issue (Projected 2029): translation and interpreting assessment",
+          "url": "https://journals.sagepub.com/page/ltj/call-for-abstracts-floating-special-issue",
+          "deadline": "2027-06-01",
+          "abstract": "2026-11-15"
+        },
+        {
+          "venue": "organization-studies",
+          "title": "The Architecture of Hope in Distressing Times and Places: Construction, Action, and Possibilities",
+          "url": "https://journals.sagepub.com/page/oss/call-for-papers/architecture-of-hope",
+          "deadline": "2027-01-30"
+        },
+        {
+          "venue": "organization-studies",
+          "title": "Advancing Systems Perspectives in Organization Studies to Address Social-Ecological Challenges",
+          "url": "https://journals.sagepub.com/page/oss/call-for-papers/advancing-systems-perspectives",
+          "deadline": "2027-04-30"
+        },
+        {
+          "venue": "organization-studies",
+          "title": "Emotions, Values and Institutions in Turbulent Times",
+          "url": "https://journals.sagepub.com/page/oss/call-for-papers/emotions_values_and_institutions_in_turbulent_times",
+          "deadline": "2027-09-30"
+        },
+        {
+          "venue": "organization-studies",
+          "title": "Qualitative Restudies: Retheorizing in a Changing World",
+          "url": "https://journals.sagepub.com/page/oss/call-for-papers/qualitative-restudies",
+          "deadline": "2028-01-31"
+        }
+      ]
+    },
+    {
+      "site": "oxford",
+      "list": "https://academic.oup.com",
+      "read": "2026-12-31",
+      "calls": [
+        {
+          "venue": "cambridge-journal-of-economics",
+          "title": "Economics of the Arts, Culture and Creative Industries",
+          "url": "https://academic.oup.com/cje/pages/call-for-paper-economics-of-the-arts-culture-and-creative-industries",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "cambridge-journal-of-economics",
+          "title": "Law, Language, and the Politics of Economic Knowledge",
+          "url": "https://academic.oup.com/cje/pages/call-for-papers-law-language-and-the-politics-of-economic-knowledge",
+          "deadline": "2027-05-28"
+        },
+        {
+          "venue": "cambridge-journal-of-economics",
+          "title": "Seventy years of Edith Penrose's Theory of the Growth of the Firm: Firms, development and policy in a changing world economy",
+          "url": "https://academic.oup.com/cje/pages/seventy-years-of-edith-penrose-theory-of-the-growth-of-the-firm",
+          "deadline": "2027-07-31"
+        },
+        {
+          "venue": "dementia-and-geriatric-cognitive-disorders",
+          "title": "Multiple Roles for Tau in Dementia",
+          "url": "https://academic.oup.com/dem/pages/tau-in-dementia-cfp",
+          "deadline": "2027-06-30"
+        },
+        {
+          "venue": "journals-of-gerontology-b-psychological-sciences",
+          "title": "Understudied Topics in the Psychological Sciences of Alzheimer's Disease",
+          "url": "https://academic.oup.com/psychsocgerontology/pages/call-for-papers-understudied-topics-psychological-alzheimers",
+          "deadline": "2027-02-01"
+        },
+        {
+          "venue": "journals-of-gerontology-b-psychological-sciences",
+          "title": "Beyond Terminated Science: Lessons for Social Science Research on Aging",
+          "url": "https://academic.oup.com/psychsocgerontology/pages/call-for-papers-beyond-terminated-science",
+          "deadline": "2027-03-01"
+        },
+        {
+          "venue": "social-cognitive-and-affective-neuroscience",
+          "title": "The Contribution of Episodic Memory to Social Cognition",
+          "url": "https://academic.oup.com/scan/pages/call-for-papers-special-issue#episodic-memory",
+          "deadline": "2027-02-28",
+          "abstract": "2026-06-30"
+        },
+        {
+          "venue": "social-cognitive-and-affective-neuroscience",
+          "title": "Interoception in Social and Affective Processing: Brain-Body Mechanisms and Interpersonal Dynamics",
+          "url": "https://academic.oup.com/scan/pages/call-for-papers-special-issue",
+          "deadline": "2027-12-01"
+        },
+        {
+          "venue": "the-philosophical-quarterly",
+          "title": "Philosophy and Climate Change",
+          "url": "https://academic.oup.com/pq/pages/call-for-papers-philosophy-and-climate-change",
+          "deadline": "2027-06-30"
+        }
+      ]
+    },
+    {
+      "site": "cambridge",
+      "list": "https://www.cambridge.org/core/journals",
+      "read": "2026-12-31",
+      "calls": [
+        {
+          "venue": "business-ethics-quarterly",
+          "title": "Business Ethics, Illiberalism, and the New Democratic Order in the Digital Age",
+          "url": "https://www.cambridge.org/core/journals/business-ethics-quarterly/announcements/call-for-papers/business-ethics-illiberalism-and-the-new-democratic-order-in-the-digital-age",
+          "deadline": "2027-04-30"
+        },
+        {
+          "venue": "data-and-policy",
+          "title": "Transformative Governance in the Digital Age: Towards Sustainable Urban and Regional Futures",
+          "url": "https://www.cambridge.org/core/journals/data-and-policy/announcements/call-for-papers/transformative-governance-in-the-digital-age-towards-sustainable-urban-and-regional-futures",
+          "deadline": "2027-01-29"
+        },
+        {
+          "venue": "data-and-policy",
+          "title": "Governing Linked Data for Research and Public Policy",
+          "url": "https://www.cambridge.org/core/journals/data-and-policy/announcements/call-for-papers/governing-linked-data-for-research-and-public-policy",
+          "deadline": "2027-03-29",
+          "abstract": "2026-10-26"
+        },
+        {
+          "venue": "data-and-policy",
+          "title": "Literacy at a Time of AI",
+          "url": "https://www.cambridge.org/core/journals/data-and-policy/announcements/call-for-papers/literacy-at-a-time-of-ai",
+          "deadline": "2027-05-31",
+          "abstract": "2027-01-11"
+        },
+        {
+          "venue": "journal-of-child-language",
+          "title": "Special issue on language development in DHH children",
+          "url": "https://www.cambridge.org/core/journals/journal-of-child-language/announcements/call-for-papers/special-issue-on-language-development-in-dhh-children",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "psychological-medicine",
+          "title": "Artificial Intelligence in Mental Health: From Methods to Clinical Impact",
+          "url": "https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers/artificial-intelligence-in-mental-health-from-methods-to-clinical-impact",
+          "deadline": "2027-02-28"
+        },
+        {
+          "venue": "psychological-medicine",
+          "title": "Proteomic Insights for Psychiatry: Biomarkers, Mechanisms, and Clinical Translation",
+          "url": "https://www.cambridge.org/core/journals/psychological-medicine/announcements/call-for-papers/proteomic-insights-for-psychiatry-biomarkers-mechanisms-and-clinical-translation",
+          "deadline": "2027-02-28"
+        }
+      ]
+    },
+    {
+      "site": "apa",
+      "list": "https://www.apa.org/pubs/journals/resources/calls-for-papers",
+      "read": "2026-12-31",
+      "calls": [
+        {
+          "venue": "emotion",
+          "title": "Bridging the gap between emotion and clinical science",
+          "url": "https://www.apa.org/pubs/journals/emo/emotion-clinical-science",
+          "deadline": "2027-01-31",
+          "abstract": "2026-08-31"
+        },
+        {
+          "venue": "journal-of-experimental-psychology-learning-memory-and-cognition",
+          "title": "Conflict adaptation across single-task and multi-tasking paradigms",
+          "url": "https://www.apa.org/pubs/journals/xlm/conflict-adaptation",
+          "deadline": "2027-10-01"
+        },
+        {
+          "venue": "journal-of-personality-and-social-psychology",
+          "title": "Close Relationships in an Interdependent Social World (Interpersonal Relations and Group Processes)",
+          "url": "https://www.apa.org/pubs/journals/psp/close-relationships-social-world",
+          "deadline": "2027-01-31"
+        },
+        {
+          "venue": "journal-of-psychopathology-and-clinical-science",
+          "title": "Advancing scientific and clinical understanding of medical assistance in dying",
+          "url": "https://www.apa.org/pubs/journals/abn/understanding-medical-assistance-dying",
+          "deadline": "2027-03-01",
+          "abstract": "2026-09-01"
+        },
+        {
+          "venue": "professional-psychology-research-and-practice",
+          "title": "Special issue on the identity of clinical psychology",
+          "url": "https://www.apa.org/pubs/journals/pro/identity-clinical-psychology",
+          "deadline": "2027-05-15",
+          "abstract": "2026-12-18"
+        },
+        {
+          "venue": "psychological-methods",
+          "title": "Introducing Registered Reports at Psychological Methods",
+          "url": "https://www.apa.org/pubs/journals/met/introducing-registered-reports",
+          "deadline": "2027-04-01"
+        }
+      ]
+    }
+  ]
+}

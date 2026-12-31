@@ -9,7 +9,9 @@ linguistics). Conferences of medicine, the sciences, engineering, economics and
 computing come from three lists that people maintain by hand (2026-12-23):
 [CONFERENCE-LISTS.md](CONFERENCE-LISTS.md). The special issues of Springer
 journals that have an entry come from the publisher's own page for each journal
-(2026-12-31), and a few calls that no list has were read by hand
+(2026-12-31), those of Taylor & Francis from the publisher's one list for all its journals
+(2026-12-31), those of Elsevier, Wiley, Sage, Oxford, Cambridge and the APA from pages that were read by hand
+(`publisher-lists.json`, 2026-12-31), and a few calls that no list has were read by hand
 (`by-hand.json`). A call is here only when something shows who is behind it: the rule is under "What gets in".
 
 A call is not an entry. The journal or the recurring conference has an entry
@@ -32,8 +34,9 @@ this folder). When the venue behind a standalone call gets an entry later,
 `collect_calls.py --no-read` turns the call into an `entry-call`.
 
 **Special issues that somebody read on a journal's own pages are not in this folder**, except those
-of Springer journals: their page of open collections has one form for all, so the collector reads
-it again with every run, and what an entry says about the same call is then not shown a second time.
+of the publishers above. Their lists have one form for all journals and are read again as a whole, so
+what an entry says about the same call is then not shown a second time: the same title, or the same
+date and most of the words of the shorter title.
 For all other journals the entries record them, and `query_calls.py` cuts them into one item per call
 ([`cfp/official.py`](../../skills/journal-atlas/scripts/cfp/official.py)) each time
 it runs, with the fees, the length limit and the rule on text written with AI
@@ -48,6 +51,7 @@ cannot be cut without guessing is shown as the entry has it. Where a call asks f
 | `calls.json` | The calls, one record each. Written by `skills/journal-atlas/scripts/collect_calls.py`; never edited by hand. `as_of` is the date of the run that wrote it. |
 | `venue-candidates.json` | Journals and conference series that calls name and that have no entry, each with the calls and addresses it was read from, and for a journal what the ISSN spine holds under that name (`verification`). A list for the editors of the entries; nothing creates an entry from it. |
 | `sources.json` | One row per site: when it was last read, whether it let itself be read, how many calls its lists said they had and how many were read. |
+| `publisher-lists.json` | The open calls that six publishers list for journals with an entry, read by hand: five of the sites answer only a browser, and Cambridge has no common form for its calls. For each publisher the address of the list, the day it was read and the calls, with the entry (`venue`), the title, the address, the date the paper is due and, where there is one, the earlier date for an abstract or a proposal. A list is replaced as a whole when somebody reads it again; a call that is no longer in it has closed. Requests for guest editors ("call for special issue proposals") are left out, and so are calls without a date. Where two calls stand on one page, `#` and words of the title are added to the address of the second. |
 | `by-hand.json` | Calls that no list read here has, read by a person or an agent on the page in `url`. Edited by hand. Being in this file is no evidence: the rule under "What gets in" decides as for any other call. |
 | `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out (`remove`: on request, or because the listing asks for no contribution), a date read on the call's own page (`deadline`, for as long as the source gives `deadline_was`; with it `submit`, `extended`, `paper` for the date of the paper after an abstract, and `gives` where the page has a second date), two addresses that are one call (`same_call`), the ISSN of a journal whose name alone does not single it out (`venues`), a page of the host institution that announces the call (`host_page`, with the date it was `read`), a host of an institution that the registry does not give (`institution_hosts`). Edited by hand. |
 | `outcomes.json` | What becomes of the papers a conference accepts, for calls whose conference has no entry: one record per call, by its `id`, with the pages it was read on and the date. The lists do not say it, so a person or an agent reads the conference's own page. Edited by hand; `collect_calls.py --no-read` copies it into `calls.json` (`outcome`). An `id` belongs to one edition, so a record ends with it. |

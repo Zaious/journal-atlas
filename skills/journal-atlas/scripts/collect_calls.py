@@ -92,6 +92,7 @@ def read_sites(dataset: model.Dataset, names: list[str], fetcher: fetch.Fetcher,
         row["listings"] = count
         if fetcher.offline and fetcher.list_read:
             row["read"] = fetcher.list_read.isoformat()
+        row["read"] = report.pop("read", row["read"])  # a list that somebody read earlier says when
         if report:
             row["lists"] = report
         rows.append(row)

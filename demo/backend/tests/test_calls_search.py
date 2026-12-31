@@ -286,6 +286,16 @@ def test_without_a_choice_the_calls_by_label_stay_and_the_search_succeeds(monkey
     assert stage(evs, "screening")["calls"] == ["c1"]
 
 
+def test_the_found_calls_are_judged_in_groups_and_ranked_together(listed):
+    found = [("list", f"x{n}") for n in range(calls.MAX_JUDGED + 1)]
+    groups = calls.to_judge(found)
+    assert sorted(p for g in groups for p in g) == sorted(found) and [len(g) for g in groups] == [8, 8]
+    assert calls.to_judge(found[:-1]) == [found[:-1]] and calls.to_judge([]) == []
+    first, second = ({"calls": [{"number": 1, "fit": 3}, {"number": 2, "fit": 5}]}, {"calls": [{"number": 1, "fit": 5}, {"number": 3, "fit": 1}]})
+    assert calls.read_judged([first, second], groups, found, DAY) == [found[1], found[2], found[0]]
+    assert calls.read_judged([None, second], groups, found, DAY) == [found[1]]  # one answer is missing: the other still counts
+
+
 def test_only_the_wanted_kind_is_chosen(monkeypatch, listed):
     fits = {"Meeting 2": 5, "Gardens and healing": 5, "Care at night": 5}
     journals = chosen_event(recommend(monkeypatch, Chooser(fits, {**COMPLETE, "venue_type": "journals"})))
@@ -310,14 +320,15 @@ def test_what_the_visitor_wrote_and_the_titles_are_marked_as_data(listed):
 
 
 def test_the_choice_stays_cheap():
-    """Four lists of titles and a judge, all on the small model: under 80,000
-    characters and about 3,700 tokens of thinking and answers, 0.004 dollars at
-    list price, where a search costs about 0.08."""
+    """Four lists of titles and two judges, all on the small model, where a search
+    costs about 0.08 dollars. When the list outgrows this, run the test of the
+    choice again (docs/status/CALLS_2026-12-31.md) before the number is raised:
+    with a longer list the choice was less steady."""
     day = calls.today()
     parts = calls.parts(day)
     longest = max(calls.menu(day), key=lambda pick: len(calls.menu(day)[pick]))
     judged = calls.judge_prompt([longest] * calls.MAX_FOUND * (calls.PARTS + 1), "", day)
-    assert sum(len(calls.find_prompt(part, "", day)) for part in parts) + len(judged) < 80_000
+    assert sum(len(calls.find_prompt(part, "", day)) for part in parts) + len(judged) < 90_000
 
 
 def test_a_recommendation_carries_related_calls_apart_from_its_candidates(monkeypatch):
