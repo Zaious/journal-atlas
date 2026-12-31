@@ -2210,6 +2210,39 @@
       ]
     },
     {
+      "id": "springer-agfgediacj",
+      "title": "Entrepreneurship in the MENA Region",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "small-business-economics",
+      "venue_rule": "field",
+      "venue_name": "Small Business Economics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://link.springer.com/collections/agfgediacj",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "springer",
+          "role": "publisher",
+          "url": "https://link.springer.com/collections/agfgediacj",
+          "listing": "publication",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Small Business Economics"
+        }
+      ]
+    },
+    {
       "id": "springer-bhfdbaehbi",
       "title": "Rethinking the Explanatory Foundations of Sociological Theory: Mechanisms, Emergence, and Model-Based Reasoning",
       "kind": "special-issue",
@@ -11873,6 +11906,39 @@
       ]
     },
     {
+      "id": "springer-egdbefhiee",
+      "title": "Special Issue: Keeping Humans in the Loop in the AI-Driven Future of Information Security",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "information-systems-frontiers",
+      "venue_rule": "field",
+      "venue_name": "Information Systems Frontiers",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://link.springer.com/collections/egdbefhiee",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "springer",
+          "role": "publisher",
+          "url": "https://link.springer.com/collections/egdbefhiee",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Information Systems Frontiers"
+        }
+      ]
+    },
+    {
       "id": "taylor-francis-ai-language-education-multilingual-multicultural-perspectives",
       "title": "AI in language education: Multilingual and multicultural perspectives",
       "kind": "special-issue",
@@ -17746,6 +17812,39 @@
       ]
     },
     {
+      "id": "springer-hfgbffihjb",
+      "title": "Special Issue: Artificial Intelligence, Affective Computing and Video Analytics for Intelligent Information Systems",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "information-systems-frontiers",
+      "venue_rule": "field",
+      "venue_name": "Information Systems Frontiers",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://link.springer.com/collections/hfgbffihjb",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "springer",
+          "role": "publisher",
+          "url": "https://link.springer.com/collections/hfgbffihjb",
+          "listing": "publication",
+          "deadline": "2027-01-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Information Systems Frontiers"
+        }
+      ]
+    },
+    {
       "id": "apa-journal-of-personality-and-social-psychology-close-relationships-social-world",
       "title": "Close Relationships in an Interdependent Social World (Interpersonal Relations and Group Processes)",
       "kind": "special-issue",
@@ -18533,6 +18632,39 @@
       ]
     },
     {
+      "id": "elsevier-330085",
+      "title": "Studies of Auditing “On-the-Ground” in the Majority World",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "critical-perspectives-on-accounting",
+      "venue_rule": "field",
+      "venue_name": "Critical Perspectives on Accounting",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/330085/studies-of-auditing-on-the-ground-in-the-majority-world",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/330085/studies-of-auditing-on-the-ground-in-the-majority-world",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Critical Perspectives on Accounting"
+        }
+      ]
+    },
+    {
       "id": "elsevier-331903",
       "title": "Hype Studies: A Research Agenda for Organizing in Digital Futures",
       "kind": "special-issue",
@@ -18661,6 +18793,72 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Labour Economics"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-337792",
+      "title": "Accounting and Public Policy in a Contested World",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-accounting-and-public-policy",
+      "venue_rule": "field",
+      "venue_name": "Journal of Accounting and Public Policy",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/337792/accounting-and-public-policy-in-a-contested-world",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/337792/accounting-and-public-policy-in-a-contested-world",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Journal of Accounting and Public Policy"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-337965",
+      "title": "The Future of Forecasting: Bridging Theory and Practice",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "international-journal-of-forecasting",
+      "venue_rule": "field",
+      "venue_name": "International Journal of Forecasting",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/337965/the-future-of-forecasting-bridging-theory-and-practice-a-special-issue-in-celebration-of-rob-j-hyndmans-60th-birthday",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/337965/the-future-of-forecasting-bridging-theory-and-practice-a-special-issue-in-celebration-of-rob-j-hyndmans-60th-birthday",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "International Journal of Forecasting"
         }
       ]
     },
@@ -26366,6 +26564,39 @@
       ]
     },
     {
+      "id": "elsevier-337339",
+      "title": "Reframing Sufficiency: North, South, and the Politics of Enoughness",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "ecological-economics",
+      "venue_rule": "field",
+      "venue_name": "Ecological Economics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-15",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/337339/reframing-sufficiency-north-south-and-the-politics-of-enoughness",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/337339/reframing-sufficiency-north-south-and-the-politics-of-enoughness",
+          "listing": "publication",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Ecological Economics"
+        }
+      ]
+    },
+    {
       "id": "hci-deadlines-conferences-icsr-2027",
       "title": "ICSR 2027",
       "kind": "conference",
@@ -27028,6 +27259,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Information Polity"
+        }
+      ]
+    },
+    {
+      "id": "springer-baegbehdda",
+      "title": "Special Issue: Digital Technologies for Combating Unethical Labour Practices and Promoting Human Rights",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "information-systems-frontiers",
+      "venue_rule": "field",
+      "venue_name": "Information Systems Frontiers",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-15",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://link.springer.com/collections/baegbehdda",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "springer",
+          "role": "publisher",
+          "url": "https://link.springer.com/collections/baegbehdda",
+          "listing": "publication",
+          "deadline": "2027-02-15",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Information Systems Frontiers"
         }
       ]
     },
@@ -30542,6 +30806,39 @@
       ]
     },
     {
+      "id": "springer-hdbgecbgfg",
+      "title": "Special Issue: From Adoption to Impact: Post-Adoption, Value Realization, and Societal Transformation of ICT and AI",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "information-systems-frontiers",
+      "venue_rule": "field",
+      "venue_name": "Information Systems Frontiers",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-28",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://link.springer.com/collections/hdbgecbgfg",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "springer",
+          "role": "publisher",
+          "url": "https://link.springer.com/collections/hdbgecbgfg",
+          "listing": "publication",
+          "deadline": "2027-02-28",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Information Systems Frontiers"
+        }
+      ]
+    },
+    {
       "id": "springer-hfccagjjec",
       "title": "Who Is Answerable? Responsibility and Rights in AI-Driven Cybercrime Investigation",
       "kind": "special-issue",
@@ -31390,6 +31687,39 @@
           "deadline": "2027-03-01",
           "first_seen": "2026-12-23",
           "read": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-331499",
+      "title": "Carbon Accounting, Reporting and Sustainability",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-accounting-and-public-policy",
+      "venue_rule": "field",
+      "venue_name": "Journal of Accounting and Public Policy",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-01",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/331499/carbon-accounting-reporting-and-sustainability",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/331499/carbon-accounting-reporting-and-sustainability",
+          "listing": "publication",
+          "deadline": "2027-03-01",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Journal of Accounting and Public Policy"
         }
       ]
     },
@@ -36429,6 +36759,39 @@
       ]
     },
     {
+      "id": "elsevier-329984",
+      "title": "The New Dynamics of International Finance and Trade: Geoeconomics, Supply Chains, and the Future of Global Integration",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-international-money-and-finance",
+      "venue_rule": "field",
+      "venue_name": "Journal of International Money and Finance",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/329984/special-issue-on-the-new-dynamics-of-international-finance-and-trade-geoeconomics-supply-chains-and-the-future-of-global-integration",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/329984/special-issue-on-the-new-dynamics-of-international-finance-and-trade-geoeconomics-supply-chains-and-the-future-of-global-integration",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Journal of International Money and Finance"
+        }
+      ]
+    },
+    {
       "id": "elsevier-332020",
       "title": "Explainable AI and Network Science for Social Systems and Collective Intelligence",
       "kind": "special-issue",
@@ -36491,6 +36854,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Annals of Tourism Research"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-335554",
+      "title": "Trade Wars, Geopolitical Fragmentation and Repercussions for International Financial and Monetary Stability",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-international-money-and-finance",
+      "venue_rule": "field",
+      "venue_name": "Journal of International Money and Finance",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/335554/trade-wars-geopolitical-fragmentation-and-repercussions-for-international-financial-and-monetary-stability",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/335554/trade-wars-geopolitical-fragmentation-and-repercussions-for-international-financial-and-monetary-stability",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Journal of International Money and Finance"
         }
       ]
     },
@@ -45169,6 +45565,39 @@
       ]
     },
     {
+      "id": "springer-hjgffajabd",
+      "title": "Special Issue: Artificial Intelligence Adoption, Governance and Innovation for Responsible Futures",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "information-systems-frontiers",
+      "venue_rule": "field",
+      "venue_name": "Information Systems Frontiers",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-08-15",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://link.springer.com/collections/hjgffajabd",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "springer",
+          "role": "publisher",
+          "url": "https://link.springer.com/collections/hjgffajabd",
+          "listing": "publication",
+          "deadline": "2027-08-15",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Information Systems Frontiers"
+        }
+      ]
+    },
+    {
       "id": "springer-fdidcicfhh",
       "title": "Multimodal Agentic AI for Human–Computer Interaction",
       "kind": "special-issue",
@@ -45450,6 +45879,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Information Processing & Management"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-336640",
+      "title": "From Growth Addiction to Sustainable Wellbeing: Understanding Societal Traps, Lock-ins, and Barriers to Progress",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "ecological-economics",
+      "venue_rule": "field",
+      "venue_name": "Ecological Economics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-08-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/336640/from-growth-addiction-to-sustainable-wellbeing-understanding-societal-traps-lock-ins-and-barriers-to-progress",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/336640/from-growth-addiction-to-sustainable-wellbeing-understanding-societal-traps-lock-ins-and-barriers-to-progress",
+          "listing": "publication",
+          "deadline": "2027-08-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Ecological Economics"
         }
       ]
     },
@@ -46003,6 +46465,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "System"
+        }
+      ]
+    },
+    {
+      "id": "springer-ffhgdbhbad",
+      "title": "Special Issue: Advancing towards a Responsible and Resilient Digital Future",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "information-systems-frontiers",
+      "venue_rule": "field",
+      "venue_name": "Information Systems Frontiers",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-09-15",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://link.springer.com/collections/ffhgdbhbad",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "springer",
+          "role": "publisher",
+          "url": "https://link.springer.com/collections/ffhgdbhbad",
+          "listing": "publication",
+          "deadline": "2027-09-15",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Information Systems Frontiers"
         }
       ]
     },

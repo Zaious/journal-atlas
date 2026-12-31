@@ -97,11 +97,11 @@
       "read": "2026-12-31",
       "status": "read",
       "name": "ScienceDirect (Elsevier)",
-      "listings": 86,
+      "listings": 94,
       "lists": {
         "calls": {
-          "listed": 86,
-          "read": 86,
+          "listed": 94,
+          "read": 94,
           "pages_not_read": 0
         }
       }
@@ -210,13 +210,13 @@
       "read": "2026-12-31",
       "status": "read",
       "name": "Springer Nature Link",
-      "listings": 187,
+      "listings": 194,
       "lists": {
         "collections": {
-          "listed": 244,
-          "read": 187,
+          "listed": 272,
+          "read": 194,
           "pages_not_read": 0,
-          "no_closing_date": 56
+          "no_closing_date": 77
         }
       }
     },
