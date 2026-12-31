@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(pending)* |
 | **Articles per year (approx.)** | 353 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | On 2026-12-19 the page listed 10 open calls: Generative AI for Vulnerable and Underserved Populations (30 June 2027); Data Elements and Data-intelligence Empowerment (31 December 2026); Academic Search and Learning with GenAI: New Agency, New Behavior, and New Ecology (31 December 2026); FIRM: Foundation-model Integrity and Ranking Methods in the LLM Era (31 December 2026); From Posts to Dialogues: Conversational and Contextual AI for Mental Health (31 December 2026); Data-centric AI for Social Science (31 December 2026); Human Reasoning and Large Language Models: Alignments and Divergences (31 December 2026); Trustworthy Content Governance and Safe Generative AI in the Age of Large Language Models (31 December 2026); Multilingual and Multimodal Solutions for Low Resource, Indigenous, Endangered Languages and Dialects (31 August 2027); Explainable AI and Network Science for Social Systems and Collective Intelligence (31 March 2027) ([source](https://www.sciencedirect.com/journal/information-processing-and-management/about/call-for-papers), read 2026-12-19) |
+| **Special issues?** | 3 open calls: Explainable AI and Network Science for Social Systems and Collective Intelligence (31 March 2027); Generative AI for Vulnerable and Underserved Populations (30 June 2027); Multilingual and Multimodal Solutions for Low Resource, Indigenous, Endangered Languages and Dialects (31 August 2027) ([source](https://www.sciencedirect.com/journal/information-processing-and-management/about/call-for-papers), read 2026-12-31). Special issues of the journal's own conference take papers of its participants only ([source](https://www.sciencedirect.com/special-issue/337409/trustworthy-content-governance-and-safe-generative-ai-in-the-age-of-large-language-models), read 2026-12-31) |
 
 ---
 
@@ -240,3 +240,4 @@
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length; preprint rule. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources. | @Zaious (AI-assisted) |
+| 2026-12-31 | Open calls: seven of the ten given before are for participants of the journal's conference only, as their own pages say, and are no longer listed. | @Zaious (AI-assisted) |

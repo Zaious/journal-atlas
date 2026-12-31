@@ -239,7 +239,8 @@ def find_entries(query: dict, day: str | None = None) -> list[dict]:
 # its theme, so the list is read in PARTS at once, each with a few to name. The
 # calls whose title has a word that the paper keeps using are added. Then the
 # model judges those few one by one, at most MAX_JUDGED in one answer: with all
-# of them in one it marks lower and less steadily (docs/status/CALLS_2026-12-31.md).
+# of them in one it marks lower and less steadily. It judges them twice, as one
+# judgment can be a point off (docs/status/CALLS_2026-12-31.md).
 
 FIND_SCHEMA = {
     "type": "object",
@@ -338,22 +339,36 @@ def _special_issues(day: str) -> frozenset[Pick]:
 
 
 def to_judge(found: list[Pick]) -> list[list[Pick]]:
-    """The calls that were found, in groups of at most MAX_JUDGED, dealt out like cards."""
+    """The calls that were found, in groups of at most MAX_JUDGED, dealt out like
+    cards; then all of them again from the last to the first, in groups that
+    are cut and not dealt, so that each is judged twice and among others."""
     groups = -(-len(found) // MAX_JUDGED)
-    return [found[n::groups] for n in range(groups)]
+    size = -(-len(found) // max(groups, 1))
+    back = found[::-1]
+    return [found[n::groups] for n in range(groups)] + [back[n * size:(n + 1) * size] for n in range(groups)]
 
 
 def read_judged(answers: list, groups: list[list[Pick]], found: list[Pick], day: str) -> list[Pick]:
-    """The calls that fit, best first; of those that fit alike, in the order in
-    which they were found. A group without an answer is left out."""
-    fit: dict[Pick, int] = {}
+    """The calls that fit, best first, by the mean of their judgments; half a point
+    below the least fit is let in, as one of two judgments then said yes. Of those
+    that fit alike a special issue comes before a meeting of the whole field, and
+    then the order in which they were found. A meeting that is only of the field
+    fills up the first MAX_RELATED places and adds none. A group without an answer
+    is left out."""
+    given: dict[Pick, list[int]] = {}
     for raw, picks in zip(answers, groups):
         rows = raw.get("calls") if isinstance(raw, dict) else None
+        once: dict[Pick, int] = {}
         for row in rows if isinstance(rows, list) else []:
             if isinstance(row, dict) and type(row.get("number")) is int and type(row.get("fit")) is int and 0 < row["number"] <= len(picks):
-                fit.setdefault(picks[row["number"] - 1], row["fit"])
-    fits = [p for p in found if p in fit and fit[p] >= FITS["theme" if p in _special_issues(day) else "field"]]
-    return sorted(fits, key=lambda p: -fit[p])[:MAX_PICKED]
+                once.setdefault(picks[row["number"] - 1], row["fit"])
+        for pick, fit in once.items():
+            given.setdefault(pick, []).append(fit)
+    mean = {p: sum(fits) / len(fits) for p, fits in given.items()}
+    themed = _special_issues(day)
+    fits = sorted((p for p in found if p in mean and mean[p] >= FITS["theme" if p in themed else "field"] - 0.5),
+                  key=lambda p: (-mean[p], p not in themed))[:MAX_PICKED]
+    return [p for n, p in enumerate(fits) if n < MAX_RELATED or mean[p] >= FITS["theme"] - 0.5]
 
 
 def of_kind(picked: list[Pick], venue_type: str | None) -> list[Pick]:
@@ -385,7 +400,7 @@ def related_entries(slugs: list[str], day: str | None = None, picked: list[Pick]
     entries of the recommended venues record, in their order."""
     recorded = _all_entry_calls(day or today())
     chosen = [id_ for kind, id_ in picked if kind == "entry"]
-    out = sorted((c for c in recorded if chosen and c["id"] in chosen), key=lambda c: chosen.index(c["id"]))[:MAX_RELATED]
+    out = sorted((c for c in recorded if chosen and c["id"] in chosen), key=lambda c: chosen.index(c["id"]))
     by_slug: dict[str, dict] = {}
     for c in recorded:
         by_slug.setdefault(c["entry"], c)
@@ -395,19 +410,20 @@ def related_entries(slugs: list[str], day: str | None = None, picked: list[Pick]
 
 def related(labels: list[str], slugs: list[str], venue_type: str | None = None,
             day: str | None = None, calls: list[dict] | None = None, picked: list[Pick] = ()) -> list[str]:
-    """A few open calls to show under a recommendation: those that were chosen for
+    """A few open calls to show under a recommendation: all that were chosen for
     the paper, then those of the recommended venues. Only when none was chosen,
     those that share a subject label. A journal that only OpenAlex lists is left
     to the full list, which says so."""
     chosen = {id_: n for n, (kind, id_) in enumerate(picked) if kind == "list"}
     labels = [] if picked else labels
-    rows = []
+    rows, shown = [], 0
     for call in still_open(CALLS if calls is None else calls, day):
         of_venue = call.get("venue") in slugs if call.get("venue") else False
         journal = call["kind"] in KINDS["journal"]
         if (venue_type == "journals" and not journal) or (venue_type == "conferences" and journal):
             continue
         fit = _fit(call, labels, [])
+        shown += call["id"] in chosen
         if call["id"] in chosen or of_venue or (fit and not only_openalex(call)):
             rows.append((chosen.get(call["id"], len(chosen)), not of_venue, call.get("submit") == "late", -fit, call["deadline"], call["id"]))
-    return [row[-1] for row in sorted(rows)[:MAX_RELATED]]
+    return [row[-1] for row in sorted(rows)[:max(MAX_RELATED, shown)]]

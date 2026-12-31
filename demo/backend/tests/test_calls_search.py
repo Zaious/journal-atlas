@@ -286,14 +286,49 @@ def test_without_a_choice_the_calls_by_label_stay_and_the_search_succeeds(monkey
     assert stage(evs, "screening")["calls"] == ["c1"]
 
 
-def test_the_found_calls_are_judged_in_groups_and_ranked_together(listed):
+def test_the_found_calls_are_judged_twice_in_groups_and_ranked_together(listed):
     found = [("list", f"x{n}") for n in range(calls.MAX_JUDGED + 1)]
     groups = calls.to_judge(found)
-    assert sorted(p for g in groups for p in g) == sorted(found) and [len(g) for g in groups] == [8, 8]
-    assert calls.to_judge(found[:-1]) == [found[:-1]] and calls.to_judge([]) == []
+    assert [len(g) for g in groups] == [8, 8, 8, 8]
+    assert sorted(p for g in groups[:2] for p in g) == sorted(p for g in groups[2:] for p in g) == sorted(found)
+    assert not {frozenset(g) for g in groups[:2]} & {frozenset(g) for g in groups[2:]}  # among others the second time
+    assert calls.to_judge(found[:-1]) == [found[:-1], found[-2::-1]] and calls.to_judge([]) == []
     first, second = ({"calls": [{"number": 1, "fit": 3}, {"number": 2, "fit": 5}]}, {"calls": [{"number": 1, "fit": 5}, {"number": 3, "fit": 1}]})
-    assert calls.read_judged([first, second], groups, found, DAY) == [found[1], found[2], found[0]]
-    assert calls.read_judged([None, second], groups, found, DAY) == [found[1]]  # one answer is missing: the other still counts
+    assert calls.read_judged([first, second, None, None], groups, found, DAY) == [found[1], found[2], found[0]]
+    assert calls.read_judged([None, second, None, None], groups, found, DAY) == [found[1]]  # an answer is missing: the others still count
+
+
+def judged(day, *fits):
+    """What is kept of calls that got these two judgments each, in the order found."""
+    found = [pick for pick, _ in fits]
+    answers = [{"calls": [{"number": n, "fit": both[k]} for n, (_, both) in enumerate(fits, 1)]} for k in (0, 1)]
+    return calls.read_judged(answers, [found, found], found, day)
+
+
+def test_one_low_judgment_of_two_does_not_drop_a_call(listed):
+    theme, meeting, other = ("list", "theme"), ("list", "c1"), ("list", "c2")
+    assert judged(DAY, (theme, (3, 4))) == [theme] and judged(DAY, (theme, (4, 3))) == [theme]
+    assert judged(DAY, (theme, (3, 3))) == []
+    assert judged(DAY, (meeting, (2, 3)), (other, (2, 2))) == [meeting]
+
+
+def test_of_calls_that_fit_alike_the_special_issue_comes_first(listed):
+    theme, meeting, other = ("list", "theme"), ("list", "c1"), ("list", "c2")
+    assert judged(DAY, (meeting, (4, 4)), (theme, (4, 4)), (other, (5, 4))) == [other, theme, meeting]
+
+
+def test_a_meeting_of_the_field_only_fills_up_the_first_places(listed):
+    meetings = [("list", f"m{n}") for n in range(12)]
+    assert len(judged(DAY, *((m, (3, 3)) for m in meetings))) == calls.MAX_RELATED
+    assert judged(DAY, *((m, (3, 3)) for m in meetings[:6]), *((m, (4, 4)) for m in meetings[6:])) == meetings[6:]
+    assert len(judged(DAY, *((m, (4, 4)) for m in meetings))) == calls.MAX_PICKED
+
+
+def test_every_call_that_was_chosen_is_shown():
+    rows = [call(f"m{n}", "2999-01-01") for n in range(9)]
+    picked = [("list", f"m{n}") for n in (7, 1, 5, 3, 0, 8, 2)]
+    assert calls.related([], [], day=DAY, calls=rows, picked=picked) == [id_ for _, id_ in picked]
+    assert calls.related([], [], day=DAY, calls=rows, picked=picked[:2]) == ["m7", "m1"]
 
 
 def test_only_the_wanted_kind_is_chosen(monkeypatch, listed):
@@ -310,7 +345,7 @@ def test_a_word_the_paper_keeps_using_brings_the_call_to_the_judge(monkeypatch, 
     assert calls.sharing_a_word("One garden.", DAY) == []
     provider = Chooser({})
     recommend(monkeypatch, provider, text)
-    assert len(provider.prompts) == calls.PARTS + 1 and "Gardens and healing" in provider.prompts[-1]
+    assert len(provider.prompts) == calls.PARTS + 2 and all("Gardens and healing" in p for p in provider.prompts[-2:])
 
 
 def test_what_the_visitor_wrote_and_the_titles_are_marked_as_data(listed):
@@ -320,15 +355,15 @@ def test_what_the_visitor_wrote_and_the_titles_are_marked_as_data(listed):
 
 
 def test_the_choice_stays_cheap():
-    """Four lists of titles and two judges, all on the small model, where a search
+    """Four lists of titles and the judges, all on the small model, where a search
     costs about 0.08 dollars. When the list outgrows this, run the test of the
     choice again (docs/status/CALLS_2026-12-31.md) before the number is raised:
     with a longer list the choice was less steady."""
     day = calls.today()
     parts = calls.parts(day)
     longest = max(calls.menu(day), key=lambda pick: len(calls.menu(day)[pick]))
-    judged = calls.judge_prompt([longest] * calls.MAX_FOUND * (calls.PARTS + 1), "", day)
-    assert sum(len(calls.find_prompt(part, "", day)) for part in parts) + len(judged) < 90_000
+    judged = [calls.judge_prompt(group, "", day) for group in calls.to_judge([longest] * calls.MAX_FOUND * (calls.PARTS + 1))]
+    assert sum(len(calls.find_prompt(part, "", day)) for part in parts) + sum(map(len, judged)) < 100_000
 
 
 def test_a_recommendation_carries_related_calls_apart_from_its_candidates(monkeypatch):

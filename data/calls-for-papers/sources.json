@@ -97,11 +97,11 @@
       "read": "2026-12-31",
       "status": "read",
       "name": "ScienceDirect (Elsevier)",
-      "listings": 77,
+      "listings": 63,
       "lists": {
         "calls": {
-          "listed": 77,
-          "read": 77,
+          "listed": 63,
+          "read": 63,
           "pages_not_read": 0
         }
       }
@@ -241,16 +241,16 @@
       "site": "upenn",
       "role": "aggregator",
       "home": "https://call-for-papers.sas.upenn.edu",
-      "read": "2026-12-23",
+      "read": "2026-12-31",
       "status": "read",
       "name": "UPenn CFP",
-      "listings": 501,
+      "listings": 528,
       "lists": {
         "all": {
           "listed": null,
-          "read": 509,
+          "read": 536,
           "set_aside": 8,
-          "pages_not_read": 45
+          "pages_not_read": 0
         }
       }
     },
@@ -258,7 +258,7 @@
       "site": "venue-radar",
       "role": "aggregator",
       "home": "https://gon-uri.github.io/venue-radar/",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "status": "read",
       "name": "Venue Radar",
       "licence": {

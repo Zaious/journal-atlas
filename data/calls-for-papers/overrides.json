@@ -530,6 +530,157 @@
       "why": "Calls for people to answer a survey, not for papers."
     },
     {
+      "url": "https://call-for-papers.sas.upenn.edu/node/111328",
+      "remove": true,
+      "why": "Read on 2026-12-31: the journal invites papers on any subject of its field and publishes them as they are ready. The closing date, 31 December 2029, only fills the field."
+    },
+    {
+      "url": "https://callforpapers.taylorandfrancis.com/special_issues/language-and-literacy-in-refugee-education-an-asia-pacific-perspective/",
+      "deadline": "2027-05-30",
+      "deadline_was": "2027-01-05",
+      "submit": "paper",
+      "why": "Read on the call's own page on 2026-12-31: abstracts are asked for by 5 January 2027, and a paper may be submitted by 30 May 2027 without one."
+    },
+    {
+      "url": "https://callforpapers.taylorandfrancis.com/special_issues/values-in-economic-models/",
+      "deadline": "2027-01-31",
+      "deadline_was": "2027-06-30",
+      "submit": "abstract",
+      "paper": "2027-06-30",
+      "why": "Read on the call's own page on 2026-12-31: papers are invited from extended abstracts, which are due on 31 January 2027. The publisher's field has the date of the papers."
+    },
+    {
+      "url": "https://link.springer.com/collections/gbjhigaibf",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: abstracts were due on 1 June 2026."
+    },
+    {
+      "url": "https://link.springer.com/collections/hdedhihhde",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are taken from accepted abstracts, which were due on 1 September 2026."
+    },
+    {
+      "url": "https://link.springer.com/collections/diajdeeeig",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are taken from selected abstracts, which were due at the end of September 2026."
+    },
+    {
+      "url": "https://link.springer.com/collections/ihheiihfbe",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only authors selected in a review of abstracts, which is over, may submit."
+    },
+    {
+      "url": "https://link.springer.com/collections/cdaacabgef",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are taken from selected abstracts, which were due on 15 December 2026."
+    },
+    {
+      "url": "https://link.springer.com/collections/jcgbccagdb",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are taken from accepted abstracts, which were due on 15 October 2026."
+    },
+    {
+      "url": "https://link.springer.com/collections/cfdidjfgfc",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: an invitation-only collection."
+    },
+    {
+      "url": "https://link.springer.com/collections/hdafbdihdj",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: submission is by invitation only."
+    },
+    {
+      "url": "https://link.springer.com/collections/bddbbehaba",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: extended papers of one conference, by invitation of its program committee."
+    },
+    {
+      "url": "https://link.springer.com/collections/fchchaddcf",
+      "deadline": "2027-03-01",
+      "deadline_was": "2028-03-01",
+      "gives": "2027-05-01",
+      "submit": "abstract",
+      "paper": "2027-10-01",
+      "why": "Read on the call's own page on 2026-12-31: it gives two dates for abstracts, 1 March and 1 May 2027; the earlier is used. Papers are due on 1 October 2027. The field has the date of the revised papers."
+    },
+    {
+      "url": "https://link.springer.com/collections/hjciffabjb",
+      "deadline": "2027-03-28",
+      "deadline_was": "2027-03-28",
+      "submit": "abstract",
+      "why": "Read on the call's own page on 2026-12-31: an abstract comes first and authors are invited from it. No separate date is given for it."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/329873/special-issue-in-honor-of-elisabeth-sadoulet",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only papers whose extended abstract went to a conference by 15 March 2026 are considered."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/331717/mental-health-and-well-being-in-an-era-of-geopolitical-instability-protective-factors-and-determinants-of-psychological-resilience",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are taken from selected proposals, which were due on 30 May 2026."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/337641/child-maltreatment-in-religious-contexts-novel-findings-on-child-sexual-abuse-and-beyond",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are taken from selected abstracts, which were due on 30 October 2026."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/339745/call-for-papers-real-world-data-for-comparative-effectiveness-in-health-technology-assessment",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are invited from abstracts, which were due on 30 November 2026."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/334184/assessing-ai-assisted-academic-writing-rethinking-constructs-and-practices-in-eap",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are invited from abstracts, which were due on 1 August 2026."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/334252/exploring-information-as-potentiality-methods-approaches-implications",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: papers are invited from extended abstracts, which were due on 15 August 2026."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/328857/special-issue-from-international-seminar-on-trade-isot-2026",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only papers of the International Seminar on Trade 2026 may be submitted."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/337409/trustworthy-content-governance-and-safe-generative-ai-in-the-age-of-large-language-models",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only participants of the journal's conference of 2026 may submit."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/337537/human-reasoning-and-large-language-models-alignments-and-divergences",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only participants of the journal's conference of 2026 may submit."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/337979/data-centric-ai-for-social-science",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only participants of the journal's conference of 2026 may submit."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/337985/from-posts-to-dialogues-conversational-and-contextual-ai-for-mental-health",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only participants of the journal's conference of 2026 may submit."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/338285/firm-foundation-model-integrity-and-ranking-methods-in-the-llm-era",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only participants of the journal's conference of 2026 may submit."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/338378/academic-search-and-learning-with-genai-new-agency-new-behavior-and-new-ecology",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only participants of the journal's conference of 2026 may submit."
+    },
+    {
+      "url": "https://www.sciencedirect.com/special-issue/338472/data-elements-and-data-intelligence-empowerment",
+      "remove": true,
+      "why": "Read on the call's own page on 2026-12-31: only participants of the journal's conference of 2026 may submit."
+    },
+    {
       "url": "https://call-for-papers.sas.upenn.edu/node/110252",
       "kind": "conference",
       "why": "The LINGUIST List gives the days and the place of the event."

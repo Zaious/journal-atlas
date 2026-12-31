@@ -58,7 +58,7 @@
 |--------|--------|
 | **Schedule** | 4 issues a year ([source](https://link.springer.com/journal/42321), read 2026-12-22) |
 | **Articles per year (approx.)** | About 27 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4210177033,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
-| **Special issues?** | Open: "AI-Enhanced Differentiated Instruction for ELT", deadline 30 January 2027; "SDG 4 Quality Education Collection", deadline 1 January 2030 ([source](https://link.springer.com/journal/42321), read 2026-12-22) |
+| **Special issues?** | 1 open call: SDG 4 Quality Education Collection (1 January 2030) ([source](https://link.springer.com/journal/42321), read 2026-12-22). Another, on AI-enhanced differentiated instruction, takes papers from abstracts that were due in September 2026 ([source](https://link.springer.com/collections/diajdeeeig), read 2026-12-31) |
 
 ---
 
@@ -230,3 +230,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the 2021–2025 topic counts were filled from OpenAlex on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2026-12-31 | Open calls: one whose abstracts were due in September 2026 is no longer given as open. | @Zaious (AI-assisted) |
