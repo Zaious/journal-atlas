@@ -844,6 +844,21 @@ def test_the_strategic_part_raises_a_score_by_a_little_and_lowers_it_freely():
     assert total(100, not_recommended_for="Older adults") < total(100) - 5
 
 
+def test_a_method_cannot_make_up_for_the_subject():
+    """A rated method took a venue with hardly any articles on the topic past
+    the specialists, most of which have no rating."""
+    paper = fit_score.Paper(topics=["Older adults"], methodology="survey")
+
+    def total(count, **extra):
+        table = {"topics": [("Older adults", count), ("Bioethics", 200 - count)], **extra}
+        return fit_score.compute_score(paper, table, fit_score.DEFAULT_WEIGHTS)[0]
+
+    for count in (1, 3, 5, 20, 100):
+        assert 0 < total(count, methodology_scores={"survey": 5}) - total(count) <= fit_score.BESIDE_TOPIC_GAIN
+    assert total(1, methodology_scores={"survey": 5}) < total(20)
+    assert total(100, methodology_scores={"survey": 0}) < total(100) - 5  # a method that is not wanted lowers freely
+
+
 def test_an_automated_rating_of_a_method_is_weak_support():
     """The keyword count behind it can show that a method is rare, not that it
     is welcome; its 3 took a venue from 12 to 34 until 2026-12-30."""
@@ -863,7 +878,7 @@ def test_an_automated_rating_of_a_method_is_weak_support():
         return fit_score.compute_score(paper, journal, fit_score.DEFAULT_WEIGHTS)[0]
 
     unrated = total("archival research")
-    assert unrated < total("qualitative interviews") <= unrated + fit_score.WEAK_SUPPORT_GAIN < total("survey")
+    assert unrated < total("qualitative interviews") <= unrated + fit_score.WEAK_SUPPORT_GAIN <= total("survey")
     assert total("autoethnography") < unrated
 
 

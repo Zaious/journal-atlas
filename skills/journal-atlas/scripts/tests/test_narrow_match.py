@@ -49,6 +49,17 @@ def test_of_two_topics_only_a_broad_or_thin_one_does_not_carry_a_venue(listed_by
     assert ranks == [0, 0, 1 if minor else 0]
 
 
+def test_of_four_topics_a_little_commoner_one_is_not_broad():
+    """Labour Economics came last for a paper on the minimum wage: its one topic
+    had 17% of the rarity of four, where an even share is 25%."""
+    paper = fit_score.Paper(topics=["Labor", "Gender", "Poverty", "Theory"])
+    fit_score.expand_topics(paper, corpus_of(Labor=44, Gender=4, Poverty=12, Theory=1, Other=976), WORDS)
+    assert paper.minor_topics == [] and fit_score.narrow_match(paper, venue("Labor")) == 1
+    paper = fit_score.Paper(topics=["Women", "Labor", "Gender", "Theory"])
+    fit_score.expand_topics(paper, corpus_of(Women=300, Labor=44, Gender=4, Theory=1, Other=688), WORDS)
+    assert paper.minor_topics == ["Women"] and fit_score.narrow_match(paper, venue("Women")) == 2
+
+
 def test_one_topic_changes_nothing():
     paper = fit_score.Paper(topics=["trust"])
     fit_score.expand_topics(paper, corpus_of(Trust=1, Other=99), WORDS)
