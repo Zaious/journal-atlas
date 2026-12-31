@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | None found: the journal's instructions and ethics page do not mention AI ([source 1](https://www.journals.uchicago.edu/journals/jpe/instruct); [source 2](https://www.journals.uchicago.edu/journals/jpe/ethics), read 2027-01-01) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI statement was seen in the journal's instructions or on its ethics page ([source 1](https://www.journals.uchicago.edu/journals/jpe/instruct); [source 2](https://www.journals.uchicago.edu/journals/jpe/ethics), read 2026-12-22). Publisher-wide (University of Chicago Press), as quoted on another of its journals' pages: its view of authorship prohibits using AI tools "to perform core authorial functions such as writing or rewriting text and generating arguments"; under it, AI must not generate text ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22) |
-| **Source URL** | *(pending)* |
+| **Summary** | The journal's instructions and ethics page do not mention AI ([source 1](https://www.journals.uchicago.edu/journals/jpe/instruct); [source 2](https://www.journals.uchicago.edu/journals/jpe/ethics), read 2027-01-01). The publisher's AI guidelines are about its books and send journal authors to each journal's own ([source](https://press.uchicago.edu/resource/ai_guidelines.html), read 2027-01-01) |
+| **Source URL** | https://press.uchicago.edu/resource/ai_guidelines.html |
 
 ### Preprint Policy
 
@@ -203,7 +203,6 @@
 
 ### Hard Blockers
 
-- AI tools used to write or rewrite text or to generate arguments: publisher-wide rule of the University of Chicago Press ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22)
 - A paper that cannot meet the data and code policy must ask for an exemption at first submission; later requests are not considered ([source](https://www.journals.uchicago.edu/journals/jpe/datapolicy), read 2026-12-22)
 - Comments must come with the correspondence with the original authors ([source](https://www.journals.uchicago.edu/journals/jpe/instruct), read 2026-12-22)
 
@@ -232,3 +231,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Added: time to acceptance (total) from a public page. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
+| 2027-01-01 | AI policy corrected: the ban on AI-written text given here was the publisher's rule for books, which does not cover its journals. The journal states no rule. | @Zaious (AI-assisted) |

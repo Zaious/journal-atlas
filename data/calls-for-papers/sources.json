@@ -156,11 +156,11 @@
       "read": "2026-12-31",
       "status": "read",
       "name": "Oxford Academic",
-      "listings": 8,
+      "listings": 9,
       "lists": {
         "calls": {
-          "listed": 9,
-          "read": 8,
+          "listed": 10,
+          "read": 9,
           "pages_not_read": 0
         }
       }
