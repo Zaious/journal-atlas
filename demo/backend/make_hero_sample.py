@@ -40,6 +40,9 @@ class Recorded:
     """Answers with the recorded reading, so that it passes through the same
     steps as a live one."""
 
+    async def consider(self, *args, **kwargs):
+        return await self.extract(*args, **kwargs)
+
     async def extract(self, prompt: str, schema: dict) -> dict:
         return READING["answer"]
 

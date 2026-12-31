@@ -27,6 +27,7 @@ from __future__ import annotations
 import asyncio
 import sys
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -103,6 +104,62 @@ def test_anthropic_extract_call_shape_is_valid():
         raise
     except Exception as exc:
         _assert_reached_api(exc, "AnthropicProvider.extract()")
+
+
+def test_anthropic_consider_call_shape_is_valid():
+    async def run():
+        await _anthropic().consider("A theoretical paper on embodied cognition.", main.calls.JUDGE_SCHEMA)
+    with pytest.raises(Exception) as caught:
+        asyncio.run(run())
+    _assert_reached_api(caught.value, "AnthropicProvider.consider()")
+
+
+def _answering(reason, *blocks):
+    """The provider with a client that gives this answer, and the requests it got."""
+    provider, requests = _anthropic(), []
+
+    async def create(**request):
+        requests.append(request)
+        return SimpleNamespace(stop_reason=reason, content=list(blocks), usage="used")
+    provider._client = SimpleNamespace(messages=SimpleNamespace(create=create))
+    return provider, requests
+
+
+def test_a_judgment_is_asked_for_in_a_way_that_leaves_room_to_think():
+    """A forced tool call has no thinking. With it the site found a call that was
+    written for the paper once in four searches; with thinking, every time."""
+    text = SimpleNamespace(type="text", text='{"paper": "x", "numbers": [3]}')
+    provider, requests = _answering("end_turn", SimpleNamespace(type="thinking", thinking=""), text)
+    paid = []
+    answer = asyncio.run(provider.consider("list" + providers.PAPER_FOLLOWS + "paper", main.calls.FIND_SCHEMA, lambda *used: paid.append(used)))
+    assert answer == {"paper": "x", "numbers": [3]} and paid == [(provider.extraction_model, "used")]
+    request = requests[0]
+    assert "tools" not in request and "tool_choice" not in request and "thinking" not in request["extra_body"]
+    assert request["extra_body"]["output_config"]["format"] == {"type": "json_schema", "schema": main.calls.FIND_SCHEMA}
+    assert request["max_tokens"] == providers.CONSIDER_TOKENS
+    assert [("cache_control" in part) for part in request["messages"][0]["content"]] == [True, False]
+
+
+@pytest.mark.parametrize("reason,text", [("max_tokens", '{"paper": "x"'), ("refusal", ""), ("end_turn", "")])
+def test_a_judgment_that_was_not_finished_is_an_error(reason, text):
+    provider, _ = _answering(reason, SimpleNamespace(type="text", text=text))
+    with pytest.raises(providers.ModelError):
+        asyncio.run(provider.consider("x", main.calls.FIND_SCHEMA))
+
+
+@pytest.mark.parametrize("schema", [main.calls.FIND_SCHEMA, main.calls.JUDGE_SCHEMA])
+def test_the_schemas_keep_to_what_an_answer_format_accepts(schema):
+    """Every object closed and all of its fields required, and no limits on
+    numbers or lengths: the API answers 400 to those."""
+    def check(node):
+        assert not {"minimum", "maximum", "multipleOf", "maxItems", "oneOf", "not"} & set(node)
+        if node["type"] == "object":
+            assert node["additionalProperties"] is False and set(node["required"]) == set(node["properties"])
+            for child in node["properties"].values():
+                check(child)
+        if node["type"] == "array":
+            check(node["items"])
+    check(schema)
 
 
 def test_anthropic_stream_call_shape_is_valid():

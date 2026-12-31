@@ -405,7 +405,7 @@ async def pick_calls(provider, paper: str) -> list[calls.Pick]:
 
     async def ask(prompt: str, schema: dict):
         try:
-            return await provider.extract(prompt, schema)
+            return await provider.consider(prompt, schema)
         except Exception as exc:
             _log_failure(exc, "while choosing calls", providers.classify(exc))
             return None

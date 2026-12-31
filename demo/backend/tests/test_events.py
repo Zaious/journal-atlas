@@ -37,6 +37,9 @@ class Fake:
         self.chunks, self.extract_error, self.stream_error = chunks, extract_error, stream_error
         self.prompt = None
 
+    async def consider(self, *args, **kwargs):
+        return await self.extract(*args, **kwargs)
+
     async def extract(self, prompt, schema):
         if self.extract_error:
             raise self.extract_error

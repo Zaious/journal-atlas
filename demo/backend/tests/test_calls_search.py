@@ -311,7 +311,8 @@ def test_what_the_visitor_wrote_and_the_titles_are_marked_as_data(listed):
 
 def test_the_choice_stays_cheap():
     """Four lists of titles and a judge, all on the small model: under 80,000
-    characters, about 0.003 dollars, where a search costs about 0.08."""
+    characters and about 3,700 tokens of thinking and answers, 0.004 dollars at
+    list price, where a search costs about 0.08."""
     day = calls.today()
     parts = calls.parts(day)
     longest = max(calls.menu(day), key=lambda pick: len(calls.menu(day)[pick]))
