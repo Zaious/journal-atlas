@@ -121,11 +121,15 @@
 
 > The journal has not been matched to an OpenAlex record, and no contents pages were read.
 
+> No articles were counted. The topics below are the subjects that the journal names as its scope ([source](https://www.ssept.org.tw/contents/text?id=44), read 2026-12-22), under the nearest OpenAlex topic names, chosen by an AI. `n/a (name only)` says that nothing is known about how many articles are on each.
+
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Sport Psychology and Performance | n/a (name only) |
+| Motivation and Self-Concept in Sports | n/a (name only) |
+| Motor Control and Adaptation | n/a (name only) |
 
 ### Orientation
 
@@ -216,3 +220,4 @@
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule added from the ethics statement; earlier only the submission rules had been read. | @Zaious (AI-assisted) |
+| 2026-12-31 | Subject Density: the subjects of the stated scope added as topic names without counts, so that a search by topic can find the journal. | @Zaious (AI-assisted) |

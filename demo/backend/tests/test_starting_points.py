@@ -20,7 +20,8 @@ NLP = {"topics": ["Machine translation", "Natural Language Processing Techniques
 
 class Recording(Fake):
     async def extract(self, prompt, schema):
-        self.extraction_prompt = prompt
+        if schema not in (main.calls.FIND_SCHEMA, main.calls.JUDGE_SCHEMA):
+            self.extraction_prompt = prompt
         return await super().extract(prompt, schema)
 
 

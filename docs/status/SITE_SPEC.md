@@ -274,6 +274,11 @@ a direction"), results come without a question first, fees, length and ethics
 approval are set above the results, and the primary button reads "Find where to
 submit".*
 
+*2026-12-31: the calls below a recommendation are chosen by a model from the titles of
+all open calls ([why](CALLS_2026-12-31.md)), and a list of venues is no longer filled
+up to ten with venues that match none of the topics
+([why](SCORING_2026-12-31.md#lists-that-are-not-filled-up)).*
+
 *2026-12-23: a third starting point, "I want open calls", finds open calls for
 papers from one sentence, and `/calls/` lists them all. What the
 entries record from the venues' own pages comes first, then calls from listing

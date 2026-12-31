@@ -123,11 +123,17 @@
 
 > The journal has not been matched to an OpenAlex record, and only one contents page (5 articles) was counted, too few for a topic table.
 
+> No articles were counted. The topics below are the subjects that the journal names as its scope ([source](https://www.lac.org.tw/node/10021), read 2026-12-22), under the nearest OpenAlex topic names, chosen by an AI. `n/a (name only)` says that nothing is known about how many articles are on each.
+
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Libraries and Information Services | n/a (name only) |
+| Library Science and Information Systems | n/a (name only) |
+| Personal Information Management and User Behavior | n/a (name only) |
+| scientometrics and bibliometrics research | n/a (name only) |
+| Digital and Traditional Archives Management | n/a (name only) |
 
 ### Orientation
 
@@ -217,3 +223,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-31 | Subject Density: the subjects of the stated scope added as topic names without counts, so that a search by topic can find the journal. | @Zaious (AI-assisted) |

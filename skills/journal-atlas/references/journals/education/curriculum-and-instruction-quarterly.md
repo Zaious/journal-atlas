@@ -121,11 +121,14 @@
 
 > The journal has not been matched to an OpenAlex record, and no contents pages were read.
 
+> No articles were counted. The topics below are the subjects that the journal names as its scope ([source](https://www.airitilibrary.com/jnltitledo/15601277-n.pdf), read 2026-12-22), under the nearest OpenAlex topic names, chosen by an AI. `n/a (name only)` says that nothing is known about how many articles are on each.
+
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Educational Theory and Curriculum Studies | n/a (name only) |
+| Education Pedagogy and Practices | n/a (name only) |
 
 ### Orientation
 
@@ -216,3 +219,4 @@
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy: the journal's pages were read and do not mention AI. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2026-12-31 | Subject Density: the subjects of the stated scope added as topic names without counts, so that a search by topic can find the journal. | @Zaious (AI-assisted) |

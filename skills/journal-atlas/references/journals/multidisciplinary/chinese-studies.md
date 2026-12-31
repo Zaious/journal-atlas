@@ -124,11 +124,13 @@
 
 > OpenAlex does not hold this journal's recent articles: the newest it lists is from 2012, and none from 2021–2025 ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4306510038,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id), read 2026-12-22).
 
+> No articles were counted. The topics below are the subjects that the journal names as its scope ([source](https://ccs.ncl.edu.tw/files/file_pool/1/0Q142365072528902866/2074722a-df5f-458e-a0ac-3f385470ce33.pdf), read 2026-12-22), under the nearest OpenAlex topic names, chosen by an AI. `n/a (name only)` says that nothing is known about how many articles are on each.
+
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Chinese history and philosophy | n/a (name only) |
 
 ### Orientation
 
@@ -221,3 +223,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limit: the Chinese abstract counts towards it. | @Zaious (AI-assisted) |
+| 2026-12-31 | Subject Density: the subjects of the stated scope added as topic names without counts, so that a search by topic can find the journal. | @Zaious (AI-assisted) |

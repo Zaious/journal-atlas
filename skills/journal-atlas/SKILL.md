@@ -296,7 +296,7 @@ For remaining candidates, assess fit across these dimensions. Each maps to a spe
 | 5. **Voice compatibility** | Does the journal accept the author's writing style? | `Soft Metadata > Voice & Style` (first-person acceptance score, density expectations) |
 | 6. **Strategic factors** | Preprint policy, embargo, prestige, review speed | `Policies > Preprint / Peer Review / Review Cycle Time` and `Metrics` |
 
-`fit_score.py` prints a `Topic match` line per venue (`topic_basis` in `--json`: `match`, `none`, `no-data`); never present a `none` or `no-data` venue as a topical fit, say it is listed on other criteria.
+`fit_score.py` prints a `Topic match` line per venue (`topic_basis` in `--json`: `match`, `none`, `no-data`); never present a `none` or `no-data` venue as a topical fit, say it is listed on other criteria. When fewer venues match than `--top-n` asks for, only those are printed: tell the user how many there are, and do not add others.
 
 The score covers only what the entry records. A dimension without a source shows
 "no data" and is left out of the average, and the "evidence coverage" line says

@@ -494,12 +494,16 @@ def test_the_cli_states_the_topic_basis(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(sys, "argv", argv)
     assert fit_score.main() == 0
     out = capsys.readouterr().out
-    for note in fit_score.TOPIC_BASIS_NOTES.values():
-        assert out.count(f"Topic match: {note}") == 1
-    monkeypatch.setattr(sys, "argv", argv + ["--json"])
-    fit_score.main()
-    assert {r["name"]: r["topic_basis"] for r in json.loads(capsys.readouterr().out)["passing"]} == {
-        "a": "match", "b": "none", "c": "no-data"}
+    # One venue matches, so the other two are not listed beside it.
+    counts = {basis: out.count(f"Topic match: {note}") for basis, note in fit_score.TOPIC_BASIS_NOTES.items()}
+    assert counts == {"match": 1, "none": 0, "no-data": 0} and "the list is shorter than asked" in out
+
+    def bases(topic):
+        monkeypatch.setattr(sys, "argv", ["fit_score.py", "--topics", topic, *argv[3:], "--json"])
+        fit_score.main()
+        return {r["name"]: r["topic_basis"] for r in json.loads(capsys.readouterr().out)["passing"]}
+    assert bases("bioethics") == {"a": "match"}
+    assert bases("volcanology") == {"a": "none", "b": "none", "c": "no-data"}
 
 
 # ---------- check_hard_constraints ----------

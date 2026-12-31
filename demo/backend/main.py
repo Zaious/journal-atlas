@@ -393,6 +393,37 @@ async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper
     return reading
 
 
+# How much longer than the recommendation the choice of calls may take. It starts
+# with the reading of the text, so it is done long before.
+PICK_WAIT_SECONDS = 8.0
+
+
+async def pick_calls(provider, paper: str) -> list[calls.Pick]:
+    """The open calls that a model chooses for the paper, from their titles. An
+    extra below the recommendation: when it fails, the labels do the work."""
+    day = calls.today()
+
+    async def ask(prompt: str, schema: dict):
+        try:
+            return await provider.extract(prompt, schema)
+        except Exception as exc:
+            _log_failure(exc, "while choosing calls", providers.classify(exc))
+            return None
+
+    parts = await asyncio.to_thread(calls.parts, day)
+    answers = await asyncio.gather(*(ask(calls.find_prompt(part, paper, day), calls.FIND_SCHEMA) for part in parts))
+    found = calls.merge_found([*(calls.read_found(raw, part) for raw, part in zip(answers, parts)),
+                               calls.sharing_a_word(paper, day)])
+    if not found:
+        return []
+    return calls.read_judged(await ask(calls.judge_prompt(found, paper, day), calls.JUDGE_SCHEMA), found, day)
+
+
+async def _in_time(task: asyncio.Task) -> list[calls.Pick]:
+    done, _ = await asyncio.wait({task}, timeout=PICK_WAIT_SECONDS)
+    return task.result() if done else []
+
+
 def apply_conditions(reading: Reading, conditions: Conditions | None) -> Reading:
     """The reading with the limits the visitor set on the page. They are applied
     as numbers and never pass through the model."""
@@ -654,7 +685,7 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None,
         # be listed for nothing, so the page says that there is none instead.
         passing = [js for js in passing if fit_score.topic_basis(paper, js) == fit_score.TOPIC_MATCH]
     both = start == "direction" and venue_type != "conferences"
-    top = _both_kinds(paper, passing) if both else passing[:TOP_N_SCREEN]
+    top = _both_kinds(paper, passing) if both else fit_score.listed(paper, passing, TOP_N_SCREEN)
     notes = explain.ranking_notes(paper, results, top, report, {js.path: _entry_at(js.path).data for js in results},
                                   start == "direction") if top else []
     return Screening(top, left_out, explain.count_left_out(results),
@@ -868,7 +899,9 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         "with it. The order is the scorer's and is not yours to change; only when the first one's "
         "own entry shows that it does not take such work may you pass over it, and then you name it and say "
         "why. Give specific reasoning drawn from that venue's "
-        "actual reviewer-culture/framing/sensitive-topics content, (2) 1-2 runners-up "
+        "actual reviewer-culture/framing/sensitive-topics content, (2) "
+        + ("1-2 runners-up " if len(candidates) > 1 else
+           "that it is the only venue here that matches the subject, so there is no runner-up; where there are several, ") +
         "and why they rank below the top pick — but where a candidate is marked TIED, "
         "say it is tied and on what rather than inventing a reason to separate "
         "them, and where its topic match is none or unknown, never call it a topical fit "
@@ -1001,6 +1034,29 @@ async def _write_answer(prompt: str, state: dict, stage: str, tab: spend.Tab) ->
 
 
 async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> AsyncIterator[str]:
+    """The search, and beside it the choice of calls. The calls by label come with
+    the candidates; those that were chosen replace them in an event of their own,
+    so nobody waits for them."""
+    picking = None if PROVIDER is None else asyncio.create_task(
+        pick_calls(tab, merge_clarifications(req.paper_description, req.clarifications)))
+    try:
+        async with contextlib.aclosing(_search(req, state, tab)) as chunks:
+            async for chunk in chunks:
+                yield chunk
+        # Set by the screening, so a search that ended before it has no calls.
+        wanted = state.get("calls_for")
+        picked = calls.of_kind(await _in_time(picking), wanted["venue_type"]) if wanted else []
+        if picked:
+            yield _event("calls", {
+                "calls": calls.related([], wanted["slugs"], wanted["venue_type"], picked=picked),
+                "entry_calls": await asyncio.to_thread(calls.related_entries, wanted["slugs"], None, picked)})
+    finally:
+        if picking is not None:
+            picking.cancel()
+            await asyncio.wait({picking})  # what it used is on the tab before the tab closes
+
+
+async def _search(req: RecommendRequest, state: dict, tab: spend.Tab) -> AsyncIterator[str]:
     if PROVIDER is None:
         state["outcome"] = "error"
         yield _event("error", {"code": "config", "message": PROVIDER_ERROR})
@@ -1060,6 +1116,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict, tab: spend.Tab) -> 
     found, cards, prompt = await asyncio.to_thread(screen_and_describe)
     state["top_field"] = _field_of(found.candidates[0].path) if found.candidates else None
     slugs = [c["slug"] for c in cards]
+    state["calls_for"] = {"slugs": slugs, "venue_type": venue_type}
     related = calls.related(reading.call_topics, slugs, venue_type)
     entry_calls = await asyncio.to_thread(calls.related_entries, slugs)
     yield _event("stage", {"stage": "screening", "status": "done", "candidates": cards,

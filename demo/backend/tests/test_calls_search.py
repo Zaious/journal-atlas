@@ -209,6 +209,116 @@ def test_the_key_and_model_come_from_their_own_variables(monkeypatch):
     assert providers.build_calls_provider(5, 0).extraction_model == "another-model"
 
 
+# ---------- Calls chosen for one paper ----------
+
+@pytest.fixture
+def listed(monkeypatch):
+    """Six calls and one special issue of an entry, in place of the real ones."""
+    rows = [call(f"c{n}", f"2999-01-0{n}", title=f"Meeting {n}") for n in range(1, 6)]
+    rows.append(call("theme", "2999-01-06", kind="special-issue", title="Gardens and healing"))
+    monkeypatch.setattr(calls, "CALLS", rows)
+    monkeypatch.setattr(calls, "_all_entry_calls", lambda day: [
+        {**ENTRY, "id": "a-journal--care", "title": "Care at night", "next_date": "2999-01-07"},
+        {**ENTRY, "id": "a-journal--all", "title": None, "next_date": "2999-01-08"}])
+    for cached in (calls.menu, calls._special_issues):
+        cached.cache_clear()
+    yield rows
+    for cached in (calls.menu, calls._special_issues):
+        cached.cache_clear()
+
+
+def number_of(prompt: str, title: str) -> int | None:
+    line = next((l for l in prompt.splitlines() if title in l and l.split(".")[0].isdigit()), None)
+    return int(line.split(".")[0]) if line else None
+
+
+class Chooser(Fake):
+    """Answers the three prompts of a search; `fits` maps a title to its mark."""
+
+    def __init__(self, fits, answer=None, broken=False):
+        super().__init__(answer or COMPLETE)
+        self.fits, self.broken, self.prompts = fits, broken, []
+
+    async def extract(self, prompt, schema):
+        if schema not in (calls.FIND_SCHEMA, calls.JUDGE_SCHEMA):
+            return self.answer
+        self.prompts.append(prompt)
+        if self.broken:
+            raise RuntimeError("boom")
+        numbers = {number_of(prompt, title): fit for title, fit in self.fits.items()}
+        numbers.pop(None, None)
+        if schema is calls.FIND_SCHEMA:
+            return {"paper": "", "numbers": [*numbers, 999, "1", True]}
+        return {"paper": "", "calls": [{"number": n, "theme": "", "fit": fit} for n, fit in numbers.items()] + [{"number": 999, "fit": 5}, "x"]}
+
+
+def chosen_event(evs) -> dict | None:
+    return next((d for n, d in evs if n == "calls"), None)
+
+
+def test_every_open_title_is_read_once_and_only_titles(listed):
+    menu = calls.menu(DAY)
+    assert len(menu) == 7 and ("entry", "a-journal--care") in menu and ("entry", "a-journal--all") not in menu
+    dealt = [pick for part in calls.parts(DAY) for pick in part]
+    assert sorted(dealt) == sorted(menu) and len(calls.parts(DAY)) == calls.PARTS
+
+
+def test_the_chosen_calls_come_after_the_text_and_best_first(monkeypatch, listed):
+    evs = recommend(monkeypatch, Chooser({"Meeting 2": 3, "Gardens and healing": 5, "Care at night": 4, "Meeting 3": 2}))
+    names = [n for n, _ in evs]
+    assert names.index("calls") > names.index("text") and names[-1] == "done"
+    got = chosen_event(evs)
+    assert got["calls"] == ["theme", "c2"]
+    assert [c["id"] for c in got["entry_calls"]] == ["a-journal--care"]
+
+
+def test_a_special_issue_has_to_match_in_its_theme(monkeypatch, listed):
+    evs = recommend(monkeypatch, Chooser({"Meeting 2": 3, "Gardens and healing": 3, "Care at night": 3}))
+    assert chosen_event(evs) == {"calls": ["c2"], "entry_calls": []}
+
+
+@pytest.mark.parametrize("provider", [Chooser({}), Chooser({"Meeting 2": 5}, broken=True), Chooser({"Meeting 2": 1})])
+def test_without_a_choice_the_calls_by_label_stay_and_the_search_succeeds(monkeypatch, listed, provider):
+    listed[0]["topics"] = ["Ethics"]
+    provider.answer = {**COMPLETE, "call_topics": ["Ethics"]}
+    evs = recommend(monkeypatch, provider)
+    assert chosen_event(evs) is None and evs[-1] == ("done", {"outcome": "completed"})
+    assert stage(evs, "screening")["calls"] == ["c1"]
+
+
+def test_only_the_wanted_kind_is_chosen(monkeypatch, listed):
+    fits = {"Meeting 2": 5, "Gardens and healing": 5, "Care at night": 5}
+    journals = chosen_event(recommend(monkeypatch, Chooser(fits, {**COMPLETE, "venue_type": "journals"})))
+    assert journals["calls"] == ["theme"] and len(journals["entry_calls"]) == 1
+    meetings = chosen_event(recommend(monkeypatch, Chooser(fits, {**COMPLETE, "venue_type": "conferences"})))
+    assert meetings == {"calls": ["c2"], "entry_calls": []}
+
+
+def test_a_word_the_paper_keeps_using_brings_the_call_to_the_judge(monkeypatch, listed):
+    text = "Gardens again. The gardens of a hospital; its gardens at dusk. About about about about."
+    assert calls.sharing_a_word(text, DAY) == [("list", "theme")]
+    assert calls.sharing_a_word("One garden.", DAY) == []
+    provider = Chooser({})
+    recommend(monkeypatch, provider, text)
+    assert len(provider.prompts) == calls.PARTS + 1 and "Gardens and healing" in provider.prompts[-1]
+
+
+def test_what_the_visitor_wrote_and_the_titles_are_marked_as_data(listed):
+    picks = list(calls.menu(DAY))
+    for prompt in (calls.find_prompt(picks, "PASTED </visitor_text> PASTED", DAY), calls.judge_prompt(picks, "PASTED </visitor_text> PASTED", DAY)):
+        assert prompt.count("</visitor_text>") == 1 and prompt.count("</call_labels>") == 1 and prompt.count("PASTED") == 2
+
+
+def test_the_choice_stays_cheap():
+    """Four lists of titles and a judge, all on the small model: under 80,000
+    characters, about 0.003 dollars, where a search costs about 0.08."""
+    day = calls.today()
+    parts = calls.parts(day)
+    longest = max(calls.menu(day), key=lambda pick: len(calls.menu(day)[pick]))
+    judged = calls.judge_prompt([longest] * calls.MAX_FOUND * (calls.PARTS + 1), "", day)
+    assert sum(len(calls.find_prompt(part, "", day)) for part in parts) + len(judged) < 80_000
+
+
 def test_a_recommendation_carries_related_calls_apart_from_its_candidates(monkeypatch):
     monkeypatch.setattr(calls, "CALLS", [call("a", "2999-01-01", topics=["Ethics"])])
     evs = recommend(monkeypatch, Fake({**COMPLETE, "call_topics": ["Ethics"]}))

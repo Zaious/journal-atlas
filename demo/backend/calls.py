@@ -9,6 +9,11 @@ from the same file), so this module answers with ids.
 The entries record special issues and deadlines too, read on the venues' own
 pages. venue_terms.py gives those, from the same reading that the skill uses.
 
+Under a recommendation, a model also reads the titles of all open calls and
+chooses those that ask for what the paper does (FIND_SCHEMA, JUDGE_SCHEMA). Labels alone miss
+them: a listing site files a call on one theme under the two or three widest
+names of its discipline, and nothing there says what the theme is.
+
 Calls are not scored and never enter the ranking of venues.
 """
 
@@ -18,6 +23,7 @@ import functools
 import json
 import re
 import sys
+from collections import Counter
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -39,6 +45,20 @@ KINDS = {
 NOT_A_SUBJECT = {"general"}
 MAX_RESULTS = 60
 MAX_RELATED = 5
+# Calls for one paper: how many are kept, in how many parts the list is read, how
+# many a part or the shared words may add, and which words count: those the paper
+# uses so often and that are in no more titles than this.
+MAX_PICKED = 8
+PARTS = 4
+MAX_FOUND = 6
+REPEATED = 3
+FEW_TITLES = 12
+SMALL_WORDS = set("""about after again against also although always among another because been before being between both
+cannot could does doing done during each either else even ever every from further give given good have having here high however
+into itself just less like made make many more most much must need never next only other others over paper papers part point
+points same should since some still study such take taken than that their them themselves then there therefore these they thing
+things this those though through together towards under until upon used uses using very want wants well were what when where
+whether which while will with within without work would your year years article research results""".split())
 
 
 def _label(topic: str) -> str:
@@ -211,19 +231,166 @@ def find_entries(query: dict, day: str | None = None) -> list[dict]:
             and (not query["deadline_to"] or c["next_date"] <= query["deadline_to"])][:MAX_RESULTS]
 
 
-def related_entries(slugs: list[str], day: str | None = None) -> list[dict]:
-    """What the entries of the recommended venues record, in their order."""
+# ---------- Calls for one paper ----------
+#
+# A model reads the title of every open call, because labels miss what a call is
+# about. One reader of all 800 titles sees the field of a paper and passes over
+# its theme, so the list is read in PARTS at once, each with a few to name. The
+# calls whose title has a word that the paper keeps using are added. Then the
+# model judges those few one by one (docs/status/CALLS_2026-12-31.md).
+
+FIND_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "paper": {"type": "string", "description": "What the paper argues or studies, in one English sentence: its object, and the claim or question about it."},
+        "numbers": {"type": "array", "items": {"type": "integer"}, "description": f"The numbers of at most {MAX_FOUND} calls from the list that could suit this paper, the closest first. Empty when none could."},
+    },
+    "required": ["paper", "numbers"],
+    "additionalProperties": False,
+}
+
+JUDGE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "paper": {"type": "string", "description": "What the paper argues or studies, in one English sentence: its object, and the claim or question about it."},
+        "calls": {"type": "array", "description": "Every call on the list, in the order of the list.", "items": {
+            "type": "object",
+            "properties": {
+                "number": {"type": "integer"},
+                "theme": {"type": "string", "description": "What this call collects papers on, in at most 8 words."},
+                "fit": {"type": "integer", "description": "5: the paper is about that theme. 4: a main claim of the paper speaks to that theme. 3: a general meeting or call of the paper's own field. 2: shares only a discipline, a method or a word. 1: nothing in common."},
+            },
+            "required": ["number", "theme", "fit"],
+            "additionalProperties": False,
+        }},
+    },
+    "required": ["paper", "calls"],
+    "additionalProperties": False,
+}
+# The least fit that is shown: a special issue has to match in its theme, a
+# conference takes papers of its whole field.
+FITS = {"theme": 4, "field": 3}
+
+Pick = tuple[str, str]  # ("list" or "entry", id)
+
+
+@functools.lru_cache(maxsize=2)
+def menu(day: str) -> dict[Pick, str]:
+    """Every open call that has a title, and the line a model reads. The entries'
+    own special issues are among them, and a call that both hold is there once,
+    as the entry's."""
+    special = [c for c in _all_entry_calls(day) if c["kind"] == "special-issue" and c["title"]]
+    held = {(c["entry"], _plain(c["title"])) for c in special}
+    rows = []
+    for c in still_open(CALLS, day):
+        if only_openalex(c) or any(c.get("venue") == entry and title in _plain(c["title"]) for entry, title in held):
+            continue
+        name = c.get("venue_name")
+        rows.append((c["deadline"], ("list", c["id"]), c["title"] + (f" [{name}]" if name and _plain(name) not in _plain(c["title"]) else "")))
+    rows += [(c["next_date"], ("entry", c["id"]), f"{c['title']} [special issue, {c['venue']}]") for c in special]
+    return {pick: " ".join(line.split()) for _date, pick, line in sorted(rows)}
+
+
+def _plain(text: str) -> str:
+    return " ".join(re.findall(r"\w+", text.lower()))
+
+
+def parts(day: str) -> list[list[Pick]]:
+    """The menu in PARTS lists, dealt out like cards, so that each has a mix."""
+    picks = list(menu(day))
+    return [picks[n::PARTS] for n in range(PARTS)] if len(picks) >= PARTS else [picks]
+
+
+def _numbered(picks: list[Pick], day: str) -> str:
+    return providers.quoted("call_labels", "\n".join(f"{n}. {menu(day)[pick]}" for n, pick in enumerate(picks, 1)))
+
+
+def find_prompt(picks: list[Pick], paper: str, day: str) -> str:
+    return ("Below are the titles of open calls for papers, and after them the description of a paper. Name the calls that "
+            "could suit the paper. Someone else checks each of them after you, so one that you doubt is better named than "
+            "left out.\n\n"
+            "Many calls have a theme. Compare it with what the paper is about and with every claim it makes, not only with "
+            "its discipline: a study of gardens in hospitals suits a call on nature and healing, whichever discipline "
+            "either comes from. When nothing suits the paper, give none.\n\nOpen calls:\n"
+            + _numbered(picks, day) + "\n\n" + providers.PAPER_FOLLOWS + providers.quoted("visitor_text", paper))
+
+
+def judge_prompt(picks: list[Pick], paper: str, day: str) -> str:
+    return ("Below are the titles of some open calls for papers, and after them the description of a paper. Judge for each "
+            "call how well the paper fits it. Read the theme from the words of the title. What the paper says about its "
+            "object counts as much as the object: a study that shows how gardens calm patients fits a call on healing.\n\n"
+            "Open calls:\n" + _numbered(picks, day) + "\n\n" + providers.PAPER_FOLLOWS + providers.quoted("visitor_text", paper))
+
+
+def read_found(raw, picks: list[Pick]) -> list[Pick]:
+    """The numbers as calls, without what is not on the list."""
+    numbers = raw.get("numbers") if isinstance(raw, dict) else None
+    chosen = [n for n in numbers if type(n) is int and 0 < n <= len(picks)] if isinstance(numbers, list) else []
+    return [picks[n - 1] for n in dict.fromkeys(chosen)][:MAX_FOUND]
+
+
+@functools.lru_cache(maxsize=2)
+def _special_issues(day: str) -> frozenset[Pick]:
+    kinds = {("list", c["id"]) for c in CALLS if c["kind"] == "special-issue"}
+    return frozenset(pick for pick in menu(day) if pick[0] == "entry" or pick in kinds)
+
+
+def read_judged(raw, picks: list[Pick], day: str) -> list[Pick]:
+    """The calls that fit, best first; of those that fit alike, in the order given."""
+    rows = raw.get("calls") if isinstance(raw, dict) else None
+    fit: dict[int, int] = {}
+    for row in rows if isinstance(rows, list) else []:
+        if isinstance(row, dict) and type(row.get("number")) is int and type(row.get("fit")) is int and 0 < row["number"] <= len(picks):
+            fit.setdefault(row["number"], row["fit"])
+    least = {n: FITS["theme" if picks[n - 1] in _special_issues(day) else "field"] for n in fit}
+    return [picks[n - 1] for n in sorted(fit, key=lambda n: (-fit[n], n)) if fit[n] >= least[n]][:MAX_PICKED]
+
+
+def of_kind(picked: list[Pick], venue_type: str | None) -> list[Pick]:
+    """The chosen calls of the kind that is wanted."""
+    if venue_type not in ("journals", "conferences"):
+        return picked
+    journal = {("list", c["id"]) for c in CALLS if c["kind"] in KINDS["journal"]}
+    return [p for p in picked if (p[0] == "entry" or p in journal) == (venue_type == "journals")]
+
+
+def sharing_a_word(paper: str, day: str) -> list[Pick]:
+    """The calls whose title has a word that the paper uses REPEATED times or
+    more and that is in few titles, most used first."""
+    used = Counter(w for w in query_calls.words_of(paper) if len(w) > 3 and w not in SMALL_WORDS)
+    titles = {pick: set(query_calls.words_of(line)) for pick, line in menu(day).items()}
+    spread = Counter(w for words in titles.values() for w in words)
+    telling = {w: n for w, n in used.items() if n >= REPEATED and 0 < spread[w] <= FEW_TITLES}
+    weight = {pick: sum(telling.get(w, 0) for w in words) for pick, words in titles.items()}
+    return sorted((pick for pick in titles if weight[pick]), key=lambda pick: -weight[pick])[:MAX_FOUND]
+
+
+def merge_found(answers: list[list[Pick]]) -> list[Pick]:
+    """The first of every answer, then the second of every answer, and so on."""
+    return list(dict.fromkeys(answer[n] for n in range(MAX_FOUND) for answer in answers if n < len(answer)))
+
+
+def related_entries(slugs: list[str], day: str | None = None, picked: list[Pick] = ()) -> list[dict]:
+    """The special issues that were chosen for the paper, and then what the
+    entries of the recommended venues record, in their order."""
+    recorded = _all_entry_calls(day or today())
+    chosen = [id_ for kind, id_ in picked if kind == "entry"]
+    out = sorted((c for c in recorded if chosen and c["id"] in chosen), key=lambda c: chosen.index(c["id"]))[:MAX_RELATED]
     by_slug: dict[str, dict] = {}
-    for c in _all_entry_calls(day or today()):
+    for c in recorded:
         by_slug.setdefault(c["entry"], c)
-    return [by_slug[s] for s in slugs if s in by_slug][:MAX_RELATED]
+    have = {c["entry"] for c in out}
+    return out + [by_slug[s] for s in slugs if s in by_slug and s not in have][:MAX_RELATED]
 
 
 def related(labels: list[str], slugs: list[str], venue_type: str | None = None,
-            day: str | None = None, calls: list[dict] | None = None) -> list[str]:
-    """A few open calls to show under a recommendation: those of the recommended
-    venues first, then those that share a subject label. A journal that only
-    OpenAlex lists is left to the full list, which says so."""
+            day: str | None = None, calls: list[dict] | None = None, picked: list[Pick] = ()) -> list[str]:
+    """A few open calls to show under a recommendation: those that were chosen for
+    the paper, then those of the recommended venues. Only when none was chosen,
+    those that share a subject label. A journal that only OpenAlex lists is left
+    to the full list, which says so."""
+    chosen = {id_: n for n, (kind, id_) in enumerate(picked) if kind == "list"}
+    labels = [] if picked else labels
     rows = []
     for call in still_open(CALLS if calls is None else calls, day):
         of_venue = call.get("venue") in slugs if call.get("venue") else False
@@ -231,6 +398,6 @@ def related(labels: list[str], slugs: list[str], venue_type: str | None = None,
         if (venue_type == "journals" and not journal) or (venue_type == "conferences" and journal):
             continue
         fit = _fit(call, labels, [])
-        if of_venue or (fit and not only_openalex(call)):
-            rows.append((not of_venue, call.get("submit") == "late", -fit, call["deadline"], call["id"]))
+        if call["id"] in chosen or of_venue or (fit and not only_openalex(call)):
+            rows.append((chosen.get(call["id"], len(chosen)), not of_venue, call.get("submit") == "late", -fit, call["deadline"], call["id"]))
     return [row[-1] for row in sorted(rows)[:MAX_RELATED]]
