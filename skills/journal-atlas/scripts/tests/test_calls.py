@@ -582,6 +582,14 @@ def test_a_journal_named_in_a_field_is_taken_at_its_word(journals):
     assert match.find_named("Riverbank Workshop", entries) is None  # a conference is not a journal
 
 
+def test_the_same_name_goes_before_a_title_that_begins_with_it(journals):
+    (journals / "philosophy" / "delta.md").write_text("# Delta", encoding="utf-8")
+    (journals / "philosophy" / "delta-journal-of-rivers.md").write_text("# DELTA - Journal of Rivers", encoding="utf-8")
+    entries = match.load_entries(journals)
+    assert match.find_named("Delta", entries) == ("delta", "field")
+    assert match.find_named("DELTA - Journal of Rivers", entries) == ("delta-journal-of-rivers", "field")
+
+
 def test_a_stated_journal_decides_the_link_not_the_title(tmp_path, journals, monkeypatch):
     rows = [L(url="https://pub.example.org/si/1", site="philevents", role="publisher", listing="publication",
               title="Doors: a Special Issue of Lantern Review", venue_name="Mind"),

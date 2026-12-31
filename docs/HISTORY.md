@@ -113,7 +113,7 @@ would be.
 What it can do: rank real venues against real constraints, cite article counts
 per topic, tell you the evidence behind each score, and say "I don't have data
 on this." What it cannot do: cover most of the academy, tell you anything
-trustworthy about reviewer culture at most of its <!--n:total-->981<!--/n--> entries (none carried a
+trustworthy about reviewer culture at most of its <!--n:total-->1013<!--/n--> entries (none carried a
 first-hand report then; <!--n:first_hand-->11<!--/n--> do now), or replace one
 colleague who has published there. See
 [Coverage and Inclusion Status](../README.md#coverage-and-inclusion-status) for the numbers,
@@ -173,6 +173,7 @@ them in new fields added on 11-23. The eight days after that changed it more:
 | 12-25 | The website and its back end (`demo/`) are released under the MIT licence, like the scripts; entries stay under CC BY-SA 4.0 | 917 |
 | 12-30 | A fourth list of conference dates, [Venue Radar](https://github.com/gon-uri/venue-radar) (CC BY 4.0): 34 more conferences in the open calls, and acceptance rates for 7 conferences that had none ([details](../data/calls-for-papers/CONFERENCE-LISTS.md)) | 928 |
 | 12-30 | 45 journals in applied linguistics, language teaching and language disorders, and a new field, environment, with 7 journals. Which journals to add was taken from the lists of [applied-linguistics-paper-writing](https://github.com/11station/applied-linguistics-paper-writing) and [env-journal-review](https://github.com/Mudi12138/env-journal-review) (both MIT); the facts come from the pages each entry cites | 980 |
+| 12-31 | 32 journals in business and economics: marketing, accounting, operations, information systems, finance, labour, growth, experimental economics and economic history. Which journals to add was taken from the list of [academic_writing_skills](https://github.com/iik1/academic_writing_skills) (MIT); the facts come from the pages each entry cites | 1013 |
 
 The new entries were written the same way as before: an AI reads the venue's own
 pages and cites them, and what it cannot find stays blank. No person has checked

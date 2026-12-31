@@ -40,7 +40,7 @@ def collect_topics() -> list[str]:
         # should be able to align a description to them.
         names.update(fit_score._extract_topic_names(content))
         names.update(topic for topic, _n, _m in fit_score._extract_topic_shares(content))
-    return sorted(names)
+    return sorted(n for n in names if not n.startswith("("))  # "(no primary topic assigned)" names no topic
 
 
 def main() -> None:

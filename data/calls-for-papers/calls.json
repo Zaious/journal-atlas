@@ -1170,6 +1170,39 @@
       ]
     },
     {
+      "id": "elsevier-327427",
+      "title": "Special Issue on Data-Enabled Analytics for Insightful and Responsible Decision-Making",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "omega",
+      "venue_rule": "field",
+      "venue_name": "Omega",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/327427/special-issue-on-data-enabled-analytics-for-insightful-and-responsible-decision-making",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/327427/special-issue-on-data-enabled-analytics-for-insightful-and-responsible-decision-making",
+          "listing": "publication",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Omega"
+        }
+      ]
+    },
+    {
       "id": "elsevier-327664",
       "title": "Scenario Planning and Foresight: new challenges, emerging practices, and evolving frontiers",
       "kind": "special-issue",
@@ -1298,6 +1331,72 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "NeuroImage"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-330123",
+      "title": "AI-Augmented MS/OR for Digital Operations and Emerging Technologies",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "omega",
+      "venue_rule": "field",
+      "venue_name": "Omega",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/330123/ai-augmented-msor-for-digital-operations-and-emerging-technologies",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/330123/ai-augmented-msor-for-digital-operations-and-emerging-technologies",
+          "listing": "publication",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Omega"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-330184",
+      "title": "Generative AI in High-Pressure Work Contexts: Behavioral Mechanisms Shaping Managerial and Employee Decision-Making",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-business-research",
+      "venue_rule": "field",
+      "venue_name": "Journal of Business Research",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/330184/generative-ai-in-high-pressure-work-contexts-behavioral-mechanisms-shaping-managerial-and-employee-decision-making",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/330184/generative-ai-in-high-pressure-work-contexts-behavioral-mechanisms-shaping-managerial-and-employee-decision-making",
+          "listing": "publication",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Journal of Business Research"
         }
       ]
     },
@@ -9829,6 +9928,39 @@
           "deadline": "2027-01-15",
           "first_seen": "2026-12-23",
           "read": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-331503",
+      "title": "Pressure makes diamonds… or not? Investigating Pressure in an Era of Increasing Uncertainty for Businesses and Consumers",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-business-research",
+      "venue_rule": "field",
+      "venue_name": "Journal of Business Research",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/331503/pressure-makes-diamonds-or-not-investigating-pressure-in-an-era-of-increasing-uncertainty-for-businesses-and-consumers",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/331503/pressure-makes-diamonds-or-not-investigating-pressure-in-an-era-of-increasing-uncertainty-for-businesses-and-consumers",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Journal of Business Research"
         }
       ]
     },
@@ -18467,6 +18599,72 @@
       ]
     },
     {
+      "id": "elsevier-334253",
+      "title": "Extended Reality (XR) for Enhanced Decision Making and Organizational Transformation",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "decision-support-systems",
+      "venue_rule": "field",
+      "venue_name": "Decision Support Systems",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/334253/extended-reality-xr-for-enhanced-decision-making-and-organizational-transformation",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/334253/extended-reality-xr-for-enhanced-decision-making-and-organizational-transformation",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Decision Support Systems"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-337659",
+      "title": "Labour Markets in an Unequal World",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "labour-economics",
+      "venue_rule": "field",
+      "venue_name": "Labour Economics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/337659/labour-markets-in-an-unequal-world",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/337659/labour-markets-in-an-unequal-world",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Labour Economics"
+        }
+      ]
+    },
+    {
       "id": "elsevier-339635",
       "title": "Cognition, Effort, And Emotions: Advancing Sport, Exercise & Performance Psychology",
       "kind": "special-issue",
@@ -21762,6 +21960,39 @@
           "deadline": "2027-02-01",
           "first_seen": "2026-12-23",
           "read": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-336876",
+      "title": "Building a Sustainable World - the Role of Business Relationships and Networks",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "industrial-marketing-management",
+      "venue_rule": "field",
+      "venue_name": "Industrial Marketing Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-01",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/336876/building-a-sustainable-world-the-role-of-business-relationships-and-networks",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/336876/building-a-sustainable-world-the-role-of-business-relationships-and-networks",
+          "listing": "publication",
+          "deadline": "2027-02-01",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Industrial Marketing Management"
         }
       ]
     },
@@ -25620,6 +25851,39 @@
           "deadline": "2027-02-12",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-334951",
+      "title": "Knowledge and Rationality in Game Theory, Decision Theory, Logic, and AI",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "games-and-economic-behavior",
+      "venue_rule": "field",
+      "venue_name": "Games and Economic Behavior",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-13",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/334951/knowledge-and-rationality-in-game-theory-decision-theory-logic-and-ai-a-special-issue-dedicated-to-the-memory-of-joseph-y-halpern",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/334951/knowledge-and-rationality-in-game-theory-decision-theory-logic-and-ai-a-special-issue-dedicated-to-the-memory-of-joseph-y-halpern",
+          "listing": "publication",
+          "deadline": "2027-02-13",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Games and Economic Behavior"
         }
       ]
     },
@@ -31130,6 +31394,39 @@
       ]
     },
     {
+      "id": "elsevier-334975",
+      "title": "Regional Industrial Marketing Management: Baltic States Summit",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "industrial-marketing-management",
+      "venue_rule": "field",
+      "venue_name": "Industrial Marketing Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-01",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/334975/regional-industrial-marketing-management-baltic-states-summit",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/334975/regional-industrial-marketing-management-baltic-states-summit",
+          "listing": "publication",
+          "deadline": "2027-03-01",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Industrial Marketing Management"
+        }
+      ]
+    },
+    {
       "id": "elsevier-336912",
       "title": "After the Credibility Revolution: Causal Analysis in Contemporary Econometrics",
       "kind": "special-issue",
@@ -36099,6 +36396,39 @@
       ]
     },
     {
+      "id": "elsevier-327721",
+      "title": "Elevated Sovereign Debt and the Fiscal-Monetary Nexus",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "european-economic-review",
+      "venue_rule": "field",
+      "venue_name": "European Economic Review",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/327721/elevated-sovereign-debt-and-the-fiscal-monetary-nexus",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/327721/elevated-sovereign-debt-and-the-fiscal-monetary-nexus",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "European Economic Review"
+        }
+      ]
+    },
+    {
       "id": "elsevier-332020",
       "title": "Explainable AI and Network Science for Social Systems and Collective Intelligence",
       "kind": "special-issue",
@@ -36165,6 +36495,51 @@
       ]
     },
     {
+      "id": "elsevier-336711",
+      "title": "Extending the Reach and Rigor of Qualitative Methods in OB/HR",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-business-research",
+      "venue_rule": "field",
+      "venue_name": "Journal of Business Research",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "abstract",
+      "dates": [
+        {
+          "date": "2027-03-31",
+          "for": "abstract",
+          "track": "regular"
+        },
+        {
+          "date": "2027-10-31",
+          "for": "paper",
+          "track": "regular"
+        }
+      ],
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/336711/extending-the-reach-and-rigor-of-qualitative-methods-in-obhr",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/336711/extending-the-reach-and-rigor-of-qualitative-methods-in-obhr",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Journal of Business Research"
+        }
+      ]
+    },
+    {
       "id": "elsevier-337135",
       "title": "Origins and Stabilization of Economic Cycles: A special issue in honor of Kazuo Nishimura",
       "kind": "special-issue",
@@ -36194,6 +36569,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Journal of Economic Behavior & Organization"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-337324",
+      "title": "Global Trade Fragmentation and Regional Trade Alliances",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "european-economic-review",
+      "venue_rule": "field",
+      "venue_name": "European Economic Review",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/337324/global-trade-fragmentation-and-regional-trade-alliances",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/337324/global-trade-fragmentation-and-regional-trade-alliances",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "European Economic Review"
         }
       ]
     },
@@ -36799,6 +37207,39 @@
           "deadline": "2027-04-01",
           "first_seen": "2026-12-23",
           "read": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-336776",
+      "title": "Artificial Intelligence and Social Media in B2B Markets: Transforming Relationships, Capabilities, and Value Creation",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "industrial-marketing-management",
+      "venue_rule": "field",
+      "venue_name": "Industrial Marketing Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-01",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/336776/artificial-intelligence-and-social-media-in-b2b-markets-transforming-relationships-capabilities-and-value-creation",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/336776/artificial-intelligence-and-social-media-in-b2b-markets-transforming-relationships-capabilities-and-value-creation",
+          "listing": "publication",
+          "deadline": "2027-04-01",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Industrial Marketing Management"
         }
       ]
     },
@@ -39633,6 +40074,39 @@
       ]
     },
     {
+      "id": "elsevier-334680",
+      "title": "Emerging Methods in Information Systems",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "information-and-management",
+      "venue_rule": "field",
+      "venue_name": "Information & Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/334680/emerging-methods-in-information-systems",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/334680/emerging-methods-in-information-systems",
+          "listing": "publication",
+          "deadline": "2027-04-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Information & Management"
+        }
+      ]
+    },
+    {
       "id": "elsevier-339906",
       "title": "Composing in the Cyber-Social Turn",
       "kind": "special-issue",
@@ -40282,6 +40756,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Personality and Individual Differences"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-336815",
+      "title": "Strategic adaptation of MNEs in a fragmented global institutional landscape",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "international-business-review",
+      "venue_rule": "field",
+      "venue_name": "International Business Review",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-05-01",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/336815/strategic-adaptation-of-mnes-in-a-fragmented-global-institutional-landscape",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/336815/strategic-adaptation-of-mnes-in-a-fragmented-global-institutional-landscape",
+          "listing": "publication",
+          "deadline": "2027-05-01",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "International Business Review"
         }
       ]
     },
@@ -41651,6 +42158,39 @@
       ]
     },
     {
+      "id": "elsevier-335920",
+      "title": "Omega 55th Anniversary Special Issue - Data Envelopment Analysis at Fifty: From efficiency measurement to intelligent data-enabled analytics and decision making",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "omega",
+      "venue_rule": "field",
+      "venue_name": "Omega",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-05-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/335920/omega-55th-anniversary-special-issue-data-envelopment-analysis-at-fifty-from-efficiency-measurement-to-intelligent-data-enabled-analytics-and-decision-making",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/335920/omega-55th-anniversary-special-issue-data-envelopment-analysis-at-fifty-from-efficiency-measurement-to-intelligent-data-enabled-analytics-and-decision-making",
+          "listing": "publication",
+          "deadline": "2027-05-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Omega"
+        }
+      ]
+    },
+    {
       "id": "elsevier-336983",
       "title": "Conscious awareness across the senses",
       "kind": "special-issue",
@@ -42862,6 +43402,39 @@
       ]
     },
     {
+      "id": "cambridge-experimental-economics-call-for-papers-special-issue-of-experimental-economics-games-exper",
+      "title": "Special Issue of Experimental Economics - Games: Experiments and Behavioral Theory",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "experimental-economics",
+      "venue_rule": "field",
+      "venue_name": "Experimental Economics",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.cambridge.org/core/journals/experimental-economics/announcements/call-for-papers/call-for-papers-special-issue-of-experimental-economics-games-experiments-and-behavioral-theor",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "cambridge",
+          "role": "publisher",
+          "url": "https://www.cambridge.org/core/journals/experimental-economics/announcements/call-for-papers/call-for-papers-special-issue-of-experimental-economics-games-experiments-and-behavioral-theor",
+          "listing": "publication",
+          "deadline": "2027-06-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Experimental Economics"
+        }
+      ]
+    },
+    {
       "id": "elsevier-332557",
       "title": "The Right Hemisphere in Language",
       "kind": "special-issue",
@@ -42897,6 +43470,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Brain and Language"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-337999",
+      "title": "Omega 55th Anniversary Special Issue - Emerging Operations and Logistics in Platform-Based Digital Economies",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "omega",
+      "venue_rule": "field",
+      "venue_name": "Omega",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/337999/omega-55th-anniversary-special-issue-emerging-operations-and-logistics-in-platform-based-digital-economies",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/337999/omega-55th-anniversary-special-issue-emerging-operations-and-logistics-in-platform-based-digital-economies",
+          "listing": "publication",
+          "deadline": "2027-06-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Omega"
         }
       ]
     },
@@ -44027,6 +44633,39 @@
       ]
     },
     {
+      "id": "elsevier-333137",
+      "title": "Academic Engagement: Promises, Potential, and Unintended Consequences",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "research-policy",
+      "venue_rule": "field",
+      "venue_name": "Research Policy",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-07-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/333137/academic-engagement-promises-potential-and-unintended-consequences",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/333137/academic-engagement-promises-potential-and-unintended-consequences",
+          "listing": "publication",
+          "deadline": "2027-07-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Research Policy"
+        }
+      ]
+    },
+    {
       "id": "springer-djaijffbec",
       "title": "AI-Driven Earth Observation for Sustainability",
       "kind": "special-issue",
@@ -44300,6 +44939,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Behaviour & Information Technology"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-336877",
+      "title": "Trust Under Disruption in B2B Relationships: Repair, Reciprocity, and Resilience in a Fragmenting World",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "industrial-marketing-management",
+      "venue_rule": "field",
+      "venue_name": "Industrial Marketing Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-08-01",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/336877/trust-under-disruption-in-b2b-relationships-repair-reciprocity-and-resilience-in-a-fragmenting-world",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/336877/trust-under-disruption-in-b2b-relationships-repair-reciprocity-and-resilience-in-a-fragmenting-world",
+          "listing": "publication",
+          "deadline": "2027-08-01",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Industrial Marketing Management"
         }
       ]
     },
@@ -44778,6 +45450,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Information Processing & Management"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-337645",
+      "title": "Omega 55th Anniversary Special Issue - Data-Driven Optimization for Smart Cities",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "omega",
+      "venue_rule": "field",
+      "venue_name": "Omega",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-08-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/337645/omega-55th-anniversary-special-issue-data-driven-optimization-for-smart-cities",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/337645/omega-55th-anniversary-special-issue-data-driven-optimization-for-smart-cities",
+          "listing": "publication",
+          "deadline": "2027-08-31",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Omega"
         }
       ]
     },
@@ -45476,6 +46181,39 @@
       ]
     },
     {
+      "id": "elsevier-334500",
+      "title": "AI and Management Control",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "management-accounting-research",
+      "venue_rule": "field",
+      "venue_name": "Management Accounting Research",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-09-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/334500/ai-and-management-control",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/334500/ai-and-management-control",
+          "listing": "publication",
+          "deadline": "2027-09-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Management Accounting Research"
+        }
+      ]
+    },
+    {
       "id": "elsevier-337554",
       "title": "Curated Collection on AI for Good: Ethics, Inclusivity, and Sustainability in Tourism",
       "kind": "special-issue",
@@ -45505,6 +46243,72 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Annals of Tourism Research"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-338112",
+      "title": "Accountability in AI-Enabled Decision Support: Delegation, Oversight, and Decision Quality",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "decision-support-systems",
+      "venue_rule": "field",
+      "venue_name": "Decision Support Systems",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-09-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/338112/accountability-in-ai-enabled-decision-support-delegation-oversight-and-decision-quality",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/338112/accountability-in-ai-enabled-decision-support-delegation-oversight-and-decision-quality",
+          "listing": "publication",
+          "deadline": "2027-09-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Decision Support Systems"
+        }
+      ]
+    },
+    {
+      "id": "elsevier-339865",
+      "title": "Omega 55th Anniversary Special Issue - Agri-food Supply Chains in the Digital and AI Era",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "omega",
+      "venue_rule": "field",
+      "venue_name": "Omega",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-09-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.sciencedirect.com/special-issue/339865/omega-55th-anniversary-special-issue-agri-food-supply-chains-in-the-digital-and-ai-era",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "elsevier",
+          "role": "publisher",
+          "url": "https://www.sciencedirect.com/special-issue/339865/omega-55th-anniversary-special-issue-agri-food-supply-chains-in-the-digital-and-ai-era",
+          "listing": "publication",
+          "deadline": "2027-09-30",
+          "first_seen": "2026-12-31",
+          "read": "2026-12-31",
+          "venue_name": "Omega"
         }
       ]
     },

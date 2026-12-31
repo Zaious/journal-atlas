@@ -10,10 +10,10 @@ science, sociology and anthropology. Library and information science now has
 <!--n:entries_library_science-->35<!--/n--> journals. Other fields grew a lot in December 2026, and still have gaps
 that matter when you read a recommendation:
 
-- **Organization and management: <!--n:entries_management-->49<!--/n-->.** Organization studies and information systems
-  first; a few leading journals each in marketing, accounting, strategy, finance and tourism, and little below them.
+- **Organization and management: <!--n:entries_management-->65<!--/n-->.** Organization studies and information systems
+  first; several leading journals each in marketing, accounting, operations and international business, a few in strategy and tourism, and little below them.
 - **Communication: <!--n:entries_communication-->25<!--/n-->.** Good first answers, few alternatives after a rejection.
-- **Economics: <!--n:entries_economics-->34<!--/n-->.** General and field journals at the top of the ranking, with five in finance; few mid-tier ones.
+- **Economics: <!--n:entries_economics-->50<!--/n-->.** General and field journals at the top of the ranking, with seven in finance; few mid-tier ones.
 - **Linguistics: <!--n:entries_linguistics-->80<!--/n-->.** Applied linguistics, language teaching and assessment, bilingualism and
   language disorders have the most; general and theoretical linguistics have a few leading journals.
 - **Environment: <!--n:entries_environment-->7<!--/n-->.** New in December 2026: water, climate and sustainability journals at the top of the
@@ -65,7 +65,7 @@ Measured 2026-12-30 with `python skills/journal-atlas/scripts/coverage_by_tier.p
   2026-12-30, when the list of papers a venue suits stopped counting unless it names the paper's topic
   ([why](status/SCORING_2026-12-30.md)). Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->858<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->890<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See

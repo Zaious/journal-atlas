@@ -73,6 +73,18 @@
           "deadline": "2027-05-31"
         },
         {
+          "venue": "decision-support-systems",
+          "title": "Accountability in AI-Enabled Decision Support: Delegation, Oversight, and Decision Quality",
+          "url": "https://www.sciencedirect.com/special-issue/338112/accountability-in-ai-enabled-decision-support-delegation-oversight-and-decision-quality",
+          "deadline": "2027-09-30"
+        },
+        {
+          "venue": "decision-support-systems",
+          "title": "Extended Reality (XR) for Enhanced Decision Making and Organizational Transformation",
+          "url": "https://www.sciencedirect.com/special-issue/334253/extended-reality-xr-for-enhanced-decision-making-and-organizational-transformation",
+          "deadline": "2027-01-31"
+        },
+        {
           "venue": "entertainment-computing",
           "title": "The 26th IFIP International Conference on Entertainment Computing",
           "url": "https://www.sciencedirect.com/special-issue/339910/the-26th-ifip-international-conference-on-entertainment-computing",
@@ -85,10 +97,58 @@
           "deadline": "2027-04-30"
         },
         {
+          "venue": "european-economic-review",
+          "title": "Global Trade Fragmentation and Regional Trade Alliances",
+          "url": "https://www.sciencedirect.com/special-issue/337324/global-trade-fragmentation-and-regional-trade-alliances",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "european-economic-review",
+          "title": "Elevated Sovereign Debt and the Fiscal-Monetary Nexus",
+          "url": "https://www.sciencedirect.com/special-issue/327721/elevated-sovereign-debt-and-the-fiscal-monetary-nexus",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "games-and-economic-behavior",
+          "title": "Knowledge and Rationality in Game Theory, Decision Theory, Logic, and AI",
+          "url": "https://www.sciencedirect.com/special-issue/334951/knowledge-and-rationality-in-game-theory-decision-theory-logic-and-ai-a-special-issue-dedicated-to-the-memory-of-joseph-y-halpern",
+          "deadline": "2027-02-13"
+        },
+        {
           "venue": "government-information-quarterly",
           "title": "AI-Driven Governance Transformation in China: Dynamics, Mechanisms, Institutions and Contexts",
           "url": "https://www.sciencedirect.com/special-issue/334065/ai-driven-governance-transformation-in-china-dynamics-mechanisms-institutions-and-contexts",
           "deadline": "2027-01-15"
+        },
+        {
+          "venue": "industrial-marketing-management",
+          "title": "Building a Sustainable World - the Role of Business Relationships and Networks",
+          "url": "https://www.sciencedirect.com/special-issue/336876/building-a-sustainable-world-the-role-of-business-relationships-and-networks",
+          "deadline": "2027-02-01"
+        },
+        {
+          "venue": "industrial-marketing-management",
+          "title": "Trust Under Disruption in B2B Relationships: Repair, Reciprocity, and Resilience in a Fragmenting World",
+          "url": "https://www.sciencedirect.com/special-issue/336877/trust-under-disruption-in-b2b-relationships-repair-reciprocity-and-resilience-in-a-fragmenting-world",
+          "deadline": "2027-08-01"
+        },
+        {
+          "venue": "industrial-marketing-management",
+          "title": "Artificial Intelligence and Social Media in B2B Markets: Transforming Relationships, Capabilities, and Value Creation",
+          "url": "https://www.sciencedirect.com/special-issue/336776/artificial-intelligence-and-social-media-in-b2b-markets-transforming-relationships-capabilities-and-value-creation",
+          "deadline": "2027-04-01"
+        },
+        {
+          "venue": "industrial-marketing-management",
+          "title": "Regional Industrial Marketing Management: Baltic States Summit",
+          "url": "https://www.sciencedirect.com/special-issue/334975/regional-industrial-marketing-management-baltic-states-summit",
+          "deadline": "2027-03-01"
+        },
+        {
+          "venue": "information-and-management",
+          "title": "Emerging Methods in Information Systems",
+          "url": "https://www.sciencedirect.com/special-issue/334680/emerging-methods-in-information-systems",
+          "deadline": "2027-04-30"
         },
         {
           "venue": "information-and-organization",
@@ -127,6 +187,12 @@
           "deadline": "2027-02-01"
         },
         {
+          "venue": "international-business-review",
+          "title": "Strategic adaptation of MNEs in a fragmented global institutional landscape",
+          "url": "https://www.sciencedirect.com/special-issue/336815/strategic-adaptation-of-mnes-in-a-fragmented-global-institutional-landscape",
+          "deadline": "2027-05-01"
+        },
+        {
           "venue": "journal-of-banking-and-finance",
           "title": "New Technology and Economics for Banking and Risk Management",
           "url": "https://www.sciencedirect.com/special-issue/335983/new-technology-and-economics-for-banking-and-risk-management",
@@ -137,6 +203,25 @@
           "title": "Agentic AI for Real-World Evidence Life Cycle Support - Scaling Trustworthy Evaluation of Treatment Safety and Effectiveness",
           "url": "https://www.sciencedirect.com/special-issue/334546/agentic-ai-for-real-world-evidence-life-cycle-support-scaling-trustworthy-evaluation-of-treatment-safety-and-effectiveness",
           "deadline": "2027-01-15"
+        },
+        {
+          "venue": "journal-of-business-research",
+          "title": "Extending the Reach and Rigor of Qualitative Methods in OB/HR",
+          "url": "https://www.sciencedirect.com/special-issue/336711/extending-the-reach-and-rigor-of-qualitative-methods-in-obhr",
+          "deadline": "2027-10-31",
+          "abstract": "2027-03-31"
+        },
+        {
+          "venue": "journal-of-business-research",
+          "title": "Pressure makes diamonds… or not? Investigating Pressure in an Era of Increasing Uncertainty for Businesses and Consumers",
+          "url": "https://www.sciencedirect.com/special-issue/331503/pressure-makes-diamonds-or-not-investigating-pressure-in-an-era-of-increasing-uncertainty-for-businesses-and-consumers",
+          "deadline": "2027-01-15"
+        },
+        {
+          "venue": "journal-of-business-research",
+          "title": "Generative AI in High-Pressure Work Contexts: Behavioral Mechanisms Shaping Managerial and Employee Decision-Making",
+          "url": "https://www.sciencedirect.com/special-issue/330184/generative-ai-in-high-pressure-work-contexts-behavioral-mechanisms-shaping-managerial-and-employee-decision-making",
+          "deadline": "2026-12-31"
         },
         {
           "venue": "journal-of-business-venturing",
@@ -211,6 +296,12 @@
           "deadline": "2027-09-15"
         },
         {
+          "venue": "labour-economics",
+          "title": "Labour Markets in an Unequal World",
+          "url": "https://www.sciencedirect.com/special-issue/337659/labour-markets-in-an-unequal-world",
+          "deadline": "2027-01-31"
+        },
+        {
           "venue": "language-sciences",
           "title": "Sociolinguistics and AI: Approaches, Themes and Insights",
           "url": "https://www.sciencedirect.com/special-issue/324738/sociolinguistics-and-ai-approaches-themes-and-insights",
@@ -221,6 +312,12 @@
           "title": "Contextualizing Leadership: Toward Context-Sensitive Theorizing and Research",
           "url": "https://www.sciencedirect.com/special-issue/337581/contextualizing-leadership-toward-context-sensitive-theorizing-and-research",
           "deadline": "2027-12-01"
+        },
+        {
+          "venue": "management-accounting-research",
+          "title": "AI and Management Control",
+          "url": "https://www.sciencedirect.com/special-issue/334500/ai-and-management-control",
+          "deadline": "2027-09-30"
         },
         {
           "venue": "medical-image-analysis",
@@ -301,6 +398,42 @@
           "deadline": "2027-01-31"
         },
         {
+          "venue": "omega",
+          "title": "Omega 55th Anniversary Special Issue - Agri-food Supply Chains in the Digital and AI Era",
+          "url": "https://www.sciencedirect.com/special-issue/339865/omega-55th-anniversary-special-issue-agri-food-supply-chains-in-the-digital-and-ai-era",
+          "deadline": "2027-09-30"
+        },
+        {
+          "venue": "omega",
+          "title": "Omega 55th Anniversary Special Issue - Emerging Operations and Logistics in Platform-Based Digital Economies",
+          "url": "https://www.sciencedirect.com/special-issue/337999/omega-55th-anniversary-special-issue-emerging-operations-and-logistics-in-platform-based-digital-economies",
+          "deadline": "2027-06-30"
+        },
+        {
+          "venue": "omega",
+          "title": "Omega 55th Anniversary Special Issue - Data-Driven Optimization for Smart Cities",
+          "url": "https://www.sciencedirect.com/special-issue/337645/omega-55th-anniversary-special-issue-data-driven-optimization-for-smart-cities",
+          "deadline": "2027-08-31"
+        },
+        {
+          "venue": "omega",
+          "title": "Omega 55th Anniversary Special Issue - Data Envelopment Analysis at Fifty: From efficiency measurement to intelligent data-enabled analytics and decision making",
+          "url": "https://www.sciencedirect.com/special-issue/335920/omega-55th-anniversary-special-issue-data-envelopment-analysis-at-fifty-from-efficiency-measurement-to-intelligent-data-enabled-analytics-and-decision-making",
+          "deadline": "2027-05-31"
+        },
+        {
+          "venue": "omega",
+          "title": "AI-Augmented MS/OR for Digital Operations and Emerging Technologies",
+          "url": "https://www.sciencedirect.com/special-issue/330123/ai-augmented-msor-for-digital-operations-and-emerging-technologies",
+          "deadline": "2026-12-31"
+        },
+        {
+          "venue": "omega",
+          "title": "Special Issue on Data-Enabled Analytics for Insightful and Responsible Decision-Making",
+          "url": "https://www.sciencedirect.com/special-issue/327427/special-issue-on-data-enabled-analytics-for-insightful-and-responsible-decision-making",
+          "deadline": "2026-12-31"
+        },
+        {
           "venue": "personality-and-individual-differences",
           "title": "Measurement and Correlates of the Impostor Phenomenon",
           "url": "https://www.sciencedirect.com/special-issue/335340/measurement-and-correlates-of-the-impostor-phenomenon",
@@ -329,6 +462,12 @@
           "title": "Cognition, Effort, And Emotions: Advancing Sport, Exercise & Performance Psychology",
           "url": "https://www.sciencedirect.com/special-issue/339635/cognition-effort-and-emotions-advancing-sport-exercise-performance-psychology",
           "deadline": "2027-01-31"
+        },
+        {
+          "venue": "research-policy",
+          "title": "Academic Engagement: Promises, Potential, and Unintended Consequences",
+          "url": "https://www.sciencedirect.com/special-issue/333137/academic-engagement-promises-potential-and-unintended-consequences",
+          "deadline": "2027-07-30"
         },
         {
           "venue": "studies-in-history-and-philosophy-of-science-part-a",
@@ -710,6 +849,12 @@
           "url": "https://www.cambridge.org/core/journals/data-and-policy/announcements/call-for-papers/literacy-at-a-time-of-ai",
           "deadline": "2027-05-31",
           "abstract": "2027-01-11"
+        },
+        {
+          "venue": "experimental-economics",
+          "title": "Special Issue of Experimental Economics - Games: Experiments and Behavioral Theory",
+          "url": "https://www.cambridge.org/core/journals/experimental-economics/announcements/call-for-papers/call-for-papers-special-issue-of-experimental-economics-games-experiments-and-behavioral-theor",
+          "deadline": "2027-06-30"
         },
         {
           "venue": "journal-of-child-language",

@@ -40,11 +40,11 @@
       "read": "2026-12-31",
       "status": "read",
       "name": "Cambridge Core",
-      "listings": 6,
+      "listings": 7,
       "lists": {
         "calls": {
-          "listed": 7,
-          "read": 6,
+          "listed": 8,
+          "read": 7,
           "pages_not_read": 0
         }
       }
@@ -97,11 +97,11 @@
       "read": "2026-12-31",
       "status": "read",
       "name": "ScienceDirect (Elsevier)",
-      "listings": 63,
+      "listings": 86,
       "lists": {
         "calls": {
-          "listed": 63,
-          "read": 63,
+          "listed": 86,
+          "read": 86,
           "pages_not_read": 0
         }
       }
