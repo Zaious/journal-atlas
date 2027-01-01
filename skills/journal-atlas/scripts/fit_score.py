@@ -116,6 +116,13 @@ WEAK_SUPPORT_GAIN = 20.0
 # see compute_score(). How it was chosen: docs/status/SCORING_2027-01-01.md.
 BESIDE_TOPIC_GAIN = 20.0
 
+# The part of the topic score that comes from how near the rest of the venue's articles
+# are to the paper's topics; see score_nearness(). How the three numbers were chosen:
+# docs/status/SCORING_2027-01-01b.md.
+NEARNESS_PART = 0.375
+NEARNESS_FULL = 0.4     # this nearness gives full marks
+NEARNESS_VENUES = 50    # with fewer venues, which topics go together cannot be told
+
 # How a matched topic is scored; see topic_match_score(). How the three numbers
 # were chosen and tested: docs/status/TOPIC_SHARE_2026-12.md.
 TOPIC_FULL_SHARE = 0.10    # this share of the venue's articles gives full marks
@@ -210,6 +217,9 @@ class Paper:
     # to carry a venue alone.
     distinct_topics: list[str] = field(default_factory=list)
     minor_topics: list[str] = field(default_factory=list)
+    # For each of distinct_topics, how often the same venues list it and each other
+    # topic name, 0-1. Set by expand_topics() for score_nearness().
+    near_topics: dict[str, dict[str, float]] = field(default_factory=dict)
     # What to do with venues that take English and other languages. Only the
     # user's own statement may change it from "include".
     multilingual_venues: str = "include"  # include / last / exclude
@@ -2891,6 +2901,68 @@ def score_topic_density(paper: Paper, journal: dict[str, Any]) -> Optional[float
     return sum(map(best, paper.topics)) / len(paper.topics)
 
 
+def topic_portions(journal: dict[str, Any]) -> dict[str, float]:
+    """What part of the articles in the venue's table each topic has; the parts add up to 1."""
+    shares = {topic: count / total for topic, count, total in journal.get("topic_shares") or [] if total}
+    counted = journal.get("topics") or []
+    listed = sum(count for _, count in counted)
+    shares.update({topic: count / listed for topic, count in counted
+                   if topic not in shares and not is_trace(count, listed)} if listed else {})
+    for topic in journal.get("topic_names") or []:
+        shares.setdefault(topic, TOPIC_FULL_SHARE)
+    whole = sum(shares.values())
+    return {topic: share / whole for topic, share in shares.items()} if whole else {}
+
+
+def set_near_topics(paper: Paper, journals: list[dict[str, Any]], names: dict[str, set[str]]) -> None:
+    """Work out paper.near_topics. `names`: the topic names that each of the
+    paper's topics stands for.
+
+    Two topic names are near when the same venues publish on both, measured as the
+    cosine of their shares. A topic of three or more that no venue lists together
+    with any other topic of the paper is left at nothing: it is often one that was
+    read into the paper by its wording. "Water Governance and Infrastructure", for a
+    field experiment on a water tax, is listed by three journals of anthropology,
+    and they came before journals of environmental economics."""
+    paper.near_topics = {}
+    if len(journals) < NEARNESS_VENUES:
+        return
+    tables = [topic_portions(journal) for journal in journals]
+    lengths: Counter = Counter()
+    for table in tables:
+        lengths.update(table)
+    by_topic = {topic: [table for table in tables if not wanted.isdisjoint(table)] for topic, wanted in names.items()}
+    joined = {topic for topic, wanted in names.items()
+              if any(not wanted.isdisjoint(table) for other, listing in by_topic.items() if other != topic
+                     for table in listing)}
+    if len(names) < 3 or len(joined) < 2:
+        joined = set(names)
+    for topic, wanted in names.items():
+        near: dict[str, float] = {}
+        for name in wanted if topic in joined else ():
+            together: dict[str, float] = {}
+            for table in by_topic[topic]:
+                if name in table:
+                    root = math.sqrt(table[name])
+                    for other, share in table.items():
+                        together[other] = together.get(other, 0.0) + root * math.sqrt(share)
+            for other, amount in together.items():
+                near[other] = max(near.get(other, 0.0), amount / math.sqrt(lengths[name] * lengths[other]))
+        paper.near_topics[topic] = near
+
+
+def score_nearness(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
+    """0-100 for how near all that the venue publishes is to the paper's topics, or
+    None when that was not worked out. A table of topics names about ten, and a
+    paper's topic may miss it by a name: this sees that a journal of labour
+    economics is near "Employment and Welfare Studies" although it does not list it."""
+    if not paper.near_topics:
+        return None
+    portions = topic_portions(journal)
+    found = (sum(share * near.get(topic, 0.0) for topic, share in portions.items()) for near in paper.near_topics.values())
+    return 100.0 * sum(min(1.0, value / NEARNESS_FULL) for value in found) / len(paper.near_topics)
+
+
 def score_methodology(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     """0-100 methodology receptiveness (0-5 in TEMPLATE), or None if unknown."""
     if not paper.methodology or not journal.get("methodology_scores"):
@@ -3131,6 +3203,12 @@ def compute_score(
         "voice_compatibility": score_voice(paper, journal),
         "strategic_factors": score_strategic(paper, journal),
     }
+    # A venue that matches one of the topics is also judged by the rest of what it
+    # publishes (2027-01-01). One that matches none stays at 0: nearness orders the
+    # venues on the subject and does not make one.
+    nearness = score_nearness(paper, journal) if dims["topic_density"] else None
+    if nearness is not None:
+        dims["topic_density"] = (1 - NEARNESS_PART) * dims["topic_density"] + NEARNESS_PART * nearness
     known = {k: v for k, v in dims.items() if v is not None}
     if not known:  # nothing for it and nothing against it
         return SHRINKAGE_PRIOR, dims
@@ -3350,6 +3428,7 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
 
     report = {}
     same: set[tuple[frozenset, frozenset]] = set()
+    stands_for: dict[str, set[str]] = {}
     paper.distinct_topics, paper.minor_topics = [], []
     given, paper.topics = paper.topics, [t for t in paper.topics if set(_words(t)) - _JOINING_WORDS]
     for topic in given:
@@ -3394,9 +3473,11 @@ def expand_topics(paper: Paper, journals: list[dict[str, Any]],
         if listed_by and (frozenset(direct + read_as), frozenset(loose)) not in same:
             same.add((frozenset(direct + read_as), frozenset(loose)))
             paper.distinct_topics.append(topic)
+            stands_for[topic] = {*direct, *read_as}
         report[topic] = {"read_as": read_as, "loose": loose, "nearest": nearest, "matches": bool(direct or read_as),
                          "venues": listed_by}
     paper.minor_topics = _minor_topics(paper, journals, {t: report[t]["venues"] for t in paper.distinct_topics})
+    set_near_topics(paper, journals, stands_for)
     return report
 
 
@@ -3529,7 +3610,7 @@ FLAG_ATTRIBUTES = {
     "fields": "fields", "manuscript_languages": "manuscript_languages",
     "multilingual_venues": "multilingual_venues",
 }
-_SET_BY_THE_SCORER = {"topic_aliases", "loose_aliases", "distinct_topics", "minor_topics"}
+_SET_BY_THE_SCORER = {"topic_aliases", "loose_aliases", "distinct_topics", "minor_topics", "near_topics"}
 
 
 def build_paper(args: argparse.Namespace) -> Paper:
