@@ -120,6 +120,9 @@ function SiteFooter({ page }: { page: PageMeta }) {
           <a href={localePath(lang, BOARDS_PATH)}>{text.footerLinks.boards}</a>
         </li>
         <li>
+          <a href={label("connect").path}>{text.footerLinks.connect}</a>
+        </li>
+        <li>
           <a href={label("contribute").path}>{text.footerLinks.contribute}</a>
         </li>
         <li>

@@ -159,10 +159,11 @@ def test_frontend_hardcodes_no_corpus_numbers():
 def test_frontend_names_no_model_or_provider():
     """The models behind the demo change (it has moved providers twice).
     /api/health reports the live ones; a name typed into the page is a claim
-    about a deployment the page cannot see."""
+    about a deployment the page cannot see. The address of a link is not text
+    the page says: /connect/ links the guides of the assistants it names."""
     pattern = re.compile(r"claude-|gemini|haiku|sonnet|(?<!sc)opus|gpt-|anthropic|openai", re.I)
     hits = [f"{p}:{n}: {line.strip()}" for p, n, line in _frontend_prose_lines()
-            if pattern.search(line)]
+            if pattern.search(re.sub(r'href="[^"]*"', "", line))]
     assert not hits, "model or provider names typed into the front end:\n" + "\n".join(hits)
 
 

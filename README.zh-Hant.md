@@ -41,6 +41,7 @@ flowchart LR
 
 - **用網站**：[journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com/zh-hant/)，什麼都不用設定。
 - **裝進你自己的 AI 工具**：Claude Code 的 plugin、claude.ai 的 skill，或給 ChatGPT 用的一組檔案。見[安裝方式](#安裝方式)。
+- **只加一個網址，不用安裝**：把 `https://api.journal-atlas.chroniclecore.com/mcp` 加進 Claude 或 ChatGPT。[怎麼連接](https://journal-atlas.chroniclecore.com/zh-hant/connect/)。
 - **在自己的電腦上跑**：計分只需要 Python 3.10 以上，不用 API key，也不用另裝套件。
 
 ```bash
@@ -171,7 +172,17 @@ git clone https://github.com/Zaious/journal-atlas.git ~/.claude/skills/journal-a
 
 ChatGPT 會讀條目，但不會執行評分程式，所以它給的順序是模型的判斷，不是計算出來的分數。
 
-### Option 4：純瀏覽知識庫
+### Option 4：用網址連接 AI 助理（MCP）
+
+不用 clone，也不用安裝：在 Claude 把 `https://api.journal-atlas.chroniclecore.com/mcp` 加成自訂連接器，或在 ChatGPT（Business、Enterprise、Edu）加成自訂 MCP 伺服器。在 Claude Code：
+
+```bash
+claude mcp add --transport http --scope user journal-atlas https://api.journal-atlas.chroniclecore.com/mcp
+```
+
+之後你的助理就能查期刊、研討會和開放中的徵稿，並拿到計算出來的分數；論文由它自己讀。步驟在[網站上](https://journal-atlas.chroniclecore.com/zh-hant/connect/)，工具說明在 [docs/zh-Hant/MCP.md](docs/zh-Hant/MCP.md)。
+
+### Option 5：純瀏覽知識庫
 
 在 GitHub 上瀏覽 [`skills/journal-atlas/references/journals/`](skills/journal-atlas/references/journals/)。每個期刊就是一份可讀的 Markdown 頁。不需要 AI。
 

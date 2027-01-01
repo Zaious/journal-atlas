@@ -5,6 +5,8 @@ fastapi==0.162.5
 starlette==1.7.0
 uvicorn[standard]==0.54.0
 python-dotenv==1.2.4
+# The address at which other people's assistants connect (mcp_server.py). Needs Python 3.11.
+mcp==2.4.1
 
 # LLM providers: see providers.py. Only the one named by LLM_PROVIDER is
 # used at runtime, but both are installed so the API-shape smoke tests can

@@ -12,6 +12,8 @@ That is all this module records, and it is deliberately narrow:
   corpus itself defines, never free text.
 * Which of the page's starting points was chosen (see STARTS).
 * How many follow-up questions were asked, and how many were refused by a limit.
+* For assistants that connect over MCP (mcp_server.py): how often each tool
+  answered and how often it did not. Never what was asked.
 
 It never sees an address, a header, a user agent, or any part of what was
 pasted. The totals are written to one small JSON file (``usage.json`` next to
@@ -49,6 +51,9 @@ OUTCOMES = (
 
 # What the visitor said they start from.
 STARTS = ("paper", "direction", "calls")
+
+# The tools of mcp_server.py, and whether a request to one got an answer.
+TOOLS = ("find_topic_names", "match_venues", "filter_venues", "find_calls", "search", "fetch")
 
 KEEP_DAYS = 30
 _FIELD_MAX_LEN = 40
@@ -129,7 +134,9 @@ class UsageCounter:
             starts = Counter({s: _count(_table(b.get("starts")).get(s)) for s in STARTS})
             self._days[key] = {"outcomes": +outcomes, "top_field": +fields, "starts": +starts,
                                "followups": _count(b.get("followups")),
-                               "followups_refused": _count(b.get("followups_refused"))}
+                               "followups_refused": _count(b.get("followups_refused")),
+                               "tools": +Counter({(t, ok): _count(_table(_table(b.get("tools")).get(t)).get(ok))
+                                                  for t in TOOLS for ok in ("answered", "failed")})}
         self._prune(time.time())
 
     def _prune(self, now: float) -> None:
@@ -149,7 +156,8 @@ class UsageCounter:
             "days": {k: {"outcomes": dict(b["outcomes"]), "top_field": dict(b["top_field"]),
                          "starts": dict(b["starts"]),
                          "followups": b["followups"],
-                         "followups_refused": b["followups_refused"]} for k, b in self._days.items()},
+                         "followups_refused": b["followups_refused"],
+                         "tools": self._tools(b)} for k, b in self._days.items()},
         }
         try:
             self._path.parent.mkdir(parents=True, exist_ok=True)
@@ -160,12 +168,17 @@ class UsageCounter:
             # Counting must never break a search; the next change tries again.
             pass
 
+    @staticmethod
+    def _tools(bucket: dict) -> dict:
+        return {t: {ok: bucket["tools"][t, ok] for ok in ("answered", "failed")}
+                for t in TOOLS if bucket["tools"][t, "answered"] or bucket["tools"][t, "failed"]}
+
     def _bucket(self, now: float) -> dict:
         day = _day(now)
         bucket = self._days.get(day)
         if bucket is None:
             bucket = {"outcomes": Counter(), "top_field": Counter(), "starts": Counter(), "followups": 0,
-                      "followups_refused": 0}
+                      "followups_refused": 0, "tools": Counter()}
             self._days[day] = bucket
             self._prune(now)
         return bucket
@@ -193,6 +206,14 @@ class UsageCounter:
             self._bucket(now)["followups_refused" if refused else "followups"] += 1
             self._save()
 
+    def record_tool(self, tool: str, answered: bool, now: float | None = None) -> None:
+        if tool not in TOOLS:
+            raise ValueError("unknown tool")
+        now = time.time() if now is None else now
+        with self._lock:
+            self._bucket(now)["tools"][tool, "answered" if answered else "failed"] += 1
+            self._save()
+
     def snapshot(self, days: int = 14, now: float | None = None) -> dict:
         with self._lock:
             self._prune(time.time() if now is None else now)
@@ -209,6 +230,8 @@ class UsageCounter:
                     "starts": {s: b["starts"].get(s, 0) for s in STARTS},
                     "followups": b["followups"],
                     "followups_refused": b["followups_refused"],
+                    # Only the tools that were used.
+                    "tools": self._tools(b),
                 })
             return {
                 "days": rows,

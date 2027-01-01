@@ -45,7 +45,7 @@ async function get(url) {
 
 // Every page in both languages. The Chinese ones live under /zh-hant/ and must
 // say so in <html lang> and point back at their English counterpart.
-const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/privacy/", "/status/", "/boards/", "/calls/"];
+const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/connect/", "/privacy/", "/status/", "/boards/", "/calls/"];
 for (const lang of ["en", "zh-Hant"]) {
   for (const page of PAGES) {
     const path = lang === "en" ? page : `/zh-hant${page}`;

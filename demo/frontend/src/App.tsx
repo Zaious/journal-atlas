@@ -5,6 +5,7 @@ import { Layout } from "./components/Layout";
 import { LangContext, type Lang } from "./i18n";
 import About from "./pages/About";
 import Ai from "./pages/Ai";
+import Connect from "./pages/Connect";
 import Contribute from "./pages/Contribute";
 import Glossary from "./pages/Glossary";
 import Home from "./pages/Home";
@@ -13,6 +14,7 @@ import Privacy from "./pages/Privacy";
 import Status from "./pages/Status";
 import AboutZh from "./pages/zh-Hant/About";
 import AiZh from "./pages/zh-Hant/Ai";
+import ConnectZh from "./pages/zh-Hant/Connect";
 import PrivacyZh from "./pages/zh-Hant/Privacy";
 import { resolvePage, type PageId } from "./site";
 
@@ -24,8 +26,8 @@ import { resolvePage, type PageId } from "./site";
  * words from the language's message table.
  */
 const BODIES: Record<Lang, Record<PageId, ComponentType>> = {
-  en: { home: Home, about: About, ai: Ai, glossary: Glossary, contribute: Contribute, privacy: Privacy, status: Status, notfound: NotFound },
-  "zh-Hant": { home: Home, about: AboutZh, ai: AiZh, glossary: Glossary, contribute: Contribute, privacy: PrivacyZh, status: Status, notfound: NotFound },
+  en: { home: Home, about: About, ai: Ai, glossary: Glossary, contribute: Contribute, connect: Connect, privacy: Privacy, status: Status, notfound: NotFound },
+  "zh-Hant": { home: Home, about: AboutZh, ai: AiZh, glossary: Glossary, contribute: Contribute, connect: ConnectZh, privacy: PrivacyZh, status: Status, notfound: NotFound },
 };
 
 /**

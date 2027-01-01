@@ -176,6 +176,7 @@ them in new fields added on 11-23. The eight days after that changed it more:
 | 12-31 | 32 journals in business and economics: marketing, accounting, operations, information systems, finance, labour, growth, experimental economics and economic history. Which journals to add was taken from the list of [academic_writing_skills](https://github.com/iik1/academic_writing_skills) (MIT); the facts come from the pages each entry cites | 1013 |
 | 12-31 | 24 more journals from the same list: accounting, human resources, forecasting, information systems, business history, finance, macroeconomics, public finance, inequality, social choice, cultural and ecological economics | 1037 |
 | 2027-01-01 | 20 more journals from the same list: law and economics, finance, econometrics, economic history, agricultural, environmental, health and development economics, human capital, productivity, and work and aging | 1057 |
+| 2027-01-01 | Other people's AI assistants can connect by address and search venues and calls and get fit scores, with no account and nothing stored ([how](MCP.md)) | 1057 |
 
 The new entries were written the same way as before: an AI reads the venue's own
 pages and cites them, and what it cannot find stays blank. No person has checked

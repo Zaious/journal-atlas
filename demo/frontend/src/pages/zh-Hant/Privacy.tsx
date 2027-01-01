@@ -6,6 +6,7 @@ import { ISSUES_URL, SITE } from "../../site";
 const S = sections([
   ["your-text", "你貼上的文字"],
   ["api-keeps", "API 保存什麼"],
+  ["assistants", "如果你連接自己的 AI"],
   ["contributions", "你為貢獻而送出的內容"],
   ["editorial-boards", "列在編輯委員會名單上的人"],
   ["browser", "在你的瀏覽器中"],
@@ -14,7 +15,7 @@ const S = sections([
 ] as const);
 
 /** Bump with any change to what the site or API collects or who receives it. Same date as the English page. */
-const EFFECTIVE = "2026-12-23";
+const EFFECTIVE = "2027-01-01";
 
 /**
  * 繁體中文版 of pages/Privacy.tsx, written section for section against it. The
@@ -82,6 +83,13 @@ export default function Privacy() {
             站前面的網頁伺服器與 API 以網頁伺服器通常的方式處理請求，可能在自己的日誌中記錄位址、網址、時間與瀏覽器的 user-agent 字串。此外，本站頁面會載入 Cloudflare Web Analytics（見下方）；除此之外與上述匿名彙總，本專案不做其他計數。
           </li>
         </ul>
+      </section>
+
+      <section id="assistants">
+        <h2>{S.h("assistants")}</h2>
+        <p>
+          如果你<a href="/zh-hant/connect/">把 AI 助理連到</a> Journal Atlas，助理會把它從論文讀出來的條件送到 API，例如主題、方法、長度和預算，或是你的搜尋字詞。API 不要求論文的文字，也不會把任何東西轉交給模型供應商。送來的內容不儲存，只在上面那份公開的彙總裡，記下每天每個工具用了幾次。助理本身會保留什麼，由製作它的公司決定。
+        </p>
       </section>
 
       {/* Build-time markup (locales/privacyContrib.tsx via prerendered.ts): plain prose, kept out of the bundle. */}

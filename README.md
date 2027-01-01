@@ -41,6 +41,7 @@ The model does not set the order. Every score comes with the share of it that re
 
 - **On the website:** [journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com), with nothing to set up.
 - **In your own AI tool:** a plugin for Claude Code, a skill for claude.ai, or a set of files for ChatGPT. See [Installation](#installation).
+- **By address, with nothing to install:** add `https://api.journal-atlas.chroniclecore.com/mcp` to Claude or ChatGPT. [How to connect](https://journal-atlas.chroniclecore.com/connect/).
 - **On your computer:** the scoring needs Python 3.10 or newer, no API key and no other package.
 
 ```bash
@@ -177,7 +178,17 @@ The package holds the advisor only. To share what you know about a journal, use 
 
 ChatGPT reads the entries but does not run the scoring script, so its order is the model's judgement, not a computed score.
 
-### Option 4: Just browse the knowledge base
+### Option 4: Connect an assistant by address (MCP)
+
+Nothing to clone or install: add `https://api.journal-atlas.chroniclecore.com/mcp` as a custom connector in Claude, or as a custom MCP server in ChatGPT (Business, Enterprise and Edu). In Claude Code:
+
+```bash
+claude mcp add --transport http --scope user journal-atlas https://api.journal-atlas.chroniclecore.com/mcp
+```
+
+Your assistant then looks up venues and open calls and gets computed scores, and it reads your paper on its own side. Steps are on the [website](https://journal-atlas.chroniclecore.com/connect/), the tools in [docs/MCP.md](docs/MCP.md).
+
+### Option 5: Just browse the knowledge base
 
 Browse [`skills/journal-atlas/references/journals/`](skills/journal-atlas/references/journals/) on GitHub. Every journal is a readable Markdown page. No AI required.
 
