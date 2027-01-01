@@ -312,7 +312,8 @@ export const HOME: Record<Lang, HomeText> = {
           <div className="feature-visual">
             {install}
             <p className="footnote">
-              Then restart Claude Code. Claude Desktop, ChatGPT and plain-git setups are in the{" "}
+              Then restart Claude Code. Without installing anything, you can also{" "}
+              <a href="/connect/">connect Claude or ChatGPT by address</a>. Other setups are in the{" "}
               <a href={`${SITE.repoUrl}#installation`} target="_blank" rel="noreferrer">
                 installation guide
               </a>
@@ -626,7 +627,7 @@ export const HOME: Record<Lang, HomeText> = {
           <div className="feature-visual">
             {install}
             <p className="footnote">
-              然後重新啟動 Claude Code。Claude Desktop、ChatGPT 與純 git 的設定方式見
+              然後重新啟動 Claude Code。也可以什麼都不裝，<a href="/zh-hant/connect/">用一個網址連接 Claude 或 ChatGPT</a>。其他設定方式見
               <a href={`${SITE.repoUrl}#installation`} target="_blank" rel="noreferrer">
                 安裝指南
               </a>

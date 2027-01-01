@@ -82,6 +82,10 @@ export const SITE = {
   ogImage: { en: "/og.png", "zh-Hant": "/og-zh-hant.png" } satisfies Record<Lang, string>,
 } as const;
 
+/** The address other people's assistants connect to (demo/backend/mcp_server.py, docs/MCP.md). */
+export const MCP_URL = `${SITE.apiUrl}/mcp`;
+export const MCP_COMMAND = `claude mcp add --transport http --scope user journal-atlas ${MCP_URL}`;
+
 export const ISSUES_URL = `${SITE.repoUrl}/issues`;
 
 export type { PageId };
@@ -197,6 +201,11 @@ const BASE: PageBase[] = [
       en: ["src/pages/Contribute.tsx", "src/locales/contribute.tsx", "src/components/ContributeForm.tsx"],
       "zh-Hant": ["src/pages/Contribute.tsx", "src/locales/contribute.tsx", "src/components/ContributeForm.tsx"],
     },
+  },
+  {
+    id: "connect",
+    path: "/connect/",
+    sources: { en: ["src/pages/Connect.tsx"], "zh-Hant": ["src/pages/zh-Hant/Connect.tsx"] },
   },
   {
     id: "privacy",

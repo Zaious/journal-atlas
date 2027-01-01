@@ -100,8 +100,14 @@ def checked(call: dict) -> str:
 
 def entry_conditions(slug: str) -> dict | None:
     """The fees, length limit and AI rule of an entry; None when there is no such entry."""
-    path = next((p for p in fit_score.entry_files(fit_score.JOURNALS_ROOT) if p.stem == slug), None)
+    path = _paths(fit_score.JOURNALS_ROOT).get(slug)
     return _read_here(path) if path else None
+
+
+@functools.lru_cache(maxsize=4)
+def _paths(root: Path) -> dict[str, Path]:
+    """The folder is listed once: a search asks for the entry of every call it finds."""
+    return {p.stem: p for p in fit_score.entry_files(root)}
 
 
 def conditions_of(content: str, journal: dict) -> dict:
@@ -146,7 +152,7 @@ def search(calls: list[dict], today: dt.date, terms: list[str] = (), within_days
             left_out[why] += 1
             continue
         found.append({
-            "title": call["title"], "kind": call.get("kind"), "deadline": call["deadline"], "days_left": days,
+            "id": call.get("id"), "title": call["title"], "kind": call.get("kind"), "deadline": call["deadline"], "days_left": days,
             "matched": hits, "entry": call.get("venue"), "venue_name": call.get("venue_name"),
             "organizer": call.get("organizer"), "submit": call.get("submit"), "outcome": call.get("outcome"), "dates": call.get("dates") or [],
             "area": call.get("area"), "note": call.get("note"),

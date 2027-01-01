@@ -46,8 +46,9 @@ from dotenv import load_dotenv
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse, StreamingResponse
+from fastapi.responses import JSONResponse, RedirectResponse, StreamingResponse
 from pydantic import BaseModel, Field, StringConstraints
+from starlette.routing import Route
 
 # Point at the .env beside this file rather than letting load_dotenv() search
 # upward from the working directory. uvicorn is often started from the repo
@@ -68,6 +69,7 @@ import calls  # noqa: E402
 import contribute  # noqa: E402
 import corpus  # noqa: E402
 import explain  # noqa: E402
+import mcp_server  # noqa: E402
 import model_status  # noqa: E402
 import paper_input  # noqa: E402
 import providers  # noqa: E402
@@ -137,6 +139,8 @@ def warm_up() -> None:
     """What the first search would otherwise read from the files while somebody waits."""
     the_corpus()
     calls.menu(calls.today())
+    if MCP.tools:
+        MCP.tools.warm_up()
 
 
 @contextlib.asynccontextmanager
@@ -144,10 +148,11 @@ async def lifespan(_app: FastAPI):
     """Parse the corpus and the calls off the event loop, so /healthz answers
     meanwhile and the first visitor does not wait for it, and start the daily
     model probe."""
-    tasks = [asyncio.create_task(asyncio.to_thread(warm_up))]
-    if PROVIDER is not None and model_status.probe_enabled():
-        tasks.append(asyncio.create_task(model_status.probe_forever(PROVIDER, MODEL_STATUS)))
-    yield
+    async with MCP.running():
+        tasks = [asyncio.create_task(asyncio.to_thread(warm_up))]
+        if PROVIDER is not None and model_status.probe_enabled():
+            tasks.append(asyncio.create_task(model_status.probe_forever(PROVIDER, MODEL_STATUS)))
+        yield
     for task in tasks:
         task.cancel()
 
@@ -740,6 +745,8 @@ class Screening:
     left_out: list[dict]              # [{"reason", "count"}], explain.LEFT_OUT_REASONS
     fallbacks: list[tuple]            # explain.fallback_venues()
     notes: list[dict]                 # explain.ranking_notes()
+    report: dict[str, dict]           # fit_score.expand_topics()
+    results: list[fit_score.JournalScore]  # every venue, those ruled out with their reason
 
 
 # How many of the TOP_N_SCREEN places conferences may take when someone has only
@@ -791,7 +798,7 @@ def screen(paper: fit_score.Paper, venue_type: str | None = None,
     notes = explain.ranking_notes(paper, results, top, report, {js.path: _entry_at(js.path).data for js in results},
                                   start == "direction") if top else []
     return Screening(top, left_out, explain.count_left_out(results),
-                     explain.fallback_venues(the_corpus(), top, passing), notes)
+                     explain.fallback_venues(the_corpus(), top, passing), notes, report, results)
 
 
 def language_items(languages: list[str] | None) -> list[dict]:
@@ -1436,6 +1443,23 @@ async def followup(req: FollowupRequest, request: Request):
         return tab
     USAGE.record_followup()
     return PaidStream(sse_followup(req, tab), tab)
+
+
+# ---------- Other people's assistants ----------
+
+MCP = mcp_server.Endpoint(sys.modules[__name__])
+
+
+@app.get("/mcp", include_in_schema=False)
+async def mcp_in_a_browser(request: Request):
+    """The address is for an assistant. Somebody who opens it gets the page that says how to use it."""
+    if "text/html" in request.headers.get("accept", ""):
+        return RedirectResponse(mcp_server.DOCS_URL)
+    return JSONResponse(status_code=405, content={"message": f"POST only. How to connect: {mcp_server.DOCS_URL}"},
+                        headers={"Allow": "POST"})
+
+
+app.router.routes.append(Route("/mcp", endpoint=MCP, include_in_schema=False))
 
 
 # ---------- Coverage disclosure ----------

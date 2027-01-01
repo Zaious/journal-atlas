@@ -6,6 +6,7 @@ import { ISSUES_URL, SITE } from "../site";
 const S = sections([
   ["your-text", "The text you paste"],
   ["api-keeps", "What the API keeps"],
+  ["assistants", "If you connect your own AI"],
   ["contributions", "What you send to contribute"],
   ["editorial-boards", "People listed on editorial boards"],
   ["browser", "In your browser"],
@@ -14,7 +15,7 @@ const S = sections([
 ] as const);
 
 /** Bump with any change to what the site or API collects or who receives it. */
-const EFFECTIVE = "2026-12-23";
+const EFFECTIVE = "2027-01-01";
 
 /**
  * What happens to the text a visitor pastes.
@@ -123,6 +124,17 @@ export default function Privacy() {
             that and the anonymous totals above, the project does no counting.
           </li>
         </ul>
+      </section>
+
+      <section id="assistants">
+        <h2>{S.h("assistants")}</h2>
+        <p>
+          If you <a href="/connect/">connect an AI assistant</a> to Journal Atlas, the assistant sends the API the
+          attributes it took from your paper, such as topics, method, length and budget, or your search words. The API
+          does not ask for the text of the paper, and it passes nothing on to a model provider. It does not store what
+          is sent. It keeps only how often each tool was used per day, in the same public totals as above. What the
+          assistant itself keeps is set by the company that makes it.
+        </p>
       </section>
 
       {/* Build-time markup (locales/privacyContrib.tsx via prerendered.ts): plain prose, kept out of the bundle. */}

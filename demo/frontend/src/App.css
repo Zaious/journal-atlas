@@ -1045,6 +1045,12 @@ html:has(.results > .calls-results) {
   white-space: pre;
 }
 
+/* On a page of text a long command wraps: scrolled sideways, its end lies under the button. */
+.prose .code-block pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 .copy-button {
   position: absolute;
   top: 0.45rem;

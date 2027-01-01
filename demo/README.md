@@ -7,7 +7,7 @@ between requests is the parsed corpus, the rate-limit counters (per-client ones
 in memory only; the global daily count is also saved, as minutes without an
 address, so that a restart is not a new budget), when the language model last
 worked and last failed, and anonymous daily totals (`GET /api/usage`: searches per
-UTC day, how each ended, field of the best match; no address, no text; see
+UTC day, how each ended, field of the best match, uses of each MCP tool; no address, no text; see
 [`backend/usage.py`](backend/usage.py)), which are saved to one small JSON file
 in the service's data directory (`USAGE_FILE`, or `usage.json` beside
 `APP_DB`) so a redeploy does not wipe them. With neither variable set they stay
@@ -56,6 +56,11 @@ own (`calls`) and replace those that the `screening` event lists by subject labe
 which stay when nothing was chosen ([how it was tested](../docs/status/CALLS_2026-12-31.md)).
 Calls never enter the ranking of venues. `CALLS_ANTHROPIC_API_KEY`
 and `CALLS_MODEL` give this search a key and model of its own.
+
+**An assistant can ask as well.** `POST /mcp` gives other people's AI assistants
+six read-only tools over the same corpus, screening and calls. The assistant reads
+the paper itself and sends attributes, so no model is called here
+([`backend/mcp_server.py`](backend/mcp_server.py), [docs/MCP.md](../docs/MCP.md)).
 
 1. **Extract** (cheap model, schema-constrained) — freeform text → the same `Paper`
    dataclass `fit_score.py` scores against. Topic phrasing is guided by

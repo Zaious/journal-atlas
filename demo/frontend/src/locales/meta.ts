@@ -10,7 +10,7 @@
  */
 import type { Lang } from "../i18n";
 
-export type PageId = "home" | "about" | "ai" | "glossary" | "contribute" | "privacy" | "status" | "notfound";
+export type PageId = "home" | "about" | "ai" | "glossary" | "contribute" | "connect" | "privacy" | "status" | "notfound";
 
 export interface PageText {
   title: string;
@@ -49,6 +49,11 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       description:
         "Correct an entry or share a submission or review experience, with no account: a short form, an AI interview, or GitHub. What open data means here and what happens after you send.",
       navLabel: "Contribute",
+    },
+    connect: {
+      title: "Connect Claude or ChatGPT to Journal Atlas (MCP)",
+      description:
+        "Add one address to your own AI assistant and it can look up journals, conferences and open calls for papers here. No account, nothing to install, read-only.",
     },
     privacy: {
       title: "Privacy: what happens to the text you paste",
@@ -93,6 +98,10 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       description:
         "不需帳號就能修正條目，或分享投稿與審稿經驗：一份簡短表單、AI 訪談，或 GitHub。說明這裡的「開放資料」是什麼意思，以及送出之後會發生什麼。",
       navLabel: "參與貢獻",
+    },
+    connect: {
+      title: "讓 Claude 或 ChatGPT 連到 Journal Atlas（MCP）",
+      description: "把一個網址加進你自己的 AI 助理，它就能直接查這裡的期刊、研討會和開放中的徵稿。不用註冊、不用安裝，只能讀取。",
     },
     privacy: {
       title: "隱私：你貼上的文字會怎麼處理",
