@@ -195,6 +195,9 @@ CONSIDER_TOKENS = 8192
 class AnthropicProvider:
     name = "anthropic"
     metered = True  # extract() and stream() report what they used to `meter(model, usage)`
+    # How often a paper is read. Claude Haiku 5.5 takes no temperature, and two
+    # reads of one abstract share half their topics. Gemini is asked at 0, once.
+    reads = 3
 
     def __init__(self, api_key: str, extraction_model: str, synthesis_model: str,
                  timeout: float, max_retries: int):

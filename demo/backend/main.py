@@ -391,9 +391,56 @@ def with_refused_subjects(reading: Reading, text: str) -> Reading:
     return replace(reading, paper=replace(reading.paper, subjects=named + [s for s in found if s not in named]))
 
 
+# How long the other reads of a paper may take after the first. Of 240 measured
+# groups of three, the slowest read was done 0.1 seconds after a usual one.
+READ_WAIT_SECONDS = 4.0
+
+
+async def several_reads(provider, prompt: str, schema: dict) -> list[dict]:
+    """The model's answers to the same question, at most `provider.reads` of them.
+    One is enough: a read that fails or takes long is left out."""
+    tasks = [asyncio.create_task(provider.extract(prompt, schema)) for _ in range(getattr(provider, "reads", 1))]
+    try:
+        waiting = set(tasks)
+        while waiting and not any(t.done() and not t.exception() for t in tasks):
+            _, waiting = await asyncio.wait(waiting, return_when=asyncio.FIRST_COMPLETED)
+        if waiting:
+            await asyncio.wait(waiting, timeout=READ_WAIT_SECONDS)
+        answers = [t.result() for t in tasks if t.done() and not t.exception()]
+        if not answers:
+            raise tasks[0].exception()
+        for t in tasks:
+            if t.done() and t.exception():
+                _log_failure(t.exception(), "in one of the reads of a paper", providers.classify(t.exception()))
+        return answers
+    finally:
+        for t in tasks:
+            t.cancel()
+        await asyncio.gather(*tasks, return_exceptions=True)
+
+
+def agreed_topics(readings: list[list[str]]) -> list[str]:
+    """The topics that at least two of three reads name, the most named first. Two
+    reads of one abstract share half their topics, and the list of venues changed
+    with them (docs/status/READING_2027-01-01.md). With fewer reads, or when no
+    topic is named twice, those of the first."""
+    if len(readings) < 3:
+        return readings[0]
+    places: dict[str, list[int]] = {}
+    for topics in readings:
+        for place, topic in enumerate(dict.fromkeys(topics)):
+            places.setdefault(topic, []).append(place)
+    agreed = [topic for topic, found in places.items() if len(found) >= 2]
+    return sorted(agreed, key=lambda t: (-len(places[t]), sum(places[t]) / len(places[t]))) or readings[0]
+
+
 async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper") -> Reading:
-    reading = paper_input.read_answer(
-        await provider.extract(_build_extraction_prompt(freeform_text, start), paper_input.schema_with(refused_subjects())), freeform_text)
+    prompt, schema = _build_extraction_prompt(freeform_text, start), paper_input.schema_with(refused_subjects())
+    # Several reads were only tested on papers, so a direction is read once.
+    answers = await several_reads(provider, prompt, schema) if start == "paper" else [await provider.extract(prompt, schema)]
+    readings = [paper_input.read_answer(answer, freeform_text) for answer in answers]
+    reading = readings[0]
+    reading = replace(reading, paper=replace(reading.paper, topics=agreed_topics([r.paper.topics for r in readings])))
     reading = with_refused_subjects(reading, freeform_text)
     if reading.budget is None and money.says_no_budget(freeform_text):
         budget = money.read_budget(0, None)

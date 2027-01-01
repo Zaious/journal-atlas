@@ -207,9 +207,12 @@ on days the cap is actually exhausted.
 
 **The provider enforces its own daily ceiling, independently of this one.** If
 it is lower than `GLOBAL_DAILY_LIMIT`, the provider runs out first and this
-app's cap never fires — and note that each recommendation is **two** provider
-calls (extract + synthesize), so a provider quota of N requests/day allows N/2
-recommendations. Check the real number before raising the cap here; raising it
+app's cap never fires — and note that with Gemini each recommendation is **two**
+provider calls (extract + synthesize), so a provider quota of N requests/day allows N/2
+recommendations. With Claude it is four: a paper is read three times at once and the
+topics that two reads share are kept
+([why and how it was tested](../docs/status/READING_2027-01-01.md)). The choice of open
+calls for papers comes on top. Check the real number before raising the cap here; raising it
 past what the provider allows only converts a readable refusal into an error.
 
 The size caps come first deliberately: rate limits are useless if a single

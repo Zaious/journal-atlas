@@ -263,6 +263,7 @@ class Tab:
         # Only a provider that reports what it used is asked to.
         self._meter = {"meter": self._add} if getattr(provider, "metered", False) else {}
         self._token = token
+        self.reads = getattr(provider, "reads", 1)
         if token is not None:
             ledger.save_holds()
 
