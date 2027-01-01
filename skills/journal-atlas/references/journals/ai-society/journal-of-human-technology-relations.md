@@ -4,6 +4,7 @@
 # Journal of Human-Technology Relations
 
 > **Last verified**: 2026-12-17
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal facts read from the journal's own pages on 2026-12-17, with honest blanks; distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). Experiential signal_quality **0/5** (no first-hand reports, no SciRev or survey data, no published review times). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,12 +38,12 @@
 |--------|-------|------|
 | **Impact Factor** | *(none found — the journal publishes no IF)* | 2026-12-17 |
 | **5-Year IF** | *(none found)* | 2026-12-17 |
-| **h-index** | 10 (OpenAlex) | 2026-12-17 |
+| **h-index** | 11 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | *(pending — not collected 2026-12-17)* | |
 | **Acceptance Rate** | *(none published — not found on the journal's pages, 2026-12-17)* | 2026-12-17 |
 | **Desk Rejection Rate** | *(none published)* — submissions first get an internal scan for relevance and coherence by the Editors-in-Chief (journal About page) | 2026-12-17 |
 | **Quartile (by field)** | *(pending — not collected 2026-12-17)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.10 | 2026-12-17 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.66 | 2027-01-01 |
 | **i10-index** | 12 | 2026-12-17 |
 | **Total Works** | 55 (OpenAlex) | 2026-12-17 |
 
@@ -284,3 +285,4 @@ Double-anonymous review by at least two external reviewers, handled by an Associ
 |------|--------|----|
 | 2026-12-17 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 0/5). OpenAlex metrics and topics; identity, policies, format and editorials from the journal's own pages read 2026-12-17 (facts collected by Muse (Meta), entry written from them). Blanks recorded in AI-Research Notes. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

@@ -5,7 +5,7 @@
 # Journal of Anxiety Disorders
 
 > **Last verified**: 2026-12-27
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 214 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 3.33 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 218 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 5.75 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Neither SciRev nor LetPub provides a usable acceptance/rejection rate figure (SciRev marks n/a; LetPub's "平均录用比例" (average acceptance ratio) field is blank). The only qualitative comment (SciRev, one recent entry) mentions that the editor quickly found reviewers matching the field and that the reviewers were overall professional and fair; even though that paper was finally rejected, the author still felt the review comments helped revise the manuscript. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,980 to USD 3,990; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

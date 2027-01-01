@@ -3,7 +3,7 @@
 # Review of General Psychology
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,10 +31,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 170 | 2026-12-15 2026-05 (OpenAlex) |
-| **i10-index** | 677 | 2026-12-15 2026-05 (OpenAlex) |
-| **2-Year Mean Citedness** | 3.10 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
-| **Total Works** | 867 | 2026-12-15 2026-05 (OpenAlex) |
+| **h-index** | 172 | 2027-01-01 2026-05 (OpenAlex) |
+| **i10-index** | 679 | 2027-01-01 2026-05 (OpenAlex) |
+| **2-Year Mean Citedness** | 5.36 (OpenAlex proxy, not a JCR figure) | 2027-01-01 2026-05 (OpenAlex) |
+| **Total Works** | 868 | 2027-01-01 2026-05 (OpenAlex) |
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and the two Sage-hosted snapshots read show different Impact Factor values (journal description page 2024-03-18 versus journal home page 2026-10-17), so none is copied. | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed). | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev lists "n/a" for manuscripts received and percent accepted (https://scirev.org/journal/review-of-general-psychology/ , retrieved 2026-11-23). | 2026-11-23 |
@@ -332,3 +332,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

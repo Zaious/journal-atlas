@@ -3,6 +3,7 @@
 # West European Politics
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,13 +39,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 178 | 2026-12-22 |
+| **h-index** | 181 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 16% in the last full calendar year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=fwep20), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.94 | 2026-12-22 |
-| **i10-index** | 1961 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.03 | 2027-01-01 |
+| **i10-index** | 1967 | 2027-01-01 |
 | **Total Works** | 3250 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -239,3 +240,4 @@
 | 2026-12-23 | Read in the publisher's open access cost finder: embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

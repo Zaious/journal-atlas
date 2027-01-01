@@ -3,6 +3,7 @@
 # ELCVIA Electronic Letters on Computer Vision and Image Analysis
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — the journal's own pages (about, submissions, announcements, ethics statement) and its DOAJ record, read on 2026-12-27, with honest blanks; no first-hand reports. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,8 +42,8 @@
 | **Acceptance Rate** | 25% of the papers received over two years, by the journal's own statement, which carries no date ([source](https://elcvia.cvc.uab.cat/about), read 2026-12-27) | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.73 | 2026-12-27 |
-| **i10-index** | 100 | 2026-12-27 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.53 | 2027-01-01 |
+| **i10-index** | 101 | 2027-01-01 |
 | **Total Works** | 379 | 2026-12-27 |
 
 ### Review Cycle Time
@@ -239,3 +240,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-27 | New entry: scope, fees, length, first-reply time and acceptance rate from the journal's own pages and its DOAJ record; topic counts and metrics from OpenAlex, each cited; the rest is pending. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

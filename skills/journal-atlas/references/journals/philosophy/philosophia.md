@@ -5,7 +5,7 @@
 # Philosophia
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -44,8 +44,8 @@
 | **Acceptance Rate** | Blank. The journal home page shows no acceptance rate (https://link.springer.com/journal/11406, retrieved 2026-11-23). Survey respondents on the APA Journal Survey Project: two records for this journal, "Philosophia" (n=29, 1 acceptance, 10 rejections, 14 revise-and-resubmit and 3 conditional acceptances among initial verdicts, https://apasurvey.philx.org/journals/772) and "Philosophia: Philosophical Quarterly of Israel" (n=76, 11 acceptances, 29 rejections, 27 revise-and-resubmit and 8 conditional acceptances, https://apasurvey.philx.org/journals/21680); the two are not merged here, and the survey pages aggregate all years | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source states a desk-rejection share | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.78 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 588 (OpenAlex) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.86 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 600 (OpenAlex) | 2027-01-01 |
 | **Total Works** | 3069 (OpenAlex, all years and work types) | 2026-11-23 |
 
 ### Review Cycle Time
@@ -358,3 +358,4 @@ Evidence for this score: the 2023 inaugural editorial, the 2022 outgoing-editor 
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

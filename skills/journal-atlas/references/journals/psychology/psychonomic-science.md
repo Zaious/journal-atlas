@@ -8,6 +8,7 @@
 > **Publication status:** Appears to have ceased publication — OpenAlex records **no publications since 1972** (checked 2026-07-30, ISSN 0033-3131). This entry is retained for historical reference and for rejection-fallback context, but **should not be recommended as a live submission target**. Published 1964-1972 only. Succeeded by **Bulletin of the Psychonomic Society** (itself inactive since 1993); the Psychonomic Society's current titles include **Memory & Cognition** and **Psychonomic Bulletin & Review**. If this is an OpenAlex indexing gap rather than a real closure, please open an issue (see [docs/GOVERNANCE.md](../../../../../docs/GOVERNANCE.md)).
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **0/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -40,7 +41,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 93 | 2026-12-15 (OpenAlex) |
+| **h-index** | 94 | 2027-01-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.00 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
@@ -251,3 +252,4 @@
 | 2026-12-18 | Status (ceased) recorded from the Psychonomic Society page. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

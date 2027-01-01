@@ -5,6 +5,7 @@
 # Philosophy Compass
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 102 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.86 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 103 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 4.34 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 61% (2025, journal-stated) ([source](https://compass.onlinelibrary.wiley.com/journal/17479991/journal-metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -251,3 +252,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

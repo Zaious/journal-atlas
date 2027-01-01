@@ -3,6 +3,7 @@
 # International Journal of Human-Computer Interaction
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -33,10 +34,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 164 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 2598 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 4.46 | 2026-05-13 (OpenAlex) |
-| **Total Works** | 5732 | 2026-12-16 (OpenAlex) |
+| **h-index** | 167 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 2656 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 9.88 | 2027-01-01 (OpenAlex) |
+| **Total Works** | 5787 | 2027-01-01 (OpenAlex) |
 | **Impact Factor** | *(pending)* | |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 16% (calendar year 2025) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=hihc20), read 2026-12-18) | 2026-12-18 |
@@ -289,3 +290,4 @@
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -5,6 +5,7 @@
 # Journal of Clinical and Experimental Neuropsychology
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -38,13 +39,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 195 | 2026-12-15 |
+| **h-index** | 196 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 32% ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.43 | 2026-12-15 |
-| **i10-index** | 2792 | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.34 | 2027-01-01 |
+| **i10-index** | 2800 | 2027-01-01 |
 | **Total Works** | 3999 | 2026-12-16 |
 
 ### Review Cycle Time
@@ -279,3 +280,4 @@
 | 2026-12-25 | AI rule: leniency set to 2, as in the other rated entries under that rule. Publisher's pages read again. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

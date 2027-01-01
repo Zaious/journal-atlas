@@ -5,7 +5,7 @@
 # Minerva
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; wording slips corrected afterwards. No first-hand human reports; not human-verified.
@@ -38,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 92 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 93 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Blank: not read | |
 | **Acceptance Rate** | Blank: no figure on the pages read; SciRev lists none (https://scirev.org/journal/minerva/) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank: no figure on the pages read; SciRev prints none | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read). Spine levels: Jufo 3, Norwegian register level 2 (national lists, not quality scores) | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.20 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 742 | 2026-12-15|
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.30 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 758 | 2027-01-01|
 | **Total Works** | 2180 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -344,3 +344,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

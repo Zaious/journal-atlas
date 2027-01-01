@@ -3,6 +3,7 @@
 # Bulletin of Educational Research (教育研究集刊)
 
 > **Last verified**: 2026-12-21
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-21, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Topic table from**: OpenAlex Sources API (CC0)
@@ -38,7 +39,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 3 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 20.13% over 2021–2024 (60 of 298 submissions, book reviews not included), from the journal's 2025 annual report. By field: philosophy and history of education 37.78%, policy and administration 19.70%, interdisciplinary 19.51%, sociology of education 19.23%, curriculum and teaching 14.17% ([source](https://ber.ed.ntnu.edu.tw/upload/2026/04/721-627-full-text.html), read 2026-12-21) | 2026-12-21 |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -236,3 +237,4 @@
 | 2026-12-24 | AI policy: disclosure rule added from the contributor information form. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

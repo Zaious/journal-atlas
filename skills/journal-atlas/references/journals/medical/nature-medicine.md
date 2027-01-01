@@ -3,6 +3,7 @@
 # Nature Medicine
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — a few facts read on 2026-12-25 from what the journal prints on a recent article and from open bibliographic data, because the publisher's site was down that day, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,13 +37,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 818 | 2026-12-25 |
+| **h-index** | 820 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 32.16 | 2026-12-25 |
-| **i10-index** | 8944 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 45.18 | 2027-01-01 |
+| **i10-index** | 8956 | 2027-01-01 |
 | **Total Works** | 16813 | 2026-12-25 |
 
 ### Review Cycle Time
@@ -237,3 +238,4 @@
 | 2026-12-26 | Open access price added from the publisher's price lists for 2026 and 2027, read on 2026-12-22. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-29 | Filled from the journal's pages on content types, metrics, aims and guidelines: article types and lengths, first decision, time to acceptance, review; and the publisher's rule on AI, labelled as the publisher's. The live pages were not opened: the facts come from transcribed passages of them and from archived copies, as each cell says. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

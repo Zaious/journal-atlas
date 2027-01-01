@@ -5,6 +5,7 @@
 # Computer Supported Cooperative Work (CSCW)
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -39,14 +40,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 115 | 2026-12-15 |
+| **h-index** | 117 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(no numeric rate found)* — aggregators describe it as high/easy: LetPub rates "平均录用比例：容易" (average acceptance ratio: easy); a separate Chinese ranking-guide aggregator states "录用比例很高，投稿比较容易，但影响因子不算高" (very high acceptance ratio, comparatively easy to get accepted, though IF is not high). Directional aggregator characterization only, not a publisher-disclosed or first-hand figure. | AI-research draft, signal quality 3/5, 2026-07-13 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.38 | 2026-12-15 |
-| **i10-index** | 616 | 2026-12-15 |
-| **Total Works** | 877 | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.15 | 2027-01-01 |
+| **i10-index** | 623 | 2027-01-01 |
+| **Total Works** | 878 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -274,3 +275,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open with a closing date. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

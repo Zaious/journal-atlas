@@ -5,7 +5,7 @@
 # Language
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly 'unreadable' editorial was read and counts were recomputed afterwards. No first-hand human reports; not human-verified.
@@ -38,15 +38,15 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled). The publisher's metrics page prints a JCR impact factor and rank; they are not recorded here by policy | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 285 (OpenAlex, all years) | 2026-12-16 |
+| **h-index** | 288 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | 3.0, as printed on the publisher's journal-metrics page (https://www.cambridge.org/core/journals/language/information/about-this-journal/journal-metrics, retrieved 2026-11-23); a Scopus figure, not JCR. The page does not print the reference year | 2026-11-23 (per page) |
 | **SNIP / SJR as printed on the publisher's page** | SJR 0.883 and SNIP 1.761 (same page; reference year not printed) | 2026-11-23 (per page) |
 | **Acceptance Rate** | Blank. The Editors' Report for volume 101 gives 215 submissions in 2025 and the number of items printed, but no acceptance rate; a ratio of published items to submissions would mix different cohorts and is not computed (https://doi.org/10.1017/S0097850726000123, retrieved 2026-11-23) | |
 | **Desk Rejection Rate** | Blank. No source found: the Editors' Report gives an average of 53 days for "decline" decisions in 2025 but not how many were desk rejections; SciRev lists no immediate-rejection time ("n/a", https://scirev.org/journal/language/); LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/11749) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.48 (OpenAlex proxy, not JCR) | 2026-12-16 |
-| **i10-index** | 3215 (OpenAlex, all years) | 2026-12-16 |
-| **Total Works** | 13213 (OpenAlex, all years and work types) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.65 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 3216 (OpenAlex, all years) | 2027-01-01 |
+| **Total Works** | 13212 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -354,3 +354,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Open access model put first in its row; links of the Linguistic Society moved to its new domain. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

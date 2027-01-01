@@ -5,7 +5,7 @@
 # The British Journal of Sociology
 
 > **Last verified**: 2026-12-27
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 207 (OpenAlex) | 2026-12-16 |
+| **h-index** | 209 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 5, as printed on the Wiley home page (https://web.archive.org/web/20250606130634/https://onlinelibrary.wiley.com/journal/14684446, copy dated 2025-06-06); 4.9 for 2022 on the Wiley metrics page (https://web.archive.org/web/20240109005013/https://onlinelibrary.wiley.com/journal/14684446/journal-metrics, copy dated 2024-01-09). Scopus figures as printed by the publisher | 2022 and a later year not printed |
 | **Acceptance Rate** | 20% for 2025 ([source](https://onlinelibrary.wiley.com/journal/14684446/journal-metrics), read 2026-12-22). Older: 27% on the Wiley home page, year not printed (copy dated 2025-06-06); 24% for 2022 ("0.24") on the Wiley metrics page (copy dated 2024-01-09). The two are different years of a publisher-reported metric; the page does not define how it is computed | 2025 |
 | **Desk Rejection Rate** | Blank. No journal-reported figure found. SciRev lists 2 reviews, one of them an immediate rejection, and a 39-day decision time for immediate rejection with no stated n (https://scirev.org/journal/british-journal-of-sociology/, retrieved 2026-11-23) | |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists Sociology popularity quartile 62 (Q1), which is a SciRev popularity score, not a citation quartile | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.80 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 2432 (OpenAlex) | 2026-12-16 |
-| **Total Works** | 6942 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.44 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 2453 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 6944 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -415,3 +415,4 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; time to first decision and acceptance rate updated to the 2025 figures. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; passed deadline marked. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

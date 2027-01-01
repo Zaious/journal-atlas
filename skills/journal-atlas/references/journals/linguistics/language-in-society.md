@@ -3,6 +3,7 @@
 # Language in Society
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 169 | 2026-12-22 |
+| **h-index** | 170 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)*: the journal's metrics page gives no acceptance rate ([source](https://www.cambridge.org/core/journals/language-in-society/information/about-this-journal/journal-metrics), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.38 | 2026-12-22 |
-| **i10-index** | 1019 | 2026-12-22 |
-| **Total Works** | 4430 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.41 | 2027-01-01 |
+| **i10-index** | 1020 | 2027-01-01 |
+| **Total Works** | 4431 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -252,3 +253,4 @@
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-30 | The link to the publisher's preprint policy now goes to the page's new address. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

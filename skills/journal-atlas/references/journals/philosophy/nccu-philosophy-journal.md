@@ -3,6 +3,7 @@
 # NCCU Philosophy Journal (國立政治大學哲學學報)
 
 > **Last verified**: 2026-12-21
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-21, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -37,7 +38,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 2 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -222,3 +223,4 @@
 | 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |
 | 2026-12-25 | Special-issue calls listed on the journal's site added; their pages show no deadline as text. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

@@ -8,6 +8,7 @@
 > **Publication status:** Appears to have ceased publication — OpenAlex records **no publications since 2012** (checked 2026-07-30, ISSN 0026-8402). This entry is retained for historical reference and for rejection-fallback context, but **should not be recommended as a live submission target**. Relaunched as **Res Philosophica** in 2013, beginning with volume 90. If this is an OpenAlex indexing gap rather than a real closure, please open an issue (see [docs/GOVERNANCE.md](../../../../../docs/GOVERNANCE.md)).
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -40,7 +41,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 33 | 2026-12-16 (OpenAlex) |
+| **h-index** | 34 | 2027-01-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.00 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
@@ -252,3 +253,4 @@
 | 2026-12-18 | Status (now Res Philosophica) recorded from the publisher pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

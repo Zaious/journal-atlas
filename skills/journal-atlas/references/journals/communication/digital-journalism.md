@@ -3,6 +3,7 @@
 # Digital Journalism
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 140 | 2026-12-22 |
+| **h-index** | 142 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 10% of papers with a final decision in the last full calendar year ([source](https://www.tandfonline.com/journals/rdij20/about-this-journal), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.65 | 2026-12-22 |
-| **i10-index** | 894 | 2026-12-22 |
-| **Total Works** | 1211 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.43 | 2027-01-01 |
+| **i10-index** | 898 | 2027-01-01 |
+| **Total Works** | 1212 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -247,3 +248,4 @@
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

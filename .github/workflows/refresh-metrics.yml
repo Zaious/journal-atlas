@@ -69,9 +69,12 @@ jobs:
 
             Worth a skim rather than a blind merge: a metric that moved a
             lot usually means either a genuine shift or an OpenAlex source
-            re-match, and the second kind is worth catching. Values that
-            dropped by more than 10% are not written; they are listed in the
-            run's held report (job summary).
+            re-match, and the second kind is worth catching. In January the
+            citedness of every source moves on by a year and can change a lot.
+            A drop of more than 10% is written only when the source shares an
+            ISSN with the entry; the job summary lists those, and the values
+            held back. When OpenAlex does not answer for more than 5% of the
+            entries, nothing is written and the run fails.
 
       # The PR above is opened with GITHUB_TOKEN, which does not trigger the
       # pull_request CI (the December 2026 PR sat with no checks at all). Dispatch

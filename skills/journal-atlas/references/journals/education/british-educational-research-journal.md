@@ -5,7 +5,7 @@
 # British Educational Research Journal
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 of 7 sampled pairs supported; wrong 'no copy' and founding-date claims corrected. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 179 (OpenAlex) | 2026-12-15 |
+| **h-index** | 180 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 5.2, labelled "2025 CiteScore (Scopus)" on the publisher's metrics page (https://bera-journals.onlinelibrary.wiley.com/journal/14693518/journal-metrics, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 11% under the label "2025 Acceptance rate" on the live publisher metrics page (https://bera-journals.onlinelibrary.wiley.com/journal/14693518/journal-metrics, read 2026-11-24; the page also prints 188 as "2025 Total articles published"). The editors' editorial of 17 January 2025 says they handled 1,167 original articles in 2024 with an 11.5% acceptance rate (Accepted Version, https://shura.shu.ac.uk/34874/1/Final_BERJ%20Editorial.pdf; repository record https://shura.shu.ac.uk/34874/; read 2026-11-23). SciRev's editor-provided fields are empty (https://scirev.org/journal/british-educational-research-journal/) | 2025 (publisher page); 2024 data (editorial) |
 | **Desk Rejection Rate** | Blank. No rate found. The same 2025 editorial (https://shura.shu.ac.uk/34874/1/Final_BERJ%20Editorial.pdf) says out-of-scope submissions are the main reason the editors desk reject papers, and that they transfer papers to sister journals where possible. The guidelines say editors may reject before peer review when scope or basic quality is not met (Wayback copy 2024-02-01, https://web.archive.org/web/20240201104500id_/https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/forauthors.html). SciRev, n=4: decision time for immediate rejection 66 days (https://scirev.org/journal/british-educational-research-journal/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). The local spine records JUFO level 3 for this ISSN (Finnish publication forum, spine snapshot 2026-07-13) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.59 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1780 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 2866 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.04 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1796 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 2873 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -349,3 +349,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-25 | AI rule corrected: Wiley publishes the journal, so the Taylor & Francis rule added on 2026-12-22 is removed; the summary now gives the journal's own rule and Wiley's policy page, read again. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

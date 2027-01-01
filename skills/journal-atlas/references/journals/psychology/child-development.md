@@ -5,7 +5,7 @@
 # Child Development
 
 > **Last verified**: 2026-12-25
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 549 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 2.32 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 554 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 7.18 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 17%, says the society's undated page for reviewers ([source](https://www.srcd.org/print/pdf/node/17), read 2026-12-29). SciRev shows the "% immediately rejected last year" field as n/a (not disclosed by the editors). Text on the official SRCD page mentions that desk rejection is one of the common outcomes and that Associate Editors have the right to desk reject uncompetitive manuscripts, but gives no proportion. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -276,3 +276,4 @@
 | 2026-12-25 | AI policy replaced: the society now follows Oxford University Press's policy (September 2026), and sending in the complete AI output is no longer asked for; length, abstract limit, page charge and guideline address read on the author guidelines. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

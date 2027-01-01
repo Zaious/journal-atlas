@@ -3,6 +3,7 @@
 # Genome Research
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
@@ -34,7 +35,7 @@
 |--------|-------|------|
 | **Impact Factor** | See the [publisher's journal page](https://genome.cshlp.org/). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
-| **h-index** | 424 | 2026-12-15 |
+| **h-index** | 428 | 2027-01-01 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -230,3 +231,4 @@
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the site now sends automated readers to a login page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy corrected: the rule also covers text made with AI, not authorship alone. Wording from a copy of the journal's page saved by the manuscript-skills project (MIT). | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: publication charge. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

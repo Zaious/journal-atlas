@@ -5,6 +5,7 @@
 # Dementia and Geriatric Cognitive Disorders
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -43,9 +44,9 @@
 | **Acceptance Rate** | 26.10% (journal page; no year stated) ([source](https://www.karger.com/Journal/Home/224226), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.97 | 2026-12-15 |
-| **i10-index** | 2304 | 2026-12-15 |
-| **Total Works** | 3202 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.40 | 2027-01-01 |
+| **i10-index** | 2310 | 2027-01-01 |
+| **Total Works** | 3205 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -278,3 +279,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; preprint rule sourced; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-25 | Read on the journal's new author guidelines: page charge beyond 5 pages added; home and guideline addresses moved to Oxford Academic; AI rule now also sends authors to Oxford University Press's policy. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

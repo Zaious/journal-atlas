@@ -5,7 +5,7 @@
 # Social Epistemology
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -39,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 71 (OpenAlex source record, https://api.openalex.org/sources/S113020877) | 2026-11-23 |
+| **h-index** | 73 (OpenAlex source record, https://api.openalex.org/sources/S113020877) | 2027-01-01 |
 | **CiteScore** | 4.5, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/tsep20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | Live publisher metrics block (https://www.tandfonline.com/journals/tsep20/about-this-journal, read 2026-11-24): 28% acceptance rate; the block prints no period next to its speed and acceptance figures. Older, kept as older: 41%, as printed on the publisher's journal-metrics page, Wayback copy dated 2022-06-18 (https://web.archive.org/web/20220618072036/https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=tsep20), which defined its speed and acceptance figures as relating to the last full calendar year (most likely 2021) | 2026-11-24 (no period on live block); 2022-06-18 (archived) |
 | **Desk Rejection Rate** | Blank. No source states it: the publisher metrics copy gives no desk-rejection figure, and https://scirev.org/journal/social-epistemology/ lists "Decision time immediate rejection: n/a" | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.53 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 570 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 1587 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.97 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 578 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 1588 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -354,3 +354,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

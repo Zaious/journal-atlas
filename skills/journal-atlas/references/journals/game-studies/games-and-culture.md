@@ -5,7 +5,7 @@
 # Games and Culture
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; the board and SciRev rows corrected afterwards, board figures read in a real browser. No first-hand human reports; not human-verified.
@@ -39,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 104 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 105 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus, not read) | |
 | **Acceptance Rate** | 4.5% ([source](https://journals.sagepub.com/description/GAC), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | Blank. No journal figure; SciRev gives no immediate-rejection time (n/a) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.16 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 616 | 2026-12-15|
-| **Total Works** | 873 (OpenAlex, all years and work types); 860 DOIs in Crossref | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.93 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 620 | 2027-01-01|
+| **Total Works** | 877 (OpenAlex, all years and work types); 860 DOIs in Crossref | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -340,3 +340,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; acceptance rate and median time to first decision added; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -5,7 +5,7 @@
 # Human Relations
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported, then 4 supported and 1 partial of 5 pairs from the corrected content; wrongly 'unreadable' pages found outside the sample were read and used. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 317 (OpenAlex) | 2026-12-15 |
+| **h-index** | 320 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 3% of submissions in 2025, as stated by the journal itself: the live statistics page says it received 1,587 submissions in 2025 and accepted 3% of these articles (https://www.humanrelationsjournal.org/about/journal-statistics/, read 2026-11-23). Older dated figure: the Wayback copy of 2026-04-14 of the same page said 1,415 submissions in 2023 and 3% accepted (https://web.archive.org/web/20260414224057/https://www.humanrelationsjournal.org/about/journal-statistics/). Single years; the page does not say whether the 3% is counted on decisions or on submissions | 2026-11-23 |
 | **Desk Rejection Rate** | "About half" of all articles received are desk rejected, in the journal's own words (guidelines page, copy 2026-10-03, https://web.archive.org/web/20261003175028/https://www.humanrelationsjournal.org/journal/submission-guidelines/; the statement is undated). SciRev: 1 of 2 reports is an immediate rejection (https://scirev.org/reviews/human-relations/; n=2, not a rate) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.21 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 3554 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 4974 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.40 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 3568 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 4959 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -425,3 +425,4 @@ Africa* :: \bafrica\w*
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; AI rule in Hard Blockers corrected to the current policy page; median time to first decision added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

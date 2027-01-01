@@ -5,7 +5,7 @@
 # Journal of the Association for Information Science and Technology
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs). No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 125 (OpenAlex) | 2026-12-15 |
+| **h-index** | 127 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not read (Scopus; the publisher's metrics block was not readable). Blank | |
 | **Acceptance Rate** | Blank. No first-hand figure found. The journal's own editorial note (EIC, 3 September 2024) gives no acceptance rate and no submission count (https://informationmatters.org/?p=27733) | 2026-11-23 |
 | **Desk Rejection Rate** | No percentage found. The same editorial says desk rejections have grown faster than submissions, and that submissions have been a record every year since 2019 (https://informationmatters.org/?p=27733). SciRev lists no immediate-rejection percentage (n/a); its one rejection-timing figure is in Review Cycle Time | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows its own popularity quartiles (Q1 in three disciplines, popularity score 97.4, January 2026), which are reader-popularity scores, not citation quartiles (https://scirev.org/journal/journal-of-the-association-for-information-science-and-technology/) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.77 (OpenAlex proxy, not JCR) | 2026-12-16 |
-| **i10-index** | 1351 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 2203 (OpenAlex, all years and work types for this ISSN) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.99 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1364 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 2206 (OpenAlex, all years and work types for this ISSN) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -384,3 +384,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

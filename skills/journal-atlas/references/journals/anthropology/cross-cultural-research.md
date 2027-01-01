@@ -3,6 +3,7 @@
 # Cross-Cultural Research
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 85 | 2026-12-22 |
+| **h-index** | 86 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 5.8% in the previous calendar year, all article types ([source](https://journals.sagepub.com/overview-metric/CCR), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.98 | 2026-12-22 |
-| **i10-index** | 526 | 2026-12-22 |
-| **Total Works** | 923 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.87 | 2027-01-01 |
+| **i10-index** | 529 | 2027-01-01 |
+| **Total Works** | 925 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -237,3 +238,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

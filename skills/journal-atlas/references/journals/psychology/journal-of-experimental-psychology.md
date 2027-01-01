@@ -22,6 +22,7 @@
 > This entry is retained as a **cross-reference index** for authors who think of "JEP" as a single venue. Use it to navigate to the correct successor; do not attempt submission here.
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **0/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Status**: ceased — beginning in 1975 it was split into four independently edited and distributed successor journals, with a fifth successor added in 1995 — third-party (Wikipedia). Source: https://en.wikipedia.org/wiki/Journal_of_Experimental_Psychology, read 2026-12-18.
@@ -55,13 +56,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 222 | 2026-12-15 |
+| **h-index** | 223 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.00 | 2026-05-16 |
-| **i10-index** | 5020 | 2026-12-16 |
+| **i10-index** | 5025 | 2027-01-01 |
 | **Total Works** | 7634 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -279,3 +280,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: status (ceased, split in 1975) recorded from a third-party source; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-25 | AI leniency set to N/A, as in the entry's own note: the title is discontinued. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |

@@ -3,6 +3,7 @@
 # Natural Language Processing
 
 > **Last verified**: 2026-12-30
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-30, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -42,7 +43,7 @@
 | **Acceptance Rate** | *(pending)*: the journal's metrics page gives no acceptance rate ([source](https://www.cambridge.org/core/journals/natural-language-processing/information/about-this-journal/journal-metrics), read 2026-12-30) | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.45 | 2026-12-30 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.80 | 2027-01-01 |
 | **i10-index** | 24 | 2026-12-30 |
 | **Total Works** | 105 | 2026-12-30 |
 
@@ -241,3 +242,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. The journal was called Natural Language Engineering until volume 30 (2024): the topic table and the articles per year count both titles, while the h-index, i10-index, mean citedness and total works cover only the present title. The journal has no page of announcements or calls for papers. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

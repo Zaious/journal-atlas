@@ -5,7 +5,7 @@
 # Journal of Economic Behavior & Organization
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 2 partial of 6 sampled pairs, plus a truncated review list found outside the sample (rebuilt from the full page). No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 252 (OpenAlex) | 2026-12-15 |
+| **h-index** | 254 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 4.2 as printed on the publisher's insights page (https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/about/insights, retrieved 2026-11-23); a Scopus figure, year not printed beside it | 2026-11-23 |
 | **Acceptance Rate** | Blank. Not printed on the publisher pages read; SciRev lists none (https://scirev.org/journal/journal-of-economic-behavior-and-organization/ shows "n/a") | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No rate printed. The publisher states 10 days from submission to first decision (see Review Cycle Time) and the guide says a paper "may be rejected by the Editors without being sent for review" if outside scope or style (https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/publish/guide-for-authors) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.81 (OpenAlex proxy, not JCR) | 2026-12-16 |
-| **i10-index** | 4942 (OpenAlex) | 2026-12-16 |
-| **Total Works** | 7955 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.29 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 5010 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 7961 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -370,3 +370,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Year-end deadline worded with the date the page was read. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

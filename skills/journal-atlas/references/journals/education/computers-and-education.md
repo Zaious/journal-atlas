@@ -5,7 +5,7 @@
 # Computers & Education
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 401 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 11.72 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 7193 | 2026-12-16 (OpenAlex) |
+| **h-index** | 406 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 34.16 — an OpenAlex proxy, not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 6586 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read (guide of 2023-06-01, homepage of 2026-10-19). | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the guide says all submissions are first assessed by the editor, and papers that do not meet the guide's criteria are returned without review (https://web.archive.org/web/20230601095431/https://www.elsevier.com/journals/computers-and-education/0360-1315/guide-for-authors) | archive 2023-06-01 |
@@ -329,3 +329,4 @@
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: review type. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

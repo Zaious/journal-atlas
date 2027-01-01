@@ -3,6 +3,7 @@
 # Brain and Language
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -35,14 +36,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 237 | 2026-12-22 |
+| **h-index** | 239 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Not given on the journal's insights page ([source](https://www.sciencedirect.com/journal/brain-and-language/about/insights), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.67 | 2026-12-22 |
-| **i10-index** | 3776 | 2026-12-22 |
-| **Total Works** | 6077 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.85 | 2027-01-01 |
+| **i10-index** | 3779 | 2027-01-01 |
+| **Total Works** | 6078 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -236,3 +237,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Year-end deadline worded with the date the page was read; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: the open call, whose deadline moved from 31 December 2026 to 30 June 2027. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

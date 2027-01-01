@@ -3,6 +3,7 @@
 # American Ethnologist
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 183 | 2026-12-22 |
+| **h-index** | 184 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 40% in 2025 ([source](https://anthrosource.onlinelibrary.wiley.com/journal/15481425/journal-metrics), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.71 | 2026-12-22 |
-| **i10-index** | 1870 | 2026-12-22 |
-| **Total Works** | 7822 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.79 | 2027-01-01 |
+| **i10-index** | 1874 | 2027-01-01 |
+| **Total Works** | 7826 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -251,3 +252,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-28 | Public statements of the editors added, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

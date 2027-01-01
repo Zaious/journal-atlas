@@ -3,6 +3,7 @@
 # Journal of English for Academic Purposes
 
 > **Last verified**: 2026-12-30
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's guide for authors and insights page and from the publisher's price list, embargo list and policy pages on 2026-12-30, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -42,7 +43,7 @@
 | **Acceptance Rate** | 9% (the page gives no period) ([source](https://www.sciencedirect.com/journal/journal-of-english-for-academic-purposes/about/insights), read 2026-12-30) | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.88 | 2026-12-30 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.31 | 2027-01-01 |
 | **i10-index** | 831 | 2026-12-30 |
 | **Total Works** | 1604 | 2026-12-30 |
 
@@ -242,3 +243,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

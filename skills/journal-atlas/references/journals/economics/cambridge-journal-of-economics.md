@@ -5,7 +5,7 @@
 # Cambridge Journal of Economics
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 180 (OpenAlex) | 2026-12-15 |
+| **h-index** | 183 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | Blank. The journal publishes no rate on any page read | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No rate published. The journal states that every paper gets a preliminary assessment by the editorial board and that papers failing it are not sent to review (instructions copy), without giving numbers | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.50 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1783 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 2590 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.36 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1799 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 2592 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -394,3 +394,4 @@ The case-sensitive `marx_keynes_tradition` pattern misses variants such as "Sraf
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -3,6 +3,7 @@
 # Environmental Science & Technology
 
 > **Last verified**: 2026-12-30
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-30, with honest blanks; the journal's own home and about pages did not open (a human check), so founding year, schedule and decision times are blank; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 646 | 2026-12-30 |
+| **h-index** | 647 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.97 | 2026-12-30 |
-| **i10-index** | 43418 | 2026-12-30 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.06 | 2027-01-01 |
+| **i10-index** | 43420 | 2027-01-01 |
 | **Total Works** | 64603 | 2026-12-30 |
 
 ### Review Cycle Time
@@ -244,3 +245,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. The journal's own home and about pages did not open (a human check), so founding year, schedule and decision times are blank. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

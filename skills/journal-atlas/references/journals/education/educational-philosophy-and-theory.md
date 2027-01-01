@@ -5,7 +5,7 @@
 # Educational Philosophy and Theory
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 of 5 sampled pairs supported in a real browser, board count recounted and matching. No first-hand human reports; not human-verified.
@@ -38,16 +38,16 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 118 (OpenAlex) | 2026-11-23 |
+| **h-index** | 121 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 4.7 (2025), as printed on the publisher's journal-metrics block (https://www.tandfonline.com/journals/rept20/about-this-journal, read in a real browser on 2026-11-24); a Scopus figure, not JCR |  2025 (per page) |
 | **SNIP / SJR as printed on the publisher's page** | SNIP 1.575 and SJR 0.746 (2025) (same page, read in a real browser on 2026-11-24). Quartiles and impact factors printed on that page are not recorded here by policy | 2025 (per page) |
 | **Annual usage (publisher figure)** | 776K annual downloads/views (same page, read in a real browser on 2026-11-24) | last full calendar year per the page's note |
 | **Acceptance Rate** | 13% (publisher's journal-metrics block, https://www.tandfonline.com/journals/rept20/about-this-journal, read in a real browser on 2026-11-24). The page states that usage and acceptance-rate data are for the last full calendar year and are updated annually; the exact year is not printed beside the figure. This replaces the earlier "unverified, from a search summary" status | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists 0 reviews (https://scirev.org/journal/educational-philosophy-and-theory/), LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/12306) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.09 (OpenAlex proxy, not JCR) | 2026-12-16 |
-| **i10-index** | 1453 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 3827 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.18 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1477 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 3835 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -367,3 +367,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

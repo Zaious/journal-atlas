@@ -5,7 +5,7 @@
 # Philosophy & Public Affairs
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,8 +38,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 142 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.94 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 143 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 3.30 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 8.38% (APA Journal Surveys Project, 167 surveys) | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | No rate found: the survey does not count desk rejections apart from rejections after review | AI research |
@@ -260,3 +260,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; the 8.38% acceptance rate moved to its own row, unconfirmed rejection claims to the research notes. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; the resignation of the editors. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

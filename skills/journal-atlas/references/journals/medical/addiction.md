@@ -3,6 +3,7 @@
 # Addiction
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 298 | 2026-12-22 |
+| **h-index** | 299 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 21% in 2025 ([source](https://onlinelibrary.wiley.com/journal/13600443/journal-metrics), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.74 | 2026-12-22 |
-| **i10-index** | 6370 | 2026-12-22 |
-| **Total Works** | 12447 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.24 | 2027-01-01 |
+| **i10-index** | 6379 | 2027-01-01 |
+| **Total Works** | 12456 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -243,3 +244,4 @@
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

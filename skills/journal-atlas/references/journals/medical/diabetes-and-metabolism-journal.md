@@ -3,6 +3,7 @@
 # Diabetes & Metabolism Journal
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-25, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,8 +42,8 @@
 | **Acceptance Rate** | About 15% in 2023, of 469 submissions from 55 countries ([source](https://europepmc.org/article/PMC/PMC10850269), read 2026-12-25) | 2026-12-25 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* |  |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.32 | 2026-12-25 |
-| **i10-index** | 836 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.52 | 2027-01-01 |
+| **i10-index** | 838 | 2027-01-01 |
 | **Total Works** | 1794 | 2026-12-25 |
 
 ### Review Cycle Time
@@ -249,3 +250,4 @@ Titles of at most 20 words ([source](https://e-dmj.org/authors/authors.php), rea
 | Date | Change | By |
 |---|---|---|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from the journal's own pages and two editorials, each cited; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

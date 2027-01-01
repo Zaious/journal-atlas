@@ -3,6 +3,7 @@
 # Interaction Studies
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -31,9 +32,9 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 58 | 2026-12-15 (OpenAlex) |
+| **h-index** | 59 | 2027-01-01 (OpenAlex) |
 | **i10-index** | 291 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.75 | 2026-05-13 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.47 | 2027-01-01 (OpenAlex) |
 | **Total Works** | 575 | 2026-12-15 (OpenAlex) |
 | **Impact Factor** | *(pending)* | |
 | **CiteScore** | *(pending)* | |
@@ -274,3 +275,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

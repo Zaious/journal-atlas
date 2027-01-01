@@ -5,7 +5,7 @@
 # Frontiers in Virtual Reality
 
 > **Last verified**: 2026-12-25
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 70 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 3.45 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 71 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 8.35 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -267,3 +267,4 @@
 | 2026-12-23 | Special issues: 18 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

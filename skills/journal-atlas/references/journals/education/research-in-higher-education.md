@@ -3,6 +3,7 @@
 # Research in Higher Education
 
 > **Last verified**: 2026-12-29
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from an archived copy of the journal's home page of 28 November 2026, its pages on collections and fees (read on 2026-12-29 from transcribed passages), and the publisher's journal policies (read 2026-12-22); the submission guidelines did not open, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -36,13 +37,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 220 | 2026-12-29 |
+| **h-index** | 221 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 3% in 2025 ([archived copy of 2026-11-28](https://web.archive.org/web/20261128084128/https://link.springer.com/journal/11162), read 2026-12-29) | 2026-12-29 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.32 | 2026-12-29 |
-| **i10-index** | 1637 | 2026-12-29 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.54 | 2027-01-01 |
+| **i10-index** | 1638 | 2027-01-01 |
 | **Total Works** | 2389 | 2026-12-29 |
 
 ### Review Cycle Time
@@ -226,3 +227,4 @@
 |------|--------|----|
 | 2026-12-29 | New entry: identity, metrics and topics from OpenAlex; facts from an archived copy of the journal's home page of 28 November 2026 and from transcribed passages of its other pages. The submission guidelines did not open. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

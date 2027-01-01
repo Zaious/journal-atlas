@@ -3,7 +3,7 @@
 # Frontiers in Psychology — Personality and Social Psychology
 
 > **Last verified**: 2026-12-25
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -34,10 +34,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 378 (whole journal) | 2026-12-15 (OpenAlex) |
-| **i10-index** | 33865 (whole journal) | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 3.001 (OpenAlex proxy, not a JCR figure; whole journal) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 55890 (OpenAlex, 2026-05-13); Crossref lists 53,940 DOIs for this ISSN (https://api.crossref.org/journals/1664-1078 , retrieved 2026-11-23) | 2026-12-16 (Crossref) |
+| **h-index** | 387 (whole journal) | 2027-01-01 (OpenAlex) |
+| **i10-index** | 34433 (whole journal) | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 10.34 (OpenAlex proxy, not a JCR figure; whole journal) | 2027-01-01 (OpenAlex) |
+| **Total Works** | 56286 (OpenAlex, 2026-05-13); Crossref lists 53,940 DOIs for this ISSN (https://api.crossref.org/journals/1664-1078 , retrieved 2026-11-23) | 2027-01-01 (Crossref) |
 | **Impact Factor (JCR)** | Not recorded. The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here; the publisher's about page may show it. | 2026-11-23 |
 | **CiteScore** | The about page shows "7" with no year (publisher-stated, Scopus-licensed, not independently checked) | 2026-11-23 |
 | **Acceptance Rate** | 37% in 2024, as stated on the publisher's about page (https://www.frontiersin.org/journals/psychology/about , read 2026-11-23); whole journal. | 2024 |
@@ -364,3 +364,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; publishing fees corrected from CHF 3,150 to CHF 3,250 (A-type) and from CHF 2,500 to CHF 2,600 (B-type); a forum link that no longer shows its thread marked. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule read again on the publisher's policy page and in the journal's author guidelines: disclosure on submission and in the acknowledgements; no ban on figures made with AI. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

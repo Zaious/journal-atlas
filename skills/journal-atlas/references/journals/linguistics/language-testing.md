@@ -3,6 +3,7 @@
 # Language Testing
 
 > **Last verified**: 2026-12-30
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's overview, metrics and scope pages and from the publisher's policy pages and price list, with honest blanks; the submission guidelines were not read, so length, abstract and file rules are blank; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,12 +38,12 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 158 | 2026-12-30 |
+| **h-index** | 159 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 9.1% (previous calendar year, all article types) ([source](https://journals.sagepub.com/metrics/ltj), read 2026-12-30) | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.81 | 2026-12-30 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.73 | 2027-01-01 |
 | **i10-index** | 823 | 2026-12-30 |
 | **Total Works** | 1232 | 2026-12-30 |
 
@@ -240,3 +241,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. The submission guidelines were not read for this version. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

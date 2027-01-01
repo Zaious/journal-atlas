@@ -3,7 +3,7 @@
 # Computers in Human Behavior
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,10 +31,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 435 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 7862 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 9.74 (OpenAlex proxy, not a JCR impact factor) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 9179 | 2026-12-15 (OpenAlex) |
+| **h-index** | 442 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 7888 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 19.40 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 (OpenAlex) |
+| **Total Works** | 9185 | 2027-01-01 (OpenAlex) |
 | **Impact Factor** | *(not stated: JCR is subscription-only)* | |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not disclosed on the pages read; SciRev lists n/a (https://scirev.org/journal/computers-in-human-behavior/, retrieved 2026-11-23) | 2026-11-23 |
@@ -385,3 +385,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI image rule restated by image type from the publisher's current policy; year-end deadline worded with the date the page was read; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

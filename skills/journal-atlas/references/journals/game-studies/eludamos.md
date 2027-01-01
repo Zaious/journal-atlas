@@ -5,7 +5,7 @@
 # Eludamos: Journal for Computer Game Culture
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 not supported of 6 sampled pairs (a style guide wrongly recorded as not found, then read and used); wording slips corrected afterwards. No first-hand human reports; not human-verified.
@@ -44,9 +44,9 @@
 | **Acceptance Rate** | Blank. No source: not on the pages read; no SciRev page exists (HTTP 404, 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source; the review page says the editorial board decides whether an article is relevant before external review (https://septentrio.uit.no/index.php/eludamos/Review) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.62 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.26 (OpenAlex; proxy, not JCR) | 2027-01-01 |
 | **i10-index** | 85 | 2026-12-15|
-| **Total Works** | 252 (OpenAlex, all years and work types); 251 DOIs in Crossref | 2026-12-15 |
+| **Total Works** | 263 (OpenAlex, all years and work types); 251 DOIs in Crossref | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -334,3 +334,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |

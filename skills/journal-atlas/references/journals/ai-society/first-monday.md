@@ -3,6 +3,7 @@
 # First Monday
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Note**: Partial entry, kept for reference. The closure is stated on the journal's own home page, read on 2026-12-25; the figures come from OpenAlex and Crossref.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,8 +42,8 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.84 | 2026-12-22 |
-| **i10-index** | 1422 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.20 | 2027-01-01 |
+| **i10-index** | 1431 | 2027-01-01 |
 | **Total Works** | 2794 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -227,3 +228,4 @@
 | 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods). Skeleton: the journal's own site timed out and third parties report that it closed with the May 2026 issue; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy marked as not applicable, with the reason. | @Zaious (AI-assisted) |
 | 2026-12-25 | Closure confirmed: the journal's own home page says that it ceased publication with the May 2026 issue; before, the entry rested on third parties. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

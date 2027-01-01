@@ -5,7 +5,7 @@
 # Sociological Science
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly recorded missing AI policy and reproducibility policy were read and added afterwards. No first-hand human reports; not human-verified.
@@ -40,12 +40,12 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 70 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 71 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Blank. Not read | |
 | **Acceptance Rate** | 20% as supplied by the editor to SciRev ("% accepted last year"; year not printed), with 207 manuscripts received and 48 articles published in that year (https://scirev.org/journal/sociological-science/, retrieved 2026-11-23). Editor-reported to a third party, not on the journal's own pages | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. SciRev "immediately rejected last year" is n/a (same page), and the journal's own pages give no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated. Spine fields (snapshot 2026-07-13): Norwegian level 2, JUFO level 1 | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.38 (OpenAlex proxy, not JCR) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.83 (OpenAlex proxy, not JCR) | 2027-01-01 |
 | **Total Works** | 431 (OpenAlex, all years); cited-by count 12926 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -332,3 +332,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Publication status added: closed to submissions until 2027-01-04; links moved to the journal's new site; board, fees, review steps, file formats and abstract length brought in line with the new pages, and older facts marked with their archived copy. | @Zaious (AI-assisted) |
 | 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

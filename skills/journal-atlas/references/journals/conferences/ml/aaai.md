@@ -3,6 +3,7 @@
 # AAAI Conference on Artificial Intelligence
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
@@ -35,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(N/A — conferences)* | |
 | **5-Year IF** | *(N/A — conferences)* | |
-| **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
+| **h-index** | 387 | 2027-01-01|
 | **CiteScore** | *(N/A)* | |
 | **Acceptance Rate** | AAAI-26: about 17.5% overall, main track (program chairs' AI-assisted peer review pilot presentation) ([source](https://aaai.org/wp-content/uploads/2026/01/The-AAAI-2026-AI-Assisted-Peer-Review-Pilot-Program.pdf), read 2026-12-19); 2025: 23.40% (3,032 of 12,957 papers); 2024: 23.75% (2,342 of 9,862 papers); 2023: 19.6% (1,721 of 8,777 papers) (compiled list, long-paper column: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate), read 2026-12-18; not yet checked against an organiser source) | 2026-12-19 |
 | **Desk Rejection Rate** | *(varies by year)* | |
@@ -286,3 +287,4 @@
 | 2026-12-22 | Subject Density: Top Topics counted from 10,629 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-26 | New row: where accepted papers appear, read on the conference's own page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

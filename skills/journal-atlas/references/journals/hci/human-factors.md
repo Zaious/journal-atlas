@@ -3,6 +3,7 @@
 # Human Factors
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -32,10 +33,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 233 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 3309 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 2.69 | 2026-05-13 (OpenAlex) |
-| **Total Works** | 4843 | 2026-12-15 (OpenAlex) |
+| **h-index** | 236 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 3320 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 5.83 | 2027-01-01 (OpenAlex) |
+| **Total Works** | 4848 | 2027-01-01 (OpenAlex) |
 | **Impact Factor** | *(pending — JCR-indexed)* | |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 13.0% (SAGE journal metrics); the submission guidelines say about 15% ([metrics](https://journals.sagepub.com/metrics/hfs); [guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) | 2026-12-18 |
@@ -273,3 +274,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -3,6 +3,7 @@
 # Journal of Operations Management
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 318 | 2026-12-22 |
+| **h-index** | 320 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 8% in 2025 ([source](https://onlinelibrary.wiley.com/journal/18731317/journal-metrics), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.06 | 2026-12-22 |
-| **i10-index** | 1466 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.69 | 2027-01-01 |
+| **i10-index** | 1467 | 2027-01-01 |
 | **Total Works** | 2205 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -244,3 +245,4 @@
 | 2026-12-25 | Open access price from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee changed from USD 3,880 to USD 3,700, from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

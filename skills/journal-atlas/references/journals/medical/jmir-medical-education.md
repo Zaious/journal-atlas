@@ -3,6 +3,7 @@
 # JMIR Medical Education
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read on 2026-12-25 from the publisher's help centre and the DOAJ record, because the journal's own site refuses automated reading, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,9 +42,9 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 22.44 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 17.10 | 2027-01-01 |
 | **i10-index** | 506 | 2026-12-25 |
-| **Total Works** | 1065 | 2026-12-25 |
+| **Total Works** | 1068 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -251,3 +252,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (medical batch): key facts researched by Claude from the publisher's help centre, an editorial and DOAJ, each cited; the journal's own site refuses automated reading; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |

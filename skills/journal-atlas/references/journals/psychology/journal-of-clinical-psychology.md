@@ -5,7 +5,7 @@
 # Journal of Clinical Psychology
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 233 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 2.13 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 236 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 3.90 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 16% (2025) ([source](https://onlinelibrary.wiley.com/journal/10974679/journal-metrics), read 2026-12-22). Other notes: The only SciRev review describes a manuscript overturned from minor revision to rejection in the third round, because a new reviewer was added midway whose opinion conflicted with the other two reviewers' yet was adopted by the editor; the author expressed dissatisfaction with the consistency of the process, and publication was delayed by about a year and a half overall. The sample size is only 1 and cannot be extrapolated as a general phenomenon. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -269,3 +269,4 @@
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

@@ -3,6 +3,7 @@
 # Learning and Instruction
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the journal's guide for authors (read 2026-12-24) and the publisher's price list and AI policy, and from the journal's own page for authors, opened by hand and read on 2026-12-25; other pages on sciencedirect.com and elsevier.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -36,13 +37,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 245 | 2026-12-25 |
+| **h-index** | 247 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.73 | 2026-12-25 |
-| **i10-index** | 1696 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.87 | 2027-01-01 |
+| **i10-index** | 1699 | 2027-01-01 |
 | **Total Works** | 2447 | 2026-12-25 |
 
 ### Review Cycle Time
@@ -238,3 +239,4 @@
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

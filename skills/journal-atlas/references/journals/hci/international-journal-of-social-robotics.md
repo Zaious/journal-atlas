@@ -5,6 +5,7 @@
 # International Journal of Social Robotics
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 128 | 2026-12-15 |
+| **h-index** | 130 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | ~25% *(low-confidence third-party estimate — LetPub aggregator, 2024: 483 submitted / 110 accepted; not first-hand or official publisher data)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.83 | 2026-12-15 |
-| **i10-index** | 983 | 2026-12-16 |
-| **Total Works** | 1445 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.16 | 2027-01-01 |
+| **i10-index** | 993 | 2027-01-01 |
+| **Total Works** | 1446 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -276,3 +277,4 @@
 | 2026-12-23 | Special issues: 9 open calls read on the publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-31 | Biomachinic Touch: an abstract comes first, as its own page says. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -5,7 +5,7 @@
 # Psychology in the Schools
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 173 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 2.29 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 176 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 5.25 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 14% (2025) ([source](https://onlinelibrary.wiley.com/journal/15206807/journal-metrics), read 2026-12-22). Other notes: One SciRev respondent described an 'excellent process' with highly valuable reviewer suggestions leading to acceptance. Separately, a fabiaoji contributor reported the journal does NOT allow resubmission of a previously rejected manuscript (a resubmission was rejected within 3 days once the system flagged the prior submission number) — this is a first-hand policy-relevant data point, not official Wiley policy language. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -274,3 +274,4 @@ Very thin evidence. Fabiaoji contributor described reviewer feedback as mixed qu
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

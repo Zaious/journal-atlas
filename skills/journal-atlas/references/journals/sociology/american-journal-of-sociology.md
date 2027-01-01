@@ -3,6 +3,7 @@
 # American Journal of Sociology
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 434 | 2026-12-22 |
+| **h-index** | 436 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.77 | 2026-12-22 |
-| **i10-index** | 3897 | 2026-12-22 |
-| **Total Works** | 27213 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.41 | 2027-01-01 |
+| **i10-index** | 3908 | 2027-01-01 |
+| **Total Works** | 27226 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -248,3 +249,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-28 | Public statements of the editors added, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2027-01-01 | AI policy corrected: the instructions do have a paragraph on AI, now given here; the ban shown before was the publisher's rule for books, which does not cover its journals. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

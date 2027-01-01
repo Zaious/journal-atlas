@@ -3,6 +3,7 @@
 # College Composition and Communication
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(humanities-tracked; flagship of rhetoric and composition field)* | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
-| **h-index** | 141 | 2026-12-15 |
+| **h-index** | 143 | 2027-01-01 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 10–15% overall; close to 75% of manuscripts submitted for initial review are rejected ([source](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(not separately quantified)* — common desk-reject triggers per publisher: failure to anonymize manuscript, exceeding ~8,000-word limit, insufficient engagement with recent composition/rhetoric field literature | 2026-07-13 |
@@ -261,3 +262,4 @@
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publication status added: future after the December 2026 issue is uncertain. | @Zaious (AI-assisted) |
 | 2026-12-25 | Status: form for papers already submitted (31 January 2027), talks with presses and the recommended 2027 issues added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

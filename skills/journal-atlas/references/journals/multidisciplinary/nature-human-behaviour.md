@@ -4,6 +4,7 @@
 # Nature Human Behaviour
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 208 | 2026-12-16 |
+| **h-index** | 213 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 4–6% over the few years before September 2022, says an editor ([source](http://blogs.worldbank.org/en/impactevaluations/qa-editor-aisha-bradshaw-about-publishing-journal-nature-human-behaviour), read 2026-12-28) | 2026-12-28 |
 | **Desk Rejection Rate** | About 85–90%: some 10–15% of papers were sent to review, says an editor in September 2022 ([source](http://blogs.worldbank.org/en/impactevaluations/qa-editor-aisha-bradshaw-about-publishing-journal-nature-human-behaviour), read 2026-12-28) | 2026-12-28 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 18.42 | 2026-12-16 |
-| **i10-index** | 1511 | 2026-12-15 |
-| **Total Works** | 2607 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 27.96 | 2027-01-01 |
+| **i10-index** | 1534 | 2027-01-01 |
+| **Total Works** | 2614 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -244,3 +245,4 @@
 | 2026-12-24 | AI rule completed from the publisher's public policy, as other entries of this publisher record it (its site answered 503 today, so it was not opened again). | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: acceptance rate, desk rejection rate. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

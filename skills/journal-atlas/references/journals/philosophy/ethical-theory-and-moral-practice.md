@@ -5,7 +5,7 @@
 # Ethical Theory and Moral Practice
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 76 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.75 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 77 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.37 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | APA Journal Survey (n=119): initial review results were reject 65.55%, revise and resubmit 29.41%, direct accept 2.52%, conditional accept 2.52%; of the 33 revise-and-resubmit cases, 81.82% were eventually accepted, 6.06% rejected, 12.12% withdrawn. The overall converted acceptance rate is about 25.21%. Average number of reviewers 1.9, 78.99% of submissions received review comments. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -250,3 +250,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

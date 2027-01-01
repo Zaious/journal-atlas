@@ -5,7 +5,7 @@
 # Ergo: an Open Access Journal of Philosophy
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 47 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.68 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 2.98 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | The third-party metrics site PJIP shows an acceptance rate of 9.06% and review speed of 11 days, but the methodology is opaque and it is not a first-hand disclosure by the journal, so it was not directly adopted as hard fact (see blanks). First-hand journal material only discloses that that about 1/3 are sent for external review, without giving a final acceptance rate figure. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | About two thirds of submissions are rejected without external review (the journal's own policy page) ([source](https://journals.publishing.umich.edu/ergo/site/peer-review), read 2026-12-28) | |
@@ -254,3 +254,4 @@ In the comments on the Daily Nous post "Notably Good Experiences with Philosophy
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; AI rule. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length, abstract, share rejected without outside review, time to a decision. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

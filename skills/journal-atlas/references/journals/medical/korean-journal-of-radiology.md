@@ -3,6 +3,7 @@
 # Korean Journal of Radiology
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-25, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,9 +42,9 @@
 | **Acceptance Rate** | 10.3%, period not given ([source](https://www.kjronline.org/index.php?body=Statistics), read 2026-12-25) | 2026-12-25 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* |  |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.10 | 2026-12-25 |
-| **i10-index** | 1976 | 2026-12-25 |
-| **Total Works** | 3016 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.83 | 2027-01-01 |
+| **i10-index** | 1981 | 2027-01-01 |
+| **Total Works** | 3033 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -261,3 +262,4 @@ About 5 keywords; unclear English is a reason for rejection by the editors ([sou
 |---|---|---|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from the journal's own pages and four editorials, each cited; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

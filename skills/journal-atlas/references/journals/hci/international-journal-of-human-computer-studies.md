@@ -3,6 +3,7 @@
 # International Journal of Human-Computer Studies
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -31,10 +32,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 218 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 2307 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 4.51 | 2026-05-13 (OpenAlex) |
-| **Total Works** | 3337 | 2026-12-15 (OpenAlex) |
+| **h-index** | 222 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 2331 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 10.90 | 2027-01-01 (OpenAlex) |
+| **Total Works** | 3346 | 2027-01-01 (OpenAlex) |
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
 | **CiteScore** | *(pending)* | |
@@ -280,3 +281,4 @@
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row, which had no source, now states the publisher's scheme with its page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

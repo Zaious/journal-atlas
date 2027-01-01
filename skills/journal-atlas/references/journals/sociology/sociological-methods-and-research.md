@@ -3,6 +3,7 @@
 # Sociological Methods & Research
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -42,9 +43,9 @@
 | **Acceptance Rate** | 14.3% in the previous calendar year, all article types ([source](https://journals.sagepub.com/overview-metric/SMR), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.02 | 2026-12-22 |
-| **i10-index** | 1094 | 2026-12-22 |
-| **Total Works** | 1553 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.29 | 2027-01-01 |
+| **i10-index** | 1095 | 2027-01-01 |
+| **Total Works** | 1555 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -236,3 +237,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

@@ -3,6 +3,7 @@
 # Management Science
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 535 | 2026-12-22 |
+| **h-index** | 539 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 9.2% in 2018, lower in some departments (finance 7.5%) ([source](https://www.informs.org/Blogs/ManSci-Blogs/From-the-Editor/From-the-Editor-January-2019), read 2026-12-28, from a transcribed passage) | 2026-12-28 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.63 | 2026-12-22 |
-| **i10-index** | 9487 | 2026-12-22 |
-| **Total Works** | 13459 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.13 | 2027-01-01 |
+| **i10-index** | 9507 | 2027-01-01 |
+| **Total Works** | 13488 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -252,3 +253,4 @@
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source; acceptance rate from a public page. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

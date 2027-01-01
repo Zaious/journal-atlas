@@ -3,6 +3,7 @@
 # European Radiology
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-25, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -40,8 +41,8 @@
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.90 | 2026-12-25 |
-| **i10-index** | 12084 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.86 | 2027-01-01 |
+| **i10-index** | 12098 | 2027-01-01 |
 | **Total Works** | 18192 | 2026-12-25 |
 
 ### Review Cycle Time
@@ -260,3 +261,4 @@
 | 2026-12-26 | Open access price added from the publisher's price lists for 2026 and 2027; the publisher's rule on AI added and labelled as the publisher's, from its journal-policies page. Both were read on 2026-12-22. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: first decision, standing collections, the statement of the society's editors on AI for authors and reviewers, and the subscription route without a fee. The live pages were not opened: the facts come from transcribed passages of them and from archived copies, as each cell says. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

@@ -5,7 +5,7 @@
 # Philosophy, Psychiatry, & Psychology (PPP)
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 60 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.45 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 61 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 0.86 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the journal's pages; SciRev lists n/a (https://scirev.org/journal/philosophy-psychiatry-and-psychology/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; SciRev lists n/a for immediate rejections (same URL, 0 reviews) | 2026-11-23 |
@@ -326,3 +326,4 @@ Counts of records mentioning each topic in titles/abstracts among the 139 with a
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access model put first in its row; submission fee added. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: AI rule, from the journal's page and the publisher's document. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

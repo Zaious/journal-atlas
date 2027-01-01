@@ -5,7 +5,7 @@
 # IEEE Transactions on Robotics
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 257 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 7.53 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 260 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 17.32 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -271,3 +271,4 @@ SciRev shows a review report quality rating of 4.5/5.0, review comment difficult
 | 2026-12-23 | Special issues: the publisher's page of calls read; none open. | @Zaious (AI-assisted) |
 | 2026-12-25 | Mandatory charge for over-length pages added; page limits of the final version added. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

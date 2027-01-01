@@ -3,6 +3,7 @@
 # Review of Research in Education
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the society's page for the journal and its publications FAQ, and from the journal's own page for authors, opened by hand and read on 2026-12-26; other pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -41,7 +42,7 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.26 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.57 | 2027-01-01 |
 | **i10-index** | 462 | 2026-12-25 |
 | **Total Works** | 614 | 2026-12-25 |
 
@@ -228,3 +229,4 @@
 | 2026-12-27 | Read by hand on 2026-12-26 and filled in: fees and the last call for proposals; the page states no length, abstract length or AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the society's page for the journal and its publications FAQ, each cited. Pages on journals.sagepub.com and www.sagepub.com refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

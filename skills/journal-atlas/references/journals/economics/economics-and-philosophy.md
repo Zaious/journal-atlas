@@ -5,7 +5,7 @@
 # Economics and Philosophy
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 90 (OpenAlex) | 2026-12-15 |
+| **h-index** | 91 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 10.2% for 2014, computed by the journal (unconditional acceptances divided by acceptances plus rejections), from its own 2014 report: https://web.archive.org/web/20170318142741/http://journals.cambridge.org/images/fileUpload/documents/2014_EAP_Annual_Report.pdf (Wayback copy dated 2017-03-18; the live link on the instructions page now redirects to an unrelated journal page). The 2017 report (https://www.cambridge.org/core/services/aop-file-manager/file/575a935f8d9f13e91d15f5c7) gives a different base: 12 unconditional acceptances among 227 decisions (5.3%), where one submission can generate several decisions. No figure after 2017 found | 2026-11-23 |
 | **Desk Rejection Rate** | Rejected without external review: 82 of 152 decisions in 2014 (53.9%, journal report above) and 125 of 227 decisions in 2017 (55%, 2017 report above); 2017 decisions include revised versions. No later figure found | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.94 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 468 (OpenAlex) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.29 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 473 (OpenAlex) | 2027-01-01 |
 | **Total Works** | 1467 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -394,3 +394,4 @@ behavioural        \b(behavio(u)?ral|nudg\w+|paternalis\w+)\b                   
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

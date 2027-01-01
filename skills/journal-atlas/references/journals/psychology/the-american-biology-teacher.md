@@ -5,7 +5,7 @@
 # The American Biology Teacher
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 75 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.30 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 76 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 0.42 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub Chinese-author aggregate (50 ratings) describes acceptance as "容易" (easy); overall LetPub composite score 4.9/10 with sub-scores Reputation 6.1, Influence 3.4, Speed 7.0. This is a soft/aggregate crowd rating, not a stated numeric acceptance or desk-reject rate. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -271,3 +271,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; the journal's own AI rule. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limits filled and the page charge given its own row, from the 2026 author guidelines. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

@@ -5,7 +5,7 @@
 # International Journal of Mobile Human Computer Interaction (IJMHCI)
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 30 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.96 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 0.00 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No first-hand review-time or acceptance-rate data found. LetPub's China-facing journal profile page for this exact journal exists but its '平均审稿速度' (average review speed) and '平均录用比例' (average acceptance ratio) fields were both empty placeholder text ('网友分享经验' / user experience to be shared) with zero submitted data points -- a real page with zero reviews, not an absent page. LetPub does independently confirm the journal actively publishes Chinese-author papers (10+ listed 2026 entries spanning AI-in-education, mobile health, cultural-heritage interfaces), which is a positioning fact, not a timing/acceptance fact. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; word limit added; abstract limit added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

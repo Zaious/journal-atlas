@@ -3,6 +3,7 @@
 # Museum & Society
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Note**: Partial entry. The journal's submission page and its announcement of the pause were read on 2026-12-25; the rest of its site did not accept a connection on 2026-12-22. Rows marked third-party come from its DOAJ record (last full review 2024-11-09), Crossref, OpenAlex and a special-issue call of 2016, everything else is pending.
@@ -38,12 +39,12 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 48 | 2026-12-22 |
+| **h-index** | 49 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.00 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.06 | 2027-01-01 |
 | **i10-index** | 233 | 2026-12-22 |
 | **Total Works** | 634 | 2026-12-22 |
 
@@ -232,3 +233,4 @@
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
 | 2026-12-25 | Publication status: the journal's announcement of the pause added as a second source; no fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limit for regular articles added from the journal's submission page, where the entry had said none was found; fees and review type now cited from the same page instead of DOAJ. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

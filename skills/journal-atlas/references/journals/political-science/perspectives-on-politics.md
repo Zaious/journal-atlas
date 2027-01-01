@@ -3,6 +3,7 @@
 # Perspectives on Politics
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 153 | 2026-12-22 |
+| **h-index** | 154 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | 64% of the submissions of 2025 with a first decision that year ([source](https://www.cambridge.org/core/journals/political-science-today/article/2025-perspectives-on-politics-editorial-report/07D4C6A544E86E0E43D5F611B9C01BD3), read 2026-12-28) | 2026-12-28 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.23 | 2026-12-22 |
-| **i10-index** | 925 | 2026-12-22 |
-| **Total Works** | 8893 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.19 | 2027-01-01 |
+| **i10-index** | 930 | 2027-01-01 |
+| **Total Works** | 8905 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -247,3 +248,4 @@
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: desk rejection rate, time to first decision. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

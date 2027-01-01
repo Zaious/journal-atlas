@@ -3,6 +3,7 @@
 # International Journal of Artificial Intelligence in Education
 
 > **Last verified**: 2026-12-29
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the journal's guide for authors, open access page and home page at its present publisher (read 2026-12-29), and an archived copy of its page at the former publisher. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -41,7 +42,7 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 20.42 | 2026-12-29 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 32.90 | 2027-01-01 |
 | **i10-index** | 573 | 2026-12-29 |
 | **Total Works** | 701 | 2026-12-29 |
 
@@ -229,3 +230,4 @@
 |------|--------|----|
 | 2026-12-29 | New entry: identity, metrics and topics from OpenAlex; facts from the journal's own pages at Elsevier, its publisher since January 2026. The former publisher's guidelines are still online and were not used for the rules. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

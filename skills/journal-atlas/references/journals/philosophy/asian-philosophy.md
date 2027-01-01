@@ -5,6 +5,7 @@
 # Asian Philosophy
 
 > **Last verified**: 2026-11-24
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; one misattributed survey comment corrected. No first-hand human reports; not human-verified.
@@ -43,8 +44,8 @@
 | **Acceptance Rate** | Blank. The live metrics block (https://www.tandfonline.com/journals/casp20/about-this-journal, read 2026-11-24) lists usage, citation figures and an acceptance-to-online time but no acceptance rate; SciRev has no data (https://scirev.org/journal/asian-philosophy/) | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No source found | |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.67 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 199 (OpenAlex) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.97 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 210 (OpenAlex) | 2027-01-01 |
 | **Total Works** | 788 (OpenAlex, all years and work types); Crossref lists 786 DOIs, 93 current and 693 backfile (https://api.crossref.org/journals/0955-2367) | 2026-11-23 |
 | **Indexing (publisher-stated)** | Journal information copy of 2022-12-24 lists the Philosopher's Index, Scopus, the Arts & Humanities Citation Index, Index Islamicus, the Bibliography of Asian Studies and others (https://web.archive.org/web/20221224022721/https://www.tandfonline.com/action/journalInformation?journalCode=casp20) | 2022-12-24 |
 
@@ -356,3 +357,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

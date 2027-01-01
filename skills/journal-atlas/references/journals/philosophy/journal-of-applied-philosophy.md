@@ -5,7 +5,7 @@
 # Journal of Applied Philosophy
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,8 +38,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 78 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.17 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 79 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.40 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published; SciRev lists n/a (https://scirev.org/journal/journal-of-applied-philosophy/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; SciRev lists n/a for immediate rejections (same URL, 0 reviews) | 2026-11-23 |
@@ -338,3 +338,4 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

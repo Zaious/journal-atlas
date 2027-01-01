@@ -5,7 +5,7 @@
 # Teaching and Teacher Education
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -39,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 325 (OpenAlex) | 2026-12-15 |
+| **h-index** | 330 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 8.5, as printed on the publisher's insights page (https://www.sciencedirect.com/journal/teaching-and-teacher-education/about/insights); a Scopus figure, not JCR. The page does not print the CiteScore year | 2026-11-23 |
 | **Acceptance Rate** | 8%, as printed on the same insights page under "Acceptance rate"; the page does not print the period it covers or how it is computed | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source: SciRev lists 2 reviews, both immediate rejections, which is not a rate (https://scirev.org/journal/teaching-and-teacher-education/); LetPub returned no journal row | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.27 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 4409 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 5798 (OpenAlex, all years and work types) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.86 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 4440 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 5810 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -359,3 +359,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

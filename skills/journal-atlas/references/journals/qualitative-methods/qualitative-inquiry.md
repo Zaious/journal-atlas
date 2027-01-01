@@ -3,7 +3,7 @@
 # Qualitative Inquiry
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -32,11 +32,11 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and Sage-served page snapshots show different values at different dates (2023 and 2026 snapshots disagree), so none is repeated here. | 2026-11-23 |
-| **h-index** | 178 | 2026-12-15 2026-05 (OpenAlex) |
-| **i10-index** | 1517 | 2026-12-15 2026-05 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.67 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
+| **h-index** | 179 | 2027-01-01 2026-05 (OpenAlex) |
+| **i10-index** | 1530 | 2027-01-01 2026-05 (OpenAlex) |
+| **2-Year Mean Citedness** | 5.30 (OpenAlex proxy, not a JCR figure) | 2027-01-01 2026-05 (OpenAlex) |
 | **Total Citations** | 108,853 | 2026-05 (OpenAlex) |
-| **Total Works** | 2871 (OpenAlex, 2026-05); Crossref lists 2,852 DOIs for the ISSN on 2026-11-23 (https://api.crossref.org/journals/1077-8004 ) | 2026-12-16 2026-05 / 2026-11-23 |
+| **Total Works** | 2872 (OpenAlex, 2026-05); Crossref lists 2,852 DOIs for the ISSN on 2026-11-23 (https://api.crossref.org/journals/1077-8004 ) | 2027-01-01 2026-05 / 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed) | 2026-11-23 |
 | **Acceptance Rate** | 9.6% ([source](https://journals.sagepub.com/description/QIX), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | No figure found (same SciRev page: "Immediately rejected last year: n/a"). The guidelines say only that out-of-scope or unsuitable manuscripts may be desk rejected without peer review. | 2026-11-23 |
@@ -341,3 +341,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; acceptance rate and median time to first decision added. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -5,6 +5,7 @@
 # ACM Transactions on Interactive Intelligent Systems
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 71 | 2026-12-15 |
+| **h-index** | 72 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.55 | 2026-12-15 |
-| **i10-index** | 309 | 2026-12-16 |
-| **Total Works** | 439 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 13.89 | 2027-01-01 |
+| **i10-index** | 313 | 2027-01-01 |
+| **Total Works** | 442 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -275,3 +276,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; preprint rule sourced. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

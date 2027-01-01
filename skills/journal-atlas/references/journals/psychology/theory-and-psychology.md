@@ -3,7 +3,7 @@
 # Theory & Psychology
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -32,9 +32,9 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **Impact Factor (JCR)** | Not recorded. The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here; the publisher's journal page may show it. | 2026-12-22 |
-| **h-index** | 115 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 1017 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.66 (OpenAlex proxy, not a JCR figure) | 2026-05-13 (OpenAlex) |
+| **h-index** | 116 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 1026 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 3.64 (OpenAlex proxy, not a JCR figure) | 2027-01-01 (OpenAlex) |
 | **CiteScore** | Not collected (Scopus-licensed; not retrieved in this pass) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. Not on the Sage guidelines page (snapshot 2025-06-15); SciRev lists "n/a" (https://scirev.org/journal/theory-and-psychology/, retrieved 2026-11-23). | 2026-11-23 |
 | **Desk Rejection Rate** | No figure found (same two sources). The guidelines only say manuscripts may be desk rejected without review if out of scope or unsuitable: https://web.archive.org/web/20250615124017/https://journals.sagepub.com/author-instructions/TAP | 2026-11-23 |
@@ -329,3 +329,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

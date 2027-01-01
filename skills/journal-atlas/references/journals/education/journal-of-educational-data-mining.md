@@ -3,6 +3,7 @@
 # Journal of Educational Data Mining
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — the journal's own pages (about, submissions, reviewing guidelines, announcements, manuscript evaluation), read on 2026-12-27, with honest blanks; no first-hand reports. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,7 +42,7 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.73 | 2026-12-27 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.38 | 2027-01-01 |
 | **i10-index** | 111 | 2026-12-27 |
 | **Total Works** | 202 | 2026-12-27 |
 
@@ -242,3 +243,4 @@ Reviewers are asked to judge the methods, data and results, whether these justif
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-27 | New entry: scope, fees, AI rule, review process and conference track from the journal's own pages; topic counts and metrics from OpenAlex, each cited; the rest is pending. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

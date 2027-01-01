@@ -3,6 +3,7 @@
 # The Journal of Finance
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 708 | 2026-12-22 |
+| **h-index** | 711 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 5.6% of the 11,193 decisions made since July 2016 were acceptances (a share of decisions in all rounds, not of papers) ([source](https://afajof.org/journal-statistics/), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | 33.1% of first-round decisions in the 12 months to 31 May 2022 (the page has no newer figure) ([source](https://afajof.org/journal-statistics/), read 2026-12-22) | 2026-12-22 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 21.86 | 2026-12-22 |
-| **i10-index** | 4913 | 2026-12-22 |
-| **Total Works** | 11315 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 15.90 | 2027-01-01 |
+| **i10-index** | 4916 | 2027-01-01 |
+| **Total Works** | 11317 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -245,3 +246,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

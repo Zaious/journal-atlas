@@ -5,7 +5,7 @@
 # Dao: A Journal of Comparative Philosophy
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 34 (OpenAlex) | 2026-12-15 |
+| **h-index** | 35 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 46.67% as reported on the APA Journal Survey page, which is self-reported by 15 respondents between 2009-08-10 and 2024-12-17 (https://apasurvey.philx.org/journals/271; retrieved 2026-11-23); the page's own label is "overall acceptance rate" and it matches 7 of 15 (2 initial acceptances plus 5 acceptances after revision; initial verdicts were 2 acceptances, 7 rejections, 5 revise-and-resubmit, 1 conditional acceptance). Crowd-sourced, unverified, small sample | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. The survey page shows no desk-reject category; SciRev has no data (https://scirev.org/journal/dao/) | |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.49 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 191 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 1195 (OpenAlex, all years and work types); Crossref lists 1187 DOIs, 159 current and 1028 backfile (https://api.crossref.org/journals/1540-3009) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.86 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 194 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 1200 (OpenAlex, all years and work types); Crossref lists 1187 DOIs, 159 current and 1028 backfile (https://api.crossref.org/journals/1540-3009) | 2027-01-01 |
 | **Indexing (publisher-stated)** | The journal page lists the Arts & Humanities Citation Index, Current Contents, Scopus, PhilPapers, Philosopher's Index, MLA International Bibliography, CNKI and others (https://link.springer.com/journal/11712) | 2026-11-23 |
 
 ### Review Cycle Time
@@ -358,3 +358,4 @@ Open special issues as of 2026-12-16: none found — no calls-for-papers section
 | 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added; dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

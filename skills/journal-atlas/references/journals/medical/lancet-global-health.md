@@ -3,6 +3,7 @@
 # The Lancet Global Health
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 240 | 2026-12-22 |
+| **h-index** | 242 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | No figure; for the Lancet journals as a group 'a high proportion' is rejected after in-house assessment alone ([source](https://www.thelancet.com/publishing-excellence), read 2026-12-22) | 2026-12-22 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.11 | 2026-12-22 |
-| **i10-index** | 2412 | 2026-12-22 |
-| **Total Works** | 4934 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.52 | 2027-01-01 |
+| **i10-index** | 2426 | 2027-01-01 |
+| **Total Works** | 4936 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -242,3 +243,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

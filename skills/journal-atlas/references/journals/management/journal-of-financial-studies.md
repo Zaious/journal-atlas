@@ -3,6 +3,7 @@
 # Journal of Financial Studies (財務金融學刊)
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. The journal's own site and the association's site did not answer on 2026-12-22; the facts here come from the official HSSRC list, from calls for its special issues published by universities in Taiwan, and from Wikipedia where marked. The calls had deadlines in 2024; the regular author guidelines were not read.
 > **Topic table from**: OpenAlex Sources API (CC0)
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 8 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -228,3 +229,4 @@
 | 2026-12-22 | Languages, publication fee, anonymity of the manuscript and special issues filled from calls for special issues with a 2024 deadline; ISSN, founding year and schedule from Wikipedia, labelled. Stays a Skeleton: the regular author guidelines were not read. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | Corrected: the submission rules have not been read, so the entry no longer says that the pages do not mention AI. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

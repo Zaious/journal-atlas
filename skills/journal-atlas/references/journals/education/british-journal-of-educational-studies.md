@@ -5,7 +5,7 @@
 # British Journal of Educational Studies
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified. Addendum 2026-11-24: the publisher's live about-this-journal and instructions-for-authors pages, which had returned HTTP 403 and had no archive copy, were read in a real browser; facts marked "read in a real browser on 2026-11-24" were added or corrected from them after the spot-check, and the spot-check does not cover them.
@@ -43,8 +43,8 @@
 | **Acceptance Rate** | 5%, publisher-reported, on both the live page (https://www.tandfonline.com/journals/rbje20/about-this-journal, read in a real browser on 2026-11-24) and the archived page of 2026-10-17 (https://web.archive.org/web/20261017141114/http://www.tandfonline.com/action/aboutThisJournal?journalCode=rbje20): articles accepted in the previous calendar year as a share of all papers with a final decision; the archived page states the usage and acceptance data are updated each February | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. The archived page gives no desk-rejection share; SciRev lists no reviews for this journal (https://scirev.org/reviews/british-journal-of-educational-studies/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "3 [197/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://github.com/hitfyd/ShowJCR); not independently checked | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.56 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1264 | 2026-12-15|
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.61 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1275 | 2027-01-01|
 | **Total Works** | 5330 (OpenAlex, all years and work types); Crossref lists 6,022 DOIs (https://api.crossref.org/journals/0007-1005) | 2026-12-16 / 2026-11-23 |
 
 ### Review Cycle Time
@@ -339,3 +339,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

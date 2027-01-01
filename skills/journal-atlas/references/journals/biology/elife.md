@@ -3,6 +3,7 @@
 # eLife
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
@@ -34,7 +35,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(eLife withdrew from JCR rankings in 2023; community-tracked impact remains high)* | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
-| **h-index** | 329 | 2026-12-15 |
+| **h-index** | 332 | 2027-01-01 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | No accept or reject decision after review; 35% of submissions were sent for peer review in 2025 (page figure; 1,013 of 2,853 = 35.5% computed) ([source](https://elifesciences.org/inside-elife/7da92a51/the-elife-model-three-year-update), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -231,3 +232,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA". | @Zaious (AI-assisted) |
 | 2026-12-25 | Fee waiver added from the author instructions. | @Zaious (AI-assisted) |
 | 2026-12-28 | Authors' public accounts of the review added, each with its year and source. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

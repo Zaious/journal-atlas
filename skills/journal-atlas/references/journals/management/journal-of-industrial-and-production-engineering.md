@@ -3,6 +3,7 @@
 # Journal of Industrial and Production Engineering (工業工程學刊)
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Taylor & Francis, which publishes the journal, refused automated reading on 2026-12-22, so its pages were not used; the facts here come from the society's page and the official HSSRC list. The language of submission is not stated on the society's page.
 > **Topic table from**: OpenAlex Sources API (CC0)
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 48 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -229,3 +230,4 @@
 | 2026-12-23 | Read in the publisher's open access cost finder: open access price; embargo of the accepted manuscript; open access model. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

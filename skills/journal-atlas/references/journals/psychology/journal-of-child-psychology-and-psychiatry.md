@@ -5,6 +5,7 @@
 # Journal of Child Psychology and Psychiatry
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -38,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 397 | 2026-12-15 |
+| **h-index** | 401 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 12% (journal page; no year stated on the page) ([source](https://acamh.onlinelibrary.wiley.com/journal/14697610), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | About 50% of papers are rejected without review, normally within the first week after submission ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) | 2026-12-18 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.52 | 2026-12-15 |
-| **i10-index** | 4817 | 2026-12-15 |
-| **Total Works** | 7107 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.45 | 2027-01-01 |
+| **i10-index** | 4827 | 2027-01-01 |
+| **Total Works** | 7116 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -293,3 +294,4 @@
 | 2026-12-25 | Open access price from the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee changed from USD 4,760 to USD 4,530, from the publisher's price file of 23 December 2026; publisher's AI image rule corrected; AI policy row brought in line with its summary. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row, which had no source, now states the publisher's scheme with its page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

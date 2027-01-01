@@ -5,7 +5,7 @@
 # Educational Theory
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 1 partial of 5 sampled pairs in a real browser; the partial wording corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 91 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.38 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 92 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 3.78 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 (OpenAlex) |
 | **CiteScore** | 1.8 (2025), a Scopus figure printed on the journal's Wiley metrics page (https://onlinelibrary.wiley.com/journal/17415446/journal-metrics, read in a real browser on 2026-11-24). The page also prints a Clarivate impact factor and Journal Citation Indicator; those are not recorded here by policy | 2025 (per page) |
 | **Acceptance Rate** | 27% for 2025 (journal-metrics page, https://onlinelibrary.wiley.com/journal/17415446/journal-metrics, read in a real browser on 2026-11-24). The earlier secondary, unverified 'about 80% rejected' search summary of the now-404 Illinois reviewer page differs from this publisher figure and is withdrawn | 2025 (per page) |
 | **Desk Rejection Rate** | Not stated on any page that could be read; SciRev has 0 reviews (https://scirev.org/journal/educational-theory/, 2026-11-23) | 2026-11-23 |
@@ -318,3 +318,4 @@ Counts of articles mentioning each topic in titles/abstracts, 348 articles 2021-
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

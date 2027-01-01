@@ -5,7 +5,7 @@
 # Professional Psychology: Research and Practice
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 169 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.33 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 171 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.86 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 42.2%, from a stated rejection rate of 57.8% (no year stated) ([source](https://www.apa.org/pubs/journals/pro/about), read 2026-12-22). Other notes: SciRev has only 1 review (overall process rating 1.0/5.0, "bad process"); that author was eventually accepted but complained that the review cycle was too long (the first round took 11 months) and that delays in communication caused frustration; review report quality was rated 4.0/5.0, difficulty of review comments 2.0/5.0 (on the easy side). The sample is very small (n=1) and must not be treated as representative data. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -269,3 +269,4 @@
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

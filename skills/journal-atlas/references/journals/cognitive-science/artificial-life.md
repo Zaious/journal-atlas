@@ -4,6 +4,7 @@
 # Artificial Life
 
 > **Last verified**: 2026-12-17
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal facts read from the journal's and MIT Press's own pages on 2026-12-17, with honest blanks; distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). Experiential signal_quality **0/5** (no first-hand reports; the only review-time figure is an unverified aggregator listing). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -42,9 +43,9 @@
 | **Acceptance Rate** | *(none published — not found on the journal's pages, 2026-12-17)* | 2026-12-17 |
 | **Desk Rejection Rate** | *(none published)* — handling editors use the required cover letter to decide whether a manuscript goes to review or is returned (submission guidelines) | 2026-12-17 |
 | **Quartile (by field)** | *(pending — not collected 2026-12-17)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.41 | 2026-12-17 |
-| **i10-index** | 554 | 2026-12-17 |
-| **Total Works** | 1174 (OpenAlex, all years since 1993) | 2026-12-17 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.63 | 2027-01-01 |
+| **i10-index** | 558 | 2027-01-01 |
+| **Total Works** | 1176 (OpenAlex, all years since 1993) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -297,3 +298,4 @@ ORCID is required for all authors (submission guidelines).
 |------|--------|----|
 | 2026-12-17 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 0/5). OpenAlex metrics and topics; identity, policies, format and editorial statements from the journal's and MIT Press's own pages read 2026-12-17 (facts collected by Muse (Meta), entry written from them). Blanks recorded in AI-Research Notes. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

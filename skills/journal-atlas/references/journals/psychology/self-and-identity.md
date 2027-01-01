@@ -3,7 +3,7 @@
 # Self and Identity
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,10 +31,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 110 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 661 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.53 (OpenAlex proxy, not a JCR figure) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 926 | 2026-12-15 (OpenAlex) |
+| **h-index** | 111 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 667 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 3.81 (OpenAlex proxy, not a JCR figure) | 2027-01-01 (OpenAlex) |
+| **Total Works** | 929 | 2027-01-01 (OpenAlex) |
 | **Impact Factor (JCR)** | Not recorded. The earlier wording "mid-to-high tier social psychology journal" had no source; JCR is paywalled. | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed). | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev lists "n/a" and shows no reviews for this journal (https://scirev.org/journal/self-and-identity/ , retrieved 2026-11-23). | 2026-11-23 |
@@ -343,3 +343,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; length, abstract. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
