@@ -32,7 +32,7 @@
 
 ## Metrics
 
-> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-12-30. The h-index, i10-index, mean citedness and total works below cover only the present title, not Natural Language Engineering.
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2027-01-01. The h-index, i10-index, mean citedness and total works below cover only the present title, not Natural Language Engineering.
 
 | Metric | Value | Date |
 |--------|-------|------|

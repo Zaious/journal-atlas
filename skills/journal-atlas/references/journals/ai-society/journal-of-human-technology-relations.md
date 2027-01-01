@@ -32,7 +32,7 @@
 
 ## Metrics
 
-> Source: OpenAlex (CC0), retrieved 2026-12-17; journal pages for the rest. The journal publishes no IF, acceptance rate or review time.
+> Source: OpenAlex (CC0), retrieved 2027-01-01; journal pages for the rest. The journal publishes no IF, acceptance rate or review time.
 
 | Metric | Value | Date |
 |--------|-------|------|

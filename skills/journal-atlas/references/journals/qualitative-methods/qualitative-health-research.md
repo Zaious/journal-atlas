@@ -31,7 +31,7 @@
 
 ## Metrics
 
-> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-05-16. JCR figures shown on the journal's own page differ between snapshots and are paywalled, so none is recorded.
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2027-01-01. JCR figures shown on the journal's own page differ between snapshots and are paywalled, so none is recorded.
 
 | Metric | Value | Date |
 |--------|-------|------|

@@ -31,7 +31,7 @@
 
 ## Metrics
 
-> Source: OpenAlex 2-year mean citedness. Retrieved 2026-12-25.
+> Source: OpenAlex 2-year mean citedness. Retrieved 2027-01-01.
 
 | Metric | Value | Date |
 |--------|-------|------|

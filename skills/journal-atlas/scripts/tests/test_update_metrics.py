@@ -114,6 +114,15 @@ def test_a_second_refresh_replaces_the_refresh_date(tmp_path):
     assert twice == ENTRY.replace("2026-05-16\n\n## M", "2026-05-16\n> **Metrics refreshed**: 2026-12-01\n\n## M")
 
 
+def test_the_source_line_of_the_metrics_gets_the_date_and_no_other_line():
+    text = ("## Impact & Metrics\n\n> Source: {}\n\n| a |\n\n## Scope\n\n> Source: OpenAlex API. Retrieved 2026-05-05.\n")
+    for line in ("OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved {}.",
+                 "OpenAlex 2-year mean citedness. Retrieved {}.", "OpenAlex API. Retrieved {}. More.", "OpenAlex (CC0), retrieved {}, unless a row says otherwise."):
+        assert um.set_source_retrieved(text.format(line.format("2026-05-05")), "2027-01-01") == text.format(line.format("2027-01-01"))
+    for line in ("OpenAlex (CC0), retrieved 2026-05-05 (taken before the record was merged).", "Crossref, retrieved 2026-05-05.", "publisher page. Retrieved 2026-05-05."):
+        assert um.set_source_retrieved(text.format(line), "2027-01-01") == text.format(line)
+
+
 def test_every_metric_row_in_the_corpus_is_read():
     """274 entries kept an old citedness figure because of their row's label."""
     root = Path(um.__file__).resolve().parents[1] / "references" / "journals"

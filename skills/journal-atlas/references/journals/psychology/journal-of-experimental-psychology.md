@@ -50,7 +50,7 @@
 
 ## Metrics
 
-> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-05-16.
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2027-01-01.
 
 | Metric | Value | Date |
 |--------|-------|------|

@@ -32,7 +32,7 @@
 
 ## Metrics
 
-> Source: OpenAlex (CC0), retrieved 2026-11-23. JCR impact factor and quartile are paywalled and deliberately not stated. The 2-year mean citedness below is an OpenAlex proxy, not a JCR figure, and for a journal that began in 2023 it rests on a small base of articles.
+> Source: OpenAlex (CC0), retrieved 2027-01-01. JCR impact factor and quartile are paywalled and deliberately not stated. The 2-year mean citedness below is an OpenAlex proxy, not a JCR figure, and for a journal that began in 2023 it rests on a small base of articles.
 
 | Metric | Value | Date |
 |--------|-------|------|

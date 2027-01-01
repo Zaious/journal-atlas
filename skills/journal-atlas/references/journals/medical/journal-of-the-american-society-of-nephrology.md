@@ -31,7 +31,7 @@
 
 ## Metrics
 
-> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-12-25. OpenAlex holds about 10,900 short records from the supplement issues 10S and 11S of 2021–2025, which look like meeting abstracts; they are counted in Total Works, and they probably pull the 2-year mean citedness down.
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2027-01-01. OpenAlex holds about 10,900 short records from the supplement issues 10S and 11S of 2021–2025, which look like meeting abstracts; they are counted in Total Works, and they probably pull the 2-year mean citedness down.
 
 | Metric | Value | Date |
 |---|---|---|

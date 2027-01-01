@@ -33,7 +33,7 @@
 
 ## Metrics
 
-> Source: OpenAlex (CC0), retrieved 2026-11-23, unless a named page says otherwise. JCR impact factor and quartile are paywalled and deliberately not stated. The 2-year mean citedness below is an OpenAlex proxy, not a JCR figure. The local spine snapshot of 2026-07-13 (scripts/query_spine.py, ISSN 0307-5079) gives h-index 189 and 3695 works; those are older snapshot values and the 2026-11-23 values are used.
+> Source: OpenAlex (CC0), retrieved 2027-01-01, unless a named page says otherwise. JCR impact factor and quartile are paywalled and deliberately not stated. The 2-year mean citedness below is an OpenAlex proxy, not a JCR figure. The local spine snapshot of 2026-07-13 (scripts/query_spine.py, ISSN 0307-5079) gives h-index 189 and 3695 works; those are older snapshot values and the 2026-11-23 values are used.
 
 | Metric | Value | Date |
 |--------|-------|------|

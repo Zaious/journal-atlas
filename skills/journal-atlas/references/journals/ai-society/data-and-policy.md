@@ -32,7 +32,7 @@
 
 ## Metrics
 
-> Source: OpenAlex (CC0), retrieved 2026-12-17; journal and publisher pages for the rest.
+> Source: OpenAlex (CC0), retrieved 2027-01-01; journal and publisher pages for the rest.
 
 | Metric | Value | Date |
 |--------|-------|------|
