@@ -122,6 +122,8 @@ BESIDE_TOPIC_GAIN = 20.0
 NEARNESS_PART = 0.375
 NEARNESS_FULL = 0.4     # this nearness gives full marks
 NEARNESS_VENUES = 50    # with fewer venues, which topics go together cannot be told
+LINKED = 0.01           # two topics below this have nothing to do with each other
+LONE_MATCH = 0.5        # what a match is worth on a topic that goes with no other of the paper
 
 # How a matched topic is scored; see topic_match_score(). How the three numbers
 # were chosen and tested: docs/status/TOPIC_SHARE_2026-12.md.
@@ -2919,11 +2921,12 @@ def set_near_topics(paper: Paper, journals: list[dict[str, Any]], names: dict[st
     paper's topics stands for.
 
     Two topic names are near when the same venues publish on both, measured as the
-    cosine of their shares. A topic of three or more that no venue lists together
-    with any other topic of the paper is left at nothing: it is often one that was
-    read into the paper by its wording. "Water Governance and Infrastructure", for a
-    field experiment on a water tax, is listed by three journals of anthropology,
-    and they came before journals of environmental economics."""
+    cosine of their shares. Of three topics or more, one is left at nothing when the
+    venues that list it publish nothing near any other topic of the paper, and two
+    others do go together: it is often one that was read into the paper by its wording.
+    "Water Governance and Infrastructure", for a field experiment on a water tax, is
+    listed by three journals of anthropology, and they came before journals of
+    environmental economics."""
     paper.near_topics = {}
     if len(journals) < NEARNESS_VENUES:
         return
@@ -2932,14 +2935,9 @@ def set_near_topics(paper: Paper, journals: list[dict[str, Any]], names: dict[st
     for table in tables:
         lengths.update(table)
     by_topic = {topic: [table for table in tables if not wanted.isdisjoint(table)] for topic, wanted in names.items()}
-    joined = {topic for topic, wanted in names.items()
-              if any(not wanted.isdisjoint(table) for other, listing in by_topic.items() if other != topic
-                     for table in listing)}
-    if len(names) < 3 or len(joined) < 2:
-        joined = set(names)
     for topic, wanted in names.items():
         near: dict[str, float] = {}
-        for name in wanted if topic in joined else ():
+        for name in wanted:
             together: dict[str, float] = {}
             for table in by_topic[topic]:
                 if name in table:
@@ -2950,6 +2948,22 @@ def set_near_topics(paper: Paper, journals: list[dict[str, Any]], names: dict[st
                 near[other] = max(near.get(other, 0.0), amount / math.sqrt(lengths[name] * lengths[other]))
         paper.near_topics[topic] = near
 
+    def reach(topic: str, other: str) -> float:
+        """How near the venues that list `topic` are to `other`, in all they publish."""
+        weights = [max(table.get(name, 0.0) for name in names[topic]) for table in by_topic[topic]]
+        found = [nearness_of(table, paper.near_topics[other]) for table in by_topic[topic]]
+        return sum(w * n for w, n in zip(weights, found)) / sum(weights) if weights else 0.0
+
+    linked = {topic for topic in names for other in names
+              if topic != other and max(reach(topic, other), reach(other, topic)) >= LINKED}
+    if len(linked) >= 2:
+        paper.near_topics.update({topic: {} for topic in names if topic not in linked})
+
+
+def nearness_of(portions: dict[str, float], near: dict[str, float]) -> float:
+    """The mean over a venue's articles of how near their topics are to one topic, 0-1."""
+    return sum(share * near.get(topic, 0.0) for topic, share in portions.items())
+
 
 def score_nearness(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     """0-100 for how near all that the venue publishes is to the paper's topics, or
@@ -2959,7 +2973,7 @@ def score_nearness(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     if not paper.near_topics:
         return None
     portions = topic_portions(journal)
-    found = (sum(share * near.get(topic, 0.0) for topic, share in portions.items()) for near in paper.near_topics.values())
+    found = (nearness_of(portions, near) for near in paper.near_topics.values())
     return 100.0 * sum(min(1.0, value / NEARNESS_FULL) for value in found) / len(paper.near_topics)
 
 
@@ -3203,6 +3217,11 @@ def compute_score(
         "voice_compatibility": score_voice(paper, journal),
         "strategic_factors": score_strategic(paper, journal),
     }
+    # A match on a topic that goes with no other one of the paper counts in part.
+    lone = [topic for topic, near in paper.near_topics.items() if not near] if dims["topic_density"] else []
+    if lone:
+        strengths = topic_strengths(replace(paper, topics=lone), journal)
+        dims["topic_density"] -= (1 - LONE_MATCH) * sum(strengths.values()) / len(paper.topics)
     # A venue that matches one of the topics is also judged by the rest of what it
     # publishes (2027-01-01). One that matches none stays at 0: nearness orders the
     # venues on the subject and does not make one.

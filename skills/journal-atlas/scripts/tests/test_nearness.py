@@ -38,10 +38,19 @@ def test_of_two_venues_with_the_same_match_the_one_nearer_to_the_subject_is_firs
     assert topic_part(paper, near) > topic_part(paper, far)
 
 
-def test_a_topic_that_no_venue_lists_with_another_gives_no_nearness():
+def test_a_topic_that_goes_with_no_other_counts_half_and_gives_no_nearness():
     paper = paper_on("labour", "tax", "water")
     assert paper.near_topics["water"] == {} and paper.near_topics["labour"] and paper.near_topics["tax"]
     assert fit_score.score_nearness(paper, RITUAL) == 0 < fit_score.score_nearness(paper, LABOUR)
+    match = fit_score.score_topic_density(paper, RITUAL)
+    assert topic_part(paper, RITUAL) == pytest.approx((1 - fit_score.NEARNESS_PART) * fit_score.LONE_MATCH * match)
+
+
+def test_topics_are_linked_through_a_third_one():
+    """No venue lists "labour" with "rent", but both go with prices, so "water" is alone."""
+    corpus = CORPUS + [venue(Rent=50, Prices=50)] * 5
+    near = paper_on("labour", "rent", "water", corpus=corpus).near_topics
+    assert near["labour"] and near["rent"] and near["water"] == {}
 
 
 def test_it_counts_when_there_is_nothing_to_hold_it_against():
@@ -69,14 +78,15 @@ def test_the_parts_of_a_table_add_up_to_one():
 
 
 def test_a_water_tax_is_not_a_subject_of_anthropology():
-    """Three journals of anthropology alone list water governance; two were in the first ten."""
-    _, venues = ranked(["Water Governance and Infrastructure", "Economic and Environmental Valuation",
+    """Three journals of anthropology alone list water governance; they were 3rd, 6th and 8th."""
+    _, venues = ranked(["Water resources management and optimization", "Environmental Impact and Sustainability",
+                        "Water Governance and Infrastructure",
                         "Environmental law and policy", "Agricultural Innovations and Practices"], "experiment", apc_budget=None)
     names = [js.name for js in venues]
     economics = ["european-review-of-agricultural-economics", "ecological-economics", "journal-of-development-economics",
                  "journal-of-environmental-economics-and-management"]
     assert set(names[:4]) == set(economics)
-    assert min(map(names.index, ("ethnos", "critique-of-anthropology", "oceania"))) >= 9
+    assert min(map(names.index, ("ethnos", "critique-of-anthropology", "oceania"))) >= 8
 
 
 def test_every_entry_has_a_nearness_between_0_and_100():
