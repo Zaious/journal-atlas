@@ -5,7 +5,7 @@
 # Continental Philosophy Review
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,7 +38,7 @@
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1. The journal's Springer page displays JCR-derived figures; they are not reproduced here.)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
 | **h-index** | 65 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.74 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 1.59 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey Project (self-reported, https://apasurvey.philx.org/journals/248): 18 initial verdicts, 2 acceptances, 14 rejections, 2 revise-and-resubmit; the page also shows an "overall acceptance rate" of 22.22%. Self-selected; 16 of the 18 entries are dated 2016 or earlier | 2026-11-23 |
 | **Desk Rejection Rate** | Not published by the journal; SciRev has no figure (https://scirev.org/journal/continental-philosophy-review/, 0 reviews, retrieved 2026-11-23) | 2026-11-23 |
@@ -330,3 +330,4 @@ Counts of articles mentioning each topic in titles/abstracts, 88 records with ab
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

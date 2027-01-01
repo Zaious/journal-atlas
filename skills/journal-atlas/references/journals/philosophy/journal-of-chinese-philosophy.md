@@ -5,7 +5,7 @@
 # Journal of Chinese Philosophy
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly 'unreadable' page and three misstatements found outside the sample were corrected. No first-hand human reports; not human-verified.
@@ -44,8 +44,8 @@
 | **Acceptance Rate** | Blank. No source found: SciRev, the publisher page and the author instructions give none (see AI-Research Notes) | |
 | **Desk Rejection Rate** | Blank. No source found | |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.41 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 306 (OpenAlex) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.14 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 314 (OpenAlex) | 2027-01-01 |
 | **Total Works** | 2206 (OpenAlex, all years and work types); Crossref lists 3912 DOIs for the ISSN, 66 current and 3846 backfile (https://api.crossref.org/journals/0301-8121; the two sources count different things) | 2026-12-15 |
 | **Indexing (publisher-stated)** | The journal page says it is indexed by Web of Science and Scopus, and its indexing tab lists the Arts & Humanities Citation Index, PhilPapers, Philosopher's Index, MLA International Bibliography and others (Wayback copy 2026-10-17) | 2026-10-17 |
 
@@ -352,3 +352,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

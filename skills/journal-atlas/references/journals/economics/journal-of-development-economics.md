@@ -3,6 +3,7 @@
 # Journal of Development Economics
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 337 | 2026-12-22 |
+| **h-index** | 339 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 6–8% (the journal receives about 1,300 papers a year; no year stated) ([source](https://www.sciencedirect.com/journal/journal-of-development-economics/publish/guide-for-authors), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | About three in four: only 1 in 4 papers is sent out for review ([source](https://www.sciencedirect.com/journal/journal-of-development-economics/publish/guide-for-authors), read 2026-12-22) | 2026-12-22 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.61 | 2026-12-22 |
-| **i10-index** | 3282 | 2026-12-22 |
-| **Total Works** | 4836 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.81 | 2027-01-01 |
+| **i10-index** | 3293 | 2027-01-01 |
+| **Total Works** | 4844 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -248,3 +249,4 @@
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: the open call, whose deadline moved from 31 December 2026 to 1 February 2027. | @Zaious (AI-assisted) |
 | 2026-12-31 | The open call is no longer given as open: its own page asks for an extended abstract that was due in March 2026. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

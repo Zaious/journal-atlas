@@ -3,6 +3,7 @@
 # Journal of Machine Learning Research
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — the journal's own pages (author information, reviewer guide, FAQ, software track) and one figure from the annual report of its sister journal, read on 2026-12-27, with honest blanks; no first-hand reports. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,9 +42,9 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.50 | 2026-12-27 |
-| **i10-index** | 1495 | 2026-12-27 |
-| **Total Works** | 1757 | 2026-12-27 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.50 | 2027-01-01 |
+| **i10-index** | 1490 | 2027-01-01 |
+| **Total Works** | 1753 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -245,3 +246,4 @@ Reviewers are asked whether the work can be replicated from the paper, whether e
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-27 | New entry: scope, fees, length, review process and conference-paper rule from the journal's own pages; topic counts and metrics from OpenAlex, each cited; the rest is pending. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

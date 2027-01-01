@@ -5,7 +5,7 @@
 # Inquiry: An Interdisciplinary Journal of Philosophy
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,8 +38,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1. The journal's page displays JCR- and Scopus-derived figures; they are not reproduced here.)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 91 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.41 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 93 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.53 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Publisher-stated: 17% of papers receiving a final decision in the previous calendar year (https://www.tandfonline.com/journals/sinq20/about-this-journal, Wayback snapshot 2026-10-17). APA Journal Survey Project (self-reported, https://apasurvey.philx.org/journals/420): 83 initial verdicts, 6 acceptances, 54 rejections, 22 revise-and-resubmit, 1 withdrawn; the page also shows an "overall acceptance rate" of 27.71% | 2026-11-23 |
 | **Desk Rejection Rate** | Not published as a rate. The publisher's 9-day figure for first decision includes desk rejections (see Review Cycle Time); SciRev has no figure (https://scirev.org/journal/inquiry/, 0 reviews, retrieved 2026-11-23) | 2026-11-23 |
@@ -323,3 +323,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee; review type, length, abstract. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

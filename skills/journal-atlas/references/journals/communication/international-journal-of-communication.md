@@ -5,7 +5,7 @@
 # International Journal of Communication
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; a wrongly recorded 'no editorial board' was corrected from the live page afterwards. No first-hand human reports; not human-verified.
@@ -38,12 +38,12 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 123 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 126 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Blank. Not read | |
 | **Acceptance Rate** | 13% as supplied by the editor to SciRev ("% accepted last year"; year not printed), with 866 manuscripts received and 362 articles published in that year (https://scirev.org/journal/international-journal-of-communication/, retrieved 2026-11-23). Editor-reported to a third party, not on the journal's own pages | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. SciRev "immediately rejected last year" is n/a; the journal says some papers are rejected without referee consultation (https://ijoc.org/index.php/ijoc/about/editorialPolicies) but gives no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated. Spine fields (snapshot 2026-07-13): Norwegian level 1, JUFO level 2 | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.08 (OpenAlex proxy, not JCR). Treat as unreliable: the DOI prefix changed and nearly all Crossref-registered articles are from 2026 (see Publication Frequency) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.51 (OpenAlex proxy, not JCR). Treat as unreliable: the DOI prefix changed and nearly all Crossref-registered articles are from 2026 (see Publication Frequency) | 2027-01-01 |
 | **Total Works** | 5139 (OpenAlex, all years); cited-by count 2092 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -326,3 +326,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

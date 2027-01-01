@@ -5,7 +5,7 @@
 # Communication Research
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs, plus one claim outside the sample that rested on HTML-commented template text (removed). No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 222 (OpenAlex) | 2026-11-23 |
+| **h-index** | 224 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Blank. Not printed on the page copies read | |
 | **Acceptance Rate** | Blank. Not printed on any page read (guidelines copy 2025-05-28, description copy 2023-06-20, home copy 2026-10-16); SciRev's editor-supplied field "% accepted last year" is n/a (https://scirev.org/journal/communication-research/, retrieved 2026-11-23) | |
 | **Desk Rejection Rate** | Blank. No figure found. The guidelines say a manuscript "may be desk rejected without peer review" if out of scope or otherwise unsuitable, after an initial evaluation (guidelines copy 2025-05-28); SciRev's immediate-rejection fields are n/a | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR and JCR not used). The publisher page prints commercial index figures; not recorded here | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.00 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1560 (OpenAlex) | 2026-12-16 |
-| **Total Works** | 2063 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.19 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1568 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 2065 (OpenAlex, all years and work types) | 2027-01-01 |
 | **National tier list** | Finnish JUFO classification: level 3 for 2019 to 2026 and level 2 for 2012 to 2018, JUFO ID 53785 (https://jufo-rest.csc.fi/v1.1/kanava/53785, retrieved 2026-11-23). This is a panel classification used in Finland, not an acceptance or prestige measure in itself. A Norwegian register level was noted when candidates were chosen but was not re-read in this pass | 2026 |
 
 ### Review Cycle Time
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

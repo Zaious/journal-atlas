@@ -3,6 +3,7 @@
 # Bulletin of Sport and Exercise Psychology of Taiwan (臺灣運動心理學報)
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -34,7 +35,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 2 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -221,3 +222,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule added from the ethics statement; earlier only the submission rules had been read. | @Zaious (AI-assisted) |
 | 2026-12-31 | Subject Density: the subjects of the stated scope added as topic names without counts, so that a search by topic can find the journal. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

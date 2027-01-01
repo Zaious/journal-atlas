@@ -3,6 +3,7 @@
 # Language Policy
 
 > **Last verified**: 2026-12-30
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-30, with honest blanks; the journal's page for submission guidelines says that none are online yet, so length, abstract and data rules are blank; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -42,8 +43,8 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.47 | 2026-12-30 |
-| **i10-index** | 394 | 2026-12-30 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.14 | 2027-01-01 |
+| **i10-index** | 395 | 2027-01-01 |
 | **Total Works** | 999 | 2026-12-30 |
 
 ### Review Cycle Time
@@ -240,3 +241,4 @@
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. The page for submission guidelines says that none are online yet. Springer Nature's policy pages did not open on that day, so the publisher-wide rows keep the earlier dates on which those pages were read. | @Zaious (AI-assisted) |
 | 2026-12-31 | Special issues: the row now has the open calls in the form that the list of calls reads; before, they stood only in another table or in a sentence. | @Zaious (AI-assisted) |
 | 2026-12-31 | The open call is no longer given as open: its abstracts were due in October 2026. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

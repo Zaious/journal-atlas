@@ -5,7 +5,7 @@
 # Studies in Philosophy and Education
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled claim-source pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 73 (OpenAlex) | 2026-12-15 |
+| **h-index** | 74 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | Blank. Not stated on the journal page, aims page or guidelines read; SciRev editor fields are "n/a" (https://scirev.org/journal/studies-in-philosophy-and-education/) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists 0 reviews (https://scirev.org/journal/studies-in-philosophy-and-education/) and LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/13411) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.68 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 679 | 2026-12-15|
-| **Total Works** | 2059 (OpenAlex, all years and types); Crossref lists 1873 DOIs for the title (https://api.crossref.org/journals/0039-3746) | 2026-12-16 / 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.46 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 691 | 2027-01-01|
+| **Total Works** | 1919 (OpenAlex, all years and types); Crossref lists 1873 DOIs for the title (https://api.crossref.org/journals/0039-3746) | 2027-01-01 / 2026-11-23 |
 
 ### Review Cycle Time
 
@@ -335,3 +335,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Publisher's 2027 open access price added; dead link replaced by plain text; embargo for the accepted manuscript added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

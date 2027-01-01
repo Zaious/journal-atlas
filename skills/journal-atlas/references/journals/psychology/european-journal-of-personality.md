@@ -5,6 +5,7 @@
 # European Journal of Personality
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 175 | 2026-12-15 |
+| **h-index** | 177 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 18.0% (previous calendar year) ([source](https://journals.sagepub.com/metrics/erp), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | ~55% (journal self-report via WebSearch summary of publisher "For Authors" page; original page blocked by 402 paywall, not independently verified — see Soft Metadata > AI-Research Notes) | 2026-07-13 (AI-research pass) |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.91 | 2026-12-15 |
-| **i10-index** | 1253 | 2026-12-15 |
-| **Total Works** | 1750 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.97 | 2027-01-01 |
+| **i10-index** | 1262 | 2027-01-01 |
+| **Total Works** | 1752 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -271,3 +272,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule sourced; submission fee added; optional transparent review added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

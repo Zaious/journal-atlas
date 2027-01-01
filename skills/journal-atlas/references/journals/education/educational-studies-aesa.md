@@ -5,7 +5,7 @@
 # Educational Studies (AESA)
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified. Addendum 2026-11-24: the publisher's live about-this-journal and instructions-for-authors pages, which had returned HTTP 403 with no archive copy, were read in a real browser; facts marked "read in a real browser on 2026-11-24" were added after the spot-check, and where they differ from the association's page both are recorded because the spot-check does not cover them.
@@ -43,9 +43,9 @@
 | **Acceptance Rate** | 15% (publisher's journal-metrics block, https://www.tandfonline.com/journals/heds20/about-this-journal, read in a real browser on 2026-11-24); the block's own note says acceptance data are for the last full calendar year, and the year is not printed beside the figure. SciRev editor-provided fields are 'n/a' (https://scirev.org/journal/educational-studies/) | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No percentage published; the publisher's block gives 29 days average from submission to first decision, a figure that does not separate desk rejections (https://www.tandfonline.com/journals/heds20/about-this-journal, read in a real browser on 2026-11-24) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.55 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 394 | 2026-12-15|
-| **Total Works** | 2018 (OpenAlex, all years and types); Crossref lists 2158 DOIs for the title (https://api.crossref.org/journals/0013-1946). The spine row also carries a Retraction Watch count of 3 | 2026-12-16 / 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.71 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 402 | 2027-01-01|
+| **Total Works** | 2019 (OpenAlex, all years and types); Crossref lists 2158 DOIs for the title (https://api.crossref.org/journals/0013-1946). The spine row also carries a Retraction Watch count of 3 | 2027-01-01 / 2026-11-23 |
 
 ### Review Cycle Time
 
@@ -345,3 +345,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

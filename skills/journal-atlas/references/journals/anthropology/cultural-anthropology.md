@@ -5,7 +5,7 @@
 # Cultural Anthropology
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; the editorial team page was read and used afterwards. No first-hand human reports; not human-verified.
@@ -43,8 +43,8 @@
 | **Acceptance Rate** | Blank. SciRev has the editor-supplied fields empty ("n/a", https://scirev.org/journal/cultural-anthropology/, retrieved 2026-11-23); no figure on the journal pages | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. The journal says all manuscripts get an initial review by the editorial collective within 2 to 3 weeks and are then declined or sent to review (https://journal.culanth.org/index.php/ca/submission-guidelines) but gives no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated. Spine fields (snapshot 2026-07-13): Norwegian level 2, JUFO level 3 | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.02 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **Total Works** | 1299 (OpenAlex, all years); cited-by count 93557 | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.59 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **Total Works** | 1297 (OpenAlex, all years); cited-by count 93557 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -331,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-23 | The fee to submit, until now only in the APC row, has a row of its own, so that the calls page and the filters read it; no new source read | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI rule: the limit on generated text, until now only in the row on permission, is in the summary. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |

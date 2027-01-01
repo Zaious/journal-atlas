@@ -5,7 +5,7 @@
 # Teaching in Higher Education
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; board counts recounted. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 163 (OpenAlex) | 2026-12-16 |
+| **h-index** | 164 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 12.2, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/cthe20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 8% acceptance rate on the live publisher metrics block (https://www.tandfonline.com/journals/cthe20/about-this-journal, read 2026-11-24); the block prints no period. Older, kept as older: 8%, publisher-reported as "articles accepted in the previous calendar year as percentage of all papers receiving a final decision", updated annually in February (journal information page, Wayback copy 2025-11-19, so the year was 2024) | 2026-11-24 (no period on live block); 2025-11-19 |
 | **Desk Rejection Rate** | Blank. No separate rate. An editor's blog post says the journal receives over 500 submissions a year and publishes around 50 plus special issues, and that "the vast majority of the remainder are rejected before the peer review process" (https://teachinginhighereducation.wordpress.com/2020/02/01/seven-questions-for-potential-authors-how-to-get-published-in-teaching-in-higher-education/, post dated 2020-02-01) | 2020-02-01 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows a popularity-score quartile (Q2 in its Education category), which is a SciRev measure, not a citation quartile (https://scirev.org/journal/teaching-in-higher-education/) | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.56 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1494 | 2026-12-16|
-| **Total Works** | 2089 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.79 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1508 | 2027-01-01|
+| **Total Works** | 2094 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -378,3 +378,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

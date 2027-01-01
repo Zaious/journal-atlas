@@ -3,6 +3,7 @@
 # Journal of Anthropological Research
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Note**: Partial entry. The publisher's journal site refused automated reading on 2026-12-22, so the author guidelines were not read; the facts here come from the page of the University of New Mexico, which owns the journal, the press's shop page and OpenAlex, everything else is pending.
@@ -41,8 +42,8 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.20 | 2026-12-22 |
-| **i10-index** | 1150 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.15 | 2027-01-01 |
+| **i10-index** | 1154 | 2027-01-01 |
 | **Total Works** | 5476 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -228,3 +229,4 @@
 | 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the publisher's site refused automated reading; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Founding, ownership, scope, article types and peer review from the owner's page (University of New Mexico); schedule from the press's list of issues. Stays a Skeleton: the author guidelines were not read. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy added from the journal's instructions. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

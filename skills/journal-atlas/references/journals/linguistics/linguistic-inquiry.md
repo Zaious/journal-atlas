@@ -3,6 +3,7 @@
 # Linguistic Inquiry
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,12 +38,12 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 202 | 2026-12-22 |
+| **h-index** | 203 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)*: not given on the pages read ([source 1](https://direct.mit.edu/ling); [source 2](https://direct.mit.edu/ling/pages/submission-guidelines), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | About 15–20% at the main desk and 10–15% at the Europe desk, the editors' own estimates, October 2026 ([source](https://profling.beehiiv.com/p/how-linguistic-inquiry-works), read 2026-12-28) | 2026-12-28 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.86 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.28 | 2027-01-01 |
 | **i10-index** | 1068 | 2026-12-22 |
 | **Total Works** | 1434 | 2026-12-22 |
 
@@ -243,3 +244,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: desk rejection rate, time to first review, rounds of revision. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

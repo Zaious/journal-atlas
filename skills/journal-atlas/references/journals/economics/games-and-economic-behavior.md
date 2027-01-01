@@ -3,6 +3,7 @@
 # Games and Economic Behavior
 
 > **Last verified**: 2026-12-31
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-31, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -43,7 +44,7 @@
 | **Desk Rejection Rate** | About one third of submitted papers, the guide says ([source](https://www.sciencedirect.com/journal/games-and-economic-behavior/publish/guide-for-authors), read 2026-12-31) | |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.09 | 2026-12-31 |
-| **i10-index** | 2493 | 2026-12-31 |
+| **i10-index** | 2495 | 2027-01-01 |
 | **Total Works** | 4375 | 2026-12-31 |
 
 ### Review Cycle Time
@@ -241,3 +242,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-31 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (i10_index) | @bot |

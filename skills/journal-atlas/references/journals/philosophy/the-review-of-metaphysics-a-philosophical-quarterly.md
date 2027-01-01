@@ -5,6 +5,7 @@
 # The Review of Metaphysics: A Philosophical Quarterly
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 60 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.04 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 61 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 0.06 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Acceptance rate 12.5% (2/16) per APA Journal Surveys aggregate; sample size is small (16 total verdicts) so treat as indicative, not definitive | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | Not separately quantified as a rate; overall rejection rate 87.5% (14/16); at least one submitter self-labeled a 4-month rejection as a de facto desk reject | AI research |
@@ -250,3 +251,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

@@ -5,7 +5,7 @@
 # Biological Psychiatry
 
 > **Last verified**: 2026-12-27
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 466 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.12 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 469 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.82 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 40% of manuscripts that enter peer review, usually assessed by 3 or more independent reviewers (plus statistical review when necessary); reviewers may not come from the same institution as the authors or have an obvious conflict of interest. SciRev users rate review report quality 3.6/5.0 and overall satisfaction with manuscript handling 3.9/5.0, and one recent review says "Very good process" (without elaborating specific reasons). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | About 60% of manuscripts are rejected at the editorial office review stage about 5 days after submission (without entering peer review); the overall rejection rate is about 90%. This figure appears in two independent language versions, the Chinese Editage China site and the English Editage.com; with cross-language corroboration, credibility is relatively high. | AI research |
@@ -269,3 +269,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,990 to USD 5,489; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule read on the publisher's current policy page: broader than language polishing; a claim that rested only on a search summary was removed. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

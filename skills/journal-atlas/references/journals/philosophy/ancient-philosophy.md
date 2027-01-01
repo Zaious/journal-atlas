@@ -5,6 +5,7 @@
 # Ancient Philosophy
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 53 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.14 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 54 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 0.30 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -241,3 +242,4 @@ Only a single anonymous commenter states that "reports are, in my experience, al
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Home page that no longer opens replaced by the publisher's journal page. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI leniency set to 1, the score for a ban on generative AI in the manuscript. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

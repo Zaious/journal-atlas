@@ -5,7 +5,7 @@
 # SLEEP
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 331 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.65 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 332 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.11 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | SLEEP publicly states it receives 'many more articles than it can publish' and instructs Associate Editors to desk-reject pre-review manuscripts that lack novelty, show incremental science, have major methodological flaws, or lack depth in sleep-measurement methodology - a reject is final with no resubmission of the same/largely-same paper, only a 6-week formal appeal route. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -266,3 +266,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,018 to USD 4,814; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy re-read on the journal's page; date and source added. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

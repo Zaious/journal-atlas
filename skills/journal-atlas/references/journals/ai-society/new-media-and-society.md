@@ -5,7 +5,7 @@
 # New Media & Society
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 258 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 4.13 — an OpenAlex proxy on 3,890 total works; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 3924 (OpenAlex); Crossref's journal record states 3,901 total DOIs (https://api.crossref.org/journals/1461-4448) | 2026-12-15 / 2026-11-23 |
+| **h-index** | 262 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 11.62 — an OpenAlex proxy on 3,890 total works; not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 3933 (OpenAlex); Crossref's journal record states 3,901 total DOIs (https://api.crossref.org/journals/1461-4448) | 2027-01-01 / 2026-11-23 |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | not published on the pages read; the guidelines say an article outside scope or of insufficient quality "will not be reviewed" (guidelines, archive 2025-06-12) | |
@@ -340,3 +340,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; the journal's own AI rule added; article types not taken at present; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

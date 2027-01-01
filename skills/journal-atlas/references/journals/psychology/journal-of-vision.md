@@ -5,7 +5,7 @@
 # Journal of Vision
 
 > **Last verified**: 2026-12-27
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 182 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.39 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 0.50 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | SciRev overall rating 4.5/5.0 (review report quality and manuscript handling), the latest review notes "Excellent process", and the harshness of review comments is rated 3.0/5.0 (medium); but the SciRev sample is very small (only about 2 reviews), not enough to represent general experience. The Chinese academic forum (小木虫 entry page for this journal) provides no measured data on review speed, acceptance rate or reviewer comments; a Reddit r/AskAcademia search for review experiences related to "Journal of Vision" found none; no discussion thread specifically about this journal was found on 知乎/fabiaoji either. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | About 16% (labelled by SciRev as "imm. rejected", immediately rejected) [very small sample] | AI research |
@@ -267,3 +267,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee marked as a third-party figure. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

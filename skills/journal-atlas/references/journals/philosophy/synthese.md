@@ -5,7 +5,7 @@
 # Synthese
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 186 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 1.50 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 11224 | 2026-12-16 (OpenAlex) |
+| **h-index** | 189 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 3.19 — an OpenAlex proxy, not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 11234 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | not published: SciRev's editor-provided fields (manuscripts received, share accepted) are "n/a" (https://scirev.org/journal/synthese/, January 2026 data), and no acceptance figure was found on the journal pages. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage found. The publisher's executive publisher stated that in 2024 the journal "invited more than 12,000 reviewers" and that almost 4,000 review reports were completed (Daily Nous update of 2025-05-01 quoting Springer Nature: https://dailynous.com/2025/04/25/a-mysterious-publication/); that is a reviewer-activity figure, not a rejection rate. | 2024 |
@@ -356,3 +356,4 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

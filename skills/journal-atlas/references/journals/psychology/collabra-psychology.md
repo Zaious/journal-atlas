@@ -3,7 +3,7 @@
 # Collabra: Psychology
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,10 +31,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 51 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 309 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 2.18 (OpenAlex proxy, not a JCR figure) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 795 (OpenAlex, 2026-05-13); Crossref lists 784 DOIs for this ISSN (331 "current" + 453 "backfile") | 2026-12-15 (Crossref) |
+| **h-index** | 53 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 324 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 4.32 (OpenAlex proxy, not a JCR figure) | 2027-01-01 (OpenAlex) |
+| **Total Works** | 799 (OpenAlex, 2026-05-13); Crossref lists 784 DOIs for this ISSN (331 "current" + 453 "backfile") | 2027-01-01 (Crossref) |
 | **Impact Factor (JCR)** | Not recorded. The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here; the publisher's journal page may show it. | 2026-12-22 |
 | **CiteScore** | Not collected (Scopus-licensed; not retrieved in this pass) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev shows "n/a" for % accepted (https://scirev.org/journal/collabra/ , retrieved 2026-11-23) and the policy page gives none. | 2026-11-23 |
@@ -360,3 +360,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; 2027 publication fee added. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule: the duty to disclose, until now only in the row on permission, is in the summary. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

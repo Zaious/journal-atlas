@@ -5,6 +5,7 @@
 # The Counseling Psychologist
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 166 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.63 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 168 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 3.29 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 28.1% — third-party (JournalCompass, publisher-reported, 2026-12-03) ([source](https://journalcompass.com/en/journals/counseling-psychologist-00110000.html), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -268,3 +269,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page; peer review type: the page names two models, both now given. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

@@ -5,6 +5,7 @@
 # Journal of Personality and Social Psychology
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 836 | 2026-12-15 |
+| **h-index** | 845 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Rejection rate 86.0% (journal page; no year stated); 89% rejection rate in 2023 excluding out-of-scope submissions, 89% including them (APA 2023 journal operations report) ([journal](https://web.archive.org/web/20260712085244/https://www.apa.org/pubs/journals/psp/about), archived copy of 12 July 2026; [APA 2023 report](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.42 | 2026-12-15 |
-| **i10-index** | 10134 | 2026-12-16 |
-| **Total Works** | 12101 | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.81 | 2027-01-01 |
+| **i10-index** | 10149 | 2027-01-01 |
+| **Total Works** | 12100 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -283,3 +284,4 @@
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

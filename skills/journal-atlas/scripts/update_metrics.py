@@ -60,6 +60,11 @@ else:
         config.api_key = api_key
 
 
+FETCH_FAILED = "OpenAlex fetch failed"
+# The share of entries that may stay unread when a refresh is written. On
+# 1 January 2027 OpenAlex turned down half of the requests of the monthly run.
+MAX_UNREAD = 0.05
+
 METRIC_PATTERNS: dict[str, re.Pattern] = {
     "h_index": re.compile(
         r"(\|\s*\*\*h-index\*\*\s*\|\s*)([^|]*?)(\s*\|\s*)([^|]*?)(\s*\|)"
@@ -305,10 +310,8 @@ def fetch_current_metrics(
     if openalex_id:
         source = Sources()[openalex_id]
     elif issn:
-        results = Sources().filter(issn=issn).get()
-        if not results:
-            raise ValueError(f"No source found for ISSN {issn}")
-        source = results[0]
+        # One record by its id costs nothing; a filter uses up the daily allowance.
+        source = Sources()[f"issn:{issn}"]
     else:
         raise ValueError("No ISSN or OpenAlex ID found in file")
 
@@ -361,7 +364,7 @@ def compute_file_diff(path: Path) -> FileDiff:
         new_metrics = fetch_current_metrics(issn, openalex_id)
     except Exception as exc:
         return FileDiff(
-            path=path, issn=issn, diffs=[], error=f"OpenAlex fetch failed: {exc}"
+            path=path, issn=issn, diffs=[], error=f"{FETCH_FAILED}: {exc}"
         )
 
     own = entry_issns(content)
@@ -608,6 +611,14 @@ def main() -> int:
             f"{len(held)} values held | "
             f"{error_count} errors/skips"
         )
+
+    unread = sum(1 for fd in file_diffs if (fd.error or "").startswith(FETCH_FAILED))
+    if args.apply and unread > MAX_UNREAD * len(files):
+        # Half a refresh mixes years: on 1 January the citedness of every source
+        # moves on to the year that has ended.
+        print(f"ERROR: OpenAlex did not answer for {unread} of {len(files)} entries, so nothing was written. "
+              "Run it again later.", file=sys.stderr)
+        return 3
 
     if args.apply and changed_count:
         today = date.today().isoformat()

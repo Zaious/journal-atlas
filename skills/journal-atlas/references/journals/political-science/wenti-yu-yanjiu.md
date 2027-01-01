@@ -3,6 +3,7 @@
 # Wenti Yu Yanjiu (問題與研究)
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Topic table from**: OpenAlex Sources API (CC0)
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 3 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -237,3 +238,4 @@
 | 2026-12-25 | Article processing charge: the journal's page on TOAJ states that none is taken; before, the entry said only that none was described. | @Zaious (AI-assisted) |
 | 2026-12-28 | Public statements of the editors added, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: the journal's own site could be read: length, abstract, article types, review procedure. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

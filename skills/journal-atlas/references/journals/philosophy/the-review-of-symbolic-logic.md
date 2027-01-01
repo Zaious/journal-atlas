@@ -5,7 +5,7 @@
 # The Review of Symbolic Logic
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 52 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.10 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 1.47 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | There is only 1 self-reported record on SciRev (tiny sample, not enough to represent the norm): the first review round took 6.7 months, 1.0 rounds, 2 referee reports, and the manuscript was finally rejected (overall score 2/5, 'Moderate process'); the reviewer mentioned that one of the referees was unfamiliar with the field and engaged only to a limited extent with the manuscript's content. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -250,3 +250,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; abstract limit added. | @Zaious (AI-assisted) |
 | 2026-12-25 | The society's own AI rule replaces the publisher's; page limit added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

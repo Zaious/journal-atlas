@@ -3,6 +3,7 @@
 # NTU Social Work Review (臺大社會工作學刊)
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 4 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 35% in recent years, within a range of 20%–40% (the page carries no date) ([source](https://ntusw.ntu.edu.tw/zh_tw/publicatoions_0/publicatoions_2), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -230,3 +231,4 @@
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-25 | Links to the author guidelines replaced: the old file no longer opened, and the current file, read on 2026-12-25, gives the same rules. The journal's page on TOAJ states that no article processing charge is taken. The link to the ethics statement, which holds the AI rule, no longer opens; the entry says so. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

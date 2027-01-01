@@ -3,7 +3,7 @@
 # AI & Society
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,10 +31,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 130 | 2026-12-16 (OpenAlex) |
-| **i10-index** | 1576 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 3.59 (OpenAlex proxy, not a JCR impact factor) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 3958 at 2026-05-13; 4,075 in the OpenAlex source record on 2026-11-23 | 2026-12-15 (OpenAlex) |
+| **h-index** | 134 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 1635 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 13.09 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 (OpenAlex) |
+| **Total Works** | 3961 at 2026-05-13; 4,075 in the OpenAlex source record on 2026-11-23 | 2027-01-01 (OpenAlex) |
 | **Impact Factor** | Not recorded here (JCR is subscription-only; the journal home page displays its own figure, which this atlas does not copy) | |
 | **CiteScore** | Not recorded | |
 | **Submission to first decision (median)** | 3 days, as displayed on https://link.springer.com/journal/146 (retrieved 2026-11-23); the page does not define the measure or year | 2026-11-23 |
@@ -361,3 +361,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-12-22 | Data audit: old tier wording removed; template instructions removed. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: open calls checked on the journal's collections and call for papers pages; none open. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -3,6 +3,7 @@
 # Human-Computer Interaction (Journal)
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -31,10 +32,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 140 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 526 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.43 | 2026-05-13 (OpenAlex) |
-| **Total Works** | 700 | 2026-12-16 (OpenAlex) |
+| **h-index** | 141 | 2027-01-01 (OpenAlex) |
+| **i10-index** | 527 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 11.29 | 2027-01-01 (OpenAlex) |
+| **Total Works** | 701 | 2027-01-01 (OpenAlex) |
 | **Impact Factor** | *(pending — JCR-indexed; check Clarivate)* | |
 | **5-Year IF** | *(pending)* | |
 | **CiteScore** | *(pending)* | |
@@ -282,3 +283,4 @@
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

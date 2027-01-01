@@ -3,6 +3,7 @@
 # The Journal of Politics
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Publication status:** Paused — closed to submissions until 2027-01-11 (yearly hiatus from December 16 to January 11; revised manuscripts are still accepted) ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22).
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 267 | 2026-12-22 |
+| **h-index** | 269 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Only 5 to 8 percent of submissions will eventually be accepted, as the journal puts it ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | 41.4% of the decisions of 2025 ([source](https://www.journals.uchicago.edu/pb-assets/docs/journals/jop_annual_report_2025-1768935807467.pdf), read 2026-12-28) | 2026-12-28 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.19 | 2026-12-22 |
-| **i10-index** | 3506 | 2026-12-22 |
-| **Total Works** | 12303 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.86 | 2027-01-01 |
+| **i10-index** | 3522 | 2027-01-01 |
+| **Total Works** | 12297 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -247,3 +248,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source; figures from the same source filled in: desk rejection rate, time to first decision, time to publication (after acceptance). | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

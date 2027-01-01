@@ -5,7 +5,7 @@
 # IEEE Transactions on Games
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The journal runs its own site (https://transactions.games/), which answered curl with HTTP 200 and was read live on 2026-11-23; IEEE Xplore and IEEE Computational Intelligence Society pages are script-driven or absent and gave nothing usable. Crossref carries no abstracts for this journal, so counts are over titles only and are lower bounds. OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 49 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 50 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus, not read) | |
 | **Acceptance Rate** | Blank. No source: not on the pages read; SciRev's journal page has no editor-provided figure (https://scirev.org/journal/ieee-transactions-on-games/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No journal figure; the guidelines say the Editor-in-Chief vets papers before they go to associate editors, without a rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.51 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 269 | 2026-12-15|
-| **Total Works** | 727 (OpenAlex, all years and work types); 711 DOIs in Crossref | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.74 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 276 | 2027-01-01|
+| **Total Works** | 736 (OpenAlex, all years and work types); 711 DOIs in Crossref | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -337,3 +337,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; call of the special issue on ethics in game AI read in an archived copy; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
 | 2026-12-25 | Review type settled as double-anonymous from the journal's current guidelines; the over-length charge has a row of its own, with its condition; page limits told apart from the longest length allowed with charges. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

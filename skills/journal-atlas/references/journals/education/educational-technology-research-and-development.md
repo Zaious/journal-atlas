@@ -5,7 +5,7 @@
 # Educational Technology Research and Development
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 210 (OpenAlex) | 2026-12-15 |
+| **h-index** | 213 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | Blank. Not shown on the journal's home page or guidelines; SciRev shows "n/a" for manuscripts received, share accepted and share rejected immediately (https://scirev.org/journal/educational-technology-research-and-development/) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source found | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows a popularity-score quartile (Q2 in its Education category), which is a SciRev measure, not a citation quartile | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 13.65 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1791 | 2026-12-16|
-| **Total Works** | 2845 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 20.08 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1801 | 2027-01-01|
+| **Total Works** | 2848 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -367,3 +367,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
 | 2026-12-31 | One of the calls takes only papers whose abstract was accepted; the row now says so. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

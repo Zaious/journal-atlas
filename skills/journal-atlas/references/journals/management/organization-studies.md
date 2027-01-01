@@ -5,7 +5,7 @@
 # Organization Studies
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; template text read as policy was found outside the sample and removed. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 307 (OpenAlex) | 2026-12-15 |
+| **h-index** | 309 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 5.5% ([source](https://journals.sagepub.com/description/OSS), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | No rate found. First-hand sample only: of 6 SciRev reviews for this journal, 5 are logged as immediate rejections (https://scirev.org/reviews/organization-studies/; n=6, self-selected submissions, so not a rate) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.70 (OpenAlex proxy, not JCR) | 2026-12-16 |
-| **i10-index** | 2319 (OpenAlex) | 2026-12-16 |
-| **Total Works** | 4277 (OpenAlex, all years and work types) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.03 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 2330 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 4274 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -404,3 +404,4 @@ Africa* :: \bafrica\w*
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; acceptance rate and median time to first decision added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

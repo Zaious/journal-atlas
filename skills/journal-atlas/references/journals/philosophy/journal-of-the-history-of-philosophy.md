@@ -5,7 +5,7 @@
 # Journal of the History of Philosophy
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **4/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,8 +38,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 82 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.64 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 84 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 0.89 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | The official acceptance rate for 2025-2026 is 4.2% (historical range 2.9%-6.84%, with a downward trend in recent years); SciRev has only 1 rating (5/5, marked 'Excellent process', outcome Accepted), too small a sample to represent the whole | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | The Endoxa blog (2018, informal survey, sample of responding authors) estimates that at least 1/3 of submissions are rejected without being sent for external review (usually within a month); public statistics on the JHP official site (https://jhp.wisc.edu/submissions.html ) show a final acceptance rate of only 4.2% in recent years (2024-2026), with 356-363 submissions/year, but that page does not break out the separate shares of desk rejection and rejection after external review | AI research |
@@ -255,3 +255,4 @@ The Endoxa blog (2018 informal survey) gives JHP an overall editorial experience
 | 2026-12-22 | Submission fee added; word limit added. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

@@ -5,6 +5,7 @@
 # The Thomist: A Speculative Quarterly Review
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 43 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.03 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 0.06 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No current (2024-2026) first-hand acceptance-rate or review-time data exists. The only figures found (processing time ~3 months, acceptance rate ~40%, average wait to publication ~1 year, only ~1% of submissions sent for external review with most decisions made internally by associate editors) come from a print-era philosophy-journals guidebook (Smith College, jmoulton 'Guidebook for Publishing Philosophy: Journals') whose internal context clues date the entry to the early-to-mid 1980s -- over 40 years stale and NOT usable as a current fact. Recorded here as historical background only; not reported in the numeric fields above. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -250,3 +251,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

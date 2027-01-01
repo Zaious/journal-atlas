@@ -5,7 +5,7 @@
 # Philosophical Explorations
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 supported and 2 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -39,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 63 (OpenAlex source record, https://api.openalex.org/sources/S125458434) | 2026-12-15 |
+| **h-index** | 65 (OpenAlex source record, https://api.openalex.org/sources/S125458434) | 2027-01-01 |
 | **CiteScore** | 2.6, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/rpex20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here. Older, kept as older: 1.6 for 2020 on the publisher's journal-metrics page, Wayback copy dated 2022-06-23 (https://web.archive.org/web/20220623101835/https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rpex20) | 2025 (label on page); 2022-06-23 (archived) |
 | **Acceptance Rate** | Live publisher metrics block (https://www.tandfonline.com/journals/rpex20/about-this-journal, read 2026-11-24): 13% acceptance rate; the block prints no period next to its speed and acceptance figures. Older, kept as older: 23% on the publisher metrics copy of 2022-06-23, which defined its figures as relating to the last full calendar year (most likely 2021) | 2026-11-24 (no period on live block); 2022-06-23 (archived) |
 | **Desk Rejection Rate** | Blank. No source states it: the publisher metrics copy gives no desk-rejection figure | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.66 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 303 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 703 (OpenAlex, all years and work types) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.88 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 306 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 704 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -362,3 +362,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

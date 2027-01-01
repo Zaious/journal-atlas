@@ -5,6 +5,7 @@
 # The Journal of Philosophy
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,8 +39,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 237 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.60 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 239 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.05 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Extremely low-acceptance, high-desk-reject journal. 2024: 750 submissions, 398 desk rejections (53%) in avg 36 days, only 36 accepted (4.53% acceptance rate). H1 2025: 403 submissions, 192 desk rejections (48%) in avg 17 days; of papers sent to referees, rejection-with-comments avg 77 days, revise-and-resubmit avg 90 days; only 1 direct acceptance by 2025-07-01 (avg 61 days for that one case). By end of 2025 roughly ~25 papers accepted total across cohorts. Managing editor (Alyssa Timin) attributes faster desk-reject turnaround to more aggressive initial screening and pursuing multiple referees in parallel. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | 53% (2024, n=750) / 48% (H1 2025, n=403) — Daily Nous, sourced from journal's own posted stats | AI research |
@@ -251,3 +252,4 @@ One commenter on Daily Nous (2024; [source](https://dailynous.com/2024/01/29/not
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee. | @Zaious (AI-assisted) |
 | 2026-12-25 | Memo to Authors read again: the ban on AI-composed papers is no longer there and a disclosure statement is asked for, so leniency 1 was removed; word and abstract limits filled; status banner added, because the announced reopening date has passed without a later notice. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

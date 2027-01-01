@@ -4,6 +4,7 @@
 # BMJ
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 486 | 2026-12-15 (OpenAlex, ISSN 1756-1833) |
+| **h-index** | 491 | 2027-01-01 (OpenAlex, ISSN 1756-1833) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 7% of the 7,000–8,000 articles received each year; 4% of the about 4,000 research articles ([source](http://www.bmj.com/about-bmj/publishing-model), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.35 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
-| **i10-index** | 10409 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
-| **Total Works** | 67096 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.93 | 2027-01-01 (OpenAlex, ISSN 1756-1833) |
+| **i10-index** | 10489 | 2027-01-01 (OpenAlex, ISSN 1756-1833) |
+| **Total Works** | 67151 | 2027-01-01 (OpenAlex, ISSN 1756-1833) |
 
 ### Review Cycle Time
 
@@ -237,3 +238,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule filled; a line on what the journal takes now added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

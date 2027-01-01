@@ -5,7 +5,7 @@
 # Oxford Review of Education
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 supported and 1 partial of 7 sampled pairs; mislabelled data year corrected. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 138 (OpenAlex) | 2026-12-15 |
+| **h-index** | 140 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 5.9, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/core20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 18% acceptance rate on the live publisher metrics block (https://www.tandfonline.com/journals/core20/about-this-journal, read in a real browser 2026-11-24); the block prints no period next to its speed and acceptance figures. This confirms the value a search-engine summary had shown on 2026-11-23. Older, kept as older: 12%, from the publisher's journal-metrics page, Wayback copy 2022-06-21 (https://web.archive.org/web/20220621124023id_/https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=core20), which said its figures were for the last full calendar year before the capture without naming the year | 2026-11-24 (no period on live block); 2022-06-21 copy |
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists 1 review with an outcome of rejection after a full review round and gives no desk-rejection rate (https://scirev.org/journal/oxford-review-of-education/), LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/12180) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). The local spine records JUFO level 2 for this ISSN (Finnish publication forum, spine snapshot 2026-07-13) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.97 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1253 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 2089 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.54 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1263 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 2090 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -349,3 +349,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

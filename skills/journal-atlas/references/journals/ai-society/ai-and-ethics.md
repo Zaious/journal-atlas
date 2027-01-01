@@ -5,7 +5,7 @@
 # AI and Ethics
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 2 partial of 10 sampled pairs over two independent rounds. First-hand reports: see First-hand reports section; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 93 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 5.20 — an OpenAlex proxy on 1,195 total works; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 1568 (OpenAlex). Crossref's journal record states 1,409 total DOIs, while the works endpoint returned 1,482 journal-article records for 2021-01-01 to 2026-11-23 (the counts differ and the discrepancy was not resolved; the journal record may lag the works index) | 2026-12-16 / 2026-11-23 |
+| **h-index** | 98 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 17.18 — an OpenAlex proxy on 1,195 total works; not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 1574 (OpenAlex). Crossref's journal record states 1,409 total DOIs, while the works endpoint returned 1,482 journal-article records for 2021-01-01 to 2026-11-23 (the counts differ and the discrepancy was not resolved; the journal record may lag the works index) | 2027-01-01 / 2026-11-23 |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal homepage shows a median of 4 days from submission to first decision (archive 2026-09-10: https://web.archive.org/web/20260910030133/https://link.springer.com/journal/43681), a figure the page does not define | archive 2026-09-10 |
@@ -340,3 +340,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

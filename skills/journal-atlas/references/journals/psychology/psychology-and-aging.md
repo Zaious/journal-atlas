@@ -5,6 +5,7 @@
 # Psychology and Aging
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 274 | 2026-12-15 |
+| **h-index** | 275 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 76% rejection rate in 2023 excluding out-of-scope submissions, 78% including them (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.90 | 2026-12-15 |
-| **i10-index** | 2736 | 2026-12-16 |
-| **Total Works** | 3806 | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.69 | 2027-01-01 |
+| **i10-index** | 2741 | 2027-01-01 |
+| **Total Works** | 3807 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -279,3 +280,4 @@
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | AI leniency set to 3, the score for a publisher-wide rule that allows AI with a declaration. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

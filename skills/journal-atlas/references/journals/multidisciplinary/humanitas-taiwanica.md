@@ -3,6 +3,7 @@
 # Humanitas Taiwanica (臺大文史哲學報)
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Topic table from**: OpenAlex Sources API (CC0)
@@ -38,7 +39,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 3 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Rejection rate 75% in 2025 (5 accepted, 15 rejected in internal or external review, 2 desk rejections); 90% in 2024 (44 submissions handled: 2 accepted, 18 rejected, 7 desk rejections, 17 still in review); 68.97% in 2023 (9 accepted, 20 rejected, 2 desk rejections). The journal's rate leaves desk rejections out ([source](https://homepage.ntu.edu.tw/~bcla/), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | 2 in 2025, 7 of 44 in 2024, 2 in 2023 (逕行退件) ([source](https://homepage.ntu.edu.tw/~bcla/), read 2026-12-22) | 2026-12-22 |
@@ -228,3 +229,4 @@
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule added from the submission form; earlier only the submission rules had been read. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

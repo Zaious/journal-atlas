@@ -5,7 +5,7 @@
 # Philosophy of the Social Sciences
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 77 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.81 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 78 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.81 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the guidelines page. SciRev has 0 reviews (https://scirev.org/journal/philosophy-of-the-social-sciences/, retrieved 2026-11-23) and the APA Journal Survey (https://apasurvey.philx.org/journals, 108 journals listed on 4 pages, checked 2026-11-23) has no entry for this journal | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; no source reports it (same checks) | 2026-11-23 |
@@ -325,3 +325,4 @@ Counts of articles mentioning each topic in titles/abstracts, 138 articles with 
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

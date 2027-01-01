@@ -3,6 +3,7 @@
 # NTU Philosophical Review (國立臺灣大學哲學論評)
 
 > **Last verified**: 2026-12-21
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-21, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -37,7 +38,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 2 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 25%–50% by issue, nos. 62–70 (2021–2025), from the rejection rates the journal posts: no. 70 50%, no. 69 57%, no. 68 69%, no. 67 75%, no. 66 66.67%, no. 65 63.64%, no. 64 54.55%, no. 63 70.58%, no. 62 55.55% ([source](https://ntuphr.cloud.ntu.edu.tw/home.jsp?lang=tw), read 2026-12-21) | 2026-12-21 |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -223,3 +224,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

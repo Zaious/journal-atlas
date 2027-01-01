@@ -5,7 +5,7 @@
 # Journal of Curriculum Studies
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 of 7 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 144 (OpenAlex) | 2026-12-15 |
+| **h-index** | 147 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 4.8, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/tcus20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 10% acceptance rate on the live publisher metrics block (https://www.tandfonline.com/journals/tcus20/about-this-journal, read in a real browser 2026-11-24); the block prints no period next to its speed and acceptance figures. This confirms the figure a search-engine summary had shown on 2026-11-23. LetPub's journal page displays a "competitiveness" of 7% with no stated provenance (https://www.letpub.com/journal-selector/journal/12317); it is secondary, unverified, and not used | 2026-11-24 (no period on live block) |
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists no reviews (https://scirev.org/journal/journal-of-curriculum-studies/) and LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/12317) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). The local spine records JUFO level 3 for this ISSN (Finnish publication forum, spine snapshot 2026-07-13) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.11 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1413 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 2765 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.20 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1430 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 2567 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

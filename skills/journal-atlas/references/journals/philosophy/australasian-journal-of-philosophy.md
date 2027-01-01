@@ -5,7 +5,7 @@
 # Australasian Journal of Philosophy
 
 > **Last verified**: 2026-12-25
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -40,8 +40,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 111 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.44 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 112 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.24 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 7–10% of submissions in recent years, says the journal ([source](https://aap.org.au/editorial-policy), read 2026-12-29). APA Journal Survey Project: acceptance rate computed at 13.25%; of 81 revise-and-resubmit cases, 75.31% were ultimately accepted after resubmission (23.46% rejected post-R&R). AAP page: journal receives 750+ submissions/year, publishes ~60 articles/discussion notes per volume. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | No single source cleanly isolates a pure desk-reject-only percentage. APA Journal Survey Project: of 468 logged initial verdicts, 81.62% were rejected at the initial-verdict stage (mixes desk rejects and post-review rejects), 17.09% got revise-and-resubmit, 0.21% accepted outright. Daily Nous commenters separately describe desk rejects specifically as 'very few' with most submissions going to referees and getting a verdict with comments within ~3 months. AAP's own journal page states ~750 submissions/year yield ~60 published articles+discussion notes/year (~8% output ratio, not a true acceptance-rate figure since publication counts lag intake year). | AI research |
@@ -273,3 +273,4 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; figures from the same sources: acceptance rate. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

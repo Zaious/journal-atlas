@@ -5,7 +5,7 @@
 # Hypatia: A Journal of Feminist Philosophy
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -41,7 +41,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 137 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.48 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 2.44 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Officially published figures (not community reports): acceptance rate 12%-15% for regular submissions; 24%-44% for special issues. If a submission is judged at initial review (editorial screening) not to meet the scope/quality/citation standards, rejection requires agreement between two editors, and rejections at this stage usually come without detailed comments (because of limited editorial capacity). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -267,3 +267,4 @@
 | 2026-12-25 | Open special issue with its deadline added; the closed call marked as closed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limits added; AI rule corrected: polishing of wording is not among the exempt uses on the page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

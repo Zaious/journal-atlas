@@ -3,6 +3,7 @@
 # ACM Interactions
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -32,8 +33,8 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **h-index** | 111 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 1007 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.92 | 2026-05-13 (OpenAlex) |
+| **i10-index** | 1017 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.46 | 2027-01-01 (OpenAlex) |
 | **Total Works** | 4313 | 2026-12-15 (OpenAlex) |
 | **Impact Factor** | *(not indexed by JCR — practitioner-focused magazine)* | |
 | **CiteScore** | *(pending)* | |
@@ -272,3 +273,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

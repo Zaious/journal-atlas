@@ -3,7 +3,7 @@
 # New Ideas in Psychology
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,8 +31,8 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 92 | 2026-12-15 2026-05 (OpenAlex) |
-| **2-Year Mean Citedness** | 2.19 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
+| **h-index** | 93 | 2027-01-01 2026-05 (OpenAlex) |
+| **2-Year Mean Citedness** | 5.03 (OpenAlex proxy, not a JCR figure) | 2027-01-01 2026-05 (OpenAlex) |
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled; the ScienceDirect page shows an Impact Factor figure, but the two snapshots read (2023-08-03 and 2026-10-17) show different values, so none is copied here. | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed). | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev lists "n/a" for the journal (https://scirev.org/journal/new-ideas-in-psychology/ , retrieved 2026-11-23). | 2026-11-23 |
@@ -346,3 +346,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
 | 2026-12-25 | Older limit of AI to language and readability replaced by the publisher's current policy; publisher's rule added that AI may not replace the authors' own work. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: review type. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

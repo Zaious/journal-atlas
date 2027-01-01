@@ -4,7 +4,7 @@
 # Journal of Academic Ethics
 
 > **Last verified**: 2026-12-15
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Rows citing a page read on 2026-12-15 come from the journal's own Springer pages (AI model directed by the maintainer); every other row is OpenAlex auto-fill or blank.
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -41,8 +41,8 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.31 | 2026-12-15 |
-| **i10-index** | 435 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.09 | 2027-01-01 |
+| **i10-index** | 448 | 2027-01-01 |
 | **Total Works** | 823 | 2026-12-16 |
 
 ### Review Cycle Time
@@ -275,3 +275,4 @@ Experiential signal_quality 0/5 on the evidence checked 2026-12-16: zero first-h
 | 2026-12-16 | Revision per Claude review on PR #24: restored the journal guidelines page's AI template wording (read 2026-12-15, re-confirmed 2026-12-16) beside current Springer Nature guidance, marked conflict, unresolved; dropped the "guidelines page not located" caveat; Has-policy label set to No (journal page carries only the publisher's template text) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

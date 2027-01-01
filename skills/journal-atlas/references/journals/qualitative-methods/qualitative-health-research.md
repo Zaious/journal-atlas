@@ -5,7 +5,7 @@
 # Qualitative Health Research
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 226 | 2026-12-15 |
+| **h-index** | 230 | 2027-01-01 |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the guidelines page; SciRev lists n/a (https://scirev.org/journal/qualitative-health-research/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; SciRev shows 2 immediate rejections among its 5 reviews, decided in 4 and 11 days (https://scirev.org/reviews/qualitative-health-research/, retrieved 2026-11-23); n=5 is an anecdote, not a rate | 2026-11-23 |
 | **Quartile (by field)** | *(not stated: SCImago is non-commercial-licensed and was not read)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.23 (OpenAlex proxy, not a JCR impact factor) | 2026-12-15 |
-| **i10-index** | 3328 | 2026-12-16 |
-| **Total Works** | 4297 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.31 (OpenAlex proxy, not a JCR impact factor) | 2027-01-01 |
+| **i10-index** | 3342 | 2027-01-01 |
+| **Total Works** | 4307 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -395,3 +395,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-12-22 | Data audit: old tier wording removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy re-read on the journal's page; the publisher's stricter sentence added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

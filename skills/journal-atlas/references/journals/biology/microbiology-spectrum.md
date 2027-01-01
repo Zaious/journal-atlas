@@ -3,6 +3,7 @@
 # Microbiology Spectrum
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — facts from the DOAJ record and from the publisher's pages, opened by hand and read on 2026-12-26 and 2026-12-27, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,9 +42,9 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.87 | 2026-12-26 |
-| **i10-index** | 5059 | 2026-12-26 |
-| **Total Works** | 10307 | 2026-12-26 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.26 | 2027-01-01 |
+| **i10-index** | 5070 | 2027-01-01 |
+| **Total Works** | 10322 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -242,3 +243,4 @@
 |------|--------|----|
 | 2026-12-27 | The publisher's pages, opened by hand on 2026-12-26 and 2026-12-27: scope, transfers, AI rule, preprints, 2027 fees, article types, length, abstract and data rules. The fee had been DOAJ's figure of USD 2,500. | @Zaious (AI-assisted) |
 | 2026-12-26 | New entry: facts from the DOAJ record, abbreviation from Europe PMC, topic counts and metrics from OpenAlex, each cited; the publisher's site refuses automated reading (HTTP 403, tried on 2026-12-26); the rest is pending. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

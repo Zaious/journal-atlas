@@ -5,7 +5,7 @@
 # Journal of Analytical Psychology
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 46 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.29 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 47 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 0.57 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -258,3 +258,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; online ISSN corrected (the old number fails its check digit). | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal moves from Wiley to Sage in January 2027: publisher, links, review type, AI and preprint rules and limits now follow its instructions at Sage; manuscripts posted as preprints are not accepted; open access fee corrected from USD 3,140 to USD 3,910; open access model filled. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

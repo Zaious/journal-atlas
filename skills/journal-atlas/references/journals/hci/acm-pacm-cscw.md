@@ -3,6 +3,7 @@
 # Proceedings of the ACM on Human-Computer Interaction — CSCW (PACM CSCW)
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Proceedings-Journal
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not yet JCR-indexed; CSCW papers tracked via h-index)* | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
-| **h-index** | 143 | 2026-12-15 |
+| **h-index** | 144 | 2027-01-01 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 30.5% (computed from 194 accepted of 637 complete submissions: 42 after round 1, 152 after round 2; CSCW 2026, May 2025 cycle) ([source](https://cscw.acm.org/2026/blog/finaldecisions.html), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | CSCW track only, 2026-cycle projection (official ACM CSCW process page — not a community estimate): ~15–20% desk-rejected at first round; a further ~30% rejected at the assisted-desk-reject stage; ~50% proceed to external review | 2026-07-13 |
@@ -275,3 +276,4 @@
 | 2026-12-22 | The journal track's own AI rule added; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-25 | Guidelines row says what the page for CSCW 2027 gives and what still comes from the 2025 page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

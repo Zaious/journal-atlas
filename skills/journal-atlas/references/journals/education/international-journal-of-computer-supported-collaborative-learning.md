@@ -3,6 +3,7 @@
 # International Journal of Computer-Supported Collaborative Learning
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the instructions for authors and the journal's page on the society's site (read 2026-12-25), and the publisher's price lists and journal policies (read 2026-12-22); the publisher's site did not answer, so what only it states is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -35,12 +36,12 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 103 | 2026-12-26 |
+| **h-index** | 104 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.70 | 2026-12-26 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.46 | 2027-01-01 |
 | **i10-index** | 405 | 2026-12-26 |
 | **Total Works** | 511 | 2026-12-26 |
 
@@ -227,3 +228,4 @@
 | 2026-12-26 | New entry: identity, metrics and topics from OpenAlex; facts read from the instructions for authors and the journal's page on the society's site (read 2026-12-25), and the publisher's price lists and journal policies (read 2026-12-22), each cited. The publisher's site did not answer, so what only it states is pending. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

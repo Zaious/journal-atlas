@@ -3,6 +3,7 @@
 # Journal of Political Economy
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 573 | 2026-12-22 |
+| **h-index** | 577 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | 44% of first-round decisions, September 2025 to August 2026 ([source](https://www.journals.uchicago.edu/journals/jpe/turnaround-times), read 2026-12-22) | 2026-12-22 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.24 | 2026-12-22 |
-| **i10-index** | 4328 | 2026-12-22 |
-| **Total Works** | 15202 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.67 | 2027-01-01 |
+| **i10-index** | 4349 | 2027-01-01 |
+| **Total Works** | 15176 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -232,3 +233,4 @@
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Added: time to acceptance (total) from a public page. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
 | 2027-01-01 | AI policy corrected: the ban on AI-written text given here was the publisher's rule for books, which does not cover its journals. The journal states no rule. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

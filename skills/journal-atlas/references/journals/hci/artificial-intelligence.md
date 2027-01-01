@@ -5,7 +5,7 @@
 # Artificial Intelligence
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported, then 5 of 5 pairs from the corrected content; stale access and board claims corrected. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 323 (OpenAlex) | 2026-12-15 |
+| **h-index** | 326 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | The publisher's journal home copy dated 2026-03-21 displays CiteScore 15.0 (https://web.archive.org/web/20260321080857/https://www.sciencedirect.com/journal/artificial-intelligence); a figure shown by the publisher, not checked against Scopus | 2026-03-21 |
 | **Acceptance Rate** | Blank. No figure on the journal's own pages read (https://aij.ijcai.org/about-reviewing/, archived guide for authors); the journal's page says it is common for submissions to be rejected without review by an editor | 2026-11-23 |
 | **Desk Rejection Rate** | Blank as a percentage. The ScienceDirect home copy dated 2026-03-21 displays "6 days" for submission to first decision, which is consistent with quick editorial rejections but is not defined on the page. SciRev lists 2 reviews and an immediate-rejection decision time of 5 days (https://scirev.org/journal/artificial-intelligence/); retrieved 2026-11-23 | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.45 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 2964 (OpenAlex) | 2026-12-16 |
-| **Total Works** | 4863 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.80 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 2986 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 4867 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -379,3 +379,4 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 254 artic
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

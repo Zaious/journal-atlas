@@ -5,7 +5,7 @@
 # Educational Researcher
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 303 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 3.20 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 4812 | 2026-12-16 (OpenAlex) |
+| **h-index** | 307 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 7.55 — an OpenAlex proxy, not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 4814 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | AERA publishes it: 9.8% in 2025 (604 manuscripts received, 59 accepted) and 8.3% in 2024 (688 received, 57 accepted). AERA says it counts over the calendar year, so accepted and rejected items were not necessarily received that year and the rate is "somewhat imprecise". https://www.aera.net/tabid/22227/mid/55753/default.aspx (2025) and https://www.aera.net/tabid/22226/mid/55752/default.aspx (2024), retrieved 2026-11-23 | 2024, 2025 |
 | **Desk Rejection Rate** | no desk-rejection figure is published; the AERA tables give only a total "rejected" count (545 in 2025; 631 in 2024) with no split between desk and post-review rejections (same pages). | 2025 |
@@ -339,3 +339,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; article types not taken at present; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
 | 2026-12-25 | New editorial team 2027–2029 from the association's page, with the dates on which it takes over; the older team kept as history. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

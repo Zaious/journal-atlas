@@ -3,6 +3,7 @@
 # PLOS Medicine
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,13 +37,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 375 | 2026-12-22 |
+| **h-index** | 377 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Approximately 10% of initial submissions end as published articles ([source](https://journals.plos.org/plosmedicine/s/journal-information), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | About 20% of initial submissions were invited to a full submission (as of early 2017) ([source](https://journals.plos.org/plosmedicine/s/journal-information), read 2026-12-22) | 2026-12-22 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.99 | 2026-12-22 |
-| **i10-index** | 4471 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.07 | 2027-01-01 |
+| **i10-index** | 4483 | 2027-01-01 |
 | **Total Works** | 5910 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -239,3 +240,4 @@ Concise, without jargon, and understandable outside the specialty; an author sum
 |------|--------|----|
 | 2026-12-27 | The fee for a research article is USD 6,460 on the fees page read on 2026-12-27; the entry had USD 5,500. Fee waivers by country group filled in. | @Zaious (AI-assisted) |
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

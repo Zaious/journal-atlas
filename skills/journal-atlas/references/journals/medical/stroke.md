@@ -3,6 +3,7 @@
 # Stroke
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — facts read on 2026-12-25 from the submission site, two articles in the journal and the NLM Catalog, because the journal's own site refuses automated reading, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Note**: Partial entry. The journal's site, which holds its author instructions, refused automated reading on 2026-12-25; scope, limits, fees, the review model and the preprint and AI rules are pending.
@@ -37,14 +38,14 @@
 |---|---|---|
 | **Impact Factor** | *(pending)* |  |
 | **5-Year IF** | *(pending)* |  |
-| **h-index** | 491 | 2026-12-25 |
+| **h-index** | 492 | 2027-01-01 |
 | **CiteScore** | *(pending)* |  |
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* |  |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.07 | 2026-12-25 |
-| **i10-index** | 18920 | 2026-12-25 |
-| **Total Works** | 44417 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.79 | 2027-01-01 |
+| **i10-index** | 18936 | 2027-01-01 |
+| **Total Works** | 44437 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -246,3 +247,4 @@ In an experiment published in 2024, 38 members of the editorial board rated 34 e
 | Date | Change | By |
 |---|---|---|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from the submission site, two articles in the journal and the NLM Catalog; the journal's own site refuses automated reading, each cited; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

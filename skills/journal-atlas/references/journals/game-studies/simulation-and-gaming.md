@@ -5,7 +5,7 @@
 # Simulation & Gaming
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The publisher (SAGE) answered curl with HTTP 403, so the journal home was read as a Wayback copy; the author instructions, editorial board and SAGE's AI and archiving policies were then read live in a real browser on 2026-11-23. Counts are Crossref-based and OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 119 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 121 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus, not read) | |
 | **Acceptance Rate** | Blank. No source: not on the pages read; SciRev's journal page has no editor-provided figure (https://scirev.org/journal/simulation-and-gaming/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No journal figure. The instructions say manuscripts "may be desk rejected" if out of scope or unsuitable, without a rate (instructions copy 2025-08-12) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.25 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 858 | 2026-12-15|
-| **Total Works** | 1961 (OpenAlex, all years and work types); 1938 DOIs in Crossref | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.81 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 866 | 2027-01-01|
+| **Total Works** | 1959 (OpenAlex, all years and work types); 1938 DOIs in Crossref | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -340,3 +340,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; internal codes of the search patterns removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

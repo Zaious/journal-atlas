@@ -5,7 +5,7 @@
 # Computers in Human Behavior: Artificial Humans
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 contradicted of 6 sampled pairs (a false 'unreadable' claim, corrected), then 5 of 5 pairs from the corrected content. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 50 (OpenAlex) | 2026-12-15 |
+| **h-index** | 51 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed; the publisher home copy shows CiteScore only for the sibling journal, not for this one) | |
 | **Acceptance Rate** | Blank. No figure on any page read | |
 | **Desk Rejection Rate** | Blank. No figure on any page read; the publisher displays "6 days" for submission to first decision (live journal home, 2026-11-23; "57 days" in the copy dated 2025-08-25). no SciRev or LetPub page for this journal was found (see AI-Research Notes) | |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 25.07 (OpenAlex proxy, not JCR; computed over a young journal's few articles) | 2026-12-16 |
-| **i10-index** | 156 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 420 (OpenAlex, all years and work types) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 26.44 (OpenAlex proxy, not JCR; computed over a young journal's few articles) | 2027-01-01 |
+| **i10-index** | 162 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 427 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -382,3 +382,4 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 342 artic
 | 2026-12-22 | Open access price from the publisher's page or price list; dead link replaced by plain text. | @Zaious (AI-assisted) |
 | 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |
 | 2026-12-25 | Fee discount worded so that its last day, 31 December 2026, is plain. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

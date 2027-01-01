@@ -3,6 +3,7 @@
 # American Journal of Education
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the publisher's rule as another entry records it, and from the journal's own page for authors, opened by hand and read on 2026-12-26; other pages on journals.uchicago.edu refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -35,13 +36,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 131 | 2026-12-25 |
+| **h-index** | 132 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.34 | 2026-12-25 |
-| **i10-index** | 656 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.90 | 2027-01-01 |
+| **i10-index** | 658 | 2027-01-01 |
 | **Total Works** | 1760 | 2026-12-25 |
 
 ### Review Cycle Time
@@ -226,3 +227,4 @@
 | 2026-12-27 | The journal's own page, opened by hand on 2026-12-26, permits AI writing tools when they are cited. The entry had carried a stricter rule taken from another journal of the same publisher; it is corrected. Review, fee, length and abstract filled in. | @Zaious (AI-assisted) |
 | 2026-12-25 | New entry (education batch 10): identity, metrics and topics from OpenAlex; facts read from the publisher's rule as another entry records it, each cited. Pages on journals.uchicago.edu refuse automated reading, so what only they state is pending. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

@@ -3,6 +3,7 @@
 # Psychological Methods
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Every filled row is OpenAlex, Crossref, submission-system or library-consortium data; the journal's and the publisher's pages on apa.org answered only with a security check on 2026-12-22, so they were not read and every other row is pending.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -40,8 +41,8 @@
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.67 | 2026-12-22 |
-| **i10-index** | 1074 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.47 | 2027-01-01 |
+| **i10-index** | 1076 | 2027-01-01 |
 | **Total Works** | 1963 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -228,3 +229,4 @@
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): structural data from OpenAlex only; the APA pages answered with a security check and were not read, so submission facts are pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024); open access model from the same document. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | AI policy added from the journal's submission page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

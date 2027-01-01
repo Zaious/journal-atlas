@@ -4,6 +4,7 @@
 # PLoS Biology
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 412 | 2026-12-15 |
+| **h-index** | 415 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 11% (2025; PLOS gives the acceptance rate as an average percentage) ([source](https://plos.org/metrics), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.82 | 2026-12-15 |
-| **i10-index** | 5981 | 2026-12-15 |
-| **Total Works** | 8863 | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.71 | 2027-01-01 |
+| **i10-index** | 6022 | 2027-01-01 |
+| **Total Works** | 8878 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -251,3 +252,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-25 | Open access fee: nothing to pay when the corresponding author's institution is a member; discount for members among the coauthors. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

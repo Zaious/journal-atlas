@@ -3,6 +3,7 @@
 # MIS Quarterly
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -34,13 +35,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 409 | 2026-12-22 |
+| **h-index** | 411 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Not found on the venue's own pages ([source](https://misq.umn.edu/pages/review_process), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.63 | 2026-12-22 |
-| **i10-index** | 1856 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 16.06 | 2027-01-01 |
+| **i10-index** | 1859 | 2027-01-01 |
 | **Total Works** | 2424 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -250,3 +251,4 @@
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told: the transparency template could not be opened. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

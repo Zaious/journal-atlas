@@ -5,7 +5,7 @@
 # Learning, Media and Technology
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 of 5 sampled pairs supported in a real browser, board count recounted and matching. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 112 (OpenAlex) | 2026-12-15 |
+| **h-index** | 116 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 10.5 (2025), a Scopus figure printed on the publisher's journal-metrics block (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). SNIP 2.228 and SJR 1.578 (2025) are printed there too. The impact factor and quartiles printed on that page are not recorded here by policy | 2025 (per page) |
 | **Acceptance Rate** | 5% (publisher's journal-metrics block, https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24); the page says usage and acceptance-rate data are for the last full calendar year, and the year is not printed beside the figure. Annual usage printed: 435K downloads/views | 2026-11-24 |
 | **Desk Rejection Rate** | No desk-rejection percentage is published. The publisher's block gives 6 days average from submission to first decision (see Review Cycle Time); the page does not say how many of those decisions are desk rejections. SciRev lists no reviews (https://scirev.org/reviews/learning-media-and-technology/) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "1 [24/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://github.com/hitfyd/ShowJCR); not independently checked | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.07 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 625 | 2026-12-16|
-| **Total Works** | 914 (OpenAlex, all years and work types); Crossref lists 886 DOIs (https://api.crossref.org/journals/1743-9884) | 2026-12-16 / 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.91 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 631 | 2027-01-01|
+| **Total Works** | 917 (OpenAlex, all years and work types); Crossref lists 886 DOIs (https://api.crossref.org/journals/1743-9884) | 2027-01-01 / 2026-11-23 |
 
 ### Review Cycle Time
 
@@ -340,3 +340,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

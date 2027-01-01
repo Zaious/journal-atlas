@@ -5,7 +5,7 @@
 # Interaction design & architecture(s) (IxD&A)
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,8 +38,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 35 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.05 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 36 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.73 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending: no rate found; reports about the process are under Practical Concerns)* | |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -276,3 +276,4 @@
 | 2026-12-23 | Special issues: 4 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-25 | Length limit filled from two of the open calls. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

@@ -5,7 +5,7 @@
 # Acta Psychologica
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 202 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 2.91 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 204 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 11.10 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No official acceptance rate data. One user of 发表记 (fabiaoji) self-reports that 2 of 4 submissions were accepted and describes it as "录用率不高" (the acceptance rate is not high); a case on 知乎 mentions that one manuscript was once rejected because all 20 invited external reviewers declined to review it (not an issue of academic quality, but that no reviewers could be found). These are only individual users' first-hand experiences, not statistically representative values. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -267,3 +267,4 @@ SciRev quantitative indicators: overall manuscript handling rating 3.8/5 ("Very 
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,500 to USD 2,650; open access model sourced; abstract limit filled; peer review type checked and sourced; preprint rule filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

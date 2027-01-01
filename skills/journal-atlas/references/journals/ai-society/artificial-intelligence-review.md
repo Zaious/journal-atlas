@@ -4,6 +4,7 @@
 # Artificial Intelligence Review
 
 > **Last verified**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). Experiential signal_quality **2/5** (first-hand public log, 1 reporter; LetPub average review time about 5.3 months, n not stated; Crossref-derived acceptance median 196 days). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | See the [publisher's journal page](https://link.springer.com/journal/10462). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |
 | **5-Year IF** | See the [publisher's journal page](https://link.springer.com/journal/10462). The five-year Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |
-| **h-index** | 238 (OpenAlex, 2026-12-01) — via JournalCompass; LetPub lists 63 on a different basis, kept separately | 2026-12-16 |
+| **h-index** | 244 (OpenAlex, 2026-12-01) — via JournalCompass; LetPub lists 63 on a different basis, kept separately | 2027-01-01 |
 | **CiteScore** | 36.1 (June 2026, via LetPub) — JournalCompass, read 2026-12-16 | 2026-12-16 |
 | **Acceptance Rate** | 66% (LetPub community reports, n not stated) — via JournalCompass, citing LetPub, 2026-11-01. Crowdsourced, not a publisher figure. | 2026-12-16 |
 | **Desk Rejection Rate** | *(pending — no published figure found 2026-12-16)* | 2026-12-16 |
@@ -294,3 +295,4 @@ Double-anonymous peer review (via JournalCompass citing the publisher website, r
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

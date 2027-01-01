@@ -3,6 +3,7 @@
 # Memory & Cognition
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
@@ -34,7 +35,7 @@
 |--------|-------|------|
 | **Impact Factor** | See the [publisher's journal page](https://www.springer.com/journal/13421). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
-| **h-index** | 262 | 2026-12-15 |
+| **h-index** | 264 | 2027-01-01 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 40% acceptance rate (2022) ([source](https://www.psychonomic.org/page/MC), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -261,3 +262,4 @@
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

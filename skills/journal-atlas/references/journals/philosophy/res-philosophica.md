@@ -5,6 +5,7 @@
 # Res Philosophica
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 34 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.80 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 0.73 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Official 2022 annual statistics (resphilosophica.org/statistics): 117 manuscripts received in the year (105 unsolicited + 12 invited); unsolicited acceptance rate 11% (12 of 105 published); total acceptances for the year 24. Gender breakdown: submissions from women 10/105 (10%), acceptance rate for women 10%; submissions from men 98/105 (93%), acceptance rate for men 11%. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | The main journal does not list a separate desk-reject percentage; it is only known that the average time from submission to initial decision for all unsolicited papers, desk rejects included, is 44 days; the sister section Res Phil Shorts has other data: of 34 submissions, 23 were desk rejected (about 68%) and 11 sent for external review (these figures belong to the Shorts section, not main journal papers, and must not be mixed) | AI research |
@@ -252,3 +253,4 @@
 | 2026-12-22 | AI rule for the short essays added; recorded that there is no submission fee. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

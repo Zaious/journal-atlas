@@ -3,7 +3,7 @@
 # Culture & Psychology
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,10 +31,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 88 | 2026-12-15 2026-05 (OpenAlex) |
-| **i10-index** | 640 | 2026-12-16 2026-05 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.30 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
-| **Total Works** | 1219 (OpenAlex, 2026-05); Crossref lists 1,210 DOIs for the two ISSNs (https://api.crossref.org/journals/1354-067X , retrieved 2026-11-23) | 2026-12-15 (Crossref) |
+| **h-index** | 89 | 2027-01-01 2026-05 (OpenAlex) |
+| **i10-index** | 647 | 2027-01-01 2026-05 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.60 (OpenAlex proxy, not a JCR figure) | 2027-01-01 2026-05 (OpenAlex) |
+| **Total Works** | 1220 (OpenAlex, 2026-05); Crossref lists 1,210 DOIs for the two ISSNs (https://api.crossref.org/journals/1354-067X , retrieved 2026-11-23) | 2027-01-01 (Crossref) |
 | **Impact Factor (JCR)** | Not recorded. The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here; the publisher's journal page may show it. | 2026-12-22 |
 | **CiteScore** | Not collected (Scopus-licensed; not retrieved in this pass) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev shows "n/a" for % accepted (https://scirev.org/journal/culture-and-psychology/ , retrieved 2026-11-23). | 2026-11-23 |
@@ -337,3 +337,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

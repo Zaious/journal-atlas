@@ -5,7 +5,7 @@
 # International Organization
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a board count off by one and two wording slips corrected afterwards. No first-hand human reports; not human-verified.
@@ -38,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 301 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 303 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Not recorded; the publisher's metrics page prints one (https://www.cambridge.org/core/journals/international-organization/information/about-this-journal/journal-metrics) | |
 | **Acceptance Rate** | The journal's review-process page says "approximately 5 percent of manuscripts submitted to IO are ultimately published" (https://www.cambridge.org/core/journals/international-organization/information/peer-review-information/review-process; same figure on the preparing-your-materials page; undated, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | The same review-process page says about 40 percent of manuscripts are judged by the editors as not ready or appropriate for external review; the preparing page says about 60 percent are sent to reviewers (URLs above). The pages give no year or denominator | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.96 (OpenAlex proxy, not JCR) | 2026-12-16 |
-| **i10-index** | 1722 | 2026-12-16|
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.49 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1736 | 2027-01-01|
 | **Total Works** | 4643 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -352,3 +352,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

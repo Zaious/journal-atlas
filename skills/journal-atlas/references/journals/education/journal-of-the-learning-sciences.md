@@ -3,6 +3,7 @@
 # Journal of the Learning Sciences
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the society's page for the journal (read 2026-12-24) and the publisher's AI policy, and from the journal's own page for authors, opened by hand and read on 2026-12-26; other pages on tandfonline.com refuse automated reading, so what only they state is left pending. No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -40,7 +41,7 @@
 | **Acceptance Rate** | 5% in 2024 ([source](https://www.isls.org/journals/jls/), read 2026-12-24) | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.96 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.25 | 2027-01-01 |
 | **i10-index** | 542 | 2026-12-25 |
 | **Total Works** | 746 | 2026-12-25 |
 
@@ -239,3 +240,4 @@
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

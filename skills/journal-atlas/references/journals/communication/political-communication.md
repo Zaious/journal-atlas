@@ -3,6 +3,7 @@
 # Political Communication
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 163 | 2026-12-22 |
+| **h-index** | 166 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 8% of papers with a final decision in the last full calendar year ([source](https://www.tandfonline.com/journals/upcp20/about-this-journal), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.20 | 2026-12-22 |
-| **i10-index** | 932 | 2026-12-22 |
-| **Total Works** | 1863 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.31 | 2027-01-01 |
+| **i10-index** | 936 | 2027-01-01 |
+| **Total Works** | 1865 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -255,3 +256,4 @@
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source; a public account of the review, with its source. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

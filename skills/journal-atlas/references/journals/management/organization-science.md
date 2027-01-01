@@ -5,7 +5,7 @@
 # Organization Science
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 445 (OpenAlex) | 2026-12-15 |
+| **h-index** | 449 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not read | |
 | **Acceptance Rate** | Blank. No numeric acceptance rate found. The Editor-in-Chief reports that 2025 submissions rose 25% and that the acceptance rate fell as a result (https://orgsci.substack.com/p/the-annual-report, read 2026-11-23); no figure is given in the text read | 2026-11-23 |
 | **Desk Rejection Rate** | Above 50% in 2025 and "mid-40 to mid-50" per deputy editor, as stated by the Editor-in-Chief (https://orgsci.substack.com/p/the-annual-report, dated 2026-02-21; read 2026-11-23). SciRev lists 2 reviews, both immediate rejections (https://scirev.org/reviews/organization-science/; n = 2) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.28 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 2187 | 2026-12-15|
-| **Total Works** | 2648 (OpenAlex; all years and work types). Crossref total DOIs: 2630 (https://api.crossref.org/journals/1047-7039, retrieved 2026-11-23). The two differ and were not reconciled | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.95 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 2199 | 2027-01-01|
+| **Total Works** | 2651 (OpenAlex; all years and work types). Crossref total DOIs: 2630 (https://api.crossref.org/journals/1047-7039, retrieved 2026-11-23). The two differ and were not reconciled | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -404,3 +404,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: calls for papers. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

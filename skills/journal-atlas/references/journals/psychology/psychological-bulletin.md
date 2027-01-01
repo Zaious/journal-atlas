@@ -5,7 +5,7 @@
 # Psychological Bulletin
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 709 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 9.58 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 715 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 21.46 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No first-hand quantitative acceptance-rate data found. One Chinese paid-editing-service marketing page (LetPub) characterizes acceptance as "很难" (very difficult) and review cycle for invited pieces as "周期不定" (undefined/variable) — this is promotional copy from a manuscript-editing vendor, not a first-hand author report, so treated as very low-confidence color rather than a fact. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -280,3 +280,4 @@
 | 2026-12-28 | Read on the journal's or publisher's own pages: length; submission fee. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

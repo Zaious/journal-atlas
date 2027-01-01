@@ -3,6 +3,7 @@
 # Comparative Political Studies
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Publication status:** Paused — the editors closed the submission portal for the holiday break; the page gives no date for reopening ([source](https://journals.sagepub.com/author-instructions/CPS), read 2026-12-22).
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 225 | 2026-12-22 |
+| **h-index** | 228 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 6.5% in the previous calendar year, all article types ([source](https://journals.sagepub.com/overview-metric/CPS), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.29 | 2026-12-22 |
-| **i10-index** | 1889 | 2026-12-22 |
-| **Total Works** | 2907 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.23 | 2027-01-01 |
+| **i10-index** | 1891 | 2027-01-01 |
+| **Total Works** | 2909 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -249,3 +250,4 @@
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Added: public statements of the editors, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-28 | Added: public statements of the editors or the journal, each with its date, status and source. Checked against a transcribed passage; the page itself was not opened again. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -5,7 +5,7 @@
 # Journal of Artificial Intelligence Research
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 198 (OpenAlex) | 2026-12-15 |
+| **h-index** | 200 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 10.6% overall acceptance probability for a submission received in 2025, and 55.9% if the submission is not summarily rejected, as published by the journal for submissions dated 2025-01-01 to 2026-01-01, released 2026-04-16 (https://jair.org/index.php/jair/transparent-publishing; retrieved 2026-11-23). The journal defines these as probabilities on average, not as a share of decisions | 2026-11-23 |
 | **Desk Rejection Rate** | The journal's page says a significant fraction of first-time submissions are summarily rejected, without giving that fraction (https://jair.org/index.php/jair/transparent-publishing). Dividing its two published figures (10.6 / 55.9) implies about 19% of first submissions pass summary review, so roughly 81% are summarily rejected; this is this entry's own arithmetic on the journal's figures, not a number the journal states. SciRev lists no reviews (https://scirev.org/journal/journal-of-artificial-intelligence-research/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.32 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1417 (OpenAlex) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 13.87 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1429 (OpenAlex) | 2027-01-01 |
 | **Total Works** | 1894 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -377,3 +377,4 @@ structured_abstract       ^\s*Background[:.]   (case-sensitive; abstract only; `
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the rule's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-25 | Pause for survey articles read again and worded so that it stays true after January 2027. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

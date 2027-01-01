@@ -5,7 +5,7 @@
 # British Journal of Educational Technology
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 231 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 15.85 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 4575 | 2026-12-15 (OpenAlex) |
+| **h-index** | 234 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 50.45 — an OpenAlex proxy, not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 4579 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on its author guidelines page (archive of 2024-11-26). | 2026-11-23 |
 | **Desk Rejection Rate** | The author guidelines state that about half of all submissions are rejected at the desk for scope, insufficient advance on existing knowledge, plagiarism, excessive length or poor English: https://web.archive.org/web/20241126212856/https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html | archive 2024-11-26 |
@@ -331,3 +331,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: live author guidelines read in place of the 2024 archived copy: length, review type, AI statement. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

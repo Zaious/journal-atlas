@@ -5,7 +5,7 @@
 # Canadian Journal of Philosophy
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,8 +39,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 88 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.40 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 89 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.35 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Journal-stated overall acceptance rate 'close to 8%' of ~400 annual submissions (publisher aims & scope page). Of the tracked 139-submission cohort, only 1 was accepted on initial submission with no revision; 10 were invited to revise-and-resubmit and 7 of those were ultimately accepted. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -251,3 +251,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-25 | Word limit, agreements and fee waivers added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

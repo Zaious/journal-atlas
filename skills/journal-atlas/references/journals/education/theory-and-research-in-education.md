@@ -5,7 +5,7 @@
 # Theory and Research in Education
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified. Addendum 2026-11-24: the Sage author-instructions, journal overview and metrics, and editorial-board pages, which had returned HTTP 403 to the earlier tool, were read in a real browser; facts marked "read in a real browser on 2026-11-24" were added or corrected from them after the spot-check, and the spot-check does not cover them.
@@ -43,8 +43,8 @@
 | **Acceptance Rate** | 5.0%, printed on the journal's Sage overview-and-metrics page (https://journals.sagepub.com/overview-metric/TRE, read in a real browser on 2026-11-24); the page footnote reads 'Median number of days' and prints no year for the figures, so the period of the acceptance rate is not stated. SciRev editor-provided fields are 'n/a' (https://scirev.org/journal/theory-and-research-in-education/) | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No rate found. The live guidelines say manuscripts out of scope or otherwise unsuitable may be desk rejected without peer review (https://journals.sagepub.com/author-instructions/TRE, read in a real browser on 2026-11-24); the metrics page gives 34 days to first decision (see Review Cycle Time), which does not separate desk rejections. SciRev lists no reviews | 2026-11-24 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.64 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 286 | 2026-12-15|
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.69 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 290 | 2027-01-01|
 | **Total Works** | 655 (OpenAlex snapshot 2026-07-13 via spine, all years and types); Crossref also lists 655 DOIs for the title (https://api.crossref.org/journals/1477-8785) | 2026-07-13 / 2026-11-23 |
 
 ### Review Cycle Time
@@ -334,3 +334,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

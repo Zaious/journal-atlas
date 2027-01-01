@@ -3,6 +3,7 @@
 # Transactions on Machine Learning Research
 
 > **Last verified**: 2026-12-27
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — the journal's own pages (editorial policies, author guide, acceptance criteria, FAQ), its 2025 annual report and its DOAJ record, read on 2026-12-27, with honest blanks; no first-hand reports. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,9 +42,9 @@
 | **Acceptance Rate** | 70.6% in 2025, leaving out withdrawn and desk-rejected papers; 46.3% with them counted ([2025 annual report](https://docs.google.com/document/d/1EsApC9y08bY2Qv2lQ-1NjTgU8QuAT9E30k44QiuSG5c/), read 2026-12-27) | |
 | **Desk Rejection Rate** | Blank: the 2025 report says it rose, without a figure ([source](https://docs.google.com/document/d/1EsApC9y08bY2Qv2lQ-1NjTgU8QuAT9E30k44QiuSG5c/), read 2026-12-27) | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 18.25 | 2026-12-27 |
-| **i10-index** | 1762 | 2026-12-27 |
-| **Total Works** | 5297 | 2026-12-27 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 23.51 | 2027-01-01 |
+| **i10-index** | 1775 | 2027-01-01 |
+| **Total Works** | 5314 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -248,3 +249,4 @@ Reviewers answer the two acceptance questions with yes or no and a reason, and l
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-27 | New entry: scope, fees, AI rule, review process, acceptance rate and decision times from the journal's own pages, its 2025 annual report and its DOAJ record; topic counts and metrics from OpenAlex, each cited; the rest is pending. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

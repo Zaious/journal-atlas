@@ -3,6 +3,7 @@
 # International Journal of Design
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
@@ -34,7 +35,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(community-tracked; Q1 in design per SCImago)* | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
-| **h-index** | 38 | 2026-12-15 |
+| **h-index** | 37 | 2027-01-01 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 11% (journal statistics, August 2020) ([source](http://www.ijdesign.org/public/Journal_Statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -262,3 +263,4 @@
 | 2026-12-22 | Data audit: Clarivate figures removed (subscription data); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
 | 2026-12-25 | A special issue call whose deadline (22 October 2026) has passed is no longer described as current. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

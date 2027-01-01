@@ -5,7 +5,7 @@
 # Journal of the American Philosophical Association
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -44,8 +44,8 @@
 | **Acceptance Rate** | 10% "currently", as stated by the journal on its About page (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/about-this-journal); no period or denominator is given | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source states it: the About page gives an acceptance rate and a time to first decision but no desk-rejection share, and SciRev has no reviews for the journal (https://scirev.org/journal/journal-of-the-american-philosophical-association/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.97 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 204 (OpenAlex) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.44 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 207 (OpenAlex) | 2027-01-01 |
 | **Total Works** | 504 (OpenAlex, all years and work types) | 2026-11-23 |
 
 ### Review Cycle Time
@@ -351,3 +351,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule corrected from the journal's instructions: no submissions from AI agents, and a note after each paragraph with AI-generated text. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

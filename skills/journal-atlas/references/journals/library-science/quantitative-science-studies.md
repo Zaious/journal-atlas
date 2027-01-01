@@ -5,7 +5,7 @@
 # Quantitative Science Studies
 
 > **Last verified**: 2026-12-27
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. MIT Press pages (direct.mit.edu) returned HTTP 403 to curl live; the publisher pages were read as Wayback copies: submission guidelines (2026-07-30), editorial information (2026-03-10), and the MIT open-access, release-schedule and authors pages (2026-11-15). The scope statement and the MIT Press generative-AI policy text were not read. Crossref abstract coverage is 96.2% for the window. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 59 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 61 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Blank. Not read | |
 | **Acceptance Rate** | Blank. SciRev has the editor-supplied fields empty ("n/a", https://scirev.org/journal/quantitative-science-studies/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. The guidelines say contributions deemed unsuitable by the Editor-in-Chief or an Associate Editor "can be rejected without further review", with no rate (Wayback copy 2026-07-30) | 2026-11-23 |
 | **Quartile (by field)** | Not stated. Spine fields (snapshot 2026-07-13): Norwegian level 1, JUFO level 2 | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.73 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **Total Works** | 489 (OpenAlex, all years); cited-by count 11631 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 13.05 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **Total Works** | 492 (OpenAlex, all years); cited-by count 11631 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -336,3 +336,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-24 | A row says why the rule on AI help with writing cannot be told. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee, length. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

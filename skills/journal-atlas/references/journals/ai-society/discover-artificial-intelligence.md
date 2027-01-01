@@ -4,6 +4,7 @@
 # Discover Artificial Intelligence
 
 > **Last verified**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). Experiential signal_quality **2/5** (first-hand public log, 1 reporter; SciRev 0 reviews displayed; LetPub average review time via JournalCompass, n not stated). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(none — not indexed in Web of Science; Open Editors Plus records "Web of Science: No", read 2026-12-16)* | 2026-12-16 |
 | **5-Year IF** | *(none — see above)* | 2026-12-16 |
-| **h-index** | *(pending — not collected 2026-12-16)* | 2026-12-16 |
+| **h-index** | 60 | 2027-01-01 |
 | **CiteScore** | 6.2 (2025, journal home page) — https://link.springer.com/journal/44163 | 2026-12-16 |
 | **Acceptance Rate** | *(pending — no published figure found 2026-12-16)* | 2026-12-16 |
 | **Desk Rejection Rate** | *(pending — no published figure found 2026-12-16)* | 2026-12-16 |
@@ -308,3 +309,4 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-31 | Special issues: the row now has the open calls in the form that the list of calls reads; before, they stood only in another table or in a sentence. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

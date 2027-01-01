@@ -3,6 +3,7 @@
 # Cureus
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — facts read on 2026-12-25 from an editorial by the Editor-in-Chief and from open bibliographic data, because the journal's own site refuses automated reading, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 183 | 2026-12-25 |
+| **h-index** | 184 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.63 | 2026-12-25 |
-| **i10-index** | 19244 | 2026-12-25 |
-| **Total Works** | 122526 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.36 | 2027-01-01 |
+| **i10-index** | 19530 | 2027-01-01 |
+| **Total Works** | 122871 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -240,3 +241,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from an editorial by the Editor-in-Chief and open bibliographic data, each cited; the journal's own site refuses automated reading; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

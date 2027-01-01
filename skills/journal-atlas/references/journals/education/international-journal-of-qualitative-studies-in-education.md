@@ -5,7 +5,7 @@
 # International Journal of Qualitative Studies in Education
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; blank metrics filled from an archived copy. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 142 (OpenAlex) | 2026-12-15 |
+| **h-index** | 144 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 3.6, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/tqse20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 24% acceptance rate on the live publisher metrics block (https://www.tandfonline.com/journals/tqse20/about-this-journal, read in a real browser 2026-11-24); the block prints no period. Older, kept as older: 22%, publisher-reported on the journal information page copy captured 2024-08-31 (http://web.archive.org/web/20240831102705id_/https://www.tandfonline.com/action/journalInformation?journalCode=tqse20), which defined it as articles accepted in the previous calendar year as a share of all papers receiving a final decision, updated annually in February, so by its own rule it referred to calendar year 2023 | 2026-11-24 (no period on live block); 2024-08-31 |
 | **Desk Rejection Rate** | Blank. No source found. The aims text says review starts with "initial editor screening or an internal review committee" but gives no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows a popularity-score quartile (Q2 in its Education category), which is a SciRev measure, not a citation quartile | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.62 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1399 | 2026-12-15|
-| **Total Works** | 2677 (OpenAlex, all years and work types) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.33 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1415 | 2027-01-01|
+| **Total Works** | 2683 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -377,3 +377,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

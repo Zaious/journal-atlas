@@ -3,6 +3,7 @@
 # CHEST
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — facts read on 2026-12-25 from the society's page and the publisher's price list, embargo list and AI policy, because the journal's own site refuses automated reading, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Note**: Partial entry. The journal's site, which holds its author instructions, refused automated reading on 2026-12-25; limits, the review model, the preprint rule and any AI rule of the journal's own are pending.
@@ -37,14 +38,14 @@
 |---|---|---|
 | **Impact Factor** | *(pending)* |  |
 | **5-Year IF** | *(pending)* |  |
-| **h-index** | 444 | 2026-12-25 |
+| **h-index** | 445 | 2027-01-01 |
 | **CiteScore** | *(pending)* |  |
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* |  |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.64 | 2026-12-25 |
-| **i10-index** | 24394 | 2026-12-25 |
-| **Total Works** | 89008 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.65 | 2027-01-01 |
+| **i10-index** | 24411 | 2027-01-01 |
+| **Total Works** | 89017 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -237,3 +238,4 @@
 |---|---|---|
 | 2026-12-25 | New entry (medical batch): facts researched by Claude from the society's page and the publisher's price list, embargo list and AI policy; the journal's own site refuses automated reading, each cited; topic counts from OpenAlex, design and topic counts from Europe PMC; Soft Metadata and Strategic Notes hold only what the journal, its editors or its publisher state and what was counted, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

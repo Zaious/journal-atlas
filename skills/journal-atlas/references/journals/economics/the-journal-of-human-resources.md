@@ -3,6 +3,7 @@
 # The Journal of Human Resources
 
 > **Last verified**: 2027-01-01
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2027-01-01, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -42,8 +43,8 @@
 | **Acceptance Rate** | 4%, in the journal's figures for first submissions ([source](https://jhr.uwpress.org/content/authors), read 2027-01-01) | |
 | **Desk Rejection Rate** | More than half of all manuscripts are rejected without outside review ([source](https://jhr.uwpress.org/content/authors), read 2027-01-01) | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.87 | 2027-01-01 |
-| **i10-index** | 2029 | 2027-01-01 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.82 | 2027-01-01 |
+| **i10-index** | 2032 | 2027-01-01 |
 | **Total Works** | 2646 | 2027-01-01 |
 
 ### Review Cycle Time
@@ -245,3 +246,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2027-01-01 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

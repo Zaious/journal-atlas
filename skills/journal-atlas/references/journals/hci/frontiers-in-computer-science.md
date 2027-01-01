@@ -3,6 +3,7 @@
 # Frontiers in Computer Science — Human-Media Interaction
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -34,10 +35,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 69 | 2026-12-15 (OpenAlex — whole journal, all sections) |
-| **i10-index** | 484 | 2026-12-15 (OpenAlex — whole journal) |
-| **2-Year Mean Citedness** | 3.51 | 2026-05-13 (OpenAlex — whole journal) |
-| **Total Works** | 1282 | 2026-12-16 (OpenAlex — whole journal) |
+| **h-index** | 71 | 2027-01-01 (OpenAlex — whole journal, all sections) |
+| **i10-index** | 502 | 2027-01-01 (OpenAlex — whole journal) |
+| **2-Year Mean Citedness** | 11.82 | 2027-01-01 (OpenAlex — whole journal) |
+| **Total Works** | 1302 | 2027-01-01 (OpenAlex — whole journal) |
 | **Impact Factor** | *(pending — Frontiers in CS is younger journal, IF emerging)* | |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
@@ -294,3 +295,4 @@
 | 2026-12-24 | AI rule completed from the publisher's policy page: use must be disclosed. | @Zaious (AI-assisted) |
 | 2026-12-25 | AI rule: the author guidelines, read again, also want AI use named in the acknowledgements. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

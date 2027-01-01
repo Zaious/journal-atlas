@@ -5,7 +5,7 @@
 # Information, Communication & Society
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 of 5 sampled pairs supported in a real browser, board count recounted and matching. No first-hand human reports; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 199 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 3.12 — an OpenAlex proxy; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 3260 | 2026-12-15 (OpenAlex) |
+| **h-index** | 202 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 7.70 — an OpenAlex proxy; not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 3266 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | 10.4 (2025), a Scopus figure printed on the publisher's journal-metrics block (https://www.tandfonline.com/journals/rics20/about-this-journal, read in a real browser on 2026-11-24); SNIP 2.401 and SJR 1.793 (2025) are printed there too. The impact factor and quartiles printed on that page are not recorded here by policy. Annual usage printed: 1.5M downloads/views | 2025 (per page) |
 | **Acceptance Rate** | 10%: the live journal page gives '10% acceptance rate' (https://www.tandfonline.com/journals/rics20/about-this-journal, read in a real browser on 2026-11-24), the same figure as the archive copy of 2026-05-28 (https://web.archive.org/web/20260528120225/https://www.tandfonline.com/journals/rics20/about-this-journal). The page says usage and acceptance-rate data are for the last full calendar year; the year is not printed beside the figure | 2026-11-24 |
 | **Desk Rejection Rate** | no percentage published; the journal's average of 5 days from submission to first decision includes manuscripts not sent for review (the archive copy of 2026-05-28 said so; the live page, read in a real browser on 2026-11-24, prints the same 5 days without that explanation) | 2026-11-24 |
@@ -338,3 +338,4 @@
 | 2026-12-27 | AI policy: the publisher also asks for a statement when no generative AI was used. | @Zaious (AI-assisted) |
 | 2026-12-29 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

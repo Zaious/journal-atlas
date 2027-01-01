@@ -4,6 +4,7 @@
 # Information Polity
 
 > **Last verified**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). Experiential signal_quality **2/5** (first-hand public log, 1 reporter, desk rejected in 89 days with an editorial note; journal's own statement that well over 50% of submissions are desk rejected; SciRev listed, no review-time figures retrievable). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | See the [publisher's journal page](https://journals.sagepub.com/home/ipo). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |
 | **5-Year IF** | See the [publisher's journal page](https://journals.sagepub.com/home/ipo). The five-year Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |
-| **h-index** | *(pending — not collected 2026-12-16)* | 2026-12-16 |
+| **h-index** | 75 | 2027-01-01 |
 | **CiteScore** | 3.7 (Scopus) — via JournalCompass, read 2026-12-16 | 2026-12-16 |
 | **Acceptance Rate** | *(pending — no figure found from the journal or LetPub/JournalCompass 2026-12-16)* | 2026-12-16 |
 | **Desk Rejection Rate** | Well over 50% of submissions desk rejected — the editors' own statement (Meijer & Webster, editorial, 2024, Information Polity 29(4), 377–378, DOI 10.1177/15701255241302781). Not a measured rate; the editors' wording. | 2026-12-16 |
@@ -300,3 +301,4 @@ Double-anonymised review; reviewers interact with the editor; no review informat
 | 2026-12-17 | Revision per Claude review on PR #26: APC rewritten as $3,650 USD / GBP 2,676 so fit_score.py::_extract_listed_apc reads it (source note kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

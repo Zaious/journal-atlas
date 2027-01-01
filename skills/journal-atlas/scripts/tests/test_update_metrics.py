@@ -264,3 +264,43 @@ def test_a_large_drop_on_a_verified_source_is_written(tmp_path, monkeypatch):
 def test_a_large_drop_without_an_issn_to_check_is_held():
     d = um.MetricDiff("h_index", "302", "200")   # source_verified defaults to False
     assert d.held() and "not checkable" in d.held_reason()
+
+
+# ---------- half a refresh is not written (2027-01-01) ----------
+
+
+@pytest.mark.parametrize("unanswered, code", [(1, 0), (2, 3)])
+def test_a_run_that_openalex_mostly_turned_down_writes_nothing(tmp_path, monkeypatch, capsys, unanswered, code):
+    (tmp_path / "field").mkdir()
+    for n in range(20):
+        (tmp_path / "field" / f"e{n:02}.md").write_text(SOURCED, encoding="utf-8")
+    asked = []
+
+    def fetch(issn, oid):
+        asked.append(issn)
+        if len(asked) <= unanswered:
+            raise OSError("too many 429 error responses")
+        return {"h_index": 310, "two_yr_citedness": 4.10, "i10_index": 500, "works_count": 9000,
+                "_id": "https://openalex.org/S1", "_issns": ["1234-5678"]}
+
+    monkeypatch.setattr(um, "fetch_current_metrics", fetch)
+    monkeypatch.setattr(um, "Sources", object())
+    monkeypatch.setattr(sys, "argv", ["update_metrics.py", "--apply", "--journals-root", str(tmp_path)])
+    assert um.main() == code
+    written = [p for p in (tmp_path / "field").iterdir() if p.read_text(encoding="utf-8") != SOURCED]
+    assert len(written) == (20 - unanswered if code == 0 else 0)
+    assert ("nothing was written" in capsys.readouterr().err) == (code == 3)
+
+
+def test_an_issn_is_looked_up_as_one_record(monkeypatch):
+    """A filter uses up OpenAlex's daily allowance; one record by its id does not."""
+    asked = []
+
+    class One:
+        def __getitem__(self, key):
+            asked.append(key)
+            return {"id": "https://openalex.org/S1"}
+
+    monkeypatch.setattr(um, "Sources", One)
+    um.fetch_current_metrics("1234-5678", None)
+    assert asked == ["issn:1234-5678"]
