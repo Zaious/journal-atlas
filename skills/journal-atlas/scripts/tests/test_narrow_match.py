@@ -90,7 +90,7 @@ def test_it_ranks_below_a_lower_score_and_changes_no_score():
 
 
 def ranked(topics, methodology="qualitative", **paper):
-    paper = fit_score.Paper(topics=topics, methodology=methodology, apc_budget=0, **paper)
+    paper = fit_score.Paper(topics=topics, methodology=methodology, **{"apc_budget": 0, **paper})
     fit_score.expand_topics(paper, [j for _, j in JOURNALS])
     out = []
     for path, journal in JOURNALS:

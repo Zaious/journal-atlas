@@ -1,6 +1,6 @@
 {
   "generated": "2027-01-01",
-  "corpus": "jcdl2026-712-ga70b9805",
+  "corpus": "jcdl2026-716-g0de096b2",
   "returned": 10,
   "example": {
     "description": "A philosophical argument that luck does not weaken moral responsibility. About 9,500 words, no budget for open-access fees.",
@@ -19,7 +19,7 @@
   "candidates": [
     {
       "name": "Philosophical Papers",
-      "score": 54.9,
+      "score": 57.8,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "AI-Researched",
@@ -41,7 +41,7 @@
     },
     {
       "name": "Journal of the American Philosophical Association",
-      "score": 54.0,
+      "score": 57.2,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "Sourced",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Philosophia",
-      "score": 53.9,
+      "score": 57.1,
       "coverage": 0.25,
       "tied_with": 0,
       "tier": "Sourced",

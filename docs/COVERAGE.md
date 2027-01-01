@@ -97,7 +97,9 @@ counted: one strong match, or two weak ones, weigh less than two good ones
 whose own pages say that it does not take the paper's subject comes after all the others
 that match ([why and how it was tested](status/SCORING_2026-12-31.md)). Since 2027-01-01 a venue that matches
 a topic can score at most 20 points more than its topics alone give it, so that a method it
-likes cannot make up for the subject ([the test](status/SCORING_2027-01-01.md)). And when few venues publish much on a topic, the script prints a
+likes cannot make up for the subject ([the test](status/SCORING_2027-01-01.md)). Since the same day the topic
+score also counts how near the rest of what the venue publishes is to the paper's topics
+([why and how it was tested](status/SCORING_2027-01-01b.md)). And when few venues publish much on a topic, the script prints a
 warning before the list: the first places are then leads, not recommendations.
 
 **Philosophy as an example: <!--n:philosophy-->145<!--/n--> entries, none human-verified.** It is the
