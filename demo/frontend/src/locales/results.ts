@@ -21,8 +21,12 @@ export interface Budget {
   rate_date?: string | null;
 }
 
-/** Limits set on the page after a first result; the API's `conditions`. */
+/** What was set on the page after a first result; the API's `conditions`. */
 export interface Conditions {
+  /** As shown, with the visitor's changes; null leaves them to a new reading of the text. */
+  topics: string[] | null;
+  methodology: string | null;
+  method_as_written: string | null;
   budget_usd: number | null;
   word_count: number | null;
   character_count: number | null;
@@ -275,6 +279,12 @@ interface ResultsText {
   noConference: string;
   limits: {
     heading: string;
+    topics: string;
+    removeTopic: (name: string) => string;
+    addTopic: string;
+    addTopicHint: string;
+    add: string;
+    topicsFull: (n: number) => string;
     notApplied: (names: string[]) => string;
     names: Record<string, string>;
     budget: string;
@@ -298,12 +308,18 @@ export const RESULTS: Record<Lang, ResultsText> = {
     newTab: "opens in a new tab",
     dormant: "May be dormant",
     paused: "Paused",
-    appliedNote: "Something wrong here? Correct it in your description and search again.",
+    appliedNote: "Something wrong here? Correct the topics and limits below, and anything else in your description.",
     journals: "Journals",
     conferences: "Conferences",
     noConference: "No conference in the knowledge base matches this direction, so none is listed.",
     limits: {
-      heading: "Your limits",
+      heading: "Correct the topics and limits",
+      topics: "Topics the list is ranked by",
+      removeTopic: (name) => `Remove ${name}`,
+      addTopic: "Add a topic",
+      addTopicHint: "In English. Names suggested as you type are the ones journals are filed under.",
+      add: "Add",
+      topicsFull: (n) => `At most ${n} topics. Remove one to add another.`,
       notApplied: (names) => `Not known, so nothing was ruled out on: ${names.join(", ")}. Fill in what you know.`,
       names: { budget: "fees", word_count: "length", irb: "ethics approval" },
       budget: "Most you can pay in fees (US$; 0 if nothing)",
@@ -326,12 +342,18 @@ export const RESULTS: Record<Lang, ResultsText> = {
     newTab: "在新分頁開啟",
     dormant: "可能已停止運作",
     paused: "暫停收稿",
-    appliedNote: "有讀錯的地方？在描述中改正後再搜尋一次。",
+    appliedNote: "有讀錯的地方？主題和條件可以在下面改，其他的請在描述中改正後再搜尋一次。",
     journals: "期刊",
     conferences: "研討會",
     noConference: "知識庫裡沒有研討會對得上這個方向，所以沒有列出。",
     limits: {
-      heading: "你的條件",
+      heading: "修正主題和條件",
+      topics: "名單依這些主題排序",
+      removeTopic: (name) => `移除 ${name}`,
+      addTopic: "加上一個主題",
+      addTopicHint: "請用英文。輸入時出現的建議，是期刊歸類用的主題名稱。",
+      add: "加上",
+      topicsFull: (n) => `最多 ${n} 個主題，要加新的請先移除一個。`,
       notApplied: (names) => `還不知道${names.join("、")}，所以沒有因此排除任何期刊。知道的可以補上。`,
       names: { budget: "刊登費預算", word_count: "篇幅", irb: "倫理審查" },
       budget: "刊登費最多付多少（美元；付不出就填 0）",

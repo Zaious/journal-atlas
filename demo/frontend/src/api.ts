@@ -144,6 +144,12 @@ function withTiers(c: Coverage | null): Coverage | null {
   return { ...c, tiers: { tier1: sum("tier1"), tier2: sum("tier2"), ai: sum("ai") } };
 }
 
+/** The topic names the entries use; empty when the API is older or cannot be reached. */
+export async function getTopicNames(): Promise<string[]> {
+  const names = await getJson<unknown>("/api/topics");
+  return Array.isArray(names) ? names : [];
+}
+
 export function useCoverage(): { data: Coverage | null; settled: boolean } {
   const { data, settled } = useApi<Coverage>("/api/coverage");
   return { data: withTiers(data), settled };

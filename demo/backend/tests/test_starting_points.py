@@ -112,7 +112,8 @@ def test_conditions_reach_a_followup(monkeypatch):
 
 @pytest.mark.parametrize("body", [
     {"start": "calls"}, {"conditions": {"budget_usd": -1}}, {"conditions": {"word_count": 0}},
-    {"conditions": {"irb": "maybe"}},
+    {"conditions": {"irb": "maybe"}}, {"conditions": {"topics": []}}, {"conditions": {"topics": ["  "]}},
+    {"conditions": {"topics": ["x"] * (main.MAX_TOPICS + 1)}}, {"conditions": {"topics": ["x" * 301]}},
 ])
 def test_values_outside_the_closed_sets_are_refused(monkeypatch, body):
     monkeypatch.setattr(main, "PROVIDER", Fake())

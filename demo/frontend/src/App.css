@@ -563,6 +563,68 @@ html:has(.results > .calls-results) {
   font-size: 1rem;
 }
 
+.topics-field {
+  margin-bottom: 1.1rem;
+}
+
+.topics-field .topics-label {
+  margin: 0 0 0.4rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.topics-field .field-note {
+  margin: 0.3rem 0 0;
+}
+
+.topics-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 0.8rem;
+  padding: 0;
+  list-style: none;
+}
+
+.topics-list li {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  margin: 0;
+  padding-left: 0.75rem;
+  border: 1px solid var(--control);
+  border-radius: 10px;
+  font-size: 0.92rem;
+  overflow-wrap: anywhere;
+}
+
+.topics-list button {
+  flex: none;
+  margin: 0;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-text);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.topics-list button:hover:not(:disabled) {
+  background: var(--surface-hover);
+}
+
+.topics-add button {
+  margin: 0;
+}
+
+.topics-add {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.5rem;
+}
+
 .limits-length {
   display: grid;
   grid-template-columns: 1fr 1fr;
