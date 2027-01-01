@@ -29,7 +29,11 @@ paper or only a direction (`start` in the request). A direction is read without 
 guessed method or length, and its list holds journals and, where the topics match,
 conferences. The page shows results straight away; publication-fee budget,
 length and ethics approval can be set above them (`conditions`), which searches
-again and applies them as numbers, without the model. A limit nobody stated is
+again and applies them as numbers, without the model. The topics can be corrected
+in the same place: remove one that was misread, add one that was missed
+(`conditions.topics`; `GET /api/topics` gives the names to suggest). The page sends
+them, and the method, with every such update, so the list does not change because
+the text was read differently the second time. A limit nobody stated is
 never applied, and the page says so. A client of the API that sends neither
 `skip_clarify` nor `conditions` is still asked once about what is missing,
 deterministically and without an LLM call. Guessing is what

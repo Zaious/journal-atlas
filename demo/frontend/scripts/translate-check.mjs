@@ -116,7 +116,7 @@ function mockApi(callIds) {
       }),
     );
   const paper = {
-    topics: ["Embodied cognition"], fields: ["psychology"], methodology: "qualitative", sensitive_content: [],
+    topics: ["Embodied cognition", "Social neuroscience"], fields: ["psychology"], methodology: "qualitative", sensitive_content: [],
     applied: [{ key: "fields", value: ["psychology"] }, { key: "word_count", value: 9000 }],
   };
   const candidate = (name, extra) => ({
@@ -158,6 +158,7 @@ function mockApi(callIds) {
         stage("synthesis", "done"),
         ev("done", { outcome: "completed" }),
       ]),
+    "/api/topics": () => json(["Embodied Cognition", "Phenomenology and Mind"]),
     "/api/followup": () => stream([ev("text", { delta: "An answer" }), ev("text", { delta: " in two parts." }), ev("done", { outcome: "completed" })]),
     "/api/calls": async () => {
       await sleep(80);
@@ -171,6 +172,7 @@ function mockApi(callIds) {
     const { origin, pathname } = new URL(url, location.href);
     window.pending++;
     try {
+      if (pathname === "/api/recommend") window.asked = JSON.parse(init.body);
       if (answers[pathname]) return await answers[pathname]();
       if (origin !== location.origin) throw new Error(`translate-check does not mock ${pathname}`);
       const response = await real(url, init);
@@ -299,6 +301,25 @@ const STEPS = {
     await sleep(20);
     main().click();
     await until("a second recommendation", () => document.querySelector(".feedback-line"));
+    await sleep(80);
+    // Correct the topics that were read: take one away, add one with Enter and
+    // leave one typed, then search again.
+    const shown = all(".topics-list li").length;
+    document.querySelector(".topics-list button").click();
+    await until("one topic fewer", () => all(".topics-list li").length === shown - 1);
+    if (!document.activeElement.closest(".topics-field")) throw new Error("the keyboard was lost when a topic went away");
+    type("#topic-add", "Phenomenology and Mind");
+    await sleep(30);
+    document.querySelector("#topic-add").dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true }));
+    await until("one topic more", () => all(".topics-list li").length === shown);
+    type("#topic-add", "  my own words ");
+    await sleep(30);
+    document.querySelector(".limits button[type=submit]").click();
+    await until("the topics sent", () => window.asked.conditions?.topics);
+    const sent = window.asked.conditions.topics;
+    if (sent.length !== shown + 1 || sent.at(-2) !== "Phenomenology and Mind" || sent.at(-1) !== "my own words" || window.asked.start !== "direction")
+      throw new Error(`other topics were sent: ${JSON.stringify(window.asked)}`);
+    await until("a third recommendation", () => document.querySelector(".feedback-line"));
     pick("paper");
     await window.t.settled();
     if (document.querySelector("#paper-text").value.length < 20) throw new Error("the text in the box is gone");

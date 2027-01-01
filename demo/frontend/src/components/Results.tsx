@@ -4,7 +4,8 @@
  * the page never uses it. pages/Home.tsx holds the state and loads this file
  * as soon as the page is idle, so it is there before the first answer is.
  */
-import { Suspense, lazy, Fragment, useState, type FormEvent } from "react";
+import { Suspense, lazy, Fragment, useRef, useState, type FormEvent } from "react";
+import { getTopicNames } from "../api";
 import { ChunkBoundary } from "./ChunkBoundary";
 import { MissingLine } from "./MissingLine";
 import ReactMarkdown from "react-markdown";
@@ -36,6 +37,8 @@ const RelatedCalls = lazy(() => import("./CallsResults").then((m) => ({ default:
 export interface ParsedPaper {
   topics: string[];
   methodology: string | null;
+  /** The method as the journals' tables name it. */
+  methodology_matched?: string | null;
   sensitive_content: string[];
   fields: string[];
   /** Every attribute the search acts on; absent from a server older than 2026-12-23. */
@@ -208,10 +211,104 @@ function PaperPanel({ search }: { search: SearchState }) {
   );
 }
 
+const MAX_TOPICS = 10;
+
 /**
- * The three limits that rule venues out, set after a first result instead of
- * asked for before it. Starts from what was read, and is mounted anew with
- * every search, so it always shows what the list below was made with.
+ * The topics the list is ranked by: each can be removed, and others added, by a
+ * name on the knowledge base's list or in the visitor's own words.
+ */
+function TopicsField({ topics, draft, required, onTopics, onDraft }: {
+  topics: string[];
+  draft: string;
+  required: boolean;
+  onTopics: (topics: string[]) => void;
+  onDraft: (draft: string) => void;
+}) {
+  const l = RESULTS[useLang()].limits;
+  const [names, setNames] = useState<string[]>([]);
+  const list = useRef<HTMLUListElement>(null);
+  const input = useRef<HTMLInputElement>(null);
+
+  function add() {
+    onTopics(withDraft(topics, draft));
+    onDraft("");
+    input.current?.focus();
+  }
+
+  /** The button that was pressed is gone afterwards: the keyboard goes to the next one. */
+  function remove(at: number) {
+    const buttons = list.current?.querySelectorAll("button");
+    (buttons?.[at + 1] ?? buttons?.[at - 1] ?? input.current)?.focus();
+    onTopics(topics.filter((_, i) => i !== at));
+  }
+
+  return (
+    <div className="topics-field" role="group" aria-labelledby="topics-label">
+      <p className="topics-label" id="topics-label">{l.topics}</p>
+      {topics.length > 0 && (
+        <ul className="topics-list" ref={list}>
+          {topics.map((name, i) => (
+            <li key={name}>
+              <span lang="en">{name}</span>
+              <button type="button" aria-label={l.removeTopic(name)} title={l.removeTopic(name)} onClick={() => remove(i)}>
+                <span aria-hidden="true">×</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+      {topics.length >= MAX_TOPICS ? (
+        <p className="field-note">{l.topicsFull(MAX_TOPICS)}</p>
+      ) : (
+        <>
+          <label htmlFor="topic-add">{l.addTopic}</label>
+          <div className="topics-add">
+            <input
+              ref={input}
+              id="topic-add"
+              type="text"
+              list="topic-names"
+              autoComplete="off"
+              maxLength={200}
+              required={required}
+              aria-describedby="topic-add-hint"
+              value={draft}
+              onFocus={() => void getTopicNames().then(setNames)}
+              onChange={(e) => onDraft(e.target.value)}
+              onKeyDown={(e) => {
+                // Enter that ends the typing of a Chinese word is not this one.
+                if (e.key !== "Enter" || e.nativeEvent.isComposing || !draft.trim()) return;
+                e.preventDefault();
+                add();
+              }}
+            />
+            <button type="button" className="secondary" disabled={!draft.trim()} onClick={add}>
+              {l.add}
+            </button>
+          </div>
+          <datalist id="topic-names">
+            {names.map((name) => (
+              <option key={name} value={name} />
+            ))}
+          </datalist>
+          <p className="field-note" id="topic-add-hint">{l.addTopicHint}</p>
+        </>
+      )}
+    </div>
+  );
+}
+
+function withDraft(topics: string[], draft: string): string[] {
+  const name = draft.trim().replace(/\s+/g, " ");
+  const there = topics.some((t) => t.toLowerCase() === name.toLowerCase());
+  return !name || there || topics.length >= MAX_TOPICS ? topics : [...topics, name];
+}
+
+/**
+ * The topics, and the three limits that rule venues out, set after a first
+ * result instead of asked for before it. Starts from what was read, and is
+ * mounted anew with every search, so it always shows what the list below was
+ * made with.
  */
 function LimitsPanel({ search, running, onConditions }: Pick<Props, "search" | "running" | "onConditions">) {
   const l = RESULTS[useLang()].limits;
@@ -221,13 +318,21 @@ function LimitsPanel({ search, running, onConditions }: Pick<Props, "search" | "
   const [length, setLength] = useState(String(read("word_count") ?? characters ?? ""));
   const [unit, setUnit] = useState(characters === undefined ? "words" : "characters");
   const [irb, setIrb] = useState(String(read("irb") ?? ""));
+  const readTopics = search.paper?.topics ?? [];
+  const [topics, setTopics] = useState(() => [...new Set(readTopics)]);
+  const [draft, setDraft] = useState("");
   const missing = search.unstatedKeys.filter((k) => LIMIT_KEYS.includes(k)).map((k) => l.names[k]);
 
   function submit(e: FormEvent) {
     e.preventDefault();
     if (running) return;
     const n = length === "" ? null : Number(length);
+    // A name typed and not yet added is meant too.
+    const wanted = withDraft(topics, draft);
     onConditions({
+      topics: wanted.length ? wanted : null,
+      methodology: search.paper?.methodology_matched ?? search.paper?.methodology ?? null,
+      method_as_written: search.paper?.methodology ?? null,
       budget_usd: budget === "" ? null : Number(budget),
       word_count: unit === "words" ? n : null,
       character_count: unit === "characters" ? n : null,
@@ -238,6 +343,13 @@ function LimitsPanel({ search, running, onConditions }: Pick<Props, "search" | "
   return (
     <form className="panel limits" onSubmit={submit} aria-labelledby="limits-heading">
       <h2 id="limits-heading">{l.heading}</h2>
+      <TopicsField
+        topics={topics}
+        draft={draft}
+        required={topics.length === 0 && readTopics.length > 0}
+        onTopics={setTopics}
+        onDraft={setDraft}
+      />
       {missing.length > 0 && <p>{l.notApplied(missing)}</p>}
       <div className="limits-fields">
         <div>

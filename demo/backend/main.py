@@ -47,7 +47,7 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, StreamingResponse
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints
 
 # Point at the .env beside this file rather than letting load_dotenv() search
 # upward from the working directory. uvicorn is often started from the repo
@@ -243,9 +243,21 @@ def style_rule(language: str | None) -> str:
 StartingPoint = Literal["paper", "direction"]
 
 
+MAX_TOPICS = 20  # a paper is read into 3 to 6, and the page lets a visitor have 10
+
+
 class Conditions(BaseModel):
-    """Limits set on the page after a first result. When sent, the whole set
-    replaces what was read from the text: a field left empty is not applied."""
+    """What was set on the page after a first result. The four limits are sent as
+    a set that replaces what was read from the text: one left empty is not applied.
+
+    The topics and the method are those the page showed, with the visitor's changes.
+    The text is read again, and another reading would name other topics, so the list
+    would change with a limit that has nothing to do with it. Left out, they are
+    those of the new reading."""
+    topics: list[Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=MAX_NAME_CHARS)]] | None = Field(
+        default=None, min_length=1, max_length=MAX_TOPICS)
+    methodology: str | None = Field(default=None, max_length=MAX_ANSWER_CHARS)
+    method_as_written: str | None = Field(default=None, max_length=MAX_ANSWER_CHARS)
     budget_usd: int | None = Field(default=None, ge=0, le=1_000_000)
     word_count: int | None = Field(default=None, ge=1, le=1_000_000)
     character_count: int | None = Field(default=None, ge=1, le=1_000_000)
@@ -396,6 +408,20 @@ def with_refused_subjects(reading: Reading, text: str) -> Reading:
 READ_WAIT_SECONDS = 4.0
 
 
+def with_topics(reading: Reading, topics: list[str]) -> Reading:
+    """The reading with the topics the visitor left or wrote on the page. Words of
+    their own, which are on no list, also name a subject that a venue may refuse."""
+    kept: dict[str, str] = {}
+    for topic in topics:
+        topic = " ".join(topic.split())
+        kept.setdefault(topic.casefold(), topic)
+    topics, subjects = list(kept.values()), reading.paper.subjects
+    if subjects:
+        known = {t.casefold() for t in [*TOPIC_VOCABULARY, *subjects]}
+        subjects = subjects + [t for t in topics if t.casefold() not in known]
+    return replace(reading, paper=replace(reading.paper, topics=topics, subjects=subjects))
+
+
 async def several_reads(provider, prompt: str, schema: dict) -> list[dict]:
     """The model's answers to the same question, at most `provider.reads` of them.
     One is enough: a read that fails or takes long is left out."""
@@ -434,20 +460,27 @@ def agreed_topics(readings: list[list[str]]) -> list[str]:
     return sorted(agreed, key=lambda t: (-len(places[t]), sum(places[t]) / len(places[t]))) or readings[0]
 
 
-async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper") -> Reading:
+async def read_paper(provider, freeform_text: str, start: StartingPoint = "paper",
+                     topics: list[str] | None = None) -> Reading:
+    """What the text says. `topics` are those the visitor set; then one read is
+    enough, because several only serve to agree on the topics."""
     prompt, schema = _build_extraction_prompt(freeform_text, start), paper_input.schema_with(refused_subjects())
     # Several reads were only tested on papers, so a direction is read once.
-    answers = await several_reads(provider, prompt, schema) if start == "paper" else [await provider.extract(prompt, schema)]
+    several = start == "paper" and not topics
+    answers = await several_reads(provider, prompt, schema) if several else [await provider.extract(prompt, schema)]
     readings = [paper_input.read_answer(answer, freeform_text) for answer in answers]
     reading = readings[0]
     reading = replace(reading, paper=replace(reading.paper, topics=agreed_topics([r.paper.topics for r in readings])))
+    if topics:
+        reading = with_topics(reading, topics)
     reading = with_refused_subjects(reading, freeform_text)
     if reading.budget is None and money.says_no_budget(freeform_text):
         budget = money.read_budget(0, None)
         reading = replace(reading, budget=budget, paper=replace(reading.paper, apc_budget=budget["usd"]))
     # For a paper the topics are enough, unless no venue lists one of them: "trust in
     # supplier-buyer relationships" finds nothing where "supplier relationships" does.
-    if start == "direction" or await asyncio.to_thread(unlisted_topic, reading):
+    # Topics the visitor set stay as they are; the page says which ones nobody lists.
+    if not topics and (start == "direction" or await asyncio.to_thread(unlisted_topic, reading)):
         topics = await asyncio.to_thread(with_subject_names, reading)
         reading = replace(reading, paper=replace(reading.paper, topics=topics))
     # A method the text does not word is a guess about a paper that does not exist.
@@ -490,17 +523,20 @@ async def _in_time(task: asyncio.Task) -> list[calls.Pick]:
 
 
 def apply_conditions(reading: Reading, conditions: Conditions | None) -> Reading:
-    """The reading with the limits the visitor set on the page. They are applied
-    as numbers and never pass through the model."""
+    """The reading with the limits the visitor set on the page, and the method
+    that stood there. They are applied as they are and never pass through the model."""
     if conditions is None:
         return reading
+    if "methodology" in conditions.model_fields_set:
+        reading = replace(reading, method_as_written=conditions.method_as_written or conditions.methodology,
+                          paper=replace(reading.paper, methodology=paper_input.match_method(conditions.methodology)))
     return replace(reading, budget=money.read_budget(conditions.budget_usd, "USD"), paper=replace(
         reading.paper, apc_budget=conditions.budget_usd, word_count=conditions.word_count,
         character_count=conditions.character_count, irb=conditions.irb))
 
 
 def with_conditions(text: str, conditions: Conditions | None) -> str:
-    """The description as the writing model reads it: the limits set since are
+    """The description as the writing model reads it: what was set since is
     added, because the text may say something else."""
     if conditions is None:
         return text
@@ -511,7 +547,8 @@ def with_conditions(text: str, conditions: Conditions | None) -> str:
             + ("not stated" if fee is None else "cannot pay any" if fee == 0 else f"at most US${fee:,}")
             + "\nlength: "
             + (f"{words:,} words" if words else f"{chars:,} Chinese characters" if chars else "not stated")
-            + f"\nethics approval: {ethics}")
+            + f"\nethics approval: {ethics}"
+            + ("\ntopics of the paper: " + "; ".join(conditions.topics) if conditions.topics else ""))
 
 
 async def extract_paper(provider, freeform_text: str) -> tuple[fit_score.Paper, str | None]:
@@ -957,7 +994,7 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         fallback_block + "\n\n---\n\n" + explain.SHOWN_RULE +
         "When you name a venue that has a WARNING line, tell the reader what it warns of.\n\n"
         + ("The page already says this above the list; do not contradict it: "
-           + " ".join(note["text"] for note in notes) + "\n\n" if notes else "")
+           + providers.quoted("parsed_attributes", " ".join(note["text"] for note in notes)) + "\n\n" if notes else "")
         + (DIRECTION_NOTE if direction else "")
         + (NO_TOPIC_NOTE if no_topic else
         "Write: (1) your top pick, which is the first candidate in the order above or one marked as TIED "
@@ -1134,7 +1171,8 @@ async def _search(req: RecommendRequest, state: dict, tab: spend.Tab) -> AsyncIt
 
     yield _event("stage", {"stage": "parsing", "status": "start"})
     try:
-        reading = apply_conditions(await read_paper(tab, freeform_text, req.start), req.conditions)
+        reading = apply_conditions(await read_paper(
+            tab, freeform_text, req.start, req.conditions and req.conditions.topics), req.conditions)
     except Exception as exc:
         code, message = provider_failure(exc, "reading your paper")
         MODEL_STATUS.failed("extract", code)
@@ -1520,6 +1558,12 @@ def compute_coverage() -> dict:
 @app.get("/api/coverage")
 async def coverage():
     return await asyncio.to_thread(compute_coverage)
+
+
+@app.get("/api/topics")
+async def topic_names():
+    """The topic names the entries use, for the page to suggest when a visitor adds one."""
+    return JSONResponse(TOPIC_VOCABULARY, headers={"Cache-Control": "public, max-age=3600"})
 
 
 @app.get("/api/usage")
