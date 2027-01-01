@@ -5,7 +5,7 @@
 # Feminist Philosophy Quarterly
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 31 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.71 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 32 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.08 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Statistics disclosed by the journal on its official Information for Readers page (not self-reports by submitters): in 2024 to date (to 8/6) the first-round decision averaged 32 days, with a full-year average first-round decision of 40 days; desk rejection rate 36% in 2024YTD, 45% in 2023, 37% as the all-year average; after external review, 2024YTD acceptance rate 34% and rejection rate 30% (29%/26% in 2023); 5–20 review invitations per paper, with a 75% refusal-to-review rate in 2024 (70% in 2023); fastest referee response 3 days; average 308 days from sending to review to acceptance and 152 days from sending to review to rejection. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | 36% (2024 YTD) / 45% (2023) / 37% (all-time), per the journal's own official statistics | AI research |
@@ -251,3 +251,4 @@
 | 2026-12-24 | AI rule added: it is on the policies page, which the earlier pass had not opened. | @Zaious (AI-assisted) |
 | 2026-12-25 | The call for the Foucault special issue is closed; its dates added. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

@@ -5,7 +5,7 @@
 # Linguistics and Philosophy
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; pages recorded as unread were read afterwards. No first-hand human reports; not human-verified.
@@ -38,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled). The journal's Springer page prints an impact factor; it is not recorded here by policy | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 154 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 156 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Blank. Not printed on the Springer pages read | |
 | **Acceptance Rate** | Blank. No source found: not on the Springer pages read; SciRev has no figure (https://scirev.org/journal/linguistics-and-philosophy/); LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/12402) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. Same sources: no figure; SciRev shows "n/a" for immediate rejection | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.44 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 745 (OpenAlex, all years) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.25 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 751 (OpenAlex, all years) | 2027-01-01 |
 | **Total Works** | 1143 (OpenAlex, all years and work types) | 2026-12-15 |
 | **Publisher-printed usage** | 131.6k downloads (2025), as printed on https://link.springer.com/journal/10988 (retrieved 2026-11-23) | 2025 (per page) |
 
@@ -346,3 +346,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

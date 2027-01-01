@@ -3,6 +3,7 @@
 # The Journal of Ethics
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 71 | 2026-12-22 |
+| **h-index** | 72 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | About 65% are rejected by the editors, usually within ten days ([source](https://link.springer.com/journal/10892/submission-guidelines), read 2026-12-22) | 2026-12-22 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.04 | 2026-12-22 |
-| **i10-index** | 391 | 2026-12-22 |
-| **Total Works** | 982 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.97 | 2027-01-01 |
+| **i10-index** | 392 | 2027-01-01 |
+| **Total Works** | 830 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -235,3 +236,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P6: philosophy and history of science): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

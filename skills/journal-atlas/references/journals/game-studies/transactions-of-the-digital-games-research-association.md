@@ -5,6 +5,7 @@
 # Transactions of the Digital Games Research Association
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly 'needs real-browser read' archive page was read and used afterwards. No first-hand human reports; not human-verified.
@@ -45,8 +46,8 @@
 | **Acceptance Rate** | Blank. No source: not on the pages read; no SciRev page exists (HTTP 404, 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.90 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 51 | 2026-12-15|
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.48 (OpenAlex; proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 52 | 2027-01-01|
 | **Total Works** | 149 (OpenAlex, all years and work types); 144 DOIs in Crossref | 2026-12-15 |
 
 ### Review Cycle Time
@@ -330,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

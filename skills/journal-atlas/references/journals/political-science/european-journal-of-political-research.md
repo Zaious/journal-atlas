@@ -5,7 +5,7 @@
 # European Journal of Political Research
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -40,14 +40,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 198 (OpenAlex) | 2026-12-15 |
+| **h-index** | 204 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 10 for 2023, as printed (a Scopus figure, rounded as shown) on the society's 2024 infographic (https://ecpr.eu/Filestore/CustomContent/Publications/Annual%20Report/Publications%20Appendix_2024.pdf); 9.2 printed as "CiteScore" on the 2023 infographic, with no CiteScore year stated (https://events.ecpr.eu/Filestore/CustomContent/Publications/Annual%20Report/PublicationsAppendix_2023.pdf). Both read as images 2026-11-23 | 2023 |
 | **Acceptance Rate** | Blank as a stated rate. Society infographics: 533 submitted articles and 94 published articles for 2024; 526 submitted and 69 published for 2023 (same two PDFs; the infographics say "some figures may include data relating to previous years", so published divided by submitted is not an acceptance rate) | 2023-2024 |
 | **Desk Rejection Rate** | No desk-rejection rate found. The infographics print a "rejection rate" of 65% (2024) and 66% (2023) without defining it. The editors write that desk rejection "is a very common occurrence ... the statistical mode" when submitting (editorial, 2026-11-09, https://doi.org/10.1017/S1475676526101960). SciRev, n = 15: decision time for immediate rejection 9 days (https://scirev.org/journal/european-journal-of-political-research/, retrieved 2026-11-23) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev prints its own popularity quartile (Political science Q1; https://scirev.org/journal/european-journal-of-political-research/, January 2026), a SciRev popularity measure, not a citation quartile | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.95 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1717 (OpenAlex) | 2026-12-16 |
-| **Total Works** | 3134 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.28 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1727 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 3138 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -374,3 +374,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

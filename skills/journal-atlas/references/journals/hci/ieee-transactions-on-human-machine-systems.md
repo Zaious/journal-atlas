@@ -5,6 +5,7 @@
 # IEEE Transactions on Human-Machine Systems
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -43,9 +44,9 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | ~0% (low-confidence, single unverified data point) | AI-research finding: cited as 0% per one muchong.com forum post (no sample size disclosed); SciRev lists rejection rate as "n/a" (0 usable reviews, n=1 journal-wide). Signal quality 2/5 — not a settled figure, treat with caution. |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.66 | 2026-12-15 |
-| **i10-index** | 804 | 2026-12-15 |
-| **Total Works** | 1691 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.65 | 2027-01-01 |
+| **i10-index** | 811 | 2027-01-01 |
+| **Total Works** | 1698 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -272,3 +273,4 @@
 | 2026-12-22 | Submission language added; review type corrected. | @Zaious (AI-assisted) |
 | 2026-12-23 | Special issues: 2 open calls read on the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-25 | Mandatory charge for over-length pages and the voluntary page charge added; open access price for 2026 and 2027, with the different figure on the journal's own page; survey papers added to the page limits. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

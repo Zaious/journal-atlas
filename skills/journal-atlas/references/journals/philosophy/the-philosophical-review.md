@@ -5,7 +5,7 @@
 # The Philosophical Review
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 210 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.29 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 1.60 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | PR's official PDF states that manuscripts are almost never accepted on the first round; most published papers go through at least one round of revision, and quite a few through three or four rounds before publication. Of the 12 papers published in 2016, women authors made up 25% (23% counting second authors), and women made up 15% of submitting authors that year. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | The journal does not directly give a single desk reject percentage, but states that it receives 600+ manuscripts a year and publishes only about 12 (an overall acceptance rate of about 2%), and that most rejected manuscripts are rejected outright without comments, which shows that a large number are rejected at initial review. Officially published 2016 breakdown data (excluding cases desk-rejected directly by the editorial assistant or withdrawn): the editors looked at 571 new submissions that year. | AI research |
@@ -260,3 +260,4 @@ Only 1 SciRev record: that author gives the overall process the lowest score (1/
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

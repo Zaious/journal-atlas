@@ -5,7 +5,7 @@
 # Journal of Documentation
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs). No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 141 (OpenAlex) | 2026-12-15 |
+| **h-index** | 143 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | 5.7 (2025), as printed on the publisher's indexing-and-metrics section (copy dated 2026-08-15, https://web.archive.org/web/20260815101628/https://www.emeraldgrouppublishing.com/journal/jd); a Scopus figure, not JCR. The same page lists a 2026 tracker value of 3.9 | 2025 (per page) |
 | **Acceptance Rate** | 27.1% for submissions between 2024-04-01 and 2025-03-31 (page copy dated 2026-08-15, same URL). The home-page copy dated 2026-11-05 prints 26.2% with no period given (https://web.archive.org/web/20261105234243/https://www.emerald.com/jd). Both are publisher figures; the definition on the page is accepted manuscripts over total submitted | 2025 and 2026 (per page copies) |
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists 0 reviews (https://scirev.org/journal/journal-of-documentation/). The guidelines say the editorial office screens each submission and may decline or un-submit it for fit, policy or language quality (copy dated 2026-08-15), with no percentage | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows reader-popularity quartiles (Q2 in two disciplines, popularity score 68.6, January 2026), which are not citation quartiles (https://scirev.org/journal/journal-of-documentation/) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.86 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1570 (OpenAlex) | 2026-12-16 |
-| **Total Works** | 3120 (OpenAlex, all years and work types) | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.24 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 1589 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 3126 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -375,3 +375,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

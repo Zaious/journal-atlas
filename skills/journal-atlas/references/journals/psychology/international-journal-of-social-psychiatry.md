@@ -5,6 +5,7 @@
 # International Journal of Social Psychiatry
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 132 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.97 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 133 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 3.88 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -270,3 +271,4 @@
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule: the publisher's text as read on 2026-12-22 replaces the reading of 2026-07-13. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

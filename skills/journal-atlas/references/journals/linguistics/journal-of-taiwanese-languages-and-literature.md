@@ -3,6 +3,7 @@
 # Journal of Taiwanese Languages and Literature (臺灣語文研究)
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -37,7 +38,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | *(pending)* | |
+| **h-index** | 3 | 2027-01-01|
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -224,3 +225,4 @@
 | 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI policy: also looked for in policy and ethics pages, forms and publisher pages; no rule found. | @Zaious (AI-assisted) |
 | 2026-12-25 | Links to the author guidelines replaced: the old file no longer opened, and the current file, read on 2026-12-25, gives the same rules. The journal's page on TOAJ states that no article processing charge is taken. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

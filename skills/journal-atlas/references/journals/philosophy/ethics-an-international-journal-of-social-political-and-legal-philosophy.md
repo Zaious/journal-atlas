@@ -5,7 +5,7 @@
 # Ethics: An International Journal of Social, Political, and Legal Philosophy
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 197 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.59 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 198 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.06 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Very low acceptance rate (~4% cited in secondary commentary, not the journal's own headline figure) is consistent with Ethics's status as one of the most selective general philosophy journals; the journal's Editor-in-Chief reportedly publishes an annual (October) editorial with statistical breakdowns of the process, per Daily Nous commentary, but that annual editorial itself was not directly located/fetched in this search. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | About 55% at the editor's first reading, says the editor in October 2026 ([source](https://www.journals.uchicago.edu/doi/10.1086/742155), read 2026-12-29, from a transcribed passage). ~50% of submissions are rejected without comment at the Editor's first screening stage (publisher's own author-instructions page); additional submissions are desk-rejected without comment at the subsequent Associate Editor stage on top of that. Overall acceptance rate for original articles cited elsewhere (Daily Nous commentary) as roughly 4%. | AI research |
@@ -261,3 +261,4 @@
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source; public accounts of the review, with their sources; figures from the same sources: desk rejection rate, time to first decision. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

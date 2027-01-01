@@ -3,6 +3,7 @@
 # Communications of the ACM
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -35,14 +36,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 492 | 2026-12-22 |
+| **h-index** | 494 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Not found on the venue's own pages ([source](https://cacm.acm.org/author-guidelines/), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.50 | 2026-12-22 |
-| **i10-index** | 7524 | 2026-12-22 |
-| **Total Works** | 15743 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.03 | 2027-01-01 |
+| **i10-index** | 7538 | 2027-01-01 |
+| **Total Works** | 15754 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -241,3 +242,4 @@
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
 | 2026-12-29 | Added: public statements of the editors or the journal, each with its date, status and source. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

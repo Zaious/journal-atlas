@@ -5,7 +5,7 @@
 # Philosophers' Imprint
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 26 | 2026-12-16 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.61 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 3.43 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | APA Journal Survey Project: overall acceptance rate 7.80%; initial-verdict breakdown 1.61% accept / 89.25% reject / 9.14% revise-and-resubmit; of R&Rs, 74.19% eventually accepted. Average reviewers per paper 1.5; 31.72% of submissions received substantive comments. Journal's own stated backlog (per submissions page text) is 'over a year.' | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | Not stated as an explicit percentage anywhere. APA Journal Survey Project data shows many rejection responses clustering at 0.1-0.7 months, consistent with a substantial desk-reject share, but the source itself does not report a computed desk-reject percentage — treat as an inference, not a confirmed figure. | AI research |
@@ -259,3 +259,4 @@
 | 2026-12-25 | AI rule worded as the guidelines word it: the editors may decline a paper that uses AI too extensively; methods section added. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: length guidance; AI rule now from the journal's own ethics page, no longer from a news report. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

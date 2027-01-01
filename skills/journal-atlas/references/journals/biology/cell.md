@@ -4,6 +4,7 @@
 # Cell
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 1314 | 2026-12-16 |
+| **h-index** | 1322 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 8% (Elsevier journal catalog figure; the catalog states no period) ([source](https://www.elsevier.com/products/journals?page=1&query=cell&sortBy=relevance), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 41.76 | 2026-12-16 |
-| **i10-index** | 22097 | 2026-12-16 |
-| **Total Works** | 27153 | 2026-12-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 44.67 | 2027-01-01 |
+| **i10-index** | 22139 | 2027-01-01 |
+| **Total Works** | 27061 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -232,3 +233,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

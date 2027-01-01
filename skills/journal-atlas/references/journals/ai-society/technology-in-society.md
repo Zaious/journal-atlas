@@ -5,7 +5,7 @@
 # Technology in Society
 
 > **Last verified**: 2026-11-24
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards. First-hand reports: see First-hand reports section; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 203 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 11.29 — an OpenAlex proxy; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 4034 | 2026-12-15 (OpenAlex) |
+| **h-index** | 206 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 18.61 — an OpenAlex proxy; not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 4037 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | not stated (Scopus is not read; the journal page shows a figure that is not copied here) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports 9 days from submission to first decision (see Review Cycle Time; live page https://www.sciencedirect.com/journal/technology-in-society, read in a real browser on 2026-11-24, same figure as the archive of 2026-10-19) | 2026-11-24 |
@@ -350,3 +350,4 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 | 2026-12-26 | Transfer after a rejection: the publisher's scheme added, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: open calls of the special issues. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

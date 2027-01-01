@@ -5,7 +5,7 @@
 # International Journal on Digital Libraries
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs). No first-hand human reports; not human-verified.
@@ -38,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 59 (OpenAlex) | 2026-12-15 |
+| **h-index** | 61 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Blank. Not printed on the pages read | |
 | **Acceptance Rate** | Blank. No figure on the pages read and none found elsewhere | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No figure on the pages read. SciRev lists one review and no immediate-rejection percentage (https://scirev.org/journal/international-journal-on-digital-libraries/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows a reader-popularity quartile (Q1 in its "Library" discipline, popularity score 76.6, January 2026), which is not a citation quartile (same SciRev page) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.41 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 338 (OpenAlex) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.78 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 345 (OpenAlex) | 2027-01-01 |
 | **Total Works** | 622 (OpenAlex, all years and work types) | 2026-12-15 |
 | **Annual usage (publisher figure)** | 178.4k downloads (2025), as printed on the journal home page (https://link.springer.com/journal/799, read 2026-11-23) | 2025 (per page) |
 
@@ -391,3 +391,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-31 | The JCDL 2026 special issue is given as what its page says it is: by invitation. | @Zaious (AI-assisted) |
 | 2026-12-31 | The row on special issues no longer reads as an open call for the JCDL 2026 issue, which its page (read the same day) gives as by invitation. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

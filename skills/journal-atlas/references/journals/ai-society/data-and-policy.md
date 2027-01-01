@@ -4,6 +4,7 @@
 # Data & Policy
 
 > **Last verified**: 2026-12-17
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal facts read from the journal's and publisher's own pages on 2026-12-17, with honest blanks; distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). Experiential signal_quality **0/5** (no first-hand reports; the only review-time figure is an unverified aggregator listing). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not collected 2026-12-17)* | |
 | **5-Year IF** | *(pending — not collected 2026-12-17)* | |
-| **h-index** | 39 (OpenAlex) | 2026-12-17 |
+| **h-index** | 40 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | *(pending — not collected 2026-12-17)* | |
 | **Acceptance Rate** | *(none published — not found on the journal's pages, 2026-12-17)* | 2026-12-17 |
 | **Desk Rejection Rate** | *(none published)* | 2026-12-17 |
 | **Quartile (by field)** | *(pending — not collected 2026-12-17)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.67 | 2026-12-17 |
-| **i10-index** | 153 | 2026-12-17 |
-| **Total Works** | 379 (OpenAlex) | 2026-12-17 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.01 | 2027-01-01 |
+| **i10-index** | 163 | 2027-01-01 |
+| **Total Works** | 381 (OpenAlex) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -294,3 +295,4 @@ Single-blind review (author instructions, read 2026-12-17).
 | 2026-12-17 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 0/5). OpenAlex metrics and topics; identity, policies, format and editorial statements from the journal's and Cambridge University Press's own pages read 2026-12-17 (facts collected by Muse (Meta), entry written from them). Blanks recorded in AI-Research Notes. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-31 | Special issues: the row now has the open calls in the form that the list of calls reads; before, they stood only in another table or in a sentence. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

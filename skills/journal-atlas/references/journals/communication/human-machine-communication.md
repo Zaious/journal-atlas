@@ -3,6 +3,7 @@
 # Human-Machine Communication
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -39,8 +40,8 @@
 | **Acceptance Rate** | Not found on the venue's own pages ([source](https://stars.library.ucf.edu/hmc/about.html), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.65 | 2026-12-22 |
-| **i10-index** | 57 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.67 | 2027-01-01 |
+| **i10-index** | 59 | 2027-01-01 |
 | **Total Works** | 119 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -226,3 +227,4 @@
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-25 | Intake dates given as the yearly dates they are. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

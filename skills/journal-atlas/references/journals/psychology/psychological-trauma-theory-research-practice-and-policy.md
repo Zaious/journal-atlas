@@ -5,7 +5,7 @@
 # Psychological Trauma: Theory, Research, Practice, and Policy
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 130 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.18 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 133 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 3.07 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | The only specific case on SciRev: a manuscript was finally rejected after 1.5 years and multiple rounds of substantial revision; the reviewers described the editorial process as "嚴重失能" (severely dysfunctional) and mentioned that the special issue guest editor gave contradictory instructions (first asking for the empirical content to be toned down, then criticising the lack of an empirical basis). This is a single negative case, not a representative value of the normal distribution. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -267,3 +267,4 @@
 | 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |
 | 2026-12-28 | Read on the journal's or publisher's own pages: submission fee. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

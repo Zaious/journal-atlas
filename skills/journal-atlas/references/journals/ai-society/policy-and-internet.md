@@ -3,6 +3,7 @@
 # Policy & Internet
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -40,8 +41,8 @@
 | **Acceptance Rate** | 5% in 2025 ([source](https://onlinelibrary.wiley.com/journal/19442866/journal-metrics), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.24 | 2026-12-22 |
-| **i10-index** | 383 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.49 | 2027-01-01 |
+| **i10-index** | 384 | 2027-01-01 |
 | **Total Works** | 600 | 2026-12-22 |
 
 ### Review Cycle Time
@@ -234,3 +235,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

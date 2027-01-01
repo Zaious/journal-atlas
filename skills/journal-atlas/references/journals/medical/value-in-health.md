@@ -3,6 +3,7 @@
 # Value in Health
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -36,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 182 | 2026-12-22 |
+| **h-index** | 183 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No acceptance figure; the overall rejection rate was 82% in 2025 ([source](https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | Many papers are rejected without peer review; no figure ([source](https://www.sciencedirect.com/journal/value-in-health/publish/guide-for-authors), read 2026-12-22) | 2026-12-22 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.30 | 2026-12-22 |
-| **i10-index** | 3062 | 2026-12-22 |
-| **Total Works** | 82754 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.39 | 2027-01-01 |
+| **i10-index** | 3078 | 2027-01-01 |
+| **Total Works** | 82756 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -250,3 +251,4 @@
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-31 | The subjects the journal says it does not take are now one line under Hard Blockers, which the ranking reads. | @Zaious (AI-assisted) |
 | 2026-12-31 | Open calls read again: one whose abstracts were due in November 2026 is no longer given as open. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

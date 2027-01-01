@@ -5,7 +5,7 @@
 # Sleep Medicine
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -37,8 +37,8 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 212 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 1.11 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 213 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness** | 2.67 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | SciRev gives no clear acceptance rate figure (listed as n/a). The LetPub page mentions a contributor self-reported acceptance rate of about 50%, but it is a single unverified source and, like claims such as "1.6 個月超快錄用" (super-fast acceptance in 1.6 months), is self-reported, not cross-checked, of low reliability, for reference only and not taken as settled. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -272,3 +272,4 @@ The latest SciRev review (overall rating 2/5) specifically points out "審稿意
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,690 to USD 4,130; open access model filled; peer review type filled; abstract limit filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |

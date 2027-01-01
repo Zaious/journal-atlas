@@ -5,7 +5,7 @@
 # Journal of the American Psychoanalytic Association (JAPA)
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 111 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.24 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 0.57 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 56.5% (no year stated) ([source](https://journals.sagepub.com/description/APA), read 2026-12-22). Other notes: Editors state they 'strive to come to a decision about a manuscript within twelve weeks of submission' but note full peer review may extend beyond that window; reviewers are given roughly 6 weeks to complete review. These are publisher-stated targets, not first-hand author-reported outcomes. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
@@ -268,3 +268,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled; the journal's own AI rule added; acceptance rate added. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

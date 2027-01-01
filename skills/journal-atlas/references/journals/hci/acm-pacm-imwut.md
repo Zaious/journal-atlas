@@ -3,6 +3,7 @@
 # Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)
 
 > **Last verified**: 2026-12-18
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Proceedings-Journal
@@ -36,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not yet JCR-indexed; UbiComp papers tracked via h-index)* | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
-| **h-index** | 112 | 2026-12-15 |
+| **h-index** | 114 | 2027-01-01 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | Not stated on the journal's pages; the 2017 UbiComp call for papers gave 20–25% over the preceding few years for the conference — third-party, conference-era figure, not a current journal rate ([source](https://ubicomp.org/ubicomp2017/calls.html), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
@@ -268,3 +269,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against ACM's text; no other fact changed. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

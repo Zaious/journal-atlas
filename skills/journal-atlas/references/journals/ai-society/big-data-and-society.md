@@ -5,7 +5,7 @@
 # Big Data & Society
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 3 partial of 11 sampled pairs over two independent rounds; two defects found and corrected. No first-hand human reports; not human-verified.
@@ -38,9 +38,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 129 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness (OpenAlex IF proxy)** | 5.94 — an OpenAlex proxy on 990 total works; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 1084 (OpenAlex); Crossref's journal record states 1,041 total DOIs (https://api.crossref.org/journals/2053-9517) | 2026-12-16 / 2026-11-23 |
+| **h-index** | 131 | 2027-01-01 (OpenAlex) |
+| **2-Year Mean Citedness (OpenAlex IF proxy)** | 14.39 — an OpenAlex proxy on 990 total works; not comparable to a JCR impact factor | 2027-01-01 (OpenAlex) |
+| **Total Works** | 1092 (OpenAlex); Crossref's journal record states 1,041 total DOIs (https://api.crossref.org/journals/2053-9517) | 2027-01-01 / 2026-11-23 |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate; its FAQ gives none (https://bigdatasoc.blogspot.com/p/faqs.html, retrieved 2026-11-23). | 2026-11-23 |
 | **Desk Rejection Rate** | not published on the pages read | |
@@ -345,3 +345,4 @@ Regexes used for every keyword count (case-insensitive, run over title plus abst
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; submission fee added; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

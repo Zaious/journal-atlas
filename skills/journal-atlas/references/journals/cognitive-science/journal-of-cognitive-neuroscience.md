@@ -5,6 +5,7 @@
 # Journal of Cognitive Neuroscience
 
 > **Last verified**: 2026-12-19
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **4/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -37,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 330 | 2026-12-15 |
+| **h-index** | 334 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.98 | 2026-12-15 |
-| **i10-index** | 4048 | 2026-12-16 |
-| **Total Works** | 5054 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.94 | 2027-01-01 |
+| **i10-index** | 4057 | 2027-01-01 |
+| **Total Works** | 5055 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -281,3 +282,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
 | 2026-12-24 | AI rule: the prohibitions, until now only in the row on permission, are in the summary; the page refuses automated reading and was not opened again. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -3,6 +3,7 @@
 # Journal of Medical Case Reports
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — facts read on 2026-12-25 from editorials and policy articles by the journal's editors and the DOAJ record, because the publisher's site was down that day, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -41,8 +42,8 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.45 | 2026-12-25 |
-| **i10-index** | 3235 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.37 | 2027-01-01 |
+| **i10-index** | 3256 | 2027-01-01 |
 | **Total Works** | 9313 | 2026-12-25 |
 
 ### Review Cycle Time
@@ -251,3 +252,4 @@
 | 2026-12-26 | The publisher's rule on AI added from BMC's editorial policies, which cover its journals, and labelled as the publisher's; read on 2026-12-22. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the publisher's rule added from its policy page, labelled as the publisher's. | @Zaious (AI-assisted) |
 | 2026-12-29 | Filled from the journal's guidelines and home page: first decision, open collection, review, AI rule, fee for a case report, abstract, data. The live pages were not opened: the facts come from transcribed passages of them and from archived copies, as each cell says. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

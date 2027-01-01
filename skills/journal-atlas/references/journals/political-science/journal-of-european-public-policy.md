@@ -3,6 +3,7 @@
 # Journal of European Public Policy
 
 > **Last verified**: 2026-12-22
+> **Metrics refreshed**: 2027-01-01
 > **Venue type**: Journal
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 222 | 2026-12-22 |
+| **h-index** | 224 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 19% in the last full calendar year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rjpp20), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.52 | 2026-12-22 |
-| **i10-index** | 2224 | 2026-12-22 |
-| **Total Works** | 2797 | 2026-12-22 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.70 | 2027-01-01 |
+| **i10-index** | 2232 | 2027-01-01 |
+| **Total Works** | 2802 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -240,3 +241,4 @@
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
 | 2026-12-24 | Read in the publisher's open access cost finder: open access price. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -5,7 +5,7 @@
 # The Southern Journal of Philosophy
 
 > **Last verified**: 2026-07-13
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,7 +38,7 @@
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 66 | 2026-12-15 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.78 | 2026-07-13 (OpenAlex, via spine) |
+| **2-Year Mean Citedness** | 0.98 | 2027-01-01 (OpenAlex) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 12%, the publisher's own figure for all stages together. In the APA survey 76.92% of revised or conditionally accepted submissions were accepted in the end (n=26) | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | No rate found: desk rejections are not counted apart from other rejections. APA survey, initial verdicts (n=99): reject 69.70%, R&R 21.21%, conditional accept 7.07%, outright accept 2.02% | AI research |
@@ -254,3 +254,4 @@
 | 2026-12-25 | Open access fee checked against the publisher's price file of 23 December 2026; publisher's AI image rule corrected; the publisher's 12% acceptance rate moved to its own row. | @Zaious (AI-assisted) |
 | 2026-12-26 | Transfer after a rejection: the row now states the scheme from the publisher's or journal's page. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

@@ -3,7 +3,7 @@
 # Cultural Studies ↔ Critical Methodologies
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 
 ---
@@ -33,8 +33,8 @@
 |--------|-------|------|
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and Sage-served page snapshots show different values at different dates (2021, 2022 and 2025 snapshots disagree), so none is repeated here. | 2026-11-23 |
 | **h-index** | 71 | 2026-12-15 2026-05 (OpenAlex) |
-| **i10-index** | 500 | 2026-12-15 2026-05 (OpenAlex) |
-| **2-Year Mean Citedness** | 0.96 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
+| **i10-index** | 505 | 2027-01-01 2026-05 (OpenAlex) |
+| **2-Year Mean Citedness** | 1.69 (OpenAlex proxy, not a JCR figure) | 2027-01-01 2026-05 (OpenAlex) |
 | **CiteScore** | Not collected (Scopus-licensed) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev's journal-info fields are all "n/a" (https://scirev.org/journal/cultural-studies-critical-methodologies/ , page dated January 2026, retrieved 2026-11-23). | 2026-11-23 |
 | **Desk Rejection Rate** | No figure found (same SciRev page: "Immediately rejected last year: n/a"). The guidelines say only that out-of-scope or unsuitable manuscripts may be desk rejected without peer review. | 2026-11-23 |
@@ -343,3 +343,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

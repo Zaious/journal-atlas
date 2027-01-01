@@ -3,6 +3,7 @@
 # Language Learning & Technology
 
 > **Last verified**: 2026-12-30
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-30, with honest blanks; the annual reports, which are the likely place for an acceptance rate, did not open (the repository showed a human check); no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -42,8 +43,8 @@
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.03 | 2026-12-30 |
-| **i10-index** | 645 | 2026-12-30 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 15.32 | 2027-01-01 |
+| **i10-index** | 647 | 2027-01-01 |
 | **Total Works** | 1253 | 2026-12-30 |
 
 ### Review Cycle Time
@@ -244,3 +245,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-30 | New entry: identity, metrics and topic counts from OpenAlex; key facts read from the journal's and publisher's own pages, each cited; what no page states is left pending. The annual reports, which are the likely place for an acceptance rate, did not open (the repository showed a human check). | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

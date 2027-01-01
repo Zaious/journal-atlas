@@ -3,6 +3,7 @@
 # Journal of the American Medical Informatics Association
 
 > **Last verified**: 2026-12-25
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read on 2026-12-25 from a public document of the society that owns the journal, since the journal's own pages refuse automated reading, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0)
@@ -35,14 +36,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 253 | 2026-12-25 |
+| **h-index** | 254 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 19% of the 1,845 submissions decided in 2024 ([source](https://brand.amia.org/m/1e2eb5fac7514059/original/JAMIA-editor-2025.pdf), read 2026-12-25) | 2026-12-25 |
 | **Desk Rejection Rate** | 30% of the submissions decided in 2024 were rejected without review; a further 50% were rejected after editorial review ([source](https://brand.amia.org/m/1e2eb5fac7514059/original/JAMIA-editor-2025.pdf), read 2026-12-25) | 2026-12-25 |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.10 | 2026-12-25 |
-| **i10-index** | 4005 | 2026-12-25 |
-| **Total Works** | 5313 | 2026-12-25 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 16.48 | 2027-01-01 |
+| **i10-index** | 4012 | 2027-01-01 |
+| **Total Works** | 5314 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -248,3 +249,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-25 | New entry (medical informatics and imaging): key facts researched by Claude from a public document of the owning society, each cited; rows that need the journal's own pages are left for reading by hand; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what that society states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

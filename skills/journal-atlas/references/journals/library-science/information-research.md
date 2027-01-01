@@ -5,7 +5,7 @@
 # Information Research
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-15
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; pages wrongly recorded as unreadable were read from archive copies and used afterwards. No first-hand human reports; not human-verified.
@@ -38,13 +38,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 74 (OpenAlex, all years) | 2026-12-15 |
+| **h-index** | 75 (OpenAlex, all years) | 2027-01-01 |
 | **CiteScore** | Blank. Not read | |
 | **Acceptance Rate** | Blank. SciRev's journal page has the editor-supplied field empty ("n/a", https://scirev.org/journal/information-research/, retrieved 2026-11-23); no figure on the pages read | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. The about page says every manuscript is first assessed by an editor who decides whether it goes to review, but gives no rate (Wayback copy 2026-05-19) | 2026-11-23 |
 | **Quartile (by field)** | Not stated. Spine fields from the Norwegian register and the Finnish JUFO classification (snapshot 2026-07-13): Norwegian level 1, JUFO level 2 | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.83 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **Total Works** | 2004 (OpenAlex, all years); cited-by count 1470 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.95 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **Total Works** | 1996 (OpenAlex, all years); cited-by count 1470 | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -328,3 +328,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts counted an article under several topics. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

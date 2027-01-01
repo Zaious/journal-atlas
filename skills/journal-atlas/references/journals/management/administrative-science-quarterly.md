@@ -5,7 +5,7 @@
 # Administrative Science Quarterly
 
 > **Last verified**: 2026-11-23
-> **Metrics refreshed**: 2026-12-16
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; access and ranking claims corrected afterwards. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 490 (OpenAlex) | 2026-12-15 |
+| **h-index** | 494 (OpenAlex) | 2027-01-01 |
 | **CiteScore** | Not read | |
 | **Acceptance Rate** | About 5 percent of all new submissions in a given year in recent years, as stated by the journal itself; the editorial team states it does not aim for any percentage (journal FAQ for authors, http://journals.sagepub.com/pb-assets/cmscontent/ASQ/6.%20FAQs%20for%20ASQ%20Authors-1712174957.pdf, file stamp 2024-04-03, read 2026-11-23). "Recent years" is not dated on the page | 2026-11-23 |
 | **Desk Rejection Rate** | Around one-half of new submissions each year are desk rejected for lack of suitability or fit, as stated by the journal (same FAQ). SciRev lists 1 review, an immediate rejection decided in 1 day (https://scirev.org/reviews/administrative-science-quarterly/; n = 1) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.58 (OpenAlex proxy, not JCR) | 2026-12-16 |
-| **i10-index** | 2129 (OpenAlex) | 2026-12-16 |
-| **Total Works** | 4355 (OpenAlex, all years and work types) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.70 (OpenAlex proxy, not JCR) | 2027-01-01 |
+| **i10-index** | 2134 (OpenAlex) | 2027-01-01 |
+| **Total Works** | 4358 (OpenAlex, all years and work types) | 2027-01-01 |
 
 ### Review Cycle Time
 
@@ -395,3 +395,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; the journal's own AI guidance added. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -3,6 +3,7 @@
 # Educational Studies in Mathematics
 
 > **Last verified**: 2026-12-29
+> **Metrics refreshed**: 2027-01-01
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, from the journal's submission guidelines and collections (read on 2026-12-29 from transcribed passages), an archived copy of its home page of 9 October 2026, and the publisher's journal policies (read 2026-12-22). No first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
@@ -36,13 +37,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 214 | 2026-12-29 |
+| **h-index** | 215 | 2027-01-01 |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.79 | 2026-12-29 |
-| **i10-index** | 1973 | 2026-12-29 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.50 | 2027-01-01 |
+| **i10-index** | 1974 | 2027-01-01 |
 | **Total Works** | 3056 | 2026-12-29 |
 
 ### Review Cycle Time
@@ -227,3 +228,4 @@
 |------|--------|----|
 | 2026-12-29 | New entry: identity, metrics and topics from OpenAlex; facts from the journal's pages, checked against transcribed passages and an archived copy of the home page of 9 October 2026; the live pages were not opened again. The page on fees did not open. | @Zaious (AI-assisted) |
 | 2026-12-30 | Topic table refilled with 2021-2025 article counts by primary topic; the old counts covered all years or no stated period. | @Zaious (AI-assisted) |
+| 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
