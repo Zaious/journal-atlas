@@ -32,6 +32,12 @@
  *   dist/calls/, dist/zh-hant/calls/, dist/calls/data.json
  *                              open calls for papers, from
  *                              data/calls-for-papers/ (src/calls-page.tsx)
+ *   dist/calls/feeds/, dist/zh-hant/calls/feeds/
+ *                              new calls (RSS) and deadlines (iCalendar) per
+ *                              area (src/feeds.ts)
+ *   dist/weekly/, dist/zh-hant/weekly/
+ *                              the latest week, a page per week and a feed, from
+ *                              data/weekly/ (src/weekly.tsx)
  *   dist/boards/, dist/zh-hant/boards/
  *                              who sits on more than one of those boards, from
  *                              people-index.json; no <script> either
@@ -65,7 +71,7 @@ const emailOff = (html) =>
   html.replace(/<a href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g, (link) => `<!--email_off-->${link}<!--/email_off-->`);
 const SEO_MARKER = "<!--seo-->";
 
-const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage, publicCalls, callsPage, renderCallsPage, CALLS_SCRIPT, INDEX_SCRIPT, zhReport } = await import(
+const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage, publicCalls, callsPage, renderCallsPage, FEED_NAMES, callsCalendar, callsFeed, callsIcs, callsRss, feedCalls, renderWeekPage, weekPage, weeklyFeed, weeklyRss, CALLS_SCRIPT, INDEX_SCRIPT, zhReport } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -288,7 +294,8 @@ console.log(`prerender: ${withBoard} entry pages with an editorial board; the cr
 
 const readCalls = async (file) => JSON.parse(await readFile(join(REPO, "data/calls-for-papers", file), "utf8"));
 const venueTerms = fromScript("venue_terms.py", "--json");
-const calls = publicCalls(await readCalls("calls.json"), venueTerms);
+const rawCalls = await readCalls("calls.json");
+const calls = publicCalls(rawCalls, venueTerms);
 // What the entries record, by the same search the API and the skill use.
 const entryCalls = fromScript("venue_terms.py", "--calls", calls.asOf);
 const callSources = (await readCalls("sources.json")).sources.filter((s) => s.status === "read");
@@ -315,7 +322,33 @@ for (const lang of LANGS) {
 }
 await writeFile(join(DIST, "calls", "data.json"), JSON.stringify(calls));
 await rename(join(DIST, "calls.js"), join(DIST, CALLS_SCRIPT));
+const inFeeds = feedCalls(rawCalls, calls, entryCalls);
+const writeAt = async (path, text) => {
+  await mkdir(dirname(join(DIST, path)), { recursive: true });
+  await writeFile(join(DIST, path), text);
+};
+for (const lang of LANGS) {
+  for (const name of FEED_NAMES) {
+    await writeAt(callsFeed(lang, name), callsRss(lang, name, inFeeds));
+    if (name !== "all") await writeAt(callsCalendar(lang, name), callsIcs(lang, name, inFeeds, calls.asOf));
+  }
+}
 console.log(`prerender: ${calls.calls.length} open calls for papers and ${entryCalls.length} from the entries`);
+
+// ---------- the weeks ----------
+
+const WEEKLY = join(REPO, "data", "weekly");
+const weekFiles = (await readdir(WEEKLY)).filter((f) => f.endsWith(".json"));
+const weeks = (await Promise.all(weekFiles.map(async (f) => JSON.parse(await readFile(join(WEEKLY, f), "utf8"))))).sort((a, b) => b.from.localeCompare(a.from));
+for (const lang of LANGS) {
+  for (const [kind, week] of [["latest", weeks[0]], ...weeks.map((w, i) => [i ? "past" : "newest", w])]) {
+    const page = weekPage(lang, week, kind);
+    await writePage(page, renderWeekPage(page, week, weeks, slugs));
+    generated.push(page);
+  }
+  await writeAt(weeklyFeed(lang), weeklyRss(lang, weeks));
+}
+console.log(`prerender: ${weeks.length} week(s), the latest ${weeks[0].week}`);
 
 const newest = [...dates.values()].sort().at(-1) ?? null;
 for (const lang of [...LANGS].reverse()) {

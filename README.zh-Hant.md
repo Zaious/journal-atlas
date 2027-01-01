@@ -188,7 +188,7 @@ claude mcp add --transport http --scope user journal-atlas https://api.journal-a
 
 編輯委員會（試行，20 種期刊與會議）：依各刊自己的頁面列出誰在哪個編委會，並附跨刊索引，見 [`data/editorial-boards/`](data/editorial-boards/)（英文）。
 
-徵稿（第一版）：開放中的特刊、研討會場次、工作坊與獎項，只記事實與來源網址，與條目分開存放，見 [`data/calls-for-papers/`](data/calls-for-papers/)（英文）。符合下列任一項才收：刊物或會議在本庫有條目；期刊在 JUFO 或挪威名冊列為 1 級以上；徵稿網頁在學校、機構或學會的網站上；PhilEvents 所列的主辦單位是登記在案的機構；研討會收錄於三份人工維護清單之一，並附官方頁。只在 OpenAlex 或 DOAJ 查得到刊名，不算數。
+徵稿（第一版，可[依領域訂閱 RSS 或截止日行事曆](https://journal-atlas.chroniclecore.com/zh-hant/calls/#subscribe)，另有[每週整理](https://journal-atlas.chroniclecore.com/zh-hant/weekly/)）：開放中的特刊、研討會場次、工作坊與獎項，只記事實與來源網址，與條目分開存放，見 [`data/calls-for-papers/`](data/calls-for-papers/)（英文）。符合下列任一項才收：刊物或會議在本庫有條目；期刊在 JUFO 或挪威名冊列為 1 級以上；徵稿網頁在學校、機構或學會的網站上；PhilEvents 所列的主辦單位是登記在案的機構；研討會收錄於三份人工維護清單之一，並附官方頁。只在 OpenAlex 或 DOAJ 查得到刊名，不算數。
 
 不熟 SSCI、JCR 分區、APC、鑽石開放近用這些名詞？請看[名詞解釋](skills/journal-atlas/references/glossary.zh-Hant.md)。
 

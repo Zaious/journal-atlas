@@ -22,7 +22,7 @@ interface LayoutText {
   support: string;
   supportAside: string;
   footerAria: string;
-  footerLinks: { about: string; ai: string; glossary: string; boards: string; connect: string; contribute: string; privacy: string; status: string; source: string; report: string };
+  footerLinks: { about: string; ai: string; glossary: string; weekly: string; boards: string; connect: string; contribute: string; privacy: string; status: string; source: string; report: string };
   /** The first line of every footer: what the site cannot promise, and how to help. */
   invite: (lang: Lang) => ReactNode;
   /** Beside a list or a result, for what is not in it (components/MissingLine.tsx). */
@@ -47,6 +47,7 @@ export const LAYOUT: Record<Lang, LayoutText> = {
       about: "About",
       ai: "How it's made",
       glossary: "Glossary",
+      weekly: "This week",
       boards: "Editorial boards",
       connect: "Connect your own AI",
       contribute: "Contribute, no account needed",
@@ -117,6 +118,7 @@ export const LAYOUT: Record<Lang, LayoutText> = {
       about: "關於",
       ai: "如何製作",
       glossary: "名詞解釋",
+      weekly: "本週整理",
       boards: "跨刊編委",
       connect: "連接你自己的 AI",
       contribute: "參與貢獻（不需帳號）",

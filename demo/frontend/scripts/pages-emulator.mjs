@@ -25,6 +25,7 @@ const TYPES = {
   ".png": "image/png",
   ".txt": "text/plain; charset=utf-8",
   ".xml": "application/xml",
+  ".ics": "text/calendar",
   ".json": "application/json",
 };
 

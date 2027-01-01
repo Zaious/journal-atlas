@@ -12,7 +12,8 @@ import { MissingLine } from "./components/MissingLine";
 import { LangContext, localePath, type Lang } from "./i18n";
 import { CALLS } from "./locales/calls";
 import { CALLS_TEXT } from "./locales/meta";
-import { CALLS_PATH, SITE, type PageMeta } from "./site";
+import { callsCalendar, callsFeed, FEED_NAMES } from "./feeds";
+import { absoluteUrl, CALLS_PATH, SITE, WEEKLY_PATH, type PageMeta } from "./site";
 
 const DATA_README = `${SITE.repoUrl}/blob/main/data/calls-for-papers/README.md`;
 
@@ -44,6 +45,7 @@ interface Words {
   /** Under two calls of one journal: the rest of its calls. */
   rest: string;
   fold: string;
+  subscribe: Record<"head" | "link" | "text" | "calendar" | "area" | "feed" | "dates" | "rss" | "ics" | "copy" | "copied" | "weekly", string>;
   howHead: string;
   shown: ReactNode;
   noVerdict: string;
@@ -92,6 +94,20 @@ const WORDS: Record<Lang, Words> = {
     showMore: "Show more ({n} left)",
     rest: "{journal}: show {n} more",
     fold: "{journal}: hide {n}",
+    subscribe: {
+      head: "Subscribe to new calls",
+      link: "Subscribe to new calls in your area",
+      text: "Put an address below into a feed reader or a calendar app, and calls appear there after we add them. No account or e-mail address is needed.",
+      calendar: "For a calendar, choose your app's option to subscribe by address, often called “From URL”. A file that you open once is not updated.",
+      area: "Area",
+      feed: "New calls (RSS)",
+      dates: "Deadlines (calendar)",
+      rss: "RSS",
+      ics: "Calendar",
+      copy: "Copy address",
+      copied: "Copied",
+      weekly: "See what the latest week brought",
+    },
     howHead: "What is listed, and what is not",
     shown: (
       <>
@@ -139,6 +155,20 @@ const WORDS: Record<Lang, Words> = {
     showMore: "顯示更多（還有 {n} 筆）",
     rest: "{journal} 另有 {n} 筆，展開",
     fold: "收起 {journal} 的 {n} 筆",
+    subscribe: {
+      head: "訂閱新徵稿",
+      link: "訂閱自己領域的新徵稿",
+      text: "把下面的網址貼進 RSS 閱讀器或行事曆，之後本站收到新徵稿，會自動出現在那裡。不用註冊，也不用留信箱。",
+      calendar: "行事曆請用「以網址訂閱」的功能加入。直接打開檔案只會匯入一次，不會更新。",
+      area: "領域",
+      feed: "新徵稿（RSS）",
+      dates: "截止日（行事曆）",
+      rss: "RSS",
+      ics: "行事曆",
+      copy: "複製網址",
+      copied: "已複製",
+      weekly: "看最近一週的整理",
+    },
     howHead: "哪些列出來，哪些沒有",
     shown: (
       <>
@@ -162,6 +192,7 @@ export function callsPage(lang: Lang, asOf: string): PageMeta {
     ...CALLS_TEXT[lang],
     sources: [],
     lastmod: asOf,
+    feed: { path: callsFeed(lang, "all"), title: WORDS[lang].subscribe.head },
   };
 }
 
@@ -180,6 +211,15 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
   const known = conferences.filter((c) => c.outcome);
   const outcomes = OUTCOMES.filter((type) => type !== "unstated" && known.some((c) => c.outcome!.results.some((r) => r.type === type)));
   const row = (c: (typeof conferences)[number]) => ("deadline" in c ? <CallItem key={c.id} call={c} /> : <EntryCallItem key={c.id} call={c} />);
+  /** public/calls.js shows the button. */
+  const address = (path: string, label: string) => (
+    <>
+      <a href={path}>{label}</a>{" "}
+      <button type="button" className="secondary" data-copy={absoluteUrl(path)} data-copied={w.subscribe.copied} hidden>
+        {w.subscribe.copy}
+      </button>
+    </>
+  );
   const read = [...issues, ...described].map((c) => c.read).filter((d): d is string => !!d).sort();
   // Publishers with one special issue are found by the search box.
   const houses = new Map<string, number>();
@@ -192,6 +232,9 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
           <h1>{w.h1}</h1>
           <p className="lede">{w.lede}</p>
           <p>{w.counts(issues.length, read[0], read[read.length - 1])} {w.goBy}</p>
+          <p>
+            <a href="#subscribe">{w.subscribe.link}</a> · <a href={localePath(page.lang, WEEKLY_PATH)}>{w.subscribe.weekly}</a>
+          </p>
           <div className="call-tabs" id="calls-tabs" role="group" aria-label={w.filter} hidden>
             {(["journals", "conferences"] as const).map((tab) => (
               <button key={tab} type="button" className="secondary" data-tab={tab}>
@@ -307,6 +350,29 @@ export function renderCallsPage(page: PageMeta, data: CallsData, entries: EntryC
             <button type="button" className="secondary" id="calls-next" data-more={w.showMore} hidden />
           </p>
           <p>{w.sentence(page.lang)}</p>
+          <h2 id="subscribe">{w.subscribe.head}</h2>
+          <p>{w.subscribe.text}</p>
+          <p>{w.subscribe.calendar}</p>
+          <div className="table-scroll">
+            <table className="feeds">
+              <thead>
+                <tr>
+                  <th>{w.subscribe.area}</th>
+                  <th>{w.subscribe.feed}</th>
+                  <th>{w.subscribe.dates}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {FEED_NAMES.map((name) => (
+                  <tr key={name}>
+                    <td>{name === "all" ? w.all : t.areas[name]}</td>
+                    <td>{address(callsFeed(page.lang, name), w.subscribe.rss)}</td>
+                    <td>{name !== "all" && address(callsCalendar(page.lang, name), w.subscribe.ics)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
           <h2 id="listed">{w.howHead}</h2>
           <p>{t.confirm}</p>
           <p>{w.shown}</p>

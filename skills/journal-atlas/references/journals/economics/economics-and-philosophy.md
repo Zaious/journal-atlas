@@ -32,7 +32,7 @@
 
 ## Metrics
 
-> Source: OpenAlex (CC0), retrieved 2026-11-23. JCR impact factor and quartile are paywalled and deliberately not stated. The 2-year mean citedness below is an OpenAlex proxy, not a JCR figure. The publisher's own journal-metrics page (https://www.cambridge.org/core/journals/economics-and-philosophy/information/about-this-journal/journal-metrics) prints third-party figures (JCR, CiteScore, SJR); they are not copied here.
+> Source: OpenAlex (CC0), retrieved 2027-01-01. JCR impact factor and quartile are paywalled and deliberately not stated. The 2-year mean citedness below is an OpenAlex proxy, not a JCR figure. The publisher's own journal-metrics page (https://www.cambridge.org/core/journals/economics-and-philosophy/information/about-this-journal/journal-metrics) prints third-party figures (JCR, CiteScore, SJR); they are not copied here.
 
 | Metric | Value | Date |
 |--------|-------|------|

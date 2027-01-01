@@ -53,6 +53,18 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
   });
 
+  // ---------- the addresses to subscribe to ----------
+  if (navigator.clipboard) document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    var label = b.textContent;
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      navigator.clipboard.writeText(b.dataset.copy).then(function () {
+        b.textContent = b.dataset.copied;
+        setTimeout(function () { b.textContent = label; }, 2000);
+      });
+    });
+  });
+
   // ---------- the filter on /calls/ ----------
   var form = document.getElementById("calls-filter");
   if (!form) return;

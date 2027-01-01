@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { DEFAULT_LANG, LANGS, LANG_NAME, LANG_TAG, localePath, stripLang } from "../i18n";
 import { LAYOUT } from "../locales/layout";
-import { BOARDS_PATH, CALLS_PATH, ISSUES_URL, JOURNALS_PATH, PAGES, SITE, type PageId, type PageMeta } from "../site";
+import { BOARDS_PATH, CALLS_PATH, ISSUES_URL, JOURNALS_PATH, PAGES, SITE, WEEKLY_PATH, type PageId, type PageMeta } from "../site";
 
 /** GitHub mark, inlined rather than fetched: no external asset for one icon. */
 export function GitHubMark() {
@@ -114,6 +114,9 @@ function SiteFooter({ page }: { page: PageMeta }) {
         </li>
         <li>
           <a href={label("glossary").path}>{text.footerLinks.glossary}</a>
+        </li>
+        <li>
+          <a href={localePath(lang, WEEKLY_PATH)}>{text.footerLinks.weekly}</a>
         </li>
         <li>
           {/* A generated page (src/boards.tsx), not in PAGES. */}

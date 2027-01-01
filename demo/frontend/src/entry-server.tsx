@@ -45,4 +45,6 @@ export { entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderInd
 export { boardData, boardSection, boardsPage, renderBoardsPage } from './boards.tsx'
 export { publicCalls } from './calls.ts'
 export { callsPage, renderCallsPage } from './calls-page.tsx'
+export { FEED_NAMES, callsCalendar, callsFeed, callsIcs, callsRss, feedCalls } from './feeds.ts'
+export { renderWeekPage, weekPage, weeklyFeed, weeklyRss } from './weekly.tsx'
 export { CALLS_SCRIPT } from './site.ts'

@@ -112,6 +112,23 @@ def set_metrics_refreshed(content: str, today: str) -> str:
     return LAST_VERIFIED_LINE.sub(lambda m: f"{m.group(0)}\n{m.group(1)}**Metrics refreshed**: {today}",
                                   content, count=1)
 
+# The line above the table that says when its figures were read. A date with a
+# remark in brackets after it belongs to that remark and stays.
+SOURCE_RETRIEVED_LINE = re.compile(
+    r"^(> Source: OpenAlex(?: 2-year mean citedness(?: as IF proxy\. For authoritative IF, consult JCR)?\. R| API\. R| \(CC0\), r)etrieved )"
+    r"\d{4}-\d{2}-\d{2}(?! \()", re.M)
+
+
+def set_source_retrieved(content: str, today: str) -> str:
+    """Date that line too, in the metrics section: another section's source was not read again."""
+    start = re.search(r"^## .*Metrics.*$", content, re.M)
+    if not start:
+        return content
+    after = re.search(r"^## ", content[start.end():], re.M)
+    end = start.end() + after.start() if after else len(content)
+    return content[:start.end()] + SOURCE_RETRIEVED_LINE.sub(rf"\g<1>{today}", content[start.end():end], count=1) + content[end:]
+
+
 DATE_PREFIX = re.compile(r"^\d{4}-\d{2}-\d{2}")
 # The July spine pass wrote this after the date. It names where the OLD value
 # came from; a value fetched from the API now is no longer "via spine".
@@ -419,7 +436,7 @@ def apply_file_diff(file_diff: FileDiff, today: str) -> None:
 
         content = pattern.sub(replacement, content, count=1)
 
-    content = set_metrics_refreshed(content, today_iso)
+    content = set_source_retrieved(set_metrics_refreshed(content, today_iso), today_iso)
 
     # Add Changelog row (insert before the closing of the Changelog table)
     changed_fields = ", ".join(d.field for d in file_diff.diffs if d.to_write())

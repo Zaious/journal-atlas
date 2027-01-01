@@ -177,6 +177,7 @@ them in new fields added on 11-23. The eight days after that changed it more:
 | 12-31 | 24 more journals from the same list: accounting, human resources, forecasting, information systems, business history, finance, macroeconomics, public finance, inequality, social choice, cultural and ecological economics | 1037 |
 | 2027-01-01 | 20 more journals from the same list: law and economics, finance, econometrics, economic history, agricultural, environmental, health and development economics, human capital, productivity, and work and aging | 1057 |
 | 2027-01-01 | Other people's AI assistants can connect by address and search venues and calls and get fit scores, with no account and nothing stored ([how](MCP.md)) | 1057 |
+| 2027-01-01 | New calls can be followed by address, per area, as RSS or as a calendar of deadlines; a page every week lists new calls, calls about to close, and changed fees, limits and AI rules | 1057 |
 
 The new entries were written the same way as before: an AI reads the venue's own
 pages and cites them, and what it cannot find stays blank. No person has checked

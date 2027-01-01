@@ -2894,6 +2894,32 @@ html:lang(zh-Hant) .faq h2 {
   }
 }
 
+/* The addresses to subscribe to, and the weekly page. */
+.feeds th {
+  text-align: left;
+}
+
+.feeds td {
+  padding: 0.25rem 0.9rem 0.25rem 0;
+  vertical-align: middle;
+}
+
+.feeds button {
+  padding: 0.15rem 0.5rem;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.prose .week-calls {
+  padding: 0;
+  list-style: none;
+}
+
+.prose .week-calls > li {
+  margin: 0.7rem 0;
+  overflow-wrap: anywhere;
+}
+
 /* Open calls for papers: the list page and the home page's results. */
 .call-list,
 .call-read,

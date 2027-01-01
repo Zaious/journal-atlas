@@ -27,7 +27,7 @@
 
 ## Metrics
 
-> Source: OpenAlex API. Retrieved 2026-05-13. The journal's own pages show impact-factor and CiteScore figures that differ between snapshots (2024-02, 2026-01 and 2026-10); JCR is subscription-only, so no impact factor is recorded here.
+> Source: OpenAlex API. Retrieved 2027-01-01. The journal's own pages show impact-factor and CiteScore figures that differ between snapshots (2024-02, 2026-01 and 2026-10); JCR is subscription-only, so no impact factor is recorded here.
 
 | Metric | Value | Date |
 |--------|-------|------|

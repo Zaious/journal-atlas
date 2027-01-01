@@ -29,7 +29,7 @@
 
 ## Metrics
 
-> Source: OpenAlex API. Retrieved 2026-05-13.
+> Source: OpenAlex API. Retrieved 2027-01-01.
 
 | Metric | Value | Date |
 |--------|-------|------|
