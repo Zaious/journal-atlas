@@ -72,6 +72,7 @@ ChatGPT 一個專案能放幾個檔案，視方案而定。Free 方案請在 `bu
 | `collect_calls.py` | 從每個採用的網站讀徵稿，更新 `data/calls-for-papers/`：一則徵稿一筆，過期的標成過期，對得上條目的連到條目，沒有條目的期刊列成候選清單，每一筆都記下它的刊物或活動查得到什麼（有條目、或本機建好 ISSN spine 與機構清單時查到的訊號）。[四項依據](../../data/calls-for-papers/README.md#what-gets-in)一項都沒有的不寫入。絕不寫入條目。請求之間會等待、遵守 `robots.txt`，網站拒絕自動讀取就跳過（[格式與規則](../../data/calls-for-papers/README.md)，英文）。需要網路 | `--dry-run` |
 | `check_call_pages.py` | 讀 Springer 和 Taylor & Francis 清單上每則新徵稿自己的頁面，列出清單沒寫的條件：要先交摘要，或只收特定作者。它不做決定；更正寫進 `overrides.json` |
 | `validate_calls.py` | 檢查 `data/calls-for-papers/`：只有已知欄位、沒有人名、沒有公告內文、連到的條目確實存在、每一筆都至少有四項依據之一。CI 會跑 | （無） |
+| `weekly.py` | 把一週的變化寫進 `data/weekly/`，網站顯示在 `/weekly/`：新徵稿、兩週內截止的徵稿、新收的期刊與研討會，以及記錄有變的收費、字數上限與 AI 規定。拿週一零時（UTC）的儲存庫和目前的檔案比對，所以需要 git 歷史。CI 每週一執行並開一個 PR | `--day 2027-01-03` |
 | `query_spine.py` | 條目以外的期刊的事實。需要先自行建立資料庫（[做法](../../skills/journal-atlas/scripts/spine/README.md)） | `--cas-zone 1,2 --uncurated-only` |
 
 ```bash

@@ -96,7 +96,7 @@ export type { PageId };
  * are written in English; the Chinese pages translate what surrounds them
  * (src/journals.tsx). They are not in PAGES; they share the frame, the head tags and the gate.
  */
-export type GeneratedPageId = "journal" | "journals" | "boards" | "calls";
+export type GeneratedPageId = "journal" | "journals" | "boards" | "calls" | "weekly";
 export const JOURNALS_PATH = "/journals/";
 
 /**
@@ -114,6 +114,12 @@ export const BOARDS_PATH = "/boards/";
  * /calls/data.json, which the home page reads.
  */
 export const CALLS_PATH = "/calls/";
+
+/**
+ * What one week brought, built by prerender.js from data/weekly/
+ * (src/weekly.tsx): the latest week here, every week under its own name.
+ */
+export const WEEKLY_PATH = "/weekly/";
 
 declare const __CALLS_SCRIPT__: string;
 /** Where public/calls.js is served, with a hash of its content in the name; set in vite.config.ts. */
@@ -141,6 +147,8 @@ export interface PageMeta {
    * per language, for hreflang and the sitemap.
    */
   langPaths?: Record<Lang, string>;
+  /** An RSS feed that belongs to the page, for the browsers and readers that look for one. */
+  feed?: { path: string; title: string };
   /** For generated pages: the date of the last commit to the source file. */
   lastmod?: string | null;
   lang: Lang;

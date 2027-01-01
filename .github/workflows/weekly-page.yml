@@ -1,0 +1,61 @@
+name: Weekly page
+
+# What the week that ended on Sunday brought: new calls for papers, calls that
+# close soon, new venues, and fees, length limits and AI rules that changed on
+# record. The site shows the file at /weekly/ after it is merged and deployed.
+# Opens a PR rather than pushing, like the metrics refresh: a rule that changed
+# deserves a look before it is published as one.
+
+on:
+  schedule:
+    - cron: '17 2 * * 1'   # 02:17 UTC on Mondays
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  week:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write   # to dispatch CI on the PR branch, see the last step
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0   # the week is read from the history
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r skills/journal-atlas/scripts/requirements.txt
+
+      - name: Write last week's file
+        run: python skills/journal-atlas/scripts/weekly.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Open a PR
+        id: cpr
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          branch: chore/weekly-page
+          delete-branch: true
+          add-paths: data/weekly
+          title: 'chore: what last week brought'
+          commit-message: 'chore: what last week brought'
+          body: |
+            Automated run of `scripts/weekly.py` for the week that ended on Sunday.
+
+            Look at `changed` in the file: each row is a fee, a length limit, an AI
+            rule or a status whose record changed. The rest is taken from the data
+            as it is.
+
+      # As in refresh-metrics.yml: a PR opened with GITHUB_TOKEN gets no CI.
+      - name: Run CI on the PR
+        if: steps.cpr.outputs.pull-request-operation == 'created' || steps.cpr.outputs.pull-request-operation == 'updated'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --repo "$GITHUB_REPOSITORY" --ref chore/weekly-page

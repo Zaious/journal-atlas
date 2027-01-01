@@ -11,7 +11,7 @@
 import { GLOSSARY } from "virtual:glossary";
 import { DEFAULT_LANG, LANGS, LANG_TAG, OG_LOCALE, localePath } from "./i18n";
 import { OG_IMAGE_ALT } from "./locales/meta";
-import { BOARDS_PATH, CALLS_PATH, JOURNALS_PATH, MCP_URL, PAGES, SITE, absoluteUrl, pathInLang, type PageMeta } from "./site";
+import { BOARDS_PATH, CALLS_PATH, JOURNALS_PATH, MCP_URL, PAGES, SITE, WEEKLY_PATH, absoluteUrl, pathInLang, type PageMeta } from "./site";
 
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -144,7 +144,7 @@ export function jsonLd(page: PageMeta): object[] {
       },
     ];
   }
-  if (page.id === "boards" || page.id === "calls") {
+  if (page.id === "boards" || page.id === "calls" || page.id === "weekly") {
     // The page lists people by name; the structured data names none of them
     // (no schema.org Person), only the page itself.
     return [
@@ -236,6 +236,7 @@ export function headTags(page: PageMeta): string {
     // A 404 page is served at whatever URL was mistyped, so it must not claim one.
     ...(page.id === "notfound" ? [] : [`<link rel="canonical" href="${esc(url)}" />`]),
     ...alternates,
+    ...(page.feed ? [`<link rel="alternate" type="application/rss+xml" title="${esc(page.feed.title)}" href="${esc(page.feed.path)}" />`] : []),
     `<meta name="theme-color" content="${SITE.themeColor}" />`,
     `<link rel="icon" type="image/svg+xml" href="/favicon.svg" />`,
     `<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />`,
@@ -324,7 +325,8 @@ export function llmsTxt(): string {
 ${PAGES.filter((p) => p.lang === DEFAULT_LANG && p.id !== "notfound" && !p.noindex).map(pageLine).join("\n")}
 
 - [All journals and conferences](${absoluteUrl(JOURNALS_PATH)}): one page per knowledge-base entry, rendered from its Markdown file. Pages of entries with few filled fields are kept out of search results.
-- [Open calls for papers](${absoluteUrl(CALLS_PATH)}): calls from journals, conferences and workshops that were open when the list was read, by deadline, each with its sources and what could be checked about its host. The same records are at ${absoluteUrl(CALLS_PATH + "data.json")}.
+- [Open calls for papers](${absoluteUrl(CALLS_PATH)}): calls from journals, conferences and workshops that were open when the list was read, by deadline, each with its sources and what could be checked about its host. The same records are at ${absoluteUrl(CALLS_PATH + "data.json")}. New calls as RSS: ${absoluteUrl(CALLS_PATH + "feeds/all.xml")}; feeds and deadline calendars per area are listed on the page.
+- [The latest week](${absoluteUrl(WEEKLY_PATH)}): calls that are new here, calls about to close, and venues whose fee, length limit or AI rule changed on record. Each week has its own page.
 - [Editorial boards across journals](${absoluteUrl(BOARDS_PATH)}): who sits on the editorial board of more than one of the journals whose boards have been read so far, as each journal's own board page lists it, with the date it was read. Names, roles and institutions only; the same people are also listed on each journal's entry page. Anyone listed can have their entry corrected or removed through ${absoluteUrl("/contribute/")}.
 
 ## For assistants

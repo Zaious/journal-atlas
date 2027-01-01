@@ -45,7 +45,7 @@ async function get(url) {
 
 // Every page in both languages. The Chinese ones live under /zh-hant/ and must
 // say so in <html lang> and point back at their English counterpart.
-const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/connect/", "/privacy/", "/status/", "/boards/", "/calls/"];
+const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/connect/", "/privacy/", "/status/", "/boards/", "/calls/", "/weekly/"];
 for (const lang of ["en", "zh-Hant"]) {
   for (const page of PAGES) {
     const path = lang === "en" ? page : `/zh-hant${page}`;
@@ -175,6 +175,12 @@ for (let i = 0; callsScript && i < 6 && servedHash !== callsHash; i++) {
   servedHash = createHash("sha256").update((await get(base + callsScript)).text).digest("hex").slice(0, 10);
 }
 check("/calls/ gets the filter it was built with", !!callsHash && servedHash === callsHash, `page ${callsHash}, served ${servedHash}`);
+
+// What a feed reader and a calendar app ask for.
+for (const [path, type, start] of [["/calls/feeds/all.xml", "xml", "<?xml"], ["/zh-hant/calls/feeds/education.xml", "xml", "<?xml"], ["/weekly/feed.xml", "xml", "<?xml"], ["/calls/feeds/education.ics", "text/calendar", "BEGIN:VCALENDAR"]]) {
+  const { r, text } = await get(base + path);
+  check(`${path} is served as ${type}`, r?.status === 200 && (r.headers.get("content-type") ?? "").includes(type) && text.startsWith(start), r ? `${r.status} ${r.headers.get("content-type")}` : "no response");
+}
 
 const llms = await get(base + "/llms.txt");
 check("/llms.txt is plain text starting with an H1", llms.r?.status === 200 && /^# /.test(llms.text), llms.r ? `${llms.r.status} ${llms.r.headers.get("content-type")}` : "no response");

@@ -658,6 +658,58 @@ async function checkCalls({ LANGS }, generated) {
   if (data.calls.length !== want.length) fail("/calls/data.json", `holds ${data.calls.length} calls, needs ${want.length}`);
 }
 
+// ---------- subscriptions and the weeks ----------
+
+/**
+ * Every call on /calls/ that has an area is in that area's calendar; each feed
+ * is XML with one item per call; and a week's page shows every row of its file.
+ */
+async function checkFeeds({ LANGS, FEED_NAMES, callsFeed, callsCalendar, weeklyFeed }, generated) {
+  const isXml = (where, text) => {
+    if (!text.startsWith("<?xml") || !text.trimEnd().endsWith("</rss>")) fail(where, "is not an RSS file");
+    if (/&(?!(?:amp|lt|gt|quot);)/.test(text)) fail(where, "has an ampersand that is not escaped");
+    const ids = [...text.matchAll(/<guid isPermaLink="false">([^<]+)</g)].map((m) => m[1]);
+    if (new Set(ids).size !== ids.length || ids.length !== text.split("<item>").length - 1) fail(where, "two items share an id, or one has none");
+    return ids.length;
+  };
+  for (const lang of LANGS) {
+    const html = await read(join(DIST, CALLS_PAGE[lang], "index.html"));
+    const rows = [...html.matchAll(/<li class="call"[^>]*data-a="([^"]*)"[^>]*>(?:(?!<li class="call")[\s\S])*?data-ics="(?!entry-)([^"]+)"/g)];
+    if (rows.length < 100) fail(CALLS_PAGE[lang], `only ${rows.length} calls were compared with the calendars`);
+    for (const name of FEED_NAMES) {
+      const feed = callsFeed(lang, name);
+      const items = isXml(feed, await read(join(DIST, feed)));
+      if (name === "all") {
+        if (items < 100) fail(feed, `has ${items} items`);
+        continue;
+      }
+      const at = callsCalendar(lang, name);
+      const text = await read(join(DIST, at));
+      if (text.split("\r\n").some((line) => Buffer.byteLength(line) > 75)) fail(at, "has a line of more than 75 octets");
+      const ids = new Set([...text.replace(/\r\n /g, "").matchAll(/^UID:(.+)@/gm)].map((m) => m[1]));
+      if (ids.size !== text.split("BEGIN:VEVENT").length - 1) fail(at, "two events share an id");
+      for (const [, area, id] of rows) if ((area === name) !== ids.has(id)) fail(at, `${id} is in the area "${area}" on the page`);
+      if (!html.includes(`href="${feed}"`) || !html.includes(`href="${at}"`)) fail(CALLS_PAGE[lang], `does not link the feed and the calendar of ${name}`);
+    }
+    isXml(weeklyFeed(lang), await read(join(DIST, weeklyFeed(lang))));
+  }
+  const dir = join(ROOT, "..", "..", "data", "weekly");
+  const weeks = (await readdir(dir)).filter((f) => f.endsWith(".json")).sort();
+  for (const lang of LANGS) {
+    const home = lang === "en" ? "/weekly/" : "/zh-hant/weekly/";
+    for (const [path, file] of [[home, weeks.at(-1)], ...weeks.map((f) => [`${home}${f.slice(0, -5)}/`, f])]) {
+      if (!generated.some((p) => p.path === path)) fail(path, "was not generated");
+      const html = await read(join(DIST, path, "index.html"));
+      const week = JSON.parse(await read(join(dir, file)));
+      const part = (id, next) => html.slice(html.indexOf(`<h2 id="${id}"`), html.indexOf(`<h2 id="${next}"`));
+      for (const [id, next, rows] of [["new", "closing", week.new_calls], ["closing", "changed", week.closing.calls], ["changed", "venues", week.changed], ["venues", "weeks", week.new_entries]]) {
+        const shown = part(id, next).split("<li>").length - 1;
+        if (shown !== rows.length) fail(path, `shows ${shown} rows under "${id}"; ${file} has ${rows.length}`);
+      }
+    }
+  }
+}
+
 // ---------- editorial boards ----------
 
 /**
@@ -897,6 +949,7 @@ await checkGenerated(ssr, generated);
 await checkEntries(ssr, generated);
 await checkBoards(ssr, generated);
 await checkCalls(ssr, generated);
+await checkFeeds(ssr, generated);
 await checkEmailOff();
 await checkCrawlerFiles(ssr, generated);
 const { js, jsGz, jsTotalGz, cssGz } = await checkSourceAndBundle();

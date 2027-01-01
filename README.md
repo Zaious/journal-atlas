@@ -194,7 +194,7 @@ Browse [`skills/journal-atlas/references/journals/`](skills/journal-atlas/refere
 
 Editorial boards (pilot, 20 venues): who sits on which board, as each venue's own page lists it, with a cross-board index, in [`data/editorial-boards/`](data/editorial-boards/).
 
-Calls for papers (first version): open special issues, conference rounds, workshops and prizes as facts with their source address, kept apart from the entries, in [`data/calls-for-papers/`](data/calls-for-papers/). A call is listed only when its venue has an entry, its journal is at level 1 or above in JUFO or the Norwegian Register, its page is on a site of an institution or a society, PhilEvents names a host that is a registered institution, or it is a conference on one of three lists that people maintain by hand, with its official page. A name in OpenAlex or DOAJ is not enough.
+Calls for papers (first version, with [RSS feeds and deadline calendars per area](https://journal-atlas.chroniclecore.com/calls/#subscribe) and [a page for each week](https://journal-atlas.chroniclecore.com/weekly/)): open special issues, conference rounds, workshops and prizes as facts with their source address, kept apart from the entries, in [`data/calls-for-papers/`](data/calls-for-papers/). A call is listed only when its venue has an entry, its journal is at level 1 or above in JUFO or the Norwegian Register, its page is on a site of an institution or a society, PhilEvents names a host that is a registered institution, or it is a conference on one of three lists that people maintain by hand, with its official page. A name in OpenAlex or DOAJ is not enough.
 
 New to terms like SSCI, JCR quartiles, APC or diamond open access? See the [glossary](skills/journal-atlas/references/glossary.md).
 

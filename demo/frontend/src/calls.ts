@@ -108,12 +108,12 @@ const AREA_OF_FIELD: Record<string, Area> = {
   multidisciplinary: "multidisciplinary",
 };
 /** An entry's folder names its field, so every folder needs an area. */
-export function areaOf(terms: Terms | null | undefined): Area | null {
-  if (!terms) return null;
-  const area = AREA_OF_FIELD[terms.field];
-  if (!area) throw new Error(`calls: the field "${terms.field}" has no area in calls.ts`);
+export function areaOfField(field: string): Area {
+  const area = AREA_OF_FIELD[field];
+  if (!area) throw new Error(`calls: the field "${field}" has no area in calls.ts`);
   return area;
 }
+export const areaOf = (terms: Terms | null | undefined): Area | null => (terms ? areaOfField(terms.field) : null);
 
 /**
  * Computing conferences come from lists that say which are on human-computer
