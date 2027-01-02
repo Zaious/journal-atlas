@@ -217,7 +217,7 @@ export interface CallsData {
   calls: Call[];
 }
 
-export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List", "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", ccfddl: "CCF Deadlines", "venue-radar": "Venue Radar", springer: "Springer Nature Link", "taylor-francis": "Taylor & Francis", elsevier: "ScienceDirect", wiley: "Wiley Online Library", sage: "Sage Journals", oxford: "Oxford Academic", cambridge: "Cambridge Core", apa: "APA Journals" };
+export const SITE_NAMES: Record<string, string> = { philevents: "PhilEvents", upenn: "UPenn CFP", linguistlist: "LINGUIST List", "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", ccfddl: "CCF Deadlines", "venue-radar": "Venue Radar", springer: "Springer Nature Link", "taylor-francis": "Taylor & Francis", elsevier: "ScienceDirect", wiley: "Wiley Online Library", sage: "Sage Journals", oxford: "Oxford Academic", cambridge: "Cambridge Core", apa: "APA Journals", informs: "INFORMS PubsOnLine", aom: "Academy of Management", aaa: "American Accounting Association" };
 /** The site's name; a call that was read by hand goes by the host of its page. */
 export const siteName = (site: string, url?: string) => (site === "by-hand" && url ? new URL(url).host : SITE_NAMES[site] ?? site);
 

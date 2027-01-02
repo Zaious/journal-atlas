@@ -51,7 +51,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | The INFORMS statistics chart shows about 2.4 months for papers sent to external review, 2025 Q1–3 (approximate: read by eye from a chart without value labels) ([source](https://pubsonline.informs.org/authorportal/journal-metrics/marketing-science), read 2027-01-03) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -243,3 +243,4 @@
 | 2026-12-22 | New entry (batch P8: management, marketing, accounting): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-24 | A row says what the rule means for AI help with writing, checked against the wording recorded here; the page refuses automated reading, so it was not opened again. | @Zaious (AI-assisted) |
 | 2027-01-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2027-01-03 | Time to first decision read from the chart on the publisher's statistics page. | @Zaious (AI-assisted) |

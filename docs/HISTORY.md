@@ -113,7 +113,7 @@ would be.
 What it can do: rank real venues against real constraints, cite article counts
 per topic, tell you the evidence behind each score, and say "I don't have data
 on this." What it cannot do: cover most of the academy, tell you anything
-trustworthy about reviewer culture at most of its <!--n:total-->1082<!--/n--> entries (none carried a
+trustworthy about reviewer culture at most of its <!--n:total-->1104<!--/n--> entries (none carried a
 first-hand report then; <!--n:first_hand-->11<!--/n--> do now), or replace one
 colleague who has published there. See
 [Coverage and Inclusion Status](../README.md#coverage-and-inclusion-status) for the numbers,
@@ -179,6 +179,7 @@ them in new fields added on 11-23. The eight days after that changed it more:
 | 2027-01-01 | Other people's AI assistants can connect by address and search venues and calls and get fit scores, with no account and nothing stored ([how](MCP.md)) | 1057 |
 | 2027-01-01 | New calls can be followed by address, per area, as RSS or as a calendar of deadlines; a page every week lists new calls, calls about to close, and changed fees, limits and AI rules | 1057 |
 | 2027-01-03 | 25 more journals from the same list, all at Wiley: general, applied, health, agricultural and industrial economics, econometrics, economic history and finance; management reviews, accounting, human resources, industrial relations, gender and work, strategy, entrepreneurship, governance and decision sciences | 1082 |
+| 2027-01-03 | 22 more journals from the same list, at associations and at Taylor & Francis: operations research, transportation, computing and strategy (INFORMS); management reviews, education and practice (Academy of Management); accounting and auditing; human resources, econometrics, quantitative finance, business and economic history, advertising, entrepreneurship and electronic commerce | 1104 |
 
 The new entries were written the same way as before: an AI reads the venue's own
 pages and cites them, and what it cannot find stays blank. No person has checked

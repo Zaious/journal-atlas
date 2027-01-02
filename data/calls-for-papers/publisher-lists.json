@@ -1117,6 +1117,63 @@
           "deadline": "2027-04-01"
         }
       ]
+    },
+    {
+      "site": "informs",
+      "list": "https://pubsonline.informs.org",
+      "read": "2027-01-02",
+      "calls": [
+        {
+          "venue": "transportation-science",
+          "title": "Railway Challenges, Reproducibility, and Computational Breakthroughs",
+          "url": "https://pubsonline.informs.org/page/trsc/calls-for-papers",
+          "deadline": "2027-09-30"
+        }
+      ]
+    },
+    {
+      "site": "aom",
+      "list": "https://www.aom.org/research/journals/",
+      "read": "2027-01-02",
+      "calls": [
+        {
+          "venue": "academy-of-management-perspectives",
+          "title": "Turning Implications into Evidence",
+          "url": "https://www.aom.org/event/amp-call-for-special-issue-papers-turning-implications-into-evidence-2/",
+          "deadline": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "site": "aaa",
+      "list": "https://aaahq.org/Research/Journals",
+      "read": "2027-01-02",
+      "calls": [
+        {
+          "venue": "accounting-horizons",
+          "title": "AI in Accounting Practice and Research",
+          "url": "https://aaahq.org/portals/0/documents/calls/2026/CFP%20Horizons_AI%20in%20Accounting%20Practice%20and%20Research.pdf",
+          "deadline": "2027-03-31"
+        },
+        {
+          "venue": "accounting-horizons",
+          "title": "2027 Haskayne and Friends Accounting Conference",
+          "url": "https://aaahq.org/portals/0/documents/calls/2027/2027%20AH_HFAC%20Call%20for%20Papers.pdf",
+          "deadline": "2027-01-15"
+        },
+        {
+          "venue": "auditing-a-journal-of-practice-and-theory",
+          "title": "Shorter Papers",
+          "url": "https://aaahq.org/portals/0/documents/calls/2026/AJPT%20Call%20for%20Shorter%20Papers%20v2.pdf",
+          "deadline": "2027-08-31"
+        },
+        {
+          "venue": "auditing-a-journal-of-practice-and-theory",
+          "title": "Unexpected or Non-Significant Results in Experimental Research",
+          "url": "https://aaahq.org/portals/0/documents/calls/2026/AJPT%20Unexpected%20or%20Non-significant%20Results%20in%20Experimental%20Research%20v2.pdf",
+          "deadline": "2027-08-31"
+        }
+      ]
     }
   ]
 }
