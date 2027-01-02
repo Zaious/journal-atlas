@@ -24,7 +24,8 @@ JOURNALS = Path(__file__).resolve().parents[3] / "references" / "journals"
 ROLE = "publisher"
 
 # field of a call: whether it must be there. `abstract`: an abstract or a proposal has to be in by then, before the paper.
-FIELDS = {"venue": True, "title": True, "url": True, "deadline": True, "abstract": False}
+# `read`: the day this call was read, where it was added after the day of the list.
+FIELDS = {"venue": True, "title": True, "url": True, "deadline": True, "abstract": False, "read": False}
 
 _TITLE = re.compile(r"^# (.+?)\s*$", re.M)
 
@@ -60,7 +61,7 @@ class SavedList:
 
     def read(self, fetcher, today: dt.date, details: bool = True, known=None, report: dict | None = None) -> Iterator[Listing]:
         saved = lists().get(self.NAME, {"read": today.isoformat(), "calls": []})
-        names, day, count = titles() if saved["calls"] else {}, dt.date.fromisoformat(saved["read"]), 0
+        names, count = titles() if saved["calls"] else {}, 0
         for call in saved["calls"]:
             paper = dt.date.fromisoformat(call["deadline"])
             first = dt.date.fromisoformat(call["abstract"]) if call.get("abstract") else None
@@ -70,7 +71,7 @@ class SavedList:
             yield Listing(
                 site=self.NAME, role=ROLE, key=key(call),
                 url=call["url"], title=call["title"], listing="publication", deadline=first or paper, venue_name=names.get(call["venue"], call["venue"]),
-                kind="special-issue", submit="abstract" if first else "paper", read=day,
+                kind="special-issue", submit="abstract" if first else "paper", read=dt.date.fromisoformat(call.get("read", saved["read"])),
                 dates=[{"date": first.isoformat(), "for": "abstract", "track": "regular"}, {"date": paper.isoformat(), "for": "paper", "track": "regular"}] if first else [])
         if report is not None:
             report["calls"] = {"listed": len(saved["calls"]), "read": count, "pages_not_read": 0}

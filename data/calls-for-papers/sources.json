@@ -289,11 +289,11 @@
       "read": "2026-12-31",
       "status": "read",
       "name": "Wiley Online Library",
-      "listings": 20,
+      "listings": 36,
       "lists": {
         "calls": {
-          "listed": 24,
-          "read": 20,
+          "listed": 44,
+          "read": 36,
           "pages_not_read": 0
         }
       }

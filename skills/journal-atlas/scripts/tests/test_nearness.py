@@ -83,9 +83,9 @@ def test_a_water_tax_is_not_a_subject_of_anthropology():
                         "Water Governance and Infrastructure",
                         "Environmental law and policy", "Agricultural Innovations and Practices"], "experiment", apc_budget=None)
     names = [js.name for js in venues]
-    economics = ["european-review-of-agricultural-economics", "ecological-economics", "journal-of-development-economics",
+    economics = ["american-journal-of-agricultural-economics", "european-review-of-agricultural-economics", "ecological-economics", "journal-of-development-economics",
                  "journal-of-environmental-economics-and-management"]
-    assert set(names[:4]) == set(economics)
+    assert set(names[:5]) == set(economics)
     assert min(map(names.index, ("ethnos", "critique-of-anthropology", "oceania"))) >= 8
 
 

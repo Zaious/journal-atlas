@@ -191,7 +191,7 @@ def test_a_topic_that_no_venue_lists_is_helped_out_by_the_subjects(monkeypatch):
     read, slugs = read_topics(monkeypatch, "Trust between firms and those that supply them", "paper", topics=topics,
                               subject_names=["supplier relationships"])
     assert read == topics + ["supplier relationships"]
-    assert slugs[0] == "journal-of-operations-management"
+    assert "journal-of-operations-management" in slugs[:2]     # with Decision Sciences, which publishes on supply chains too
 
 
 @pytest.mark.parametrize("languages, words, chars", [(["English"], 7000, None), (["Chinese"], None, 7000), (None, None, 7000)])
