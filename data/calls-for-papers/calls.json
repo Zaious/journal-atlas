@@ -9029,6 +9029,39 @@
       ]
     },
     {
+      "id": "aaa-accounting-horizons-2027-20ah-hfac-20call-20for-20papers-pdf",
+      "title": "2027 Haskayne and Friends Accounting Conference",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "accounting-horizons",
+      "venue_rule": "field",
+      "venue_name": "Accounting Horizons",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://aaahq.org/portals/0/documents/calls/2027/2027%20AH_HFAC%20Call%20for%20Papers.pdf",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "aaa",
+          "role": "publisher",
+          "url": "https://aaahq.org/portals/0/documents/calls/2027/2027%20AH_HFAC%20Call%20for%20Papers.pdf",
+          "listing": "publication",
+          "deadline": "2027-01-15",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Accounting Horizons"
+        }
+      ]
+    },
+    {
       "id": "ccfddl-ct-isit-2027",
       "title": "ISIT 2027",
       "kind": "conference",
@@ -12011,7 +12044,7 @@
           "listing": "publication",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Language, Culture and Curriculum"
         }
       ]
@@ -12044,7 +12077,7 @@
           "listing": "publication",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "The Psychoanalytic Quarterly"
         }
       ]
@@ -12077,7 +12110,7 @@
           "listing": "publication",
           "deadline": "2027-01-15",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "European Journal of Information Systems"
         }
       ]
@@ -17911,6 +17944,39 @@
       ]
     },
     {
+      "id": "aom-academy-of-management-perspectives-amp-call-for-special-issue-papers-turning-implications",
+      "title": "Turning Implications into Evidence",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "academy-of-management-perspectives",
+      "venue_rule": "field",
+      "venue_name": "Academy of Management Perspectives",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://www.aom.org/event/amp-call-for-special-issue-papers-turning-implications-into-evidence-2/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "aom",
+          "role": "publisher",
+          "url": "https://www.aom.org/event/amp-call-for-special-issue-papers-turning-implications-into-evidence-2/",
+          "listing": "publication",
+          "deadline": "2027-01-31",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Academy of Management Perspectives"
+        }
+      ]
+    },
+    {
       "id": "apa-journal-of-personality-and-social-psychology-close-relationships-social-world",
       "title": "Close Relationships in an Interdependent Social World (Interpersonal Relations and Group Processes)",
       "kind": "special-issue",
@@ -20992,7 +21058,7 @@
           "listing": "publication",
           "deadline": "2027-06-30",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Journal of Economic Methodology",
           "read_as": "2027-01-31"
         }
@@ -23875,7 +23941,7 @@
           "listing": "publication",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Philosophical Papers"
         }
       ]
@@ -23908,7 +23974,7 @@
           "listing": "publication",
           "deadline": "2027-02-01",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Journalism Studies"
         }
       ]
@@ -29113,7 +29179,7 @@
           "listing": "publication",
           "deadline": "2027-02-20",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "The Clinical Neuropsychologist"
         }
       ]
@@ -31097,7 +31163,7 @@
           "listing": "publication",
           "deadline": "2027-02-28",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Ergonomics"
         }
       ]
@@ -31130,7 +31196,7 @@
           "listing": "publication",
           "deadline": "2027-02-28",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Behaviour & Information Technology"
         }
       ]
@@ -32772,7 +32838,7 @@
           "listing": "publication",
           "deadline": "2027-03-01",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Ergonomics"
         }
       ]
@@ -32817,7 +32883,7 @@
           "listing": "publication",
           "deadline": "2027-03-01",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Educational Philosophy and Theory"
         }
       ]
@@ -36580,6 +36646,39 @@
       ]
     },
     {
+      "id": "aaa-accounting-horizons-cfp-20horizons-ai-20in-20accounting-20practice-20and-20research-pdf",
+      "title": "AI in Accounting Practice and Research",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "accounting-horizons",
+      "venue_rule": "field",
+      "venue_name": "Accounting Horizons",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://aaahq.org/portals/0/documents/calls/2026/CFP%20Horizons_AI%20in%20Accounting%20Practice%20and%20Research.pdf",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "aaa",
+          "role": "publisher",
+          "url": "https://aaahq.org/portals/0/documents/calls/2026/CFP%20Horizons_AI%20in%20Accounting%20Practice%20and%20Research.pdf",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Accounting Horizons"
+        }
+      ]
+    },
+    {
       "id": "ccfddl-cg-icip-2027",
       "title": "ICIP 2027",
       "kind": "conference",
@@ -37751,8 +37850,41 @@
           "listing": "publication",
           "deadline": "2027-03-31",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "European Journal of Information Systems"
+        }
+      ]
+    },
+    {
+      "id": "taylor-francis-the-interplay-of-human-resource-management-and-leadership-alignment-tensions-and-consequences",
+      "title": "The Interplay of Human Resource Management and Leadership: Alignment, Tensions, and Consequences",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "the-international-journal-of-human-resource-management",
+      "venue_rule": "field",
+      "venue_name": "The International Journal of Human Resource Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/the-interplay-of-human-resource-management-and-leadership-alignment-tensions-and-consequences/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/the-interplay-of-human-resource-management-and-leadership-alignment-tensions-and-consequences/",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "The International Journal of Human Resource Management"
         }
       ]
     },
@@ -38376,6 +38508,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Philosophical Studies"
+        }
+      ]
+    },
+    {
+      "id": "taylor-francis-the-power-of-visuals-in-advertising-research",
+      "title": "Beyond What Meets the Eyes: The Power of Visuals in Advertising Research",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-advertising",
+      "venue_rule": "field",
+      "venue_name": "Journal of Advertising",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-01",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/the-power-of-visuals-in-advertising-research/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/the-power-of-visuals-in-advertising-research/",
+          "listing": "publication",
+          "deadline": "2027-04-01",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Journal of Advertising"
         }
       ]
     },
@@ -41334,6 +41499,72 @@
       ]
     },
     {
+      "id": "taylor-francis-ai-literacy-at-work-implications-for-human-resource-management",
+      "title": "AI Literacy at Work: Implications for Human Resource Management",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "the-international-journal-of-human-resource-management",
+      "venue_rule": "field",
+      "venue_name": "The International Journal of Human Resource Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/ai-literacy-at-work-implications-for-human-resource-management/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/ai-literacy-at-work-implications-for-human-resource-management/",
+          "listing": "publication",
+          "deadline": "2027-04-30",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "The International Journal of Human Resource Management"
+        }
+      ]
+    },
+    {
+      "id": "taylor-francis-digital-nomadism-and-the-future-of-hrm-rethinking-work-workforce-and-workplace",
+      "title": "Digital Nomadism and the Future of HRM: Rethinking Work, Workforce, and Workplace",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "the-international-journal-of-human-resource-management",
+      "venue_rule": "field",
+      "venue_name": "The International Journal of Human Resource Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/digital-nomadism-and-the-future-of-hrm-rethinking-work-workforce-and-workplace/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/digital-nomadism-and-the-future-of-hrm-rethinking-work-workforce-and-workplace/",
+          "listing": "publication",
+          "deadline": "2027-04-30",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "The International Journal of Human Resource Management"
+        }
+      ]
+    },
+    {
       "id": "upenn-108415",
       "title": "‘Sustainable Fashion and Textile Futures: Intersections of Heritage, Craft and Innovation’",
       "kind": "journal-call",
@@ -42951,7 +43182,7 @@
           "listing": "publication",
           "deadline": "2027-01-05",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Language and Education",
           "read_as": "2027-05-30"
         }
@@ -44911,7 +45142,7 @@
           "listing": "publication",
           "deadline": "2027-06-30",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Aphasiology"
         }
       ]
@@ -45139,7 +45370,7 @@
           "listing": "publication",
           "deadline": "2027-07-01",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Educational Philosophy and Theory"
         }
       ]
@@ -45858,6 +46089,39 @@
       ]
     },
     {
+      "id": "taylor-francis-hidden-persuasion-active-stakeholders",
+      "title": "Hidden Persuasion, Active Stakeholders: Consumer Coping and Accountability in an Evolving Advertising Landscape",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "journal-of-advertising",
+      "venue_rule": "field",
+      "venue_name": "Journal of Advertising",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-07-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/hidden-persuasion-active-stakeholders/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/hidden-persuasion-active-stakeholders/",
+          "listing": "publication",
+          "deadline": "2027-07-31",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Journal of Advertising"
+        }
+      ]
+    },
+    {
       "id": "taylor-francis-human-ai-interaction-in-intelligent-workplaces-behaviour-trust-experience-and-human-centered-design",
       "title": "Human-AI Interaction in Intelligent Workplaces: Behaviour, Trust, Experience, and Human-Centered Design",
       "kind": "special-issue",
@@ -45885,7 +46149,7 @@
           "listing": "publication",
           "deadline": "2027-07-31",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Behaviour & Information Technology"
         }
       ]
@@ -46381,6 +46645,72 @@
       ]
     },
     {
+      "id": "aaa-auditing-a-journal-of-practice-and-theory-ajpt-20call-20for-20shorter-20papers-20v2-pdf",
+      "title": "Shorter Papers",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "auditing-a-journal-of-practice-and-theory",
+      "venue_rule": "field",
+      "venue_name": "Auditing: A Journal of Practice & Theory",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-08-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://aaahq.org/portals/0/documents/calls/2026/AJPT%20Call%20for%20Shorter%20Papers%20v2.pdf",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "aaa",
+          "role": "publisher",
+          "url": "https://aaahq.org/portals/0/documents/calls/2026/AJPT%20Call%20for%20Shorter%20Papers%20v2.pdf",
+          "listing": "publication",
+          "deadline": "2027-08-31",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Auditing: A Journal of Practice & Theory"
+        }
+      ]
+    },
+    {
+      "id": "aaa-auditing-a-journal-of-practice-and-theory-ajpt-20unexpected-20or-20non-significant-20resul",
+      "title": "Unexpected or Non-Significant Results in Experimental Research",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "auditing-a-journal-of-practice-and-theory",
+      "venue_rule": "field",
+      "venue_name": "Auditing: A Journal of Practice & Theory",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-08-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://aaahq.org/portals/0/documents/calls/2026/AJPT%20Unexpected%20or%20Non-significant%20Results%20in%20Experimental%20Research%20v2.pdf",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "aaa",
+          "role": "publisher",
+          "url": "https://aaahq.org/portals/0/documents/calls/2026/AJPT%20Unexpected%20or%20Non-significant%20Results%20in%20Experimental%20Research%20v2.pdf",
+          "listing": "publication",
+          "deadline": "2027-08-31",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Auditing: A Journal of Practice & Theory"
+        }
+      ]
+    },
+    {
       "id": "conference-map-chemistry-icc-2028",
       "title": "ICC 2028",
       "kind": "conference",
@@ -46633,6 +46963,39 @@
       ]
     },
     {
+      "id": "taylor-francis-beyond-dominant-assumptions-in-ihrm-critical-and-pluralistic-perspectives-on-global-work-and-employment",
+      "title": "Beyond dominant assumptions in IHRM: Critical and pluralistic perspectives on global work and employment",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "the-international-journal-of-human-resource-management",
+      "venue_rule": "field",
+      "venue_name": "The International Journal of Human Resource Management",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-08-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/beyond-dominant-assumptions-in-ihrm-critical-and-pluralistic-perspectives-on-global-work-and-employment/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/beyond-dominant-assumptions-in-ihrm-critical-and-pluralistic-perspectives-on-global-work-and-employment/",
+          "listing": "publication",
+          "deadline": "2027-08-31",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "The International Journal of Human Resource Management"
+        }
+      ]
+    },
+    {
       "id": "elsevier-336959",
       "title": "Entrepreneurial ethics: moral cognition, affect, and action under uncertainty",
       "kind": "special-issue",
@@ -46829,7 +47192,7 @@
           "listing": "publication",
           "deadline": "2027-09-01",
           "first_seen": "2026-12-31",
-          "read": "2026-12-31",
+          "read": "2027-01-02",
           "venue_name": "Educational Philosophy and Theory"
         }
       ]
@@ -47389,6 +47752,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Omega"
+        }
+      ]
+    },
+    {
+      "id": "informs-transportation-science-calls-for-papers",
+      "title": "Railway Challenges, Reproducibility, and Computational Breakthroughs",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "transportation-science",
+      "venue_rule": "field",
+      "venue_name": "Transportation Science",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-09-30",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://pubsonline.informs.org/page/trsc/calls-for-papers",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "informs",
+          "role": "publisher",
+          "url": "https://pubsonline.informs.org/page/trsc/calls-for-papers",
+          "listing": "publication",
+          "deadline": "2027-09-30",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Transportation Science"
         }
       ]
     },
@@ -48159,6 +48555,39 @@
           "first_seen": "2026-12-31",
           "read": "2026-12-31",
           "venue_name": "Journal of Pragmatics"
+        }
+      ]
+    },
+    {
+      "id": "taylor-francis-entrepreneurial-ecosystem-leadership-processes-practices-and-contexts",
+      "title": "Entrepreneurial Ecosystem Leadership: Processes, Practices, and Contexts",
+      "kind": "special-issue",
+      "class": "entry-call",
+      "venue": "entrepreneurship-and-regional-development",
+      "venue_rule": "field",
+      "venue_name": "Entrepreneurship & Regional Development",
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-12-31",
+      "extended": false,
+      "status": "open",
+      "submit": "paper",
+      "area": null,
+      "topics": [],
+      "official_url": "https://callforpapers.taylorandfrancis.com/special_issues/entrepreneurial-ecosystem-leadership-processes-practices-and-contexts/",
+      "verification": {
+        "status": "entry"
+      },
+      "sources": [
+        {
+          "site": "taylor-francis",
+          "role": "publisher",
+          "url": "https://callforpapers.taylorandfrancis.com/special_issues/entrepreneurial-ecosystem-leadership-processes-practices-and-contexts/",
+          "listing": "publication",
+          "deadline": "2027-12-31",
+          "first_seen": "2027-01-02",
+          "read": "2027-01-02",
+          "venue_name": "Entrepreneurship & Regional Development"
         }
       ]
     },

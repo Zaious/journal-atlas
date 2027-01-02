@@ -69,7 +69,8 @@ DATA = Path(__file__).resolve().parent / "../../../data/calls-for-papers"
 SITE_NAMES = {"by-hand": "read by hand", "philevents": "PhilEvents", "wikicfp": "WikiCFP", "upenn": "UPenn CFP", "linguistlist": "LINGUIST List",
               "conference-map": "Conference Map", "hci-deadlines": "hci-deadlines", "ccfddl": "CCF Deadlines", "venue-radar": "Venue Radar",
               "springer": "Springer Nature Link", "taylor-francis": "Taylor & Francis", "elsevier": "ScienceDirect", "wiley": "Wiley Online Library",
-              "sage": "Sage Journals", "oxford": "Oxford Academic", "cambridge": "Cambridge Core", "apa": "APA Journals"}
+              "sage": "Sage Journals", "oxford": "Oxford Academic", "cambridge": "Cambridge Core", "apa": "APA Journals",
+              "informs": "INFORMS PubsOnLine", "aom": "Academy of Management", "aaa": "American Accounting Association"}
 KINDS = ["special-issue", "journal-call", "publication", "book", "prize", "summer-school", "workshop", "conference", "other"]
 CHECKED = {
     "entry": "its venue has an entry in Journal Atlas",

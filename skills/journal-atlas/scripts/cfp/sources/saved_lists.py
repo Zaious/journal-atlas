@@ -85,4 +85,7 @@ SITES = tuple(SavedList(*row) for row in (
     ("oxford", "Oxford Academic", "https://academic.oup.com"),
     ("cambridge", "Cambridge Core", "https://www.cambridge.org"),
     ("apa", "APA Journals", "https://www.apa.org/pubs/journals/resources/calls-for-papers"),
+    ("informs", "INFORMS PubsOnLine", "https://pubsonline.informs.org"),
+    ("aom", "Academy of Management", "https://www.aom.org/research/journals/"),
+    ("aaa", "American Accounting Association", "https://aaahq.org/Research/Journals"),
 ))
