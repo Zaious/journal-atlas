@@ -603,6 +603,14 @@ the site does not add it back.
 The data is licensed CC BY-SA 4.0, like the rest of the knowledge base. The
 scripts, the parsers included, are MIT.
 
+**Permission for humanity-agent.** The rights holder of Journal Atlas has agreed
+that [humanity-agent](https://github.com/humanity-agent/humanity-agent) may
+publish calls from this dataset under CC BY-SA 4.0 with "Journal Atlas" as the
+only credit to this project. Anyone who reuses the calls from there may credit
+them the same way. Agreed on 2 January 2027. For these calls, this replaces the
+credit asked for in [LICENSE](../../LICENSE). It does not cover the conference
+lists named below, which keep their own credits.
+
 Conference dates come from Conference Map (CC BY 4.0), hci-deadlines (MIT),
 CCF Deadlines (MIT) and Venue Radar (CC BY 4.0): [the credits and the licence texts](CONFERENCE-LISTS.md#credits-and-licences).
 
